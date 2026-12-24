@@ -4,10 +4,11 @@ title: "Quantile Head Crossing Prevention at Scale"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantile Head Crossing Prevention at Scale
@@ -98,6 +99,8 @@ Secondary: the increment chain makes $\partial \hat q(x,\tau_K)/\partial \delta_
 - **Conformal + quantile hybrids.** Combining CQR with non-crossing heads to get both distribution-free coverage and a valid CDF; largely applied work.
 - **LLM-adjacent.** Quantile heads on token-level or sequence-level reward/uncertainty predictors, where $K$ is small but the backbone is large and bf16 is mandatory *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tyralis et al. (2024) on *A review of predictive uncertainty estimation with machine learning* ([DOI](https://doi.org/10.1007/s10462-023-10698-8)); and Ma et al. (2025) on *DSAC: Distributional Soft Actor-Critic for Risk-Sensitive Reinforcement Learning* ([DOI](https://doi.org/10.1613/jair.1.17526)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does monotone-by-construction beat unconstrained-plus-sorting, once ties are counted?
@@ -116,22 +119,24 @@ Secondary: the increment chain makes $\partial \hat q(x,\tau_K)/\partial \delta_
 
 ## 9. Key References
 
-- **[Foundational]** Roger Koenker, Gilbert Bassett Jr. *Regression Quantiles.* Econometrica 46(1), 1978.
-- **[Foundational]** Victor Chernozhukov, Iván Fernández-Val, Alfred Galichon. *Quantile and Probability Curves Without Crossing.* Econometrica 78(3), 2010.
+- **[Foundational]** Roger Koenker, Gilbert Bassett Jr. *Regression Quantiles.* Econometrica 46(1), 1978 — [DOI](https://doi.org/10.2307/1913643)
+- **[Foundational]** Victor Chernozhukov, Iván Fernández-Val, Alfred Galichon. *Quantile and Probability Curves Without Crossing.* Econometrica 78(3), 2010 — [DOI](https://doi.org/10.3982/ecta7880)
 - **[Foundational]** Joseph Sill. *Monotonic Networks.* NIPS, 1997.
-- **[SOTA]** Alex J. Cannon. *Non-crossing nonlinear regression quantiles by monotone composite quantile regression neural network, with application to rainfall extremes.* Stochastic Environmental Research and Risk Assessment, 2018.
-- **[SOTA]** Will Dabney, Mark Rowland, Marc G. Bellemare, Rémi Munos. *Distributional Reinforcement Learning with Quantile Regression.* AAAI, 2018. — arXiv:1710.10044
-- **[SOTA]** Will Dabney, Georg Ostrovski, David Silver, Rémi Munos. *Implicit Quantile Networks for Distributional Reinforcement Learning.* ICML, 2018. — arXiv:1806.06923
-- **[SOTA]** Derek Yang, Li Zhao, Zichuan Lin, Tao Qin, Jiang Bian, Tie-Yan Liu. *Fully Parameterized Quantile Function for Distributional Reinforcement Learning.* NeurIPS, 2019.
-- **[SOTA]** Fan Zhou, Zhoufan Zhu, Qi Kuang, Liwen Zhang. *Non-decreasing Quantile Function Network with Efficient Exploration for Distributional Reinforcement Learning.* IJCAI, 2021.
-- **[SOTA]** Youngsuk Park, Danielle Maddix Robinson, François-Xavier Aubet, Kelvin Kan, Jan Gasthaus, Yuyang Wang. *Learning Quantile Functions without Quantile Crossing for Distribution-free Time Series Forecasting.* AISTATS, 2022.
-- **[SOTA]** Axel Brando, Joan Gimeno, Jose A. Rodríguez-Serrano, Jordi Vitrià. *Deep Non-Crossing Quantiles through the Partial Derivative.* AISTATS, 2022.
-- **[SOTA]** Davor Runje, Sharath M. Shankaranarayana. *Constrained Monotonic Neural Networks.* ICML, 2023.
-- **[SOTA]** Ouail Kitouni, Niklas Nolte, Mike Williams. *Expressive Monotonic Neural Networks.* ICLR, 2023.
-- **[SOTA]** Yaniv Romano, Evan Patterson, Emmanuel J. Candès. *Conformalized Quantile Regression.* NeurIPS, 2019. — arXiv:1905.03222
-- **[SOTA]** Natasa Tagasovska, David Lopez-Paz. *Single-Model Uncertainties for Deep Learning.* NeurIPS, 2019. — arXiv:1811.00908
-- **[Applied]** Ruofeng Wen, Kari Torkkola, Balakrishnan Narayanaswamy, Dhruv Madeka. *A Multi-Horizon Quantile Recurrent Forecaster.* NeurIPS Time Series Workshop, 2017. — arXiv:1711.11053
-- **[Survey]** Marc G. Bellemare, Will Dabney, Mark Rowland. *Distributional Reinforcement Learning.* MIT Press, 2023.
+- **[SOTA]** Alex J. Cannon. *Non-crossing nonlinear regression quantiles by monotone composite quantile regression neural network, with application to rainfall extremes.* Stochastic Environmental Research and Risk Assessment, 2018 — [DOI](https://doi.org/10.1007/s00477-018-1573-6)
+- **[SOTA]** Will Dabney, Mark Rowland, Marc G. Bellemare, Rémi Munos. *Distributional Reinforcement Learning with Quantile Regression.* AAAI, 2018. — [arXiv:1710.10044](https://arxiv.org/abs/1710.10044)
+- **[SOTA]** Will Dabney, Georg Ostrovski, David Silver, Rémi Munos. *Implicit Quantile Networks for Distributional Reinforcement Learning.* ICML, 2018. — [arXiv:1806.06923](https://arxiv.org/abs/1806.06923)
+- **[SOTA]** Derek Yang, Li Zhao, Zichuan Lin, Tao Qin, Jiang Bian, Tie-Yan Liu. *Fully Parameterized Quantile Function for Distributional Reinforcement Learning.* NeurIPS, 2019 — [arXiv:1911.02140](https://arxiv.org/abs/1911.02140)
+- **[SOTA]** Fan Zhou, Zhoufan Zhu, Qi Kuang, Liwen Zhang. *Non-decreasing Quantile Function Network with Efficient Exploration for Distributional Reinforcement Learning.* IJCAI, 2021 — [DOI](https://doi.org/10.24963/ijcai.2021/476)
+- **[SOTA]** Youngsuk Park, Danielle Maddix Robinson, François-Xavier Aubet, Kelvin Kan, Jan Gasthaus, Yuyang Wang. *Learning Quantile Functions without Quantile Crossing for Distribution-free Time Series Forecasting.* AISTATS, 2022 — [arXiv:2111.06581](https://arxiv.org/abs/2111.06581)
+- **[SOTA]** Axel Brando, Joan Gimeno, Jose A. Rodríguez-Serrano, Jordi Vitrià. *Deep Non-Crossing Quantiles through the Partial Derivative.* AISTATS, 2022 — [arXiv:2201.12848](https://arxiv.org/abs/2201.12848)
+- **[SOTA]** Davor Runje, Sharath M. Shankaranarayana. *Constrained Monotonic Neural Networks.* ICML, 2023 — [arXiv:2205.11775](https://arxiv.org/abs/2205.11775)
+- **[SOTA]** Ouail Kitouni, Niklas Nolte, Mike Williams. *Expressive Monotonic Neural Networks.* ICLR, 2023 — [arXiv:2307.07512](https://arxiv.org/abs/2307.07512)
+- **[SOTA]** Yaniv Romano, Evan Patterson, Emmanuel J. Candès. *Conformalized Quantile Regression.* NeurIPS, 2019. — [arXiv:1905.03222](https://arxiv.org/abs/1905.03222)
+- **[SOTA]** Natasa Tagasovska, David Lopez-Paz. *Single-Model Uncertainties for Deep Learning.* NeurIPS, 2019. — [arXiv:1811.00908](https://arxiv.org/abs/1811.00908)
+- **[Applied]** Ruofeng Wen, Kari Torkkola, Balakrishnan Narayanaswamy, Dhruv Madeka. *A Multi-Horizon Quantile Recurrent Forecaster.* NeurIPS Time Series Workshop, 2017. — [arXiv:1711.11053](https://arxiv.org/abs/1711.11053)
+- **[Survey]** Marc G. Bellemare, Will Dabney, Mark Rowland. *Distributional Reinforcement Learning.* MIT Press, 2023 — [DOI](https://doi.org/10.7551/mitpress/14207.001.0001)
+- **[SOTA]** Hristos Tyralis, Georgia A. Papacharalampous. *A review of predictive uncertainty estimation with machine learning.* 2024. — [DOI](https://doi.org/10.1007/s10462-023-10698-8)
+- **[SOTA]** Xiaoteng Ma, Junyao Chen, et al.. *DSAC: Distributional Soft Actor-Critic for Risk-Sensitive Reinforcement Learning.* 2025. — [DOI](https://doi.org/10.1613/jair.1.17526)
 
 ## 10. Worked Example
 

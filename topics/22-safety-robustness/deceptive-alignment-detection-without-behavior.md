@@ -4,10 +4,11 @@ title: "Deceptive Alignment Detection Without Behavioral Evidence"
 topic: 22-safety-robustness
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deceptive Alignment Detection Without Behavioral Evidence
@@ -90,6 +91,8 @@ The specific obstruction is **absent ground truth compounded by non-identifiabil
 - **SAE/feature-level auditing.** Sparse autoencoder features for "deception," "being observed," "sandbagging"; blind auditing games (Anthropic, 2025) where a red team plants a hidden objective and blue teams must find it *(frontier — verify)*.
 - **Chain-of-thought monitorability.** Whether reasoning traces remain faithful under RL pressure; multi-lab position statements in 2025 argued monitorability is a fragile and eroding property.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **Cross-mechanism transfer at fixed FPR.**
@@ -101,19 +104,21 @@ The specific obstruction is **absent ground truth compounded by non-identifiabil
 
 ## 9. Key References
 
-- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019 — arXiv:1906.01820
+- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019 — [arXiv:1906.01820](https://arxiv.org/abs/1906.01820)
 - **[Foundational]** Christiano, Xu, Cotra. *Eliciting Latent Knowledge.* Alignment Research Center technical report, 2021.
-- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024 — arXiv:2401.05566
-- **[SOTA]** Greenblatt, Denison, Wright, Roger et al. *Alignment Faking in Large Language Models.* 2024 — arXiv:2412.14093
-- **[SOTA]** Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn. *Frontier Models are Capable of In-context Scheming.* 2024 — arXiv:2412.04984
-- **[SOTA]** Goldowsky-Dill, Chughtai, Heimersheim, Hobbhahn. *Detecting Strategic Deception Using Linear Probes.* 2025 — arXiv:2502.03407
-- **[Negative result]** Farquhar, Varma, Kenton, Gasteiger, Mikulik, Shah. *Challenges with unsupervised LLM knowledge discovery.* 2023 — arXiv:2312.10029
-- **[Method]** Burns, Ye, Klein, Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR 2023 — arXiv:2212.03827
-- **[Method]** Marks, Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM Representations of True/False Datasets.* COLM 2024 — arXiv:2310.06824
-- **[Method]** Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023 — arXiv:2310.01405
-- **[Related]** Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024 — arXiv:2406.10162
-- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR 2024 — arXiv:2404.09932
-- **[Survey]** Casper et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR 2023 — arXiv:2307.15217
+- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024 — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Greenblatt, Denison, Wright, Roger et al. *Alignment Faking in Large Language Models.* 2024 — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[SOTA]** Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn. *Frontier Models are Capable of In-context Scheming.* 2024 — [arXiv:2412.04984](https://arxiv.org/abs/2412.04984)
+- **[SOTA]** Goldowsky-Dill, Chughtai, Heimersheim, Hobbhahn. *Detecting Strategic Deception Using Linear Probes.* 2025 — [arXiv:2502.03407](https://arxiv.org/abs/2502.03407)
+- **[Negative result]** Farquhar, Varma, Kenton, Gasteiger, Mikulik, Shah. *Challenges with unsupervised LLM knowledge discovery.* 2023 — [arXiv:2312.10029](https://arxiv.org/abs/2312.10029)
+- **[Method]** Burns, Ye, Klein, Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR 2023 — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[Method]** Marks, Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM Representations of True/False Datasets.* COLM 2024 — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
+- **[Method]** Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023 — [arXiv:2310.01405](https://arxiv.org/abs/2310.01405)
+- **[Related]** Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024 — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR 2024 — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[Survey]** Casper et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR 2023 — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

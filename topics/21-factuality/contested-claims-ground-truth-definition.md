@@ -4,10 +4,11 @@ title: "Ground Truth for Contested and Ambiguous Claims"
 topic: 21-factuality
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ground Truth for Contested and Ambiguous Claims
@@ -114,22 +115,22 @@ Second obstruction: **the evaluation does not measure what it names**. Accuracy 
 
 ## 9. Key References
 
-- **[Foundational]** Ellie Pavlick, Tom Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019.
-- **[Foundational]** Lora Aroyo, Chris Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine 36(1), 2015.
-- **[Foundational]** Yixin Nie, Xiang Zhou, Mohit Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020. — arXiv:2010.03532
-- **[Foundational]** Barbara Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022. — arXiv:2211.02570
-- **[Survey]** Alexandra Uma, Tommaso Fornaciari, Dirk Hovy, Silviu Paun, Barbara Plank, Massimo Poesio. *Learning from Disagreement: A Survey.* JAIR 72, 2021.
-- **[Foundational]** James Thorne, Andreas Vlachos, Christos Christodoulopoulos, Arpit Mittal. *FEVER: a Large-scale Dataset for Fact Extraction and VERification.* NAACL, 2018. — arXiv:1803.05355
-- **[SOTA]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[SOTA]** Jerry Wei et al. *Long-form Factuality in Large Language Models.* NeurIPS, 2024. — arXiv:2403.18802
-- **[SOTA]** Sewon Min, Julian Michael, Hannaneh Hajishirzi, Luke Zettlemoyer. *AmbigQA: Answering Ambiguous Open-domain Questions.* EMNLP, 2020. — arXiv:2004.10645
-- **[SOTA]** Shibani Santurkar, Esin Durmus, Faisal Ladhak, Cinoo Lee, Percy Liang, Tatsunori Hashimoto. *Whose Opinions Do Language Models Reflect?* ICML, 2023. — arXiv:2303.17548
-- **[SOTA]** Esin Durmus et al. *Towards Measuring the Representation of Subjective Global Opinions in Language Models.* Anthropic, 2023. — arXiv:2306.16388
-- Maarten Sap, Swabha Swayamdipta, Laura Vianna, Xuhui Zhou, Yejin Choi, Noah A. Smith. *Annotators with Attitudes: How Annotator Beliefs And Identities Bias Toxic Language Detection.* NAACL, 2022. — arXiv:2111.07997
-- Paul Röttger, Bertie Vidgen, Dirk Hovy, Janet Pierrehumbert. *Two Contrasting Data Annotation Paradigms for Subjective NLP Tasks.* NAACL, 2022. — arXiv:2112.07475
-- Max Glockner, Yufang Hou, Iryna Gurevych. *Missing Counter-Evidence Renders NLP Fact-Checking Unrealistic for Misinformation.* EMNLP, 2022. — arXiv:2210.13865
-- Tom Hosking, Phil Blunsom, Max Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024. — arXiv:2309.16349
-- Stefan Wojcik et al. *Birdwatch: Crowd Wisdom and Bridging Algorithms can Inform Understanding and Reduce the Spread of Misinformation.* 2022. — arXiv:2210.15723
+- **[Foundational]** Ellie Pavlick, Tom Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019 — [DOI](https://doi.org/10.1162/tacl_a_00293)
+- **[Foundational]** Lora Aroyo, Chris Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine 36(1), 2015 — [DOI](https://doi.org/10.1609/aimag.v36i1.2564)
+- **[Foundational]** Yixin Nie, Xiang Zhou, Mohit Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020. — [arXiv:2010.03532](https://arxiv.org/abs/2010.03532) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.734)
+- **[Foundational]** Barbara Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022. — [arXiv:2211.02570](https://arxiv.org/abs/2211.02570) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.731)
+- **[Survey]** Alexandra Uma, Tommaso Fornaciari, Dirk Hovy, Silviu Paun, Barbara Plank, Massimo Poesio. *Learning from Disagreement: A Survey.* JAIR 72, 2021 — [DOI](https://doi.org/10.1613/jair.1.12752)
+- **[Foundational]** James Thorne, Andreas Vlachos, Christos Christodoulopoulos, Arpit Mittal. *FEVER: a Large-scale Dataset for Fact Extraction and VERification.* NAACL, 2018. — [arXiv:1803.05355](https://arxiv.org/abs/1803.05355) — [DOI](https://doi.org/10.18653/v1/n18-1074)
+- **[SOTA]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[SOTA]** Jerry Wei et al. *Long-form Factuality in Large Language Models.* NeurIPS, 2024. — [arXiv:2403.18802](https://arxiv.org/abs/2403.18802) — [DOI](https://doi.org/10.52202/079017-2567)
+- **[SOTA]** Sewon Min, Julian Michael, Hannaneh Hajishirzi, Luke Zettlemoyer. *AmbigQA: Answering Ambiguous Open-domain Questions.* EMNLP, 2020. — [arXiv:2004.10645](https://arxiv.org/abs/2004.10645) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.466)
+- **[SOTA]** Shibani Santurkar, Esin Durmus, Faisal Ladhak, Cinoo Lee, Percy Liang, Tatsunori Hashimoto. *Whose Opinions Do Language Models Reflect?* ICML, 2023. — [arXiv:2303.17548](https://arxiv.org/abs/2303.17548)
+- **[SOTA]** Esin Durmus et al. *Towards Measuring the Representation of Subjective Global Opinions in Language Models.* Anthropic, 2023. — [arXiv:2306.16388](https://arxiv.org/abs/2306.16388)
+- Maarten Sap, Swabha Swayamdipta, Laura Vianna, Xuhui Zhou, Yejin Choi, Noah A. Smith. *Annotators with Attitudes: How Annotator Beliefs And Identities Bias Toxic Language Detection.* NAACL, 2022. — [arXiv:2111.07997](https://arxiv.org/abs/2111.07997)
+- Paul Röttger, Bertie Vidgen, Dirk Hovy, Janet Pierrehumbert. *Two Contrasting Data Annotation Paradigms for Subjective NLP Tasks.* NAACL, 2022. — [arXiv:2112.07475](https://arxiv.org/abs/2112.07475) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.13)
+- Max Glockner, Yufang Hou, Iryna Gurevych. *Missing Counter-Evidence Renders NLP Fact-Checking Unrealistic for Misinformation.* EMNLP, 2022. — [arXiv:2210.13865](https://arxiv.org/abs/2210.13865) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.397)
+- Tom Hosking, Phil Blunsom, Max Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024. — [arXiv:2309.16349](https://arxiv.org/abs/2309.16349)
+- Stefan Wojcik et al. *Birdwatch: Crowd Wisdom and Bridging Algorithms can Inform Understanding and Reduce the Spread of Misinformation.* 2022. — [arXiv:2210.15723](https://arxiv.org/abs/2210.15723)
 
 ## 10. Worked Example
 

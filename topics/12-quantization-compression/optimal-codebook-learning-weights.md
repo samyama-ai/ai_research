@@ -4,10 +4,11 @@ title: "Optimal Codebook Learning for Vector Quantized Weights"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Codebook Learning for Vector Quantized Weights
@@ -100,6 +101,8 @@ Secondary: **non-identifiability**. Codebook, assignment, per-group scale, and t
 - **Quantization-aware pretraining with VQ.** Whether codebooks learned during training beat post-hoc ones at matched rate is being explored; results so far are at $\le 7$B *(frontier — verify)*.
 - **Groups:** IST Austria (Alistarh), Yandex Research, Cornell (De Sa), Qualcomm AI Research, Microsoft Research (VPTQ), Berkeley (SqueezeLLM line).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Douze et al. (2025) on *The Faiss Library* ([DOI](https://doi.org/10.1109/tbdata.2025.3618474)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at 2 bits/weight, does *learning* the codebook beat a fixed lattice once serialized bytes are matched?
@@ -119,22 +122,23 @@ Cost estimate: ~4 GPU-days per arm at 8B, ~40 at 70B; ~$10^3$ GPU-hours total.
 
 ## 9. Key References
 
-- **[Foundational]** Lloyd, S. *Least Squares Quantization in PCM.* IEEE Transactions on Information Theory, 1982.
-- **[Foundational]** Gray, R. M., Neuhoff, D. L. *Quantization.* IEEE Transactions on Information Theory, 44(6), 1998. — source of the $1.53$ dB space-filling limit.
-- **[Foundational]** Jégou, H., Douze, M., Schmid, C. *Product Quantization for Nearest Neighbor Search.* IEEE TPAMI, 2011.
-- **[Foundational]** Babenko, A., Lempitsky, V. *Additive Quantization for Extreme Vector Compression.* CVPR, 2014.
-- **[Foundational]** Han, S., Mao, H., Dally, W. *Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding.* ICLR, 2016. — arXiv:1510.00149
-- **[Foundational]** van den Oord, A., Vinyals, O., Kavukcuoglu, K. *Neural Discrete Representation Learning.* NeurIPS, 2017. — arXiv:1711.00937
-- **[SOTA]** Egiazarian, V., Panferov, A., Kuznedelev, D., Frantar, E., Babenko, A., Alistarh, D. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — arXiv:2401.06118
-- **[SOTA]** Tseng, A., Chee, J., Sun, Q., Kuleshov, V., De Sa, C. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — arXiv:2402.04396
-- **[SOTA]** Tseng, A., Sun, Q., Hou, D., De Sa, C. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS, 2024. — arXiv:2406.11235
-- **[SOTA]** van Baalen, M., et al. *GPTVQ: The Blessing of Dimensionality for LLM Quantization.* Qualcomm AI Research, 2024. — arXiv:2402.15319
-- **[SOTA]** Liu, Y., et al. *VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models.* EMNLP, 2024. — arXiv:2409.17066
-- **[Theory]** Chee, J., Cai, Y., Kuleshov, V., De Sa, C. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — arXiv:2307.13304
+- **[Foundational]** Lloyd, S. *Least Squares Quantization in PCM.* IEEE Transactions on Information Theory, 1982 — [DOI](https://doi.org/10.1109/tit.1982.1056489)
+- **[Foundational]** Gray, R. M., Neuhoff, D. L. *Quantization.* IEEE Transactions on Information Theory, 44(6), 1998. — source of the $1.53$ dB space-filling limit — [DOI](https://doi.org/10.1109/18.720541)
+- **[Foundational]** Jégou, H., Douze, M., Schmid, C. *Product Quantization for Nearest Neighbor Search.* IEEE TPAMI, 2011 — [DOI](https://doi.org/10.1109/tpami.2010.57)
+- **[Foundational]** Babenko, A., Lempitsky, V. *Additive Quantization for Extreme Vector Compression.* CVPR, 2014 — [DOI](https://doi.org/10.1109/cvpr.2014.124)
+- **[Foundational]** Han, S., Mao, H., Dally, W. *Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding.* ICLR, 2016. — [arXiv:1510.00149](https://arxiv.org/abs/1510.00149)
+- **[Foundational]** van den Oord, A., Vinyals, O., Kavukcuoglu, K. *Neural Discrete Representation Learning.* NeurIPS, 2017. — [arXiv:1711.00937](https://arxiv.org/abs/1711.00937)
+- **[SOTA]** Egiazarian, V., Panferov, A., Kuznedelev, D., Frantar, E., Babenko, A., Alistarh, D. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — [arXiv:2401.06118](https://arxiv.org/abs/2401.06118)
+- **[SOTA]** Tseng, A., Chee, J., Sun, Q., Kuleshov, V., De Sa, C. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[SOTA]** Tseng, A., Sun, Q., Hou, D., De Sa, C. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS, 2024. — [arXiv:2406.11235](https://arxiv.org/abs/2406.11235) — [DOI](https://doi.org/10.52202/079017-1904)
+- **[SOTA]** van Baalen, M., et al. *GPTVQ: The Blessing of Dimensionality for LLM Quantization.* Qualcomm AI Research, 2024. — [arXiv:2402.15319](https://arxiv.org/abs/2402.15319)
+- **[SOTA]** Liu, Y., et al. *VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models.* EMNLP, 2024. — [arXiv:2409.17066](https://arxiv.org/abs/2409.17066) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.467)
+- **[Theory]** Chee, J., Cai, Y., Kuleshov, V., De Sa, C. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — [arXiv:2307.13304](https://arxiv.org/abs/2307.13304)
 - **[Theory]** Mahajan, M., Nimbhorkar, P., Varadarajan, K. *The Planar $k$-Means Problem is NP-Hard.* Theoretical Computer Science, 2012.
-- **[Related]** Mentzer, F., Minnen, D., Agustsson, E., Tschannen, M. *Finite Scalar Quantization: VQ-VAE Made Simple.* ICLR, 2024. — arXiv:2309.15505
-- **[Survey]** Dettmers, T., Zettlemoyer, L. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Survey]** Kumar, T., et al. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
+- **[Related]** Mentzer, F., Minnen, D., Agustsson, E., Tschannen, M. *Finite Scalar Quantization: VQ-VAE Made Simple.* ICLR, 2024. — [arXiv:2309.15505](https://arxiv.org/abs/2309.15505)
+- **[Survey]** Dettmers, T., Zettlemoyer, L. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Survey]** Kumar, T., et al. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[SOTA]** Matthijs Douze, Alexandr Guzhva, et al.. *The Faiss Library.* 2025. — [DOI](https://doi.org/10.1109/tbdata.2025.3618474)
 
 ## 10. Worked Example
 

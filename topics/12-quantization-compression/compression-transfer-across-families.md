@@ -4,10 +4,11 @@ title: "Compression Transfer Across Model Families"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compression Transfer Across Model Families
@@ -98,6 +99,8 @@ Third: **the evaluation does not measure what it names**. WikiText-2 perplexity 
 - **Standardized compression harnesses** (LLMC, Gong et al. 2024; llm-compressor from Neural Magic/Red Hat) making the factorial cheap to run. The infrastructure now exists; the sweep does not.
 - **MoE and hybrid-attention compression**, where expert-level outliers and state-space components break recipe assumptions outright. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the transfer gap explained by token-to-parameter ratio $\rho$, or by architecture family?
@@ -112,19 +115,21 @@ Third: **the evaluation does not measure what it names**. WikiText-2 perplexity 
 
 ## 9. Key References
 
-- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS 2022. — arXiv:2208.07339
-- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[Foundational]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML 2023. — arXiv:2212.09720
-- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024 (Best Paper). — arXiv:2306.00978
-- **[SOTA]** Ashkboos, Mohtashami, Croci, Li, Jaggi, Alistarh, Hoefler, Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS 2024. — arXiv:2404.00456
-- **[SOTA]** Tseng, Chee, Sun, Kuleshov, De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — arXiv:2402.04396
-- **[Theory]** Kumar, Ankner, Blakeney, Sharma, Dey, Frankle, Kakade, et al. *Scaling Laws for Precision.* 2024. — arXiv:2411.04330
-- **[Mechanism]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — arXiv:2306.12929
-- **[Mechanism]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[Measurement]** Dutta, Krishna, Gupta, et al. *Accuracy is Not All You Need.* NeurIPS 2024. — arXiv:2407.09141
-- **[Measurement]** Marchisio, Dash, Chen, Aumiller, Üstün, Hooker, Ruder. *How Does Quantization Affect Multilingual LLMs?* Findings of EMNLP 2024. — arXiv:2407.03211
-- **[Related]** Ashkboos, Croci, Nascimento, Hoefler, Hensman. *SliceGPT: Compress Large Language Models by Deleting Rows and Columns.* ICLR 2024. — arXiv:2401.15024
-- **[Related]** Frantar, Riquelme, Houlsby, Alistarh, Evci. *Scaling Laws for Sparsely-Connected Foundation Models.* ICLR 2024. — arXiv:2309.08520
+- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Foundational]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024 (Best Paper). — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Ashkboos, Mohtashami, Croci, Li, Jaggi, Alistarh, Hoefler, Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[SOTA]** Tseng, Chee, Sun, Kuleshov, De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[Theory]** Kumar, Ankner, Blakeney, Sharma, Dey, Frankle, Kakade, et al. *Scaling Laws for Precision.* 2024. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Mechanism]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[Mechanism]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Measurement]** Dutta, Krishna, Gupta, et al. *Accuracy is Not All You Need.* NeurIPS 2024. — [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — [DOI](https://doi.org/10.52202/079017-3950)
+- **[Measurement]** Marchisio, Dash, Chen, Aumiller, Üstün, Hooker, Ruder. *How Does Quantization Affect Multilingual LLMs?* Findings of EMNLP 2024. — [arXiv:2407.03211](https://arxiv.org/abs/2407.03211) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.935)
+- **[Related]** Ashkboos, Croci, Nascimento, Hoefler, Hensman. *SliceGPT: Compress Large Language Models by Deleting Rows and Columns.* ICLR 2024. — [arXiv:2401.15024](https://arxiv.org/abs/2401.15024)
+- **[Related]** Frantar, Riquelme, Houlsby, Alistarh, Evci. *Scaling Laws for Sparsely-Connected Foundation Models.* ICLR 2024. — [arXiv:2309.08520](https://arxiv.org/abs/2309.08520)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

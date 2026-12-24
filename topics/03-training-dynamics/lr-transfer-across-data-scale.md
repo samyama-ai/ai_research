@@ -4,10 +4,11 @@ title: "Learning Rate Transfer Across Data Scale"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Rate Transfer Across Data Scale
@@ -104,6 +105,8 @@ The obstruction is **confounded measurement plus a flat optimum measured against
 - **Optimizer replacement.** Muon, Shampoo/SOAP-family second-order methods, and sign-based updates change the LR–scale coupling. Whether they widen the flat region in $D$ is largely unmeasured. *(frontier — verify.)*
 - **Theory.** Sharpness/edge-of-stability accounts of *why* transfer works (Noci et al.), and warmup mechanism work (Kalra & Barkeshli, NeurIPS 2024) — both about width and early training, not duration.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed $N$ and fixed $B$, does the transfer regret $R(D_0 \to D)$ grow with $D$?
@@ -118,18 +121,19 @@ The obstruction is **confounded measurement plus a flat optimum measured against
 
 ## 9. Key References
 
-- **[Foundational]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — arXiv:2203.03466
-- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML 2024. — arXiv:2407.05872
-- **[SOTA]** Tomer Porian, Mitchell Wortsman, Jenia Jitsev, Ludwig Schmidt, Yair Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS 2024. — arXiv:2406.19146
-- **[SOTA]** Alexander Hägele, Elie Bakouch, Atli Kosson, Loubna Ben Allal, Leandro von Werra, Martin Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — arXiv:2405.18392
-- **[SOTA]** Mitchell Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — arXiv:2309.14322
-- **[Theory]** Lorenzo Noci, Alexandru Meterez, Thomas Hofmann, Antonio Orvieto. *Why do Learning Rates Transfer? Reconciling Optimization and Scaling Limits for Deep Learning.* ICML 2024. — arXiv:2402.17457
-- **[Theory]** Sadhika Malladi, Kaifeng Lyu, Abhishek Panigrahi, Sanjeev Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS 2022.
-- **[Empirical]** Xiao Bi et al. (DeepSeek-AI). *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — arXiv:2401.02954
-- **[Empirical]** Shane Bergsma, Nolan Dey, Gurpreet Gosal, Gavia Gray, Daria Soboleva, Joel Hestness. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025. — arXiv:2505.13738
-- **[Empirical]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-μP: The Unit-Scaled Maximal Update Parametrization.* 2024. — arXiv:2407.17465
+- **[Foundational]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[SOTA]** Tomer Porian, Mitchell Wortsman, Jenia Jitsev, Ludwig Schmidt, Yair Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS 2024. — [arXiv:2406.19146](https://arxiv.org/abs/2406.19146) — [DOI](https://doi.org/10.52202/079017-3189)
+- **[SOTA]** Alexander Hägele, Elie Bakouch, Atli Kosson, Loubna Ben Allal, Leandro von Werra, Martin Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[SOTA]** Mitchell Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Theory]** Lorenzo Noci, Alexandru Meterez, Thomas Hofmann, Antonio Orvieto. *Why do Learning Rates Transfer? Reconciling Optimization and Scaling Limits for Deep Learning.* ICML 2024. — [arXiv:2402.17457](https://arxiv.org/abs/2402.17457) — [DOI](https://doi.org/10.52202/079017-3262)
+- **[Theory]** Sadhika Malladi, Kaifeng Lyu, Abhishek Panigrahi, Sanjeev Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-0559)
+- **[Empirical]** Xiao Bi et al. (DeepSeek-AI). *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — [arXiv:2401.02954](https://arxiv.org/abs/2401.02954)
+- **[Empirical]** Shane Bergsma, Nolan Dey, Gurpreet Gosal, Gavia Gray, Daria Soboleva, Joel Hestness. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025. — [arXiv:2505.13738](https://arxiv.org/abs/2505.13738) — [DOI](https://doi.org/10.52202/085713-4171)
+- **[Empirical]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-μP: The Unit-Scaled Maximal Update Parametrization.* 2024. — [arXiv:2407.17465](https://arxiv.org/abs/2407.17465)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

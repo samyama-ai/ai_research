@@ -4,10 +4,11 @@ title: "Optimal Micro-Batch and Pipeline Depth Co-Selection"
 topic: 31-distributed-training
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Micro-Batch and Pipeline Depth Co-Selection
@@ -103,6 +104,8 @@ The specific obstruction is **confounded measurement compounded by an objective 
 - **Batch-size scaling laws** as first-class inputs to system planning — Harvard/Kempner (Morwani, Brandfonbrener, Kakade) and DeepMind-lineage work on optimal batch/LR co-scaling.
 - **Long-context regimes** where sequence parallelism and $b=1$ are forced, collapsing the micro-batch axis and shifting the whole problem to the $(p, v, \text{context-parallel})$ subspace. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the throughput-optimal $(b,p)$ equal the time-to-loss-optimal $(b,p)$?
@@ -117,17 +120,19 @@ The specific obstruction is **confounded measurement compounded by an objective 
 
 ## 9. Key References
 
-- **[Foundational]** Y. Huang, Y. Cheng, A. Bapna, et al. *GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism.* NeurIPS, 2019. — arXiv:1811.06965
-- **[Foundational]** D. Narayanan, A. Harlap, A. Phanishayee, et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019.
-- **[SOTA]** D. Narayanan, M. Shoeybi, J. Casper, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — arXiv:2104.04473
-- **[SOTA]** P. Qi, X. Wan, G. Huang, M. Lin. *Zero Bubble Pipeline Parallelism.* ICLR, 2024. — arXiv:2401.10241
-- **[SOTA]** L. Zheng, Z. Li, H. Zhang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — arXiv:2201.12023
+- **[Foundational]** Y. Huang, Y. Cheng, A. Bapna, et al. *GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism.* NeurIPS, 2019. — [arXiv:1811.06965](https://arxiv.org/abs/1811.06965)
+- **[Foundational]** D. Narayanan, A. Harlap, A. Phanishayee, et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359646)
+- **[SOTA]** D. Narayanan, M. Shoeybi, J. Casper, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[SOTA]** P. Qi, X. Wan, G. Huang, M. Lin. *Zero Bubble Pipeline Parallelism.* ICLR, 2024. — [arXiv:2401.10241](https://arxiv.org/abs/2401.10241)
+- **[SOTA]** L. Zheng, Z. Li, H. Zhang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
 - **[SOTA]** J. Tarnawski, D. Narayanan, A. Phanishayee. *Piper: Multidimensional Planner for DNN Parallelization.* NeurIPS, 2021.
-- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* Preprint, 2018. — arXiv:1812.06162
-- **[Foundational]** C. J. Shallue, J. Lee, J. Antognini, et al. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019.
-- **[SOTA]** H. Zhang, D. Morwani, N. Vyas, et al. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — arXiv:2410.21676
-- **[SOTA]** V. Korthikanti, J. Casper, S. Lym, et al. *Reducing Activation Recomputation in Large Transformer Models.* MLSys, 2023. — arXiv:2205.05198
-- **[Survey]** X. Miao, X. Nie, H. Zhang, et al. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023.
+- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* Preprint, 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Foundational]** C. J. Shallue, J. Lee, J. Antognini, et al. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019 — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[SOTA]** H. Zhang, D. Morwani, N. Vyas, et al. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[SOTA]** V. Korthikanti, J. Casper, S. Lym, et al. *Reducing Activation Recomputation in Large Transformer Models.* MLSys, 2023. — [arXiv:2205.05198](https://arxiv.org/abs/2205.05198)
+- **[Survey]** X. Miao, X. Nie, H. Zhang, et al. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023 — [DOI](https://doi.org/10.14778/3570690.3570697)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

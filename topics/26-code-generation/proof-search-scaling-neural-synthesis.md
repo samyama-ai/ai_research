@@ -4,10 +4,11 @@ title: "Proof Search Scaling in Neural Theorem-Prover-Guided Synthesis"
 topic: 26-code-generation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Proof Search Scaling in Neural Theorem-Prover-Guided Synthesis
@@ -95,6 +96,8 @@ The specific obstruction is **confounded measurement compounded by contamination
 - **Benchmark replacement.** PutnamBench and mathlib-derived `novel_premises` splits, motivated explicitly by miniF2F saturation.
 - **Contamination-controlled evaluation.** Petrov et al. (2025) on USAMO-2025 report near-zero rigorous-proof rates on problems released after training cutoffs — informal, but the same contamination logic applies to formal sets.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hubert et al. (2025) on *Olympiad-level formal mathematical reasoning with reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09833-y)); and Trinh et al. (2024) on *Solving olympiad geometry without human demonstrations* ([DOI](https://doi.org/10.1038/s41586-023-06747-5)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does search-operator choice change the exponent $\beta$, or only the constant $\alpha$?
@@ -115,20 +118,22 @@ Secondary readout: the fitted $s_\infty$ per arm. If all arms share $s_\infty$ w
 
 ## 9. Key References
 
-- **[Foundational]** Stanislas Polu, Ilya Sutskever. *Generative Language Modeling for Automated Theorem Proving.* 2020. — arXiv:2009.03393
-- **[Foundational]** Stanislas Polu, Jesse Michael Han, Kunhao Zheng, Mantas Baksys, Igor Babuschkin, Ilya Sutskever. *Formal Mathematics Statement Curriculum Learning.* ICLR, 2023. — arXiv:2202.01344
-- **[Foundational]** Guillaume Lample, Timothée Lacroix, Marie-Anne Lachaux, Aurélien Rodriguez, Amaury Hayat, Thibaut Lavril, Gabriel Ebner, Xavier Martinet. *HyperTree Proof Search for Neural Theorem Proving.* NeurIPS, 2022. — arXiv:2205.11491
-- **[SOTA]** Huajian Xin et al. *DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search.* ICLR, 2025. — arXiv:2408.08152
-- **[SOTA]** Z.Z. Ren et al. *DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition.* 2025. — arXiv:2504.21801
-- **[SOTA]** Yong Lin et al. *Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving.* 2025. — arXiv:2502.07640
-- **[Benchmark]** Kunhao Zheng, Jesse Michael Han, Stanislas Polu. *miniF2F: A Cross-System Benchmark for Formal Olympiad-Level Mathematics.* ICLR, 2022. — arXiv:2109.00110
-- **[Benchmark]** George Tsoukalas et al. *PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2407.11214
-- **[Benchmark/Method]** Kaiyu Yang et al. *LeanDojo: Theorem Proving with Retrieval-Augmented Language Models.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.15626
-- **[Scaling]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[Scaling]** Andy L. Jones. *Scaling Scaling Laws with Board Games.* 2021. — arXiv:2104.03113
-- **[Systems]** Emily First, Markus N. Rabe, Talia Ringer, Yuriy Brun. *Baldur: Whole-Proof Generation and Repair with Large Language Models.* ESEC/FSE, 2023.
-- **[Systems]** Kyle Thompson, Nuno Saavedra, Pedro Carrott, Kevin Fisher, Alex Sanchez-Stern, Yuriy Brun, João F. Ferreira, Sorin Lerner, Emily First. *Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification.* ICSE, 2025.
-- **[Survey]** Kaiyu Yang et al. *Formal Mathematical Reasoning: A New Frontier in AI.* 2024. — arXiv:2412.16075
+- **[Foundational]** Stanislas Polu, Ilya Sutskever. *Generative Language Modeling for Automated Theorem Proving.* 2020. — [arXiv:2009.03393](https://arxiv.org/abs/2009.03393)
+- **[Foundational]** Stanislas Polu, Jesse Michael Han, Kunhao Zheng, Mantas Baksys, Igor Babuschkin, Ilya Sutskever. *Formal Mathematics Statement Curriculum Learning.* ICLR, 2023. — [arXiv:2202.01344](https://arxiv.org/abs/2202.01344)
+- **[Foundational]** Guillaume Lample, Timothée Lacroix, Marie-Anne Lachaux, Aurélien Rodriguez, Amaury Hayat, Thibaut Lavril, Gabriel Ebner, Xavier Martinet. *HyperTree Proof Search for Neural Theorem Proving.* NeurIPS, 2022. — [arXiv:2205.11491](https://arxiv.org/abs/2205.11491) — [DOI](https://doi.org/10.52202/068431-1910)
+- **[SOTA]** Huajian Xin et al. *DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search.* ICLR, 2025. — [arXiv:2408.08152](https://arxiv.org/abs/2408.08152)
+- **[SOTA]** Z.Z. Ren et al. *DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition.* 2025. — [arXiv:2504.21801](https://arxiv.org/abs/2504.21801)
+- **[SOTA]** Yong Lin et al. *Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving.* 2025. — [arXiv:2502.07640](https://arxiv.org/abs/2502.07640)
+- **[Benchmark]** Kunhao Zheng, Jesse Michael Han, Stanislas Polu. *miniF2F: A Cross-System Benchmark for Formal Olympiad-Level Mathematics.* ICLR, 2022. — [arXiv:2109.00110](https://arxiv.org/abs/2109.00110)
+- **[Benchmark]** George Tsoukalas et al. *PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2407.11214](https://arxiv.org/abs/2407.11214) — [DOI](https://doi.org/10.52202/079017-0368)
+- **[Benchmark/Method]** Kaiyu Yang et al. *LeanDojo: Theorem Proving with Retrieval-Augmented Language Models.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.15626](https://arxiv.org/abs/2306.15626) — [DOI](https://doi.org/10.52202/075280-0944)
+- **[Scaling]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[Scaling]** Andy L. Jones. *Scaling Scaling Laws with Board Games.* 2021. — [arXiv:2104.03113](https://arxiv.org/abs/2104.03113)
+- **[Systems]** Emily First, Markus N. Rabe, Talia Ringer, Yuriy Brun. *Baldur: Whole-Proof Generation and Repair with Large Language Models.* ESEC/FSE, 2023 — [DOI](https://doi.org/10.1145/3611643.3616243)
+- **[Systems]** Kyle Thompson, Nuno Saavedra, Pedro Carrott, Kevin Fisher, Alex Sanchez-Stern, Yuriy Brun, João F. Ferreira, Sorin Lerner, Emily First. *Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification.* ICSE, 2025 — [DOI](https://doi.org/10.1109/icse55347.2025.00161)
+- **[Survey]** Kaiyu Yang et al. *Formal Mathematical Reasoning: A New Frontier in AI.* 2024. — [arXiv:2412.16075](https://arxiv.org/abs/2412.16075)
+- **[SOTA]** Thomas Hubert, Rishi Mehta, et al.. *Olympiad-level formal mathematical reasoning with reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09833-y)
+- **[SOTA]** Trieu H. Trinh, Yuhuai Wu, et al.. *Solving olympiad geometry without human demonstrations.* 2024. — [DOI](https://doi.org/10.1038/s41586-023-06747-5)
 
 ## 10. Worked Example
 

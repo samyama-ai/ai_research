@@ -4,10 +4,11 @@ title: "Optimal Head Count versus Head Dimension Tradeoff"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Head Count versus Head Dimension Tradeoff
@@ -99,6 +100,8 @@ Add non-transferability (Tay et al.): the cheap version of the experiment answer
 - **Head-dimension decoupling in long context.** Whether $d_h$ should grow with $n$ is being revisited as contexts pass 1M tokens. *(frontier — verify)*
 - **Mechanistic accounts.** Circuit-level work (induction heads, QK/OV decomposition) suggests some circuits need a minimum per-head rank, which would give the U-curve a mechanism rather than a fit. Not yet connected to pretraining loss.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** $d = 4096$, $L = 32$ (≈7B params), 200B tokens, $n = 8192$, identical data order.
@@ -113,18 +116,20 @@ Cost: ~20 runs, but 16 are the LR sweep and can be truncated at 20B tokens (LR r
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS 2017. — arXiv:1706.03762
-- **[Foundational]** Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — arXiv:2002.07028
-- **[SOTA]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[SOTA]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — arXiv:1905.10650
-- Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — arXiv:1905.09418
-- Cordonnier, Loukas, Jaggi. *Multi-Head Attention: Collaborate Instead of Concatenate.* 2020. — arXiv:2006.16362
-- Dong, Cordonnier, Loukas. *Attention Is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML 2021. — arXiv:2103.03404
-- Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — arXiv:2306.02896
-- Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Survey]** Tay, Dehghani, Abnar, Chung, Fedus, Rao, Narang, Tran, Yogatama, Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — arXiv:2207.10551
-- DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — arXiv:2405.04434
+- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- **[SOTA]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[SOTA]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- Cordonnier, Loukas, Jaggi. *Multi-Head Attention: Collaborate Instead of Concatenate.* 2020. — [arXiv:2006.16362](https://arxiv.org/abs/2006.16362)
+- Dong, Cordonnier, Loukas. *Attention Is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML 2021. — [arXiv:2103.03404](https://arxiv.org/abs/2103.03404)
+- Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Survey]** Tay, Dehghani, Abnar, Chung, Fedus, Rao, Narang, Tran, Yogatama, Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — [arXiv:2405.04434](https://arxiv.org/abs/2405.04434)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

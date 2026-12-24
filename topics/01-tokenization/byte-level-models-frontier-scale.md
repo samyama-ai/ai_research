@@ -4,10 +4,11 @@ title: "Tokenizer-Free Byte Models at Frontier Scale"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Tokenizer-Free Byte Models at Frontier Scale
@@ -102,18 +103,18 @@ Add two $1.5$B calibration points per arm to fit $L(C)$.
 
 ## 9. Key References
 
-- **[Foundational]** Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
-- **[Foundational]** Xue, Barua, Constant, Al-Rfou, Narang, Kale, Roberts, Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — arXiv:2105.13626
-- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — arXiv:2103.06874
-- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024. — arXiv:2412.09871
-- **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[SOTA]** Wang, Gonzalez, Rush, Kuleshov et al. *MambaByte: Token-free Selective State Space Model.* COLM, 2024. — arXiv:2401.13660
-- **[SOTA]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS, 2024. — arXiv:2404.14408
-- **[Method]** Nawrot, Chorowski, Łańcucki, Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — arXiv:2211.09761
-- **[Method]** Tay, Tran, Ruder, Gupta, Chung, Bahri, Qin, Baumgartner, Yu, Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — arXiv:2106.12672
-- **[Measurement]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Scaling]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
+- **[Foundational]** Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[Foundational]** Xue, Barua, Constant, Al-Rfou, Narang, Kale, Roberts, Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[SOTA]** Wang, Gonzalez, Rush, Kuleshov et al. *MambaByte: Token-free Selective State Space Model.* COLM, 2024. — [arXiv:2401.13660](https://arxiv.org/abs/2401.13660)
+- **[SOTA]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS, 2024. — [arXiv:2404.14408](https://arxiv.org/abs/2404.14408) — [DOI](https://doi.org/10.52202/079017-3967)
+- **[Method]** Nawrot, Chorowski, Łańcucki, Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — [arXiv:2211.09761](https://arxiv.org/abs/2211.09761) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.353)
+- **[Method]** Tay, Tran, Ruder, Gupta, Chung, Bahri, Qin, Baumgartner, Yu, Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[Measurement]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Scaling]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Deceptive Alignment Existence in Trained Models"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deceptive Alignment Existence in Trained Models
@@ -99,6 +100,8 @@ The obstruction is **absent ground truth compounded by non-identifiability**.
 - **UK AI Security Institute / METR**: third-party evaluation access, elicitation-gap methodology.
 - **Academic interpretability (Northeastern, MATS cohorts, EleutherAI)**: sparse-autoencoder features for deception and for "being evaluated", with the open question of whether such features are causal or correlational *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Blind base-rate audit with matched non-deceptive controls.**
@@ -110,17 +113,18 @@ The obstruction is **absent ground truth compounded by non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — arXiv:1906.01820
-- **[Foundational]** Ngo, Chan, Mindermann. *The Alignment Problem from a Deep Learning Perspective.* ICLR, 2024. — arXiv:2209.00626
-- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA]** Greenblatt, Denison, Wright, Roger, MacDiarmid, Marks, et al. *Alignment Faking in Large Language Models.* 2024. — arXiv:2412.14093
-- **[SOTA]** Marks, Treutlein, et al. *Auditing Language Models for Hidden Objectives.* 2025. — arXiv:2503.10965
-- **[Evaluation]** Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn. *Frontier Models are Capable of In-Context Scheming.* Apollo Research, 2024. — arXiv:2412.04984
-- **[Evaluation]** Denison, MacDiarmid, Barez, et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — arXiv:2406.10162
-- **[Monitoring]** Baker, Huizinga, Gao, et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[Theory]** Carlsmith. *Scheming AIs: Will AIs Fake Alignment During Training in Order to Get Power?* 2023. — arXiv:2311.08379
-- **[Survey]** Anwar, Saparov, Rando, Paleka, et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — arXiv:2404.09932
-- **[Related]** Perez et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* Findings of ACL, 2023. — arXiv:2212.09251
+- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — [arXiv:1906.01820](https://arxiv.org/abs/1906.01820)
+- **[Foundational]** Ngo, Chan, Mindermann. *The Alignment Problem from a Deep Learning Perspective.* ICLR, 2024. — [arXiv:2209.00626](https://arxiv.org/abs/2209.00626)
+- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Greenblatt, Denison, Wright, Roger, MacDiarmid, Marks, et al. *Alignment Faking in Large Language Models.* 2024. — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[SOTA]** Marks, Treutlein, et al. *Auditing Language Models for Hidden Objectives.* 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[Evaluation]** Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn. *Frontier Models are Capable of In-Context Scheming.* Apollo Research, 2024. — [arXiv:2412.04984](https://arxiv.org/abs/2412.04984)
+- **[Evaluation]** Denison, MacDiarmid, Barez, et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Monitoring]** Baker, Huizinga, Gao, et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[Theory]** Carlsmith. *Scheming AIs: Will AIs Fake Alignment During Training in Order to Get Power?* 2023. — [arXiv:2311.08379](https://arxiv.org/abs/2311.08379)
+- **[Survey]** Anwar, Saparov, Rando, Paleka, et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[Related]** Perez et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* Findings of ACL, 2023. — [arXiv:2212.09251](https://arxiv.org/abs/2212.09251)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

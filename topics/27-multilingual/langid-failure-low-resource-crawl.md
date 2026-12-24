@@ -4,10 +4,11 @@ title: "Language Identification Failure on Low-Resource Web Crawl"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Language Identification Failure on Low-Resource Web Crawl
@@ -99,6 +100,8 @@ Compounding this: the negative class is not random. Its densest region is text t
 - **MT-output detection** as an explicit negative class for low-resource crawl. *(frontier — verify)*
 - **Community-in-the-loop auditing.** Masakhane, AmericasNLP, and the Aya/Cohere Labs multilingual data efforts supply the annotator pool that makes audits possible at all.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Team et al. (2024) on *Scaling neural machine translation to 200 languages* ([DOI](https://doi.org/10.1038/s41586-024-07335-x)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does high benchmark LID accuracy predict crawl precision for rare languages?
@@ -114,17 +117,19 @@ Compounding this: the negative class is not random. Its densest region is text t
 ## 9. Key References
 
 - **[Foundational]** Marco Lui, Timothy Baldwin. *langid.py: An Off-the-shelf Language Identification Tool.* ACL 2012 (System Demonstrations).
-- **[Foundational]** Armand Joulin, Edouard Grave, Piotr Bojanowski, Tomas Mikolov. *Bag of Tricks for Efficient Text Classification.* EACL 2017 — arXiv:1607.01759. (Basis of `lid.176`.)
-- **[Foundational]** Isaac Caswell, Theresa Breiner, Daan van Esch, Ankur Bapna. *Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus.* COLING 2020 — arXiv:2010.14571.
-- **[Survey / audit]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL, 2022 — arXiv:2103.12028.
-- **[SOTA]** Laurie Burchell, Alexandra Birch, Nikolay Bogoychev, Kenneth Heafield. *An Open Dataset and Model for Language Identification.* ACL 2023 (Short Papers).
-- **[SOTA]** Amir Hossein Kargaran, Ayyoob Imani, François Yvon, Hinrich Schütze. *GlotLID: Language Identification for Low-Resource Languages.* Findings of EMNLP 2023 — arXiv:2310.16248.
-- **[SOTA]** Sneha Kudugunta et al. *MADLAD-400: A Multilingual And Document-Level Large Audited Dataset.* NeurIPS 2023 Datasets & Benchmarks — arXiv:2309.04662.
-- **[Systems]** Guillaume Wenzek et al. *CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data.* LREC 2020 — arXiv:1911.00359.
-- **[Systems]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022 — arXiv:2207.04672.
-- **[Theory]** Gilles Blanchard, Gyemin Lee, Clayton Scott. *Semi-Supervised Novelty Detection.* JMLR 11, 2010.
-- **[Theory]** Walter J. Scheirer, Anderson de Rezende Rocha, Archana Sapkota, Terrance E. Boult. *Toward Open Set Recognition.* IEEE TPAMI 35(7), 2013.
-- **[Related]** Terra Blevins, Luke Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022 — arXiv:2204.08110.
+- **[Foundational]** Armand Joulin, Edouard Grave, Piotr Bojanowski, Tomas Mikolov. *Bag of Tricks for Efficient Text Classification.* EACL 2017 — [arXiv:1607.01759](https://arxiv.org/abs/1607.01759). (Basis of `lid.176`.) — [DOI](https://doi.org/10.18653/v1/e17-2068)
+- **[Foundational]** Isaac Caswell, Theresa Breiner, Daan van Esch, Ankur Bapna. *Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus.* COLING 2020 — [arXiv:2010.14571](https://arxiv.org/abs/2010.14571) — [DOI](https://doi.org/10.18653/v1/2020.coling-main.579)
+- **[Survey / audit]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL, 2022 — [arXiv:2103.12028](https://arxiv.org/abs/2103.12028) — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[SOTA]** Laurie Burchell, Alexandra Birch, Nikolay Bogoychev, Kenneth Heafield. *An Open Dataset and Model for Language Identification.* ACL 2023 (Short Papers) — [DOI](https://doi.org/10.18653/v1/2023.acl-short.75)
+- **[SOTA]** Amir Hossein Kargaran, Ayyoob Imani, François Yvon, Hinrich Schütze. *GlotLID: Language Identification for Low-Resource Languages.* Findings of EMNLP 2023 — [arXiv:2310.16248](https://arxiv.org/abs/2310.16248) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.410)
+- **[SOTA]** Sneha Kudugunta et al. *MADLAD-400: A Multilingual And Document-Level Large Audited Dataset.* NeurIPS 2023 Datasets & Benchmarks — [arXiv:2309.04662](https://arxiv.org/abs/2309.04662) — [DOI](https://doi.org/10.52202/075280-2940)
+- **[Systems]** Guillaume Wenzek et al. *CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data.* LREC 2020 — [arXiv:1911.00359](https://arxiv.org/abs/1911.00359).
+- **[Systems]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022 — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672).
+- **[Theory]** Gilles Blanchard, Gyemin Lee, Clayton Scott. *Semi-Supervised Novelty Detection.* JMLR 11, 2010 — [DOI](https://doi.org/10.20347/wias.preprint.1471)
+- **[Theory]** Walter J. Scheirer, Anderson de Rezende Rocha, Archana Sapkota, Terrance E. Boult. *Toward Open Set Recognition.* IEEE TPAMI 35(7), 2013 — [DOI](https://doi.org/10.1109/tpami.2012.256)
+- **[Related]** Terra Blevins, Luke Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022 — [arXiv:2204.08110](https://arxiv.org/abs/2204.08110).
+- **[SOTA]** NLLB Team, Marta R. Costa‐jussà, et al.. *Scaling neural machine translation to 200 languages.* 2024. — [DOI](https://doi.org/10.1038/s41586-024-07335-x)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

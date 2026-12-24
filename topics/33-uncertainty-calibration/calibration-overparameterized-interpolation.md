@@ -4,10 +4,11 @@ title: "Calibration in the Overparameterized Interpolation Regime"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration in the Overparameterized Interpolation Regime
@@ -92,6 +93,8 @@ The specific obstruction is **confounded measurement plus estimator degeneracy a
 - **Calibration of LLM verbalized and token-level confidence**, where the interpolation framing recurs: fine-tuning to near-zero loss on preference data reliably sharpens output distributions and degrades calibration *(frontier — verify the causal claim; most evidence is observational)*.
 - **Training-time calibration objectives** (soft-binning/soft-calibration losses, Karandikar et al. NeurIPS 2021) as the split-free alternative to temperature scaling.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does calibration error double-descend in $\kappa$, or is it monotone?
@@ -103,19 +106,20 @@ The specific obstruction is **confounded measurement plus estimator degeneracy a
 
 ## 9. Key References
 
-- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** C. Zhang, S. Bengio, M. Hardt, B. Recht, O. Vinyals. *Understanding Deep Learning Requires Rethinking Generalization.* ICLR, 2017. — arXiv:1611.03530
-- **[Foundational]** M. Belkin, D. Hsu, S. Ma, S. Mandal. *Reconciling Modern Machine-Learning Practice and the Classical Bias–Variance Trade-off.* PNAS 116(32), 2019.
-- **[Foundational]** P. L. Bartlett, P. M. Long, G. Lugosi, A. Tsigler. *Benign Overfitting in Linear Regression.* PNAS 117(48), 2020.
-- **[Theory SOTA]** P. Sur, E. J. Candès. *A Modern Maximum-Likelihood Theory for High-Dimensional Logistic Regression.* PNAS 116(29), 2019.
-- **[Theory SOTA]** J. Błasiok, P. Gopalan, L. Hu, P. Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — arXiv:2211.16886
-- **[Theory SOTA]** J. Błasiok, P. Gopalan, L. Hu, A. T. Kalai, P. Nakkiran. *When Does Optimizing a Proper Loss Yield Calibration?* NeurIPS, 2023.
-- **[SOTA]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[SOTA]** M. Minderer, J. Djolonga, R. Romijnders, F. Hubis, X. Zhai, N. Houlsby, D. Tran, M. Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — arXiv:2106.07998
+- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** C. Zhang, S. Bengio, M. Hardt, B. Recht, O. Vinyals. *Understanding Deep Learning Requires Rethinking Generalization.* ICLR, 2017. — [arXiv:1611.03530](https://arxiv.org/abs/1611.03530)
+- **[Foundational]** M. Belkin, D. Hsu, S. Ma, S. Mandal. *Reconciling Modern Machine-Learning Practice and the Classical Bias–Variance Trade-off.* PNAS 116(32), 2019 — [DOI](https://doi.org/10.1073/pnas.1903070116)
+- **[Foundational]** P. L. Bartlett, P. M. Long, G. Lugosi, A. Tsigler. *Benign Overfitting in Linear Regression.* PNAS 117(48), 2020 — [DOI](https://doi.org/10.1073/pnas.1907378117)
+- **[Theory SOTA]** P. Sur, E. J. Candès. *A Modern Maximum-Likelihood Theory for High-Dimensional Logistic Regression.* PNAS 116(29), 2019 — [DOI](https://doi.org/10.1073/pnas.1810420116)
+- **[Theory SOTA]** J. Błasiok, P. Gopalan, L. Hu, P. Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[Theory SOTA]** J. Błasiok, P. Gopalan, L. Hu, A. T. Kalai, P. Nakkiran. *When Does Optimizing a Proper Loss Yield Calibration?* NeurIPS, 2023 — [arXiv:2305.18764](https://arxiv.org/abs/2305.18764)
+- **[SOTA]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[SOTA]** M. Minderer, J. Djolonga, R. Romijnders, F. Hubis, X. Zhai, N. Houlsby, D. Tran, M. Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
 - **[SOTA]** Y. Bai, S. Mei, H. Wang, C. Xiong. *Don't Just Blame Over-parametrization for Over-confidence: Theoretical Analysis of Calibration in Binary Classification.* ICML, 2021.
-- **[Empirical]** P. Nakkiran, G. Kaplun, Y. Bansal, T. Yang, B. Barak, I. Sutskever. *Deep Double Descent: Where Bigger Models and More Data Hurt.* ICLR, 2020. — arXiv:1912.02292
-- **[Empirical]** Y. Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Survey/Method]** J. Nixon, M. Dusenberry, L. Zhang, G. Jerfel, D. Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019.
+- **[Empirical]** P. Nakkiran, G. Kaplun, Y. Bansal, T. Yang, B. Barak, I. Sutskever. *Deep Double Descent: Where Bigger Models and More Data Hurt.* ICLR, 2020. — [arXiv:1912.02292](https://arxiv.org/abs/1912.02292) — [DOI](https://doi.org/10.1088/1742-5468/ac3a74)
+- **[Empirical]** Y. Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Survey/Method]** J. Nixon, M. Dusenberry, L. Zhang, G. Jerfel, D. Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019 — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

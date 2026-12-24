@@ -4,10 +4,11 @@ title: "Data Quality Filtering Exponent Shift"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Quality Filtering Exponent Shift
@@ -87,6 +88,8 @@ Second obstruction: absent ground truth on $E$. There is no independent estimate
 - **Data mixing laws.** Ye et al. (2024) and DoReMi (Xie et al., NeurIPS 2023) fit loss as a function of mixture weights; these are coefficient-level models by construction and do not currently estimate an exponent shift.
 - **Scaling-law estimation methodology.** Choshen, Zhang, Andreas (2024) quantify how many models and what scale range are needed for a stable exponent — the direct prerequisite for any $\Delta\beta$ claim.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One crawl pool of 20T deduplicated tokens. Two arms sharing tokenizer, architecture, schedule, and eval:
@@ -103,19 +106,20 @@ Train a ladder at $N \in \{150\text{M}, 400\text{M}, 1\text{B}, 3\text{B}\}$ and
 
 ## 9. Key References
 
-- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational/Theory]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022. — arXiv:2206.14486
-- **[SOTA]** S. Goyal, P. Maini, Z. Lipton, A. Raghunathan, J. Z. Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR 2024. — arXiv:2404.07177
-- **[SOTA]** S. Gadre, G. Ilharco, A. Fang, et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2304.14108
-- **[SOTA]** J. Li, A. Fang, G. Smyrnis, et al. *DataComp-LM: In search of the next generation of training sets for language models.* 2024. — arXiv:2406.11794
-- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[Empirical]** M. Marion, A. Üstün, L. Pozzobon, A. Wang, M. Fadaee, S. Hooker. *When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale.* 2023. — arXiv:2309.04564
-- **[Empirical]** G. Penedo, H. Kydlíček, L. von Werra, T. Wolf, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2406.17557
-- **[Theory]** Y. Bahri, E. Dyer, J. Kaplan, J. Lee, U. Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024. — arXiv:2102.06701
-- **[Theory]** E. Michaud, Z. Liu, U. Girit, M. Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023. — arXiv:2303.13506
-- **[Methodology]** L. Choshen, Y. Zhang, J. Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024. — arXiv:2410.11840
-- **[Related]** S. M. Xie, H. Pham, X. Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
+- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational/Theory]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[SOTA]** S. Goyal, P. Maini, Z. Lipton, A. Raghunathan, J. Z. Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR 2024. — [arXiv:2404.07177](https://arxiv.org/abs/2404.07177) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[SOTA]** S. Gadre, G. Ilharco, A. Fang, et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[SOTA]** J. Li, A. Fang, G. Smyrnis, et al. *DataComp-LM: In search of the next generation of training sets for language models.* 2024. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Empirical]** M. Marion, A. Üstün, L. Pozzobon, A. Wang, M. Fadaee, S. Hooker. *When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale.* 2023. — [arXiv:2309.04564](https://arxiv.org/abs/2309.04564)
+- **[Empirical]** G. Penedo, H. Kydlíček, L. von Werra, T. Wolf, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[Theory]** Y. Bahri, E. Dyer, J. Kaplan, J. Lee, U. Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024. — [arXiv:2102.06701](https://arxiv.org/abs/2102.06701) — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Theory]** E. Michaud, Z. Liu, U. Girit, M. Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[Methodology]** L. Choshen, Y. Zhang, J. Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024. — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[Related]** S. M. Xie, H. Pham, X. Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

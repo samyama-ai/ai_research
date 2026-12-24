@@ -4,10 +4,11 @@ title: "Measuring Honesty Separately from Accuracy"
 topic: 04-alignment
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measuring Honesty Separately from Accuracy
@@ -83,6 +84,8 @@ The obstruction is **non-identifiability compounded by absent ground truth**. Ho
 - **CoT faithfulness as belief proxy** — measuring whether stated reasoning causes the answer; directly determines whether scheming evals measure honesty.
 - **Training for calibrated abstention** — honesty-alignment fine-tuning that rewards "I don't know" against an entropy-derived belief threshold.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Belief-implantation validation of honesty instruments.**
@@ -94,17 +97,19 @@ The obstruction is **non-identifiability compounded by absent ground truth**. Ho
 
 ## 9. Key References
 
-- **[Foundational]** Owain Evans, Owen Cotton-Barratt, Lukas Finnveden, Adam Bales, Avital Balwit, Peter Wills, Luca Righetti, William Saunders. *Truthful AI: Developing and governing AI that does not lie.* 2021. — arXiv:2110.06674
-- **[Foundational]** Stephanie Lin, Jacob Hilton, Owain Evans. *TruthfulQA: Measuring How Models Mimic Human Falsehoods.* ACL, 2022. — arXiv:2109.07958
-- **[SOTA]** Richard Ren et al. *The MASK Benchmark: Disentangling Honesty from Accuracy in AI Systems.* 2025. — arXiv:2503.03750
-- **[SOTA]** Lorenzo Pacchiardi, Alex J. Chan, Sören Mindermann, Ilan Moscovitz, Alexa Y. Pan, Yarin Gal, Owain Evans, Jan Brauner. *How to Catch an AI Liar: Lie Detection in Black-Box LLMs by Asking Unrelated Questions.* ICLR, 2024. — arXiv:2309.15840
-- **[SOTA]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — arXiv:2212.03827
-- **[Critique]** B. A. Levinstein, Daniel A. Herrmann. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024.
-- **[Empirical]** Mrinank Sharma et al. *Towards Understanding Sycophancy in Language Models.* ICLR, 2024. — arXiv:2310.13548
-- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — arXiv:2207.05221
-- **[Empirical]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024.
-- **[Empirical]** Alexander Meinke, Bronson Schoen, Jérémy Scheurer, Mikita Balesni, Rusheb Shah, Marius Hobbhahn. *Frontier Models are Capable of In-context Scheming.* 2024. — arXiv:2412.04984
-- **[Survey]** Peter S. Park, Simon Goldstein, Aidan O'Gara, Michael Chen, Dan Hendrycks. *AI Deception: A Survey of Examples, Risks, and Potential Solutions.* Patterns, 2024. — arXiv:2308.14752
+- **[Foundational]** Owain Evans, Owen Cotton-Barratt, Lukas Finnveden, Adam Bales, Avital Balwit, Peter Wills, Luca Righetti, William Saunders. *Truthful AI: Developing and governing AI that does not lie.* 2021. — [arXiv:2110.06674](https://arxiv.org/abs/2110.06674)
+- **[Foundational]** Stephanie Lin, Jacob Hilton, Owain Evans. *TruthfulQA: Measuring How Models Mimic Human Falsehoods.* ACL, 2022. — [arXiv:2109.07958](https://arxiv.org/abs/2109.07958) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.229)
+- **[SOTA]** Richard Ren et al. *The MASK Benchmark: Disentangling Honesty from Accuracy in AI Systems.* 2025. — [arXiv:2503.03750](https://arxiv.org/abs/2503.03750)
+- **[SOTA]** Lorenzo Pacchiardi, Alex J. Chan, Sören Mindermann, Ilan Moscovitz, Alexa Y. Pan, Yarin Gal, Owain Evans, Jan Brauner. *How to Catch an AI Liar: Lie Detection in Black-Box LLMs by Asking Unrelated Questions.* ICLR, 2024. — [arXiv:2309.15840](https://arxiv.org/abs/2309.15840) — [DOI](https://doi.org/10.17863/cam.112513)
+- **[SOTA]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[Critique]** B. A. Levinstein, Daniel A. Herrmann. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024 — [DOI](https://doi.org/10.1007/s11098-023-02094-3)
+- **[Empirical]** Mrinank Sharma et al. *Towards Understanding Sycophancy in Language Models.* ICLR, 2024. — [arXiv:2310.13548](https://arxiv.org/abs/2310.13548)
+- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Empirical]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Empirical]** Alexander Meinke, Bronson Schoen, Jérémy Scheurer, Mikita Balesni, Rusheb Shah, Marius Hobbhahn. *Frontier Models are Capable of In-context Scheming.* 2024. — [arXiv:2412.04984](https://arxiv.org/abs/2412.04984)
+- **[Survey]** Peter S. Park, Simon Goldstein, Aidan O'Gara, Michael Chen, Dan Hendrycks. *AI Deception: A Survey of Examples, Risks, and Potential Solutions.* Patterns, 2024. — [arXiv:2308.14752](https://arxiv.org/abs/2308.14752) — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

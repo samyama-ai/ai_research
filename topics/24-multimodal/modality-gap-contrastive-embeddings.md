@@ -4,10 +4,11 @@ title: "Modality Gap in Contrastive Embedding Spaces"
 topic: 24-multimodal
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Modality Gap in Contrastive Embedding Spaces
@@ -110,17 +111,17 @@ Second, the gap direction is not identified: the loss is blind to a rigid rotati
 
 ## 9. Key References
 
-- **[Foundational]** Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — arXiv:2203.02053
-- **[Foundational]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — arXiv:2005.10242
-- **[Foundational]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
-- **[SOTA]** Simon Schrodi, Julian Hoffmann, Max Argus, Volker Fischer, Thomas Brox. *Two Effects, One Trigger: On the Modality Gap, Object Bias, and Information Imbalance in Contrastive Vision-Language Models.* ICLR, 2025.
-- **[SOTA]** Yuhui Zhang, Elaine Sui, Serena Yeung-Levy. *Connect, Collapse, Corrupt: Learning Cross-Modal Tasks with Uni-Modal Data.* ICLR, 2024.
-- **[SOTA]** Yuhui Zhang, Jeff Z. HaoChen, Shih-Cheng Huang, Kuan-Chieh Wang, James Zou, Serena Yeung. *Diagnosing and Rectifying Vision Models using Language.* ICLR, 2023.
-- **[SOTA]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV, 2023. — arXiv:2303.15343
-- **[Method]** Changdae Oh et al. *Geodesic Multi-Modal Mixup for Robust Fine-Tuning.* NeurIPS, 2023.
-- **[Method]** Abrar Fahim, Alex Murphy, Alona Fyshe. *It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap.* 2024.
-- **[Context]** Li Jing, Pascal Vincent, Yann LeCun, Yuandong Tian. *Understanding Dimensional Collapse in Contrastive Self-supervised Learning.* ICLR, 2022. — arXiv:2110.09348
-- **[Context]** Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola. *The Platonic Representation Hypothesis.* ICML, 2024. — arXiv:2405.07987
+- **[Foundational]** Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — [arXiv:2203.02053](https://arxiv.org/abs/2203.02053)
+- **[Foundational]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Foundational]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[SOTA]** Simon Schrodi, Julian Hoffmann, Max Argus, Volker Fischer, Thomas Brox. *Two Effects, One Trigger: On the Modality Gap, Object Bias, and Information Imbalance in Contrastive Vision-Language Models.* ICLR, 2025 — [arXiv:2404.07983](https://arxiv.org/abs/2404.07983)
+- **[SOTA]** Yuhui Zhang, Elaine Sui, Serena Yeung-Levy. *Connect, Collapse, Corrupt: Learning Cross-Modal Tasks with Uni-Modal Data.* ICLR, 2024 — [arXiv:2401.08567](https://arxiv.org/abs/2401.08567)
+- **[SOTA]** Yuhui Zhang, Jeff Z. HaoChen, Shih-Cheng Huang, Kuan-Chieh Wang, James Zou, Serena Yeung. *Diagnosing and Rectifying Vision Models using Language.* ICLR, 2023 — [arXiv:2302.04269](https://arxiv.org/abs/2302.04269)
+- **[SOTA]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV, 2023. — [arXiv:2303.15343](https://arxiv.org/abs/2303.15343) — [DOI](https://doi.org/10.1109/iccv51070.2023.01100)
+- **[Method]** Changdae Oh et al. *Geodesic Multi-Modal Mixup for Robust Fine-Tuning.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2278)
+- **[Method]** Abrar Fahim, Alex Murphy, Alona Fyshe. *It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap.* 2024 — [arXiv:2405.18570](https://arxiv.org/abs/2405.18570)
+- **[Context]** Li Jing, Pascal Vincent, Yann LeCun, Yuandong Tian. *Understanding Dimensional Collapse in Contrastive Self-supervised Learning.* ICLR, 2022. — [arXiv:2110.09348](https://arxiv.org/abs/2110.09348)
+- **[Context]** Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola. *The Platonic Representation Hypothesis.* ICML, 2024. — [arXiv:2405.07987](https://arxiv.org/abs/2405.07987)
 
 ## 10. Worked Example
 

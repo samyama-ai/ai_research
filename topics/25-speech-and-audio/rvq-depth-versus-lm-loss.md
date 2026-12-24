@@ -4,10 +4,11 @@ title: "Residual Vector Quantizer Depth Versus Language Model Loss"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Residual Vector Quantizer Depth Versus Language Model Loss
@@ -102,6 +103,8 @@ Every alternative confounds $K$ with something else. Changing $K$ changes bitrat
 - **Interleaved speech–text scaling analyses.** Maimon and colleagues have extended speech-LM scaling work to interleaved text-speech training *(frontier — verify the exact scaling coefficients)*.
 - **Vision analogue.** MAGVIT-v2 (Yu et al., *ICLR* 2024) shows tokenizer design, not model size, gated generative-LM quality in video — evidence the same question is tokenizer-bound in audio.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)); and Chen et al. (2025) on *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.313)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One codec family (DAC architecture), one frame rate (50 Hz), one codebook size ($V = 1024$), retrained at $K \in \{1, 2, 4, 8, 16\}$ on 10k h of speech. For each $K$, train a decoder-only LM with the delay pattern at a **fixed 3×10²⁰ training FLOPs**, choosing model size per Chinchilla-style compute-optimal allocation (roughly 200M–400M params, ~10–20B tokens). Total ≈ 5 codecs + 5 LMs; under 10 A100-months.
@@ -121,18 +124,20 @@ Secondary readout: measure $h_k$ per level. If $h_k > 0.95\log_2 V$ for $k \ge 4
 
 ## 9. Key References
 
-- **[Foundational]** Zeghidour, Luebs, Omran, Skoglund, Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2022. — arXiv:2107.03312
-- **[Foundational]** Défossez, Copet, Synnaeve, Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023. — arXiv:2210.13438
-- **[Foundational]** Borsos, Marinier, Vincent, Kharitonov, Pietquin, Sharifi, Roblek, Teboul, Grangier, Tagliasacchi, Zeghidour. *AudioLM: A Language Modeling Approach to Audio Generation.* IEEE/ACM TASLP, 2023. — arXiv:2209.03143
-- **[SOTA]** Kumar, Seetharaman, Luebs, Kumar, Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — arXiv:2306.06546
-- **[SOTA]** Copet, Kreuk, Gat, Remez, Kant, Synnaeve, Adi, Défossez. *Simple and Controllable Music Generation.* NeurIPS, 2023. — arXiv:2306.05284
-- **[SOTA]** Zhang, Zhou, Zhang, Yu, Zhou, Yu, Zhang, Qiu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024. — arXiv:2308.16692
-- **[SOTA]** Défossez, Mazaré, Orsini, Royer, Pérez, Jégou, Grave, Zeghidour. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* Technical report, Kyutai, 2024. — arXiv:2410.00037
-- **[Related]** Wang, Chen, Zhou, Wu, Liu, Chen, Liu, Wang, Li, He, Zhao, Wei. *Neural Codec Language Models Are Zero-Shot Text to Speech Synthesizers (VALL-E).* 2023. — arXiv:2301.02111
-- **[Related]** Cuervo, Marxer. *Scaling Properties of Speech Language Models.* EMNLP, 2024.
+- **[Foundational]** Zeghidour, Luebs, Omran, Skoglund, Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2022. — [arXiv:2107.03312](https://arxiv.org/abs/2107.03312) — [DOI](https://doi.org/10.1109/taslp.2021.3129994)
+- **[Foundational]** Défossez, Copet, Synnaeve, Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023. — [arXiv:2210.13438](https://arxiv.org/abs/2210.13438)
+- **[Foundational]** Borsos, Marinier, Vincent, Kharitonov, Pietquin, Sharifi, Roblek, Teboul, Grangier, Tagliasacchi, Zeghidour. *AudioLM: A Language Modeling Approach to Audio Generation.* IEEE/ACM TASLP, 2023. — [arXiv:2209.03143](https://arxiv.org/abs/2209.03143) — [DOI](https://doi.org/10.1109/taslp.2023.3288409)
+- **[SOTA]** Kumar, Seetharaman, Luebs, Kumar, Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — [arXiv:2306.06546](https://arxiv.org/abs/2306.06546) — [DOI](https://doi.org/10.52202/075280-1214)
+- **[SOTA]** Copet, Kreuk, Gat, Remez, Kant, Synnaeve, Adi, Défossez. *Simple and Controllable Music Generation.* NeurIPS, 2023. — [arXiv:2306.05284](https://arxiv.org/abs/2306.05284) — [DOI](https://doi.org/10.52202/075280-2066)
+- **[SOTA]** Zhang, Zhou, Zhang, Yu, Zhou, Yu, Zhang, Qiu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024. — [arXiv:2308.16692](https://arxiv.org/abs/2308.16692)
+- **[SOTA]** Défossez, Mazaré, Orsini, Royer, Pérez, Jégou, Grave, Zeghidour. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* Technical report, Kyutai, 2024. — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[Related]** Wang, Chen, Zhou, Wu, Liu, Chen, Liu, Wang, Li, He, Zhao, Wei. *Neural Codec Language Models Are Zero-Shot Text to Speech Synthesizers (VALL-E).* 2023. — [arXiv:2301.02111](https://arxiv.org/abs/2301.02111)
+- **[Related]** Cuervo, Marxer. *Scaling Properties of Speech Language Models.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.21)
 - **[Related]** Hassid, Remez, Nguyen, Gat, Conneau, Kreuk, Copet, Défossez, Synnaeve, Dupoux, Schwartz, Adi. *Textually Pretrained Speech Language Models (TWIST).* NeurIPS, 2023.
-- **[Theory]** Blau, Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML, 2019. — arXiv:1901.07821
-- **[Survey]** Ji, Jiang, Wang, Cheng, Yuan, et al. *WavTokenizer: An Efficient Acoustic Discrete Codec Tokenizer for Audio Language Modeling.* ICLR, 2025. — arXiv:2408.16532
+- **[Theory]** Blau, Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML, 2019. — [arXiv:1901.07821](https://arxiv.org/abs/1901.07821)
+- **[Survey]** Ji, Jiang, Wang, Cheng, Yuan, et al. *WavTokenizer: An Efficient Acoustic Discrete Codec Tokenizer for Audio Language Modeling.* ICLR, 2025. — [arXiv:2408.16532](https://arxiv.org/abs/2408.16532)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
+- **[SOTA]** Yushen Chen, Zhikang Niu, et al.. *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.313)
 
 ## 10. Worked Example
 

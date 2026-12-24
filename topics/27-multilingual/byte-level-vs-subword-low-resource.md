@@ -4,10 +4,11 @@ title: "Byte-Level Models Versus Subword Models for Low-Resource Scripts"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Byte-Level Models Versus Subword Models for Low-Resource Scripts
@@ -87,6 +88,8 @@ Third: **absent ground truth for the tail**. For languages with a few million by
 - **State-space and linear-attention byte models.** MambaByte-style recurrence removes the quadratic penalty of long byte sequences; whether it holds up on morphologically rich low-resource text at scale is untested *(frontier — verify)*.
 - **Cost-fairness auditing.** Follow-ups to Ahia et al. on per-language inference cost as a deployment-equity metric.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qin et al. (2025) on *A survey of multilingual large language models* ([DOI](https://doi.org/10.1016/j.patter.2024.101118)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train four 1.4B-parameter decoder models on an identical 300B-byte multilingual mixture (fixed by *bytes* per language, not documents), covering 40 languages including 12 with $\rho_\ell < 10^{-4}$ spanning five scripts (Ge'ez, Sinhala, Khmer, Tibetan, Adlam). Roughly $2.5\times10^{21}$ FLOPs per arm; ~4k H100-hours each.
@@ -101,18 +104,19 @@ Third: **absent ground truth for the tail**. For languages with a few million by
 
 ## 9. Key References
 
-- **[Foundational]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — arXiv:2105.13626
-- **[Foundational]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — arXiv:2103.06874
-- **[Foundational]** Yi Tay, Vinh Q. Tran, Sebastian Ruder, Jai Gupta, Hyung Won Chung, Dara Bahri, Zhen Qin, Simon Baumgartner, Cong Yu, Donald Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — arXiv:2106.12672
-- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL, 2025. — arXiv:2412.09871
-- **[SOTA]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
-- **[SOTA]** Tomasz Limisiewicz, Terra Blevins, Hila Gonen, Orevaoghene Ahia, Luke Zettlemoyer. *MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling.* NAACL, 2024. — arXiv:2403.10691
-- **[Evidence]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Evidence]** Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David R. Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — arXiv:2305.13707
-- **[Evidence]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — arXiv:2012.15613
-- **[Evidence]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024. — arXiv:2310.08754
-- **[Survey]** Sabrina J. Mielke, Zaid Alyafeai, Elizabeth Salesky, Colin Raffel, Manan Dey, Matthias Gallé, Arun Raja, Chenglei Si, Wilson Y. Lee, Benoît Sagot, Samson Tan. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* Preprint, 2021. — arXiv:2112.10508
-- **[Benchmark]** NLLB Team et al. *No Language Left Behind: Scaling Human-Centered Machine Translation.* Nature, 2024 (FLORES-200). — arXiv:2207.04672
+- **[Foundational]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Foundational]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[Foundational]** Yi Tay, Vinh Q. Tran, Sebastian Ruder, Jai Gupta, Hyung Won Chung, Dara Bahri, Zhen Qin, Simon Baumgartner, Cong Yu, Donald Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL, 2025. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA]** Tomasz Limisiewicz, Terra Blevins, Hila Gonen, Orevaoghene Ahia, Luke Zettlemoyer. *MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling.* NAACL, 2024. — [arXiv:2403.10691](https://arxiv.org/abs/2403.10691) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.804)
+- **[Evidence]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Evidence]** Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David R. Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Evidence]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — [arXiv:2012.15613](https://arxiv.org/abs/2012.15613) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- **[Evidence]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[Survey]** Sabrina J. Mielke, Zaid Alyafeai, Elizabeth Salesky, Colin Raffel, Manan Dey, Matthias Gallé, Arun Raja, Chenglei Si, Wilson Y. Lee, Benoît Sagot, Samson Tan. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* Preprint, 2021. — [arXiv:2112.10508](https://arxiv.org/abs/2112.10508)
+- **[Benchmark]** NLLB Team et al. *No Language Left Behind: Scaling Human-Centered Machine Translation.* Nature, 2024 (FLORES-200). — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
+- **[SOTA]** Libo Qin, Qiguang Chen, et al.. *A survey of multilingual large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2024.101118)
 
 ## 10. Worked Example
 

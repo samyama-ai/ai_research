@@ -4,10 +4,11 @@ title: "Attention Robustness to Adversarial Context Injection"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Robustness to Adversarial Context Injection
@@ -98,6 +99,8 @@ The specific obstruction is **non-identifiability of the routing signal combined
 - **Adaptive-attack evaluation norms.** Pressure to report adaptive rather than static ASR, following the adversarial-examples field's history of broken defenses.
 - **Architectural provenance.** Learned channel embeddings or masking that make $\rho$ an architectural input rather than a string delimiter. Sparsely published; the obvious experiment. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)); and Zhan et al. (2024) on *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents* ([DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does an architectural provenance channel beat a string-delimiter defense under an *adaptive* attacker at matched utility?
@@ -117,24 +120,26 @@ The specific obstruction is **non-identifiability of the routing signal combined
 
 ## 9. Key References
 
-- **[Foundational]** Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec @ CCS, 2023. — arXiv:2302.12173
-- **[Foundational]** Perez, Ribeiro. *Ignore Previous Prompt: Attack Techniques for Language Models.* NeurIPS ML Safety Workshop, 2022. — arXiv:2211.09527
-- **[Foundational]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[SOTA]** Chen, Piet, Sitawarin, Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025. — arXiv:2402.06363
-- **[SOTA]** Chen, Zharmagambetov, Mahloujifar, Chaudhuri, Wagner, Guo. *SecAlign: Defending Against Prompt Injection with Preference Optimization.* ACM CCS, 2025. — arXiv:2410.05451
-- **[SOTA]** Wallace, Xiao, Leike, Weng, Heidecke, Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — arXiv:2404.13208
-- **[SOTA]** Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, Tramèr. *Defeating Prompt Injections by Design.* 2025. — arXiv:2503.18813
-- **[Benchmark]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.13352
-- **[Benchmark]** Liu, Jia, Geng, Jia, Gong. *Formalizing and Benchmarking Prompt Injection Attacks and Defenses.* USENIX Security, 2024.
-- **[Benchmark]** Yi, Xie, Zhu, Chen, Zhang, Xie, Wu et al. *Benchmarking and Defending Against Indirect Prompt Injection Attacks on Large Language Models.* 2023. — arXiv:2312.14197
-- **[Mechanism]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Mechanism]** Wang, Wang, Chen, Zhu, Sui, Xie et al. *Label Words are Anchors: An Information Flow Perspective for Understanding In-Context Learning.* EMNLP, 2023. — arXiv:2305.14160
-- **[Mechanism]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Measurement]** Jain, Wallace. *Attention is not Explanation.* NAACL, 2019. — arXiv:1902.10186
-- **[Measurement]** Wiegreffe, Pinter. *Attention is not not Explanation.* EMNLP, 2019. — arXiv:1908.04626
-- **[Measurement]** Zverev, Abdelnabi, Tabesh, Lahoud, Fritz. *Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?* ICLR, 2025. — arXiv:2403.06833
-- **[Survey]** Hines, Lopez, Hall, Zarfati, Zunger, Kiciman. *Defending Against Indirect Prompt Injection Attacks With Spotlighting.* 2024. — arXiv:2403.14720
-- **[Baselines]** Jain, Schwarzschild, Wen, Somepalli, Kirchenbauer, Chiang, Goldblum, Saha, Geiping, Goldstein. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — arXiv:2309.00614
+- **[Foundational]** Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec @ CCS, 2023. — [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+- **[Foundational]** Perez, Ribeiro. *Ignore Previous Prompt: Attack Techniques for Language Models.* NeurIPS ML Safety Workshop, 2022. — [arXiv:2211.09527](https://arxiv.org/abs/2211.09527)
+- **[Foundational]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[SOTA]** Chen, Piet, Sitawarin, Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025. — [arXiv:2402.06363](https://arxiv.org/abs/2402.06363)
+- **[SOTA]** Chen, Zharmagambetov, Mahloujifar, Chaudhuri, Wagner, Guo. *SecAlign: Defending Against Prompt Injection with Preference Optimization.* ACM CCS, 2025. — [arXiv:2410.05451](https://arxiv.org/abs/2410.05451) — [DOI](https://doi.org/10.1145/3719027.3744836)
+- **[SOTA]** Wallace, Xiao, Leike, Weng, Heidecke, Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
+- **[SOTA]** Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, Tramèr. *Defeating Prompt Injections by Design.* 2025. — [arXiv:2503.18813](https://arxiv.org/abs/2503.18813)
+- **[Benchmark]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.13352](https://arxiv.org/abs/2406.13352)
+- **[Benchmark]** Liu, Jia, Geng, Jia, Gong. *Formalizing and Benchmarking Prompt Injection Attacks and Defenses.* USENIX Security, 2024 — [arXiv:2310.12815](https://arxiv.org/abs/2310.12815)
+- **[Benchmark]** Yi, Xie, Zhu, Chen, Zhang, Xie, Wu et al. *Benchmarking and Defending Against Indirect Prompt Injection Attacks on Large Language Models.* 2023. — [arXiv:2312.14197](https://arxiv.org/abs/2312.14197)
+- **[Mechanism]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Mechanism]** Wang, Wang, Chen, Zhu, Sui, Xie et al. *Label Words are Anchors: An Information Flow Perspective for Understanding In-Context Learning.* EMNLP, 2023. — [arXiv:2305.14160](https://arxiv.org/abs/2305.14160) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.609)
+- **[Mechanism]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Measurement]** Jain, Wallace. *Attention is not Explanation.* NAACL, 2019. — [arXiv:1902.10186](https://arxiv.org/abs/1902.10186)
+- **[Measurement]** Wiegreffe, Pinter. *Attention is not not Explanation.* EMNLP, 2019. — [arXiv:1908.04626](https://arxiv.org/abs/1908.04626) — [DOI](https://doi.org/10.18653/v1/d19-1002)
+- **[Measurement]** Zverev, Abdelnabi, Tabesh, Lahoud, Fritz. *Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?* ICLR, 2025. — [arXiv:2403.06833](https://arxiv.org/abs/2403.06833)
+- **[Survey]** Hines, Lopez, Hall, Zarfati, Zunger, Kiciman. *Defending Against Indirect Prompt Injection Attacks With Spotlighting.* 2024. — [arXiv:2403.14720](https://arxiv.org/abs/2403.14720)
+- **[Baselines]** Jain, Schwarzschild, Wen, Somepalli, Kirchenbauer, Chiang, Goldblum, Saha, Geiping, Goldstein. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — [arXiv:2309.00614](https://arxiv.org/abs/2309.00614)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
+- **[SOTA]** Qiusi Zhan, Zhixiang Liang, et al.. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)
 
 ## 10. Worked Example
 

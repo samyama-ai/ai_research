@@ -4,10 +4,11 @@ title: "Dropped-Token Effect on Downstream Reasoning"
 topic: 15-mixture-of-experts
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dropped-Token Effect on Downstream Reasoning
@@ -102,6 +103,8 @@ Compute is *not* the obstruction here; the design is.
 - **Batch-invariant inference.** Work on deterministic serving (nondeterminism from batch-size-dependent kernels) is directly adjacent: MoE dropping is the largest batch-coupling in the stack. *(frontier — verify.)*
 - **Routing interpretability** — per-expert causal ablation and expert-pruning studies on Mixtral/OLMoE — supplies the tooling for the conditional-on-drop analysis but has not been pointed at capacity. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** OLMoE-1B-7B (64 experts, top-8, 16 MoE layers, open weights and data) plus Mixtral-8x7B for replication. Single 8×H100 node. Estimated cost: ~200 GPU-hours total.
@@ -120,19 +123,20 @@ $\hat R \le 1.5$ (with 95% CI excluding 3) means dropping is a uniform quality t
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, Zhifeng Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — arXiv:2101.03961
-- **[SOTA]** Trevor Gale, Deepak Narayanan, Cliff Young, Matei Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — arXiv:2211.15841
-- **[SOTA]** Yanqi Zhou, Tao Lei, Hanxiao Liu, Nan Du, Yanping Huang, Vincent Zhao, Andrew Dai, Zhifeng Chen, Quoc Le, James Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- **[SOTA]** Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, William Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[SOTA]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[SOTA]** Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Jacob Morrison, Sewon Min, Weijia Shi, Pete Walsh, Oyvind Tafjord, Nathan Lambert, Yuling Gu, et al. *OLMoE: Open Mixture-of-Experts Language Models.* ICLR, 2025. — arXiv:2409.02060
-- **[SOTA]** Damai Dai, Chenggang Zhao, Jiashi Li, Deli Chen, Zhiping Xu, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Context]** Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Context]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[Theory]** Zixiang Chen, Yihe Deng, Yue Wu, Quanquan Gu, Yuanzhi Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022.
-- **[Survey]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — arXiv:2407.06204
+- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, Zhifeng Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Trevor Gale, Deepak Narayanan, Cliff Young, Matei Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[SOTA]** Yanqi Zhou, Tao Lei, Hanxiao Liu, Nan Du, Yanping Huang, Vincent Zhao, Andrew Dai, Zhifeng Chen, Quoc Le, James Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[SOTA]** Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, William Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[SOTA]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[SOTA]** Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Jacob Morrison, Sewon Min, Weijia Shi, Pete Walsh, Oyvind Tafjord, Nathan Lambert, Yuling Gu, et al. *OLMoE: Open Mixture-of-Experts Language Models.* ICLR, 2025. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[SOTA]** Damai Dai, Chenggang Zhao, Jiashi Li, Deli Chen, Zhiping Xu, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Context]** Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Context]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Theory]** Zixiang Chen, Yihe Deng, Yue Wu, Quanquan Gu, Yuanzhi Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Survey]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

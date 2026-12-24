@@ -4,10 +4,11 @@ title: "Debate as a Truth-Amplifying Protocol"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Debate as a Truth-Amplifying Protocol
@@ -91,6 +92,8 @@ Secondary: **absent ground truth.** The questions where oversight actually matte
 - **OpenAI**: prover-verifier games and legibility as a training-time relative of debate.
 - *(frontier — verify)* Work extending debate to open-ended answer spaces, agentic/tool-using debaters, and to code and proof verification where a checker supplies partial ground truth.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $\Delta_\Pi>0$ survive removal of information asymmetry when the gap is a real capability gap?
@@ -107,16 +110,18 @@ Secondary: **absent ground truth.** The questions where oversight actually matte
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Irving, Paul Christiano, Dario Amodei. *AI Safety via Debate.* 2018. — arXiv:1805.00899
+- **[Foundational]** Geoffrey Irving, Paul Christiano, Dario Amodei. *AI Safety via Debate.* 2018. — [arXiv:1805.00899](https://arxiv.org/abs/1805.00899)
 - **[Foundational, negative]** Beth Barnes, Paul Christiano. *Obfuscated Arguments Problem.* Alignment Research Center / AI Alignment Forum, 2020.
-- **[SOTA, theory]** Jonah Brown-Cohen, Geoffrey Irving, Georgios Piliouras. *Scalable AI Safety via Doubly-Efficient Debate.* ICML, 2024. — arXiv:2311.14125
-- **[SOTA, theory]** Jonah Brown-Cohen, Geoffrey Irving, Georgios Piliouras. *Avoiding Obfuscation with Prover-Estimator Debate.* 2025. — arXiv:2506.13609
-- **[SOTA, empirical]** Akbir Khan, John Hughes, Dan Valentine, Laura Ruis, Kshitij Sachan, Ansh Radhakrishnan, Edward Grefenstette, Samuel R. Bowman, Tim Rocktäschel, Ethan Perez. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* ICML, 2024. — arXiv:2402.06782
-- **[Empirical]** Julian Michael, Salsabila Mahdi, David Rein, Jackson Petty, Julien Dirani, Vishakh Padmakumar, Samuel R. Bowman. *Debate Helps Supervise Unreliable Experts.* 2023. — arXiv:2311.08702
-- **[Empirical]** Samuel Arnesen, David Rein, Julian Michael. *Training Language Models to Win Debates with Self-Play Improves Judge Accuracy.* 2024. — arXiv:2409.16636
-- **[Empirical]** Zachary Kenton et al. *On Scalable Oversight with Weak LLMs Judging Strong LLMs.* ICML, 2024. — arXiv:2407.04622
-- **[Related]** Jan Hendrik Kirchner, Yining Chen, Harri Edwards, Jan Leike, Nat McAleese, Yuri Burda. *Prover-Verifier Games Improve Legibility of LLM Outputs.* 2024. — arXiv:2407.13692
-- **[Survey/context]** Samuel R. Bowman et al. *Measuring Progress on Scalable Oversight for Large Language Models.* 2022. — arXiv:2211.03540
+- **[SOTA, theory]** Jonah Brown-Cohen, Geoffrey Irving, Georgios Piliouras. *Scalable AI Safety via Doubly-Efficient Debate.* ICML, 2024. — [arXiv:2311.14125](https://arxiv.org/abs/2311.14125)
+- **[SOTA, theory]** Jonah Brown-Cohen, Geoffrey Irving, Georgios Piliouras. *Avoiding Obfuscation with Prover-Estimator Debate.* 2025. — [arXiv:2506.13609](https://arxiv.org/abs/2506.13609)
+- **[SOTA, empirical]** Akbir Khan, John Hughes, Dan Valentine, Laura Ruis, Kshitij Sachan, Ansh Radhakrishnan, Edward Grefenstette, Samuel R. Bowman, Tim Rocktäschel, Ethan Perez. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* ICML, 2024. — [arXiv:2402.06782](https://arxiv.org/abs/2402.06782)
+- **[Empirical]** Julian Michael, Salsabila Mahdi, David Rein, Jackson Petty, Julien Dirani, Vishakh Padmakumar, Samuel R. Bowman. *Debate Helps Supervise Unreliable Experts.* 2023. — [arXiv:2311.08702](https://arxiv.org/abs/2311.08702)
+- **[Empirical]** Samuel Arnesen, David Rein, Julian Michael. *Training Language Models to Win Debates with Self-Play Improves Judge Accuracy.* 2024. — [arXiv:2409.16636](https://arxiv.org/abs/2409.16636)
+- **[Empirical]** Zachary Kenton et al. *On Scalable Oversight with Weak LLMs Judging Strong LLMs.* ICML, 2024. — [arXiv:2407.04622](https://arxiv.org/abs/2407.04622) — [DOI](https://doi.org/10.52202/079017-2395)
+- **[Related]** Jan Hendrik Kirchner, Yining Chen, Harri Edwards, Jan Leike, Nat McAleese, Yuri Burda. *Prover-Verifier Games Improve Legibility of LLM Outputs.* 2024. — [arXiv:2407.13692](https://arxiv.org/abs/2407.13692)
+- **[Survey/context]** Samuel R. Bowman et al. *Measuring Progress on Scalable Oversight for Large Language Models.* 2022. — [arXiv:2211.03540](https://arxiv.org/abs/2211.03540)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Distributional Collapse of Output Diversity"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distributional Collapse of Output Diversity
@@ -95,6 +96,8 @@ The obstruction is **confounded measurement plus non-identifiability**, not comp
 - **Measurement**: NoveltyBench and precision/recall-style evaluation (Le Bronnec et al., ACL 2024); *(frontier — verify)* work on per-prompt human reference sets for open-ended prompts.
 - *(frontier — verify)* Reported industrial practice of interpolating RL checkpoints back toward the SFT reference, or serving mixtures over $\beta$, to recover creative-writing variety without retraining.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The support-loss test.** Decide whether RL destroys support or only reweights it.
@@ -106,23 +109,24 @@ The obstruction is **confounded measurement plus non-identifiability**, not comp
 
 ## 9. Key References
 
-- **[Foundational]** Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, Irving. *Fine-Tuning Language Models from Human Preferences.* 2019. — arXiv:1909.08593
-- **[Foundational]** Ouyang et al. *Training language models to follow instructions with human feedback.* NeurIPS 2022. — arXiv:2203.02155
-- **[SOTA / diagnosis]** Kirk, Mediratta, Nalmpantis, Luketina, Hambro, Grefenstette, Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR 2024. — arXiv:2310.06452
-- **[SOTA]** Cui et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* 2025. — arXiv:2505.22617
-- **[SOTA]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[SOTA]** Yue, Chen, Lu, Xu, Zhao, Ma, Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[Method]** Lanchantin et al. *Diverse Preference Optimization.* 2025. — arXiv:2501.18101
-- **[Method]** Chung, Kelly, et al. *Modifying Large Language Model Post-Training for Diverse Creative Writing.* 2025. — arXiv:2503.17126
-- **[Method]** Cideron et al. *Diversity-Rewarded CFG Distillation.* 2024. — arXiv:2410.06084
-- **[Theory]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[Theory]** Korbak, Perez, Buckley. *RL with KL penalties is better viewed as Bayesian inference.* Findings of EMNLP 2022. — arXiv:2205.11275
-- **[Theory]** Wang, Jiao, Ji, et al. *Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints.* ICLR 2024.
-- **[Measurement]** Le Bronnec, Vérine, Negrevergne, Chevaleyre, Allauzen. *Exploring Precision and Recall to Assess the Quality and Diversity of LLMs.* ACL 2024.
-- **[Measurement]** Kynkäänniemi, Karras, Laine, Lehtinen, Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — arXiv:1904.06991
-- **[Measurement]** Zhang, Diddee, Ippolito, et al. *NoveltyBench: Evaluating Language Models for Humanlike Diversity.* COLM 2025.
-- **[Downstream effect]** Padmakumar, He. *Does Writing with Language Models Reduce Content Diversity?* ICLR 2024. — arXiv:2309.05196
-- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR 2023. — arXiv:2307.15217
+- **[Foundational]** Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, Irving. *Fine-Tuning Language Models from Human Preferences.* 2019. — [arXiv:1909.08593](https://arxiv.org/abs/1909.08593)
+- **[Foundational]** Ouyang et al. *Training language models to follow instructions with human feedback.* NeurIPS 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[SOTA / diagnosis]** Kirk, Mediratta, Nalmpantis, Luketina, Hambro, Grefenstette, Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[SOTA]** Cui et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* 2025. — [arXiv:2505.22617](https://arxiv.org/abs/2505.22617)
+- **[SOTA]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Yue, Chen, Lu, Xu, Zhao, Ma, Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Method]** Lanchantin et al. *Diverse Preference Optimization.* 2025. — [arXiv:2501.18101](https://arxiv.org/abs/2501.18101)
+- **[Method]** Chung, Kelly, et al. *Modifying Large Language Model Post-Training for Diverse Creative Writing.* 2025. — [arXiv:2503.17126](https://arxiv.org/abs/2503.17126)
+- **[Method]** Cideron et al. *Diversity-Rewarded CFG Distillation.* 2024. — [arXiv:2410.06084](https://arxiv.org/abs/2410.06084)
+- **[Theory]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Theory]** Korbak, Perez, Buckley. *RL with KL penalties is better viewed as Bayesian inference.* Findings of EMNLP 2022. — [arXiv:2205.11275](https://arxiv.org/abs/2205.11275) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.77)
+- **[Theory]** Wang, Jiao, Ji, et al. *Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints.* ICLR 2024 — [arXiv:2309.16240](https://arxiv.org/abs/2309.16240)
+- **[Measurement]** Le Bronnec, Vérine, Negrevergne, Chevaleyre, Allauzen. *Exploring Precision and Recall to Assess the Quality and Diversity of LLMs.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.616)
+- **[Measurement]** Kynkäänniemi, Karras, Laine, Lehtinen, Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[Measurement]** Zhang, Diddee, Ippolito, et al. *NoveltyBench: Evaluating Language Models for Humanlike Diversity.* COLM 2025 — [arXiv:2504.05228](https://arxiv.org/abs/2504.05228)
+- **[Downstream effect]** Padmakumar, He. *Does Writing with Language Models Reduce Content Diversity?* ICLR 2024. — [arXiv:2309.05196](https://arxiv.org/abs/2309.05196)
+- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

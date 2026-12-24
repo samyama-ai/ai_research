@@ -4,10 +4,11 @@ title: "Out-of-Domain Generalization of Dense Retrievers"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Out-of-Domain Generalization of Dense Retrievers
@@ -89,6 +90,8 @@ Layered on top: contamination pushes the other way and is unauditable, because t
 - **Late interaction at scale** (ColBERT lineage, Stanford/UWaterloo) as the architecture least bound by the fixed-dimension ceiling.
 - *(frontier — verify)* Adaptive-dimension and multi-vector-budget retrievers that trade $k$ against corpus size using sign-rank arguments directly.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu et al. (2025) on *Large Language Models for Information Retrieval: A Survey* ([DOI](https://doi.org/10.1145/3748304)); and Hou et al. (2026) on *Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders* ([DOI](https://doi.org/10.18653/v1/2026.acl-long.147)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the modern dense-over-BM25 advantage a generalization property or a judgment/contamination artifact?
@@ -103,17 +106,19 @@ Layered on top: contamination pushes the other way and is unauditable, because t
 
 ## 9. Key References
 
-- **[Foundational]** Thakur, Reimers, Rücklé, Srivastava, Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Foundational]** Karpukhin et al. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP 2020. — arXiv:2004.04906
-- **[Foundational]** Sciavolino, Zhong, Lee, Chen. *Simple Entity-Centric Questions Challenge Dense Retrievers.* EMNLP 2021. — arXiv:2109.08535
-- **[SOTA]** Wang, Yang, Huang, Yang, Majumder, Wei. *Improving Text Embeddings with Large Language Models.* ACL 2024. — arXiv:2401.00368
-- **[SOTA]** Su, Yen, Xia, Shi, Muennighoff et al. *BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval.* ICLR 2025. — arXiv:2407.12883
-- **[SOTA]** Wang, Thakur, Reimers, Gurevych. *GPL: Generative Pseudo Labeling for Unsupervised Domain Adaptation of Dense Retrieval.* NAACL 2022. — arXiv:2112.07577
-- **[SOTA]** Dai et al. *Promptagator: Few-shot Dense Retrieval From 8 Examples.* ICLR 2023. — arXiv:2209.11755
-- **[Theory]** Weller, Boratko, Naim, Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — arXiv:2508.21038
-- **[Reproducibility]** Kamalloo, Thakur, Lassance, Ma, Yang, Lin. *Resources for Brewing BEIR: Reproducible Reference Models and Statistical Analyses.* SIGIR 2024.
-- **[Survey]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL 2023. — arXiv:2210.07316
-- **[Survey]** Enevoldsen et al. *MMTEB: Massive Multilingual Text Embedding Benchmark.* ICLR 2025. — arXiv:2502.13595
+- **[Foundational]** Thakur, Reimers, Rücklé, Srivastava, Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Foundational]** Karpukhin et al. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP 2020. — [arXiv:2004.04906](https://arxiv.org/abs/2004.04906) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.550)
+- **[Foundational]** Sciavolino, Zhong, Lee, Chen. *Simple Entity-Centric Questions Challenge Dense Retrievers.* EMNLP 2021. — [arXiv:2109.08535](https://arxiv.org/abs/2109.08535) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.496)
+- **[SOTA]** Wang, Yang, Huang, Yang, Majumder, Wei. *Improving Text Embeddings with Large Language Models.* ACL 2024. — [arXiv:2401.00368](https://arxiv.org/abs/2401.00368) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.642)
+- **[SOTA]** Su, Yen, Xia, Shi, Muennighoff et al. *BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval.* ICLR 2025. — [arXiv:2407.12883](https://arxiv.org/abs/2407.12883)
+- **[SOTA]** Wang, Thakur, Reimers, Gurevych. *GPL: Generative Pseudo Labeling for Unsupervised Domain Adaptation of Dense Retrieval.* NAACL 2022. — [arXiv:2112.07577](https://arxiv.org/abs/2112.07577)
+- **[SOTA]** Dai et al. *Promptagator: Few-shot Dense Retrieval From 8 Examples.* ICLR 2023. — [arXiv:2209.11755](https://arxiv.org/abs/2209.11755)
+- **[Theory]** Weller, Boratko, Naim, Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[Reproducibility]** Kamalloo, Thakur, Lassance, Ma, Yang, Lin. *Resources for Brewing BEIR: Reproducible Reference Models and Statistical Analyses.* SIGIR 2024 — [DOI](https://doi.org/10.1145/3626772.3657862)
+- **[Survey]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[Survey]** Enevoldsen et al. *MMTEB: Massive Multilingual Text Embedding Benchmark.* ICLR 2025. — [arXiv:2502.13595](https://arxiv.org/abs/2502.13595)
+- **[SOTA]** Yutao Zhu, Huaying Yuan, et al.. *Large Language Models for Information Retrieval: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3748304)
+- **[SOTA]** Yupeng Hou, Jiacheng Li, et al.. *Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders.* 2026. — [DOI](https://doi.org/10.18653/v1/2026.acl-long.147)
 
 ## 10. Worked Example
 

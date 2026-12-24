@@ -4,10 +4,11 @@ title: "Character-Level Awareness in Subword Models"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Character-Level Awareness in Subword Models
@@ -89,6 +90,8 @@ Second obstruction: **the control arm is expensive and unfair by default**. Comp
 - **Character-aware data mixtures.** Anecdotal reports that post-training on spelling and character-edit data lifts these tasks; no matched-control publication known. *(frontier — verify.)*
 - **Tokenizer transplantation and vocabulary curricula.** Swapping or extending vocabularies post-hoc, mainly for multilingual fertility, with character competence as an untracked side effect.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Kumar (2024) on *Large language models (LLMs): survey, technical frameworks, and future challenges* ([DOI](https://doi.org/10.1007/s10462-024-10888-y)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is $G_T$ a *representation* deficit or a *routing* deficit?
@@ -109,20 +112,22 @@ Second obstruction: **the control arm is expensive and unfair by default**. Comp
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[Foundational]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020. — arXiv:2004.03720
-- **[SOTA]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — arXiv:2105.13626
-- **[SOTA]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — arXiv:2103.06874
-- **[SOTA]** Yi Tay, Vinh Q. Tran, Sebastian Ruder, Jai Gupta, Hyung Won Chung, Dara Bahri, Zhen Qin, Simon Baumgartner, Cong Yu, Donald Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — arXiv:2106.12672
-- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[SOTA]** Kevin Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS, 2024. — arXiv:2404.14408
-- **[Diagnostic]** Lukas Edman, Helmut Schmid, Alexander Fraser. *CUTE: Measuring LLMs' Understanding of Their Tokens.* EMNLP, 2024. — arXiv:2409.15452
-- **[Diagnostic]** Itay Itzhak, Omer Levy. *Models in a Spelling Bee: Language Models Implicitly Learn the Character Composition of Tokens.* NAACL, 2022. — arXiv:2108.11193
-- **[Diagnostic]** Ayush Kaushal, Kyle Mahowald. *What do tokens know about their characters and how do they know it?* NAACL, 2022. — arXiv:2206.02608
-- **[Diagnostic]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — arXiv:2405.05417
-- **[Empirical]** Aaditya K. Singh, DJ Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — arXiv:2402.14903
-- **[Survey]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP, 2024. — arXiv:2402.18376
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020. — [arXiv:2004.03720](https://arxiv.org/abs/2004.03720) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[SOTA]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[SOTA]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[SOTA]** Yi Tay, Vinh Q. Tran, Sebastian Ruder, Jai Gupta, Hyung Won Chung, Dara Bahri, Zhen Qin, Simon Baumgartner, Cong Yu, Donald Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Kevin Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS, 2024. — [arXiv:2404.14408](https://arxiv.org/abs/2404.14408) — [DOI](https://doi.org/10.52202/079017-3967)
+- **[Diagnostic]** Lukas Edman, Helmut Schmid, Alexander Fraser. *CUTE: Measuring LLMs' Understanding of Their Tokens.* EMNLP, 2024. — [arXiv:2409.15452](https://arxiv.org/abs/2409.15452) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.177)
+- **[Diagnostic]** Itay Itzhak, Omer Levy. *Models in a Spelling Bee: Language Models Implicitly Learn the Character Composition of Tokens.* NAACL, 2022. — [arXiv:2108.11193](https://arxiv.org/abs/2108.11193) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.373)
+- **[Diagnostic]** Ayush Kaushal, Kyle Mahowald. *What do tokens know about their characters and how do they know it?* NAACL, 2022. — [arXiv:2206.02608](https://arxiv.org/abs/2206.02608) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.179)
+- **[Diagnostic]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Empirical]** Aaditya K. Singh, DJ Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — [arXiv:2402.14903](https://arxiv.org/abs/2402.14903)
+- **[Survey]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP, 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Pranjal Kumar. *Large language models (LLMs): survey, technical frameworks, and future challenges.* 2024. — [DOI](https://doi.org/10.1007/s10462-024-10888-y)
 
 ## 10. Worked Example
 

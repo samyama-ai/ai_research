@@ -4,10 +4,11 @@ title: "Why Diffusion Models Generalize Rather Than Reproduce Training Data"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Why Diffusion Models Generalize Rather Than Reproduce Training Data
@@ -94,6 +95,8 @@ Three named obstructions.
 - **Geometric memorization detection.** Ross, Kamkari, Loaiza-Ganem et al. (Layer 6 / Toronto): LID-based per-sample memorization scores that work at Stable-Diffusion scale.
 - **Mitigation-by-training.** Deduplication, caption randomization, and score-perturbation defenses; these reduce measured $M$ without establishing why the undefended model generalized at all.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cao et al. (2025) on *A Survey of AI-Generated Content (AIGC)* ([DOI](https://doi.org/10.1145/3704262)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is locality-plus-equivariance the operative bias, or is generalization an optimization/capacity artifact?
@@ -114,17 +117,18 @@ This is one number, pre-registrable, and the two hypotheses predict opposite sig
 
 ## 9. Key References
 
-- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — arXiv:2011.13456
-- **[SOTA]** Zahra Kadkhodaie, Florentin Guth, Eero P. Simoncelli, Stéphane Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024. — arXiv:2310.02557
-- **[SOTA]** Mason Kamb, Surya Ganguli. *An Analytic Theory of Creativity in Convolutional Diffusion Models.* ICML, 2025. — arXiv:2412.20292
-- **[Foundational]** Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramèr, Borja Balle, Daphne Ippolito, Eric Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security, 2023. — arXiv:2301.13188
-- **[Foundational]** Gowthami Somepalli, Vasu Singla, Micah Goldblum, Jonas Geiping, Tom Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — arXiv:2212.03860
+- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[SOTA]** Zahra Kadkhodaie, Florentin Guth, Eero P. Simoncelli, Stéphane Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024. — [arXiv:2310.02557](https://arxiv.org/abs/2310.02557)
+- **[SOTA]** Mason Kamb, Surya Ganguli. *An Analytic Theory of Creativity in Convolutional Diffusion Models.* ICML, 2025. — [arXiv:2412.20292](https://arxiv.org/abs/2412.20292)
+- **[Foundational]** Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramèr, Borja Balle, Daphne Ippolito, Eric Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security, 2023. — [arXiv:2301.13188](https://arxiv.org/abs/2301.13188)
+- **[Foundational]** Gowthami Somepalli, Vasu Singla, Micah Goldblum, Jonas Geiping, Tom Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — [arXiv:2212.03860](https://arxiv.org/abs/2212.03860) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00586)
 - **[SOTA]** TaeHo Yoon, Joo Young Choi, Sehyun Kwon, Ernest K. Ryu. *Diffusion Probabilistic Models Generalize when They Fail to Memorize.* NeurIPS, 2023.
-- **[SOTA]** Giulio Biroli, Tony Bonnaire, Valentin de Bortoli, Marc Mézard. *Dynamical Regimes of Diffusion Models.* Nature Communications, 2024. — arXiv:2402.18491
-- **[Theory]** Kazusato Oko, Shunta Akiyama, Taiji Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — arXiv:2303.01861
-- **[SOTA]** Brendan Leigh Ross, Hamidreza Kamkari, Tongzi Wu, Rasa Hosseinzadeh, Zhaoyan Liu, George Stein, Jesse C. Cresswell, Gabriel Loaiza-Ganem. *A Geometric Framework for Understanding Memorization in Generative Models.* ICLR, 2025. — arXiv:2411.00113
-- **[SOTA]** Huijie Zhang, Jinfan Zhou, Yifu Lu, Minzhe Guo, Peng Wang, Liyue Shen, Qing Qu. *The Emergence of Reproducibility and Consistency in Diffusion Models.* ICML, 2024. — arXiv:2310.05264
-- **[Theory]** Jakiw Pidstrigach. *Score-Based Generative Models Detect Manifolds.* NeurIPS, 2022. — arXiv:2206.01018
+- **[SOTA]** Giulio Biroli, Tony Bonnaire, Valentin de Bortoli, Marc Mézard. *Dynamical Regimes of Diffusion Models.* Nature Communications, 2024. — [arXiv:2402.18491](https://arxiv.org/abs/2402.18491) — [DOI](https://doi.org/10.1038/s41467-024-54281-3)
+- **[Theory]** Kazusato Oko, Shunta Akiyama, Taiji Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — [arXiv:2303.01861](https://arxiv.org/abs/2303.01861)
+- **[SOTA]** Brendan Leigh Ross, Hamidreza Kamkari, Tongzi Wu, Rasa Hosseinzadeh, Zhaoyan Liu, George Stein, Jesse C. Cresswell, Gabriel Loaiza-Ganem. *A Geometric Framework for Understanding Memorization in Generative Models.* ICLR, 2025. — [arXiv:2411.00113](https://arxiv.org/abs/2411.00113)
+- **[SOTA]** Huijie Zhang, Jinfan Zhou, Yifu Lu, Minzhe Guo, Peng Wang, Liyue Shen, Qing Qu. *The Emergence of Reproducibility and Consistency in Diffusion Models.* ICML, 2024. — [arXiv:2310.05264](https://arxiv.org/abs/2310.05264)
+- **[Theory]** Jakiw Pidstrigach. *Score-Based Generative Models Detect Manifolds.* NeurIPS, 2022. — [arXiv:2206.01018](https://arxiv.org/abs/2206.01018) — [DOI](https://doi.org/10.52202/068431-2598)
+- **[SOTA]** Yihan Cao, Siyu Li, et al.. *A Survey of AI-Generated Content (AIGC).* 2025. — [DOI](https://doi.org/10.1145/3704262)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Latent Space Geometry Requirements for Latent Diffusion"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent Space Geometry Requirements for Latent Diffusion
@@ -108,20 +109,20 @@ Third: **cost.** A clean answer needs $\ge 6$ tokenizers $\times$ $\ge 3$ budget
 
 ## 9. Key References
 
-- **[Foundational]** Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR, 2022. — arXiv:2112.10752
-- **[Foundational]** Patrick Esser, Robin Rombach, Björn Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR, 2021. — arXiv:2012.09841
-- **[Foundational]** William Peebles, Saining Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — arXiv:2212.09748
-- **[SOTA]** Jingfeng Yao, Xinggang Wang. *Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models.* CVPR, 2025. — arXiv:2501.01423
-- **[SOTA]** Sihyun Yu, Sangkyung Kwak, Huiwon Jang, Jongheon Jeong, Jonathan Huang, Jinwoo Shin, Saining Xie. *Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think.* ICLR, 2025. — arXiv:2410.06940
-- **[SOTA]** Junyu Chen, Han Cai, Junsong Chen, Enze Xie, Xuefei Ning, Yu Wang, Song Han. *Deep Compression Autoencoder for Efficient High-Resolution Diffusion Models.* ICLR, 2025. — arXiv:2410.10733
-- **[Empirical]** Philippe Hansen-Estruch et al. *Learnings from Scaling Visual Tokenizers for Reconstruction and Generation.* 2025. — arXiv:2501.09755
-- **[Empirical]** Ivan Skorokhodov et al. *Improving the Diffusability of Autoencoders.* 2025. — arXiv:2502.14831
-- **[Empirical]** Theodoros Kouzelis et al. *EQ-VAE: Equivariance Regularized Latent Space for Improved Generative Image Modeling.* 2025. — arXiv:2502.09509
-- **[Theory]** Valentin De Bortoli. *Convergence of Denoising Diffusion Models under the Manifold Hypothesis.* TMLR, 2022. — arXiv:2208.05314
-- **[Theory]** Minshuo Chen, Kaixuan Huang, Tuo Zhao, Mengdi Wang. *Score Approximation, Estimation and Distribution Recovery of Diffusion Models on Low-Dimensional Data.* ICML, 2023. — arXiv:2302.07194
-- **[Theory]** Kazusato Oko, Shunta Akiyama, Taiji Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — arXiv:2303.01861
-- **[Measurement]** Jan Stanczuk, Georgios Batzolis, Teo Deveney, Carola-Bibiane Schönlieb. *Diffusion Models Encode the Intrinsic Dimension of Data Manifolds.* ICML, 2024. — arXiv:2212.12611
-- **[Evaluation]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — arXiv:2203.06026
+- **[Foundational]** Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR, 2022. — [arXiv:2112.10752](https://arxiv.org/abs/2112.10752)
+- **[Foundational]** Patrick Esser, Robin Rombach, Björn Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR, 2021. — [arXiv:2012.09841](https://arxiv.org/abs/2012.09841) — [DOI](https://doi.org/10.1109/cvpr46437.2021.01268)
+- **[Foundational]** William Peebles, Saining Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — [arXiv:2212.09748](https://arxiv.org/abs/2212.09748) — [DOI](https://doi.org/10.1109/iccv51070.2023.00387)
+- **[SOTA]** Jingfeng Yao, Xinggang Wang. *Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models.* CVPR, 2025. — [arXiv:2501.01423](https://arxiv.org/abs/2501.01423) — [DOI](https://doi.org/10.1109/cvpr52734.2025.01464)
+- **[SOTA]** Sihyun Yu, Sangkyung Kwak, Huiwon Jang, Jongheon Jeong, Jonathan Huang, Jinwoo Shin, Saining Xie. *Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think.* ICLR, 2025. — [arXiv:2410.06940](https://arxiv.org/abs/2410.06940)
+- **[SOTA]** Junyu Chen, Han Cai, Junsong Chen, Enze Xie, Xuefei Ning, Yu Wang, Song Han. *Deep Compression Autoencoder for Efficient High-Resolution Diffusion Models.* ICLR, 2025. — [arXiv:2410.10733](https://arxiv.org/abs/2410.10733)
+- **[Empirical]** Philippe Hansen-Estruch et al. *Learnings from Scaling Visual Tokenizers for Reconstruction and Generation.* 2025. — [arXiv:2501.09755](https://arxiv.org/abs/2501.09755)
+- **[Empirical]** Ivan Skorokhodov et al. *Improving the Diffusability of Autoencoders.* 2025. — [arXiv:2502.14831](https://arxiv.org/abs/2502.14831)
+- **[Empirical]** Theodoros Kouzelis et al. *EQ-VAE: Equivariance Regularized Latent Space for Improved Generative Image Modeling.* 2025. — [arXiv:2502.09509](https://arxiv.org/abs/2502.09509)
+- **[Theory]** Valentin De Bortoli. *Convergence of Denoising Diffusion Models under the Manifold Hypothesis.* TMLR, 2022. — [arXiv:2208.05314](https://arxiv.org/abs/2208.05314)
+- **[Theory]** Minshuo Chen, Kaixuan Huang, Tuo Zhao, Mengdi Wang. *Score Approximation, Estimation and Distribution Recovery of Diffusion Models on Low-Dimensional Data.* ICML, 2023. — [arXiv:2302.07194](https://arxiv.org/abs/2302.07194)
+- **[Theory]** Kazusato Oko, Shunta Akiyama, Taiji Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — [arXiv:2303.01861](https://arxiv.org/abs/2303.01861)
+- **[Measurement]** Jan Stanczuk, Georgios Batzolis, Teo Deveney, Carola-Bibiane Schönlieb. *Diffusion Models Encode the Intrinsic Dimension of Data Manifolds.* ICML, 2024. — [arXiv:2212.12611](https://arxiv.org/abs/2212.12611)
+- **[Evaluation]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Introspective Self-Report Faithfulness"
 topic: 04-alignment
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Introspective Self-Report Faithfulness
@@ -109,6 +110,8 @@ Worse, the training signal actively degrades the measurement. RLHF optimizes rep
 - **Academic interpretability (Stanford, Northeastern, ETH, MATS cohorts).** Causal-mediation-based explanation faithfulness; probe-vs-report agreement.
 - **Cross-lab position work.** Multi-institution statements that CoT monitorability is a fragile, possibly transient safety property. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **The unplanted-cause test.** Everything published plants the cause. Plant it *and* hide the fact that it is a test.
@@ -120,17 +123,19 @@ Worse, the training signal actively degrades the measurement. RLHF optimizes rep
 
 ## 9. Key References
 
-- **[Foundational]** Nisbett, R. & Wilson, T. *Telling More Than We Can Know: Verbal Reports on Mental Processes.* Psychological Review 84(3), 1977.
-- **[Foundational]** Jacovi, A. & Goldberg, Y. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL 2020. — arXiv:2004.03685
-- **[Foundational]** Turpin, M., Michael, J., Perez, E., Bowman, S. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS 2023. — arXiv:2305.04388
-- **[SOTA]** Lanham, T. et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[SOTA]** Chen, Y. et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[SOTA]** Lindsey, J. *Emergent Introspective Awareness in Large Language Models.* Anthropic / Transformer Circuits, 2025.
-- **[SOTA]** Binder, F. et al. *Looking Inward: Language Models Can Learn About Themselves by Introspection.* ICLR 2025. — arXiv:2410.13787
-- **[Related]** Sharma, M. et al. *Towards Understanding Sycophancy in Language Models.* ICLR 2024. — arXiv:2310.13548
-- **[Related]** Betley, J. et al. *Tell Me About Yourself: LLMs Are Aware of Their Learned Behaviors.* ICLR 2025. — arXiv:2501.11120
-- **[Related]** Marks, S. et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — arXiv:2503.10965
+- **[Foundational]** Nisbett, R. & Wilson, T. *Telling More Than We Can Know: Verbal Reports on Mental Processes.* Psychological Review 84(3), 1977 — [DOI](https://doi.org/10.1037/0033-295x.84.3.231)
+- **[Foundational]** Jacovi, A. & Goldberg, Y. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL 2020. — [arXiv:2004.03685](https://arxiv.org/abs/2004.03685) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Foundational]** Turpin, M., Michael, J., Perez, E., Bowman, S. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[SOTA]** Lanham, T. et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[SOTA]** Chen, Y. et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[SOTA]** Lindsey, J. *Emergent Introspective Awareness in Large Language Models.* Anthropic / Transformer Circuits, 2025 — [arXiv:2601.01828](https://arxiv.org/abs/2601.01828)
+- **[SOTA]** Binder, F. et al. *Looking Inward: Language Models Can Learn About Themselves by Introspection.* ICLR 2025. — [arXiv:2410.13787](https://arxiv.org/abs/2410.13787)
+- **[Related]** Sharma, M. et al. *Towards Understanding Sycophancy in Language Models.* ICLR 2024. — [arXiv:2310.13548](https://arxiv.org/abs/2310.13548)
+- **[Related]** Betley, J. et al. *Tell Me About Yourself: LLMs Are Aware of Their Learned Behaviors.* ICLR 2025. — [arXiv:2501.11120](https://arxiv.org/abs/2501.11120)
+- **[Related]** Marks, S. et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
 - **[Survey]** Lindsey, J. et al. *On the Biology of a Large Language Model.* Transformer Circuits Thread, 2025.
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Gradient Noise Scale as Training Diagnostic"
 topic: 03-training-dynamics
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gradient Noise Scale as Training Diagnostic
@@ -119,15 +120,15 @@ The non-identifiability: $B_\text{crit}$ measured by a sweep depends on the lear
 
 ## 9. Key References
 
-- **[Foundational]** McCandlish, Kaplan, Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* arXiv, 2018. — arXiv:1812.06162
-- **[Foundational]** Shallue, Lee, Antognini, Sohl-Dickstein, Frostig, Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
-- **[SOTA]** Zhang, Morwani, Vyas, Wu, Zou, Ghai, Foster, Kakade. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — arXiv:2410.21676
-- **[SOTA]** Zhang, Li, Nado, Martens, Sachdeva, Dahl, Shallue, Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights From a Noisy Quadratic Model.* NeurIPS, 2019.
-- **[Related]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* arXiv, 2020. — arXiv:2001.08361
-- **[Related]** Şimşekli, Sagun, Gürbüzbalaban. *A Tail-Index Analysis of Stochastic Gradient Noise in Deep Neural Networks.* ICML, 2019.
-- **[Related]** Zhang, Karimireddy, Veit, Kim, Reddi, Kumar, Sra. *Why are Adaptive Methods Good for Attention Models?* NeurIPS, 2020.
-- **[Related]** Hilton, Cobbe, Schulman. *Batch Size-Invariance for Policy Optimization.* NeurIPS, 2022.
-- **[Related]** Goyal, Dollár, Girshick, Noordhuis, Wesolowski, Kyrola, Tulloch, Jia, He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* arXiv, 2017. — arXiv:1706.02677
+- **[Foundational]** McCandlish, Kaplan, Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* arXiv, 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Foundational]** Shallue, Lee, Antognini, Sohl-Dickstein, Frostig, Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[SOTA]** Zhang, Morwani, Vyas, Wu, Zou, Ghai, Foster, Kakade. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[SOTA]** Zhang, Li, Nado, Martens, Sachdeva, Dahl, Shallue, Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights From a Noisy Quadratic Model.* NeurIPS, 2019 — [arXiv:1907.04164](https://arxiv.org/abs/1907.04164)
+- **[Related]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* arXiv, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Related]** Şimşekli, Sagun, Gürbüzbalaban. *A Tail-Index Analysis of Stochastic Gradient Noise in Deep Neural Networks.* ICML, 2019 — [arXiv:1901.06053](https://arxiv.org/abs/1901.06053)
+- **[Related]** Zhang, Karimireddy, Veit, Kim, Reddi, Kumar, Sra. *Why are Adaptive Methods Good for Attention Models?* NeurIPS, 2020 — [arXiv:1912.03194](https://arxiv.org/abs/1912.03194)
+- **[Related]** Hilton, Cobbe, Schulman. *Batch Size-Invariance for Policy Optimization.* NeurIPS, 2022 — [arXiv:2110.00641](https://arxiv.org/abs/2110.00641)
+- **[Related]** Goyal, Dollár, Girshick, Noordhuis, Wesolowski, Kyrola, Tulloch, Jia, He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* arXiv, 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
 
 ## 10. Worked Example
 

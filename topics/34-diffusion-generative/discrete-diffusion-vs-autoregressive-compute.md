@@ -4,10 +4,11 @@ title: "Discrete Diffusion versus Autoregression at Matched Compute"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Discrete Diffusion versus Autoregression at Matched Compute
@@ -111,19 +112,19 @@ Third: cost. Resolving a 16× constant requires arms that differ by 16× in comp
 
 ## 9. Key References
 
-- **[Foundational]** Austin, J., Johnson, D., Ho, J., Tarlow, D., van den Berg, R. *Structured Denoising Diffusion Models in Discrete State-Spaces.* NeurIPS, 2021. — arXiv:2107.03006
-- **[Foundational]** Lou, A., Meng, C., Ermon, S. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution.* ICML, 2024. — arXiv:2310.16834
-- **[SOTA]** Sahoo, S., Arriola, M., Schiff, Y., Gokaslan, A., Marroquin, E., Chiu, J., Rush, A., Kuleshov, V. *Simple and Effective Masked Diffusion Language Models.* NeurIPS, 2024. — arXiv:2406.07524
-- **[SOTA]** Shi, J., Han, K., Wang, Z., Doucet, A., Titsias, M. *Simplified and Generalized Masked Diffusion for Discrete Data.* NeurIPS, 2024. — arXiv:2406.04329
-- **[SOTA]** Nie, S., Zhu, F., Du, C., Pang, T., Liu, Q., Zeng, G., Lin, M., Li, C. *Scaling up Masked Diffusion Models on Text.* ICLR, 2025. — arXiv:2410.18514
-- **[SOTA]** Nie, S., Zhu, F., You, Z., Zhang, X., Ou, J., Hu, J., Zhou, J., Lin, Y., Wen, J.-R., Li, C. *Large Language Diffusion Models.* 2025. — arXiv:2502.09992
-- **[SOTA]** Arriola, M., Gokaslan, A., Chiu, J., Yang, Z., Qi, Z., Han, J., Sahoo, S., Kuleshov, V. *Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models.* ICLR, 2025. — arXiv:2503.09573
-- **[Measurement]** Zheng, K., Chen, Y., Mao, H., Liu, M.-Y., Zhu, J., Zhang, Q. *Masked Diffusion Models are Secretly Time-Agnostic Masked Models and Exploit Inaccurate Categorical Sampling.* ICLR, 2025. — arXiv:2409.02908
-- **[Theory]** Ou, J., Nie, S., Xue, K., Zhu, F., Sun, J., Li, Z., Li, C. *Your Absorbing Discrete Diffusion Secretly Models the Conditional Distributions of Clean Data.* ICLR, 2025. — arXiv:2406.03736
-- **[Empirical]** Prabhudesai, M., Wu, M., Zadeh, A., Fragkiadaki, K., Pathak, D. *Diffusion Beats Autoregressive in Data-Constrained Settings.* 2025. — arXiv:2507.15857
-- **[Empirical]** Kim, J., Shah, K., Kontonis, V., Kakade, S., Chen, S. *Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions.* ICML, 2025.
-- **[Foundational]** Hoffmann, J., et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Theory]** Feng, G., Geng, Y., Guan, J., Wu, W., Wang, L., He, D. *Theoretical Benefit and Limitation of Diffusion Language Model.* 2025.
+- **[Foundational]** Austin, J., Johnson, D., Ho, J., Tarlow, D., van den Berg, R. *Structured Denoising Diffusion Models in Discrete State-Spaces.* NeurIPS, 2021. — [arXiv:2107.03006](https://arxiv.org/abs/2107.03006)
+- **[Foundational]** Lou, A., Meng, C., Ermon, S. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution.* ICML, 2024. — [arXiv:2310.16834](https://arxiv.org/abs/2310.16834)
+- **[SOTA]** Sahoo, S., Arriola, M., Schiff, Y., Gokaslan, A., Marroquin, E., Chiu, J., Rush, A., Kuleshov, V. *Simple and Effective Masked Diffusion Language Models.* NeurIPS, 2024. — [arXiv:2406.07524](https://arxiv.org/abs/2406.07524) — [DOI](https://doi.org/10.52202/079017-4135)
+- **[SOTA]** Shi, J., Han, K., Wang, Z., Doucet, A., Titsias, M. *Simplified and Generalized Masked Diffusion for Discrete Data.* NeurIPS, 2024. — [arXiv:2406.04329](https://arxiv.org/abs/2406.04329) — [DOI](https://doi.org/10.52202/079017-3277)
+- **[SOTA]** Nie, S., Zhu, F., Du, C., Pang, T., Liu, Q., Zeng, G., Lin, M., Li, C. *Scaling up Masked Diffusion Models on Text.* ICLR, 2025. — [arXiv:2410.18514](https://arxiv.org/abs/2410.18514)
+- **[SOTA]** Nie, S., Zhu, F., You, Z., Zhang, X., Ou, J., Hu, J., Zhou, J., Lin, Y., Wen, J.-R., Li, C. *Large Language Diffusion Models.* 2025. — [arXiv:2502.09992](https://arxiv.org/abs/2502.09992) — [DOI](https://doi.org/10.52202/085713-1689)
+- **[SOTA]** Arriola, M., Gokaslan, A., Chiu, J., Yang, Z., Qi, Z., Han, J., Sahoo, S., Kuleshov, V. *Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models.* ICLR, 2025. — [arXiv:2503.09573](https://arxiv.org/abs/2503.09573)
+- **[Measurement]** Zheng, K., Chen, Y., Mao, H., Liu, M.-Y., Zhu, J., Zhang, Q. *Masked Diffusion Models are Secretly Time-Agnostic Masked Models and Exploit Inaccurate Categorical Sampling.* ICLR, 2025. — [arXiv:2409.02908](https://arxiv.org/abs/2409.02908)
+- **[Theory]** Ou, J., Nie, S., Xue, K., Zhu, F., Sun, J., Li, Z., Li, C. *Your Absorbing Discrete Diffusion Secretly Models the Conditional Distributions of Clean Data.* ICLR, 2025. — [arXiv:2406.03736](https://arxiv.org/abs/2406.03736)
+- **[Empirical]** Prabhudesai, M., Wu, M., Zadeh, A., Fragkiadaki, K., Pathak, D. *Diffusion Beats Autoregressive in Data-Constrained Settings.* 2025. — [arXiv:2507.15857](https://arxiv.org/abs/2507.15857) — [DOI](https://doi.org/10.52202/085713-0354)
+- **[Empirical]** Kim, J., Shah, K., Kontonis, V., Kakade, S., Chen, S. *Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions.* ICML, 2025 — [arXiv:2502.06768](https://arxiv.org/abs/2502.06768)
+- **[Foundational]** Hoffmann, J., et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Theory]** Feng, G., Geng, Y., Guan, J., Wu, W., Wang, L., He, D. *Theoretical Benefit and Limitation of Diffusion Language Model.* 2025 — [DOI](https://doi.org/10.52202/085713-0825)
 
 ## 10. Worked Example
 

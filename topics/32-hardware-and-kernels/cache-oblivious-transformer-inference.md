@@ -4,10 +4,11 @@ title: "Cache-Oblivious Algorithms for Transformer Inference"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cache-Oblivious Algorithms for Transformer Inference
@@ -98,6 +99,8 @@ Third: **the payoff may be in the regime where traffic is irrelevant.** Decode i
 - **Hierarchy-aware serving** — KV offload to host DRAM and NVMe pushes the problem to a genuinely multi-level hierarchy (SMEM/L2/HBM/DRAM/SSD) where per-level hand-tuning scales badly and obliviousness would pay most. *(frontier — verify)*
 - **Parallel cache-oblivious theory** — work-stealing and multicore cache bounds (Blelloch and collaborators) remain the closest analogue to the many-SM setting.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *SGLang: Efficient Execution of Structured Language Model Programs* ([DOI](https://doi.org/10.52202/079017-2000)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a tile-size-free recursive attention kernel come within 25% of a tuned kernel?
@@ -119,22 +122,24 @@ Cost: roughly two GPU-weeks of engineering, under 100 GPU-hours of measurement. 
 
 ## 9. Key References
 
-- **[Foundational]** M. Frigo, C. E. Leiserson, H. Prokop, S. Ramachandran. *Cache-Oblivious Algorithms.* FOCS, 1999.
-- **[Foundational]** J.-W. Hong, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981.
-- **[Foundational]** A. Aggarwal, J. S. Vitter. *The Input/Output Complexity of Sorting and Related Problems.* CACM 31(9), 1988.
-- **[Theory SOTA]** B. Saha, C. Ye. *The I/O Complexity of Attention, or How Optimal is FlashAttention?* ICML, 2024. — arXiv:2402.07443
-- **[Theory]** G. S. Brodal, R. Fagerberg. *On the Limits of Cache-Obliviousness.* STOC, 2003.
-- **[SOTA]** T. Dao, D. Y. Fu, S. Ermon, A. Rudra, C. Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[SOTA]** T. Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[SOTA]** J. Shah, G. Bikshandi, Y. Zhang, V. Thakkar, P. Ramani, T. Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — arXiv:2407.08608
-- **[SOTA]** W. Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Empirical]** K. Yotov, T. Roeder, K. Pingali, J. Gunnels, F. Gustavson. *An Experimental Comparison of Cache-Oblivious and Cache-Conscious Programs.* SPAA, 2007.
-- **[Empirical]** A. Ivanov, N. Dryden, T. Ben-Nun, S. Li, T. Hoefler. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys, 2021. — arXiv:2007.00072
-- **[Method]** M. Milakov, N. Gimelshein. *Online Normalizer Calculation for Softmax.* 2018. — arXiv:1805.02867
-- **[Method]** M. N. Rabe, C. Staats. *Self-attention Does Not Need $O(n^2)$ Memory.* 2021. — arXiv:2112.05682
-- **[Method]** P. Tillet, H. T. Kung, D. Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL, 2019.
-- **[Survey]** S. Williams, A. Waterman, D. Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009.
-- **[Survey]** R. Pope et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — arXiv:2211.05102
+- **[Foundational]** M. Frigo, C. E. Leiserson, H. Prokop, S. Ramachandran. *Cache-Oblivious Algorithms.* FOCS, 1999 — [DOI](https://doi.org/10.1109/sffcs.1999.814600)
+- **[Foundational]** J.-W. Hong, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981 — [DOI](https://doi.org/10.1145/800076.802486)
+- **[Foundational]** A. Aggarwal, J. S. Vitter. *The Input/Output Complexity of Sorting and Related Problems.* CACM 31(9), 1988 — [DOI](https://doi.org/10.1145/48529.48535)
+- **[Theory SOTA]** B. Saha, C. Ye. *The I/O Complexity of Attention, or How Optimal is FlashAttention?* ICML, 2024. — [arXiv:2402.07443](https://arxiv.org/abs/2402.07443)
+- **[Theory]** G. S. Brodal, R. Fagerberg. *On the Limits of Cache-Obliviousness.* STOC, 2003 — [DOI](https://doi.org/10.1145/780542.780589)
+- **[SOTA]** T. Dao, D. Y. Fu, S. Ermon, A. Rudra, C. Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[SOTA]** T. Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[SOTA]** J. Shah, G. Bikshandi, Y. Zhang, V. Thakkar, P. Ramani, T. Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) — [DOI](https://doi.org/10.52202/079017-2193)
+- **[SOTA]** W. Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Empirical]** K. Yotov, T. Roeder, K. Pingali, J. Gunnels, F. Gustavson. *An Experimental Comparison of Cache-Oblivious and Cache-Conscious Programs.* SPAA, 2007 — [DOI](https://doi.org/10.1145/1248377.1248394)
+- **[Empirical]** A. Ivanov, N. Dryden, T. Ben-Nun, S. Li, T. Hoefler. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys, 2021. — [arXiv:2007.00072](https://arxiv.org/abs/2007.00072)
+- **[Method]** M. Milakov, N. Gimelshein. *Online Normalizer Calculation for Softmax.* 2018. — [arXiv:1805.02867](https://arxiv.org/abs/1805.02867)
+- **[Method]** M. N. Rabe, C. Staats. *Self-attention Does Not Need $O(n^2)$ Memory.* 2021. — [arXiv:2112.05682](https://arxiv.org/abs/2112.05682)
+- **[Method]** P. Tillet, H. T. Kung, D. Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL, 2019 — [DOI](https://doi.org/10.1145/3315508.3329973)
+- **[Survey]** S. Williams, A. Waterman, D. Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[Survey]** R. Pope et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lianmin Zheng, Liangsheng Yin, et al.. *SGLang: Efficient Execution of Structured Language Model Programs.* 2024. — [DOI](https://doi.org/10.52202/079017-2000)
 
 ## 10. Worked Example
 

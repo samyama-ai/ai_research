@@ -4,10 +4,11 @@ title: "Latent Knowledge Elicitation Without Labels"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent Knowledge Elicitation Without Labels
@@ -94,6 +95,8 @@ The measurement problem sits underneath: to check whether $r$ read the belief, o
 - **Auditing agents and honeypot evaluations** at Anthropic, UK AISI and Redwood Research: elicitation evaluated by whether a red-teamed hidden behavior is found, not by probe AUROC.
 - **Chain-of-thought faithfulness** as a competing channel: if reasoning traces are legible, elicitation may be partly a monitoring problem rather than a probing problem *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does label-free elicitation survive an adversary that optimizes against the probe?
@@ -106,16 +109,18 @@ The measurement problem sits underneath: to check whether $r$ read the belief, o
 ## 9. Key References
 
 - **[Foundational]** Paul Christiano, Mark Xu, Ajeya Cotra. *Eliciting Latent Knowledge: How to tell if your eyes deceive you.* Alignment Research Center technical report, 2021.
-- **[Foundational/SOTA]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — arXiv:2212.03827
-- **[Critique]** Sebastian Farquhar, Vikrant Varma, Zachary Kenton, Johannes Gasteiger, Vladimir Mikulik, Rohin Shah. *Challenges with unsupervised LLM knowledge discovery.* ICLR, 2024. — arXiv:2312.10029
-- **[Critique]** Benjamin Levinstein, Daniel Herrmann. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024. — arXiv:2307.00175
-- **[SOTA]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets.* COLM, 2024. — arXiv:2310.06824
-- **[SOTA]** Alex Mallen, Nora Belrose. *Eliciting Latent Knowledge from Quirky Language Models.* 2023. — arXiv:2312.01037
-- **[SOTA]** Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — arXiv:2306.03341
-- **[Related]** Andy Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — arXiv:2310.01405
-- **[Related]** Hadas Orgad, Michael Toker, Zorik Gekhman, Roi Reichart, Idan Szpektor, Hadas Kotek, Yonatan Belinkov. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR, 2025.
-- **[Related]** Samuel Marks et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025.
-- **[Related]** Subhash Kantamneni et al. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* 2025.
+- **[Foundational/SOTA]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[Critique]** Sebastian Farquhar, Vikrant Varma, Zachary Kenton, Johannes Gasteiger, Vladimir Mikulik, Rohin Shah. *Challenges with unsupervised LLM knowledge discovery.* ICLR, 2024. — [arXiv:2312.10029](https://arxiv.org/abs/2312.10029)
+- **[Critique]** Benjamin Levinstein, Daniel Herrmann. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024. — [arXiv:2307.00175](https://arxiv.org/abs/2307.00175) — [DOI](https://doi.org/10.1007/s11098-023-02094-3)
+- **[SOTA]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets.* COLM, 2024. — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
+- **[SOTA]** Alex Mallen, Nora Belrose. *Eliciting Latent Knowledge from Quirky Language Models.* 2023. — [arXiv:2312.01037](https://arxiv.org/abs/2312.01037)
+- **[SOTA]** Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — [arXiv:2306.03341](https://arxiv.org/abs/2306.03341) — [DOI](https://doi.org/10.52202/075280-1797)
+- **[Related]** Andy Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — [arXiv:2310.01405](https://arxiv.org/abs/2310.01405)
+- **[Related]** Hadas Orgad, Michael Toker, Zorik Gekhman, Roi Reichart, Idan Szpektor, Hadas Kotek, Yonatan Belinkov. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR, 2025 — [arXiv:2410.02707](https://arxiv.org/abs/2410.02707)
+- **[Related]** Samuel Marks et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025 — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[Related]** Subhash Kantamneni et al. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* 2025 — [arXiv:2502.16681](https://arxiv.org/abs/2502.16681)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

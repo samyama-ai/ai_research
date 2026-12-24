@@ -4,10 +4,11 @@ title: "Proper Scoring Rules That Also Calibrate Under Distribution Shift"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Proper Scoring Rules That Also Calibrate Under Distribution Shift
@@ -80,6 +81,8 @@ $\varepsilon$ sublinear in $\rho$ and not of the form $B \cdot \mathrm{CE}_P$ (t
 - **LLM verbalised-confidence calibration under domain shift**, where the "head" is a token distribution and shift is prompt-distribution shift; largely benchmark-driven, weak theory *(frontier — verify)*.
 - **Distributionally robust proper losses** — minimising worst-case score over a $\chi^2$ or Wasserstein ball; known to improve tail risk, unclear whether it improves calibration rather than uniformly shrinking confidence.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any training-time loss beat *in-distribution temperature scaling plus a single global confidence shrink* on target calibration, once the estimator bias is removed?
@@ -94,19 +97,20 @@ $\varepsilon$ sublinear in $\rho$ and not of the form $B \cdot \mathrm{CE}_P$ (t
 
 ## 9. Key References
 
-- **[Foundational]** Tilmann Gneiting, Adrian Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA 102(477), 2007.
-- **[Foundational]** Jochen Bröcker. *Reliability, sufficiency, and the decomposition of proper scores.* Quarterly Journal of the Royal Meteorological Society 135, 2009.
-- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — arXiv:1706.04599
-- **[SOTA-empirical]** Yaniv Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS 2019. — arXiv:1906.02530
-- **[SOTA-theory]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *When Does Optimizing a Proper Loss Yield Calibration?* NeurIPS 2023.
-- **[SOTA-theory]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023.
+- **[Foundational]** Tilmann Gneiting, Adrian Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA 102(477), 2007 — [DOI](https://doi.org/10.1198/016214506000001437)
+- **[Foundational]** Jochen Bröcker. *Reliability, sufficiency, and the decomposition of proper scores.* Quarterly Journal of the Royal Meteorological Society 135, 2009 — [DOI](https://doi.org/10.1002/qj.456)
+- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[SOTA-empirical]** Yaniv Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[SOTA-theory]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *When Does Optimizing a Proper Loss Yield Calibration?* NeurIPS 2023 — [arXiv:2305.18764](https://arxiv.org/abs/2305.18764)
+- **[SOTA-theory]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023 — [DOI](https://doi.org/10.1145/3564246.3585182)
 - **[Foundational]** Úrsula Hébert-Johnson, Michael Kim, Omer Reingold, Guy Rothblum. *Multicalibration: Calibration for the (Computationally-Identifiable) Masses.* ICML 2018.
-- **[SOTA]** Yoav Wald, Amir Feder, Daniel Greenfeld, Uri Shalit. *On Calibration and Out-of-Domain Generalization.* NeurIPS 2021. — arXiv:2102.10395
-- **[SOTA]** Yachong Yu, Stephen Bates, Yi Ma, Michael I. Jordan. *Robust Calibration with Multi-Domain Temperature Scaling.* NeurIPS 2022.
-- **[Method]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — arXiv:1909.10155
-- **[Method]** Rebecca Roelofs, Nicholas Cain, Jonathon Shlens, Michael Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022.
-- **[Related]** Ryan Tibshirani, Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS 2019. — arXiv:1904.06019
-- **[Survey]** Matthias Minderer et al. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS 2021. — arXiv:2106.07998
+- **[SOTA]** Yoav Wald, Amir Feder, Daniel Greenfeld, Uri Shalit. *On Calibration and Out-of-Domain Generalization.* NeurIPS 2021. — [arXiv:2102.10395](https://arxiv.org/abs/2102.10395)
+- **[SOTA]** Yachong Yu, Stephen Bates, Yi Ma, Michael I. Jordan. *Robust Calibration with Multi-Domain Temperature Scaling.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1995)
+- **[Method]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Method]** Rebecca Roelofs, Nicholas Cain, Jonathon Shlens, Michael Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Related]** Ryan Tibshirani, Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[Survey]** Matthias Minderer et al. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS 2021. — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

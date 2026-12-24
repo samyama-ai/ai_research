@@ -4,10 +4,11 @@ title: "Attention Bias Terms and Extrapolation Tradeoff"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Bias Terms and Extrapolation Tradeoff
@@ -93,6 +94,8 @@ Assumptions, with the ones known violated flagged:
 - Measurement work: RULER-style synthetic suites with controlled distractor counts, and causal-mediation ("activation patching") estimates of long-range influence as a replacement for $w^*$ *(frontier — verify)*.
 - Surveys: Zhao et al., *Length Extrapolation of Transformers: A Survey from the Perspective of Positional Encoding*, Findings of EMNLP 2024.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four 1.4B-parameter decoder-only models, identical data (~100B tokens), identical everything except the bias, trained at $L=4096$.
@@ -105,18 +108,20 @@ Assumptions, with the ones known violated flagged:
 
 ## 9. Key References
 
-- **[Foundational]** Ofir Press, Noah A. Smith, Mike Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR 2022. — arXiv:2108.12409
-- **[Foundational]** Colin Raffel et al. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR 21(140), 2020. — arXiv:1910.10683
-- **[Foundational]** Jianlin Su et al. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024. — arXiv:2104.09864
-- **[SOTA]** Ta-Chung Chi, Ting-Han Fan, Peter J. Ramadge, Alexander I. Rudnicky. *KERPLE: Kernelized Relative Positional Embedding for Length Extrapolation.* NeurIPS 2022. — arXiv:2205.09921
-- **[SOTA]** Ta-Chung Chi, Ting-Han Fan, Alexander I. Rudnicky, Peter J. Ramadge. *Dissecting Transformer Length Extrapolation via the Lens of Receptive Field Analysis.* ACL 2023.
-- **[SOTA]** Shanda Li, Chong You, Guru Guruganesh, et al. *Functional Interpolation for Relative Positions Improves Long Context Transformers.* ICLR 2024. — arXiv:2310.04418
-- **[SOTA]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS 2023. — arXiv:2305.19466
-- **[SOTA]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — arXiv:2309.00071
-- **[SOTA]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Measurement]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Measurement]** Nelson F. Liu et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Survey]** Liang Zhao et al. *Length Extrapolation of Transformers: A Survey from the Perspective of Positional Encoding.* Findings of EMNLP 2024.
+- **[Foundational]** Ofir Press, Noah A. Smith, Mike Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR 2022. — [arXiv:2108.12409](https://arxiv.org/abs/2108.12409)
+- **[Foundational]** Colin Raffel et al. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR 21(140), 2020. — [arXiv:1910.10683](https://arxiv.org/abs/1910.10683)
+- **[Foundational]** Jianlin Su et al. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024. — [arXiv:2104.09864](https://arxiv.org/abs/2104.09864) — [DOI](https://doi.org/10.1016/j.neucom.2023.127063)
+- **[SOTA]** Ta-Chung Chi, Ting-Han Fan, Peter J. Ramadge, Alexander I. Rudnicky. *KERPLE: Kernelized Relative Positional Embedding for Length Extrapolation.* NeurIPS 2022. — [arXiv:2205.09921](https://arxiv.org/abs/2205.09921)
+- **[SOTA]** Ta-Chung Chi, Ting-Han Fan, Alexander I. Rudnicky, Peter J. Ramadge. *Dissecting Transformer Length Extrapolation via the Lens of Receptive Field Analysis.* ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-long.756)
+- **[SOTA]** Shanda Li, Chong You, Guru Guruganesh, et al. *Functional Interpolation for Relative Positions Improves Long Context Transformers.* ICLR 2024. — [arXiv:2310.04418](https://arxiv.org/abs/2310.04418)
+- **[SOTA]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS 2023. — [arXiv:2305.19466](https://arxiv.org/abs/2305.19466) — [DOI](https://doi.org/10.52202/075280-1082)
+- **[SOTA]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[SOTA]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Measurement]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Measurement]** Nelson F. Liu et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Survey]** Liang Zhao et al. *Length Extrapolation of Transformers: A Survey from the Perspective of Positional Encoding.* Findings of EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.582)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

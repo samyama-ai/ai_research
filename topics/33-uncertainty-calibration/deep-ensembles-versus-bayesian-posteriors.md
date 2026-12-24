@@ -4,10 +4,11 @@ title: "Deep Ensembles Versus Bayesian Posteriors"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deep Ensembles Versus Bayesian Posteriors
@@ -88,6 +89,8 @@ Three named obstructions.
 - **Scale-out to LLMs.** Whether ensembles of fine-tuned LLMs, LoRA ensembles, or checkpoint ensembles carry epistemic signal usable for abstention. Papamarkou et al. (ICML 2024 position paper) argue the case; empirical resolution at frontier scale is not public *(frontier — verify)*.
 - **Cold-posterior closure.** Whether a correctly specified augmentation likelihood eliminates the effect entirely, or a residual remains attributable to prior misspecification.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed compute, does a deep ensemble's predictive belief differ from the true posterior's in a way that a joint metric detects, and does that difference explain the shift-robustness gap?
@@ -108,20 +111,21 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[Foundational]** Andrew Gordon Wilson, Pavel Izmailov. *Bayesian Deep Learning and a Probabilistic Perspective of Generalization.* NeurIPS, 2020. — arXiv:2002.08791
-- **[SOTA]** Pavel Izmailov, Sharad Vikram, Matthew D. Hoffman, Andrew Gordon Wilson. *What Are Bayesian Neural Network Posteriors Really Like?* ICML, 2021. — arXiv:2104.14421
-- **[SOTA]** Florian Wenzel, Kevin Roth, Bastiaan S. Veeling, Jakub Świątkowski, Linh Tran, Stephan Mandt, Jasper Snoek, Tim Salimans, Rodolphe Jenatton, Sebastian Nowozin. *How Good is the Bayes Posterior in Deep Neural Networks Really?* ICML, 2020. — arXiv:2002.02405
-- **[SOTA]** Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[SOTA]** Arsenii Ashukha, Alexander Lyzhov, Dmitry Molchanov, Dmitry Vetrov. *Pitfalls of In-Domain Uncertainty Estimation and Ensembling in Deep Learning.* ICLR, 2020. — arXiv:2002.06470
-- **[Theory]** Bobby He, Balaji Lakshminarayanan, Yee Whye Teh. *Bayesian Deep Ensembles via the Neural Tangent Kernel.* NeurIPS, 2020. — arXiv:2007.05864
-- **[Theory]** Francesco D'Angelo, Vincent Fortuin. *Repulsive Deep Ensembles are Bayesian.* NeurIPS, 2021. — arXiv:2106.11642
-- **[Theory]** Veit Wild, Sahra Ghalebikesabi, Dino Sejdinovic, Jeremias Knoblauch. *A Rigorous Link between Deep Ensembles and (Variational) Bayesian Methods.* NeurIPS, 2023. — arXiv:2305.15027
-- **[Measurement]** Ian Osband, Zheng Wen, Seyed Mohammad Asghari, Vikranth Dwaracherla, Botao Hao, Morteza Ibrahimi, Dieterich Lawson, Xiuyuan Lu, Brendan O'Donoghue, Benjamin Van Roy. *The Neural Testbed: Evaluating Joint Predictions.* NeurIPS, 2022. — arXiv:2110.04629
-- **[Ablation]** Taiga Abe, Estefany Kelly Buchanan, Geoff Pleiss, Richard Zemel, John P. Cunningham. *Deep Ensembles Work, But Are They Necessary?* NeurIPS, 2022. — arXiv:2202.06985
-- **[Confound]** Seth Nabarro, Stoil Ganev, Adrià Garriga-Alonso, Vincent Fortuin, Mark van der Wilk, Laurence Aitchison. *Data Augmentation in Bayesian Neural Networks and the Cold Posterior Effect.* UAI, 2022. — arXiv:2106.05586
-- **[Diversity]** Stanislav Fort, Huiyi Hu, Balaji Lakshminarayanan. *Deep Ensembles: A Loss Landscape Perspective.* 2019. — arXiv:1912.02757
+- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[Foundational]** Andrew Gordon Wilson, Pavel Izmailov. *Bayesian Deep Learning and a Probabilistic Perspective of Generalization.* NeurIPS, 2020. — [arXiv:2002.08791](https://arxiv.org/abs/2002.08791)
+- **[SOTA]** Pavel Izmailov, Sharad Vikram, Matthew D. Hoffman, Andrew Gordon Wilson. *What Are Bayesian Neural Network Posteriors Really Like?* ICML, 2021. — [arXiv:2104.14421](https://arxiv.org/abs/2104.14421)
+- **[SOTA]** Florian Wenzel, Kevin Roth, Bastiaan S. Veeling, Jakub Świątkowski, Linh Tran, Stephan Mandt, Jasper Snoek, Tim Salimans, Rodolphe Jenatton, Sebastian Nowozin. *How Good is the Bayes Posterior in Deep Neural Networks Really?* ICML, 2020. — [arXiv:2002.02405](https://arxiv.org/abs/2002.02405)
+- **[SOTA]** Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[SOTA]** Arsenii Ashukha, Alexander Lyzhov, Dmitry Molchanov, Dmitry Vetrov. *Pitfalls of In-Domain Uncertainty Estimation and Ensembling in Deep Learning.* ICLR, 2020. — [arXiv:2002.06470](https://arxiv.org/abs/2002.06470)
+- **[Theory]** Bobby He, Balaji Lakshminarayanan, Yee Whye Teh. *Bayesian Deep Ensembles via the Neural Tangent Kernel.* NeurIPS, 2020. — [arXiv:2007.05864](https://arxiv.org/abs/2007.05864)
+- **[Theory]** Francesco D'Angelo, Vincent Fortuin. *Repulsive Deep Ensembles are Bayesian.* NeurIPS, 2021. — [arXiv:2106.11642](https://arxiv.org/abs/2106.11642)
+- **[Theory]** Veit Wild, Sahra Ghalebikesabi, Dino Sejdinovic, Jeremias Knoblauch. *A Rigorous Link between Deep Ensembles and (Variational) Bayesian Methods.* NeurIPS, 2023. — [arXiv:2305.15027](https://arxiv.org/abs/2305.15027)
+- **[Measurement]** Ian Osband, Zheng Wen, Seyed Mohammad Asghari, Vikranth Dwaracherla, Botao Hao, Morteza Ibrahimi, Dieterich Lawson, Xiuyuan Lu, Brendan O'Donoghue, Benjamin Van Roy. *The Neural Testbed: Evaluating Joint Predictions.* NeurIPS, 2022. — [arXiv:2110.04629](https://arxiv.org/abs/2110.04629) — [DOI](https://doi.org/10.52202/068431-0912)
+- **[Ablation]** Taiga Abe, Estefany Kelly Buchanan, Geoff Pleiss, Richard Zemel, John P. Cunningham. *Deep Ensembles Work, But Are They Necessary?* NeurIPS, 2022. — [arXiv:2202.06985](https://arxiv.org/abs/2202.06985) — [DOI](https://doi.org/10.52202/068431-2438)
+- **[Confound]** Seth Nabarro, Stoil Ganev, Adrià Garriga-Alonso, Vincent Fortuin, Mark van der Wilk, Laurence Aitchison. *Data Augmentation in Bayesian Neural Networks and the Cold Posterior Effect.* UAI, 2022. — [arXiv:2106.05586](https://arxiv.org/abs/2106.05586)
+- **[Diversity]** Stanislav Fort, Huiyi Hu, Balaji Lakshminarayanan. *Deep Ensembles: A Loss Landscape Perspective.* 2019. — [arXiv:1912.02757](https://arxiv.org/abs/1912.02757)
 - **[Survey/Position]** Theodore Papamarkou, Maria Skoularidou, Konstantina Palla, Laurence Aitchison, Julyan Arbel, David Dunson, Maurizio Filippone, Vincent Fortuin, Philipp Hennig, José Miguel Hernández-Lobato, Aliaksandr Hubin, Alexander Immer, Theofanis Karaletsos, Mohammad Emtiyaz Khan, Agustinus Kristiadi, Yingzhen Li, Stephan Mandt, Christopher Nemeth, Michael A. Osborne, Tim G. J. Rudner, David Rügamer, Yee Whye Teh, Max Welling, Andrew Gordon Wilson, Ruqi Zhang. *Position: Bayesian Deep Learning is Needed in the Age of Large-Scale AI.* ICML, 2024.
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

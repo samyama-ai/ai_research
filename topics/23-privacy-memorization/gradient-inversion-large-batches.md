@@ -4,10 +4,11 @@ title: "Gradient Inversion at Realistic Federated Batch Sizes"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gradient Inversion at Realistic Federated Batch Sizes
@@ -97,6 +98,8 @@ The central obstruction is **confounded measurement compounded by non-identifiab
 - **LLM federated fine-tuning**: whether LoRA updates leak more than full updates, since the low-rank factor is small relative to the sequence. Early work exists; the batch-size curve is not established. *(frontier — verify)*
 - **Auditing framing**: treating gradient inversion as a lower bound for empirical DP auditing rather than as an attack in itself.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2024) on *Recent advances on federated learning: A systematic survey* ([DOI](https://doi.org/10.1016/j.neucom.2024.128019)); and Guan et al. (2024) on *Federated learning for medical image analysis: A survey* ([DOI](https://doi.org/10.1016/j.patcog.2024.110424)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at what $B$ does an honest-but-curious attack stop extracting *any* information beyond its prior?
@@ -111,18 +114,20 @@ Report $B^* = \min\{B : \Delta(B) < 0.05 \text{ with } 95\% \text{ CI excluding 
 
 ## 9. Key References
 
-- **[Foundational]** Zhu, Liu, Han. *Deep Leakage from Gradients.* NeurIPS 2019. — arXiv:1906.08935
-- **[Foundational]** Geiping, Bauermeister, Dröge, Moeller. *Inverting Gradients — How easy is it to break privacy in federated learning?* NeurIPS 2020. — arXiv:2003.14053
-- **[SOTA, honest-but-curious]** Yin, Mallya, Vahdat, Alvarez, Kautz, Molchanov. *See through Gradients: Image Batch Recovery via GradInversion.* CVPR 2021. — arXiv:2104.07586
-- **[SOTA, malicious]** Fowl, Geiping, Czaja, Goldblum, Goldstein. *Robbing the Fed: Directly Obtaining Private Data in Federated Learning with Modified Models.* ICLR 2022. — arXiv:2110.13057
-- **[SOTA, malicious]** Wen, Geiping, Fowl, Goldblum, Goldstein. *Fishing for User Data in Large-Batch Federated Learning via Gradient Magnification.* ICML 2022. — arXiv:2202.00580
-- **[Ablation]** Huang, Gupta, Song, Li, Arora. *Evaluating Gradient Inversion Attacks and Defenses in Federated Learning.* NeurIPS 2021. — arXiv:2112.00059
-- **[Theory]** Zhu, Blaschko. *R-GAP: Recursive Gradient Attack on Privacy.* ICLR 2021. — arXiv:2010.07733
-- **[FedAvg]** Dimitrov, Balunović, Konstantinov, Vechev. *Data Leakage in Federated Averaging.* TMLR 2022. — arXiv:2206.12395
-- **[Text]** Balunović, Dimitrov, Jovanović, Vechev. *LAMP: Extracting Text from Gradients with Language Model Priors.* NeurIPS 2022. — arXiv:2202.08827
-- **[Aggregation]** Kariyappa, Guo, Maeng, Xiong, Suh, Qureshi, Lee. *Cocktail Party Attack: Breaking Aggregation-Based Privacy in Federated Learning using Independent Component Analysis.* ICML 2023.
-- **[Defence audit]** Yue, Klabjan, et al. *Gradient Obfuscation Gives a False Sense of Security in Federated Learning.* USENIX Security 2023.
-- **[Survey]** Kairouz, McMahan, et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in ML, 2021. — arXiv:1912.04977
+- **[Foundational]** Zhu, Liu, Han. *Deep Leakage from Gradients.* NeurIPS 2019. — [arXiv:1906.08935](https://arxiv.org/abs/1906.08935)
+- **[Foundational]** Geiping, Bauermeister, Dröge, Moeller. *Inverting Gradients — How easy is it to break privacy in federated learning?* NeurIPS 2020. — [arXiv:2003.14053](https://arxiv.org/abs/2003.14053)
+- **[SOTA, honest-but-curious]** Yin, Mallya, Vahdat, Alvarez, Kautz, Molchanov. *See through Gradients: Image Batch Recovery via GradInversion.* CVPR 2021. — [arXiv:2104.07586](https://arxiv.org/abs/2104.07586) — [DOI](https://doi.org/10.1109/cvpr46437.2021.01607)
+- **[SOTA, malicious]** Fowl, Geiping, Czaja, Goldblum, Goldstein. *Robbing the Fed: Directly Obtaining Private Data in Federated Learning with Modified Models.* ICLR 2022. — [arXiv:2110.13057](https://arxiv.org/abs/2110.13057)
+- **[SOTA, malicious]** Wen, Geiping, Fowl, Goldblum, Goldstein. *Fishing for User Data in Large-Batch Federated Learning via Gradient Magnification.* ICML 2022. — [arXiv:2202.00580](https://arxiv.org/abs/2202.00580)
+- **[Ablation]** Huang, Gupta, Song, Li, Arora. *Evaluating Gradient Inversion Attacks and Defenses in Federated Learning.* NeurIPS 2021. — [arXiv:2112.00059](https://arxiv.org/abs/2112.00059)
+- **[Theory]** Zhu, Blaschko. *R-GAP: Recursive Gradient Attack on Privacy.* ICLR 2021. — [arXiv:2010.07733](https://arxiv.org/abs/2010.07733)
+- **[FedAvg]** Dimitrov, Balunović, Konstantinov, Vechev. *Data Leakage in Federated Averaging.* TMLR 2022. — [arXiv:2206.12395](https://arxiv.org/abs/2206.12395)
+- **[Text]** Balunović, Dimitrov, Jovanović, Vechev. *LAMP: Extracting Text from Gradients with Language Model Priors.* NeurIPS 2022. — [arXiv:2202.08827](https://arxiv.org/abs/2202.08827) — [DOI](https://doi.org/10.52202/068431-0555)
+- **[Aggregation]** Kariyappa, Guo, Maeng, Xiong, Suh, Qureshi, Lee. *Cocktail Party Attack: Breaking Aggregation-Based Privacy in Federated Learning using Independent Component Analysis.* ICML 2023 — [arXiv:2209.05578](https://arxiv.org/abs/2209.05578)
+- **[Defence audit]** Yue, Klabjan, et al. *Gradient Obfuscation Gives a False Sense of Security in Federated Learning.* USENIX Security 2023 — [arXiv:2206.04055](https://arxiv.org/abs/2206.04055)
+- **[Survey]** Kairouz, McMahan, et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in ML, 2021. — [arXiv:1912.04977](https://arxiv.org/abs/1912.04977) — [DOI](https://doi.org/10.1561/2200000083)
+- **[SOTA]** Bingyan Liu, Nuoyan Lv, et al.. *Recent advances on federated learning: A systematic survey.* 2024. — [DOI](https://doi.org/10.1016/j.neucom.2024.128019)
+- **[SOTA]** Hao Guan, Pew‐Thian Yap, et al.. *Federated learning for medical image analysis: A survey.* 2024. — [DOI](https://doi.org/10.1016/j.patcog.2024.110424)
 
 ## 10. Worked Example
 

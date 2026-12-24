@@ -4,10 +4,11 @@ title: "Arithmetic Intensity Limits of Mixture-of-Experts Routing"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Arithmetic Intensity Limits of Mixture-of-Experts Routing
@@ -87,6 +88,8 @@ Secondary: absent ground truth for the counterfactual. There is no way to ask "w
 - **Router regularization targeting the histogram directly** rather than an entropy surrogate — loss-free balancing via per-expert bias adjustment (DeepSeek-V3) is the deployed instance.
 - **Theory of routing capacity** connecting router entropy to achievable batching remains essentially unstaffed. This is the gap.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** How much of the MoE efficiency loss is arithmetic intensity, as opposed to all-to-all and routing overhead?
@@ -99,21 +102,23 @@ Secondary: absent ground truth for the counterfactual. There is no way to ask "w
 
 ## 9. Key References
 
-- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** S. Williams, A. Waterman, D. Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* Communications of the ACM 52(4), 2009.
-- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — arXiv:2101.03961
-- **[SOTA]** T. Gale, D. Narayanan, M. Zaharia, B. Zoph. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys 2023. — arXiv:2211.15841
-- **[SOTA]** C. Hwang, W. Cui, Y. Xiong, Z. Yang, Z. Liu, H. Hu, Z. Wang, R. Salas, J. Jose, P. Ram, J. Chau, P. Cheng, F. Yang, M. Yang, Y. Xiong. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys 2023. — arXiv:2206.03382
-- **[SOTA]** Y. Zhou, T. Lei, H. Liu, N. Du, Y. Huang, V. Zhao, A. Dai, Z. Chen, Q. Le, J. Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — arXiv:2202.09368
-- **[SOTA]** R. Pope, S. Douglas, A. Chowdhery, J. Devlin, J. Bradbury, A. Levskaya, J. Heek, K. Xiao, S. Agrawal, J. Dean. *Efficiently Scaling Transformer Inference.* MLSys 2023. — arXiv:2211.05102
-- **[Systems]** D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, Z. Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR 2021. — arXiv:2006.16668
-- **[Systems]** J. He, J. Zhai, T. Antunes, H. Wang, F. Luo, S. Shi, Q. Li. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP 2022.
-- **[Scaling]** A. Clark, D. de las Casas, A. Guy, A. Mensch, M. Paganini, J. Hoffmann, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[Scaling]** J. Krajewski, J. Ludziejewski, K. Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — arXiv:2402.07871
-- **[Model]** D. Dai, C. Deng, C. Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — arXiv:2401.06066
-- **[Model]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Model]** A. Q. Jiang, A. Sablayrolles, A. Roux, et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Kernel]** S. Tan, Y. Shen, R. Panda, A. Courville. *Scattered Mixture-of-Experts Implementation.* 2024. — arXiv:2403.08245
+- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** S. Williams, A. Waterman, D. Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* Communications of the ACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** T. Gale, D. Narayanan, M. Zaharia, B. Zoph. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[SOTA]** C. Hwang, W. Cui, Y. Xiong, Z. Yang, Z. Liu, H. Hu, Z. Wang, R. Salas, J. Jose, P. Ram, J. Chau, P. Cheng, F. Yang, M. Yang, Y. Xiong. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys 2023. — [arXiv:2206.03382](https://arxiv.org/abs/2206.03382)
+- **[SOTA]** Y. Zhou, T. Lei, H. Liu, N. Du, Y. Huang, V. Zhao, A. Dai, Z. Chen, Q. Le, J. Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[SOTA]** R. Pope, S. Douglas, A. Chowdhery, J. Devlin, J. Bradbury, A. Levskaya, J. Heek, K. Xiao, S. Agrawal, J. Dean. *Efficiently Scaling Transformer Inference.* MLSys 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[Systems]** D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, Z. Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Systems]** J. He, J. Zhai, T. Antunes, H. Wang, F. Luo, S. Shi, Q. Li. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP 2022 — [DOI](https://doi.org/10.1145/3503221.3508418)
+- **[Scaling]** A. Clark, D. de las Casas, A. Guy, A. Mensch, M. Paganini, J. Hoffmann, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Scaling]** J. Krajewski, J. Ludziejewski, K. Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Model]** D. Dai, C. Deng, C. Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Model]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Model]** A. Q. Jiang, A. Sablayrolles, A. Roux, et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Kernel]** S. Tan, Y. Shen, R. Panda, A. Courville. *Scattered Mixture-of-Experts Implementation.* 2024. — [arXiv:2403.08245](https://arxiv.org/abs/2403.08245)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Attention Entropy Regularization for Training Stability"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Entropy Regularization for Training Stability
@@ -104,16 +105,16 @@ Compounding this: the measurement is not free under FlashAttention, the failure 
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[SOTA]** Zhai, Likhomanenko, Littwin, Busbridge, Ramapuram, Zhang, Gu, Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — arXiv:2303.06296
-- **[SOTA]** Wortsman, Liu, Xiao, Everett, Alemi, Adlam, Co-Reyes, Gur, Kumar, Novak, Pennington, Sohl-Dickstein, Xu, Lee, Gilmer, Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[SOTA]** Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — arXiv:2302.05442
-- **[Foundational]** Henry, Dachapally, Pawar, Chen. *Query-Key Normalization for Transformers.* Findings of EMNLP, 2020. — arXiv:2010.04245
-- **[Theory]** Dong, Cordonnier, Loukas. *Attention is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML, 2021. — arXiv:2103.03404
-- **[Counter-evidence]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Counter-evidence]** Gu, Pagliardini, Jaggi, et al. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025.
-- **[Related]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — arXiv:2306.12929
-- **[Related]** Attanasio, Nozza, Hovy, Baralis. *Entropy-based Attention Regularization Frees Unintended Bias Mitigation from Lists.* Findings of ACL, 2022.
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[SOTA]** Zhai, Likhomanenko, Littwin, Busbridge, Ramapuram, Zhang, Gu, Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[SOTA]** Wortsman, Liu, Xiao, Everett, Alemi, Adlam, Co-Reyes, Gur, Kumar, Novak, Pennington, Sohl-Dickstein, Xu, Lee, Gilmer, Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — [arXiv:2302.05442](https://arxiv.org/abs/2302.05442)
+- **[Foundational]** Henry, Dachapally, Pawar, Chen. *Query-Key Normalization for Transformers.* Findings of EMNLP, 2020. — [arXiv:2010.04245](https://arxiv.org/abs/2010.04245) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.379)
+- **[Theory]** Dong, Cordonnier, Loukas. *Attention is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML, 2021. — [arXiv:2103.03404](https://arxiv.org/abs/2103.03404)
+- **[Counter-evidence]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Counter-evidence]** Gu, Pagliardini, Jaggi, et al. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025 — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[Related]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[Related]** Attanasio, Nozza, Hovy, Baralis. *Entropy-based Attention Regularization Frees Unintended Bias Mitigation from Lists.* Findings of ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.88)
 
 ## 10. Worked Example
 

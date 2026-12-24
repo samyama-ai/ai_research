@@ -4,10 +4,11 @@ title: "Differential Privacy Cost of Adapter Tuning"
 topic: 13-parameter-efficient-adaptation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Differential Privacy Cost of Adapter Tuning
@@ -85,6 +86,8 @@ $$w_{t+1} = w_t - \eta_t \frac{1}{B}\Big(\sum_{i \in B_t} \bar g_i + \mathcal{N}
 - One-run auditing applied per-parameterization, to measure whether adapters have *smaller realized* $\varepsilon$ than the analytic bound. *(frontier — verify.)*
 - DP-adjacent alternatives: private synthetic-data generation then non-private adapter tuning; DP in-context learning with per-example privacy (Wu et al., 2023). *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed $\varepsilon$ and matched tuning budget, is trainable-parameter count a first-order driver of DP fine-tuning utility?
@@ -97,18 +100,19 @@ $$w_{t+1} = w_t - \eta_t \frac{1}{B}\Big(\sum_{i \in B_t} \bar g_i + \mathcal{N}
 
 ## 9. Key References
 
-- **[Foundational]** M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, L. Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- **[Foundational]** R. Bassily, A. Smith, A. Thakurta. *Private Empirical Risk Minimization: Efficient Algorithms and Tight Error Bounds.* FOCS, 2014. — arXiv:1405.7085
-- **[SOTA]** X. Li, F. Tramèr, P. Liang, T. Hashimoto. *Large Language Models Can Be Strong Differentially Private Learners.* ICLR, 2022. — arXiv:2110.05679
-- **[SOTA]** D. Yu, S. Naik, A. Backurs, S. Gopi, H. A. Inan, G. Kamath, J. Kulkarni, Y. T. Lee, A. Manoel, L. Wutschitz, S. Yekhanin, H. Zhang. *Differentially Private Fine-tuning of Language Models.* ICLR, 2022. — arXiv:2110.06500
-- **[SOTA]** Z. Bu, Y.-X. Wang, S. Zha, G. Karypis. *Differentially Private Bias-Term Fine-tuning of Foundation Models.* ICML, 2024. — arXiv:2210.00036
-- **[SOTA]** S. De, L. Berrada, J. Hayes, S. L. Smith, B. Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* 2022. — arXiv:2204.13650
-- **[Method]** T. Sander, P. Stock, A. Sablayrolles. *TAN Without a Burn: Scaling Laws of DP-SGD.* ICML, 2023. — arXiv:2210.03403
-- **[Method]** N. Papernot, T. Steinke. *Hyperparameter Tuning with Renyi Differential Privacy.* ICLR, 2022. — arXiv:2110.03620
-- **[Method]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[Theory]** A. Ganesh, M. Haghifam, M. Nasr, S. Oh, T. Steinke, O. Thakkar, A. Thakurta, L. Wang. *Why Is Public Pretraining Necessary for Private Model Training?* ICML, 2023. — arXiv:2302.09483
-- **[Accounting]** L. Chua, B. Ghazi, P. Kamath, R. Kumar, P. Manurangsi, A. Sinha, C. Zhang. *How Private are DP-SGD Implementations?* ICML, 2024. — arXiv:2403.17673
-- **[Survey]** F. Tramèr, D. Boneh. *Differentially Private Learning Needs Better Features (or Much More Data).* ICLR, 2021. — arXiv:2011.11660
+- **[Foundational]** M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, L. Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[Foundational]** R. Bassily, A. Smith, A. Thakurta. *Private Empirical Risk Minimization: Efficient Algorithms and Tight Error Bounds.* FOCS, 2014. — [arXiv:1405.7085](https://arxiv.org/abs/1405.7085)
+- **[SOTA]** X. Li, F. Tramèr, P. Liang, T. Hashimoto. *Large Language Models Can Be Strong Differentially Private Learners.* ICLR, 2022. — [arXiv:2110.05679](https://arxiv.org/abs/2110.05679)
+- **[SOTA]** D. Yu, S. Naik, A. Backurs, S. Gopi, H. A. Inan, G. Kamath, J. Kulkarni, Y. T. Lee, A. Manoel, L. Wutschitz, S. Yekhanin, H. Zhang. *Differentially Private Fine-tuning of Language Models.* ICLR, 2022. — [arXiv:2110.06500](https://arxiv.org/abs/2110.06500) — [DOI](https://doi.org/10.29012/jpc.880)
+- **[SOTA]** Z. Bu, Y.-X. Wang, S. Zha, G. Karypis. *Differentially Private Bias-Term Fine-tuning of Foundation Models.* ICML, 2024. — [arXiv:2210.00036](https://arxiv.org/abs/2210.00036)
+- **[SOTA]** S. De, L. Berrada, J. Hayes, S. L. Smith, B. Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* 2022. — [arXiv:2204.13650](https://arxiv.org/abs/2204.13650)
+- **[Method]** T. Sander, P. Stock, A. Sablayrolles. *TAN Without a Burn: Scaling Laws of DP-SGD.* ICML, 2023. — [arXiv:2210.03403](https://arxiv.org/abs/2210.03403)
+- **[Method]** N. Papernot, T. Steinke. *Hyperparameter Tuning with Renyi Differential Privacy.* ICLR, 2022. — [arXiv:2110.03620](https://arxiv.org/abs/2110.03620)
+- **[Method]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[Theory]** A. Ganesh, M. Haghifam, M. Nasr, S. Oh, T. Steinke, O. Thakkar, A. Thakurta, L. Wang. *Why Is Public Pretraining Necessary for Private Model Training?* ICML, 2023. — [arXiv:2302.09483](https://arxiv.org/abs/2302.09483)
+- **[Accounting]** L. Chua, B. Ghazi, P. Kamath, R. Kumar, P. Manurangsi, A. Sinha, C. Zhang. *How Private are DP-SGD Implementations?* ICML, 2024. — [arXiv:2403.17673](https://arxiv.org/abs/2403.17673)
+- **[Survey]** F. Tramèr, D. Boneh. *Differentially Private Learning Needs Better Features (or Much More Data).* ICLR, 2021. — [arXiv:2011.11660](https://arxiv.org/abs/2011.11660)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

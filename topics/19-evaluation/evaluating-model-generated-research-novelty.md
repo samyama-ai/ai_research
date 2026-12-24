@@ -4,10 +4,11 @@ title: "Evaluating Scientific Novelty of Model-Generated Research"
 topic: 19-evaluation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Evaluating Scientific Novelty of Model-Generated Research
@@ -104,6 +105,8 @@ Two specific obstructions follow:
 - **Science-of-science groups (Northwestern, Chicago, Michigan)** — repairing CD-index and atypicality measures against coverage artifacts; directly relevant since these are the only novelty measures with decades of validation.
 - **Registered-report and consistency-experiment designs at ML venues** — several 2025–2026 conferences ran or planned reviewer-consistency arms *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schmidgall et al. (2025) on *Agent Laboratory: Using LLM Agents as Research Assistants* ([DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.320)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does *any* current novelty instrument have reliability above reviewer noise on model-generated ideas?
@@ -118,20 +121,21 @@ Two specific obstructions follow:
 
 ## 9. Key References
 
-- **[Foundational]** Brian Uzzi, Satyam Mukherjee, Michael Stringer, Ben Jones. *Atypical Combinations and Scientific Impact.* Science, 2013.
-- **[Foundational]** Russell Funk, Jason Owen-Smith. *A Dynamic Network Measure of Technological Change.* Management Science, 2017.
-- **[SOTA]** Chenglei Si, Diyi Yang, Tatsunori Hashimoto. *Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers.* ICLR 2025. — arXiv:2409.04109
-- **[SOTA]** Chenglei Si, Tatsunori Hashimoto, Diyi Yang. *The Ideation–Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas.* 2025. (identifier omitted — verify)
-- **[Systems]** Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob Foerster, Jeff Clune, David Ha. *The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery.* 2024. — arXiv:2408.06292
-- **[Systems]** Yutaro Yamada et al. *The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search.* 2025. — arXiv:2504.08066
-- **[Measurement]** Corinna Cortes, Neil D. Lawrence. *Inconsistency in Conference Peer Review: Revisiting the 2014 NeurIPS Experiment.* 2021. — arXiv:2109.09774
-- **[Measurement]** Alina Beygelzimer, Yann Dauphin, Percy Liang, Jennifer Wortman Vaughan. *Has the Machine Learning Review Process Become More Arbitrary as the Field Has Grown? The NeurIPS 2021 Consistency Experiment.* 2023. — arXiv:2306.03262
-- **[Empirical]** Michael Park, Erin Leahey, Russell Funk. *Papers and Patents Are Becoming Less Disruptive Over Time.* Nature, 2023.
-- **[Empirical]** Jian Wang, Reinhilde Veugelers, Paula Stephan. *Bias Against Novelty in Science: A Cautionary Tale for Users of Bibliometric Indicators.* Research Policy, 2017.
-- **[Method]** Qingyun Wang et al. *SciMON: Scientific Inspiration Machines Optimized for Novelty.* ACL 2024. — arXiv:2305.14259
-- **[Method]** Jinheon Baek et al. *ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models.* NAACL 2025. — arXiv:2404.07738
-- **[Related]** Weijia Shi et al. *Detecting Pretraining Data from Large Language Models.* ICLR 2024. — arXiv:2310.16789
-- **[Related]** Weixin Liang et al. *Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis.* NEJM AI, 2024. — arXiv:2310.01783
+- **[Foundational]** Brian Uzzi, Satyam Mukherjee, Michael Stringer, Ben Jones. *Atypical Combinations and Scientific Impact.* Science, 2013 — [DOI](https://doi.org/10.1126/science.1240474)
+- **[Foundational]** Russell Funk, Jason Owen-Smith. *A Dynamic Network Measure of Technological Change.* Management Science, 2017 — [DOI](https://doi.org/10.1287/mnsc.2015.2366)
+- **[SOTA]** Chenglei Si, Diyi Yang, Tatsunori Hashimoto. *Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers.* ICLR 2025. — [arXiv:2409.04109](https://arxiv.org/abs/2409.04109)
+- **[SOTA]** Chenglei Si, Tatsunori Hashimoto, Diyi Yang. *The Ideation–Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas.* 2025. (identifier omitted — verify) — [arXiv:2506.20803](https://arxiv.org/abs/2506.20803)
+- **[Systems]** Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob Foerster, Jeff Clune, David Ha. *The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery.* 2024. — [arXiv:2408.06292](https://arxiv.org/abs/2408.06292)
+- **[Systems]** Yutaro Yamada et al. *The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search.* 2025. — [arXiv:2504.08066](https://arxiv.org/abs/2504.08066)
+- **[Measurement]** Corinna Cortes, Neil D. Lawrence. *Inconsistency in Conference Peer Review: Revisiting the 2014 NeurIPS Experiment.* 2021. — [arXiv:2109.09774](https://arxiv.org/abs/2109.09774)
+- **[Measurement]** Alina Beygelzimer, Yann Dauphin, Percy Liang, Jennifer Wortman Vaughan. *Has the Machine Learning Review Process Become More Arbitrary as the Field Has Grown? The NeurIPS 2021 Consistency Experiment.* 2023. — [arXiv:2306.03262](https://arxiv.org/abs/2306.03262)
+- **[Empirical]** Michael Park, Erin Leahey, Russell Funk. *Papers and Patents Are Becoming Less Disruptive Over Time.* Nature, 2023 — [DOI](https://doi.org/10.1038/s41586-022-05543-x)
+- **[Empirical]** Jian Wang, Reinhilde Veugelers, Paula Stephan. *Bias Against Novelty in Science: A Cautionary Tale for Users of Bibliometric Indicators.* Research Policy, 2017 — [DOI](https://doi.org/10.1016/j.respol.2017.06.006)
+- **[Method]** Qingyun Wang et al. *SciMON: Scientific Inspiration Machines Optimized for Novelty.* ACL 2024. — [arXiv:2305.14259](https://arxiv.org/abs/2305.14259) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.18)
+- **[Method]** Jinheon Baek et al. *ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models.* NAACL 2025. — [arXiv:2404.07738](https://arxiv.org/abs/2404.07738)
+- **[Related]** Weijia Shi et al. *Detecting Pretraining Data from Large Language Models.* ICLR 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[Related]** Weixin Liang et al. *Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis.* NEJM AI, 2024. — [arXiv:2310.01783](https://arxiv.org/abs/2310.01783) — [DOI](https://doi.org/10.1056/aioa2400196)
+- **[SOTA]** Samuel Schmidgall, Yusheng Su, et al.. *Agent Laboratory: Using LLM Agents as Research Assistants.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.320)
 
 ## 10. Worked Example
 

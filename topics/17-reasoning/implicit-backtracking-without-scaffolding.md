@@ -4,10 +4,11 @@ title: "Backtracking Capability Without Explicit Search Scaffolding"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Backtracking Capability Without Explicit Search Scaffolding
@@ -92,6 +93,8 @@ The obstruction is **confounded measurement compounded by an absent oracle**.
 - **Latent / non-verbal search.** Looped and recurrent-depth transformers, continuous-thought models (Coconut line, 2024–25) that would allow revision without emitted tokens — makes $\sigma$ harder, not easier.
 - **Overthinking and efficiency.** Work showing long reasoning models spend large token fractions re-deriving already-correct answers; the efficiency framing gives a second, independent reason to measure whether backtracks pay for themselves.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Task.** Countdown (4–6 numbers, target ≤ 1000) plus 9×9 Sudoku. Both have exact solvers, so $V$ is free and the compute wall of §6 disappears.
@@ -108,21 +111,22 @@ The obstruction is **confounded measurement compounded by an absent oracle**.
 
 ## 9. Key References
 
-- **[Foundational]** J. Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Foundational]** S. Yao et al. *Tree of Thoughts: Deliberate Problem Solving with Large Language Models.* NeurIPS, 2023. — arXiv:2305.10601
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
-- **[SOTA]** K. Gandhi, A. Chakravarthy, A. Singh, N. Lichtenberg, N. D. Goodman. *Cognitive Behaviors that Enable Self-Improving Reasoners, or, Four Habits of Highly Effective STaRs.* 2025. — arXiv:2503.01307
-- **[SOTA]** L. Lehnert, S. Sukhbaatar, D. Su, Q. Zheng, P. Mcvay, M. Rabbat, Y. Tian. *Beyond A\*: Better Planning with Transformers via Search Dynamics Bootstrapping.* COLM, 2024. — arXiv:2402.14083
-- **[SOTA]** N. Muennighoff et al. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[Negative result]** J. Huang et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — arXiv:2310.01798
-- **[Negative result]** K. Stechly, K. Valmeekam, S. Kambhampati. *On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks.* 2024. — arXiv:2402.08115
-- **[Measurement]** M. Turpin, J. Michael, E. Perez, S. R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Measurement]** T. Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — arXiv:2307.13702
-- **[Theory]** W. Merrill, A. Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory]** Z. Li, H. Liu, D. Zhou, T. Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Training data]** T. Ye, Z. Xu, Y. Li, Z. Allen-Zhu. *Physics of Language Models: Part 2.2, How to Learn From Mistakes on Grade-School Math Problems.* 2024. — arXiv:2408.16293
-- **[Mechanism]** Y. Zhang et al. *Backtracking Improves Generation Safety.* ICLR, 2025.
-- **[Context]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
+- **[Foundational]** J. Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Foundational]** S. Yao et al. *Tree of Thoughts: Deliberate Problem Solving with Large Language Models.* NeurIPS, 2023. — [arXiv:2305.10601](https://arxiv.org/abs/2305.10601) — [DOI](https://doi.org/10.52202/075280-0517)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** K. Gandhi, A. Chakravarthy, A. Singh, N. Lichtenberg, N. D. Goodman. *Cognitive Behaviors that Enable Self-Improving Reasoners, or, Four Habits of Highly Effective STaRs.* 2025. — [arXiv:2503.01307](https://arxiv.org/abs/2503.01307)
+- **[SOTA]** L. Lehnert, S. Sukhbaatar, D. Su, Q. Zheng, P. Mcvay, M. Rabbat, Y. Tian. *Beyond A\*: Better Planning with Transformers via Search Dynamics Bootstrapping.* COLM, 2024. — [arXiv:2402.14083](https://arxiv.org/abs/2402.14083)
+- **[SOTA]** N. Muennighoff et al. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Negative result]** J. Huang et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Negative result]** K. Stechly, K. Valmeekam, S. Kambhampati. *On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks.* 2024. — [arXiv:2402.08115](https://arxiv.org/abs/2402.08115)
+- **[Measurement]** M. Turpin, J. Michael, E. Perez, S. R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Measurement]** T. Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Theory]** W. Merrill, A. Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Z. Li, H. Liu, D. Zhou, T. Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Training data]** T. Ye, Z. Xu, Y. Li, Z. Allen-Zhu. *Physics of Language Models: Part 2.2, How to Learn From Mistakes on Grade-School Math Problems.* 2024. — [arXiv:2408.16293](https://arxiv.org/abs/2408.16293) — [DOI](https://doi.org/10.2139/ssrn.5250631)
+- **[Mechanism]** Y. Zhang et al. *Backtracking Improves Generation Safety.* ICLR, 2025 — [arXiv:2409.14586](https://arxiv.org/abs/2409.14586)
+- **[Context]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Knowledge Graph versus Vector Retrieval for Global Questions"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Knowledge Graph versus Vector Retrieval for Global Questions
@@ -102,15 +103,15 @@ $\mathcal{C}$ is the set of communities from a clustering (Leiden) of the extrac
 
 ## 9. Key References
 
-- **[SOTA]** Darren Edge, Ha Trinh, Newman Cheng, Joshua Bradley, Alex Chao, Apurva Mody, Steven Truitt, Jonathan Larson. *From Local to Global: A Graph RAG Approach to Query-Focused Summarization.* 2024. — arXiv:2404.16130
-- **[Foundational]** Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval.* ICLR 2024. — arXiv:2401.18059
-- **[SOTA]** Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* NeurIPS 2024. — arXiv:2405.14831
-- **[SOTA]** Bernal Jiménez Gutiérrez, Yiheng Shu, Weijian Qi, Sizhe Zhou, Yu Su. *From RAG to Memory: Non-Parametric Continual Learning for Large Language Models.* 2025. — arXiv:2502.14802
-- **[SOTA]** Zirui Guo, Lianghao Xia, Yanhua Yu, Tu Ao, Chao Huang. *LightRAG: Simple and Fast Retrieval-Augmented Generation.* 2024. — arXiv:2410.05779
-- **[Survey]** Boci Peng, Yun Zhu, Yongchao Liu, Xiaohe Bo, Haizhou Shi, Chuntao Hong, Yan Zhang, Siliang Tang. *Graph Retrieval-Augmented Generation: A Survey.* 2024. — arXiv:2408.08921
-- **[Foundational]** Lianmin Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2306.05685
-- **[Foundational]** V. A. Traag, L. Waltman, N. J. van Eck. *From Louvain to Leiden: guaranteeing well-connected communities.* Scientific Reports 9, 5233, 2019.
-- **[Foundational]** Patrick Lewis et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS 2020. — arXiv:2005.11401
+- **[SOTA]** Darren Edge, Ha Trinh, Newman Cheng, Joshua Bradley, Alex Chao, Apurva Mody, Steven Truitt, Jonathan Larson. *From Local to Global: A Graph RAG Approach to Query-Focused Summarization.* 2024. — [arXiv:2404.16130](https://arxiv.org/abs/2404.16130) — [DOI](https://doi.org/10.4230/oasics.spacechi.2025.18)
+- **[Foundational]** Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval.* ICLR 2024. — [arXiv:2401.18059](https://arxiv.org/abs/2401.18059)
+- **[SOTA]** Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* NeurIPS 2024. — [arXiv:2405.14831](https://arxiv.org/abs/2405.14831) — [DOI](https://doi.org/10.52202/079017-1902)
+- **[SOTA]** Bernal Jiménez Gutiérrez, Yiheng Shu, Weijian Qi, Sizhe Zhou, Yu Su. *From RAG to Memory: Non-Parametric Continual Learning for Large Language Models.* 2025. — [arXiv:2502.14802](https://arxiv.org/abs/2502.14802)
+- **[SOTA]** Zirui Guo, Lianghao Xia, Yanhua Yu, Tu Ao, Chao Huang. *LightRAG: Simple and Fast Retrieval-Augmented Generation.* 2024. — [arXiv:2410.05779](https://arxiv.org/abs/2410.05779) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.568)
+- **[Survey]** Boci Peng, Yun Zhu, Yongchao Liu, Xiaohe Bo, Haizhou Shi, Chuntao Hong, Yan Zhang, Siliang Tang. *Graph Retrieval-Augmented Generation: A Survey.* 2024. — [arXiv:2408.08921](https://arxiv.org/abs/2408.08921) — [DOI](https://doi.org/10.1145/3777378)
+- **[Foundational]** Lianmin Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[Foundational]** V. A. Traag, L. Waltman, N. J. van Eck. *From Louvain to Leiden: guaranteeing well-connected communities.* Scientific Reports 9, 5233, 2019 — [DOI](https://doi.org/10.1038/s41598-019-41695-z)
+- **[Foundational]** Patrick Lewis et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS 2020. — [arXiv:2005.11401](https://arxiv.org/abs/2005.11401)
 
 ## 10. Worked Example
 

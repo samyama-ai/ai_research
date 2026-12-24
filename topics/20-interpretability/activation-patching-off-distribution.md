@@ -4,10 +4,11 @@ title: "Off-Distribution Artifacts of Activation Patching"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Off-Distribution Artifacts of Activation Patching
@@ -109,18 +110,18 @@ Second obstruction: **confounded measurement**. Any change to the corruption met
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — arXiv:2211.00593
-- **[SOTA]** Fred Zhang, Neel Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR, 2024. — arXiv:2309.16042
-- **[SOTA]** Aleksandar Makelov, Georg Lange, Neel Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[SOTA]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences Between Causality-Based Localization and Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[SOTA]** Joseph Miller, Bilal Chughtai, William Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM, 2024. — arXiv:2407.08734
-- **[Method]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — arXiv:2304.14997
-- **[Method]** János Kramár, Tom Lieberum, Rohin Shah, Neel Nanda. *AtP\*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components.* 2024. — arXiv:2403.00745
-- **[Method]** Nicholas Goldowsky-Dill, Chris MacLeod, Lucas Sato, Aryaman Arora. *Localizing Model Behavior with Path Patching.* 2023. — arXiv:2304.05969
-- **[Survey]** Stefan Heimersheim, Neel Nanda. *How to Use and Interpret Activation Patching.* 2024. — arXiv:2404.15255
-- **[Related]** Dan Friedman, Andrew Lampinen, Lucas Dixon, Danqi Chen, Asma Ghandeharioun. *Interpretability Illusions in the Generalization of Simplified Models.* ICML, 2024. — arXiv:2312.03656
-- **[Benchmark]** Jing Huang, Zhengxuan Wu, Christopher Potts, Mor Geva, Atticus Geiger. *RAVEL: Evaluating Interpretability Methods on Disentangling Language Model Representations.* ACL, 2024. — arXiv:2402.17700
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Fred Zhang, Neel Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR, 2024. — [arXiv:2309.16042](https://arxiv.org/abs/2309.16042)
+- **[SOTA]** Aleksandar Makelov, Georg Lange, Neel Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[SOTA]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences Between Causality-Based Localization and Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[SOTA]** Joseph Miller, Bilal Chughtai, William Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM, 2024. — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Method]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[Method]** János Kramár, Tom Lieberum, Rohin Shah, Neel Nanda. *AtP\*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components.* 2024. — [arXiv:2403.00745](https://arxiv.org/abs/2403.00745)
+- **[Method]** Nicholas Goldowsky-Dill, Chris MacLeod, Lucas Sato, Aryaman Arora. *Localizing Model Behavior with Path Patching.* 2023. — [arXiv:2304.05969](https://arxiv.org/abs/2304.05969)
+- **[Survey]** Stefan Heimersheim, Neel Nanda. *How to Use and Interpret Activation Patching.* 2024. — [arXiv:2404.15255](https://arxiv.org/abs/2404.15255)
+- **[Related]** Dan Friedman, Andrew Lampinen, Lucas Dixon, Danqi Chen, Asma Ghandeharioun. *Interpretability Illusions in the Generalization of Simplified Models.* ICML, 2024. — [arXiv:2312.03656](https://arxiv.org/abs/2312.03656)
+- **[Benchmark]** Jing Huang, Zhengxuan Wu, Christopher Potts, Mor Geva, Atticus Geiger. *RAVEL: Evaluating Interpretability Methods on Disentangling Language Model Representations.* ACL, 2024. — [arXiv:2402.17700](https://arxiv.org/abs/2402.17700) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.470)
 
 ## 10. Worked Example
 

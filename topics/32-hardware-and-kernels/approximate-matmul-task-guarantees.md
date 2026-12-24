@@ -4,10 +4,11 @@ title: "Approximate Matrix Multiply With Provable End-Task Guarantees"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Approximate Matrix Multiply With Provable End-Task Guarantees
@@ -92,6 +93,8 @@ Second obstruction: **evaluation does not measure what it names.** "No degradati
 - **Certified inference** — small groups apply randomized smoothing and interval bound propagation to quantized models; scale is limited to sub-1B models. *(frontier — verify.)*
 - **Sublinear-time attention** with data-dependent sampling (KDEformer-style estimators, Hyperattention) offers $\epsilon$-guarantees on the attention *matrix* — again the wrong object. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any per-layer error functional predict end-task degradation well enough to serve as a certificate?
@@ -103,21 +106,23 @@ Second obstruction: **evaluation does not measure what it names.** "No degradati
 
 ## 9. Key References
 
-- **[Foundational]** P. Drineas, R. Kannan, M. W. Mahoney. *Fast Monte Carlo Algorithms for Matrices I: Approximating Matrix Multiplication.* SIAM Journal on Computing, 2006.
-- **[Foundational]** N. Ailon, B. Chazelle. *The Fast Johnson–Lindenstrauss Transform and Approximate Nearest Neighbors.* SIAM Journal on Computing, 2009.
-- **[Foundational]** K. Clarkson, D. Woodruff. *Low Rank Approximation and Regression in Input Sparsity Time.* STOC, 2013.
-- **[Survey]** P.-G. Martinsson, J. A. Tropp. *Randomized Numerical Linear Algebra: Foundations and Algorithms.* Acta Numerica, 2020. — arXiv:2002.01387
-- **[Survey]** D. Woodruff. *Sketching as a Tool for Numerical Linear Algebra.* Foundations and Trends in Theoretical Computer Science, 2014.
-- **[SOTA]** T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** J. Lin, J. Tang, H. Tang, S. Yang, X. Dang, S. Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** J. Chee, Y. Cai, V. Kuleshov, C. De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — arXiv:2307.13304
-- **[Method]** D. Blalock, J. Guttag. *Multiplying Matrices Without Multiplying.* ICML, 2021. — arXiv:2106.10860
-- **[Method]** A. Mishra et al. *Accelerating Sparse Deep Neural Networks.* Technical report, NVIDIA, 2021. — arXiv:2104.08378
-- **[Method]** T. Dao, B. Chen, N. Sohoni, A. Desai, M. Poli, J. Grogan, A. Liu, A. Rao, A. Rudra, C. Ré. *Monarch: Expressive Structured Matrices for Efficient and Accurate Training.* ICML, 2022. — arXiv:2204.00595
-- **[Theory]** M. Fazlyab, A. Robey, H. Hassani, M. Morari, G. Pappas. *Efficient and Accurate Estimation of Lipschitz Constants for Deep Neural Networks.* NeurIPS, 2019. — arXiv:1906.04893
+- **[Foundational]** P. Drineas, R. Kannan, M. W. Mahoney. *Fast Monte Carlo Algorithms for Matrices I: Approximating Matrix Multiplication.* SIAM Journal on Computing, 2006 — [DOI](https://doi.org/10.1137/s0097539704442684)
+- **[Foundational]** N. Ailon, B. Chazelle. *The Fast Johnson–Lindenstrauss Transform and Approximate Nearest Neighbors.* SIAM Journal on Computing, 2009 — [DOI](https://doi.org/10.1137/060673096)
+- **[Foundational]** K. Clarkson, D. Woodruff. *Low Rank Approximation and Regression in Input Sparsity Time.* STOC, 2013 — [DOI](https://doi.org/10.1145/2488608.2488620)
+- **[Survey]** P.-G. Martinsson, J. A. Tropp. *Randomized Numerical Linear Algebra: Foundations and Algorithms.* Acta Numerica, 2020. — [arXiv:2002.01387](https://arxiv.org/abs/2002.01387)
+- **[Survey]** D. Woodruff. *Sketching as a Tool for Numerical Linear Algebra.* Foundations and Trends in Theoretical Computer Science, 2014 — [DOI](https://doi.org/10.1561/0400000060)
+- **[SOTA]** T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** J. Lin, J. Tang, H. Tang, S. Yang, X. Dang, S. Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** J. Chee, Y. Cai, V. Kuleshov, C. De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — [arXiv:2307.13304](https://arxiv.org/abs/2307.13304)
+- **[Method]** D. Blalock, J. Guttag. *Multiplying Matrices Without Multiplying.* ICML, 2021. — [arXiv:2106.10860](https://arxiv.org/abs/2106.10860)
+- **[Method]** A. Mishra et al. *Accelerating Sparse Deep Neural Networks.* Technical report, NVIDIA, 2021. — [arXiv:2104.08378](https://arxiv.org/abs/2104.08378)
+- **[Method]** T. Dao, B. Chen, N. Sohoni, A. Desai, M. Poli, J. Grogan, A. Liu, A. Rao, A. Rudra, C. Ré. *Monarch: Expressive Structured Matrices for Efficient and Accurate Training.* ICML, 2022. — [arXiv:2204.00595](https://arxiv.org/abs/2204.00595)
+- **[Theory]** M. Fazlyab, A. Robey, H. Hassani, M. Morari, G. Pappas. *Efficient and Accurate Estimation of Lipschitz Constants for Deep Neural Networks.* NeurIPS, 2019. — [arXiv:1906.04893](https://arxiv.org/abs/1906.04893)
 - **[Theory]** A. Virmaux, K. Scaman. *Lipschitz Regularity of Deep Neural Networks: Analysis and Efficient Estimation.* NeurIPS, 2018.
-- **[Context]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* Technical report, 2022. — arXiv:2209.05433
+- **[Context]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* Technical report, 2022. — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

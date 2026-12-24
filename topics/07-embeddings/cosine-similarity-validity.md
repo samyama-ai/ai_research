@@ -4,10 +4,11 @@ title: "Cosine Similarity Validity in Learned Embedding Spaces"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cosine Similarity Validity in Learned Embedding Spaces
@@ -106,18 +107,18 @@ Two named obstructions.
 
 ## 9. Key References
 
-- **[SOTA]** Harald Steck, Chaitanya Ekanadham, Nathan Kallus. *Is Cosine-Similarity of Embeddings Really About Similarity?* WWW '24 Companion, 2024. — arXiv:2403.05440
-- **[Foundational]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings.* EMNLP 2019.
-- **[Foundational]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR 2019.
-- **[Foundational]** David Mimno, Laure Thompson. *The Strange Geometry of Skip-Gram with Negative Sampling.* EMNLP 2017.
-- **[SOTA]** William Timkey, Marten van Schijndel. *All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality.* EMNLP 2021.
-- **[Foundational]** Jiaqi Mu, Pramod Viswanath. *All-but-the-Top: Simple and Effective Postprocessing for Word Representations.* ICLR 2018.
-- **[SOTA]** Bohan Li, Hao Zhou, Junxian He, Mingxuan Wang, Yiming Yang, Lei Li. *On the Sentence Embeddings from Pre-trained Language Models.* EMNLP 2020.
-- **[SOTA]** Tianyu Gao, Xingcheng Yao, Danqi Chen. *SimCSE: Simple Contrastive Learning of Sentence Embeddings.* EMNLP 2021.
-- **[Foundational]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020.
-- **[Foundational]** Vitalii Zhelezniak, Aleksandar Savkov, April Shen, Nils Hammerla. *Correlation Coefficients and Semantic Textual Similarity.* NAACL 2019.
-- **[Survey]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL 2023.
-- **[Survey]** William Rudman, Nate Gurrola, Carsten Eickhoff. *IsoScore: Measuring the Uniformity of Embedding Space Utilization.* Findings of ACL 2022.
+- **[SOTA]** Harald Steck, Chaitanya Ekanadham, Nathan Kallus. *Is Cosine-Similarity of Embeddings Really About Similarity?* WWW '24 Companion, 2024. — [arXiv:2403.05440](https://arxiv.org/abs/2403.05440) — [DOI](https://doi.org/10.1145/3589335.3651526)
+- **[Foundational]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings.* EMNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1006)
+- **[Foundational]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR 2019 — [arXiv:1907.12009](https://arxiv.org/abs/1907.12009)
+- **[Foundational]** David Mimno, Laure Thompson. *The Strange Geometry of Skip-Gram with Negative Sampling.* EMNLP 2017 — [DOI](https://doi.org/10.18653/v1/d17-1308)
+- **[SOTA]** William Timkey, Marten van Schijndel. *All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality.* EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.372)
+- **[Foundational]** Jiaqi Mu, Pramod Viswanath. *All-but-the-Top: Simple and Effective Postprocessing for Word Representations.* ICLR 2018 — [arXiv:1702.01417](https://arxiv.org/abs/1702.01417)
+- **[SOTA]** Bohan Li, Hao Zhou, Junxian He, Mingxuan Wang, Yiming Yang, Lei Li. *On the Sentence Embeddings from Pre-trained Language Models.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.733)
+- **[SOTA]** Tianyu Gao, Xingcheng Yao, Danqi Chen. *SimCSE: Simple Contrastive Learning of Sentence Embeddings.* EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.552)
+- **[Foundational]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020 — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Foundational]** Vitalii Zhelezniak, Aleksandar Savkov, April Shen, Nils Hammerla. *Correlation Coefficients and Semantic Textual Similarity.* NAACL 2019 — [DOI](https://doi.org/10.18653/v1/n19-1100)
+- **[Survey]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[Survey]** William Rudman, Nate Gurrola, Carsten Eickhoff. *IsoScore: Measuring the Uniformity of Embedding Space Utilization.* Findings of ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.262)
 
 ## 10. Worked Example
 

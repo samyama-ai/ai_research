@@ -4,10 +4,11 @@ title: "Exact Inference-Time Alignment via Sampling Is Intractable"
 topic: 17-reasoning
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Inference-Time Alignment via Sampling Is Intractable
@@ -106,19 +107,19 @@ The only escape is a learned twist/value function, which moves the cost to train
 
 ## 9. Key References
 
-- **[Foundational]** Dagum, P., & Luby, M. *Approximating probabilistic inference in Bayesian belief networks is NP-hard.* Artificial Intelligence 60(1), 1993.
-- **[Foundational]** Roth, D. *On the hardness of approximate reasoning.* Artificial Intelligence 82(1–2), 1996.
-- **[Foundational]** Lin, C.-C., Jaech, A., Li, X., Gormley, M. R., & Eisner, J. *Limitations of Autoregressive Models and Their Alternatives.* NAACL 2021. — arXiv:2010.11939
-- **[Foundational]** Korbak, T., Perez, E., & Buckley, C. L. *RL with KL penalties is better viewed as Bayesian inference.* Findings of EMNLP 2022. — arXiv:2205.11275
-- **[SOTA]** Zhao, S., Brekelmans, R., Makhzani, A., & Grosse, R. *Probabilistic Inference in Language Models via Twisted Sequential Monte Carlo.* ICML 2024. — arXiv:2404.17546
-- **[SOTA]** Mudgal, S., et al. *Controlled Decoding from Language Models.* ICML 2024. — arXiv:2310.17022
-- **[SOTA]** Park, K., Wang, J., Berg-Kirkpatrick, T., Polikarpova, N., & D'Antoni, L. *Grammar-Aligned Decoding.* NeurIPS 2024. — arXiv:2405.21047
-- **[SOTA]** Beirami, A., Agarwal, A., Berant, J., D'Amour, A., Eisenstein, J., Nagpal, C., & Suresh, A. T. *Theoretical guarantees on the best-of-n alignment policy.* 2024. — arXiv:2401.01879
-- **[SOTA]** Huang, A., Zhao, J., Foster, D. J., & Krishnamurthy, A. *Is Best-of-N the Best of Them? Coverage, Scaling, and Optimality in Inference-Time Alignment.* ICML 2025.
-- **[Empirical]** Gao, L., Schulman, J., & Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[Method]** Yang, K., & Klein, D. *FUDGE: Controlled Text Generation With Future Discriminators.* NAACL 2021. — arXiv:2104.05218
-- **[Method]** Zhang, H., Dang, M., Peng, N., & Van den Broeck, G. *Tractable Control for Autoregressive Language Generation.* ICML 2023.
-- **[Method]** Lew, A. K., Zhi-Xuan, T., Grand, G., & Mansinghka, V. K. *Sequential Monte Carlo Steering of Large Language Models using Probabilistic Programs.* 2023. — arXiv:2306.03081
+- **[Foundational]** Dagum, P., & Luby, M. *Approximating probabilistic inference in Bayesian belief networks is NP-hard.* Artificial Intelligence 60(1), 1993 — [DOI](https://doi.org/10.1016/0004-3702(93)90036-b)
+- **[Foundational]** Roth, D. *On the hardness of approximate reasoning.* Artificial Intelligence 82(1–2), 1996 — [DOI](https://doi.org/10.1016/0004-3702(94)00092-1)
+- **[Foundational]** Lin, C.-C., Jaech, A., Li, X., Gormley, M. R., & Eisner, J. *Limitations of Autoregressive Models and Their Alternatives.* NAACL 2021. — [arXiv:2010.11939](https://arxiv.org/abs/2010.11939)
+- **[Foundational]** Korbak, T., Perez, E., & Buckley, C. L. *RL with KL penalties is better viewed as Bayesian inference.* Findings of EMNLP 2022. — [arXiv:2205.11275](https://arxiv.org/abs/2205.11275) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.77)
+- **[SOTA]** Zhao, S., Brekelmans, R., Makhzani, A., & Grosse, R. *Probabilistic Inference in Language Models via Twisted Sequential Monte Carlo.* ICML 2024. — [arXiv:2404.17546](https://arxiv.org/abs/2404.17546)
+- **[SOTA]** Mudgal, S., et al. *Controlled Decoding from Language Models.* ICML 2024. — [arXiv:2310.17022](https://arxiv.org/abs/2310.17022)
+- **[SOTA]** Park, K., Wang, J., Berg-Kirkpatrick, T., Polikarpova, N., & D'Antoni, L. *Grammar-Aligned Decoding.* NeurIPS 2024. — [arXiv:2405.21047](https://arxiv.org/abs/2405.21047) — [DOI](https://doi.org/10.52202/079017-0774)
+- **[SOTA]** Beirami, A., Agarwal, A., Berant, J., D'Amour, A., Eisenstein, J., Nagpal, C., & Suresh, A. T. *Theoretical guarantees on the best-of-n alignment policy.* 2024. — [arXiv:2401.01879](https://arxiv.org/abs/2401.01879)
+- **[SOTA]** Huang, A., Zhao, J., Foster, D. J., & Krishnamurthy, A. *Is Best-of-N the Best of Them? Coverage, Scaling, and Optimality in Inference-Time Alignment.* ICML 2025 — [arXiv:2503.21878](https://arxiv.org/abs/2503.21878)
+- **[Empirical]** Gao, L., Schulman, J., & Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Method]** Yang, K., & Klein, D. *FUDGE: Controlled Text Generation With Future Discriminators.* NAACL 2021. — [arXiv:2104.05218](https://arxiv.org/abs/2104.05218) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.276)
+- **[Method]** Zhang, H., Dang, M., Peng, N., & Van den Broeck, G. *Tractable Control for Autoregressive Language Generation.* ICML 2023 — [arXiv:2304.07438](https://arxiv.org/abs/2304.07438)
+- **[Method]** Lew, A. K., Zhi-Xuan, T., Grand, G., & Mansinghka, V. K. *Sequential Monte Carlo Steering of Large Language Models using Probabilistic Programs.* 2023. — [arXiv:2306.03081](https://arxiv.org/abs/2306.03081)
 
 ## 10. Worked Example
 

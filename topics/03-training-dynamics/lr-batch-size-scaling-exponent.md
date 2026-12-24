@@ -4,10 +4,11 @@ title: "Learning Rate versus Batch Size Scaling Exponent"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Rate versus Batch Size Scaling Exponent
@@ -107,20 +108,20 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** P. Goyal, P. Dollár, R. Girshick, P. Noordhuis, L. Wesolowski, A. Kyrola, A. Tulloch, Y. Jia, K. He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — arXiv:1706.02677
-- **[Foundational]** A. Krizhevsky. *One weird trick for parallelizing convolutional neural networks.* 2014. — arXiv:1404.5997
-- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — arXiv:1812.06162
-- **[Foundational]** S. L. Smith, Q. V. Le. *A Bayesian Perspective on Generalization and Stochastic Gradient Descent.* ICLR, 2018. — arXiv:1710.06451
-- **[SOTA]** C. J. Shallue, J. Lee, J. Antognini, J. Sohl-Dickstein, R. Frostig, G. E. Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
-- **[SOTA]** G. Zhang, L. Li, Z. Nado, J. Martens, S. Sachdeva, G. E. Dahl, C. J. Shallue, R. Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS, 2019. — arXiv:1907.04164
-- **[SOTA]** S. Malladi, K. Lyu, A. Panigrahi, S. Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — arXiv:2205.10287
-- **[SOTA]** H. Zhang, D. Morwani, N. Vyas, J. Wu, D. Zou, U. Ghai, D. Foster, S. Kakade. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — arXiv:2410.21676
-- **[SOTA]** H. Li, S. Zheng, J. Wang, et al. *Predictable Scale: Part I — Optimal Hyperparameter Scaling Law in Large Language Model Pretraining.* 2025. — arXiv:2503.04715
-- **[SOTA]** S. Bergsma, N. Dey, et al. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025. — arXiv:2505.13738
+- **[Foundational]** P. Goyal, P. Dollár, R. Girshick, P. Noordhuis, L. Wesolowski, A. Kyrola, A. Tulloch, Y. Jia, K. He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
+- **[Foundational]** A. Krizhevsky. *One weird trick for parallelizing convolutional neural networks.* 2014. — [arXiv:1404.5997](https://arxiv.org/abs/1404.5997)
+- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Foundational]** S. L. Smith, Q. V. Le. *A Bayesian Perspective on Generalization and Stochastic Gradient Descent.* ICLR, 2018. — [arXiv:1710.06451](https://arxiv.org/abs/1710.06451)
+- **[SOTA]** C. J. Shallue, J. Lee, J. Antognini, J. Sohl-Dickstein, R. Frostig, G. E. Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[SOTA]** G. Zhang, L. Li, Z. Nado, J. Martens, S. Sachdeva, G. E. Dahl, C. J. Shallue, R. Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS, 2019. — [arXiv:1907.04164](https://arxiv.org/abs/1907.04164)
+- **[SOTA]** S. Malladi, K. Lyu, A. Panigrahi, S. Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — [arXiv:2205.10287](https://arxiv.org/abs/2205.10287) — [DOI](https://doi.org/10.52202/068431-0559)
+- **[SOTA]** H. Zhang, D. Morwani, N. Vyas, J. Wu, D. Zou, U. Ghai, D. Foster, S. Kakade. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[SOTA]** H. Li, S. Zheng, J. Wang, et al. *Predictable Scale: Part I — Optimal Hyperparameter Scaling Law in Large Language Model Pretraining.* 2025. — [arXiv:2503.04715](https://arxiv.org/abs/2503.04715)
+- **[SOTA]** S. Bergsma, N. Dey, et al. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025. — [arXiv:2505.13738](https://arxiv.org/abs/2505.13738) — [DOI](https://doi.org/10.52202/085713-4171)
 - **[Theory]** D. Granziol, S. Zohren, S. Roberts. *Learning Rates as a Function of Batch Size: A Random Matrix Theory Approach to Neural Network Training.* JMLR 23(173), 2022.
-- **[Related]** G. Yang, E. J. Hu, I. Babuschkin, S. Sidor, X. Liu, D. Farhi, N. Ryder, J. Pachocki, W. Chen, J. Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[Related]** T. Porian, M. Wortsman, J. Jitsev, L. Schmidt, Y. Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS, 2024. — arXiv:2406.19146
-- **[Related]** DeepSeek-AI. *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — arXiv:2401.02954
+- **[Related]** G. Yang, E. J. Hu, I. Babuschkin, S. Sidor, X. Liu, D. Farhi, N. Ryder, J. Pachocki, W. Chen, J. Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Related]** T. Porian, M. Wortsman, J. Jitsev, L. Schmidt, Y. Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS, 2024. — [arXiv:2406.19146](https://arxiv.org/abs/2406.19146) — [DOI](https://doi.org/10.52202/079017-3189)
+- **[Related]** DeepSeek-AI. *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — [arXiv:2401.02954](https://arxiv.org/abs/2401.02954)
 
 ## 10. Worked Example
 

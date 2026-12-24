@@ -4,10 +4,11 @@ title: "Attributing Downstream Gains to Data Subsets"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attributing Downstream Gains to Data Subsets
@@ -107,6 +108,8 @@ Three named obstructions.
 - **Mixture-law fitting:** data mixing laws / RegMix / DoGE — fit $F(w)$ parametrically from many small runs, extrapolate. *(frontier — verify)* whether fitted laws hold beyond the compute range they were fit in.
 - **In-run attribution:** In-Run Data Shapley (Wang et al., NeurIPS 2024) computes Shapley-like scores during a single training run, removing the retrain requirement at the cost of changing the estimand to a trajectory-local one.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a cheap attribution estimator predict the *sign and magnitude* of a retrained benchmark delta at 1B scale?
@@ -118,21 +121,23 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML 2017. — arXiv:1703.04730
-- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Mądry. *Datamodels: Predicting Predictions from Training Data.* ICML 2022. — arXiv:2202.00622
-- **[Foundational]** Amirata Ghorbani, James Zou. *Data Shapley: Equitable Valuation of Data for Machine Learning.* ICML 2019. — arXiv:1904.02868
-- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Mądry. *TRAK: Attributing Model Behavior at Scale.* ICML 2023. — arXiv:2303.14186
-- **[SOTA]** Logan Engstrom, Axel Feldmann, Aleksander Mądry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024. — arXiv:2401.12926
-- **[SOTA]** Roger Grosse, Juhan Bae, Cem Anil, et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — arXiv:2308.03296
-- **[SOTA]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
-- **[SOTA]** Mengzhou Xia, Sadhika Malladi, Suchin Gururangan, Sanjeev Arora, Danqi Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML 2024. — arXiv:2402.04333
-- **[Critique]** Samyadeep Basu, Philip Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR 2021. — arXiv:2006.14651
-- **[Critique]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS 2022. — arXiv:2209.05364
-- **[Empirical]** Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang, et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS 2023 (Datasets & Benchmarks). — arXiv:2304.14108
-- **[Empirical]** Jeffrey Li, Alex Fang, Georgios Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* 2024. — arXiv:2406.11794
-- **[Empirical]** Katherine Lee, Daphne Ippolito, Andrew Nystrom, et al. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — arXiv:2107.06499
-- **[Empirical]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — arXiv:2206.14486
-- **[Survey]** Alon Albalak, Yanai Elazar, Sang Michael Xie, et al. *A Survey on Data Selection for Language Models.* TMLR 2024. — arXiv:2402.16827
+- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Mądry. *Datamodels: Predicting Predictions from Training Data.* ICML 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[Foundational]** Amirata Ghorbani, James Zou. *Data Shapley: Equitable Valuation of Data for Machine Learning.* ICML 2019. — [arXiv:1904.02868](https://arxiv.org/abs/1904.02868)
+- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Mądry. *TRAK: Attributing Model Behavior at Scale.* ICML 2023. — [arXiv:2303.14186](https://arxiv.org/abs/2303.14186)
+- **[SOTA]** Logan Engstrom, Axel Feldmann, Aleksander Mądry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024. — [arXiv:2401.12926](https://arxiv.org/abs/2401.12926)
+- **[SOTA]** Roger Grosse, Juhan Bae, Cem Anil, et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — [arXiv:2308.03296](https://arxiv.org/abs/2308.03296)
+- **[SOTA]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Mengzhou Xia, Sadhika Malladi, Suchin Gururangan, Sanjeev Arora, Danqi Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML 2024. — [arXiv:2402.04333](https://arxiv.org/abs/2402.04333)
+- **[Critique]** Samyadeep Basu, Philip Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR 2021. — [arXiv:2006.14651](https://arxiv.org/abs/2006.14651)
+- **[Critique]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS 2022. — [arXiv:2209.05364](https://arxiv.org/abs/2209.05364) — [DOI](https://doi.org/10.52202/068431-1305)
+- **[Empirical]** Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang, et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS 2023 (Datasets & Benchmarks). — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[Empirical]** Jeffrey Li, Alex Fang, Georgios Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* 2024. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[Empirical]** Katherine Lee, Daphne Ippolito, Andrew Nystrom, et al. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Empirical]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Survey]** Alon Albalak, Yanai Elazar, Sang Michael Xie, et al. *A Survey on Data Selection for Language Models.* TMLR 2024. — [arXiv:2402.16827](https://arxiv.org/abs/2402.16827)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

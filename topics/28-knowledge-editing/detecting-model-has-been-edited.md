@@ -4,10 +4,11 @@ title: "Detecting Whether a Model Has Been Edited"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Whether a Model Has Been Edited
@@ -93,6 +94,8 @@ Compounding both: the evaluation does not measure what it names. "Detects edits"
 - **Weight-forensics.** Spectral and covariance-residual analysis of MLP projections looking for rank-one inserts. *(frontier — verify)*
 - **Safety-motivated tampering detection.** Sleeper Agents (Hubinger et al., 2024) established that a planted conditional behaviour survives standard safety training; the detection question it raises is the same one here, and remains open.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does an edit-detector transfer across edit method?
@@ -107,18 +110,19 @@ Compounding both: the evaluation does not measure what it names. "Detects edits"
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[SOTA]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — arXiv:2307.12976
-- **[SOTA]** Yanzhou Li et al. *BadEdit: Backdooring Large Language Models by Model Editing.* ICLR, 2024. — arXiv:2403.13355
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[SOTA]** Yanzhou Li et al. *BadEdit: Backdooring Large Language Models by Model Editing.* ICLR, 2024. — [arXiv:2403.13355](https://arxiv.org/abs/2403.13355)
 - **[SOTA]** Paul Youssef, Zhixue Zhao, Jörg Schlötterer, Christin Seifert. *Detecting Edited Knowledge in Language Models.* 2024/2025. (identifier uncertain — omitted)
-- **[Theory-adjacent]** Anvith Thudi, Hengrui Jia, Ilia Shumailov, Nicolas Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022.
-- **[Empirical]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL, 2024. — arXiv:2401.07453
-- **[Empirical]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Empirical]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL, 2023.
-- **[Defense]** Jiashu Xu, Fei Wang, Mingyu Derek Ma, Pang Wei Koh, Chaowei Xiao, Muhao Chen. *Instructional Fingerprinting of Large Language Models.* NAACL, 2024. — arXiv:2401.12255
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — arXiv:2305.13172
-- **[Context]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
+- **[Theory-adjacent]** Anvith Thudi, Hengrui Jia, Ilia Shumailov, Nicolas Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022 — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[Empirical]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL, 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Empirical]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Empirical]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Defense]** Jiashu Xu, Fei Wang, Mingyu Derek Ma, Pang Wei Koh, Chaowei Xiao, Muhao Chen. *Instructional Fingerprinting of Large Language Models.* NAACL, 2024. — [arXiv:2401.12255](https://arxiv.org/abs/2401.12255)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[Context]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

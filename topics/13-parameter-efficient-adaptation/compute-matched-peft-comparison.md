@@ -4,10 +4,11 @@ title: "Fair Compute-Matched PEFT Comparison Protocol"
 topic: 13-parameter-efficient-adaptation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fair Compute-Matched PEFT Comparison Protocol
@@ -94,6 +95,8 @@ Two secondary obstructions:
 - **Full cost-vector reporting** in efficiency-benchmark work (HELM-style efficiency columns, MLPerf-style profiled FLOPs) applied to adaptation rather than pre-training. *(frontier — verify)*
 - Unified-view analyses (He et al., ICLR 2022; Ding et al., *Nature Machine Intelligence* 2023) that treat adapters/prefix/LoRA as instances of one family remain the theoretical scaffolding for a single comparison space.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does DoRA's reported win over LoRA survive equal search?
@@ -105,21 +108,23 @@ Two secondary obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** Edward Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, Noah A. Smith. *Show Your Work: Improved Reporting of Experimental Results.* EMNLP, 2019. — arXiv:1909.03004
-- **[Foundational]** Xavier Bouthillier et al. *Accounting for Variance in Machine Learning Benchmarks.* MLSys, 2021. — arXiv:2103.03098
-- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[SOTA]** Shih-Yang Liu et al. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — arXiv:2402.09353
-- **[SOTA]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — arXiv:2402.12354
+- **[Foundational]** Edward Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, Noah A. Smith. *Show Your Work: Improved Reporting of Experimental Results.* EMNLP, 2019. — [arXiv:1909.03004](https://arxiv.org/abs/1909.03004)
+- **[Foundational]** Xavier Bouthillier et al. *Accounting for Variance in Machine Learning Benchmarks.* MLSys, 2021. — [arXiv:2103.03098](https://arxiv.org/abs/2103.03098)
+- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** Shih-Yang Liu et al. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — [arXiv:2402.09353](https://arxiv.org/abs/2402.09353)
+- **[SOTA]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — [arXiv:2402.12354](https://arxiv.org/abs/2402.12354)
 - **[SOTA]** Biao Zhang, Zhongtao Liu, Colin Cherry, Orhan Firat. *When Scaling Meets LLM Finetuning: The Effect of Data, Model and Finetuning Method.* ICLR, 2024. — arXiv:ized 2402.17193
-- **[Analysis]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Analysis]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[Survey]** Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR, 2022. — arXiv:2110.04366
-- **[Survey]** Ning Ding et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023.
+- **[Analysis]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Analysis]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Survey]** Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR, 2022. — [arXiv:2110.04366](https://arxiv.org/abs/2110.04366)
+- **[Survey]** Ning Ding et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023 — [DOI](https://doi.org/10.1038/s42256-023-00626-4)
 - **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — arXiv:2303.15647
 
 *(The arXiv identifier for Zhang et al. 2024 above should be verified before citation; authors/title/venue are correct.)*
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

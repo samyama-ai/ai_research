@@ -4,10 +4,11 @@ title: "Depth versus Width Allocation at Fixed Parameter Budget"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Depth versus Width Allocation at Fixed Parameter Budget
@@ -82,6 +83,8 @@ The obstruction is **confounded measurement plus non-identifiability of the tuni
 - **Layer reuse and looped transformers.** Recursive/looped architectures decouple *effective* depth from parameter depth, reframing the question as compute-per-token rather than layer count. *(frontier — verify.)*
 - **Small-model deployment.** On-device work (MobileLLM and successors) continues to argue deep-and-thin below 1B; the disagreement with frontier-scale practice is unresolved and may simply reflect a different cost model.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** $N = 1.4$B non-embedding parameters, $D = 30$B tokens ($D/N \approx 21$, Chinchilla ratio), single dataset, fixed tokenizer, context $T = 4096$.
@@ -102,18 +105,19 @@ The obstruction is **confounded measurement plus non-identifiability of the tuni
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
 - **[Theory]** Levine, Wies, Sharir, Bata, Shashua. *Limits to Depth Efficiencies of Self-Attention.* NeurIPS 2020.
-- **[Theory]** Telgarsky. *Benefits of Depth in Neural Networks.* COLT 2016. — arXiv:1602.04485
-- **[Theory]** Eldan, Shamir. *The Power of Depth for Feedforward Neural Networks.* COLT 2016. — arXiv:1512.03965
-- **[Theory]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023. — arXiv:2207.00729
-- **[Theory]** Liu, Ash, Goel, Krishnamurthy, Zhang. *Transformers Learn Shortcuts to Automata.* ICLR 2023. — arXiv:2210.10749
-- **[SOTA — method]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS 2023. — arXiv:2305.13035
-- **[SOTA — empirical]** Tay, Dehghani, Rao, Fedus, Abnar, Chung, Narang, Yogatama, Vaswani, Metzler. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR 2022. — arXiv:2109.10686
-- **[Empirical]** Liu, Chang, Soran, et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML 2024. — arXiv:2402.14905
-- **[Empirical]** Petty, van Steenkiste, Dasgupta, Sha, Garrette, Linzen. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL 2024. — arXiv:2310.19956
-- **[Method]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — arXiv:2203.03466
+- **[Theory]** Telgarsky. *Benefits of Depth in Neural Networks.* COLT 2016. — [arXiv:1602.04485](https://arxiv.org/abs/1602.04485)
+- **[Theory]** Eldan, Shamir. *The Power of Depth for Feedforward Neural Networks.* COLT 2016. — [arXiv:1512.03965](https://arxiv.org/abs/1512.03965)
+- **[Theory]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023. — [arXiv:2207.00729](https://arxiv.org/abs/2207.00729) — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory]** Liu, Ash, Goel, Krishnamurthy, Zhang. *Transformers Learn Shortcuts to Automata.* ICLR 2023. — [arXiv:2210.10749](https://arxiv.org/abs/2210.10749)
+- **[SOTA — method]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS 2023. — [arXiv:2305.13035](https://arxiv.org/abs/2305.13035) — [DOI](https://doi.org/10.52202/075280-0722)
+- **[SOTA — empirical]** Tay, Dehghani, Rao, Fedus, Abnar, Chung, Narang, Yogatama, Vaswani, Metzler. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
+- **[Empirical]** Liu, Chang, Soran, et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML 2024. — [arXiv:2402.14905](https://arxiv.org/abs/2402.14905)
+- **[Empirical]** Petty, van Steenkiste, Dasgupta, Sha, Garrette, Linzen. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL 2024. — [arXiv:2310.19956](https://arxiv.org/abs/2310.19956)
+- **[Method]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

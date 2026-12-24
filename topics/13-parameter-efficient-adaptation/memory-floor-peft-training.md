@@ -4,10 +4,11 @@ title: "Memory Floor of Parameter-Efficient Training"
 topic: 13-parameter-efficient-adaptation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memory Floor of Parameter-Efficient Training
@@ -101,6 +102,8 @@ Third: **absent ground truth for $\epsilon$.** Deciding whether a memory-cheaper
 - **Zeroth-order and sparse-ZO.** MeZO variants trading FLOPs and convergence for near-inference memory; active at Princeton and follow-ups. *(frontier — verify.)*
 - **Compressed-activation training** (ActNN/GACT lineage, Berkeley) applied to LLM fine-tuning. *(frontier — verify; few LLM-scale results published.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The 2×2×2 memory-attribution grid.**
@@ -113,18 +116,20 @@ Third: **absent ground truth for $\epsilon$.** Deciding whether a memory-cheaper
 
 ## 9. Key References
 
-- **[Foundational]** Tianqi Chen, Bing Xu, Chiyuan Zhang, Carlos Guestrin. *Training Deep Nets with Sublinear Memory Cost.* arXiv, 2016. — arXiv:1604.06174
+- **[Foundational]** Tianqi Chen, Bing Xu, Chiyuan Zhang, Carlos Guestrin. *Training Deep Nets with Sublinear Memory Cost.* arXiv, 2016. — [arXiv:1604.06174](https://arxiv.org/abs/1604.06174)
 - **[Foundational]** Andreas Griewank, Andrea Walther. *Algorithm 799: Revolve — An Implementation of Checkpointing for the Reverse or Adjoint Mode of Computational Differentiation.* ACM Transactions on Mathematical Software, 2000.
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. — arXiv:2305.14314
-- **[SOTA]** Jiawei Zhao, Zhenyu Zhang, Beidi Chen, Zhangyang Wang, Anima Anandkumar, Yuandong Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — arXiv:2403.03507
-- **[SOTA]** Yi-Lin Sung, Jaemin Cho, Mohit Bansal. *LST: Ladder Side-Tuning for Parameter and Memory Efficient Transfer Learning.* NeurIPS 2022. — arXiv:2206.06522
-- **[SOTA]** Sadhika Malladi, Tianyu Gao, Eshaan Nichani, Alex Damian, Jason D. Lee, Danqi Chen, Sanjeev Arora. *Fine-Tuning Language Models with Just Forward Passes.* NeurIPS 2023. — arXiv:2305.17333
-- **[SOTA]** Tim Dettmers, Mike Lewis, Sam Shleifer, Luke Zettlemoyer. *8-bit Optimizers via Block-wise Quantization.* ICLR 2022. — arXiv:2110.02861
-- **[SOTA]** Jianyi Chen, Lianmin Zheng, Zhuohan Yang, Joseph E. Gonzalez, Michael W. Mahoney, et al. *ActNN: Reducing Training Memory Footprint via 2-Bit Activation Compressed Training.* ICML 2021. — arXiv:2104.14129
-- **[Evidence]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* arXiv, 2023. — arXiv:2303.15647
-- **[Context]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — arXiv:2012.13255
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** Jiawei Zhao, Zhenyu Zhang, Beidi Chen, Zhangyang Wang, Anima Anandkumar, Yuandong Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — [arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- **[SOTA]** Yi-Lin Sung, Jaemin Cho, Mohit Bansal. *LST: Ladder Side-Tuning for Parameter and Memory Efficient Transfer Learning.* NeurIPS 2022. — [arXiv:2206.06522](https://arxiv.org/abs/2206.06522) — [DOI](https://doi.org/10.52202/068431-0944)
+- **[SOTA]** Sadhika Malladi, Tianyu Gao, Eshaan Nichani, Alex Damian, Jason D. Lee, Danqi Chen, Sanjeev Arora. *Fine-Tuning Language Models with Just Forward Passes.* NeurIPS 2023. — [arXiv:2305.17333](https://arxiv.org/abs/2305.17333) — [DOI](https://doi.org/10.52202/075280-2308)
+- **[SOTA]** Tim Dettmers, Mike Lewis, Sam Shleifer, Luke Zettlemoyer. *8-bit Optimizers via Block-wise Quantization.* ICLR 2022. — [arXiv:2110.02861](https://arxiv.org/abs/2110.02861)
+- **[SOTA]** Jianyi Chen, Lianmin Zheng, Zhuohan Yang, Joseph E. Gonzalez, Michael W. Mahoney, et al. *ActNN: Reducing Training Memory Footprint via 2-Bit Activation Compressed Training.* ICML 2021. — [arXiv:2104.14129](https://arxiv.org/abs/2104.14129)
+- **[Evidence]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* arXiv, 2023. — [arXiv:2303.15647](https://arxiv.org/abs/2303.15647)
+- **[Context]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

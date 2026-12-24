@@ -4,10 +4,11 @@ title: "Learned Kernel Generation Correctness Verification"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learned Kernel Generation Correctness Verification
@@ -117,21 +118,21 @@ Third, sound alternatives do not scale. SMT-based equivalence on a tiled 128×12
 
 ## 9. Key References
 
-- **[Foundational]** Xuejun Yang, Yang Chen, Eric Eide, John Regehr. *Finding and Understanding Bugs in C Compilers.* PLDI, 2011.
-- **[Foundational]** Vu Le, Mehrdad Afshari, Zhendong Su. *Compiler Validation via Equivalence Modulo Inputs.* PLDI, 2014.
-- **[Foundational]** David Goldberg. *What Every Computer Scientist Should Know About Floating-Point Arithmetic.* ACM Computing Surveys 23(1), 1991.
-- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002.
-- **[SOTA — benchmark]** Anne Ouyang, Simon Guo, Simran Arora, Alex L. Zhang, William Hu, Christopher Ré, Azalia Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* ICML, 2025. — arXiv:2502.10517
-- **[SOTA — benchmark]** Shangzhan Li et al. *TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators.* 2025. — arXiv:2502.14752
-- **[SOTA — verification]** Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr. *Alive2: Bounded Translation Validation for LLVM.* PLDI, 2021.
-- **[SOTA — verification]** Jai Arora, Sirui Lu, Devansh Jain, et al. *TensorRight: Automated Verification of Tensor Graph Rewrites.* POPL, 2025.
-- **[SOTA — correct-by-construction]** Yuka Ikarashi, Gilbert Louis Bernstein, Alex Reinking, Hasan Genc, Jonathan Ragan-Kelley. *Exocompilation for Productive Programming of Hardware Accelerators.* PLDI, 2022.
-- **[SOTA — correct-by-construction]** Amanda Liu, Gilbert Louis Bernstein, Adam Chlipala, Jonathan Ragan-Kelley. *Verified Tensor-Program Optimization via High-Level Scheduling Rewrites.* POPL, 2022.
-- **[SOTA — probabilistic]** Mengdi Wu et al. *Mirage: A Multi-Level Superoptimizer for Tensor Programs.* OSDI, 2025.
-- **[Related]** Zhihao Jia, Oded Padon, James Thomas, Todd Warszawski, Matei Zaharia, Alex Aiken. *TASO: Optimizing Deep Learning Computation with Automatic Generation of Graph Substitutions.* SOSP, 2019.
-- **[Related]** Julie Newcomb, Andrew Adams, Steven Johnson, Rastislav Bodik, Shoaib Kamil. *Verifying and Improving Halide's Term Rewriting System with Program Synthesis.* OOPSLA, 2020.
+- **[Foundational]** Xuejun Yang, Yang Chen, Eric Eide, John Regehr. *Finding and Understanding Bugs in C Compilers.* PLDI, 2011 — [DOI](https://doi.org/10.1145/1993498.1993532)
+- **[Foundational]** Vu Le, Mehrdad Afshari, Zhendong Su. *Compiler Validation via Equivalence Modulo Inputs.* PLDI, 2014 — [DOI](https://doi.org/10.1145/2594291.2594334)
+- **[Foundational]** David Goldberg. *What Every Computer Scientist Should Know About Floating-Point Arithmetic.* ACM Computing Surveys 23(1), 1991 — [DOI](https://doi.org/10.1145/103162.103163)
+- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002 — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[SOTA — benchmark]** Anne Ouyang, Simon Guo, Simran Arora, Alex L. Zhang, William Hu, Christopher Ré, Azalia Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* ICML, 2025. — [arXiv:2502.10517](https://arxiv.org/abs/2502.10517)
+- **[SOTA — benchmark]** Shangzhan Li et al. *TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators.* 2025. — [arXiv:2502.14752](https://arxiv.org/abs/2502.14752)
+- **[SOTA — verification]** Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr. *Alive2: Bounded Translation Validation for LLVM.* PLDI, 2021 — [DOI](https://doi.org/10.1145/3453483.3454030)
+- **[SOTA — verification]** Jai Arora, Sirui Lu, Devansh Jain, et al. *TensorRight: Automated Verification of Tensor Graph Rewrites.* POPL, 2025 — [DOI](https://doi.org/10.1145/3704865)
+- **[SOTA — correct-by-construction]** Yuka Ikarashi, Gilbert Louis Bernstein, Alex Reinking, Hasan Genc, Jonathan Ragan-Kelley. *Exocompilation for Productive Programming of Hardware Accelerators.* PLDI, 2022 — [DOI](https://doi.org/10.1145/3519939.3523446)
+- **[SOTA — correct-by-construction]** Amanda Liu, Gilbert Louis Bernstein, Adam Chlipala, Jonathan Ragan-Kelley. *Verified Tensor-Program Optimization via High-Level Scheduling Rewrites.* POPL, 2022 — [DOI](https://doi.org/10.1145/3498717)
+- **[SOTA — probabilistic]** Mengdi Wu et al. *Mirage: A Multi-Level Superoptimizer for Tensor Programs.* OSDI, 2025 — [arXiv:2405.05751](https://arxiv.org/abs/2405.05751)
+- **[Related]** Zhihao Jia, Oded Padon, James Thomas, Todd Warszawski, Matei Zaharia, Alex Aiken. *TASO: Optimizing Deep Learning Computation with Automatic Generation of Graph Substitutions.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359630)
+- **[Related]** Julie Newcomb, Andrew Adams, Steven Johnson, Rastislav Bodik, Shoaib Kamil. *Verifying and Improving Halide's Term Rewriting System with Program Synthesis.* OOPSLA, 2020 — [DOI](https://doi.org/10.1145/3428234)
 - **[Related]** Adam Betts, Nathan Chong, Alastair Donaldson, Shaz Qadeer, Paul Thomson. *GPUVerify: A Verifier for GPU Kernels.* OOPSLA, 2012.
-- **[Related]** Sven Verdoolaege, Gerda Janssens, Maurice Bruynooghe. *Equivalence Checking of Static Affine Programs Using Widening to Handle Recurrences.* CAV, 2009.
+- **[Related]** Sven Verdoolaege, Gerda Janssens, Maurice Bruynooghe. *Equivalence Checking of Static Affine Programs Using Widening to Handle Recurrences.* CAV, 2009 — [DOI](https://doi.org/10.1007/978-3-642-02658-4_44)
 
 ## 10. Worked Example
 

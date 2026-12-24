@@ -4,10 +4,11 @@ title: "Activation Function Choice at Scale"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Activation Function Choice at Scale
@@ -99,6 +100,8 @@ Secondary: the winner under *loss per FLOP* and the winner under *loss per secon
 - **Gate-free simplification.** Ongoing work asking whether normalization and gating are jointly redundant *(frontier — verify)*.
 - Groups with the compute to settle this — Google DeepMind, Meta AI, Alibaba Qwen, Allen AI (OLMo) — publish architecture choices but not the controlled sweep.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Four-arm IsoFLOP scaling-law fit.**
@@ -111,18 +114,20 @@ Secondary: the winner under *loss per FLOP* and the winner under *loss per secon
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — arXiv:1706.03762
-- **[Foundational]** Hendrycks & Gimpel. *Gaussian Error Linear Units (GELUs).* 2016. — arXiv:1606.08415
-- **[Foundational]** Dauphin, Fan, Auli, Grangier. *Language Modeling with Gated Convolutional Networks.* ICML 2017. — arXiv:1612.08083
-- **[SOTA]** Shazeer. *GLU Variants Improve Transformer.* 2020. — arXiv:2002.05202
-- **[SOTA]** Narang et al. *Do Transformer Modifications Transfer Across Implementations and Applications?* EMNLP 2021. — arXiv:2102.11972
-- **[SOTA]** Mirzadeh et al. *ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models.* ICLR 2024. — arXiv:2310.04564
-- **[SOTA]** So et al. *Primer: Searching for Efficient Transformers for Language Modeling.* NeurIPS 2021. — arXiv:2109.08668
-- **[Method]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Method]** Yang & Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — arXiv:2203.03466
-- **[Method]** Everett et al. *Scaling Exponents Across Parameterizations and Optimizers.* ICML 2024. — arXiv:2407.05872
-- **[Context]** Ramachandran, Zoph, Le. *Searching for Activation Functions.* 2017. — arXiv:1710.05941
-- **[Context]** Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* 2023. — arXiv:2309.14322
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Hendrycks & Gimpel. *Gaussian Error Linear Units (GELUs).* 2016. — [arXiv:1606.08415](https://arxiv.org/abs/1606.08415)
+- **[Foundational]** Dauphin, Fan, Auli, Grangier. *Language Modeling with Gated Convolutional Networks.* ICML 2017. — [arXiv:1612.08083](https://arxiv.org/abs/1612.08083)
+- **[SOTA]** Shazeer. *GLU Variants Improve Transformer.* 2020. — [arXiv:2002.05202](https://arxiv.org/abs/2002.05202)
+- **[SOTA]** Narang et al. *Do Transformer Modifications Transfer Across Implementations and Applications?* EMNLP 2021. — [arXiv:2102.11972](https://arxiv.org/abs/2102.11972)
+- **[SOTA]** Mirzadeh et al. *ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models.* ICLR 2024. — [arXiv:2310.04564](https://arxiv.org/abs/2310.04564)
+- **[SOTA]** So et al. *Primer: Searching for Efficient Transformers for Language Modeling.* NeurIPS 2021. — [arXiv:2109.08668](https://arxiv.org/abs/2109.08668)
+- **[Method]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Method]** Yang & Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Method]** Everett et al. *Scaling Exponents Across Parameterizations and Optimizers.* ICML 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[Context]** Ramachandran, Zoph, Le. *Searching for Activation Functions.* 2017. — [arXiv:1710.05941](https://arxiv.org/abs/1710.05941)
+- **[Context]** Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* 2023. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

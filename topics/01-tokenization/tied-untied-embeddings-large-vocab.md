@@ -4,10 +4,11 @@ title: "Tied versus Untied Input-Output Embeddings at Large Vocabularies"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Tied versus Untied Input-Output Embeddings at Large Vocabularies
@@ -92,6 +93,8 @@ Cost is secondary but real: a decisive sweep needs the $V$ axis, and changing $V
 - **Open-model ablation culture.** AI2's OLMo line and HuggingFace's SmolLM reports publish enough configuration detail to make a community replication feasible; neither has published the tying counterfactual *(frontier — verify)*.
 - **Head-geometry diagnostics.** Continued work on unembedding anisotropy, rare-token norm collapse, and logit-lens interpretability, where tying is known to entangle "what a token means as input" with "what predicts it as output."
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** $N_{\text{trunk}} = 1.0$B, $d = 2048$, 24 layers, $D = 100$B tokens (a $100:1$ token-to-param ratio matching current practice), one fixed corpus. Three tokenizers trained on the same corpus with the same BPE procedure at $V \in \{32\text{k}, 128\text{k}, 256\text{k}\}$. Cost: 9 runs $\times$ $\approx 6ND \approx 7\times10^{20}$ FLOPs each — roughly 2,000 H100-hours total.
@@ -107,17 +110,18 @@ Cost is secondary but real: a decisive sweep needs the $V$ axis, and changing $V
 
 ## 9. Key References
 
-- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL, 2017. — arXiv:1608.05859
-- **[Foundational]** Hakan Inan, Khashayar Khosravi, Richard Socher. *Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling.* ICLR, 2017. — arXiv:1611.01462
-- **[SOTA]** Hyung Won Chung, Thibault Févry, Henry Tsai, Melvin Johnson, Sebastian Ruder. *Rethinking Embedding Coupling in Pre-trained Language Models.* ICLR, 2021. — arXiv:2010.12821
-- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[Theory]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — arXiv:1711.03953
-- **[Analysis]** David Demeter, Gregory Kimmel, Doug Downey. *Stolen Probability: A Structural Weakness of Neural Language Models.* ACL, 2020. — arXiv:2005.02433
-- **[Systems]** Zhengyan Lan et al. *ALBERT: A Lite BERT for Self-supervised Learning of Language Representations.* ICLR, 2020. — arXiv:1909.11942 (factorized embedding as the third option)
-- **[Systems]** Alexei Baevski, Michael Auli. *Adaptive Input Representations for Neural Language Modeling.* ICLR, 2019. — arXiv:1809.10853
-- **[Systems]** Aaron Grattafiori et al. (Llama Team). *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783 (untied, $V=128$k)
-- **[Systems]** Gemma Team, Google DeepMind. *Gemma: Open Models Based on Gemini Research and Technology.* 2024. (tied, $V=256$k)
-- **[Frontier]** Hongzhi Huang et al. *Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling.* 2025. — arXiv:2501.16975
+- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL, 2017. — [arXiv:1608.05859](https://arxiv.org/abs/1608.05859) — [DOI](https://doi.org/10.18653/v1/e17-2025)
+- **[Foundational]** Hakan Inan, Khashayar Khosravi, Richard Socher. *Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling.* ICLR, 2017. — [arXiv:1611.01462](https://arxiv.org/abs/1611.01462)
+- **[SOTA]** Hyung Won Chung, Thibault Févry, Henry Tsai, Melvin Johnson, Sebastian Ruder. *Rethinking Embedding Coupling in Pre-trained Language Models.* ICLR, 2021. — [arXiv:2010.12821](https://arxiv.org/abs/2010.12821)
+- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[Theory]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — [arXiv:1711.03953](https://arxiv.org/abs/1711.03953)
+- **[Analysis]** David Demeter, Gregory Kimmel, Doug Downey. *Stolen Probability: A Structural Weakness of Neural Language Models.* ACL, 2020. — [arXiv:2005.02433](https://arxiv.org/abs/2005.02433) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.198)
+- **[Systems]** Zhengyan Lan et al. *ALBERT: A Lite BERT for Self-supervised Learning of Language Representations.* ICLR, 2020. — [arXiv:1909.11942](https://arxiv.org/abs/1909.11942) (factorized embedding as the third option)
+- **[Systems]** Alexei Baevski, Michael Auli. *Adaptive Input Representations for Neural Language Modeling.* ICLR, 2019. — [arXiv:1809.10853](https://arxiv.org/abs/1809.10853)
+- **[Systems]** Aaron Grattafiori et al. (Llama Team). *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) (untied, $V=128$k) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Systems]** Gemma Team, Google DeepMind. *Gemma: Open Models Based on Gemini Research and Technology.* 2024. (tied, $V=256$k) — [arXiv:2403.08295](https://arxiv.org/abs/2403.08295)
+- **[Frontier]** Hongzhi Huang et al. *Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling.* 2025. — [arXiv:2501.16975](https://arxiv.org/abs/2501.16975)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

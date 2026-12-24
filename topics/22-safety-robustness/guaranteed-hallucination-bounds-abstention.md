@@ -4,10 +4,11 @@ title: "Guaranteed Hallucination Bounds With Abstention"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Guaranteed Hallucination Bounds With Abstention
@@ -94,6 +95,9 @@ Second obstruction: **the evaluation does not measure the thing it names.** Marg
 - **Verifier calibration.** Efforts to give LLM judges their own conformal guarantees, so verifier error can be composed into the end-to-end bound *(frontier — verify)*.
 - **Retrieval as a certificate.** Systems that emit only claims with a retrieved supporting span, converting the truth oracle into a citation check. Reduces $\tau$'s error but bounds only *attribution*, not truth.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalai et al. (2026) on *Evaluating large language models for accuracy incentivizes hallucinations* ([DOI](https://doi.org/10.1038/s41586-026-10549-w)).
+- **Sibling-cluster tail collapse in split-conformal abstention (2026):** Mandarapu and Kunkunuru ([arXiv:2612.29724](https://arxiv.org/abs/2612.29724)) demonstrate that top-$k$ ($k\in[3,12]$) local cosine studentization collapses when near-duplicate sibling entities saturate top ranks, and restore selective open-set abstention via deep-quantile ($k\in[150,450]$) background studentization.
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a conformal factuality guarantee hold under real temporal shift, once verifier error is accounted for?
@@ -106,24 +110,26 @@ Second obstruction: **the evaluation does not measure the thing it names.** Marg
 
 ## 9. Key References
 
-- **[Foundational]** C.K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970.
+- **[Foundational]** C.K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970 — [DOI](https://doi.org/10.1109/tit.1970.1054406)
 - **[Foundational]** R. El-Yaniv, Y. Wiener. *On the Foundations of Noise-free Selective Classification.* JMLR, 2010.
-- **[Foundational]** V. Vovk, A. Gammerman, G. Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[Theory SOTA]** A.T. Kalai, S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Theory SOTA]** A.T. Kalai, O. Nachum, S. Vempala, E. Zhang. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[Theory]** A. Kalavasis, A. Mehrotra, G. Velegkas. *On the Limits of Language Generation: Trade-Offs Between Hallucination and Mode Collapse.* STOC, 2025. — arXiv:2411.09642
-- **[Theory]** J. Kleinberg, S. Mullainathan. *Language Generation in the Limit.* NeurIPS, 2024. — arXiv:2404.06757
-- **[SOTA]** C. Mohri, T. Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024. — arXiv:2402.10978
-- **[SOTA]** V. Quach, A. Fisch, T. Schuster, A. Yala, J.H. Sohn, T. Jaakkola, R. Barzilay. *Conformal Language Modeling.* ICLR, 2024. — arXiv:2306.10193
-- **[SOTA]** J. Cherian, I. Gibbs, E. Candès. *Large Language Model Validity via Enhanced Conformal Prediction Methods.* NeurIPS, 2024.
-- **[Method]** A.N. Angelopoulos, S. Bates, E. Candès, M. Jordan, L. Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — arXiv:2110.01052
-- **[Method]** S. Bates, A. Angelopoulos, L. Lei, J. Malik, M. Jordan. *Distribution-Free, Risk-Controlling Prediction Sets.* Journal of the ACM, 2021.
-- **[Theory]** R.F. Barber, E. Candès, A. Ramdas, R. Tibshirani. *Conformal Prediction Beyond Exchangeability.* Annals of Statistics, 2023.
-- **[Measurement]** S. Min, K. Krishna, X. Lyu, M. Lewis, W. Yih, P.W. Koh, M. Iyyer, L. Zettlemoyer, H. Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Measurement]** J. Wei, C. Yang, X. Song, Y. Lu, N. Hu, et al. *Long-form Factuality in Large Language Models.* NeurIPS, 2024. — arXiv:2403.18802
-- **[Empirical SOTA]** S. Farquhar, J. Kossen, L. Kuhn, Y. Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024.
-- **[Empirical]** P. Manakul, A. Liusie, M. Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP, 2023. — arXiv:2303.08896
-- **[Survey]** A.N. Angelopoulos, S. Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — arXiv:2107.07511
+- **[Foundational]** V. Vovk, A. Gammerman, G. Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[Theory SOTA]** A.T. Kalai, S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Theory SOTA]** A.T. Kalai, O. Nachum, S. Vempala, E. Zhang. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[Theory]** A. Kalavasis, A. Mehrotra, G. Velegkas. *On the Limits of Language Generation: Trade-Offs Between Hallucination and Mode Collapse.* STOC, 2025. — [arXiv:2411.09642](https://arxiv.org/abs/2411.09642) — [DOI](https://doi.org/10.1145/3717823.3718108)
+- **[Theory]** J. Kleinberg, S. Mullainathan. *Language Generation in the Limit.* NeurIPS, 2024. — [arXiv:2404.06757](https://arxiv.org/abs/2404.06757) — [DOI](https://doi.org/10.52202/079017-2111)
+- **[SOTA]** C. Mohri, T. Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024. — [arXiv:2402.10978](https://arxiv.org/abs/2402.10978)
+- **[SOTA]** V. Quach, A. Fisch, T. Schuster, A. Yala, J.H. Sohn, T. Jaakkola, R. Barzilay. *Conformal Language Modeling.* ICLR, 2024. — [arXiv:2306.10193](https://arxiv.org/abs/2306.10193)
+- **[SOTA]** J. Cherian, I. Gibbs, E. Candès. *Large Language Model Validity via Enhanced Conformal Prediction Methods.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3645)
+- **[Method]** A.N. Angelopoulos, S. Bates, E. Candès, M. Jordan, L. Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — [arXiv:2110.01052](https://arxiv.org/abs/2110.01052) — [DOI](https://doi.org/10.1214/24-aoas1998)
+- **[Method]** S. Bates, A. Angelopoulos, L. Lei, J. Malik, M. Jordan. *Distribution-Free, Risk-Controlling Prediction Sets.* Journal of the ACM, 2021 — [DOI](https://doi.org/10.1145/3478535)
+- **[Theory]** R.F. Barber, E. Candès, A. Ramdas, R. Tibshirani. *Conformal Prediction Beyond Exchangeability.* Annals of Statistics, 2023 — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[Measurement]** S. Min, K. Krishna, X. Lyu, M. Lewis, W. Yih, P.W. Koh, M. Iyyer, L. Zettlemoyer, H. Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Measurement]** J. Wei, C. Yang, X. Song, Y. Lu, N. Hu, et al. *Long-form Factuality in Large Language Models.* NeurIPS, 2024. — [arXiv:2403.18802](https://arxiv.org/abs/2403.18802) — [DOI](https://doi.org/10.52202/079017-2567)
+- **[Empirical SOTA]** S. Farquhar, J. Kossen, L. Kuhn, Y. Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Empirical]** P. Manakul, A. Liusie, M. Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP, 2023. — [arXiv:2303.08896](https://arxiv.org/abs/2303.08896)
+- **[Survey]** A.N. Angelopoulos, S. Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, et al.. *Evaluating large language models for accuracy incentivizes hallucinations.* 2026. — [DOI](https://doi.org/10.1038/s41586-026-10549-w)
+- **[Recent]** Mandarapu, M., Kunkunuru, S. *Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy.* arXiv, 2026. — [arXiv:2612.29724](https://arxiv.org/abs/2612.29724)
 
 ## 10. Worked Example
 

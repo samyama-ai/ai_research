@@ -4,10 +4,11 @@ title: "Measuring Agentic Capability Independent of Scaffold"
 topic: 05-retrieval-and-agents
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measuring Agentic Capability Independent of Scaffold
@@ -88,6 +89,8 @@ Three compounding obstructions:
 - **Reliability metrics.** $\mathrm{pass}^k$ and variance-reporting norms (Sierra's $\tau$-bench line, follow-on $\tau^2$-bench work) are spreading *(frontier — verify)*.
 - **Contamination and verifier audits** on SWE-bench-family tasks continue to move the effective ceiling *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The scaffold-interaction grid.**
@@ -101,17 +104,18 @@ Three compounding obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Foundational]** Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — arXiv:2210.03629
-- **[SOTA]** Yang, Jimenez, Wettig, Lieret, Yao, Narasimhan, Press. *SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering.* NeurIPS, 2024. — arXiv:2405.15793
-- **[SOTA]** Xia, Deng, Dunn, Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024. — arXiv:2407.01489
-- **[SOTA]** Kwa, West, Becker et al. (METR). *Measuring AI Ability to Complete Long Tasks.* 2025. — arXiv:2503.14499
-- **[Methodology]** Kapoor, Stroebl, Siegel, Nadgir, Narayanan. *AI Agents That Matter.* 2024. — arXiv:2407.01502
-- **[Benchmark]** Mialon, Fourrier, Swift, Wolf, LeCun, Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — arXiv:2311.12983
-- **[Benchmark]** Zhou, Xu, Zhu et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — arXiv:2307.13854
-- **[Benchmark]** Xie, Zhang, Zhou et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — arXiv:2404.07972
-- **[Benchmark]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
+- **[Foundational]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Foundational]** Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- **[SOTA]** Yang, Jimenez, Wettig, Lieret, Yao, Narasimhan, Press. *SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering.* NeurIPS, 2024. — [arXiv:2405.15793](https://arxiv.org/abs/2405.15793)
+- **[SOTA]** Xia, Deng, Dunn, Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024. — [arXiv:2407.01489](https://arxiv.org/abs/2407.01489)
+- **[SOTA]** Kwa, West, Becker et al. (METR). *Measuring AI Ability to Complete Long Tasks.* 2025. — [arXiv:2503.14499](https://arxiv.org/abs/2503.14499) — [DOI](https://doi.org/10.52202/085713-3086)
+- **[Methodology]** Kapoor, Stroebl, Siegel, Nadgir, Narayanan. *AI Agents That Matter.* 2024. — [arXiv:2407.01502](https://arxiv.org/abs/2407.01502)
+- **[Benchmark]** Mialon, Fourrier, Swift, Wolf, LeCun, Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[Benchmark]** Zhou, Xu, Zhu et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[Benchmark]** Xie, Zhang, Zhou et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) — [DOI](https://doi.org/10.52202/079017-1650)
+- **[Benchmark]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
 - **[Survey]** Stroebl, Kapoor, Narayanan et al. *Holistic Agent Leaderboard.* 2025. *(identifier uncertain — omitted)*
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Model Extraction Query Complexity"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model Extraction Query Complexity
@@ -122,6 +123,8 @@ Secondary: the standard evaluation does not measure what it names. "Extraction a
 - **Extraction as an active-learning problem.** Following Chandrasekaran et al. 2020, using uncertainty-based query selection to lower $n$; results so far are constant-factor.
 - **Defenses and ownership resolution.** Dataset inference (Maini, Yaghini, Papernot, ICLR 2021), watermarking of outputs, proof-of-work throttling. Policy interest is high; measured effect on $Q$ remains a constant factor.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Vassilev (2025) on *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations* ([DOI](https://doi.org/10.6028/nist.ai.100-2e2025)); and Gan et al. (2026) on *Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents* ([DOI](https://doi.org/10.1145/3807666)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** How does the query budget for 0.95 fidelity scale with victim parameter count for LLMs?
@@ -139,18 +142,20 @@ Secondary: the standard evaluation does not measure what it names. "Extraction a
 
 ## 9. Key References
 
-- **[Foundational]** Florian Tramèr, Fan Zhang, Ari Juels, Michael K. Reiter, Thomas Ristenpart. *Stealing Machine Learning Models via Prediction APIs.* USENIX Security, 2016. — arXiv:1609.02943
-- **[Foundational]** Nicholas Carlini, Matthew Jagielski, Ilya Mironov. *Cryptanalytic Extraction of Neural Network Models.* CRYPTO, 2020. — arXiv:2003.04884
-- **[SOTA]** Matthew Jagielski, Nicholas Carlini, David Berthelot, Alex Kurakin, Nicolas Papernot. *High Accuracy and High Fidelity Extraction of Neural Networks.* USENIX Security, 2020. — arXiv:1909.01838
-- **[SOTA]** Isaac A. Canales-Martínez, Jorge Chávez-Saab, Anna Hambitzer, Francisco Rodríguez-Henríquez, Nitin Satpute, Adi Shamir. *Polynomial Time Cryptanalytic Extraction of Neural Network Models.* EUROCRYPT, 2024.
-- **[SOTA]** Nicholas Carlini, Daniel Paleka, Krishnamurthy Dj Dvijotham, Thomas Steinke, Jonathan Hayase, A. Feder Cooper, Katherine Lee, Matthew Jagielski, Milad Nasr, Arthur Conmy, Eric Wallace, David Rolnick, Florian Tramèr. *Stealing Part of a Production Language Model.* ICML, 2024. — arXiv:2403.06634
-- **[SOTA]** Yi Chen, Xiaoyang Dong, Jian Guo, Yantian Shen, Anyu Wang, Xiaoyun Wang. *Hard-Label Cryptanalytic Extraction of Neural Network Models.* ASIACRYPT, 2024.
-- **[Theory]** Varun Chandrasekaran, Kamalika Chaudhuri, Irene Giacomelli, Somesh Jha, Songbai Yan. *Exploring Connections Between Active Learning and Model Extraction.* USENIX Security, 2020. — arXiv:1811.02054
-- **[Application]** Kalpesh Krishna, Gaurav Singh Tomar, Ankur P. Parikh, Nicolas Papernot, Mohit Iyyer. *Thieves on Sesame Street! Model Extraction of BERT-based APIs.* ICLR, 2020. — arXiv:1910.12366
-- **[Application]** Tribhuvanesh Orekondy, Bernt Schiele, Mario Fritz. *Knockoff Nets: Stealing Functionality of Black-Box Models.* CVPR, 2019. — arXiv:1812.02766
-- **[Explanations]** Smitha Milli, Ludwig Schmidt, Anca D. Dragan, Moritz Hardt. *Model Reconstruction from Model Explanations.* ACM FAT\*, 2019. — arXiv:1807.05185
-- **[Defense]** Adam Dziedzic, Muhammad Ahmad Kaleem, Yu Shen Lu, Nicolas Papernot. *Increasing the Cost of Model Extraction with Calibrated Proof of Work.* ICLR, 2022. — arXiv:2201.09243
-- **[Defense]** Pratyush Maini, Mohammad Yaghini, Nicolas Papernot. *Dataset Inference: Ownership Resolution in Machine Learning.* ICLR, 2021. — arXiv:2104.10706
+- **[Foundational]** Florian Tramèr, Fan Zhang, Ari Juels, Michael K. Reiter, Thomas Ristenpart. *Stealing Machine Learning Models via Prediction APIs.* USENIX Security, 2016. — [arXiv:1609.02943](https://arxiv.org/abs/1609.02943)
+- **[Foundational]** Nicholas Carlini, Matthew Jagielski, Ilya Mironov. *Cryptanalytic Extraction of Neural Network Models.* CRYPTO, 2020. — [arXiv:2003.04884](https://arxiv.org/abs/2003.04884) — [DOI](https://doi.org/10.1007/978-3-030-56877-1_7)
+- **[SOTA]** Matthew Jagielski, Nicholas Carlini, David Berthelot, Alex Kurakin, Nicolas Papernot. *High Accuracy and High Fidelity Extraction of Neural Networks.* USENIX Security, 2020. — [arXiv:1909.01838](https://arxiv.org/abs/1909.01838)
+- **[SOTA]** Isaac A. Canales-Martínez, Jorge Chávez-Saab, Anna Hambitzer, Francisco Rodríguez-Henríquez, Nitin Satpute, Adi Shamir. *Polynomial Time Cryptanalytic Extraction of Neural Network Models.* EUROCRYPT, 2024 — [DOI](https://doi.org/10.1007/978-3-031-58734-4_1)
+- **[SOTA]** Nicholas Carlini, Daniel Paleka, Krishnamurthy Dj Dvijotham, Thomas Steinke, Jonathan Hayase, A. Feder Cooper, Katherine Lee, Matthew Jagielski, Milad Nasr, Arthur Conmy, Eric Wallace, David Rolnick, Florian Tramèr. *Stealing Part of a Production Language Model.* ICML, 2024. — [arXiv:2403.06634](https://arxiv.org/abs/2403.06634)
+- **[SOTA]** Yi Chen, Xiaoyang Dong, Jian Guo, Yantian Shen, Anyu Wang, Xiaoyun Wang. *Hard-Label Cryptanalytic Extraction of Neural Network Models.* ASIACRYPT, 2024 — [DOI](https://doi.org/10.1007/978-981-96-0944-4_7)
+- **[Theory]** Varun Chandrasekaran, Kamalika Chaudhuri, Irene Giacomelli, Somesh Jha, Songbai Yan. *Exploring Connections Between Active Learning and Model Extraction.* USENIX Security, 2020. — [arXiv:1811.02054](https://arxiv.org/abs/1811.02054)
+- **[Application]** Kalpesh Krishna, Gaurav Singh Tomar, Ankur P. Parikh, Nicolas Papernot, Mohit Iyyer. *Thieves on Sesame Street! Model Extraction of BERT-based APIs.* ICLR, 2020. — [arXiv:1910.12366](https://arxiv.org/abs/1910.12366)
+- **[Application]** Tribhuvanesh Orekondy, Bernt Schiele, Mario Fritz. *Knockoff Nets: Stealing Functionality of Black-Box Models.* CVPR, 2019. — [arXiv:1812.02766](https://arxiv.org/abs/1812.02766) — [DOI](https://doi.org/10.1109/cvpr.2019.00509)
+- **[Explanations]** Smitha Milli, Ludwig Schmidt, Anca D. Dragan, Moritz Hardt. *Model Reconstruction from Model Explanations.* ACM FAT\*, 2019. — [arXiv:1807.05185](https://arxiv.org/abs/1807.05185) — [DOI](https://doi.org/10.1145/3287560.3287562)
+- **[Defense]** Adam Dziedzic, Muhammad Ahmad Kaleem, Yu Shen Lu, Nicolas Papernot. *Increasing the Cost of Model Extraction with Calibrated Proof of Work.* ICLR, 2022. — [arXiv:2201.09243](https://arxiv.org/abs/2201.09243)
+- **[Defense]** Pratyush Maini, Mohammad Yaghini, Nicolas Papernot. *Dataset Inference: Ownership Resolution in Machine Learning.* ICLR, 2021. — [arXiv:2104.10706](https://arxiv.org/abs/2104.10706)
+- **[SOTA]** Apostol Vassilev. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations.* 2025. — [DOI](https://doi.org/10.6028/nist.ai.100-2e2025)
+- **[SOTA]** Yuyou Gan, Yi Yang, et al.. *Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents.* 2026. — [DOI](https://doi.org/10.1145/3807666)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Multi-Task Loss Weighting Without Validation Search"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Task Loss Weighting Without Validation Search
@@ -92,6 +93,8 @@ $\delta_t=1$ if lower is better, $m_t^{\mathrm{STL}}$ the single-task baseline. 
 - **Cheap online rules.** FAMO's $O(1)$-per-step loss-balancing lineage; the open question is whether they beat tuned constants, not equal ones.
 - **Preference-conditioned single models.** Training one network conditioned on $w$ so the front is traversable at inference (Pareto hypernetworks, controllable-MTL line), sidestepping search rather than solving it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Terven et al. (2025) on *A comprehensive survey of loss functions and metrics in deep learning* ([DOI](https://doi.org/10.1007/s10462-025-11198-7)); and Yang et al. (2026) on *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities* ([DOI](https://doi.org/10.1145/3787849)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any search-free rule match a tuned fixed $w$ at matched compute?
@@ -109,21 +112,23 @@ Every arm gets an identical hyperparameter-search budget in GPU-hours; report ea
 
 ## 9. Key References
 
-- **[Foundational]** Alex Kendall, Yarin Gal, Roberto Cipolla. *Multi-Task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics.* CVPR, 2018. — arXiv:1705.07115
-- **[Foundational]** Zhao Chen, Vijay Badrinarayanan, Chen-Yu Lee, Andrew Rabinovich. *GradNorm: Gradient Normalization for Adaptive Loss Balancing in Deep Multitask Networks.* ICML, 2018. — arXiv:1711.02257
-- **[Foundational]** Ozan Sener, Vladlen Koltun. *Multi-Task Learning as Multi-Objective Optimization.* NeurIPS, 2018. — arXiv:1810.04650
-- **[Foundational]** Jean-Antoine Désidéri. *Multiple-gradient descent algorithm (MGDA) for multiobjective optimization.* Comptes Rendus Mathematique, 2012.
-- **[SOTA]** Vitaly Kurin, Alessandro De Palma, Ilya Kostrikov, Shimon Whiteson, M. Pawan Kumar. *In Defense of the Unitary Scalarization for Deep Multi-Task Learning.* NeurIPS, 2022. — arXiv:2201.04122
-- **[SOTA]** Derrick Xin, Behrooz Ghorbani, Ankush Garg, Orhan Firat, Justin Gilmer. *Do Current Multi-Task Optimization Methods in Deep Learning Even Help?* NeurIPS, 2022. — arXiv:2209.11379
-- **[SOTA]** Yuzheng Hu, Ruicheng Xian, Qilong Wu, Qiuling Fan, Lang Yin, Han Zhao. *Revisiting Scalarization in Multi-Task Learning: A Theoretical Perspective.* NeurIPS, 2023. — arXiv:2308.13985
-- **[SOTA]** Amelie Royer, Tijmen Blankevoort, Babak Ehteshami Bejnordi. *Scalarization for Multi-Task and Multi-Domain Learning at Scale.* NeurIPS, 2023. — arXiv:2310.08910
-- **[Method]** Bo Liu, Yihao Feng, Peter Stone, Qiang Liu. *FAMO: Fast Adaptive Multitask Optimization.* NeurIPS, 2023. — arXiv:2306.03792
-- **[Method]** Aviv Navon, Aviv Shamsian, Idan Achituve, Haggai Maron, Kenji Kawaguchi, Gal Chechik, Ethan Fetaya. *Multi-Task Learning as a Bargaining Game.* ICML, 2022. — arXiv:2202.01017
-- **[Method]** Tianhe Yu, Saurabh Kumar, Abhishek Gupta, Sergey Levine, Karol Hausman, Chelsea Finn. *Gradient Surgery for Multi-Task Learning.* NeurIPS, 2020. — arXiv:2001.06782
-- **[Method]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, Nan Du, Hanxiao Liu, Yifeng Lu, Percy Liang, Quoc V. Le, Barret Zoph, Adams Wei Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[Method]** Jiasheng Ye, Peiju Liu, Tianxiang Sun, Yunhua Zhou, Jun Zhan, Xipeng Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICLR, 2024. — arXiv:2403.16952
-- **[Related]** Trevor Standley, Amir Zamir, Dawn Chen, Leonidas Guibas, Jitendra Malik, Silvio Savarese. *Which Tasks Should Be Learned Together in Multi-Task Learning?* ICML, 2020. — arXiv:1905.07553
-- **[Survey]** Simon Vandenhende, Stamatios Georgoulis, Wouter Van Gansbeke, Marc Proesmans, Dengxin Dai, Luc Van Gool. *Multi-Task Learning for Dense Prediction Tasks: A Survey.* IEEE TPAMI, 2021. — arXiv:2004.13379
+- **[Foundational]** Alex Kendall, Yarin Gal, Roberto Cipolla. *Multi-Task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics.* CVPR, 2018. — [arXiv:1705.07115](https://arxiv.org/abs/1705.07115) — [DOI](https://doi.org/10.1109/cvpr.2018.00781)
+- **[Foundational]** Zhao Chen, Vijay Badrinarayanan, Chen-Yu Lee, Andrew Rabinovich. *GradNorm: Gradient Normalization for Adaptive Loss Balancing in Deep Multitask Networks.* ICML, 2018. — [arXiv:1711.02257](https://arxiv.org/abs/1711.02257)
+- **[Foundational]** Ozan Sener, Vladlen Koltun. *Multi-Task Learning as Multi-Objective Optimization.* NeurIPS, 2018. — [arXiv:1810.04650](https://arxiv.org/abs/1810.04650)
+- **[Foundational]** Jean-Antoine Désidéri. *Multiple-gradient descent algorithm (MGDA) for multiobjective optimization.* Comptes Rendus Mathematique, 2012 — [DOI](https://doi.org/10.1016/j.crma.2012.03.014)
+- **[SOTA]** Vitaly Kurin, Alessandro De Palma, Ilya Kostrikov, Shimon Whiteson, M. Pawan Kumar. *In Defense of the Unitary Scalarization for Deep Multi-Task Learning.* NeurIPS, 2022. — [arXiv:2201.04122](https://arxiv.org/abs/2201.04122) — [DOI](https://doi.org/10.52202/068431-0884)
+- **[SOTA]** Derrick Xin, Behrooz Ghorbani, Ankush Garg, Orhan Firat, Justin Gilmer. *Do Current Multi-Task Optimization Methods in Deep Learning Even Help?* NeurIPS, 2022. — [arXiv:2209.11379](https://arxiv.org/abs/2209.11379) — [DOI](https://doi.org/10.52202/068431-0988)
+- **[SOTA]** Yuzheng Hu, Ruicheng Xian, Qilong Wu, Qiuling Fan, Lang Yin, Han Zhao. *Revisiting Scalarization in Multi-Task Learning: A Theoretical Perspective.* NeurIPS, 2023. — [arXiv:2308.13985](https://arxiv.org/abs/2308.13985) — [DOI](https://doi.org/10.52202/075280-2106)
+- **[SOTA]** Amelie Royer, Tijmen Blankevoort, Babak Ehteshami Bejnordi. *Scalarization for Multi-Task and Multi-Domain Learning at Scale.* NeurIPS, 2023. — [arXiv:2310.08910](https://arxiv.org/abs/2310.08910) — [DOI](https://doi.org/10.52202/075280-0740)
+- **[Method]** Bo Liu, Yihao Feng, Peter Stone, Qiang Liu. *FAMO: Fast Adaptive Multitask Optimization.* NeurIPS, 2023. — [arXiv:2306.03792](https://arxiv.org/abs/2306.03792) — [DOI](https://doi.org/10.52202/075280-2500)
+- **[Method]** Aviv Navon, Aviv Shamsian, Idan Achituve, Haggai Maron, Kenji Kawaguchi, Gal Chechik, Ethan Fetaya. *Multi-Task Learning as a Bargaining Game.* ICML, 2022. — [arXiv:2202.01017](https://arxiv.org/abs/2202.01017)
+- **[Method]** Tianhe Yu, Saurabh Kumar, Abhishek Gupta, Sergey Levine, Karol Hausman, Chelsea Finn. *Gradient Surgery for Multi-Task Learning.* NeurIPS, 2020. — [arXiv:2001.06782](https://arxiv.org/abs/2001.06782)
+- **[Method]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, Nan Du, Hanxiao Liu, Yifeng Lu, Percy Liang, Quoc V. Le, Barret Zoph, Adams Wei Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[Method]** Jiasheng Ye, Peiju Liu, Tianxiang Sun, Yunhua Zhou, Jun Zhan, Xipeng Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICLR, 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[Related]** Trevor Standley, Amir Zamir, Dawn Chen, Leonidas Guibas, Jitendra Malik, Silvio Savarese. *Which Tasks Should Be Learned Together in Multi-Task Learning?* ICML, 2020. — [arXiv:1905.07553](https://arxiv.org/abs/1905.07553)
+- **[Survey]** Simon Vandenhende, Stamatios Georgoulis, Wouter Van Gansbeke, Marc Proesmans, Dengxin Dai, Luc Van Gool. *Multi-Task Learning for Dense Prediction Tasks: A Survey.* IEEE TPAMI, 2021. — [arXiv:2004.13379](https://arxiv.org/abs/2004.13379) — [DOI](https://doi.org/10.1109/tpami.2021.3054719)
+- **[SOTA]** Juan R. Terven, Diana Margarita Córdova Esparza, et al.. *A comprehensive survey of loss functions and metrics in deep learning.* 2025. — [DOI](https://doi.org/10.1007/s10462-025-11198-7)
+- **[SOTA]** Enneng Yang, Li Shen, et al.. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities.* 2026. — [DOI](https://doi.org/10.1145/3787849)
 
 ## 10. Worked Example
 

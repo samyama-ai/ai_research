@@ -4,10 +4,11 @@ title: "Deterministic Backward Passes for Scatter-Based Operators"
 topic: 32-hardware-and-kernels
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deterministic Backward Passes for Scatter-Based Operators
@@ -129,18 +130,18 @@ Arm B must show $\mathrm{sd}_{\text{B}} = 0$ exactly (bitwise identical checkpoi
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993.
-- **[Foundational]** James Demmel, Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH-21), 2013.
-- **[SOTA]** Sylvain Collange, David Defour, Stef Graillat, Roman Iakymchuk. *Numerical Reproducibility for the Parallel Reduction on Multi- and Many-Core Architectures.* Parallel Computing, 49, 2015. (ExBLAS)
-- **[SOTA]** Duane Merrill, Michael Garland. *Merge-Based Parallel Sparse Matrix-Vector Multiplication.* SC, 2016.
-- **[SOTA]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691 (deterministic backward mode).
-- **[Empirical]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022.
-- **[Empirical]** Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML, 2021.
-- **[Empirical]** Hung Viet Pham, Shangshu Qian, Jiannan Wang, Thibaud Lutellier, Jonathan Rosenthal, Lin Tan, Yaoliang Yu, Nachiappan Nagappan. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE, 2020.
+- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993 — [DOI](https://doi.org/10.1137/0914050)
+- **[Foundational]** James Demmel, Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH-21), 2013 — [DOI](https://doi.org/10.1109/arith.2013.9)
+- **[SOTA]** Sylvain Collange, David Defour, Stef Graillat, Roman Iakymchuk. *Numerical Reproducibility for the Parallel Reduction on Multi- and Many-Core Architectures.* Parallel Computing, 49, 2015. (ExBLAS) — [DOI](https://doi.org/10.1016/j.parco.2015.09.001)
+- **[SOTA]** Duane Merrill, Michael Garland. *Merge-Based Parallel Sparse Matrix-Vector Multiplication.* SC, 2016 — [DOI](https://doi.org/10.1109/sc.2016.57)
+- **[SOTA]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691) (deterministic backward mode).
+- **[Empirical]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022 — [arXiv:2106.11872](https://arxiv.org/abs/2106.11872)
+- **[Empirical]** Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML, 2021 — [arXiv:2103.04514](https://arxiv.org/abs/2103.04514)
+- **[Empirical]** Hung Viet Pham, Shangshu Qian, Jiannan Wang, Thibaud Lutellier, Jonathan Rosenthal, Lin Tan, Yaoliang Yu, Nachiappan Nagappan. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE, 2020 — [DOI](https://doi.org/10.1145/3324884.3416545)
 - **[Architecture]** Hadi Jooybar, Wilson W. L. Fung, Mike O'Connor, Joseph Devietti, Tor M. Aamodt. *GPUDet: A Deterministic GPU Architecture.* ASPLOS, 2013.
 - **[Systems]** Nathan Whitehead, Alex Fit-Florea. *Precision & Performance: Floating Point and IEEE 754 Compliance for NVIDIA GPUs.* NVIDIA technical whitepaper, 2011.
-- **[Systems]** Horace He and the Thinking Machines Lab team. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab blog post, 2025.
-- **[Context]** Matthias Fey, Jan Eric Lenssen. *Fast Graph Representation Learning with PyTorch Geometric.* ICLR Workshop on Representation Learning on Graphs and Manifolds, 2019.
+- **[Systems]** Horace He and the Thinking Machines Lab team. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab blog post, 2025 — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[Context]** Matthias Fey, Jan Eric Lenssen. *Fast Graph Representation Learning with PyTorch Geometric.* ICLR Workshop on Representation Learning on Graphs and Manifolds, 2019 — [arXiv:1903.02428](https://arxiv.org/abs/1903.02428)
 
 ## 10. Worked Example
 

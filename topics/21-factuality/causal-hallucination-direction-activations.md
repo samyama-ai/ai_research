@@ -4,10 +4,11 @@ title: "Causal Test for Hallucination Directions in Activation Space"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Causal Test for Hallucination Directions in Activation Space
@@ -105,6 +106,8 @@ with fluency held fixed: report $\tau$ only at $\alpha$ where perplexity on held
 - **SAE feature-level causal evaluation:** moving from "this feature fires on falsehoods" to feature-clamping effects on generation-time factuality *(frontier — verify)*.
 - **Detection baselines strengthening:** semantic-entropy variants and self-consistency remain the comparison any mechanistic method must beat on cost-adjusted terms.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-70B-Instruct and Qwen2.5-72B-Instruct. Prompt set: 2,000 long-form biography/entity prompts with gold reference facts (FActScore-style decomposition), split 1,000 fit / 1,000 held-out, plus 500 held-out prompts from a different domain (scientific claims) for transfer.
@@ -125,20 +128,22 @@ $\Delta^\star \le -0.10$ (a ≥10-point absolute reduction in hallucinated-claim
 
 ## 9. Key References
 
-- **[Foundational]** Alain, G., Bengio, Y. *Understanding intermediate layers using linear classifier probes.* ICLR Workshop, 2017. — arXiv:1610.01644
-- **[Foundational]** Burns, C., Ye, H., Klein, D., Steinhardt, J. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — arXiv:2212.03827
-- **[Foundational]** Azaria, A., Mitchell, T. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP, 2023. — arXiv:2304.13734
-- **[SOTA]** Li, K., Patel, O., Viégas, F., Pfister, H., Wattenberg, M. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — arXiv:2306.03341
-- **[SOTA]** Arditi, A., Obeso, O., Syed, A., Paleka, D., Panickssery, N., Gurnee, W., Nanda, N. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[SOTA]** Marks, S., Tegmark, M. *The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets.* COLM, 2024. — arXiv:2310.06824
-- **[SOTA]** Orgad, H., Toker, M., Gekhman, Z., Reichart, R., Szpektor, I., Kotek, H., Belinkov, Y. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR, 2025. — arXiv:2410.02707
-- **[Critical]** Makelov, A., Lange, G., Nanda, N. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[Critical]** Levinstein, B. A., Herrmann, D. A. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024. — arXiv:2307.00175
-- **[Method]** Geiger, A., Wu, Z., Potts, C., Icard, T., Goodman, N. *Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations.* CLeaR, 2024. — arXiv:2303.02536
-- **[Method]** Rimsky, N., Gabrieli, N., Schulz, J., Tong, M., Hubinger, E., Turner, A. *Steering Llama 2 via Contrastive Activation Addition.* ACL, 2024. — arXiv:2312.06681
-- **[Baseline]** Farquhar, S., Kossen, J., Kuhn, L., Gal, Y. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024.
-- **[Eval]** Min, S., Krishna, K., Lyu, X., Lewis, M., Yih, W., Koh, P. W., Iyyer, M., Zettlemoyer, L., Hajishirzi, H. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Survey]** Zou, A., Phan, L., Chen, S., et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — arXiv:2310.01405
+- **[Foundational]** Alain, G., Bengio, Y. *Understanding intermediate layers using linear classifier probes.* ICLR Workshop, 2017. — [arXiv:1610.01644](https://arxiv.org/abs/1610.01644)
+- **[Foundational]** Burns, C., Ye, H., Klein, D., Steinhardt, J. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[Foundational]** Azaria, A., Mitchell, T. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP, 2023. — [arXiv:2304.13734](https://arxiv.org/abs/2304.13734) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.68)
+- **[SOTA]** Li, K., Patel, O., Viégas, F., Pfister, H., Wattenberg, M. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — [arXiv:2306.03341](https://arxiv.org/abs/2306.03341) — [DOI](https://doi.org/10.52202/075280-1797)
+- **[SOTA]** Arditi, A., Obeso, O., Syed, A., Paleka, D., Panickssery, N., Gurnee, W., Nanda, N. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[SOTA]** Marks, S., Tegmark, M. *The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets.* COLM, 2024. — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
+- **[SOTA]** Orgad, H., Toker, M., Gekhman, Z., Reichart, R., Szpektor, I., Kotek, H., Belinkov, Y. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR, 2025. — [arXiv:2410.02707](https://arxiv.org/abs/2410.02707)
+- **[Critical]** Makelov, A., Lange, G., Nanda, N. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[Critical]** Levinstein, B. A., Herrmann, D. A. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024. — [arXiv:2307.00175](https://arxiv.org/abs/2307.00175) — [DOI](https://doi.org/10.1007/s11098-023-02094-3)
+- **[Method]** Geiger, A., Wu, Z., Potts, C., Icard, T., Goodman, N. *Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations.* CLeaR, 2024. — [arXiv:2303.02536](https://arxiv.org/abs/2303.02536)
+- **[Method]** Rimsky, N., Gabrieli, N., Schulz, J., Tong, M., Hubinger, E., Turner, A. *Steering Llama 2 via Contrastive Activation Addition.* ACL, 2024. — [arXiv:2312.06681](https://arxiv.org/abs/2312.06681)
+- **[Baseline]** Farquhar, S., Kossen, J., Kuhn, L., Gal, Y. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Eval]** Min, S., Krishna, K., Lyu, X., Lewis, M., Yih, W., Koh, P. W., Iyyer, M., Zettlemoyer, L., Hajishirzi, H. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Survey]** Zou, A., Phan, L., Chen, S., et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — [arXiv:2310.01405](https://arxiv.org/abs/2310.01405)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

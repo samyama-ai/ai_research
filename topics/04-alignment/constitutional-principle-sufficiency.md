@@ -4,10 +4,11 @@ title: "Constitutional AI Principle Sufficiency"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Constitutional AI Principle Sufficiency
@@ -90,6 +91,8 @@ The specific obstruction is **non-identifiability compounded by cost**. $\pi_C$ 
 - *(frontier — verify)* Automated constitution search — treating $C$ as an optimizable object via evolutionary or LLM-proposer loops scored on held-out eval suites; several preprints, no reproduced retraining-based attribution.
 - *(frontier — verify)* Spec-faithfulness evals: scoring whether a model's behavior is *derivable* from a written spec clause rather than merely consistent with it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Leave-one-out constitutional attribution at 8B.**
@@ -101,17 +104,18 @@ The specific obstruction is **non-identifiability compounded by cost**. $\pi_C$ 
 
 ## 9. Key References
 
-- **[Foundational]** Bai, Kadavath, Kundu, et al. *Constitutional AI: Harmlessness from AI Feedback.* Anthropic, 2022. — arXiv:2212.08073
-- **[Foundational]** Bai, Jones, Ndousse, et al. *Training a Helpful and Harmless Assistant with RLHF.* Anthropic, 2022. — arXiv:2204.05862
-- **[SOTA]** Kundu, Bai, Kadavath, et al. *Specific versus General Principles for Constitutional AI.* Anthropic, 2023. — arXiv:2310.13798
-- **[SOTA]** Lee, Phatale, Mansoor, et al. *RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback.* ICML, 2024. — arXiv:2309.00267
-- **[SOTA]** Huang, Collins, Bai, et al. *Collective Constitutional AI: Aligning a Language Model with Public Input.* ACM FAccT, 2024.
-- **[SOTA]** Guan, Joglekar, Wallace, et al. *Deliberative Alignment: Reasoning Enables Safer Language Models.* OpenAI, 2024. — arXiv:2412.16339
-- **[Method]** Findeis, Kaufmann, Hüllermeier, et al. *Inverse Constitutional AI: Compressing Preferences into Principles.* 2024. — arXiv:2406.06560
+- **[Foundational]** Bai, Kadavath, Kundu, et al. *Constitutional AI: Harmlessness from AI Feedback.* Anthropic, 2022. — [arXiv:2212.08073](https://arxiv.org/abs/2212.08073) — [DOI](https://doi.org/10.4230/lipics.esem.2026.75)
+- **[Foundational]** Bai, Jones, Ndousse, et al. *Training a Helpful and Harmless Assistant with RLHF.* Anthropic, 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[SOTA]** Kundu, Bai, Kadavath, et al. *Specific versus General Principles for Constitutional AI.* Anthropic, 2023. — [arXiv:2310.13798](https://arxiv.org/abs/2310.13798)
+- **[SOTA]** Lee, Phatale, Mansoor, et al. *RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback.* ICML, 2024. — [arXiv:2309.00267](https://arxiv.org/abs/2309.00267)
+- **[SOTA]** Huang, Collins, Bai, et al. *Collective Constitutional AI: Aligning a Language Model with Public Input.* ACM FAccT, 2024 — [DOI](https://doi.org/10.1145/3630106.3658979)
+- **[SOTA]** Guan, Joglekar, Wallace, et al. *Deliberative Alignment: Reasoning Enables Safer Language Models.* OpenAI, 2024. — [arXiv:2412.16339](https://arxiv.org/abs/2412.16339) — [DOI](https://doi.org/10.70777/si.v2i3.15159)
+- **[Method]** Findeis, Kaufmann, Hüllermeier, et al. *Inverse Constitutional AI: Compressing Preferences into Principles.* 2024. — [arXiv:2406.06560](https://arxiv.org/abs/2406.06560)
 - **[Method]** Petridis, Wedin, Wexler, et al. *ConstitutionMaker: Interactively Critiquing LLM Outputs.* ACM CHI, 2024.
-- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of RLHF.* TMLR, 2023. — arXiv:2307.15217
-- **[Evidence]** Sharma, Tong, Korbak, et al. *Towards Understanding Sycophancy in Language Models.* ICLR, 2024. — arXiv:2310.13548
-- **[Evidence]** Perez, Ringer, Lukošiūtė, et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* 2022. — arXiv:2212.09251
+- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of RLHF.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[Evidence]** Sharma, Tong, Korbak, et al. *Towards Understanding Sycophancy in Language Models.* ICLR, 2024. — [arXiv:2310.13548](https://arxiv.org/abs/2310.13548)
+- **[Evidence]** Perez, Ringer, Lukošiūtė, et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* 2022. — [arXiv:2212.09251](https://arxiv.org/abs/2212.09251)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Interpretability Illusions From Cherry-Picked Data"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Interpretability Illusions From Cherry-Picked Data
@@ -106,6 +107,8 @@ Third: **the natural control is rarely run**. Comparing to a random direction or
 - Feature absorption and SAE non-determinism: multiple groups report that SAEs trained with different seeds on the same data learn substantially different latent sets *(frontier — verify the exact reproducibility figures)*.
 - Open-problems agenda: Sharkey et al., *Open Problems in Mechanistic Interpretability* (2025, arXiv:2501.16496), lists illusion/validation as a top-tier gap.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Selection-transfer sweep with a random-direction control.**
@@ -118,18 +121,20 @@ Third: **the natural control is rarely run**. Comparing to a random direction or
 
 ## 9. Key References
 
-- **[Foundational]** Adebayo, Gilmer, Muelly, Goodfellow, Hardt, Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — arXiv:1810.03292
-- **[Foundational]** Hooker, Erhan, Kindermans, Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019. — arXiv:1806.10758
-- **[Foundational]** Bolukbasi, Pearce, Yuan, Coenen, Reif, Viégas, Wattenberg. *An Interpretability Illusion for BERT.* 2021. — arXiv:2104.07143
-- **[SOTA]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[SOTA]** Friedman, Lampinen, Dixon, Chen, Ghandeharioun. *Interpretability Illusions in the Generalization of Simplified Models.* ICML, 2024. — arXiv:2312.03656
-- **[SOTA]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[SOTA]** Heap, Lawson, Farnik, Aitchison. *Sparse Autoencoders Can Interpret Randomly Initialized Transformers.* 2025. — arXiv:2501.17727
-- **[Method]** Hewitt, Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019.
-- **[Method]** Huang, Geiger, D'Oosterlinck, Wu, Potts. *Rigorously Assessing Natural Language Explanations of Neurons.* BlackboxNLP @ EMNLP, 2023.
-- **[Method]** McGrath, Rahtz, Kramar, Mikulik, Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — arXiv:2307.15771
-- **[Survey]** Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
-- **[Survey]** Belinkov. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics 48(1), 2022.
+- **[Foundational]** Adebayo, Gilmer, Muelly, Goodfellow, Hardt, Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — [arXiv:1810.03292](https://arxiv.org/abs/1810.03292)
+- **[Foundational]** Hooker, Erhan, Kindermans, Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019. — [arXiv:1806.10758](https://arxiv.org/abs/1806.10758)
+- **[Foundational]** Bolukbasi, Pearce, Yuan, Coenen, Reif, Viégas, Wattenberg. *An Interpretability Illusion for BERT.* 2021. — [arXiv:2104.07143](https://arxiv.org/abs/2104.07143)
+- **[SOTA]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[SOTA]** Friedman, Lampinen, Dixon, Chen, Ghandeharioun. *Interpretability Illusions in the Generalization of Simplified Models.* ICML, 2024. — [arXiv:2312.03656](https://arxiv.org/abs/2312.03656)
+- **[SOTA]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[SOTA]** Heap, Lawson, Farnik, Aitchison. *Sparse Autoencoders Can Interpret Randomly Initialized Transformers.* 2025. — [arXiv:2501.17727](https://arxiv.org/abs/2501.17727)
+- **[Method]** Hewitt, Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019 — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[Method]** Huang, Geiger, D'Oosterlinck, Wu, Potts. *Rigorously Assessing Natural Language Explanations of Neurons.* BlackboxNLP @ EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.blackboxnlp-1.24)
+- **[Method]** McGrath, Rahtz, Kramar, Mikulik, Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — [arXiv:2307.15771](https://arxiv.org/abs/2307.15771)
+- **[Survey]** Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[Survey]** Belinkov. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics 48(1), 2022 — [DOI](https://doi.org/10.1162/coli_a_00422)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

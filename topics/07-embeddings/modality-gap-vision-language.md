@@ -4,10 +4,11 @@ title: "The Modality Gap in Joint Vision-Language Embedding Spaces"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Modality Gap in Joint Vision-Language Embedding Spaces
@@ -108,15 +109,15 @@ The blocker is *not* compute in the first instance — it is that if you spend t
 
 ## 9. Key References
 
-- **[Foundational]** Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — arXiv:2203.02053
-- **[Foundational]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
-- **[SOTA]** Yuhui Zhang, Elaine Sui, Serena Yeung-Levy. *Connect, Collapse, Corrupt: Learning Cross-Modal Tasks with Uni-Modal Data.* ICLR, 2024.
-- **[SOTA]** Simon Schrodi, David T. Hoffmann, Max Argus, Volker Fischer, Thomas Brox. *Two Effects, One Trigger: On the Modality Gap, Object Bias, and Information Imbalance in Contrastive Vision-Language Models.* ICLR, 2025.
-- **[Theory]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020.
-- **[Method]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV, 2023.
-- **[Method]** Luca Moschella et al. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR, 2023.
-- **[Method]** Qian Jiang, Changyou Chen, Han Zhao, Liqun Chen, Qing Ping, Son Dinh Tran, Yi Xu, Belinda Zeng, Trishul Chilimbi. *Understanding and Constructing Latent Modality Structures in Multi-modal Representation Learning.* CVPR, 2023.
-- **[Related]** Peter Fahim, Brian Murphy, Alona Fyshe. *It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap.* Preprint, 2024. (Identifier uncertain — cite by title.)
+- **[Foundational]** Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — [arXiv:2203.02053](https://arxiv.org/abs/2203.02053)
+- **[Foundational]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[SOTA]** Yuhui Zhang, Elaine Sui, Serena Yeung-Levy. *Connect, Collapse, Corrupt: Learning Cross-Modal Tasks with Uni-Modal Data.* ICLR, 2024 — [arXiv:2401.08567](https://arxiv.org/abs/2401.08567)
+- **[SOTA]** Simon Schrodi, David T. Hoffmann, Max Argus, Volker Fischer, Thomas Brox. *Two Effects, One Trigger: On the Modality Gap, Object Bias, and Information Imbalance in Contrastive Vision-Language Models.* ICLR, 2025 — [arXiv:2404.07983](https://arxiv.org/abs/2404.07983)
+- **[Theory]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020 — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Method]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV, 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.01100)
+- **[Method]** Luca Moschella et al. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR, 2023 — [arXiv:2209.15430](https://arxiv.org/abs/2209.15430)
+- **[Method]** Qian Jiang, Changyou Chen, Han Zhao, Liqun Chen, Qing Ping, Son Dinh Tran, Yi Xu, Belinda Zeng, Trishul Chilimbi. *Understanding and Constructing Latent Modality Structures in Multi-modal Representation Learning.* CVPR, 2023 — [DOI](https://doi.org/10.1109/cvpr52729.2023.00740)
+- **[Related]** Peter Fahim, Brian Murphy, Alona Fyshe. *It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap.* Preprint, 2024. (Identifier uncertain — cite by title.) — [arXiv:2405.18570](https://arxiv.org/abs/2405.18570)
 
 ## 10. Worked Example
 

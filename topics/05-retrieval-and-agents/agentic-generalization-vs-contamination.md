@@ -4,10 +4,11 @@ title: "Measuring Genuine Agentic Generalization vs. Benchmark Contamination"
 topic: 05-retrieval-and-agents
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measuring Genuine Agentic Generalization vs. Benchmark Contamination
@@ -110,17 +111,17 @@ Nothing smaller settles it, because every cheaper design substitutes a proxy for
 
 ## 9. Key References
 
-- **[Foundational]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR 2024. — arXiv:2310.06770
-- **[Foundational]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[SOTA]** Zhang, Da, Lee, Robinson, Wu, Song, Zhao, Raja, Slack, Lyu, Hendryx, Kaplan, Lundberg, Yue. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS 2024. — arXiv:2405.00332
-- **[SOTA]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — arXiv:2402.07841
-- **[SOTA]** Jain, Han, Gu, Li, Yan, Zhang, Wang, Solar-Lezama, Sen, Stoica. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR 2025. — arXiv:2403.07974
-- **[SOTA]** Yao, Shi, Cao, Chen, Chen, Liu, Wang, Yu. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[Analysis]** Aleithan, Xue, Mohajer, Nnorom, Uddin, Wang. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. — arXiv:2410.06992
-- **[Analysis]** Yang, Chiang, Zheng, Gonzalez, Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
+- **[Foundational]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Foundational]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Zhang, Da, Lee, Robinson, Wu, Song, Zhao, Raja, Slack, Lyu, Hendryx, Kaplan, Lundberg, Yue. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[SOTA]** Jain, Han, Gu, Li, Yan, Zhang, Wang, Solar-Lezama, Sen, Stoica. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[SOTA]** Yao, Shi, Cao, Chen, Chen, Liu, Wang, Yu. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Analysis]** Aleithan, Xue, Mohajer, Nnorom, Uddin, Wang. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. — [arXiv:2410.06992](https://arxiv.org/abs/2410.06992)
+- **[Analysis]** Yang, Chiang, Zheng, Gonzalez, Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
 - **[Analysis]** Roberts, Baral, White, Jain, Jain, Feizi, Goldstein. *To the Cutoff... and Beyond? A Longitudinal Perspective on LLM Data Contamination.* ICLR 2024.
-- **[Survey]** Xu, Song, Feng, Wan, Foo, Ng, Joty. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
-- **[Context]** Zhou, Xu, Zhu, Zhou, Lo, Sridhar, Cheng, Ou, Bisk, Fried, Alon, Neubig. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR 2024. — arXiv:2307.13854
+- **[Survey]** Xu, Song, Feng, Wan, Foo, Ng, Joty. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
+- **[Context]** Zhou, Xu, Zhu, Zhou, Lo, Sridhar, Cheng, Ou, Bisk, Fried, Alon, Neubig. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
 
 ## 10. Worked Example
 

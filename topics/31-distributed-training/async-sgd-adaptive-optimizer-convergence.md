@@ -4,10 +4,11 @@ title: "Asynchronous SGD Convergence Under Adaptive Optimizers"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Asynchronous SGD Convergence Under Adaptive Optimizers
@@ -107,20 +108,20 @@ Second: non-identifiability in the experiment. Async changes effective batch com
 
 ## 9. Key References
 
-- **[Foundational]** Recht, Ré, Wright, Niu. *Hogwild!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent.* NIPS, 2011.
+- **[Foundational]** Recht, Ré, Wright, Niu. *Hogwild!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent.* NIPS, 2011 — [arXiv:1106.5730](https://arxiv.org/abs/1106.5730)
 - **[Foundational]** Dean et al. *Large Scale Distributed Deep Networks.* NIPS, 2012.
-- **[Foundational]** Mania, Pan, Papailiopoulos, Recht, Ramchandran, Jordan. *Perturbed Iterate Analysis for Asynchronous Stochastic Optimization.* SIAM Journal on Optimization, 2017.
-- **[SOTA — theory]** Mishchenko, Bach, Even, Woodworth. *Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays.* NeurIPS, 2022. — arXiv:2206.07638
-- **[SOTA — theory]** Koloskova, Stich, Jaggi. *Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning.* NeurIPS, 2022. — arXiv:2206.08307
-- **[SOTA — adaptive]** Défossez, Bottou, Bach, Usunier. *A Simple Convergence Proof of Adam and Adagrad.* TMLR, 2022.
-- **[SOTA — empirical]** Liu, Douillard, Sharma et al. *Asynchronous Local-SGD Training for Language Modeling.* 2024. — arXiv:2401.09135
-- **[Method]** Zheng, Meng, Wang, Chen, Yu, Ma, Liu. *Asynchronous Stochastic Gradient Descent with Delay Compensation.* ICML, 2017.
-- **[Method]** Nguyen, Malik, Zhan, Yousefpour, Rabbat, Malek, Huba. *Federated Learning with Buffered Asynchronous Aggregation.* AISTATS, 2022.
+- **[Foundational]** Mania, Pan, Papailiopoulos, Recht, Ramchandran, Jordan. *Perturbed Iterate Analysis for Asynchronous Stochastic Optimization.* SIAM Journal on Optimization, 2017 — [DOI](https://doi.org/10.1137/16m1057000)
+- **[SOTA — theory]** Mishchenko, Bach, Even, Woodworth. *Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays.* NeurIPS, 2022. — [arXiv:2206.07638](https://arxiv.org/abs/2206.07638)
+- **[SOTA — theory]** Koloskova, Stich, Jaggi. *Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning.* NeurIPS, 2022. — [arXiv:2206.08307](https://arxiv.org/abs/2206.08307)
+- **[SOTA — adaptive]** Défossez, Bottou, Bach, Usunier. *A Simple Convergence Proof of Adam and Adagrad.* TMLR, 2022 — [arXiv:2003.02395](https://arxiv.org/abs/2003.02395)
+- **[SOTA — empirical]** Liu, Douillard, Sharma et al. *Asynchronous Local-SGD Training for Language Modeling.* 2024. — [arXiv:2401.09135](https://arxiv.org/abs/2401.09135)
+- **[Method]** Zheng, Meng, Wang, Chen, Yu, Ma, Liu. *Asynchronous Stochastic Gradient Descent with Delay Compensation.* ICML, 2017 — [arXiv:1609.08326](https://arxiv.org/abs/1609.08326)
+- **[Method]** Nguyen, Malik, Zhan, Yousefpour, Rabbat, Malek, Huba. *Federated Learning with Buffered Asynchronous Aggregation.* AISTATS, 2022 — [arXiv:2106.06639](https://arxiv.org/abs/2106.06639)
 - **[Method]** Sra, Yu, Li, Smola. *AdaDelay: Delay Adaptive Distributed Stochastic Optimization.* AISTATS, 2016.
-- **[Systems]** Yang, Zhang, Ré, Aberger, De Sa. *PipeMare: Asynchronous Pipeline Parallel DNN Training.* MLSys, 2021.
-- **[Systems]** Chen, Pan, Monga, Bengio, Józefowicz. *Revisiting Distributed Synchronous SGD.* ICLR Workshop, 2016.
-- **[Context]** Reddi, Charles, Zaheer, Garrett, Rush, Konečný, Kumar, McMahan. *Adaptive Federated Optimization.* ICLR, 2021.
-- **[Context]** Douillard, Feng, Rusu et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
+- **[Systems]** Yang, Zhang, Ré, Aberger, De Sa. *PipeMare: Asynchronous Pipeline Parallel DNN Training.* MLSys, 2021 — [arXiv:1910.05124](https://arxiv.org/abs/1910.05124)
+- **[Systems]** Chen, Pan, Monga, Bengio, Józefowicz. *Revisiting Distributed Synchronous SGD.* ICLR Workshop, 2016 — [arXiv:1702.05800](https://arxiv.org/abs/1702.05800)
+- **[Context]** Reddi, Charles, Zaheer, Garrett, Rush, Konečný, Kumar, McMahan. *Adaptive Federated Optimization.* ICLR, 2021 — [arXiv:2003.00295](https://arxiv.org/abs/2003.00295)
+- **[Context]** Douillard, Feng, Rusu et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
 
 ## 10. Worked Example
 

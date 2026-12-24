@@ -4,10 +4,11 @@ title: "Editing Under Quantization and Distillation"
 topic: 28-knowledge-editing
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Under Quantization and Distillation
@@ -108,6 +109,8 @@ Compute is a minor obstruction: the grid is small. The blocker is that the contr
 - **Null-space and preservation-constrained editors** (AlphaEdit and successors) aim at locality under sequential edits; whether the null-space constraint also buys quantization robustness is untested *(frontier — verify)*.
 - **Quantization-aware adapter initialization** (LoftQ lineage) is the closest existing method-side answer, applied to fine-tuning rather than editing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B-Instruct and Qwen2.5-14B. 3,000 CounterFact edits per condition. Editors: MEMIT, AlphaEdit, LoRA rank-16, GRACE. Compressors: INT8 RTN, GPTQ-INT4 g128, AWQ-INT4 g128, GPTQ-INT3 g128. Cost estimate: ~200 A100-hours.
@@ -123,22 +126,24 @@ Compute is a minor obstruction: the grid is small. The blocker is that the contr
 
 ## 9. Key References
 
-- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[Foundational]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024. — arXiv:2306.00978
-- **[SOTA]** Zhang, Wang, Ren, et al. *Catastrophic Failure of LLM Unlearning via Quantization.* ICLR 2025. — arXiv:2410.16454
-- **[SOTA]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS 2024. — arXiv:2405.18137
-- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[SOTA]** Hartvigsen, Sankaranarayanan, Palangi, Kim, Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023. — arXiv:2211.11031
-- **[SOTA]** Dettmers, Pagnoni, Holtzman, Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. — arXiv:2305.14314
-- **[SOTA]** Agarwal, Vieillard, Zhou, et al. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes.* ICLR 2024. — arXiv:2306.13649
-- **[SOTA]** Kumar, Ankner, Blumberg, et al. *Scaling Laws for Precision.* ICLR 2025. — arXiv:2411.04330
-- **[Analysis]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Analysis]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — arXiv:2307.12976
-- **[Analysis]** Gupta, Rao, Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024. — arXiv:2401.07453
-- **[Survey]** Yao, Wang, Tian, et al. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — arXiv:2305.13172
-- **[Survey]** Wang, Zhu, Liu, et al. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024. — arXiv:2310.16218
+- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Zhang, Wang, Ren, et al. *Catastrophic Failure of LLM Unlearning via Quantization.* ICLR 2025. — [arXiv:2410.16454](https://arxiv.org/abs/2410.16454)
+- **[SOTA]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS 2024. — [arXiv:2405.18137](https://arxiv.org/abs/2405.18137)
+- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[SOTA]** Hartvigsen, Sankaranarayanan, Palangi, Kim, Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023. — [arXiv:2211.11031](https://arxiv.org/abs/2211.11031) — [DOI](https://doi.org/10.52202/075280-2079)
+- **[SOTA]** Dettmers, Pagnoni, Holtzman, Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** Agarwal, Vieillard, Zhou, et al. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes.* ICLR 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[SOTA]** Kumar, Ankner, Blumberg, et al. *Scaling Laws for Precision.* ICLR 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Analysis]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Analysis]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Analysis]** Gupta, Rao, Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Survey]** Yao, Wang, Tian, et al. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[Survey]** Wang, Zhu, Liu, et al. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024. — [arXiv:2310.16218](https://arxiv.org/abs/2310.16218) — [DOI](https://doi.org/10.1145/3698590)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

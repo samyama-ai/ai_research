@@ -4,10 +4,11 @@ title: "Robustness of MCTS to Learned Value Function Error"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Robustness of MCTS to Learned Value Function Error
@@ -104,22 +105,22 @@ Report the fitted exponent $\beta$ in $\Delta \approx a n^{-\beta} + c(\varepsil
 
 ## 9. Key References
 
-- **[Foundational]** M. Kearns, Y. Mansour, A. Ng. *A Sparse Sampling Algorithm for Near-Optimal Planning in Large Markov Decision Processes.* IJCAI 1999 / Machine Learning 49, 2002.
-- **[Foundational]** L. Kocsis, C. Szepesvári. *Bandit Based Monte-Carlo Planning.* ECML 2006.
-- **[Foundational]** S. Singh, R. Yee. *An Upper Bound on the Loss from Approximate Optimal-Value Functions.* Machine Learning 16, 1994.
-- **[Foundational]** P.-A. Coquelin, R. Munos. *Bandit Algorithms for Tree Search.* UAI 2007.
-- **[SOTA — theory]** D. Shah, Q. Xie, Z. Xu. *Non-Asymptotic Analysis of Monte Carlo Tree Search.* Operations Research, 2022 (arXiv 2019).
-- **[SOTA — theory]** Y. Efroni, G. Dalal, B. Scherrer, S. Mannor. *Beyond the One-Step Greedy Approach in Reinforcement Learning.* ICML 2018; and *How to Combine Tree-Search Methods in Reinforcement Learning.* AAAI 2019.
-- **[SOTA — theory]** D. Bertsekas. *Lessons from AlphaZero for Optimal, Model Predictive, and Adaptive Control.* Athena Scientific, 2022.
-- **[SOTA — empirical]** D. Silver et al. *Mastering the Game of Go without Human Knowledge.* Nature 550, 2017.
-- **[SOTA — empirical]** J. Schrittwieser et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020.
-- **[SOTA — empirical]** J.-B. Grill et al. *Monte-Carlo Tree Search as Regularized Policy Optimization.* ICML 2020.
+- **[Foundational]** M. Kearns, Y. Mansour, A. Ng. *A Sparse Sampling Algorithm for Near-Optimal Planning in Large Markov Decision Processes.* IJCAI 1999 / Machine Learning 49, 2002 — [DOI](https://doi.org/10.1023/a:1017932429737)
+- **[Foundational]** L. Kocsis, C. Szepesvári. *Bandit Based Monte-Carlo Planning.* ECML 2006 — [DOI](https://doi.org/10.1007/11871842_29)
+- **[Foundational]** S. Singh, R. Yee. *An Upper Bound on the Loss from Approximate Optimal-Value Functions.* Machine Learning 16, 1994 — [DOI](https://doi.org/10.1007/bf00993308)
+- **[Foundational]** P.-A. Coquelin, R. Munos. *Bandit Algorithms for Tree Search.* UAI 2007 — [arXiv:cs/0703062](https://arxiv.org/abs/cs/0703062)
+- **[SOTA — theory]** D. Shah, Q. Xie, Z. Xu. *Non-Asymptotic Analysis of Monte Carlo Tree Search.* Operations Research, 2022 (arXiv 2019) — [DOI](https://doi.org/10.1145/3393691.3394202)
+- **[SOTA — theory]** Y. Efroni, G. Dalal, B. Scherrer, S. Mannor. *Beyond the One-Step Greedy Approach in Reinforcement Learning.* ICML 2018; and *How to Combine Tree-Search Methods in Reinforcement Learning.* AAAI 2019 — [arXiv:1802.03654](https://arxiv.org/abs/1802.03654)
+- **[SOTA — theory]** D. Bertsekas. *Lessons from AlphaZero for Optimal, Model Predictive, and Adaptive Control.* Athena Scientific, 2022 — [arXiv:2108.10315](https://arxiv.org/abs/2108.10315)
+- **[SOTA — empirical]** D. Silver et al. *Mastering the Game of Go without Human Knowledge.* Nature 550, 2017 — [DOI](https://doi.org/10.1038/nature24270)
+- **[SOTA — empirical]** J. Schrittwieser et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020 — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- **[SOTA — empirical]** J.-B. Grill et al. *Monte-Carlo Tree Search as Regularized Policy Optimization.* ICML 2020 — [arXiv:2007.12509](https://arxiv.org/abs/2007.12509)
 - **[SOTA — empirical]** I. Danihelka, A. Guez, J. Schrittwieser, D. Silver. *Policy Improvement by Planning with Gumbel.* ICLR 2022.
-- **[Ablation]** J. Hamrick et al. *On the Role of Planning in Model-Based Deep Reinforcement Learning.* ICLR 2021.
-- **[Counterexample]** T. T. Wang, A. Gleave et al. *Adversarial Policies Beat Superhuman Go AIs.* ICML 2023.
-- **[Related]** C. Grimm, A. Barreto, S. Singh, D. Silver. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS 2020.
-- **[Survey]** T. Moerland, J. Broekens, A. Plaat, C. Jonker. *Model-based Reinforcement Learning: A Survey.* Foundations and Trends in Machine Learning, 2023.
-- **[Survey]** R. Munos. *From Bandits to Monte-Carlo Tree Search: The Optimistic Principle Applied to Optimization and Planning.* Foundations and Trends in Machine Learning, 2014.
+- **[Ablation]** J. Hamrick et al. *On the Role of Planning in Model-Based Deep Reinforcement Learning.* ICLR 2021 — [arXiv:2011.04021](https://arxiv.org/abs/2011.04021)
+- **[Counterexample]** T. T. Wang, A. Gleave et al. *Adversarial Policies Beat Superhuman Go AIs.* ICML 2023 — [arXiv:2211.00241](https://arxiv.org/abs/2211.00241)
+- **[Related]** C. Grimm, A. Barreto, S. Singh, D. Silver. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS 2020 — [arXiv:2011.03506](https://arxiv.org/abs/2011.03506)
+- **[Survey]** T. Moerland, J. Broekens, A. Plaat, C. Jonker. *Model-based Reinforcement Learning: A Survey.* Foundations and Trends in Machine Learning, 2023 — [DOI](https://doi.org/10.1561/2200000086)
+- **[Survey]** R. Munos. *From Bandits to Monte-Carlo Tree Search: The Optimistic Principle Applied to Optimization and Planning.* Foundations and Trends in Machine Learning, 2014 — [DOI](https://doi.org/10.1561/2200000038)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Grokking Onset Time Prediction"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grokking Onset Time Prediction
@@ -106,6 +107,8 @@ Secondary: **absent ground truth at small $p$.** Runs that would have grokked at
 - **Numerical-stability accounts** (Prieto, Birdal, Imperial College; arXiv 2025): softmax collapse and floating-point-driven late dynamics.
 - **Grokking in LLM reasoning** (Wang et al., NeurIPS 2024, "Grokked Transformers are Implicit Reasoners"): delayed generalization on composition/comparison tasks well past training-loss convergence. Whether pretraining-scale emergence is the same phenomenon is *(frontier — verify)*; the tempting identification with emergent abilities is not established and Schaeffer et al. (2023) show metric choice alone can manufacture apparent emergence.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any prefix observable beat configuration alone at predicting $t_g$?
@@ -126,18 +129,19 @@ Secondary: **absent ground truth at small $p$.** Runs that would have grokked at
 
 ## 9. Key References
 
-- **[Foundational]** Alethea Power, Yuri Burda, Harri Edwards, Igor Babuschkin, Vedant Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* ICLR 2022 MATH-AI Workshop. — arXiv:2201.02177
-- **[SOTA — mechanism]** Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR 2023. — arXiv:2301.05217
-- **[SOTA — generality]** Ziming Liu, Eric J. Michaud, Max Tegmark. *Omnigrok: Grokking Beyond Algorithmic Data.* ICLR 2023. — arXiv:2210.01117
-- **[SOTA — prediction]** Pascal Junior Tikeng Notsawo, Hattie Zhou, Mohammad Pezeshki, Irina Rish, Guillaume Dumas. *Predicting Grokking Long Before it Happens: A Look into the Loss Landscape of Models Which Grok.* 2023. — arXiv:2306.13253
-- **[Theory]** Kaifeng Lyu, Jikai Jin, Zhiyuan Li, Simon S. Du, Jason D. Lee, Wei Hu. *Dichotomy of Early and Late Phase Implicit Biases Can Provably Induce Grokking.* ICLR 2024. — arXiv:2311.18817
-- **[Theory]** Mohamad Amin Mohamadi, Zhiyuan Li, Lei Wu, Danica J. Sutherland. *Why Do You Grok? A Theoretical Analysis of Grokking Modular Addition.* ICML 2024. — arXiv:2407.12332
-- **[Theory]** Tanishq Kumar, Blake Bordelon, Samuel J. Gershman, Cengiz Pehlevan. *Grokking as the Transition from Lazy to Rich Training Dynamics.* ICLR 2024. — arXiv:2310.06110
-- **[Mechanism]** Vikrant Varma, Rohin Shah, Zachary Kenton, János Kramár, Ramana Kumar. *Explaining Grokking Through Circuit Efficiency.* 2023. — arXiv:2309.02390
-- **[Related]** Boaz Barak, Benjamin L. Edelman, Surbhi Goel, Sham Kakade, Eran Malach, Cyril Zhang. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS 2022. — arXiv:2207.08799
-- **[Related]** Ahmed Imtiaz Humayun, Randall Balestriero, Richard Baraniuk. *Deep Networks Always Grok and Here is Why.* ICML 2024. — arXiv:2402.15555
-- **[Related]** Boshi Wang, Xiang Yue, Yu Su, Huan Sun. *Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization.* NeurIPS 2024. — arXiv:2405.15071
-- **[Caution]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — arXiv:2304.15004
+- **[Foundational]** Alethea Power, Yuri Burda, Harri Edwards, Igor Babuschkin, Vedant Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* ICLR 2022 MATH-AI Workshop. — [arXiv:2201.02177](https://arxiv.org/abs/2201.02177)
+- **[SOTA — mechanism]** Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR 2023. — [arXiv:2301.05217](https://arxiv.org/abs/2301.05217)
+- **[SOTA — generality]** Ziming Liu, Eric J. Michaud, Max Tegmark. *Omnigrok: Grokking Beyond Algorithmic Data.* ICLR 2023. — [arXiv:2210.01117](https://arxiv.org/abs/2210.01117)
+- **[SOTA — prediction]** Pascal Junior Tikeng Notsawo, Hattie Zhou, Mohammad Pezeshki, Irina Rish, Guillaume Dumas. *Predicting Grokking Long Before it Happens: A Look into the Loss Landscape of Models Which Grok.* 2023. — [arXiv:2306.13253](https://arxiv.org/abs/2306.13253)
+- **[Theory]** Kaifeng Lyu, Jikai Jin, Zhiyuan Li, Simon S. Du, Jason D. Lee, Wei Hu. *Dichotomy of Early and Late Phase Implicit Biases Can Provably Induce Grokking.* ICLR 2024. — [arXiv:2311.18817](https://arxiv.org/abs/2311.18817)
+- **[Theory]** Mohamad Amin Mohamadi, Zhiyuan Li, Lei Wu, Danica J. Sutherland. *Why Do You Grok? A Theoretical Analysis of Grokking Modular Addition.* ICML 2024. — [arXiv:2407.12332](https://arxiv.org/abs/2407.12332)
+- **[Theory]** Tanishq Kumar, Blake Bordelon, Samuel J. Gershman, Cengiz Pehlevan. *Grokking as the Transition from Lazy to Rich Training Dynamics.* ICLR 2024. — [arXiv:2310.06110](https://arxiv.org/abs/2310.06110)
+- **[Mechanism]** Vikrant Varma, Rohin Shah, Zachary Kenton, János Kramár, Ramana Kumar. *Explaining Grokking Through Circuit Efficiency.* 2023. — [arXiv:2309.02390](https://arxiv.org/abs/2309.02390)
+- **[Related]** Boaz Barak, Benjamin L. Edelman, Surbhi Goel, Sham Kakade, Eran Malach, Cyril Zhang. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS 2022. — [arXiv:2207.08799](https://arxiv.org/abs/2207.08799) — [DOI](https://doi.org/10.52202/068431-1581)
+- **[Related]** Ahmed Imtiaz Humayun, Randall Balestriero, Richard Baraniuk. *Deep Networks Always Grok and Here is Why.* ICML 2024. — [arXiv:2402.15555](https://arxiv.org/abs/2402.15555)
+- **[Related]** Boshi Wang, Xiang Yue, Yu Su, Huan Sun. *Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization.* NeurIPS 2024. — [arXiv:2405.15071](https://arxiv.org/abs/2405.15071)
+- **[Caution]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Continual Vocabulary Adaptation Under Distribution Shift"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continual Vocabulary Adaptation Under Distribution Shift
@@ -113,19 +114,19 @@ Secondary readout: $\phi$ savings on $\mathcal{D}_5$ from arm (a) versus (b), wh
 
 ## 9. Key References
 
-- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[Foundational]** Gururangan et al. *Don't Stop Pretraining: Adapt Language Models to Domains and Tasks.* ACL, 2020. — arXiv:2004.10964
-- **[SOTA]** Minixhofer, Paischer, Rekabsaz. *WECHSEL: Effective Initialization of Subword Embeddings for Cross-lingual Transfer of Monolingual Language Models.* NAACL, 2022. — arXiv:2112.06598
-- **[SOTA]** Dobler, de Melo. *FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models.* EMNLP, 2023. — arXiv:2305.14481
-- **[SOTA]** Minixhofer, Ponti, Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS, 2024. — arXiv:2405.07883
-- **[SOTA]** Ibrahim et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[Analysis]** Rust, Pfeiffer, Vulić, Ruder, Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — arXiv:2012.15613
-- **[Analysis]** Zouhar et al. *Tokenization and the Noiseless Channel.* ACL, 2023.
-- **[Analysis]** Ahia et al. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023.
-- **[Analysis]** Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[Applied]** Yamaguchi, Villavicencio, Aletras. *An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference.* Findings of EMNLP, 2024.
-- **[Survey]** Wu et al. *Continual Learning for Large Language Models: A Survey.* 2024. — arXiv:2402.01364
+- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Gururangan et al. *Don't Stop Pretraining: Adapt Language Models to Domains and Tasks.* ACL, 2020. — [arXiv:2004.10964](https://arxiv.org/abs/2004.10964) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.740)
+- **[SOTA]** Minixhofer, Paischer, Rekabsaz. *WECHSEL: Effective Initialization of Subword Embeddings for Cross-lingual Transfer of Monolingual Language Models.* NAACL, 2022. — [arXiv:2112.06598](https://arxiv.org/abs/2112.06598) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.293)
+- **[SOTA]** Dobler, de Melo. *FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models.* EMNLP, 2023. — [arXiv:2305.14481](https://arxiv.org/abs/2305.14481) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.829)
+- **[SOTA]** Minixhofer, Ponti, Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS, 2024. — [arXiv:2405.07883](https://arxiv.org/abs/2405.07883) — [DOI](https://doi.org/10.52202/079017-1484)
+- **[SOTA]** Ibrahim et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[Analysis]** Rust, Pfeiffer, Vulić, Ruder, Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — [arXiv:2012.15613](https://arxiv.org/abs/2012.15613) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- **[Analysis]** Zouhar et al. *Tokenization and the Noiseless Channel.* ACL, 2023 — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- **[Analysis]** Ahia et al. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Analysis]** Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[Applied]** Yamaguchi, Villavicencio, Aletras. *An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference.* Findings of EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.396)
+- **[Survey]** Wu et al. *Continual Learning for Large Language Models: A Survey.* 2024. — [arXiv:2402.01364](https://arxiv.org/abs/2402.01364)
 
 ## 10. Worked Example
 

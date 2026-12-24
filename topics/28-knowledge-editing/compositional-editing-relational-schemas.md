@@ -4,10 +4,11 @@ title: "Compositional Editing of Relational Schemas"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositional Editing of Relational Schemas
@@ -94,6 +95,8 @@ None of this is compute-bound. A 7B-scale decisive experiment fits on one 8×A10
 - **Mechanistic work on relation representation** — linear-relational-embedding results (Hernandez et al., ICLR 2024) suggest many relations are approximately affine maps in representation space, which is the strongest existing handle on why composition might be editable.
 - **Tooling** — EasyEdit (Wang et al.) is the de facto shared implementation, which helps reproducibility but propagates the same metric definitions.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)); and Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the multi-hop gap propagation failure, or missing bridge knowledge?
@@ -113,18 +116,20 @@ None of this is compute-bound. A 7B-scale decisive experiment fits on one 8×A10
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[SOTA / benchmark]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023. — arXiv:2305.14795
-- **[SOTA / benchmark]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — arXiv:2307.12976
-- **[SOTA]** Junfeng Fang, Houcheng Jiang, Kun Wang, Yunshan Ma, Xiang Wang, Xiangnan He, Tat-Seng Chua. *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.* ICLR, 2025. — arXiv:2410.02355
-- **[SOTA]** Tom Hartvigsen, Swami Sankaranarayanan, Hamid Palangi, Yoon Kim, Marzyeh Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS, 2023. — arXiv:2211.11031
-- **[Critique]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Critique]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* ACL Findings, 2023. — arXiv:2305.17553
-- **[Critique]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* ACL Findings, 2024. — arXiv:2401.07453
-- **[Related]** Yasumasa Onoe, Michael J.Q. Zhang, Shankar Padmanabhan, Greg Durrett, Eunsol Choi. *Can LMs Learn New Entities from Descriptions? Challenges in Propagating Injected Knowledge.* ACL, 2023. — arXiv:2305.01651
-- **[Mechanism]** Evan Hernandez, Arnab Sen Sharma, Tal Haklay, Kevin Meng, Martin Wattenberg, Jacob Andreas, Yonatan Belinkov, David Bau. *Linearity of Relation Decoding in Transformer Language Models.* ICLR, 2024. — arXiv:2308.09124
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — arXiv:2305.13172
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA / benchmark]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023. — [arXiv:2305.14795](https://arxiv.org/abs/2305.14795) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[SOTA / benchmark]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[SOTA]** Junfeng Fang, Houcheng Jiang, Kun Wang, Yunshan Ma, Xiang Wang, Xiangnan He, Tat-Seng Chua. *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.* ICLR, 2025. — [arXiv:2410.02355](https://arxiv.org/abs/2410.02355)
+- **[SOTA]** Tom Hartvigsen, Swami Sankaranarayanan, Hamid Palangi, Yoon Kim, Marzyeh Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS, 2023. — [arXiv:2211.11031](https://arxiv.org/abs/2211.11031) — [DOI](https://doi.org/10.52202/075280-2079)
+- **[Critique]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Critique]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* ACL Findings, 2023. — [arXiv:2305.17553](https://arxiv.org/abs/2305.17553) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Critique]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* ACL Findings, 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Related]** Yasumasa Onoe, Michael J.Q. Zhang, Shankar Padmanabhan, Greg Durrett, Eunsol Choi. *Can LMs Learn New Entities from Descriptions? Challenges in Propagating Injected Knowledge.* ACL, 2023. — [arXiv:2305.01651](https://arxiv.org/abs/2305.01651) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.300)
+- **[Mechanism]** Evan Hernandez, Arnab Sen Sharma, Tal Haklay, Kevin Meng, Martin Wattenberg, Jacob Andreas, Yonatan Belinkov, David Bau. *Linearity of Relation Decoding in Transformer Language Models.* ICLR, 2024. — [arXiv:2308.09124](https://arxiv.org/abs/2308.09124)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

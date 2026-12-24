@@ -4,10 +4,11 @@ title: "Optimal Sharding Strategy Search Complexity"
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Sharding Strategy Search Complexity
@@ -94,6 +95,8 @@ The specific obstruction is **confounded measurement at the scale where the answ
 - **MoE-specific planning**, where expert-parallel degree and routing imbalance make static cost models structurally wrong.
 - **Long-context / sequence parallelism** (Ring Attention, Ulysses-style variants) adds a mesh axis whose cost is sequence-length dependent, enlarging the space again.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** What is the oracle gap of published planners?
@@ -114,17 +117,19 @@ Estimated cost: ~400 configs × 70 steps × 5 repeats × ~1.5 s/step ≈ 58 GPU-
 
 ## 9. Key References
 
-- **[Foundational]** Jia, Zaharia, Aiken. *Beyond Data and Model Parallelism for Deep Neural Networks.* MLSys, 2019. — arXiv:1807.05358
-- **[Foundational]** Shoeybi, Patwary, Puri, LeGresley, Casper, Catanzaro. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* 2019. — arXiv:1909.08053
-- **[Theory SOTA]** Tarnawski, Phanishayee, Devanur, Mahajan, Nina Paravecino. *Efficient Algorithms for Device Placement of DNN Graph Operators.* NeurIPS, 2020.
+- **[Foundational]** Jia, Zaharia, Aiken. *Beyond Data and Model Parallelism for Deep Neural Networks.* MLSys, 2019. — [arXiv:1807.05358](https://arxiv.org/abs/1807.05358)
+- **[Foundational]** Shoeybi, Patwary, Puri, LeGresley, Casper, Catanzaro. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* 2019. — [arXiv:1909.08053](https://arxiv.org/abs/1909.08053)
+- **[Theory SOTA]** Tarnawski, Phanishayee, Devanur, Mahajan, Nina Paravecino. *Efficient Algorithms for Device Placement of DNN Graph Operators.* NeurIPS, 2020 — [arXiv:2006.16423](https://arxiv.org/abs/2006.16423)
 - **[Theory SOTA]** Tarnawski, Narayanan, Phanishayee. *Piper: Multidimensional Planner for DNN Parallelization.* NeurIPS, 2021.
-- **[SOTA]** Zheng, Li, Zhuang, Chen, Xu, Zhuo, Gonzalez, Stoica et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — arXiv:2201.12023
+- **[SOTA]** Zheng, Li, Zhuang, Chen, Xu, Zhuo, Gonzalez, Stoica et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
 - **[SOTA]** Lin, Han, Li, et al. *nnScaler: Constraint-Guided Parallelization Plan Generation for Deep Learning Training.* OSDI, 2024.
-- **[Systems]** Xu, Lee, Chen, et al. *GSPMD: General and Scalable Parallelization for ML Computation Graphs.* 2021. — arXiv:2105.04663
-- **[Systems]** Lepikhin, Lee, Xu, Chen, Firat, Huang, Krikun, Shazeer, Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Systems]** Narayanan, Shoeybi, Casper, LeGresley, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — arXiv:2104.04473
-- **[Systems]** Rajbhandari, Rasley, Ruwase, He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — arXiv:1910.02054
-- **[Survey/adjacent]** Miao, Wang, Zhang, Cui, et al. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023.
+- **[Systems]** Xu, Lee, Chen, et al. *GSPMD: General and Scalable Parallelization for ML Computation Graphs.* 2021. — [arXiv:2105.04663](https://arxiv.org/abs/2105.04663)
+- **[Systems]** Lepikhin, Lee, Xu, Chen, Firat, Huang, Krikun, Shazeer, Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Systems]** Narayanan, Shoeybi, Casper, LeGresley, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[Systems]** Rajbhandari, Rasley, Ruwase, He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[Survey/adjacent]** Miao, Wang, Zhang, Cui, et al. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023 — [DOI](https://doi.org/10.14778/3570690.3570697)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
 
 ## 10. Worked Example
 

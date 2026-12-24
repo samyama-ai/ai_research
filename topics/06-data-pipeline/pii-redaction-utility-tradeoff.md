@@ -4,10 +4,11 @@ title: "Optimal PII Redaction Versus Utility Loss"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal PII Redaction Versus Utility Loss
@@ -105,6 +106,8 @@ None of these report a capability delta against a token-matched control. The des
 - **DP pretraining at scale**, and record-level vs. user-level accounting for web text where one person spans many documents. Open at frontier scale.
 - **Membership-inference calibration** — difficulty-calibrated attacks as leakage estimators, replacing raw extraction counts. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B-parameter decoder, 100B tokens from a FineWeb-class slice, four arms, identical architecture, optimiser, seed, and **token budget**.
@@ -123,23 +126,24 @@ None of these report a capability delta against a token-matched control. The des
 
 ## 9. Key References
 
-- **[Foundational]** Latanya Sweeney. *k-Anonymity: A Model for Protecting Privacy.* Int. J. Uncertainty, Fuzziness and Knowledge-Based Systems, 2002.
-- **[Foundational]** Arvind Narayanan, Vitaly Shmatikov. *Robust De-anonymization of Large Sparse Datasets.* IEEE S&P, 2008.
-- **[Foundational]** Cynthia Dwork, Aaron Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014.
-- **[Foundational]** Nicholas Carlini, Chang Liu, Úlfar Erlingsson, Jernej Kos, Dawn Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019.
-- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[SOTA]** Nils Lukas, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, Santiago Zanella-Béguelin. *Analyzing Leakage of Personally Identifiable Information in Language Models.* IEEE S&P, 2023. — arXiv:2302.00539
-- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Ildikó Pilán, Pierre Lison, Lilja Øvrelid, Anthi Papadopoulou, David Sánchez, Montserrat Batet. *The Text Anonymization Benchmark (TAB): A Dedicated Corpus and Evaluation Framework for Text Anonymization.* Computational Linguistics, 2022. — arXiv:2202.00443
-- **[SOTA]** Luca Soldaini et al. *Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research.* ACL, 2024. — arXiv:2402.00159
-- **[SOTA]** Guilherme Penedo et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.17557
-- **[SOTA]** Raymond Li et al. *StarCoder: may the source be with you!* TMLR, 2023. — arXiv:2305.06161
-- **[SOTA]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022.
-- **[Position]** Hannah Brown, Katherine Lee, Fatemehsadat Mireshghallah, Reza Shokri, Florian Tramèr. *What Does it Mean for a Language Model to Preserve Privacy?* ACM FAccT, 2022. — arXiv:2202.05520
-- **[Survey]** Pierre Lison, Ildikó Pilán, David Sánchez, Montserrat Batet, Lilja Øvrelid. *Anonymisation Models for Text Data: State of the Art, Challenges and Future Directions.* ACL, 2021.
-- **[Related]** Jesse Dodge et al. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021. — arXiv:2104.08758
-- **[Related]** Johannes Welbl et al. *Challenges in Detoxifying Language Models.* Findings of EMNLP, 2021.
-- **[Related]** Yanai Elazar et al. *What's In My Big Data?* ICLR, 2024. — arXiv:2310.20707
+- **[Foundational]** Latanya Sweeney. *k-Anonymity: A Model for Protecting Privacy.* Int. J. Uncertainty, Fuzziness and Knowledge-Based Systems, 2002 — [DOI](https://doi.org/10.1142/s0218488502001648)
+- **[Foundational]** Arvind Narayanan, Vitaly Shmatikov. *Robust De-anonymization of Large Sparse Datasets.* IEEE S&P, 2008 — [DOI](https://doi.org/10.1109/sp.2008.33)
+- **[Foundational]** Cynthia Dwork, Aaron Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014 — [DOI](https://doi.org/10.1561/0400000042)
+- **[Foundational]** Nicholas Carlini, Chang Liu, Úlfar Erlingsson, Jernej Kos, Dawn Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019 — [arXiv:1802.08232](https://arxiv.org/abs/1802.08232)
+- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[SOTA]** Nils Lukas, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, Santiago Zanella-Béguelin. *Analyzing Leakage of Personally Identifiable Information in Language Models.* IEEE S&P, 2023. — [arXiv:2302.00539](https://arxiv.org/abs/2302.00539) — [DOI](https://doi.org/10.1109/sp46215.2023.10179300)
+- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Ildikó Pilán, Pierre Lison, Lilja Øvrelid, Anthi Papadopoulou, David Sánchez, Montserrat Batet. *The Text Anonymization Benchmark (TAB): A Dedicated Corpus and Evaluation Framework for Text Anonymization.* Computational Linguistics, 2022. — [arXiv:2202.00443](https://arxiv.org/abs/2202.00443) — [DOI](https://doi.org/10.1162/coli_a_00458)
+- **[SOTA]** Luca Soldaini et al. *Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research.* ACL, 2024. — [arXiv:2402.00159](https://arxiv.org/abs/2402.00159)
+- **[SOTA]** Guilherme Penedo et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** Raymond Li et al. *StarCoder: may the source be with you!* TMLR, 2023. — [arXiv:2305.06161](https://arxiv.org/abs/2305.06161)
+- **[SOTA]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022 — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Position]** Hannah Brown, Katherine Lee, Fatemehsadat Mireshghallah, Reza Shokri, Florian Tramèr. *What Does it Mean for a Language Model to Preserve Privacy?* ACM FAccT, 2022. — [arXiv:2202.05520](https://arxiv.org/abs/2202.05520) — [DOI](https://doi.org/10.1145/3531146.3534642)
+- **[Survey]** Pierre Lison, Ildikó Pilán, David Sánchez, Montserrat Batet, Lilja Øvrelid. *Anonymisation Models for Text Data: State of the Art, Challenges and Future Directions.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.323)
+- **[Related]** Jesse Dodge et al. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021. — [arXiv:2104.08758](https://arxiv.org/abs/2104.08758) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.98)
+- **[Related]** Johannes Welbl et al. *Challenges in Detoxifying Language Models.* Findings of EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.findings-emnlp.210)
+- **[Related]** Yanai Elazar et al. *What's In My Big Data?* ICLR, 2024. — [arXiv:2310.20707](https://arxiv.org/abs/2310.20707)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

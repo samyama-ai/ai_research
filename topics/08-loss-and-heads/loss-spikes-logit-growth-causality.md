@@ -4,10 +4,11 @@ title: "Loss Spikes and Output-Layer Logit Growth Causality"
 topic: 08-loss-and-heads
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Spikes and Output-Layer Logit Growth Causality
@@ -95,6 +96,8 @@ Three specific obstructions, in order of severity.
 - **Signal-propagation and outlier-feature work** (ETH Zürich, He/Hofmann and collaborators) treating outlier features as the shared upstream cause of both logit growth and instability.
 - **Interpretability of the head**: work on the unembedding's effective rank and the "entropy neuron" family suggests the head has dedicated capacity for controlling $\log Z$ — relevant because it implies logit growth may be functional, not pathological *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Design: a sufficiency test with a norm-matched control.**
@@ -109,16 +112,17 @@ Three specific obstructions, in order of severity.
 
 ## 9. Key References
 
-- **[Foundational]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — arXiv:2204.02311
-- **[SOTA]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[SOTA]** Mostafa Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — arXiv:2302.05442
-- Shuangfei Zhai, Tatiana Likhomanenko, Etai Littwin, Dan Busbridge, Jason Ramapuram, Yizhe Zhang, Jiatao Gu, Josh Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — arXiv:2303.06296
-- Igor Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* Preprint, 2023. — arXiv:2304.09871
-- Sho Takase, Shun Kiyono, Sosuke Kobayashi, Jun Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* Preprint, 2023. — arXiv:2312.16903
-- Aohan Zeng et al. *GLM-130B: An Open Bilingual Pre-trained Model.* ICLR, 2023. — arXiv:2210.02414
-- Bobby He, Lorenzo Noci, Daniele Paliotta, Imanol Schlag, Thomas Hofmann. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS, 2024. — arXiv:2405.19279
-- Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* Preprint, 2024. — arXiv:2405.09818
-- **[Survey-adjacent]** Team OLMo. *2 OLMo 2 Furious.* Preprint, 2025. — arXiv:2501.00656
+- **[Foundational]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[SOTA]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Mostafa Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — [arXiv:2302.05442](https://arxiv.org/abs/2302.05442)
+- Shuangfei Zhai, Tatiana Likhomanenko, Etai Littwin, Dan Busbridge, Jason Ramapuram, Yizhe Zhang, Jiatao Gu, Josh Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- Igor Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* Preprint, 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- Sho Takase, Shun Kiyono, Sosuke Kobayashi, Jun Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* Preprint, 2023. — [arXiv:2312.16903](https://arxiv.org/abs/2312.16903)
+- Aohan Zeng et al. *GLM-130B: An Open Bilingual Pre-trained Model.* ICLR, 2023. — [arXiv:2210.02414](https://arxiv.org/abs/2210.02414)
+- Bobby He, Lorenzo Noci, Daniele Paliotta, Imanol Schlag, Thomas Hofmann. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS, 2024. — [arXiv:2405.19279](https://arxiv.org/abs/2405.19279)
+- Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* Preprint, 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[Survey-adjacent]** Team OLMo. *2 OLMo 2 Furious.* Preprint, 2025. — [arXiv:2501.00656](https://arxiv.org/abs/2501.00656)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

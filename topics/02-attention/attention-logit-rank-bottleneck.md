@@ -4,10 +4,11 @@ title: "Softmax Bottleneck in Attention Logit Rank"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Softmax Bottleneck in Attention Logit Rank
@@ -97,19 +98,19 @@ The specific obstruction is **non-identifiability between rank and logit magnitu
 
 ## 9. Key References
 
-- **[Foundational]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR 2018. — arXiv:1711.03953
-- **[Foundational]** Srinadh Bhojanapalli, Chulhee Yun, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — arXiv:2002.07028
-- **[SOTA — theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023.
-- **[SOTA — theory]** Chulhee Yun, Srinadh Bhojanapalli, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Are Transformers Universal Approximators of Sequence-to-Sequence Functions?* ICLR 2020.
-- **[Related]** Yihe Dong, Jean-Baptiste Cordonnier, Andreas Loukas. *Attention Is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML 2021. — arXiv:2103.03404
-- **[Related]** Petar Veličković, Christos Perivolaropoulos, Federico Barbero, Razvan Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — arXiv:2410.01104
-- **[Method]** Noam Shazeer, Zhenzhong Lan, Youlong Cheng, Nan Ding, Le Hou. *Talking-Heads Attention.* 2020. — arXiv:2003.02436
-- **[Method]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — arXiv:2405.04434
-- **[Related]** Andreas Grivas, Nikolay Bogoychev, Adam Lopez. *Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice.* ACL 2022.
-- **[Related]** Haw-Shiuan Chang, Andrew McCallum. *Softmax Bottleneck Makes Language Models Unable to Represent Multi-mode Word Distributions.* ACL 2022.
-- **[Related]** Valerii Likhosherstov, Krzysztof Choromanski, Adrian Weller. *On the Expressive Power of Self-Attention Matrices.* 2021.
-- **[Method]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO 2007.
-- **[Survey]** Tianyang Lin, Yuxin Wang, Xiangyang Liu, Xipeng Qiu. *A Survey of Transformers.* AI Open, 2022.
+- **[Foundational]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR 2018. — [arXiv:1711.03953](https://arxiv.org/abs/1711.03953)
+- **[Foundational]** Srinadh Bhojanapalli, Chulhee Yun, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- **[SOTA — theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1596)
+- **[SOTA — theory]** Chulhee Yun, Srinadh Bhojanapalli, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Are Transformers Universal Approximators of Sequence-to-Sequence Functions?* ICLR 2020 — [arXiv:1912.10077](https://arxiv.org/abs/1912.10077)
+- **[Related]** Yihe Dong, Jean-Baptiste Cordonnier, Andreas Loukas. *Attention Is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML 2021. — [arXiv:2103.03404](https://arxiv.org/abs/2103.03404)
+- **[Related]** Petar Veličković, Christos Perivolaropoulos, Federico Barbero, Razvan Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — [arXiv:2410.01104](https://arxiv.org/abs/2410.01104)
+- **[Method]** Noam Shazeer, Zhenzhong Lan, Youlong Cheng, Nan Ding, Le Hou. *Talking-Heads Attention.* 2020. — [arXiv:2003.02436](https://arxiv.org/abs/2003.02436)
+- **[Method]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — [arXiv:2405.04434](https://arxiv.org/abs/2405.04434)
+- **[Related]** Andreas Grivas, Nikolay Bogoychev, Adam Lopez. *Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.465)
+- **[Related]** Haw-Shiuan Chang, Andrew McCallum. *Softmax Bottleneck Makes Language Models Unable to Represent Multi-mode Word Distributions.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.554)
+- **[Related]** Valerii Likhosherstov, Krzysztof Choromanski, Adrian Weller. *On the Expressive Power of Self-Attention Matrices.* 2021 — [arXiv:2106.03764](https://arxiv.org/abs/2106.03764)
+- **[Method]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO 2007 — [DOI](https://doi.org/10.5281/zenodo.40328)
+- **[Survey]** Tianyang Lin, Yuxin Wang, Xiangyang Liu, Xipeng Qiu. *A Survey of Transformers.* AI Open, 2022 — [DOI](https://doi.org/10.1016/j.aiopen.2022.10.001)
 
 ## 10. Worked Example
 

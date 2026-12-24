@@ -4,10 +4,11 @@ title: "Cross-Entropy Versus Downstream Task Utility"
 topic: 08-loss-and-heads
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Entropy Versus Downstream Task Utility
@@ -91,6 +92,8 @@ Second obstruction: **the evaluation does not measure what it names**. Accuracy 
 - **Metric redesign.** Continuous, margin-based reformulations of multiple-choice scoring (Brier score over answer options, per-token log-likelihood margins) as replacements for exact-match — pushed by the emergence-mirage line.
 - **Utility-aligned objectives.** Reward-model-weighted and task-weighted CE variants; data-mixture optimisation targeting downstream loss directly. *(frontier — verify; most reported gains are single-seed.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed pretraining CE, how much downstream utility spread do training-recipe choices produce?
@@ -105,20 +108,21 @@ Second obstruction: **the evaluation does not measure what it names**. Accuracy 
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, J., McCandlish, S., Henighan, T., et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, J., Borgeaud, S., Mensch, A., et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Gneiting, T. & Raftery, A. E. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA 102(477), 2007.
-- **[SOTA]** Gadre, S. Y., Smyrnis, G., Shankar, V., et al. *Language models scale reliably with over-training and on downstream tasks.* 2024. — arXiv:2403.08540
-- **[SOTA]** Ruan, Y., Maddison, C. J. & Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** Du, Z., Zeng, A., Dong, Y. & Tang, J. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* NeurIPS, 2024. — arXiv:2403.15796
-- **[Key result]** Liu, H., Xie, S. M., Li, Z. & Ma, T. *Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models.* ICML, 2023. — arXiv:2210.14199
-- **[Key result]** Schaeffer, R., Miranda, B. & Koyejo, S. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Key result]** Schaeffer, R., Schoelkopf, H., Miranda, B., et al. *Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?* 2024. — arXiv:2406.04391
-- **[Theory]** Saunshi, N., Malladi, S. & Arora, S. *A Mathematical Exploration of Why Language Models Help Solve Downstream Tasks.* ICLR, 2021. — arXiv:2010.03648
-- **[Counterexample]** McKenzie, I. R., Lyzhov, A., Pieler, M., et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023. — arXiv:2306.09479
-- **[Counterexample]** Tay, Y., Dehghani, M., Rao, J., et al. *Scale Efficiently: Insights from Pretraining and Finetuning Transformers.* ICLR, 2022. — arXiv:2109.10686
-- **[Empirical]** Stiennon, N., Ouyang, L., Wu, J., et al. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[Survey]** Liang, P., Bommasani, R., Lee, T., et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — arXiv:2211.09110
+- **[Foundational]** Kaplan, J., McCandlish, S., Henighan, T., et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, J., Borgeaud, S., Mensch, A., et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Gneiting, T. & Raftery, A. E. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA 102(477), 2007 — [DOI](https://doi.org/10.1198/016214506000001437)
+- **[SOTA]** Gadre, S. Y., Smyrnis, G., Shankar, V., et al. *Language models scale reliably with over-training and on downstream tasks.* 2024. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[SOTA]** Ruan, Y., Maddison, C. J. & Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Du, Z., Zeng, A., Dong, Y. & Tang, J. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* NeurIPS, 2024. — [arXiv:2403.15796](https://arxiv.org/abs/2403.15796) — [DOI](https://doi.org/10.52202/079017-1683)
+- **[Key result]** Liu, H., Xie, S. M., Li, Z. & Ma, T. *Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models.* ICML, 2023. — [arXiv:2210.14199](https://arxiv.org/abs/2210.14199)
+- **[Key result]** Schaeffer, R., Miranda, B. & Koyejo, S. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Key result]** Schaeffer, R., Schoelkopf, H., Miranda, B., et al. *Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?* 2024. — [arXiv:2406.04391](https://arxiv.org/abs/2406.04391)
+- **[Theory]** Saunshi, N., Malladi, S. & Arora, S. *A Mathematical Exploration of Why Language Models Help Solve Downstream Tasks.* ICLR, 2021. — [arXiv:2010.03648](https://arxiv.org/abs/2010.03648)
+- **[Counterexample]** McKenzie, I. R., Lyzhov, A., Pieler, M., et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023. — [arXiv:2306.09479](https://arxiv.org/abs/2306.09479)
+- **[Counterexample]** Tay, Y., Dehghani, M., Rao, J., et al. *Scale Efficiently: Insights from Pretraining and Finetuning Transformers.* ICLR, 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
+- **[Empirical]** Stiennon, N., Ouyang, L., Wu, J., et al. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[Survey]** Liang, P., Bommasani, R., Lee, T., et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — [arXiv:2211.09110](https://arxiv.org/abs/2211.09110)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

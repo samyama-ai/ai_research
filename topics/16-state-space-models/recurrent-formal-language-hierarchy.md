@@ -4,10 +4,11 @@ title: "Recurrent Models on Formal Language Hierarchies"
 topic: 16-state-space-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Recurrent Models on Formal Language Hierarchies
@@ -91,6 +92,8 @@ Two secondary obstructions:
 - **Hybrid and chunked recurrence.** Whether interleaving attention layers with recurrence recovers non-star-free capability, or merely adds a second $\mathsf{TC}^0$ device *(frontier — verify)*.
 - **Precision-aware expressivity.** Restating theorems with $p$ fixed rather than $\Theta(\log T)$; this is where the practical separations actually live.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Strobl et al. (2024) on *What Formal Languages Can Transformers Express? A Survey* ([DOI](https://doi.org/10.1162/tacl_a_00663)); and Vafa et al. (2024) on *Evaluating the World Model Implicit in a Generative Model* ([DOI](https://doi.org/10.52202/079017-0846)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the expressivity fix (eigenvalue range $[-1,1]$, or $n_h=2$ Householder products) buy anything on real data, or only on synthetics?
@@ -102,20 +105,22 @@ Two secondary obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** H. Siegelmann, E. Sontag. *On the Computational Power of Neural Nets.* Journal of Computer and System Sciences, 1995.
-- **[Foundational]** G. Weiss, Y. Goldberg, E. Yahav. *On the Practical Computational Power of Finite Precision RNNs for Language Recognition.* ACL, 2018. — arXiv:1805.04908
-- **[Foundational]** W. Merrill. *Sequential Neural Networks as Automata.* Workshop on Deep Learning and Formal Languages, ACL, 2019. — arXiv:1906.01615
-- **[Foundational]** W. Merrill, G. Weiss, Y. Goldberg, R. Schwartz, N. A. Smith, E. Yahav. *A Formal Hierarchy of RNN Architectures.* ACL, 2020.
-- **[Foundational]** M. Hahn. *Theoretical Limitations of Self-Attention in Neural Sequence Models.* TACL, 2020.
-- **[SOTA/Benchmark]** G. Delétang, A. Ruoss, J. Grau-Moya, T. Genewein, L. K. Wenliang, E. Catt, C. Cundy, M. Hutter, S. Legg, J. Veness, P. A. Ortega. *Neural Networks and the Chomsky Hierarchy.* ICLR, 2023. — arXiv:2207.02098
-- **[SOTA]** B. Liu, J. T. Ash, S. Goel, A. Krishnamurthy, C. Zhang. *Transformers Learn Shortcuts to Automata.* ICLR, 2023.
-- **[SOTA]** W. Merrill, A. Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023.
-- **[SOTA]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024.
-- **[SOTA]** Y. Sarrof, Y. Veitsman, M. Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS, 2024.
-- **[SOTA]** S. Yang, B. Wang, Y. Zhang, Y. Shen, Y. Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024.
-- **[SOTA]** R. Grazzi, J. Siems, J. K. H. Franceschi, T. Brox, F. Hutter et al. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025.
-- **[Frontier]** J. Siems, T. Carstensen, A. Zela, F. Hutter, M. Pontil, R. Grazzi. *DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products.* 2025.
-- **[Survey]** S. Bhattamishra, K. Ahuja, N. Goyal. *On the Ability and Limitations of Transformers to Recognize Formal Languages.* EMNLP, 2020.
+- **[Foundational]** H. Siegelmann, E. Sontag. *On the Computational Power of Neural Nets.* Journal of Computer and System Sciences, 1995 — [DOI](https://doi.org/10.1006/jcss.1995.1013)
+- **[Foundational]** G. Weiss, Y. Goldberg, E. Yahav. *On the Practical Computational Power of Finite Precision RNNs for Language Recognition.* ACL, 2018. — [arXiv:1805.04908](https://arxiv.org/abs/1805.04908) — [DOI](https://doi.org/10.18653/v1/p18-2117)
+- **[Foundational]** W. Merrill. *Sequential Neural Networks as Automata.* Workshop on Deep Learning and Formal Languages, ACL, 2019. — [arXiv:1906.01615](https://arxiv.org/abs/1906.01615) — [DOI](https://doi.org/10.18653/v1/w19-3901)
+- **[Foundational]** W. Merrill, G. Weiss, Y. Goldberg, R. Schwartz, N. A. Smith, E. Yahav. *A Formal Hierarchy of RNN Architectures.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.43)
+- **[Foundational]** M. Hahn. *Theoretical Limitations of Self-Attention in Neural Sequence Models.* TACL, 2020 — [DOI](https://doi.org/10.1162/tacl_a_00306)
+- **[SOTA/Benchmark]** G. Delétang, A. Ruoss, J. Grau-Moya, T. Genewein, L. K. Wenliang, E. Catt, C. Cundy, M. Hutter, S. Legg, J. Veness, P. A. Ortega. *Neural Networks and the Chomsky Hierarchy.* ICLR, 2023. — [arXiv:2207.02098](https://arxiv.org/abs/2207.02098)
+- **[SOTA]** B. Liu, J. T. Ash, S. Goel, A. Krishnamurthy, C. Zhang. *Transformers Learn Shortcuts to Automata.* ICLR, 2023 — [arXiv:2210.10749](https://arxiv.org/abs/2210.10749)
+- **[SOTA]** W. Merrill, A. Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[SOTA]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024 — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA]** Y. Sarrof, Y. Veitsman, M. Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1304)
+- **[SOTA]** S. Yang, B. Wang, Y. Zhang, Y. Shen, Y. Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** R. Grazzi, J. Siems, J. K. H. Franceschi, T. Brox, F. Hutter et al. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025 — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Frontier]** J. Siems, T. Carstensen, A. Zela, F. Hutter, M. Pontil, R. Grazzi. *DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products.* 2025 — [DOI](https://doi.org/10.52202/085713-5141)
+- **[Survey]** S. Bhattamishra, K. Ahuja, N. Goyal. *On the Ability and Limitations of Transformers to Recognize Formal Languages.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.576)
+- **[SOTA]** Lena Strobl, William Merrill, et al.. *What Formal Languages Can Transformers Express? A Survey.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00663)
+- **[SOTA]** Keyon Vafa, Justin Y. Chen, et al.. *Evaluating the World Model Implicit in a Generative Model.* 2024. — [DOI](https://doi.org/10.52202/079017-0846)
 
 ## 10. Worked Example
 

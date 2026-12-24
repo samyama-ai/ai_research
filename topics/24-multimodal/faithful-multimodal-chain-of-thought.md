@@ -4,10 +4,11 @@ title: "Multimodal Chain-of-Thought That Is Faithful"
 topic: 24-multimodal
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multimodal Chain-of-Thought That Is Faithful
@@ -94,6 +95,8 @@ Second obstruction: the evaluation does not measure what it names. ScienceQA-sty
 - **Reward-side work.** Adding process rewards over visual grounding to RLVR pipelines; risk is reward hacking of the grounder. *(frontier — verify)*
 - **Metric work.** MM-SHAP-style modality attribution as a faithfulness prior — a trace claiming heavy visual reliance while MM-SHAP shows <10% visual contribution is prima facie unfaithful. Parcalabescu & Frank (Heidelberg/Mainz) remain the main group on definitional critique; Anthropic's alignment-stress-testing line owns the perturbation-test family.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the cited-region edit flip answers more than a matched control edit, at rates above the model's own text-only prior?
@@ -110,19 +113,21 @@ Second obstruction: the evaluation does not measure what it names. ScienceQA-sty
 
 ## 9. Key References
 
-- **[Foundational]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020. — arXiv:2004.03685
-- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Foundational]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[SOTA]** Zhuosheng Zhang, Aston Zhang, Mu Li, Hai Zhao, George Karypis, Alex Smola. *Multimodal Chain-of-Thought Reasoning in Language Models.* TMLR, 2024. — arXiv:2302.00923
-- **[SOTA]** Hao Shao et al. *Visual CoT: Advancing Multi-Modal Language Models with a Comprehensive Dataset and Benchmark for Chain-of-Thought Reasoning.* NeurIPS Datasets & Benchmarks, 2024.
-- **[SOTA]** Letitia Parcalabescu, Anette Frank. *MM-SHAP: A Performance-agnostic Metric for Measuring Multimodal Contributions in Vision and Language Models & Tasks.* ACL, 2023. — arXiv:2212.08158
-- **[Critique]** Letitia Parcalabescu, Anette Frank. *On Measuring Faithfulness or Self-consistency of Natural Language Explanations.* ACL, 2024. — arXiv:2311.07466
-- **[Benchmark]** Pan Lu et al. *Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering.* NeurIPS, 2022. — arXiv:2209.09513
-- **[Benchmark]** Tianrui Guan et al. *HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models.* CVPR, 2024.
-- **[Benchmark]** Yifan Li et al. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP, 2023. — arXiv:2305.10355
-- **[Evidence]** Pooyan Rahmanzadehgervi et al. *Vision Language Models Are Blind.* ACCV, 2024. — arXiv:2407.06581
-- **[Evidence]** Julius Adebayo et al. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — arXiv:1810.03292
-- **[Method]** James Chua et al. *Bias-Augmented Consistency Training Reduces Biased Reasoning in Chain-of-Thought.* 2024. — arXiv:2403.05518
+- **[Foundational]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020. — [arXiv:2004.03685](https://arxiv.org/abs/2004.03685) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Foundational]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[SOTA]** Zhuosheng Zhang, Aston Zhang, Mu Li, Hai Zhao, George Karypis, Alex Smola. *Multimodal Chain-of-Thought Reasoning in Language Models.* TMLR, 2024. — [arXiv:2302.00923](https://arxiv.org/abs/2302.00923)
+- **[SOTA]** Hao Shao et al. *Visual CoT: Advancing Multi-Modal Language Models with a Comprehensive Dataset and Benchmark for Chain-of-Thought Reasoning.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-0275)
+- **[SOTA]** Letitia Parcalabescu, Anette Frank. *MM-SHAP: A Performance-agnostic Metric for Measuring Multimodal Contributions in Vision and Language Models & Tasks.* ACL, 2023. — [arXiv:2212.08158](https://arxiv.org/abs/2212.08158) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.223)
+- **[Critique]** Letitia Parcalabescu, Anette Frank. *On Measuring Faithfulness or Self-consistency of Natural Language Explanations.* ACL, 2024. — [arXiv:2311.07466](https://arxiv.org/abs/2311.07466) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.329)
+- **[Benchmark]** Pan Lu et al. *Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering.* NeurIPS, 2022. — [arXiv:2209.09513](https://arxiv.org/abs/2209.09513) — [DOI](https://doi.org/10.52202/068431-0182)
+- **[Benchmark]** Tianrui Guan et al. *HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.01363)
+- **[Benchmark]** Yifan Li et al. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP, 2023. — [arXiv:2305.10355](https://arxiv.org/abs/2305.10355) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.20)
+- **[Evidence]** Pooyan Rahmanzadehgervi et al. *Vision Language Models Are Blind.* ACCV, 2024. — [arXiv:2407.06581](https://arxiv.org/abs/2407.06581)
+- **[Evidence]** Julius Adebayo et al. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — [arXiv:1810.03292](https://arxiv.org/abs/1810.03292)
+- **[Method]** James Chua et al. *Bias-Augmented Consistency Training Reduces Biased Reasoning in Chain-of-Thought.* 2024. — [arXiv:2403.05518](https://arxiv.org/abs/2403.05518)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

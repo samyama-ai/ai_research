@@ -4,10 +4,11 @@ title: "Exact Machine Unlearning for Deep Nonconvex Models"
 topic: 23-privacy-memorization
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Machine Unlearning for Deep Nonconvex Models
@@ -103,6 +104,8 @@ Two named obstructions.
 - **LLM-specific relaxations.** Deletion at the retrieval/adapter layer rather than the base model; exactness is recovered because only the removable component ever touched $z$. Practically deployed, but it moves the problem rather than solving it.
 - **Provenance and attestation.** Verifiable training logs and TEE-attested pipelines as a substitute for artifact-level audit *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Nguyên et al. (2025) on *A Survey of Machine Unlearning* ([DOI](https://doi.org/10.1145/3749987)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At LLM pretraining scale, what is the accuracy price of exact unlearning capability?
@@ -120,21 +123,23 @@ Two named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Cao, Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015.
-- **[Foundational]** Ginart, Guan, Valiant, Zou. *Making AI Forget You: Data Deletion in Machine Learning.* NeurIPS, 2019.
-- **[SOTA — exact]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P, 2021.
-- **[Theory]** Guo, Goldstein, Hannun, van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020.
-- **[Theory]** Neel, Roth, Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021.
-- **[Theory]** Ullah, Mai, Rao, Rossi, Arora. *Machine Unlearning via Algorithmic Stability.* COLT, 2021.
-- **[Theory]** Sekhari, Acharya, Kamath, Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021.
-- **[Theory]** Gupta, Jagielski, Ullman, Waites, Zhang. *Adaptive Machine Unlearning.* NeurIPS, 2021.
-- **[Limitation]** Thudi, Jia, Shumailov, Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022.
+- **[Foundational]** Cao, Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015 — [DOI](https://doi.org/10.1109/sp.2015.35)
+- **[Foundational]** Ginart, Guan, Valiant, Zou. *Making AI Forget You: Data Deletion in Machine Learning.* NeurIPS, 2019 — [arXiv:1907.05012](https://arxiv.org/abs/1907.05012)
+- **[SOTA — exact]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P, 2021 — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Theory]** Guo, Goldstein, Hannun, van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020 — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[Theory]** Neel, Roth, Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021 — [arXiv:2007.02923](https://arxiv.org/abs/2007.02923)
+- **[Theory]** Ullah, Mai, Rao, Rossi, Arora. *Machine Unlearning via Algorithmic Stability.* COLT, 2021 — [arXiv:2102.13179](https://arxiv.org/abs/2102.13179)
+- **[Theory]** Sekhari, Acharya, Kamath, Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021 — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[Theory]** Gupta, Jagielski, Ullman, Waites, Zhang. *Adaptive Machine Unlearning.* NeurIPS, 2021 — [arXiv:2106.04378](https://arxiv.org/abs/2106.04378)
+- **[Limitation]** Thudi, Jia, Shumailov, Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022 — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
 - **[Evaluation]** Hayes, Shumailov, Triantafillou, Khalifa, Papernot. *Inexact Unlearning Needs More Careful Evaluation to Avoid a False Sense of Privacy.* 2024.
-- **[Evaluation]** Carlini, Chien, Nasr, Song, Terzis, Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022.
-- **[Context]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023.
-- **[Benchmark]** Triantafillou et al. *Are We Making Progress in Unlearning? Findings from the First NeurIPS Unlearning Competition.* 2024.
+- **[Evaluation]** Carlini, Chien, Nasr, Song, Terzis, Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022 — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[Context]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023 — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Benchmark]** Triantafillou et al. *Are We Making Progress in Unlearning? Findings from the First NeurIPS Unlearning Competition.* 2024 — [arXiv:2406.09073](https://arxiv.org/abs/2406.09073)
 - **[Survey]** Nguyen, Huynh, Nguyen, Liew, Yin, Nguyen. *A Survey of Machine Unlearning.* 2022.
 - **[Scale reference]** Grattafiori et al. (Llama Team, AI @ Meta). *The Llama 3 Herd of Models.* 2024.
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Thành Tâm Nguyên, Thanh Trung Huynh, et al.. *A Survey of Machine Unlearning.* 2025. — [DOI](https://doi.org/10.1145/3749987)
 
 ## 10. Worked Example
 

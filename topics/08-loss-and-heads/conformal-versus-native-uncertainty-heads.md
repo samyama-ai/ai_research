@@ -4,10 +4,11 @@ title: "Conformal Wrappers Versus Native Uncertainty Heads"
 topic: 08-loss-and-heads
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Wrappers Versus Native Uncertainty Heads
@@ -106,6 +107,8 @@ Compute is a secondary cost: the honest sweep is ~5 head types × 2 wrapper cond
 - **Critiques of evidential/second-order heads** — Hüllermeier, Bengs, Waegeman; identifiability of epistemic uncertainty. Ongoing.
 - **Online/adaptive conformal under drift** — Gibbs & Candès follow-ups, Zaffran et al. (ICML 2022) for time series. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Angelopoulos et al. (2025) on *Learn then test: Calibrating predictive algorithms to achieve risk control* ([DOI](https://doi.org/10.1214/24-aoas1998)); and Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at matched marginal coverage and matched training FLOPs, does a native head's conformalized interval beat a mean-only backbone's conformalized interval by more than calibration noise — and does that gap survive scale?
@@ -130,18 +133,20 @@ Secondary readout: worst-decile coverage over $\hat\sigma(x)$ deciles, reported 
 
 ## 9. Key References
 
-- **[Foundational]** Vladimir Vovk, Alexander Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[Foundational]** Jing Lei, Max G'Sell, Alessandro Rinaldo, Ryan Tibshirani, Larry Wasserman. *Distribution-Free Predictive Inference for Regression.* JASA, 2018. — arXiv:1604.04173
-- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[SOTA]** Yaniv Romano, Evan Patterson, Emmanuel Candès. *Conformalized Quantile Regression.* NeurIPS, 2019. — arXiv:1905.03222
-- **[SOTA]** Anastasios Angelopoulos, Stephen Bates, Jitendra Malik, Michael I. Jordan. *Uncertainty Sets for Image Classifiers using Conformal Prediction.* ICLR, 2021. — arXiv:2009.14193
-- **[SOTA]** David Stutz, Krishnamurthy Dvijotham, Ali Taylan Cemgil, Arnaud Doucet. *Learning Optimal Conformal Classifiers.* ICLR, 2022. — arXiv:2110.09192
-- **[Theory]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021. — arXiv:1903.04684
-- **[Theory]** Ryan Tibshirani, Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — arXiv:1904.06019
-- **[Theory]** Isaac Gibbs, Emmanuel Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — arXiv:2106.00170
-- **[Critique]** Viktor Bengs, Eyke Hüllermeier, Willem Waegeman. *Pitfalls of Epistemic Uncertainty Quantification through Loss Minimisation.* NeurIPS, 2022. — arXiv:2203.06102
-- **[Empirical]** Yaniv Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Survey]** Anastasios Angelopoulos, Stephen Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — arXiv:2107.07511
+- **[Foundational]** Vladimir Vovk, Alexander Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[Foundational]** Jing Lei, Max G'Sell, Alessandro Rinaldo, Ryan Tibshirani, Larry Wasserman. *Distribution-Free Predictive Inference for Regression.* JASA, 2018. — [arXiv:1604.04173](https://arxiv.org/abs/1604.04173)
+- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[SOTA]** Yaniv Romano, Evan Patterson, Emmanuel Candès. *Conformalized Quantile Regression.* NeurIPS, 2019. — [arXiv:1905.03222](https://arxiv.org/abs/1905.03222)
+- **[SOTA]** Anastasios Angelopoulos, Stephen Bates, Jitendra Malik, Michael I. Jordan. *Uncertainty Sets for Image Classifiers using Conformal Prediction.* ICLR, 2021. — [arXiv:2009.14193](https://arxiv.org/abs/2009.14193)
+- **[SOTA]** David Stutz, Krishnamurthy Dvijotham, Ali Taylan Cemgil, Arnaud Doucet. *Learning Optimal Conformal Classifiers.* ICLR, 2022. — [arXiv:2110.09192](https://arxiv.org/abs/2110.09192)
+- **[Theory]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021. — [arXiv:1903.04684](https://arxiv.org/abs/1903.04684) — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[Theory]** Ryan Tibshirani, Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[Theory]** Isaac Gibbs, Emmanuel Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — [arXiv:2106.00170](https://arxiv.org/abs/2106.00170)
+- **[Critique]** Viktor Bengs, Eyke Hüllermeier, Willem Waegeman. *Pitfalls of Epistemic Uncertainty Quantification through Loss Minimisation.* NeurIPS, 2022. — [arXiv:2203.06102](https://arxiv.org/abs/2203.06102)
+- **[Empirical]** Yaniv Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Survey]** Anastasios Angelopoulos, Stephen Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[SOTA]** Anastasios Nikolas Angelopoulos, Stephen Bates, et al.. *Learn then test: Calibrating predictive algorithms to achieve risk control.* 2025. — [DOI](https://doi.org/10.1214/24-aoas1998)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Optimal Expert Initialization Diversity"
 topic: 15-mixture-of-experts
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Expert Initialization Diversity
@@ -95,6 +96,8 @@ $D_{\text{fn}} = 0$ for identical experts; $D_{\text{fn}} \to 2$ for independent
 - **Router-first views**: expert-choice routing (Zhou et al., NeurIPS 2022) and hash/BASE routing continue to suggest that fixing routing dominates fixing init.
 - **Theory of symmetry breaking in gated mixtures** — small-model analyses of when top-$k$ gating escapes the symmetric manifold *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.3B total / 350M active parameters, 32 experts, top-2, 16 MoE layers, 150B tokens of a fixed public corpus (e.g. DCLM or FineWeb-Edu), identical data order across arms within a seed.
@@ -113,19 +116,21 @@ $D_{\text{fn}} = 0$ for identical experts; $D_{\text{fn}} \to 2$ for independent
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — arXiv:2101.03961
-- **[SOTA]** Komatsuzaki, Puigcerver, Lee-Thorp, Ruiz, Mustafa, Ainslie, Tay, Dehghani, Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — arXiv:2212.05055
-- **[SOTA]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[SOTA]** Dai, Deng, Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Theory]** Chen, Deng, Li, Gu. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022.
-- **[Method]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — arXiv:2209.04836
-- **[Method]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS, 2021. — arXiv:2106.04426
-- **[Method]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML, 2021. — arXiv:2103.16716
-- **[Method]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- **[Method]** Sukhbaatar, Golovneva, Sharma, et al. *Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM.* 2024. — arXiv:2403.07816
-- **[Systems]** Jiang, Sablayrolles, Roux, et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Survey]** Cai, Jiang, Wang, et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — arXiv:2407.06204
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Komatsuzaki, Puigcerver, Lee-Thorp, Ruiz, Mustafa, Ainslie, Tay, Dehghani, Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — [arXiv:2212.05055](https://arxiv.org/abs/2212.05055)
+- **[SOTA]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[SOTA]** Dai, Deng, Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Theory]** Chen, Deng, Li, Gu. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Method]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Method]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS, 2021. — [arXiv:2106.04426](https://arxiv.org/abs/2106.04426)
+- **[Method]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML, 2021. — [arXiv:2103.16716](https://arxiv.org/abs/2103.16716)
+- **[Method]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[Method]** Sukhbaatar, Golovneva, Sharma, et al. *Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM.* 2024. — [arXiv:2403.07816](https://arxiv.org/abs/2403.07816)
+- **[Systems]** Jiang, Sablayrolles, Roux, et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Survey]** Cai, Jiang, Wang, et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

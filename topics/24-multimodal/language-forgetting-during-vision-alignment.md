@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting of Language During Vision Alignment"
 topic: 24-multimodal
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting of Language During Vision Alignment
@@ -92,6 +93,8 @@ Secondary: **non-identifiability.** $\Delta_{\text{rec}}$ and $\Delta_{\text{per
 - **Merging as a post-hoc dial.** Task-arithmetic interpolation between $\theta_0$ and $\theta_V$ is increasingly used to recover text scores after alignment; reported anecdotally, rarely ablated.
 - **Mechanistic accounts.** Extending the implicit-inference view (Kotha et al.) to the multimodal case: does the presence of image tokens act as a latent task variable that shifts the whole conditional? *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)); and Wang et al. (2024) on *A Comprehensive Survey of Continual Learning: Theory, Method and Application* ([DOI](https://doi.org/10.1109/tpami.2024.3367329)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Of the measured text-only drop in a standard LLaVA-style recipe, what fraction is permanent?
@@ -113,23 +116,25 @@ No published VLM paper reports this ratio.
 
 ## 9. Key References
 
-- **[Foundational]** McCloskey, M. & Cohen, N. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989.
-- **[Foundational]** French, R. *Catastrophic forgetting in connectionist networks.* Trends in Cognitive Sciences, 1999.
-- **[Foundational]** Kirkpatrick, J. et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — arXiv:1612.00796
-- **[Foundational]** Alayrac, J.-B. et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — arXiv:2204.14198
-- **[SOTA]** Lin, J. et al. *VILA: On Pre-training for Visual Language Models.* CVPR, 2024. — arXiv:2312.07533
-- **[SOTA]** McKinzie, B. et al. *MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training.* ECCV, 2024. — arXiv:2403.09611
-- **[SOTA]** Zhang, Y. et al. *Wings: Learning Multimodal LLMs without Text-only Forgetting.* NeurIPS, 2024. — arXiv:2406.03496
-- **[SOTA]** Zhu, D. et al. *Model Tailor: Mitigating Catastrophic Forgetting in Multi-modal Large Language Models.* ICML, 2024. — arXiv:2402.12048
-- **[Analysis]** Kotha, S., Springer, J. M. & Raghunathan, A. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — arXiv:2309.10105
+- **[Foundational]** McCloskey, M. & Cohen, N. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989 — [DOI](https://doi.org/10.1016/s0079-7421(08)60536-8)
+- **[Foundational]** French, R. *Catastrophic forgetting in connectionist networks.* Trends in Cognitive Sciences, 1999 — [DOI](https://doi.org/10.1016/s1364-6613(99)01294-2)
+- **[Foundational]** Kirkpatrick, J. et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — [arXiv:1612.00796](https://arxiv.org/abs/1612.00796) — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** Alayrac, J.-B. et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[SOTA]** Lin, J. et al. *VILA: On Pre-training for Visual Language Models.* CVPR, 2024. — [arXiv:2312.07533](https://arxiv.org/abs/2312.07533) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02520)
+- **[SOTA]** McKinzie, B. et al. *MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training.* ECCV, 2024. — [arXiv:2403.09611](https://arxiv.org/abs/2403.09611)
+- **[SOTA]** Zhang, Y. et al. *Wings: Learning Multimodal LLMs without Text-only Forgetting.* NeurIPS, 2024. — [arXiv:2406.03496](https://arxiv.org/abs/2406.03496) — [DOI](https://doi.org/10.52202/079017-1001)
+- **[SOTA]** Zhu, D. et al. *Model Tailor: Mitigating Catastrophic Forgetting in Multi-modal Large Language Models.* ICML, 2024. — [arXiv:2402.12048](https://arxiv.org/abs/2402.12048)
+- **[Analysis]** Kotha, S., Springer, J. M. & Raghunathan, A. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — [arXiv:2309.10105](https://arxiv.org/abs/2309.10105)
 - **[Analysis]** Ramasesh, V. V., Lewkowycz, A. & Dyer, E. *Effect of scale on catastrophic forgetting in neural networks.* ICLR, 2022.
-- **[Analysis]** Luo, Y. et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023. — arXiv:2308.08747
-- **[Analysis]** Zhai, Y. et al. *Investigating the Catastrophic Forgetting in Multimodal Large Language Models.* 2023. — arXiv:2309.10313
-- **[Method]** Wortsman, M. et al. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — arXiv:2109.01903
-- **[Method]** Ilharco, G. et al. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
-- **[Method]** Wu, C. et al. *LLaMA Pro: Progressive LLaMA with Block Expansion.* ACL, 2024. — arXiv:2401.02415
-- **[Survey/Context]** Laurençon, H. et al. *What matters when building vision-language models?* NeurIPS, 2024. — arXiv:2405.02246
-- **[Survey/Context]** Liu, H. et al. *Visual Instruction Tuning.* NeurIPS, 2023. — arXiv:2304.08485
+- **[Analysis]** Luo, Y. et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023. — [arXiv:2308.08747](https://arxiv.org/abs/2308.08747) — [DOI](https://doi.org/10.1109/taslpro.2025.3606231)
+- **[Analysis]** Zhai, Y. et al. *Investigating the Catastrophic Forgetting in Multimodal Large Language Models.* 2023. — [arXiv:2309.10313](https://arxiv.org/abs/2309.10313)
+- **[Method]** Wortsman, M. et al. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — [arXiv:2109.01903](https://arxiv.org/abs/2109.01903) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00780)
+- **[Method]** Ilharco, G. et al. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[Method]** Wu, C. et al. *LLaMA Pro: Progressive LLaMA with Block Expansion.* ACL, 2024. — [arXiv:2401.02415](https://arxiv.org/abs/2401.02415)
+- **[Survey/Context]** Laurençon, H. et al. *What matters when building vision-language models?* NeurIPS, 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[Survey/Context]** Liu, H. et al. *Visual Instruction Tuning.* NeurIPS, 2023. — [arXiv:2304.08485](https://arxiv.org/abs/2304.08485)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
+- **[SOTA]** Liyuan Wang, Xingxing Zhang, et al.. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
 
 ## 10. Worked Example
 

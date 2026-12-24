@@ -35,8 +35,9 @@ SECTIONS = ["1. Problem Statement", "2. Formal Setting", "3. State of the Art",
 LEAK = re.compile(
     r"(?<![\w-])(?:sk-[A-Za-z0-9_-]{16,}|sk-ant-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}"
     r"|gh[pousr]_[A-Za-z0-9]{20,}|glpat-[A-Za-z0-9_-]{16,}|xox[baprs]-[A-Za-z0-9-]{10,}"
-    r"|-----BEGIN [A-Z ]*PRIVATE KEY|git\.samyama\.ai|samyama-research"
-    r"|/home/[a-z0-9_-]+/|/Users/[A-Za-z0-9_-]+/|qorro|trufluence|inpharmd|brightcone)")
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY|git\.samyama\.ai|samyama-research|dbms_cloud|shoonya-cloud|samyama-cloud"
+    r"|CubeRAM(?:3D)?|VM-PAT-\d+|SAM-PAT-\d+"
+    r"|/home/[a-z0-9_-]+/|/Users/[A-Za-z0-9_-]+/|qorro|trufluence|inpharmd|brightcone)", re.I)
 
 FAILS, WARNS = [], []
 
@@ -152,7 +153,7 @@ def check_index(files):
 
 
 def check_taxonomy(files):
-    """Every topic on disk must be one of the 10 declared in TAXONOMY.md."""
+    """Every topic on disk must be one of the 35 declared in TAXONOMY.md."""
     tax_path = os.path.join(ROOT, "TAXONOMY.md")
     if not os.path.exists(tax_path):
         return
@@ -177,7 +178,7 @@ def probe(u):
     for method in ("HEAD", "GET"):
         try:
             r = urllib.request.Request(u, method=method,
-                                       headers={"User-Agent": "maths_research-audit/1.0"})
+                                       headers={"User-Agent": "ai_research-audit/1.0"})
             with urllib.request.urlopen(r, timeout=12) as resp:
                 return u, resp.status
         except Exception as e:
@@ -189,7 +190,7 @@ def probe(u):
     return u, 0
 
 
-LINK_CACHE = os.path.join(os.path.expanduser("~"), ".cache", "maths_research-linkcheck.tsv")
+LINK_CACHE = os.path.join(os.path.expanduser("~"), ".cache", "ai_research-linkcheck.tsv")
 
 # Tiered like the dbms_research sweep, for the same measured reasons: doi.org and the
 # big publishers answer 403 to a non-browser client, so probing them is noise; arXiv
@@ -228,7 +229,7 @@ def check_arxiv(urls, seen):
         q = "id_list=" + ",".join(a for a, _ in chunk) + f"&max_results={len(chunk)}"
         try:
             req = urllib.request.Request("https://export.arxiv.org/api/query?" + q,
-                                         headers={"User-Agent": "maths_research-audit/1.0"})
+                                         headers={"User-Agent": "ai_research-audit/1.0"})
             with urllib.request.urlopen(req, timeout=90) as r:
                 body = r.read().decode()
         except Exception as e:
@@ -306,6 +307,16 @@ def check_links(files):
         (fail if code in (404, 410) else warn)(f"{where}: HTTP {code} {u}")
 
 
+def check_repo_docs():
+    import glob
+    for pat in ("*.md", "iterations/*.md", "topics/*/README.md", "data/*.json"):
+        for p in sorted(glob.glob(os.path.join(ROOT, pat))):
+            rel = os.path.relpath(p, ROOT)
+            txt = open(p, encoding="utf-8").read()
+            for m in LEAK.finditer(txt):
+                fail(f"{rel}: internal/secret token in a PUBLIC repo: '{m.group(0)[:40]}'")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--links", action="store_true")
@@ -314,6 +325,7 @@ def main():
     files = problem_files()
     print(f"-- audit: {len(files)} problem files --")
     check_structure(files)
+    check_repo_docs()
     check_index(files)
     check_taxonomy(files)
     if a.links:

@@ -4,10 +4,11 @@ title: "Code Data Transfer to Natural Language Reasoning"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Code Data Transfer to Natural Language Reasoning
@@ -100,6 +101,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 - **Reasoning-trace distillation eclipsing the question** — with RL-trained long-CoT models, some groups argue post-training supplies whatever code once supplied, making $\alpha$ less load-bearing. Untested against a control. *(frontier — verify)*
 - **Survey**: Yang et al., *If LLM Is the Wizard, Then Code Is the Wand* (2024, arXiv:2401.00812) catalogs claimed code→reasoning effects and is explicit that most are correlational.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Five arms, each 1.4B parameters (Chinchilla-ish), 30B tokens, 3 seeds = 15 runs ≈ $2.5\times10^{20}$ FLOPs total — days on 64 H100s. Fixed tokenizer trained once on the 50/50 mixture. Identical dedup pipeline applied to all corpora.
@@ -120,16 +123,17 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 
 ## 9. Key References
 
-- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — arXiv:2107.03374
-- **[Foundational]** Aman Madaan, Shuyan Zhou, Uri Alon, Yiming Yang, Graham Neubig. *Language Models of Code are Few-Shot Commonsense Learners.* EMNLP, 2022.
-- **[SOTA]** Viraat Aryabumi, Yixuan Su, Raymond Ma, Adrien Morisot, Ivan Zhang, Acyr Locatelli, Marzieh Fadaee, Ahmet Üstün, Sara Hooker. *To Code, or Not To Code? Exploring Impact of Code in Pre-training.* Cohere For AI, 2024. — arXiv:2408.10914
-- **[SOTA]** Yingwei Ma, Yue Liu, Yue Yu, Yuanliang Zhang, Yu Jiang, Changjian Wang, Shanshan Li. *At Which Training Stage Does Code Data Help LLMs Reasoning?* ICLR, 2024.
-- **[Method]** Luyu Gao, Aman Madaan, Shuyan Zhou, Uri Alon, Pengfei Liu, Yiming Yang, Jamie Callan, Graham Neubig. *PAL: Program-aided Language Models.* ICML, 2023. — arXiv:2211.10435
-- **[Method]** Wenhu Chen, Xueguang Ma, Xinyi Wang, William W. Cohen. *Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks.* TMLR, 2023. — arXiv:2211.12588
-- **[Data]** Denis Kocetkov et al. *The Stack: 3 TB of permissively licensed source code.* 2022. — arXiv:2211.15533
-- **[Data]** Raymond Li et al. *StarCoder: may the source be with you!* TMLR, 2023. — arXiv:2305.06161
-- **[Scaling]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Survey]** Ke Yang, Jiateng Liu, John Wu, Chaoqi Yang, Yi R. Fung, et al. *If LLM Is the Wizard, Then Code Is the Wand: A Survey on How Code Empowers Large Language Models to Serve as Intelligent Agents.* 2024. — arXiv:2401.00812
+- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[Foundational]** Aman Madaan, Shuyan Zhou, Uri Alon, Yiming Yang, Graham Neubig. *Language Models of Code are Few-Shot Commonsense Learners.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.90)
+- **[SOTA]** Viraat Aryabumi, Yixuan Su, Raymond Ma, Adrien Morisot, Ivan Zhang, Acyr Locatelli, Marzieh Fadaee, Ahmet Üstün, Sara Hooker. *To Code, or Not To Code? Exploring Impact of Code in Pre-training.* Cohere For AI, 2024. — [arXiv:2408.10914](https://arxiv.org/abs/2408.10914)
+- **[SOTA]** Yingwei Ma, Yue Liu, Yue Yu, Yuanliang Zhang, Yu Jiang, Changjian Wang, Shanshan Li. *At Which Training Stage Does Code Data Help LLMs Reasoning?* ICLR, 2024 — [arXiv:2309.16298](https://arxiv.org/abs/2309.16298)
+- **[Method]** Luyu Gao, Aman Madaan, Shuyan Zhou, Uri Alon, Pengfei Liu, Yiming Yang, Jamie Callan, Graham Neubig. *PAL: Program-aided Language Models.* ICML, 2023. — [arXiv:2211.10435](https://arxiv.org/abs/2211.10435)
+- **[Method]** Wenhu Chen, Xueguang Ma, Xinyi Wang, William W. Cohen. *Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks.* TMLR, 2023. — [arXiv:2211.12588](https://arxiv.org/abs/2211.12588)
+- **[Data]** Denis Kocetkov et al. *The Stack: 3 TB of permissively licensed source code.* 2022. — [arXiv:2211.15533](https://arxiv.org/abs/2211.15533)
+- **[Data]** Raymond Li et al. *StarCoder: may the source be with you!* TMLR, 2023. — [arXiv:2305.06161](https://arxiv.org/abs/2305.06161)
+- **[Scaling]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Survey]** Ke Yang, Jiateng Liu, John Wu, Chaoqi Yang, Yi R. Fung, et al. *If LLM Is the Wizard, Then Code Is the Wand: A Survey on How Code Empowers Large Language Models to Serve as Intelligent Agents.* 2024. — [arXiv:2401.00812](https://arxiv.org/abs/2401.00812)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

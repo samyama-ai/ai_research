@@ -4,10 +4,11 @@ title: "Cross-Lingual Retrieval Without Parallel Corpora"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Retrieval Without Parallel Corpora
@@ -90,6 +91,8 @@ Compute is not the obstruction here — a 300M-parameter encoder is cheap. The o
 - **Generative retrieval and multi-vector late interaction** (ColBERT-X lineage, JHU/HLTCOE) for CLIR, mostly with translated training data.
 - **Alignment theory** — optimal-transport and Gromov-Wasserstein formulations of unsupervised alignment; theory exists for point clouds, not for contextual encoders.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2025) on *A survey on multilingual large language models: corpora, alignment, and bias* ([DOI](https://doi.org/10.1007/s11704-024-40579-4)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is unsupervised cross-lingual retrieval a real capability, or a contamination artifact?
@@ -108,19 +111,20 @@ Cost: ~2 × 4,000 A100-hours plus filtering. Nothing about it requires new metho
 
 ## 9. Key References
 
-- **[Foundational]** A. Conneau, G. Lample, M. Ranzato, L. Denoyer, H. Jégou. *Word Translation Without Parallel Data.* ICLR 2018. — arXiv:1710.04087
-- **[Foundational]** M. Artetxe, G. Labaka, E. Agirre. *A Robust Self-Learning Method for Fully Unsupervised Cross-Lingual Mappings of Word Embeddings.* ACL 2018.
-- **[Negative result]** A. Søgaard, S. Ruder, I. Vulić. *On the Limitations of Unsupervised Bilingual Dictionary Induction.* ACL 2018.
-- **[Negative result]** I. Vulić, G. Glavaš, R. Reichart, A. Korhonen. *Do We Really Need Fully Unsupervised Cross-Lingual Embeddings?* EMNLP 2019.
+- **[Foundational]** A. Conneau, G. Lample, M. Ranzato, L. Denoyer, H. Jégou. *Word Translation Without Parallel Data.* ICLR 2018. — [arXiv:1710.04087](https://arxiv.org/abs/1710.04087)
+- **[Foundational]** M. Artetxe, G. Labaka, E. Agirre. *A Robust Self-Learning Method for Fully Unsupervised Cross-Lingual Mappings of Word Embeddings.* ACL 2018 — [DOI](https://doi.org/10.18653/v1/p18-1073)
+- **[Negative result]** A. Søgaard, S. Ruder, I. Vulić. *On the Limitations of Unsupervised Bilingual Dictionary Induction.* ACL 2018 — [DOI](https://doi.org/10.18653/v1/p18-1072)
+- **[Negative result]** I. Vulić, G. Glavaš, R. Reichart, A. Korhonen. *Do We Really Need Fully Unsupervised Cross-Lingual Embeddings?* EMNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1449)
 - **[Evaluation]** G. Glavaš, R. Litschko, S. Ruder, I. Vulić. *How to (Properly) Evaluate Cross-Lingual Word Embeddings.* ACL 2019.
-- **[Confound]** T. Blevins, L. Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022.
-- **[Analysis]** A. Conneau, S. Wu, H. Li, L. Zettlemoyer, V. Stoyanov. *Emerging Cross-lingual Structure in Pretrained Language Models.* ACL 2020.
-- **[Analysis]** P. Dufter, H. Schütze. *Identifying Elements Essential for BERT's Multilinguality.* EMNLP 2020.
-- **[CLIR SOTA/empirical]** R. Litschko, I. Vulić, S. P. Ponzetto, G. Glavaš. *On Cross-Lingual Retrieval with Multilingual Text Encoders.* Information Retrieval Journal, 2022.
+- **[Confound]** T. Blevins, L. Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022 — [arXiv:2204.08110](https://arxiv.org/abs/2204.08110)
+- **[Analysis]** A. Conneau, S. Wu, H. Li, L. Zettlemoyer, V. Stoyanov. *Emerging Cross-lingual Structure in Pretrained Language Models.* ACL 2020 — [arXiv:1911.01464](https://arxiv.org/abs/1911.01464)
+- **[Analysis]** P. Dufter, H. Schütze. *Identifying Elements Essential for BERT's Multilinguality.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.358)
+- **[CLIR SOTA/empirical]** R. Litschko, I. Vulić, S. P. Ponzetto, G. Glavaš. *On Cross-Lingual Retrieval with Multilingual Text Encoders.* Information Retrieval Journal, 2022 — [DOI](https://doi.org/10.1007/s10791-022-09406-x)
 - **[Benchmark]** X. Zhang et al. *MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages.* TACL 2023.
-- **[Benchmark]** X. Zhang, X. Ma, J. Lin. *Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval.* MRL Workshop, EMNLP 2021.
-- **[Benchmark]** S. Sun, K. Duh. *CLIRMatrix: A Massively Large Collection of Bilingual and Multilingual Datasets for Cross-Lingual Information Retrieval.* EMNLP 2020.
-- **[Supervised ceiling]** F. Feng, Y. Yang, D. Cer, N. Arivazhagan, W. Wang. *Language-agnostic BERT Sentence Embedding.* ACL 2022.
+- **[Benchmark]** X. Zhang, X. Ma, J. Lin. *Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval.* MRL Workshop, EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.mrl-1.12)
+- **[Benchmark]** S. Sun, K. Duh. *CLIRMatrix: A Massively Large Collection of Bilingual and Multilingual Datasets for Cross-Lingual Information Retrieval.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.340)
+- **[Supervised ceiling]** F. Feng, Y. Yang, D. Cer, N. Arivazhagan, W. Wang. *Language-agnostic BERT Sentence Embedding.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.62)
+- **[SOTA]** Yuemei Xu, Ling Hu, et al.. *A survey on multilingual large language models: corpora, alignment, and bias.* 2025. — [DOI](https://doi.org/10.1007/s11704-024-40579-4)
 
 ## 10. Worked Example
 

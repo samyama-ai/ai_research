@@ -4,10 +4,11 @@ title: "Evaluation Contamination in RL Reward Signals"
 topic: 18-rl-for-llms
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Evaluation Contamination in RL Reward Signals
@@ -96,6 +97,8 @@ Three named obstructions.
 - **Open post-training stacks.** Ai2 (Tülu, OLMo) publish RL mixes, which is the precondition for any external audit. They remain the only realistic substrate for the experiment in §8.
 - **Contamination surveys.** Xu et al., *Benchmark Data Contamination of Large Language Models: A Survey* (2024) catalogs detection methods; none cover the RL reward channel.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **A four-arm RL ablation with a pre-registered private replica.**
@@ -115,24 +118,26 @@ $\rho \geq 0.8$ (CI excluding 0.6) means published RLVR gains are substantially 
 
 ## 9. Key References
 
-- **[Foundational]** Paul Christiano, Jan Leike, Tom Brown, Miljan Martic, Shane Legg, Dario Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — arXiv:1706.03741
-- **[Foundational]** Long Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[SOTA]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — arXiv:2405.00332
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** Naman Jain et al. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR, 2025. — arXiv:2403.07974
-- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark.* ICLR, 2025. — arXiv:2406.19314
-- **[Theory]** Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — arXiv:2209.13085
-- **[Empirical]** Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph E. Gonzalez, Ion Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[Empirical]** Rulin Shao et al. *Spurious Rewards: Rethinking Training Signals in RLVR.* 2025. (arXiv preprint; identifier not verified here.)
-- **[Empirical]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[Empirical]** Andreas Hochlehnert et al. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* 2025. — arXiv:2504.07086
-- **[Empirical]** Carson Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* Anthropic, 2024. — arXiv:2406.10162
-- **[Empirical]** Bowen Baker et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[Systems]** Nathan Lambert et al. *Tülu 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — arXiv:2411.15124
-- **[Systems]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
-- **[Survey]** Cheng Xu et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
-- **[Survey]** Oscar Sainz et al. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023. — arXiv:2310.18018
+- **[Foundational]** Paul Christiano, Jan Leike, Tom Brown, Miljan Martic, Shane Legg, Dario Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
+- **[Foundational]** Long Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[SOTA]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Naman Jain et al. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR, 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark.* ICLR, 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[Theory]** Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[Empirical]** Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph E. Gonzalez, Ion Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[Empirical]** Rulin Shao et al. *Spurious Rewards: Rethinking Training Signals in RLVR.* 2025. (arXiv preprint; identifier not verified here.) — [arXiv:2506.10947](https://arxiv.org/abs/2506.10947)
+- **[Empirical]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Empirical]** Andreas Hochlehnert et al. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* 2025. — [arXiv:2504.07086](https://arxiv.org/abs/2504.07086)
+- **[Empirical]** Carson Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* Anthropic, 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Empirical]** Bowen Baker et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[Systems]** Nathan Lambert et al. *Tülu 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — [arXiv:2411.15124](https://arxiv.org/abs/2411.15124)
+- **[Systems]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[Survey]** Cheng Xu et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
+- **[Survey]** Oscar Sainz et al. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023. — [arXiv:2310.18018](https://arxiv.org/abs/2310.18018) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

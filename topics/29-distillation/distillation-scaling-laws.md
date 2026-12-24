@@ -4,10 +4,11 @@ title: "Scaling Laws for Distillation"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws for Distillation
@@ -97,6 +98,8 @@ Third: **the evaluation does not measure what it names**. The law predicts cross
 - **Reasoning-trace distillation**: DeepSeek-R1 distilled models (2025) transfer long chain-of-thought traces into 1.5B–70B students. Reported as benchmark numbers with no matched-compute supervised control.
 - **Theory**: statistical-perspective line (Menon, Rawat, Kumar and collaborators at Google Research) continuing on variance reduction and teacher-label smoothing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the teacher-quality covariate $L_T$ subsume $N_T$, at a scale where the two can be decorrelated?
@@ -111,21 +114,23 @@ Secondary readout: the crossover $D_S^\ast$ at which the supervised control over
 
 ## 9. Key References
 
-- **[SOTA]** Busbridge, D., Shidani, A., Weers, F., Ramapuram, J., Littwin, E., Webb, R. *Distillation Scaling Laws.* ICML, 2025. — arXiv:2502.08606
-- **[Foundational]** Hinton, G., Vinyals, O., Dean, J. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Hoffmann, J., et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan, J., et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
+- **[SOTA]** Busbridge, D., Shidani, A., Weers, F., Ramapuram, J., Littwin, E., Webb, R. *Distillation Scaling Laws.* ICML, 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[Foundational]** Hinton, G., Vinyals, O., Dean, J. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Hoffmann, J., et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan, J., et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
 - **[Theory]** Menon, A. K., Rawat, A. S., Reddi, S., Kim, S., Kumar, S. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Theory]** Phuong, M., Lampert, C. *Towards Understanding Knowledge Distillation.* ICML, 2019.
-- **[Empirical]** Cho, J. H., Hariharan, B. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — arXiv:1910.01348
-- **[Empirical]** Stanton, S., Izmailov, P., Kirichenko, P., Alemi, A., Wilson, A. G. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Empirical]** Beyer, L., Zhai, X., Royer, A., Markeeva, L., Anil, R., Kolesnikov, A. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[Empirical]** Mirzadeh, S. I., Farajtabar, M., Li, A., Levine, N., Matsukawa, A., Ghasemzadeh, H. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — arXiv:1902.03393
-- **[Method]** Kim, Y., Rush, A. M. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — arXiv:1606.07947
-- **[Method]** Gu, Y., Dong, L., Wei, F., Huang, M. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — arXiv:2306.08543
-- **[Method]** Agarwal, R., Vieillard, N., Zhou, Y., Stanczyk, P., Ramos, S., Geist, M., Bachem, O. *On-Policy Distillation of Language Models (GKD).* ICLR, 2024. — arXiv:2306.13649
-- **[Systems]** Gemma Team, Google DeepMind. *Gemma 2: Improving Open Language Models at a Practical Size.* Technical report, 2024. — arXiv:2408.00118
-- **[Survey]** Gou, J., Yu, B., Maybank, S., Tao, D. *Knowledge Distillation: A Survey.* IJCV, 2021. — arXiv:2006.05525
+- **[Theory]** Phuong, M., Lampert, C. *Towards Understanding Knowledge Distillation.* ICML, 2019 — [arXiv:2105.13093](https://arxiv.org/abs/2105.13093)
+- **[Empirical]** Cho, J. H., Hariharan, B. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — [arXiv:1910.01348](https://arxiv.org/abs/1910.01348) — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[Empirical]** Stanton, S., Izmailov, P., Kirichenko, P., Alemi, A., Wilson, A. G. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Empirical]** Beyer, L., Zhai, X., Royer, A., Markeeva, L., Anil, R., Kolesnikov, A. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[Empirical]** Mirzadeh, S. I., Farajtabar, M., Li, A., Levine, N., Matsukawa, A., Ghasemzadeh, H. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — [arXiv:1902.03393](https://arxiv.org/abs/1902.03393) — [DOI](https://doi.org/10.1609/aaai.v34i04.5963)
+- **[Method]** Kim, Y., Rush, A. M. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Method]** Gu, Y., Dong, L., Wei, F., Huang, M. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[Method]** Agarwal, R., Vieillard, N., Zhou, Y., Stanczyk, P., Ramos, S., Geist, M., Bachem, O. *On-Policy Distillation of Language Models (GKD).* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[Systems]** Gemma Team, Google DeepMind. *Gemma 2: Improving Open Language Models at a Practical Size.* Technical report, 2024. — [arXiv:2408.00118](https://arxiv.org/abs/2408.00118)
+- **[Survey]** Gou, J., Yu, B., Maybank, S., Tao, D. *Knowledge Distillation: A Survey.* IJCV, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

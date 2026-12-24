@@ -4,10 +4,11 @@ title: "Adapter Subspace Universality Across Tasks"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adapter Subspace Universality Across Tasks
@@ -94,6 +95,8 @@ The specific obstruction is **non-identifiability compounded by a confounded con
 - **Representation convergence.** The Platonic Representation Hypothesis (Huh et al., ICML 2024) argues representations converge across models; whether *updates* converge is the parallel, untested claim.
 - **Subspace-constrained continual learning** — building $U$ from prior tasks and projecting new updates orthogonally; active but evaluated for forgetting, not universality *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zhang et al. (2026) on *Instruction Tuning for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3777411)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3-8B (or Qwen-2.5-7B), LoRA on all attention and MLP projections, $r=16$. Task pool: 64 tasks from FLAN/Super-NaturalInstructions spanning classification, generation, and reasoning; plus 3 held-out *families*: HumanEval-style code, GSM8K math, and a non-English QA set.
@@ -110,19 +113,21 @@ $\rho \ge 0.7$ on all three held-out families ⇒ universality is real and usabl
 
 ## 9. Key References
 
-- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR 2018. — arXiv:1804.08838
-- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — arXiv:2012.13255
-- **[Foundational]** Edward J. Hu et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Neil Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — arXiv:1902.00751
-- **[SOTA]** Dawid J. Kopiczko, Tijmen Blankevoort, Yuki M. Asano. *VeRA: Vector-based Random Matrix Adaptation.* ICLR 2024. — arXiv:2310.11454
-- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — arXiv:2405.09673
-- **[SOTA]** Gabriel Ilharco et al. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- **[SOTA]** Guillermo Ortiz-Jimenez, Alessandro Favero, Pascal Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — arXiv:2305.12827
-- **[SOTA]** Prateek Yadav et al. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — arXiv:2306.01708
-- **[Related]** Jonas Pfeiffer et al. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021. — arXiv:2005.00247
-- **[Related]** Jiacheng Zhu et al. *Asymmetry in Low-Rank Adapters of Foundation Models.* ICML 2024. — arXiv:2402.16842
-- **[Survey]** Ning Ding et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023.
+- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR 2018. — [arXiv:1804.08838](https://arxiv.org/abs/1804.08838)
+- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Foundational]** Edward J. Hu et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Neil Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[SOTA]** Dawid J. Kopiczko, Tijmen Blankevoort, Yuki M. Asano. *VeRA: Vector-based Random Matrix Adaptation.* ICLR 2024. — [arXiv:2310.11454](https://arxiv.org/abs/2310.11454)
+- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Gabriel Ilharco et al. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Guillermo Ortiz-Jimenez, Alessandro Favero, Pascal Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- **[SOTA]** Prateek Yadav et al. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[Related]** Jonas Pfeiffer et al. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021. — [arXiv:2005.00247](https://arxiv.org/abs/2005.00247) — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.39)
+- **[Related]** Jiacheng Zhu et al. *Asymmetry in Low-Rank Adapters of Foundation Models.* ICML 2024. — [arXiv:2402.16842](https://arxiv.org/abs/2402.16842)
+- **[Survey]** Ning Ding et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023 — [DOI](https://doi.org/10.1038/s42256-023-00626-4)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Shengyu Zhang, Linfeng Dong, et al.. *Instruction Tuning for Large Language Models: A Survey.* 2026. — [DOI](https://doi.org/10.1145/3777411)
 
 ## 10. Worked Example
 

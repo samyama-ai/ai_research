@@ -4,10 +4,11 @@ title: "Attention Sink Necessity and Removability"
 topic: 14-long-context
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Sink Necessity and Removability
@@ -109,16 +110,16 @@ Second obstruction: **cost of the decisive control**. The question is about pret
 
 ## 9. Key References
 
-- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Foundational]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — arXiv:2306.12929
-- **[SOTA]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[SOTA]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — arXiv:2410.10781
-- **[Theory]** Federico Barbero, Álvaro Arroyo, Xiangming Gu, Christos Perivolaropoulos, Michael Bronstein, Petar Veličković, Razvan Pascanu. *Why do LLMs attend to the first token?* 2025. — arXiv:2504.02732
-- **[Mechanism]** Tianyu Guo et al. *Active-Dormant Attention Heads: Mechanistically Demystifying Extreme-Token Phenomena in LLMs.* 2024. — arXiv:2410.13835
-- **[Transfer]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR 2024. — arXiv:2309.16588
-- **[Related]** Nicola Cancedda. *Spectral Filters, Dark Signals, and Attention Sinks.* ACL 2024.
-- **[Systems]** Guangxuan Xiao et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR 2025. — arXiv:2410.10819
-- **[Related]** Chi Han, Qifan Wang, Wenhan Xiong, Yu Chen, Heng Ji, Sinong Wang. *LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models.* NAACL 2024. — arXiv:2308.16137
+- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Foundational]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[SOTA]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[SOTA]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[Theory]** Federico Barbero, Álvaro Arroyo, Xiangming Gu, Christos Perivolaropoulos, Michael Bronstein, Petar Veličković, Razvan Pascanu. *Why do LLMs attend to the first token?* 2025. — [arXiv:2504.02732](https://arxiv.org/abs/2504.02732)
+- **[Mechanism]** Tianyu Guo et al. *Active-Dormant Attention Heads: Mechanistically Demystifying Extreme-Token Phenomena in LLMs.* 2024. — [arXiv:2410.13835](https://arxiv.org/abs/2410.13835)
+- **[Transfer]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR 2024. — [arXiv:2309.16588](https://arxiv.org/abs/2309.16588)
+- **[Related]** Nicola Cancedda. *Spectral Filters, Dark Signals, and Attention Sinks.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.263)
+- **[Systems]** Guangxuan Xiao et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR 2025. — [arXiv:2410.10819](https://arxiv.org/abs/2410.10819)
+- **[Related]** Chi Han, Qifan Wang, Wenhan Xiong, Yu Chen, Heng Ji, Sinong Wang. *LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models.* NAACL 2024. — [arXiv:2308.16137](https://arxiv.org/abs/2308.16137)
 - **[Informal origin]** Evan Miller. *Attention Is Off By One.* Blog post, 2023 (softmax$_1$ proposal; no peer-reviewed venue).
 
 ## 10. Worked Example

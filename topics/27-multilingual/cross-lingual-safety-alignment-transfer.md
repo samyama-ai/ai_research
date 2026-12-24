@@ -4,10 +4,11 @@ title: "Cross-Lingual Transfer of Safety Alignment"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Transfer of Safety Alignment
@@ -93,6 +94,8 @@ Second obstruction: **absent ground truth on the harm norm itself.** There is no
 - Judge localisation: fine-tuning HarmBench-style classifiers per language, or using native-speaker-validated LLM judges. Small-scale so far *(frontier — verify)*.
 - Regulatory pull: EU AI Act obligations create demand for per-language evaluations across all 24 official EU languages, which will surface whether the gap is behaviour or measurement.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chao et al. (2024) on *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models* ([DOI](https://doi.org/10.52202/079017-1745)); and Wei et al. (2026) on *Jailbreak and Guard Aligned Language Models With Only Few In-Context Demonstrations* ([DOI](https://doi.org/10.1109/tpami.2026.3660147)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the low-resource safety gap behavioural or measurement artefact?
@@ -107,17 +110,19 @@ Second obstruction: **absent ground truth on the harm norm itself.** There is no
 
 ## 9. Key References
 
-- **[Foundational]** Zheng-Xin Yong, Cristina Menghini, Stephen H. Bach. *Low-Resource Languages Jailbreak GPT-4.* NeurIPS 2023 SoLaR Workshop. — arXiv:2310.02446
-- **[Foundational]** Yue Deng, Wenxuan Zhang, Sinno Jialin Pan, Lidong Bing. *Multilingual Jailbreak Challenges in Large Language Models.* ICLR 2024. — arXiv:2310.06474
-- **[SOTA]** Wenxuan Wang et al. *All Languages Matter: On the Multilingual Safety of Large Language Models.* Findings of ACL 2024. — arXiv:2310.00905
-- **[SOTA]** Andy Arditi et al. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — arXiv:2406.11717
-- **[SOTA]** Xiangyu Qi et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — arXiv:2406.05946
-- **[SOTA]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — arXiv:2402.10588
-- **[SOTA]** Yiran Zhao et al. *How do Large Language Models Handle Multilingualism?* NeurIPS 2024. — arXiv:2402.18815
-- **[Benchmark]** Devansh Jain et al. *PolygloToxicityPrompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models.* COLM 2024. — arXiv:2405.09373
-- **[Benchmark]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — arXiv:2402.04249
-- **[Survey]** Libo Qin et al. *Multilingual Large Language Model: A Survey of Resources, Taxonomy and Frontiers.* 2024. — arXiv:2404.04925
-- **[Related]** Ahmet Üstün et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024.
+- **[Foundational]** Zheng-Xin Yong, Cristina Menghini, Stephen H. Bach. *Low-Resource Languages Jailbreak GPT-4.* NeurIPS 2023 SoLaR Workshop. — [arXiv:2310.02446](https://arxiv.org/abs/2310.02446)
+- **[Foundational]** Yue Deng, Wenxuan Zhang, Sinno Jialin Pan, Lidong Bing. *Multilingual Jailbreak Challenges in Large Language Models.* ICLR 2024. — [arXiv:2310.06474](https://arxiv.org/abs/2310.06474)
+- **[SOTA]** Wenxuan Wang et al. *All Languages Matter: On the Multilingual Safety of Large Language Models.* Findings of ACL 2024. — [arXiv:2310.00905](https://arxiv.org/abs/2310.00905)
+- **[SOTA]** Andy Arditi et al. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[SOTA]** Xiangyu Qi et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[SOTA]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[SOTA]** Yiran Zhao et al. *How do Large Language Models Handle Multilingualism?* NeurIPS 2024. — [arXiv:2402.18815](https://arxiv.org/abs/2402.18815) — [DOI](https://doi.org/10.52202/079017-0489)
+- **[Benchmark]** Devansh Jain et al. *PolygloToxicityPrompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models.* COLM 2024. — [arXiv:2405.09373](https://arxiv.org/abs/2405.09373)
+- **[Benchmark]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Survey]** Libo Qin et al. *Multilingual Large Language Model: A Survey of Resources, Taxonomy and Frontiers.* 2024. — [arXiv:2404.04925](https://arxiv.org/abs/2404.04925)
+- **[Related]** Ahmet Üstün et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024 — [arXiv:2402.07827](https://arxiv.org/abs/2402.07827)
+- **[SOTA]** Patrick Chao, Edoardo Debenedetti, et al.. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1745)
+- **[SOTA]** Zeming Wei, Yue Wang, et al.. *Jailbreak and Guard Aligned Language Models With Only Few In-Context Demonstrations.* 2026. — [DOI](https://doi.org/10.1109/tpami.2026.3660147)
 
 ## 10. Worked Example
 

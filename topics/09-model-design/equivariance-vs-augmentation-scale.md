@@ -4,10 +4,11 @@ title: "Equivariance Versus Data Augmentation at Scale"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Equivariance Versus Data Augmentation at Scale
@@ -100,6 +101,8 @@ Third, there is no ground truth for the target's true symmetry group. When augme
 - **Foundation models for atoms.** MACE-MP, and successor universal potentials, trained at $10^7$–$10^8$ structures — the first regime where the augmentation arm is even competitive on chemistry.
 - **Biomolecular structure.** Post-AlphaFold-3 work testing whether the non-equivariant-plus-augmentation recipe holds at smaller data budgets.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Riebesell et al. (2025) on *A framework to evaluate machine learning crystal stability predictions* ([DOI](https://doi.org/10.1038/s42256-025-01055-1)); and Corso et al. (2024) on *Graph neural networks* ([DOI](https://doi.org/10.1038/s43586-024-00294-7)).
+
 ## 8. Concrete Next Experiment
 
 **Domain.** Interatomic potentials on OC20 S2EF ($\sim1.3\times10^8$ structures), which is large enough that the small-data equivariance advantage should have decayed if it decays at all.
@@ -117,22 +120,24 @@ $$\Delta = \log_{10}\!\left(\frac{C_{\mathrm{aug}}(L_0)}{C_{\mathrm{eq}}(L_0)}\r
 
 ## 9. Key References
 
-- **[Foundational]** Taco Cohen, Max Welling. *Group Equivariant Convolutional Networks.* ICML, 2016. — arXiv:1602.07576
-- **[Foundational]** Nathaniel Thomas, Tess Smidt, Steven Kearnes, Lusann Yang, Li Li, Kai Kohlhoff, Patrick Riley. *Tensor Field Networks: Rotation- and Translation-Equivariant Neural Networks for 3D Point Clouds.* 2018. — arXiv:1802.08219
-- **[Theory]** Bryn Elesedy, Sheheryar Zaidi. *Provably Strict Generalisation Benefit for Equivariant Models.* ICML, 2021. — arXiv:2102.10333
+- **[Foundational]** Taco Cohen, Max Welling. *Group Equivariant Convolutional Networks.* ICML, 2016. — [arXiv:1602.07576](https://arxiv.org/abs/1602.07576)
+- **[Foundational]** Nathaniel Thomas, Tess Smidt, Steven Kearnes, Lusann Yang, Li Li, Kai Kohlhoff, Patrick Riley. *Tensor Field Networks: Rotation- and Translation-Equivariant Neural Networks for 3D Point Clouds.* 2018. — [arXiv:1802.08219](https://arxiv.org/abs/1802.08219)
+- **[Theory]** Bryn Elesedy, Sheheryar Zaidi. *Provably Strict Generalisation Benefit for Equivariant Models.* ICML, 2021. — [arXiv:2102.10333](https://arxiv.org/abs/2102.10333)
 - **[Theory]** Alberto Bietti, Luca Venturi, Joan Bruna. *On the Sample Complexity of Learning under Geometric Stability.* NeurIPS, 2021.
-- **[Theory]** Song Mei, Theodor Misiakiewicz, Andrea Montanari. *Learning with Invariances in Random Features and Kernel Models.* COLT, 2021.
-- **[Theory]** Shuxiao Chen, Edgar Dobriban, Jane H. Lee. *A Group-Theoretic Framework for Data Augmentation.* JMLR, 2020.
-- **[Empirical]** Simon Batzner, Albert Musaelian, Lixin Sun, Mario Geiger, Jonathan P. Mailoa, Mordechai Kornbluth, Nicola Molinari, Tess E. Smidt, Boris Kozinsky. *E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials.* Nature Communications, 2022.
-- **[Empirical]** Ilyes Batatia, Dávid Péter Kovács, Gregor N. C. Simm, Christoph Ortner, Gábor Csányi. *MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields.* NeurIPS, 2022.
-- **[SOTA]** Johann Brehmer, Sönke Behrends, Pim de Haan, Taco Cohen. *Does equivariance matter at scale?* 2024.
-- **[SOTA]** Yi-Lun Liao, Brandon Wood, Abhishek Das, Tess Smidt. *EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations.* ICLR, 2024.
-- **[SOTA]** Eric Qu, Aditi S. Krishnapriyan. *The Importance of Being Scalable: Improving the Speed and Accuracy of Neural Network Interatomic Potentials Across Chemical Domains.* NeurIPS, 2024.
-- **[Measurement]** Nate Gruver, Marc Finzi, Micah Goldblum, Andrew Gordon Wilson. *The Lie Derivative for Measuring Learned Equivariance.* ICLR, 2023.
-- **[Relaxation]** Rui Wang, Robin Walters, Rose Yu. *Approximately Equivariant Networks for Imperfectly Symmetric Dynamics.* ICML, 2022.
-- **[Relaxation]** Mircea Petrache, Shubhendu Trivedi. *Approximation-Generalization Trade-offs under (Approximate) Group Equivariance.* NeurIPS, 2023.
-- **[Application]** Josh Abramson et al. *Accurate structure prediction of biomolecular interactions with AlphaFold 3.* Nature, 2024.
-- **[Survey]** Michael M. Bronstein, Joan Bruna, Taco Cohen, Petar Veličković. *Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges.* 2021. — arXiv:2104.13478
+- **[Theory]** Song Mei, Theodor Misiakiewicz, Andrea Montanari. *Learning with Invariances in Random Features and Kernel Models.* COLT, 2021 — [arXiv:2102.13219](https://arxiv.org/abs/2102.13219)
+- **[Theory]** Shuxiao Chen, Edgar Dobriban, Jane H. Lee. *A Group-Theoretic Framework for Data Augmentation.* JMLR, 2020 — [arXiv:1907.10905](https://arxiv.org/abs/1907.10905)
+- **[Empirical]** Simon Batzner, Albert Musaelian, Lixin Sun, Mario Geiger, Jonathan P. Mailoa, Mordechai Kornbluth, Nicola Molinari, Tess E. Smidt, Boris Kozinsky. *E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials.* Nature Communications, 2022 — [DOI](https://doi.org/10.1038/s41467-022-29939-5)
+- **[Empirical]** Ilyes Batatia, Dávid Péter Kovács, Gregor N. C. Simm, Christoph Ortner, Gábor Csányi. *MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields.* NeurIPS, 2022 — [arXiv:2206.07697](https://arxiv.org/abs/2206.07697)
+- **[SOTA]** Johann Brehmer, Sönke Behrends, Pim de Haan, Taco Cohen. *Does equivariance matter at scale?* 2024 — [arXiv:2410.23179](https://arxiv.org/abs/2410.23179)
+- **[SOTA]** Yi-Lun Liao, Brandon Wood, Abhishek Das, Tess Smidt. *EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations.* ICLR, 2024 — [arXiv:2306.12059](https://arxiv.org/abs/2306.12059)
+- **[SOTA]** Eric Qu, Aditi S. Krishnapriyan. *The Importance of Being Scalable: Improving the Speed and Accuracy of Neural Network Interatomic Potentials Across Chemical Domains.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4412)
+- **[Measurement]** Nate Gruver, Marc Finzi, Micah Goldblum, Andrew Gordon Wilson. *The Lie Derivative for Measuring Learned Equivariance.* ICLR, 2023 — [arXiv:2210.02984](https://arxiv.org/abs/2210.02984)
+- **[Relaxation]** Rui Wang, Robin Walters, Rose Yu. *Approximately Equivariant Networks for Imperfectly Symmetric Dynamics.* ICML, 2022 — [arXiv:2201.11969](https://arxiv.org/abs/2201.11969)
+- **[Relaxation]** Mircea Petrache, Shubhendu Trivedi. *Approximation-Generalization Trade-offs under (Approximate) Group Equivariance.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2708)
+- **[Application]** Josh Abramson et al. *Accurate structure prediction of biomolecular interactions with AlphaFold 3.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07487-w)
+- **[Survey]** Michael M. Bronstein, Joan Bruna, Taco Cohen, Petar Veličković. *Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges.* 2021. — [arXiv:2104.13478](https://arxiv.org/abs/2104.13478) — [DOI](https://doi.org/10.4230/oasics.dx.2026.1)
+- **[SOTA]** Janosh Riebesell, Rhys E. A. Goodall, et al.. *A framework to evaluate machine learning crystal stability predictions.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-01055-1)
+- **[SOTA]** Gabriele Corso, Hannes Stark, et al.. *Graph neural networks.* 2024. — [DOI](https://doi.org/10.1038/s43586-024-00294-7)
 
 ## 10. Worked Example
 

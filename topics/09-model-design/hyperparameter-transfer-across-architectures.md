@@ -4,10 +4,11 @@ title: "Hyperparameter Transfer Across Architecture Families"
 topic: 09-model-design
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hyperparameter Transfer Across Architecture Families
@@ -91,6 +92,8 @@ Confounding: any family swap changes the token budget per parameter, the arithme
 - **Chinese frontier labs (StepFun StepLaw, DeepSeek, MiniCPM)**: empirical $\eta^\star(N, D)$ surfaces fit on thousands of runs; treats transfer as regression rather than theory.
 - **Hybrid-model groups** (Jamba, Zamba, Nemotron-H style stacks): practical need is acute — a hybrid's ratio of attention to SSM blocks is itself a hyperparameter that changes $\eta^\star$ *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hu et al. (2024) on *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies* ([DOI](https://doi.org/10.52202/087200-0249)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the μP-transferred learning rate from a Transformer proxy land within seed noise on a matched Mamba-2 model?
@@ -105,18 +108,19 @@ Secondary readout at no extra cost: log $\delta h^{(l)}_t$ per block at steps 1/
 
 ## 9. Key References
 
-- **[Foundational]** Greg Yang, Edward J. Hu. *Feature Learning in Infinite-Width Neural Networks (Tensor Programs IV).* ICML, 2021. — arXiv:2011.14522
-- **[Foundational/SOTA]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
-- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — arXiv:2310.02244
-- **[Replication]** Lucas Lingle. *A Large-Scale Exploration of μ-Transfer.* 2024. — arXiv:2404.05728
-- **[Theory]** Lorenzo Noci, Alexandru Meterez, Thomas Hofmann, Antonio Orvieto. *Why do Learning Rates Transfer? Reconciling Optimization and Scaling Limits for Deep Learning.* ICML, 2024. — arXiv:2402.17457
-- **[Depth]** Blake Bordelon, Lorenzo Noci, Mufan Bill Li, Boris Hanin, Cengiz Pehlevan. *Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit.* ICLR, 2024.
-- **[Method]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-μP: The Unit-Scaled Maximal Update Parametrization.* 2024. — arXiv:2407.17465
-- **[Empirical laws]** DeepSeek-AI (Xiao Bi et al.). *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — arXiv:2401.02954
-- **[Stability]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Target family]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Deployment]** Nolan Dey et al. *Cerebras-GPT: Open Compute-Optimal Language Models Trained on the Cerebras Wafer-Scale Cluster.* 2023. — arXiv:2304.03208
+- **[Foundational]** Greg Yang, Edward J. Hu. *Feature Learning in Infinite-Width Neural Networks (Tensor Programs IV).* ICML, 2021. — [arXiv:2011.14522](https://arxiv.org/abs/2011.14522)
+- **[Foundational/SOTA]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — [arXiv:2310.02244](https://arxiv.org/abs/2310.02244)
+- **[Replication]** Lucas Lingle. *A Large-Scale Exploration of μ-Transfer.* 2024. — [arXiv:2404.05728](https://arxiv.org/abs/2404.05728)
+- **[Theory]** Lorenzo Noci, Alexandru Meterez, Thomas Hofmann, Antonio Orvieto. *Why do Learning Rates Transfer? Reconciling Optimization and Scaling Limits for Deep Learning.* ICML, 2024. — [arXiv:2402.17457](https://arxiv.org/abs/2402.17457) — [DOI](https://doi.org/10.52202/079017-3262)
+- **[Depth]** Blake Bordelon, Lorenzo Noci, Mufan Bill Li, Boris Hanin, Cengiz Pehlevan. *Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit.* ICLR, 2024 — [arXiv:2309.16620](https://arxiv.org/abs/2309.16620)
+- **[Method]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-μP: The Unit-Scaled Maximal Update Parametrization.* 2024. — [arXiv:2407.17465](https://arxiv.org/abs/2407.17465)
+- **[Empirical laws]** DeepSeek-AI (Xiao Bi et al.). *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — [arXiv:2401.02954](https://arxiv.org/abs/2401.02954)
+- **[Stability]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Target family]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Deployment]** Nolan Dey et al. *Cerebras-GPT: Open Compute-Optimal Language Models Trained on the Cerebras Wafer-Scale Cluster.* 2023. — [arXiv:2304.03208](https://arxiv.org/abs/2304.03208)
+- **[SOTA]** Shengding Hu, Yuge Tu, et al.. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024. — [DOI](https://doi.org/10.52202/087200-0249)
 
 ## 10. Worked Example
 

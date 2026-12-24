@@ -4,10 +4,11 @@ title: "Quantization Damage Asymmetry Across Languages"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantization Damage Asymmetry Across Languages
@@ -90,6 +91,8 @@ Secondary: **absent ground truth on $r_\ell$** for every model whose multilingua
 - Multilingual interpretability (language-specific neurons; the "latent English" pivot of Wendler et al., ACL 2024) is being connected to quantization-sensitive channels — if the pivot representation is English, quantizing shared middle layers should be language-neutral while damage concentrates in early/late language-specific layers. Testable, largely untested *(frontier — verify)*.
 - Calibration-set composition as a fairness lever (language-balanced GPTQ/AWQ calibration) is the most obvious open lever and is being explored in the open-weights community without controlled ablation *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two open models with *published* language mixtures — one $\sim$8B, one $\sim$35B (Aya 23 8B/35B, or an OLMo-2-class model with released data). Three quantizers: GPTQ W4A16, AWQ W4A16, bitsandbytes NF4. Two calibration sets: 512 segments English-only C4, vs 512 segments language-balanced from MADLAD-400 over the same 30 languages. $2\times3\times2=12$ checkpoints. Evaluation: FLORES-200 devtest, 30 languages spanning $10^3$ to $10^{5}$ in relative corpus share and 6 scripts, 1012 parallel sentences each — teacher-forced, so no decoding. Estimated $\sim$200 A100-hours.
@@ -100,19 +103,21 @@ Secondary: **absent ground truth on $r_\ell$** for every model whose multilingua
 
 ## 9. Key References
 
-- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS 2022. — arXiv:2208.07339
-- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[SOTA]** Marchisio, Dash, Chen, Aumiller, Üstün, Hooker, Ruder. *How Does Quantization Affect Multilingual LLMs?* Findings of EMNLP 2024. — arXiv:2407.03211
-- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Gan, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024. — arXiv:2306.00978
-- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[Foundational]** Ahia, Kreutzer, Hooker. *The Low-Resource Double Bind: An Empirical Study of Pruning for Low-Resource Machine Translation.* Findings of EMNLP 2021. — arXiv:2110.03036
-- **[Measurement]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — arXiv:2305.15425
-- **[Measurement]** Ahia, Kumar, Gonen, Kasai, Mortensen, Smith, Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023. — arXiv:2305.13707
-- **[Theory]** Kumar, Ankner, Spector, Bordelon, Muennighoff, Paul, Pehlevan, Ré, Raghunathan. *Scaling Laws for Precision.* 2024. — arXiv:2411.04330
-- **[Mechanism]** Tang, Liu, Huang, et al. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024. — arXiv:2402.16438
-- **[Mechanism]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[Calibration]** Williams, Aletras. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL 2024. — arXiv:2311.09755
-- **[Benchmark]** Bandarkar et al. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL 2024. — arXiv:2308.16884
+- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Marchisio, Dash, Chen, Aumiller, Üstün, Hooker, Ruder. *How Does Quantization Affect Multilingual LLMs?* Findings of EMNLP 2024. — [arXiv:2407.03211](https://arxiv.org/abs/2407.03211) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.935)
+- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Gan, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[Foundational]** Ahia, Kreutzer, Hooker. *The Low-Resource Double Bind: An Empirical Study of Pruning for Low-Resource Machine Translation.* Findings of EMNLP 2021. — [arXiv:2110.03036](https://arxiv.org/abs/2110.03036) — [DOI](https://doi.org/10.18653/v1/2021.findings-emnlp.282)
+- **[Measurement]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Measurement]** Ahia, Kumar, Gonen, Kasai, Mortensen, Smith, Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Theory]** Kumar, Ankner, Spector, Bordelon, Muennighoff, Paul, Pehlevan, Ré, Raghunathan. *Scaling Laws for Precision.* 2024. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Mechanism]** Tang, Liu, Huang, et al. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024. — [arXiv:2402.16438](https://arxiv.org/abs/2402.16438)
+- **[Mechanism]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Calibration]** Williams, Aletras. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL 2024. — [arXiv:2311.09755](https://arxiv.org/abs/2311.09755) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.544)
+- **[Benchmark]** Bandarkar et al. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL 2024. — [arXiv:2308.16884](https://arxiv.org/abs/2308.16884) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.44)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

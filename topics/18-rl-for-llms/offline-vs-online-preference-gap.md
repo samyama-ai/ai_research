@@ -4,10 +4,11 @@ title: "Offline Versus Online Preference Optimization Gap"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Offline Versus Online Preference Optimization Gap
@@ -90,6 +91,8 @@ The specific obstruction is **confounded measurement compounded by an unmeasurab
 - **Verifiable-reward RL (RLVR/GRPO)** displacing preference RL where a checker exists; the open question becomes whether the online advantage survives when the reward is exact rather than learned. *(frontier — verify)*
 - **Generation–verification framing**: Swamy et al. (2025) argue RL's fine-tuning value comes from the reward being easier to *verify* than the policy is to *imitate*, predicting the gap should vanish on tasks with no verification advantage. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)); and Lambert et al. (2025) on *Tulu 3: Pushing Frontiers in Open Language Model Post-Training* ([DOI](https://doi.org/10.52202/087201-0007)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 8B base (e.g. Llama-3.1-8B SFT), $Q = 60{,}000$ preference labels total per arm, fixed annotator (a frozen 70B reward model, released with the experiment, so $\mu$ and the oracle are both samplable).
@@ -107,19 +110,21 @@ The specific obstruction is **confounded measurement compounded by an unmeasurab
 
 ## 9. Key References
 
-- **[Foundational]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — arXiv:2305.18290
-- **[Foundational]** Azar, Guo, Piot, Munos, Rowland, Valko, Calandriello. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — arXiv:2310.12036
-- **[Theory]** Zhu, Jordan, Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023. — arXiv:2301.11270
-- **[SOTA/Theory]** Song, Swamy, Singh, Bagnell, Sun. *The Importance of Online Data: Understanding Preference Fine-tuning via Coverage.* NeurIPS, 2024. — arXiv:2406.01462
-- **[SOTA]** Tang, Guo, Zheng, Calandriello, Munos, Rowland, Richemond, Valko, Ávila Pires, Piot. *Understanding the performance gap between online and offline alignment algorithms.* 2024. — arXiv:2405.08448
-- **[SOTA]** Tajwar, Singh, Sharma, Rafailov, Schneider, Xie, Ermon, Finn, Kumar. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML, 2024. — arXiv:2404.14367
-- **[SOTA]** Xu, Fu, Gao, Ye, Liu, Mei, Wang, Yu, Wu. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML, 2024. — arXiv:2404.10719
-- **[SOTA]** Ivison, Wang, Liu, Wu, Pyatkin, Lambert, Smith, Choi, Hajishirzi. *Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback.* NeurIPS, 2024. — arXiv:2406.09279
-- **[SOTA]** Guo, Zhang, Liu, Liu, Khalman, Llinares, Rame, Mesnard, Zhao, Piot, Ferret, Blondel. *Direct Language Model Alignment from Online AI Feedback.* 2024. — arXiv:2402.04792
-- **[SOTA]** Xiong, Dong, Ye, Wang, Zhong, Jiang, Zhang. *Iterative Preference Learning from Human Feedback: Bridging Theory and Practice for RLHF under KL-Constraint.* ICML, 2024. — arXiv:2312.11456
-- **[Related]** Munos, Valko, Calandriello, Azar, Rowland, et al. *Nash Learning from Human Feedback.* ICML, 2024. — arXiv:2312.00886
-- **[Related]** Rafailov, Chittepu, Park, Sikchi, Hejna, Knox, Finn, Niekum. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* 2024. — arXiv:2406.02900
-- **[Survey/Systems]** Dong, Xiong, Pang, Zhong, Zhou, Jiang, Zhang. *RLHF Workflow: From Reward Modeling to Online RLHF.* TMLR, 2024. — arXiv:2405.07863
+- **[Foundational]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[Foundational]** Azar, Guo, Piot, Munos, Rowland, Valko, Calandriello. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[Theory]** Zhu, Jordan, Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023. — [arXiv:2301.11270](https://arxiv.org/abs/2301.11270)
+- **[SOTA/Theory]** Song, Swamy, Singh, Bagnell, Sun. *The Importance of Online Data: Understanding Preference Fine-tuning via Coverage.* NeurIPS, 2024. — [arXiv:2406.01462](https://arxiv.org/abs/2406.01462) — [DOI](https://doi.org/10.52202/079017-0392)
+- **[SOTA]** Tang, Guo, Zheng, Calandriello, Munos, Rowland, Richemond, Valko, Ávila Pires, Piot. *Understanding the performance gap between online and offline alignment algorithms.* 2024. — [arXiv:2405.08448](https://arxiv.org/abs/2405.08448)
+- **[SOTA]** Tajwar, Singh, Sharma, Rafailov, Schneider, Xie, Ermon, Finn, Kumar. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML, 2024. — [arXiv:2404.14367](https://arxiv.org/abs/2404.14367)
+- **[SOTA]** Xu, Fu, Gao, Ye, Liu, Mei, Wang, Yu, Wu. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML, 2024. — [arXiv:2404.10719](https://arxiv.org/abs/2404.10719)
+- **[SOTA]** Ivison, Wang, Liu, Wu, Pyatkin, Lambert, Smith, Choi, Hajishirzi. *Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback.* NeurIPS, 2024. — [arXiv:2406.09279](https://arxiv.org/abs/2406.09279) — [DOI](https://doi.org/10.52202/079017-1154)
+- **[SOTA]** Guo, Zhang, Liu, Liu, Khalman, Llinares, Rame, Mesnard, Zhao, Piot, Ferret, Blondel. *Direct Language Model Alignment from Online AI Feedback.* 2024. — [arXiv:2402.04792](https://arxiv.org/abs/2402.04792)
+- **[SOTA]** Xiong, Dong, Ye, Wang, Zhong, Jiang, Zhang. *Iterative Preference Learning from Human Feedback: Bridging Theory and Practice for RLHF under KL-Constraint.* ICML, 2024. — [arXiv:2312.11456](https://arxiv.org/abs/2312.11456)
+- **[Related]** Munos, Valko, Calandriello, Azar, Rowland, et al. *Nash Learning from Human Feedback.* ICML, 2024. — [arXiv:2312.00886](https://arxiv.org/abs/2312.00886)
+- **[Related]** Rafailov, Chittepu, Park, Sikchi, Hejna, Knox, Finn, Niekum. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* 2024. — [arXiv:2406.02900](https://arxiv.org/abs/2406.02900) — [DOI](https://doi.org/10.52202/079017-4009)
+- **[Survey/Systems]** Dong, Xiong, Pang, Zhong, Zhou, Jiang, Zhang. *RLHF Workflow: From Reward Modeling to Online RLHF.* TMLR, 2024. — [arXiv:2405.07863](https://arxiv.org/abs/2405.07863)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
+- **[SOTA]** Nathan O. Lambert, Jacob Morrison, et al.. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2025. — [DOI](https://doi.org/10.52202/087201-0007)
 
 ## 10. Worked Example
 

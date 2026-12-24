@@ -4,10 +4,11 @@ title: "KV Cache Compression Limits"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KV Cache Compression Limits
@@ -94,6 +95,8 @@ Secondary: **absent ground truth** for the floor. Without knowing the true infor
 - **Hybrid attention–recurrent stacks** interleaving a few full-attention layers with linear-attention layers, targeting the recall–memory frontier of Arora et al.
 - **Benchmarks built to break query-conditional compression**: multi-query and post-hoc-query variants of RULER. Underdeveloped; this is the highest-leverage gap.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does query-agnostic KV compression buy anything beyond quantization, once the query is hidden at compression time?
@@ -114,23 +117,25 @@ Single scalar to report: $\partial b^\ast / \partial q$ at $q{=}16$, in KB/token
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- **[Foundational]** Joshua Ainslie et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[SOTA]** Zhenyu Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[SOTA]** Yuhong Li et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS 2024. — arXiv:2404.14469
-- **[SOTA]** Zirui Liu et al. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML 2024. — arXiv:2402.02750
-- **[SOTA]** Coleman Hooper et al. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* NeurIPS 2024. — arXiv:2401.18079
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — arXiv:2405.04434
-- **[SOTA]** Piotr Nawrot et al. *Dynamic Memory Compression: Retrofitting LLMs for Accelerated Inference.* ICML 2024. — arXiv:2403.09636
-- **[SOTA]** Guangxuan Xiao et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* 2024. — arXiv:2410.10819
-- **[Theory]** Samy Jelassi et al. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Theory]** Simran Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — arXiv:2312.04927
-- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — arXiv:2306.02896
-- **[Evaluation]** Jiayi Yuan et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP 2024. — arXiv:2407.01527
-- **[Evaluation]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Systems]** Woosuk Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — arXiv:2309.06180
-- **[Survey]** Haoyang Li et al. *A Survey on Large Language Model Acceleration based on KV Cache Management.* 2024. — arXiv:2412.19442
+- **[Foundational]** Noam Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Foundational]** Joshua Ainslie et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Zhenyu Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[SOTA]** Yuhong Li et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS 2024. — [arXiv:2404.14469](https://arxiv.org/abs/2404.14469) — [DOI](https://doi.org/10.52202/079017-0722)
+- **[SOTA]** Zirui Liu et al. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML 2024. — [arXiv:2402.02750](https://arxiv.org/abs/2402.02750)
+- **[SOTA]** Coleman Hooper et al. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* NeurIPS 2024. — [arXiv:2401.18079](https://arxiv.org/abs/2401.18079) — [DOI](https://doi.org/10.52202/079017-0040)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — [arXiv:2405.04434](https://arxiv.org/abs/2405.04434)
+- **[SOTA]** Piotr Nawrot et al. *Dynamic Memory Compression: Retrofitting LLMs for Accelerated Inference.* ICML 2024. — [arXiv:2403.09636](https://arxiv.org/abs/2403.09636)
+- **[SOTA]** Guangxuan Xiao et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* 2024. — [arXiv:2410.10819](https://arxiv.org/abs/2410.10819)
+- **[Theory]** Samy Jelassi et al. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Simran Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Evaluation]** Jiayi Yuan et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP 2024. — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Evaluation]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Systems]** Woosuk Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Survey]** Haoyang Li et al. *A Survey on Large Language Model Acceleration based on KV Cache Management.* 2024. — [arXiv:2412.19442](https://arxiv.org/abs/2412.19442)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "MoE Attention Layer Sparsification"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MoE Attention Layer Sparsification
@@ -102,6 +103,8 @@ Third: **compute cost of a decisive run**. The question is a scaling question, a
 - **Sparse-attention scaling laws** — fitting loss as a function of context length, sparsity and model size, so sparse-attention configurations can be chosen rather than tuned *(frontier — verify; several 2025 preprints, none yet replicated)*.
 - **Attention-expert interpretability** — whether routed heads correspond to identifiable circuits, currently blocked on the measurement gap in §5.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at 7B active parameters, does routing the attention $V/O$ projections beat spending the same active parameters on dense GQA attention?
@@ -119,18 +122,20 @@ Third: **compute cost of a decisive run**. The question is a scaling question, a
 
 ## 9. Key References
 
-- **[Foundational]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[Foundational]** Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, Ivan Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — arXiv:1905.09418
-- **[Foundational]** Xiaofeng Zhang, Yikang Shen, Zeyu Huang, Jie Zhou, Wenge Rong, Zhang Xiong. *Mixture of Attention Heads: Selecting Attention Heads Per Token.* EMNLP, 2022. — arXiv:2210.05144
-- **[SOTA]** Róbert Csordás, Piotr Piękos, Kazuki Irie, Jürgen Schmidhuber. *SwitchHead: Accelerating Transformers with Mixture-of-Experts Attention.* NeurIPS, 2024. — arXiv:2312.07987
-- **[SOTA]** Jingcheng Yuan et al. (DeepSeek-AI). *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* ACL, 2025. — arXiv:2502.11089
-- **[SOTA]** Enzhe Lu et al. (Moonshot AI). *MoBA: Mixture of Block Attention for Long-Context LLMs.* 2025. — arXiv:2502.13189
-- **[Related]** Peng Jin, Bo Zhu, Li Yuan, Shuicheng Yan. *MoH: Multi-Head Attention as Mixture-of-Head Attention.* 2024. — arXiv:2410.11842
-- **[Related]** Yikang Shen et al. *JetMoE: Reaching Llama2 Performance with 0.1M Dollars.* 2024. — arXiv:2404.07413
-- **[Baseline]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — arXiv:2305.13245
-- **[Theory]** Aidan Clark et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
-- **[Theory]** Jakub Krajewski, Jan Ludziejewski et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — arXiv:2402.07871
-- **[Survey]** William Fedus, Jeff Dean, Barret Zoph. *A Review of Sparse Expert Models in Deep Learning.* 2022. — arXiv:2209.01667
+- **[Foundational]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, Ivan Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[Foundational]** Xiaofeng Zhang, Yikang Shen, Zeyu Huang, Jie Zhou, Wenge Rong, Zhang Xiong. *Mixture of Attention Heads: Selecting Attention Heads Per Token.* EMNLP, 2022. — [arXiv:2210.05144](https://arxiv.org/abs/2210.05144) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.278)
+- **[SOTA]** Róbert Csordás, Piotr Piękos, Kazuki Irie, Jürgen Schmidhuber. *SwitchHead: Accelerating Transformers with Mixture-of-Experts Attention.* NeurIPS, 2024. — [arXiv:2312.07987](https://arxiv.org/abs/2312.07987) — [DOI](https://doi.org/10.52202/079017-2368)
+- **[SOTA]** Jingcheng Yuan et al. (DeepSeek-AI). *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* ACL, 2025. — [arXiv:2502.11089](https://arxiv.org/abs/2502.11089)
+- **[SOTA]** Enzhe Lu et al. (Moonshot AI). *MoBA: Mixture of Block Attention for Long-Context LLMs.* 2025. — [arXiv:2502.13189](https://arxiv.org/abs/2502.13189) — [DOI](https://doi.org/10.52202/085713-0602)
+- **[Related]** Peng Jin, Bo Zhu, Li Yuan, Shuicheng Yan. *MoH: Multi-Head Attention as Mixture-of-Head Attention.* 2024. — [arXiv:2410.11842](https://arxiv.org/abs/2410.11842)
+- **[Related]** Yikang Shen et al. *JetMoE: Reaching Llama2 Performance with 0.1M Dollars.* 2024. — [arXiv:2404.07413](https://arxiv.org/abs/2404.07413)
+- **[Baseline]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Theory]** Aidan Clark et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Theory]** Jakub Krajewski, Jan Ludziejewski et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Survey]** William Fedus, Jeff Dean, Barret Zoph. *A Review of Sparse Expert Models in Deep Learning.* 2022. — [arXiv:2209.01667](https://arxiv.org/abs/2209.01667)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

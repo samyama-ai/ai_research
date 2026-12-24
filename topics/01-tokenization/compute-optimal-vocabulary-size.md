@@ -4,10 +4,11 @@ title: "Compute-Optimal Vocabulary Size"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Vocabulary Size
@@ -103,6 +104,8 @@ Third: **evaluation that does not measure what it names.** "Compute-optimal" is 
 - **Post-hoc vocabulary transplant / adaptation** — Dagan et al. (ICML 2024, arXiv:2402.01035) on domain adaptation of tokenizers, and the broader practice of extending vocabularies for new languages after pretraining.
 - **Softmax-cost mitigations** (approximate or factorized output layers) that would flatten the $N_v$ term and push $V_{opt}$ upward. Largely a systems literature, not yet joined to the scaling-law literature.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the fitted exponent $\gamma \approx 0.83$ survive one order of magnitude of extrapolation?
@@ -117,20 +120,22 @@ Cost estimate: ~$2\times10^{22}$ FLOPs total, a few hundred H100-days. This is t
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[SOTA]** Hongzhi Huang et al. *Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling.* 2025. — arXiv:2501.16975
-- **[Empirical]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024. — arXiv:2310.08754
-- **[Empirical]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP, 2024. — arXiv:2402.18376
-- **[Empirical]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL, 2024. — arXiv:2403.06265
-- **[Empirical]** Davis Liang et al. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP, 2023. — arXiv:2301.10472
-- **[Empirical]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Alternative]** Artidoro Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[Alternative]** Linting Xue et al. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — arXiv:2105.13626
-- **[Survey]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — arXiv:2012.15613
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[SOTA]** Hongzhi Huang et al. *Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling.* 2025. — [arXiv:2501.16975](https://arxiv.org/abs/2501.16975)
+- **[Empirical]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[Empirical]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP, 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[Empirical]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL, 2024. — [arXiv:2403.06265](https://arxiv.org/abs/2403.06265) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- **[Empirical]** Davis Liang et al. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP, 2023. — [arXiv:2301.10472](https://arxiv.org/abs/2301.10472) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.813)
+- **[Empirical]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Alternative]** Artidoro Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Alternative]** Linting Xue et al. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Survey]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — [arXiv:2012.15613](https://arxiv.org/abs/2012.15613) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Off-Policy Correction for Stale Rollouts in Async RL"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Off-Policy Correction for Stale Rollouts in Async RL
@@ -96,6 +97,8 @@ $$\mathcal{L}_{\mathrm{dec}} = -\mathbb{E}_{\mu}\Big[\tfrac{\pi_{\mathrm{prox}}}
 - **Fully asynchronous / decentralized regimes** — Prime Intellect, and trajectory-balance objectives (TBA, 2025) that are off-policy by construction rather than by correction. *(frontier — verify)*
 - **Theory** — extending V-trace-style contraction results to terminal-reward, mixture-behavior settings. No published result yet.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yu et al. (2025) on *DAPO: An Open-Source LLM Reinforcement Learning System at Scale* ([DOI](https://doi.org/10.52202/085713-3775)); and Lambert et al. (2025) on *Tulu 3: Pushing Frontiers in Open Language Model Post-Training* ([DOI](https://doi.org/10.52202/087201-0007)).
+
 ## 8. Concrete Next Experiment
 
 **The staleness–scale sweep with a clean control.**
@@ -109,18 +112,20 @@ $$\mathcal{L}_{\mathrm{dec}} = -\mathbb{E}_{\mu}\Big[\tfrac{\pi_{\mathrm{prox}}}
 ## 9. Key References
 
 - **[Foundational]** Precup, Sutton, Singh. *Eligibility Traces for Off-Policy Policy Evaluation.* ICML, 2000.
-- **[Foundational]** Munos, Stepleton, Harutyunyan, Bellemare. *Safe and Efficient Off-Policy Reinforcement Learning.* NeurIPS, 2016. — arXiv:1606.02647
-- **[Foundational]** Espeholt et al. *IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures.* ICML, 2018. — arXiv:1802.01561
-- **[Foundational]** Ionides. *Truncated Importance Sampling.* Journal of Computational and Graphical Statistics, 17(2), 2008.
-- **[Foundational]** Schulman, Wolski, Dhariwal, Radford, Klimov. *Proximal Policy Optimization Algorithms.* 2017. — arXiv:1707.06347
-- **[Method]** Hilton, Cobbe, Schulman. *Batch Size Invariance for Policy Optimization.* NeurIPS, 2022. — arXiv:2110.00641 (source of the decoupled PPO objective)
-- **[Method]** Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300 (GRPO)
-- **[SOTA]** Noukhovitch, Huang, Xhonneux, Hosseini, Agarwal, Courville. *Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models.* ICLR, 2025. — arXiv:2410.18252
-- **[SOTA]** Fu et al. *AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning.* 2025. — arXiv:2505.24298
-- **[SOTA]** Zheng et al. *Group Sequence Policy Optimization.* Qwen Team, 2025. — arXiv:2507.18071
-- **[Systems]** Sheng et al. *HybridFlow: A Flexible and Efficient RLHF Framework.* EuroSys, 2025. — arXiv:2409.19256
-- **[Systems]** Kimi Team. *Kimi k1.5: Scaling Reinforcement Learning with LLMs.* 2025. — arXiv:2501.12599 (partial rollouts)
-- **[Systems]** Prime Intellect Team. *INTELLECT-2: A Reasoning Model Trained Through Globally Decentralized Reinforcement Learning.* 2025. — arXiv:2505.07291
+- **[Foundational]** Munos, Stepleton, Harutyunyan, Bellemare. *Safe and Efficient Off-Policy Reinforcement Learning.* NeurIPS, 2016. — [arXiv:1606.02647](https://arxiv.org/abs/1606.02647)
+- **[Foundational]** Espeholt et al. *IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures.* ICML, 2018. — [arXiv:1802.01561](https://arxiv.org/abs/1802.01561)
+- **[Foundational]** Ionides. *Truncated Importance Sampling.* Journal of Computational and Graphical Statistics, 17(2), 2008 — [DOI](https://doi.org/10.1198/106186008x320456)
+- **[Foundational]** Schulman, Wolski, Dhariwal, Radford, Klimov. *Proximal Policy Optimization Algorithms.* 2017. — [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) — [DOI](https://doi.org/10.4230/oasics.dx.2024.16)
+- **[Method]** Hilton, Cobbe, Schulman. *Batch Size Invariance for Policy Optimization.* NeurIPS, 2022. — [arXiv:2110.00641](https://arxiv.org/abs/2110.00641) (source of the decoupled PPO objective)
+- **[Method]** Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) (GRPO)
+- **[SOTA]** Noukhovitch, Huang, Xhonneux, Hosseini, Agarwal, Courville. *Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models.* ICLR, 2025. — [arXiv:2410.18252](https://arxiv.org/abs/2410.18252)
+- **[SOTA]** Fu et al. *AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning.* 2025. — [arXiv:2505.24298](https://arxiv.org/abs/2505.24298) — [DOI](https://doi.org/10.52202/085713-1218)
+- **[SOTA]** Zheng et al. *Group Sequence Policy Optimization.* Qwen Team, 2025. — [arXiv:2507.18071](https://arxiv.org/abs/2507.18071)
+- **[Systems]** Sheng et al. *HybridFlow: A Flexible and Efficient RLHF Framework.* EuroSys, 2025. — [arXiv:2409.19256](https://arxiv.org/abs/2409.19256) — [DOI](https://doi.org/10.1145/3689031.3696075)
+- **[Systems]** Kimi Team. *Kimi k1.5: Scaling Reinforcement Learning with LLMs.* 2025. — [arXiv:2501.12599](https://arxiv.org/abs/2501.12599) (partial rollouts)
+- **[Systems]** Prime Intellect Team. *INTELLECT-2: A Reasoning Model Trained Through Globally Decentralized Reinforcement Learning.* 2025. — [arXiv:2505.07291](https://arxiv.org/abs/2505.07291)
+- **[SOTA]** Qiying Yu, Zheng Zhang, et al.. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Nathan O. Lambert, Jacob Morrison, et al.. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2025. — [DOI](https://doi.org/10.52202/087201-0007)
 
 ## 10. Worked Example
 

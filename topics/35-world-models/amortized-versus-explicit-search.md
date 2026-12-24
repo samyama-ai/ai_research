@@ -4,10 +4,11 @@ title: "Amortized Planning Versus Explicit Search at Scale"
 topic: 35-world-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Amortized Planning Versus Explicit Search at Scale
@@ -102,6 +103,8 @@ Second, the benchmarks used at scale do not measure what they name. pass@$k$ wit
 - **Adaptive compute allocation** — routing per-instance between one pass and deep search, conditioned on a difficulty estimate. Most published gains here are on benchmarks with leaked difficulty labels *(frontier — verify)*.
 - **Circuit-complexity accounts of CoT depth** — Merrill, Sabharwal, and others; extending the $\mathsf{TC}^0$/serial-steps results to approximate and noisy computation.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)); and Hao et al. (2025) on *Training Large Language Models to Reason in a Continuous Latent Space* ([DOI](https://doi.org/10.52202/087201-0388)).
+
 ## 8. Concrete Next Experiment
 
 **Domain.** Sokoban, depth-stratified: instances bucketed by exact optimal solution length $d \in \{5, 10, 20, 40\}$, generated so that all buckets share state-space size and branching factor.
@@ -118,18 +121,20 @@ $\rho > 0.8$: the exchange rate is depth-invariant, and Jones' Hex slope is a ge
 
 ## 9. Key References
 
-- **[Foundational]** Silver, Schrittwieser, Simonyan, et al. *Mastering the game of Go without human knowledge.* Nature 550, 2017.
-- **[Foundational]** Anthony, Tian, Barber. *Thinking Fast and Slow with Deep Learning and Tree Search.* NeurIPS, 2017. — arXiv:1705.08439
-- **[Foundational]** Schrittwieser, Antonoglou, Hubert, et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020. — arXiv:1911.08265
-- **[SOTA — exchange rate]** Jones. *Scaling Scaling Laws with Board Games.* 2021. — arXiv:2104.03113
-- **[SOTA — amortization]** Ruoss, Delétang, Medapati, et al. *Amortized Planning with Large-Scale Transformers: A Case Study on Chess.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2402.04494
-- **[SOTA — test-time scaling]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA — sampling]** Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA — search distillation]** Lehnert, Sukhbaatar, McVay, Rabbat, Tian. *Beyond A\*: Better Planning with Transformers via Search Dynamics Bootstrapping.* COLM, 2024. — arXiv:2402.14083
-- **[SOTA — search distillation]** Gandhi, Lee, Grand, et al. *Stream of Search (SoS): Learning to Search in Language.* COLM, 2024. — arXiv:2404.03683
-- **[Theory]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 11, 2023.
-- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024.
+- **[Foundational]** Silver, Schrittwieser, Simonyan, et al. *Mastering the game of Go without human knowledge.* Nature 550, 2017 — [DOI](https://doi.org/10.1038/nature24270)
+- **[Foundational]** Anthony, Tian, Barber. *Thinking Fast and Slow with Deep Learning and Tree Search.* NeurIPS, 2017. — [arXiv:1705.08439](https://arxiv.org/abs/1705.08439)
+- **[Foundational]** Schrittwieser, Antonoglou, Hubert, et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020. — [arXiv:1911.08265](https://arxiv.org/abs/1911.08265) — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- **[SOTA — exchange rate]** Jones. *Scaling Scaling Laws with Board Games.* 2021. — [arXiv:2104.03113](https://arxiv.org/abs/2104.03113)
+- **[SOTA — amortization]** Ruoss, Delétang, Medapati, et al. *Amortized Planning with Large-Scale Transformers: A Case Study on Chess.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2402.04494](https://arxiv.org/abs/2402.04494)
+- **[SOTA — test-time scaling]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA — sampling]** Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA — search distillation]** Lehnert, Sukhbaatar, McVay, Rabbat, Tian. *Beyond A\*: Better Planning with Transformers via Search Dynamics Bootstrapping.* COLM, 2024. — [arXiv:2402.14083](https://arxiv.org/abs/2402.14083)
+- **[SOTA — search distillation]** Gandhi, Lee, Grand, et al. *Stream of Search (SoS): Learning to Search in Language.* COLM, 2024. — [arXiv:2404.03683](https://arxiv.org/abs/2404.03683)
+- **[Theory]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 11, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024 — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
 - **[Method]** Danihelka, Guez, Schrittwieser, Silver. *Policy improvement by planning with Gumbel.* ICLR, 2022.
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, et al.. *Training Large Language Models to Reason in a Continuous Latent Space.* 2025. — [DOI](https://doi.org/10.52202/087201-0388)
 
 ## 10. Worked Example
 

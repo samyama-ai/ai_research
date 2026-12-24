@@ -4,10 +4,11 @@ title: "Heterogeneous-Accelerator Training Without Throughput Collapse"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Heterogeneous-Accelerator Training Without Throughput Collapse
@@ -111,6 +112,8 @@ Secondary: **non-identifiability of the denominator**. $\rho_i$ is a function of
 - **Cross-vendor collectives.** NCCL/RCCL interop and UCC-based paths for mixed NVIDIA/AMD pools; correctness of reductions across differing accumulate orders is the live issue *(frontier — verify)*.
 - **Asynchronous pipeline with bounded staleness** for slow-tier devices as prefetch/embedding workers rather than as full replicas.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mei et al. (2025) on *Helix: Serving Large Language Models over Heterogeneous GPUs and Network via Max-Flow* ([DOI](https://doi.org/10.1145/3669940.3707215)); and Xu et al. (2025) on *Resource-efficient Algorithms and Systems of Foundation Models: A Survey* ([DOI](https://doi.org/10.1145/3706418)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At what speed spread $\kappa$ does the token tax $\tau$ become nonzero for a DiLoCo-style plan?
@@ -131,20 +134,22 @@ Cost estimate: roughly 4 × 7B × 150B-token runs ≈ $6\times10^{21}$ model FLO
 
 ## 9. Key References
 
-- **[Foundational]** Park, Yun, Chang, et al. *HetPipe: Enabling Large DNN Training on (Whimpy) Heterogeneous GPU Clusters through Integration of Pipelined Model Parallelism and Data Parallelism.* USENIX ATC, 2020.
-- **[Foundational]** Narayanan, Harlap, Phanishayee, et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019.
-- **[Foundational]** Lian, Zhang, Zhang, Liu. *Asynchronous Decentralized Parallel Stochastic Gradient Descent.* ICML, 2018. — arXiv:1710.06952
-- **[Foundational]** Stich. *Local SGD Converges Fast and Communicates Little.* ICLR, 2019. — arXiv:1805.09767
-- **[SOTA]** Zheng, Li, Zhuang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — arXiv:2201.12023
-- **[SOTA]** Yuan, He, Davis, et al. *Decentralized Training of Foundation Models in Heterogeneous Environments.* NeurIPS, 2022. — arXiv:2206.01288
-- **[SOTA]** Ryabinin, Dettmers, Diskin, Borzunov. *SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient.* ICML, 2023. — arXiv:2301.11913
-- **[SOTA]** Douillard, Feng, Rusu, et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[SOTA]** Jaghouar, Ong, Hagemann. *OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.* 2024. — arXiv:2407.07852
-- **[SOTA]** Jang, Yang, Kim, et al. *Oobleck: Resilient Distributed Training of Large Models Using Pipeline Templates.* SOSP, 2023.
-- **[SOTA]** Thorpe, Zhao, Eyolfson, et al. *Bamboo: Making Preemptible Instances Resilient for Affordable Training of Large DNNs.* NSDI, 2023.
+- **[Foundational]** Park, Yun, Chang, et al. *HetPipe: Enabling Large DNN Training on (Whimpy) Heterogeneous GPU Clusters through Integration of Pipelined Model Parallelism and Data Parallelism.* USENIX ATC, 2020 — [arXiv:2005.14038](https://arxiv.org/abs/2005.14038)
+- **[Foundational]** Narayanan, Harlap, Phanishayee, et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359646)
+- **[Foundational]** Lian, Zhang, Zhang, Liu. *Asynchronous Decentralized Parallel Stochastic Gradient Descent.* ICML, 2018. — [arXiv:1710.06952](https://arxiv.org/abs/1710.06952)
+- **[Foundational]** Stich. *Local SGD Converges Fast and Communicates Little.* ICLR, 2019. — [arXiv:1805.09767](https://arxiv.org/abs/1805.09767)
+- **[SOTA]** Zheng, Li, Zhuang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
+- **[SOTA]** Yuan, He, Davis, et al. *Decentralized Training of Foundation Models in Heterogeneous Environments.* NeurIPS, 2022. — [arXiv:2206.01288](https://arxiv.org/abs/2206.01288)
+- **[SOTA]** Ryabinin, Dettmers, Diskin, Borzunov. *SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient.* ICML, 2023. — [arXiv:2301.11913](https://arxiv.org/abs/2301.11913)
+- **[SOTA]** Douillard, Feng, Rusu, et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[SOTA]** Jaghouar, Ong, Hagemann. *OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.* 2024. — [arXiv:2407.07852](https://arxiv.org/abs/2407.07852)
+- **[SOTA]** Jang, Yang, Kim, et al. *Oobleck: Resilient Distributed Training of Large Models Using Pipeline Templates.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613152)
+- **[SOTA]** Thorpe, Zhao, Eyolfson, et al. *Bamboo: Making Preemptible Instances Resilient for Affordable Training of Large DNNs.* NSDI, 2023 — [arXiv:2204.12013](https://arxiv.org/abs/2204.12013)
 - **[SOTA]** Um, Lee, Wang, et al. *Metis: Fast Automatic Distributed Training on Heterogeneous GPUs.* USENIX ATC, 2024.
-- **[Survey]** Narayanan, Santhanam, Kazhamiaka, Phanishayee, Zaharia. *Heterogeneity-Aware Cluster Scheduling Policies for Deep Learning Workloads.* OSDI, 2020.
-- **[Systems]** Athlur, Saran, Sivathanu, Ramjee, Kwatra. *Varuna: Scalable, Low-cost Training of Massive Deep Learning Models.* EuroSys, 2022. — arXiv:2111.04007
+- **[Survey]** Narayanan, Santhanam, Kazhamiaka, Phanishayee, Zaharia. *Heterogeneity-Aware Cluster Scheduling Policies for Deep Learning Workloads.* OSDI, 2020 — [arXiv:2008.09213](https://arxiv.org/abs/2008.09213)
+- **[Systems]** Athlur, Saran, Sivathanu, Ramjee, Kwatra. *Varuna: Scalable, Low-cost Training of Massive Deep Learning Models.* EuroSys, 2022. — [arXiv:2111.04007](https://arxiv.org/abs/2111.04007)
+- **[SOTA]** Yixuan Mei, Yonghao Zhuang, et al.. *Helix: Serving Large Language Models over Heterogeneous GPUs and Network via Max-Flow.* 2025. — [DOI](https://doi.org/10.1145/3669940.3707215)
+- **[SOTA]** Mengwei Xu, Dongqi Cai, et al.. *Resource-efficient Algorithms and Systems of Foundation Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3706418)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Delta Rule Versus Softmax Attention Sample Efficiency"
 topic: 16-state-space-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Delta Rule Versus Softmax Attention Sample Efficiency
@@ -84,6 +85,8 @@ $\rho > 1$ means the delta rule is less sample-efficient. Measure $\ell$ on a he
 - **Hybrid ratio search.** NVIDIA, Qwen, Moonshot (Kimi Linear), MiniMax — all converging on ~1 attention layer in 4 or fewer. The empirical fact that everyone hybridizes is the strongest indirect evidence that $\rho > 1$ somewhere *(frontier — verify: ratios are reported, ablations against pure-linear at matched tokens mostly are not)*.
 - **Test-time-regression framing.** Treating the recurrence as online learning (delta rule = SGD; DeltaNet variants with momentum or Newton steps) invites importing online-learning regret bounds — the most plausible route to the theory variant.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** $N = 1.3$B non-embedding parameters, $D = 300$B tokens of FineWeb-Edu, context 4096, identical tokenizer, identical data order, 3 seeds per arm.
@@ -96,17 +99,18 @@ $\rho > 1$ means the delta rule is less sample-efficient. Measure $\ell$ on a he
 
 ## 9. Key References
 
-- **[Foundational]** Schlag, Irie & Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021. — arXiv:2102.11174
-- **[SOTA]** Yang, Wang, Zhang, Shen, Kim & others. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024. — arXiv:2406.06484
-- **[SOTA]** Yang, Kautz & Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — arXiv:2412.06464
-- **[SOTA]** Peng et al. *RWKV-7 "Goose" with Expressive Dynamic State Evolution.* 2025. — arXiv:2503.14456
-- **[Theory]** Merrill, Petty & Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Theory]** Grazzi, Siems, Franke, Zela, Hutter & Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — arXiv:2411.12537
-- **[Separation]** Jelassi, Brandfonbrener, Kakade & Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Empirical]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra & Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Empirical]** Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — arXiv:2402.18668
-- **[Empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
-- **[Scaling]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
+- **[Foundational]** Schlag, Irie & Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021. — [arXiv:2102.11174](https://arxiv.org/abs/2102.11174)
+- **[SOTA]** Yang, Wang, Zhang, Shen, Kim & others. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Yang, Kautz & Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[SOTA]** Peng et al. *RWKV-7 "Goose" with Expressive Dynamic State Evolution.* 2025. — [arXiv:2503.14456](https://arxiv.org/abs/2503.14456)
+- **[Theory]** Merrill, Petty & Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Grazzi, Siems, Franke, Zela, Hutter & Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Separation]** Jelassi, Brandfonbrener, Kakade & Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Empirical]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra & Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Empirical]** Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Scaling]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

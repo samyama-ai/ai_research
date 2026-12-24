@@ -4,10 +4,11 @@ title: "Long-Context Cost Reduction by Coarser Tokenization"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Cost Reduction by Coarser Tokenization
@@ -114,15 +115,15 @@ The specific obstruction is **confounded measurement compounded by a variable-le
 
 ## 9. Key References
 
-- **[Foundational]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
-- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024. — arXiv:2412.09871
-- **[SOTA]** Sukjun Hwang, Brandon Wang, Albert Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[Foundational]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[Foundational]** Piotr Nawrot, Jan Chorowski, Adrian Łańcucki, Edoardo M. Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — arXiv:2211.09761
-- **[Related]** LCM team, Meta AI. *Large Concept Models: Language Modeling in a Sentence Representation Space.* 2024. — arXiv:2412.08821
-- **[Related]** Alexis Chevalier, Alexander Wettig, Anirudh Ajith, Danqi Chen. *Adapting Language Models to Compress Contexts.* EMNLP, 2023. — arXiv:2305.14788
-- **[Related]** Fabian Deiseroth et al. *T-FREE: Subword Tokenizer-Free Generative LLMs via Sparse Representations over Character Triplets.* EMNLP, 2024. — arXiv:2406.19223
-- **[Survey]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — arXiv:2103.06874
+- **[Foundational]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Sukjun Hwang, Brandon Wang, Albert Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[Foundational]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[Foundational]** Piotr Nawrot, Jan Chorowski, Adrian Łańcucki, Edoardo M. Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — [arXiv:2211.09761](https://arxiv.org/abs/2211.09761) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.353)
+- **[Related]** LCM team, Meta AI. *Large Concept Models: Language Modeling in a Sentence Representation Space.* 2024. — [arXiv:2412.08821](https://arxiv.org/abs/2412.08821)
+- **[Related]** Alexis Chevalier, Alexander Wettig, Anirudh Ajith, Danqi Chen. *Adapting Language Models to Compress Contexts.* EMNLP, 2023. — [arXiv:2305.14788](https://arxiv.org/abs/2305.14788) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.232)
+- **[Related]** Fabian Deiseroth et al. *T-FREE: Subword Tokenizer-Free Generative LLMs via Sparse Representations over Character Triplets.* EMNLP, 2024. — [arXiv:2406.19223](https://arxiv.org/abs/2406.19223) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1217)
+- **[Survey]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
 
 ## 10. Worked Example
 

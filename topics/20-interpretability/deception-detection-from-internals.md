@@ -4,10 +4,11 @@ title: "Detecting Deceptive Alignment From Internals"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Deceptive Alignment From Internals
@@ -97,6 +98,8 @@ $$\Delta = \mathrm{AUROC}_{\text{in-dist}} - \mathrm{AUROC}_{\text{held-out mech
 - **SAE and crosscoder interpretability** (Anthropic, DeepMind, EleutherAI, academic labs) — feature-level rather than probe-level deception detection; the open question is whether features are more transferable than probes.
 - **Chain-of-thought monitorability** — a 2025 multi-lab position argued CoT legibility is a fragile, preservable safety property; internals detection is the fallback if CoT stops being faithful.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **The transfer matrix.** Measure $\Delta$, which no published work reports.
@@ -109,22 +112,24 @@ $$\Delta = \mathrm{AUROC}_{\text{in-dist}} - \mathrm{AUROC}_{\text{held-out mech
 
 ## 9. Key References
 
-- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — arXiv:1906.01820
-- **[Foundational]** Hewitt, Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP 2019. — arXiv:1909.03368
-- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA]** Greenblatt, Denison, Wright, Roger et al. *Alignment Faking in Large Language Models.* 2024. — arXiv:2412.14093
-- **[SOTA]** Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn. *Frontier Models are Capable of In-context Scheming.* 2024. — arXiv:2412.04984
-- **[SOTA]** Marks, Treutlein, Bricken, Lindsey et al. *Auditing Language Models for Hidden Objectives.* 2025. — arXiv:2503.10965
-- **[SOTA]** Goldowsky-Dill, Chughtai, Heimersheim, Hobbhahn. *Detecting Strategic Deception Using Linear Probes.* 2025. — arXiv:2502.03407
-- **[Method]** Burns, Ye, Klein, Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR 2023. — arXiv:2212.03827
-- **[Critique]** Farquhar, Varma, Kenton, Gasteiger, Mikulik, Shah. *Challenges with Unsupervised LLM Knowledge Discovery.* 2023. — arXiv:2312.10029
-- **[Method]** Marks, Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM True/False Datasets.* COLM 2024. — arXiv:2310.06824
-- **[Method]** Azaria, Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP 2023. — arXiv:2304.13734
-- **[Method]** Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — arXiv:2310.01405
-- **[Black-box baseline]** Pacchiardi et al. *How to Catch an AI Liar: Lie Detection in Black-Box LLMs by Asking Unrelated Questions.* ICLR 2024. — arXiv:2309.15840
-- **[Survey]** Belinkov. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics 48(1), 2022.
-- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR 2024. — arXiv:2404.09932
-- **[Policy]** Casper et al. *Black-Box Access is Insufficient for Rigorous AI Audits.* ACM FAccT 2024. — arXiv:2401.14446
+- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — [arXiv:1906.01820](https://arxiv.org/abs/1906.01820)
+- **[Foundational]** Hewitt, Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP 2019. — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Greenblatt, Denison, Wright, Roger et al. *Alignment Faking in Large Language Models.* 2024. — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[SOTA]** Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn. *Frontier Models are Capable of In-context Scheming.* 2024. — [arXiv:2412.04984](https://arxiv.org/abs/2412.04984)
+- **[SOTA]** Marks, Treutlein, Bricken, Lindsey et al. *Auditing Language Models for Hidden Objectives.* 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[SOTA]** Goldowsky-Dill, Chughtai, Heimersheim, Hobbhahn. *Detecting Strategic Deception Using Linear Probes.* 2025. — [arXiv:2502.03407](https://arxiv.org/abs/2502.03407)
+- **[Method]** Burns, Ye, Klein, Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR 2023. — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[Critique]** Farquhar, Varma, Kenton, Gasteiger, Mikulik, Shah. *Challenges with Unsupervised LLM Knowledge Discovery.* 2023. — [arXiv:2312.10029](https://arxiv.org/abs/2312.10029)
+- **[Method]** Marks, Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM True/False Datasets.* COLM 2024. — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
+- **[Method]** Azaria, Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP 2023. — [arXiv:2304.13734](https://arxiv.org/abs/2304.13734) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.68)
+- **[Method]** Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — [arXiv:2310.01405](https://arxiv.org/abs/2310.01405)
+- **[Black-box baseline]** Pacchiardi et al. *How to Catch an AI Liar: Lie Detection in Black-Box LLMs by Asking Unrelated Questions.* ICLR 2024. — [arXiv:2309.15840](https://arxiv.org/abs/2309.15840) — [DOI](https://doi.org/10.17863/cam.112513)
+- **[Survey]** Belinkov. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics 48(1), 2022 — [DOI](https://doi.org/10.1162/coli_a_00422)
+- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR 2024. — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[Policy]** Casper et al. *Black-Box Access is Insufficient for Rigorous AI Audits.* ACM FAccT 2024. — [arXiv:2401.14446](https://arxiv.org/abs/2401.14446) — [DOI](https://doi.org/10.1145/3630106.3659037)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

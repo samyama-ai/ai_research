@@ -4,10 +4,11 @@ title: "Causal Attribution of Capability to Training Documents"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Causal Attribution of Capability to Training Documents
@@ -95,6 +96,8 @@ Third, gradient-based methods measure a different estimand (Bae et al. 2022): th
 - **Synthetic-corpus causal control.** The "Physics of Language Models" programme (Allen-Zhu & Li) builds corpora where ground-truth provenance is known by construction, trading realism for identifiability.
 - **Knowledge-acquisition dynamics.** Chang et al. (NeurIPS 2024) track when facts are acquired and forgotten during pretraining, giving a per-injection effect size.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any cheap attribution method have nonzero predictive power against real retrain counterfactuals at pretraining scale?
@@ -107,21 +110,23 @@ Third, gradient-based methods measure a different estimand (Bae et al. 2022): th
 
 ## 9. Key References
 
-- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — arXiv:1703.04730
-- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Madry. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — arXiv:2202.00622
-- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Madry. *TRAK: Attributing Model Behavior at Scale.* ICML, 2023. — arXiv:2303.14186
-- **[SOTA]** Roger Grosse, Juhan Bae, Cem Anil, et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic technical report, 2023. — arXiv:2308.03296
-- **[SOTA]** Logan Engstrom, Axel Feldmann, Aleksander Madry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML, 2024. — arXiv:2401.12926
-- **[SOTA]** Mengzhou Xia, Sadhika Malladi, Suchin Gururangan, Sanjeev Arora, Danqi Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML, 2024. — arXiv:2402.04333
-- **[Critique]** Samyadeep Basu, Philip Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021. — arXiv:2006.14651
-- **[Critique]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS, 2022. — arXiv:2209.05364
-- **[Benchmark]** Ekin Akyürek, Tolga Bolukbasi, Frederick Liu, Binbin Xiong, Ian Tenney, Jacob Andreas, Kelvin Guu. *Towards Tracing Knowledge in Language Models Back to the Training Data.* Findings of EMNLP, 2022. — arXiv:2205.11482
-- **[Empirical]** Yasaman Razeghi, Robert L. Logan IV, Matt Gardner, Sameer Singh. *Impact of Pretraining Term Frequencies on Few-Shot Numerical Reasoning.* Findings of EMNLP, 2022. — arXiv:2202.07206
-- **[Empirical]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Empirical]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Theory]** Amirata Ghorbani, James Zou. *Data Shapley: Equitable Valuation of Data for Machine Learning.* ICML, 2019. — arXiv:1904.02868
-- **[Systems]** Jiacheng Liu, Taylor Blanton, Yanai Elazar, et al. *OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens.* ACL (System Demonstrations), 2025.
-- **[Measurement]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
+- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Madry. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Madry. *TRAK: Attributing Model Behavior at Scale.* ICML, 2023. — [arXiv:2303.14186](https://arxiv.org/abs/2303.14186)
+- **[SOTA]** Roger Grosse, Juhan Bae, Cem Anil, et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic technical report, 2023. — [arXiv:2308.03296](https://arxiv.org/abs/2308.03296)
+- **[SOTA]** Logan Engstrom, Axel Feldmann, Aleksander Madry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML, 2024. — [arXiv:2401.12926](https://arxiv.org/abs/2401.12926)
+- **[SOTA]** Mengzhou Xia, Sadhika Malladi, Suchin Gururangan, Sanjeev Arora, Danqi Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML, 2024. — [arXiv:2402.04333](https://arxiv.org/abs/2402.04333)
+- **[Critique]** Samyadeep Basu, Philip Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021. — [arXiv:2006.14651](https://arxiv.org/abs/2006.14651)
+- **[Critique]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS, 2022. — [arXiv:2209.05364](https://arxiv.org/abs/2209.05364) — [DOI](https://doi.org/10.52202/068431-1305)
+- **[Benchmark]** Ekin Akyürek, Tolga Bolukbasi, Frederick Liu, Binbin Xiong, Ian Tenney, Jacob Andreas, Kelvin Guu. *Towards Tracing Knowledge in Language Models Back to the Training Data.* Findings of EMNLP, 2022. — [arXiv:2205.11482](https://arxiv.org/abs/2205.11482)
+- **[Empirical]** Yasaman Razeghi, Robert L. Logan IV, Matt Gardner, Sameer Singh. *Impact of Pretraining Term Frequencies on Few-Shot Numerical Reasoning.* Findings of EMNLP, 2022. — [arXiv:2202.07206](https://arxiv.org/abs/2202.07206)
+- **[Empirical]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Empirical]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Theory]** Amirata Ghorbani, James Zou. *Data Shapley: Equitable Valuation of Data for Machine Learning.* ICML, 2019. — [arXiv:1904.02868](https://arxiv.org/abs/1904.02868)
+- **[Systems]** Jiacheng Liu, Taylor Blanton, Yanai Elazar, et al. *OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens.* ACL (System Demonstrations), 2025 — [arXiv:2504.07096](https://arxiv.org/abs/2504.07096)
+- **[Measurement]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

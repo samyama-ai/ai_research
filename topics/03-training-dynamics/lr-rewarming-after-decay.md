@@ -4,10 +4,11 @@ title: "Learning Rate Rewarming After Decay"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Rate Rewarming After Decay
@@ -112,16 +113,16 @@ Secondary: at least four variables move together at the boundary (peak LR, warmu
 
 ## 9. Key References
 
-- **[Foundational]** Ilya Loshchilov, Frank Hutter. *SGDR: Stochastic Gradient Descent with Warm Restarts.* ICLR, 2017. — arXiv:1608.03983
-- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Adam Ibrahim, Benjamin Thérien, Kshitij Gupta, Mats L. Richter, Quentin Anthony, Timothée Lesort, Eugene Belilovsky, Irina Rish. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[SOTA]** Kshitij Gupta, Benjamin Thérien, Adam Ibrahim, Mats L. Richter, Quentin Anthony, Eugene Belilovsky, Irina Rish, Timothée Lesort. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* Workshop paper / arXiv preprint, 2023.
-- **[SOTA]** Alexander Hägele, Elie Bakouch, Atli Kosson, Loubna Ben Allal, Leandro von Werra, Martin Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — arXiv:2405.18392
-- **[SOTA]** Shengding Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM, 2024. — arXiv:2404.06395
-- **[SOTA]** Aaron Defazio, Xingyu (Alice) Yang, Harsh Mehta, Konstantin Mishchenko, Ahmed Khaled, Ashok Cutkosky. *The Road Less Scheduled.* NeurIPS, 2024. — arXiv:2405.15682
-- **[Theory]** Fabian Schaipp, Alexander Hägele, Adrien Taylor, Umut Şimşekli, Francis Bach. *The Surprising Agreement Between Convex Optimization Theory and Learning-Rate Scheduling for Large Model Training.* ICML, 2025.
-- **[Theory]** Kaiyue Wen, Zhiyuan Li, Jason Wang, David Hall, Percy Liang, Tengyu Ma. *Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective.* Preprint, 2024.
-- **[Theory]** Dayal Singh Kalra, Maissam Barkeshli. *Why Warmup the Learning Rate? Underlying Mechanisms and Improvements.* NeurIPS, 2024.
+- **[Foundational]** Ilya Loshchilov, Frank Hutter. *SGDR: Stochastic Gradient Descent with Warm Restarts.* ICLR, 2017. — [arXiv:1608.03983](https://arxiv.org/abs/1608.03983)
+- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Adam Ibrahim, Benjamin Thérien, Kshitij Gupta, Mats L. Richter, Quentin Anthony, Timothée Lesort, Eugene Belilovsky, Irina Rish. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[SOTA]** Kshitij Gupta, Benjamin Thérien, Adam Ibrahim, Mats L. Richter, Quentin Anthony, Eugene Belilovsky, Irina Rish, Timothée Lesort. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* Workshop paper / arXiv preprint, 2023 — [arXiv:2308.04014](https://arxiv.org/abs/2308.04014)
+- **[SOTA]** Alexander Hägele, Elie Bakouch, Atli Kosson, Loubna Ben Allal, Leandro von Werra, Martin Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[SOTA]** Shengding Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM, 2024. — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395)
+- **[SOTA]** Aaron Defazio, Xingyu (Alice) Yang, Harsh Mehta, Konstantin Mishchenko, Ahmed Khaled, Ashok Cutkosky. *The Road Less Scheduled.* NeurIPS, 2024. — [arXiv:2405.15682](https://arxiv.org/abs/2405.15682) — [DOI](https://doi.org/10.52202/079017-0320)
+- **[Theory]** Fabian Schaipp, Alexander Hägele, Adrien Taylor, Umut Şimşekli, Francis Bach. *The Surprising Agreement Between Convex Optimization Theory and Learning-Rate Scheduling for Large Model Training.* ICML, 2025 — [arXiv:2501.18965](https://arxiv.org/abs/2501.18965)
+- **[Theory]** Kaiyue Wen, Zhiyuan Li, Jason Wang, David Hall, Percy Liang, Tengyu Ma. *Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective.* Preprint, 2024 — [arXiv:2410.05192](https://arxiv.org/abs/2410.05192)
+- **[Theory]** Dayal Singh Kalra, Maissam Barkeshli. *Why Warmup the Learning Rate? Underlying Mechanisms and Improvements.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3549)
 
 ## 10. Worked Example
 

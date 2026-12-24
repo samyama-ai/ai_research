@@ -4,10 +4,11 @@ title: "Compositional Generalization of Learned Dynamics"
 topic: 35-world-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositional Generalization of Learned Dynamics
@@ -105,20 +106,20 @@ where the denominator is an i.i.d. split of *unseen seeds from seen configuratio
 
 ## 9. Key References
 
-- **[Foundational]** Battaglia, Pascanu, Lai, Rezende, Kavukcuoglu. *Interaction Networks for Learning about Objects, Relations and Physics.* NeurIPS, 2016. — arXiv:1612.00222
-- **[Foundational]** Lake, Baroni. *Generalization without Systematicity: On the Compositional Skills of Sequence-to-Sequence Recurrent Networks.* ICML, 2018. — arXiv:1711.00350
-- **[Foundational]** Ha, Schmidhuber. *Recurrent World Models Facilitate Policy Evolution.* NeurIPS, 2018. — arXiv:1803.10122
-- **[SOTA]** Sanchez-Gonzalez, Godwin, Pfaff, Ying, Leskovec, Battaglia. *Learning to Simulate Complex Physics with Graph Networks.* ICML, 2020. — arXiv:2002.09405
-- **[SOTA]** Pfaff, Fortunato, Sanchez-Gonzalez, Battaglia. *Learning Mesh-Based Simulation with Graph Networks.* ICLR, 2021. — arXiv:2010.03409
-- **[SOTA]** Hafner, Pasukonis, Ba, Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025. (DreamerV3; preprint arXiv:2301.04104)
-- **[Benchmark]** Keysers et al. *Measuring Compositional Generalization: A Comprehensive Method on Realistic Data.* ICLR, 2020. — arXiv:1912.09713
-- **[Benchmark]** Bear et al. *Physion: Evaluating Physical Prediction from Vision in Humans and Machines.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2106.08261
-- **[Benchmark]** Yi, Gan, Li, Kohli, Wu, Torralba, Tenenbaum. *CLEVRER: Collision Events for Video Representation and Reasoning.* ICLR, 2020. — arXiv:1910.01442
-- **[Benchmark]** Cobbe, Hesse, Hilton, Schulman. *Leveraging Procedural Generation to Benchmark Reinforcement Learning.* ICML, 2020. — arXiv:1912.01588
-- **[Theory]** Wiedemer, Mahner, Brady, von Kügelgen, Brendel. *Compositional Generalization from First Principles.* NeurIPS, 2023. — arXiv:2307.05596
-- **[Theory]** Locatello et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019. — arXiv:1811.12359
-- **[Survey]** Hupkes, Dankers, Mul, Bruni. *Compositionality Decomposed: How do Neural Networks Generalise?* JAIR, 2020. — arXiv:1908.08351
-- **[Related]** Schott et al. *Visual Representation Learning Does Not Generalize Strongly Within the Same Domain.* ICLR, 2022. — arXiv:2107.08221
+- **[Foundational]** Battaglia, Pascanu, Lai, Rezende, Kavukcuoglu. *Interaction Networks for Learning about Objects, Relations and Physics.* NeurIPS, 2016. — [arXiv:1612.00222](https://arxiv.org/abs/1612.00222)
+- **[Foundational]** Lake, Baroni. *Generalization without Systematicity: On the Compositional Skills of Sequence-to-Sequence Recurrent Networks.* ICML, 2018. — [arXiv:1711.00350](https://arxiv.org/abs/1711.00350)
+- **[Foundational]** Ha, Schmidhuber. *Recurrent World Models Facilitate Policy Evolution.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
+- **[SOTA]** Sanchez-Gonzalez, Godwin, Pfaff, Ying, Leskovec, Battaglia. *Learning to Simulate Complex Physics with Graph Networks.* ICML, 2020. — [arXiv:2002.09405](https://arxiv.org/abs/2002.09405)
+- **[SOTA]** Pfaff, Fortunato, Sanchez-Gonzalez, Battaglia. *Learning Mesh-Based Simulation with Graph Networks.* ICLR, 2021. — [arXiv:2010.03409](https://arxiv.org/abs/2010.03409)
+- **[SOTA]** Hafner, Pasukonis, Ba, Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025. (DreamerV3; preprint [arXiv:2301.04104](https://arxiv.org/abs/2301.04104))
+- **[Benchmark]** Keysers et al. *Measuring Compositional Generalization: A Comprehensive Method on Realistic Data.* ICLR, 2020. — [arXiv:1912.09713](https://arxiv.org/abs/1912.09713)
+- **[Benchmark]** Bear et al. *Physion: Evaluating Physical Prediction from Vision in Humans and Machines.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2106.08261](https://arxiv.org/abs/2106.08261)
+- **[Benchmark]** Yi, Gan, Li, Kohli, Wu, Torralba, Tenenbaum. *CLEVRER: Collision Events for Video Representation and Reasoning.* ICLR, 2020. — [arXiv:1910.01442](https://arxiv.org/abs/1910.01442)
+- **[Benchmark]** Cobbe, Hesse, Hilton, Schulman. *Leveraging Procedural Generation to Benchmark Reinforcement Learning.* ICML, 2020. — [arXiv:1912.01588](https://arxiv.org/abs/1912.01588)
+- **[Theory]** Wiedemer, Mahner, Brady, von Kügelgen, Brendel. *Compositional Generalization from First Principles.* NeurIPS, 2023. — [arXiv:2307.05596](https://arxiv.org/abs/2307.05596) — [DOI](https://doi.org/10.52202/075280-0304)
+- **[Theory]** Locatello et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019. — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Survey]** Hupkes, Dankers, Mul, Bruni. *Compositionality Decomposed: How do Neural Networks Generalise?* JAIR, 2020. — [arXiv:1908.08351](https://arxiv.org/abs/1908.08351)
+- **[Related]** Schott et al. *Visual Representation Learning Does Not Generalize Strongly Within the Same Domain.* ICLR, 2022. — [arXiv:2107.08221](https://arxiv.org/abs/2107.08221)
 
 ## 10. Worked Example
 

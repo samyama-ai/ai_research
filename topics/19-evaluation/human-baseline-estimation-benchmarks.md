@@ -4,10 +4,11 @@ title: "Human Baseline Estimation for Superhuman-Claimed Benchmarks"
 topic: 19-evaluation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Human Baseline Estimation for Superhuman-Claimed Benchmarks
@@ -111,6 +112,8 @@ Cost is real but secondary: 30 subjects × 100 items at expert rates is roughly 
 - **Expert-panel benchmarks with published human data** — ARC-AGI-2 (Chollet et al., arXiv:2505.11831) reports per-task human panel results rather than a single ceiling; GPQA and FrontierMath publish expert-arm details. This is the direction that makes §8 cheap.
 - *(frontier — verify)* Item-response-theory-based adaptive human baselining, which would cut subject-hours by selecting maximally informative items per subject.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)); and Wang et al. (2024) on *MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark* ([DOI](https://doi.org/10.52202/079017-3018)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the reported MMLU superhuman gap real once items, labels, and affordances are matched?
@@ -127,22 +130,24 @@ Cost is real but secondary: 30 subjects × 100 items at expert rates is roughly 
 
 ## 9. Key References
 
-- **[Foundational]** Nangia, N., Bowman, S. R. *Human vs. Muppet: A Conservative Estimate of Human Performance on the GLUE Benchmark.* ACL, 2019. — arXiv:1905.10425
-- **[Foundational]** Wang, A., Pruksachatkun, Y., Nangia, N., Singh, A., Michael, J., Hill, F., Levy, O., Bowman, S. R. *SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems.* NeurIPS, 2019. — arXiv:1905.00537
-- **[Foundational]** Russakovsky, O., et al. *ImageNet Large Scale Visual Recognition Challenge.* IJCV, 2015. — arXiv:1409.0575
-- **[SOTA]** Rein, D., Hou, B. L., Stickland, A. C., Petty, J., Pang, R. Y., Dirani, J., Michael, J., Bowman, S. R. *GPQA: A Graduate-Level Google-Proof Q&A Benchmark.* COLM, 2024. — arXiv:2311.12022
-- **[SOTA]** Wijk, H., et al. *RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents Against Human Experts.* METR, 2024. — arXiv:2411.15114
-- **[SOTA]** Kwa, T., et al. *Measuring AI Ability to Complete Long Tasks.* METR, 2025. — arXiv:2503.14499
-- **[SOTA]** Gema, A. P., et al. *Are We Done with MMLU?* NAACL, 2025. — arXiv:2406.04127
-- **[SOTA]** Northcutt, C. G., Athalye, A., Mueller, J. *Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2103.14749
+- **[Foundational]** Nangia, N., Bowman, S. R. *Human vs. Muppet: A Conservative Estimate of Human Performance on the GLUE Benchmark.* ACL, 2019. — [arXiv:1905.10425](https://arxiv.org/abs/1905.10425) — [DOI](https://doi.org/10.18653/v1/p19-1449)
+- **[Foundational]** Wang, A., Pruksachatkun, Y., Nangia, N., Singh, A., Michael, J., Hill, F., Levy, O., Bowman, S. R. *SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems.* NeurIPS, 2019. — [arXiv:1905.00537](https://arxiv.org/abs/1905.00537)
+- **[Foundational]** Russakovsky, O., et al. *ImageNet Large Scale Visual Recognition Challenge.* IJCV, 2015. — [arXiv:1409.0575](https://arxiv.org/abs/1409.0575)
+- **[SOTA]** Rein, D., Hou, B. L., Stickland, A. C., Petty, J., Pang, R. Y., Dirani, J., Michael, J., Bowman, S. R. *GPQA: A Graduate-Level Google-Proof Q&A Benchmark.* COLM, 2024. — [arXiv:2311.12022](https://arxiv.org/abs/2311.12022)
+- **[SOTA]** Wijk, H., et al. *RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents Against Human Experts.* METR, 2024. — [arXiv:2411.15114](https://arxiv.org/abs/2411.15114)
+- **[SOTA]** Kwa, T., et al. *Measuring AI Ability to Complete Long Tasks.* METR, 2025. — [arXiv:2503.14499](https://arxiv.org/abs/2503.14499) — [DOI](https://doi.org/10.52202/085713-3086)
+- **[SOTA]** Gema, A. P., et al. *Are We Done with MMLU?* NAACL, 2025. — [arXiv:2406.04127](https://arxiv.org/abs/2406.04127)
+- **[SOTA]** Northcutt, C. G., Athalye, A., Mueller, J. *Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2103.14749](https://arxiv.org/abs/2103.14749)
 - **[SOTA]** Shankar, V., Roelofs, R., Mania, H., Fang, A., Recht, B., Schmidt, L. *Evaluating Machine Accuracy on ImageNet.* ICML, 2020.
-- **[Method]** Miller, E. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* Anthropic, 2024. — arXiv:2411.00640
-- **[Method]** Rodriguez, P., Barrow, J., Hoyle, A., Lalor, J. P., Jia, R., Boyd-Graber, J. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL, 2021.
-- **[Survey]** Bowman, S. R., Dahl, G. E. *What Will It Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — arXiv:2104.02145
-- **[Survey]** Raji, I. D., Bender, E. M., Paullada, A., Denton, E., Hanna, A. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2111.15366
-- **[Survey]** Tedeschi, S., Bos, J., Declerck, T., Hajič, J., Hershcovich, D., Hovy, E., Koller, A., Krek, S., Schockaert, S., Sennrich, R., Shutova, E., Navigli, R. *What's the Meaning of Superhuman Performance in Today's NLU?* ACL, 2023.
-- **[Context]** Hendrycks, D., Burns, C., Basart, S., Zou, A., Mazeika, M., Song, D., Steinhardt, J. *Measuring Massive Multitask Language Understanding.* ICLR, 2021. — arXiv:2009.03300
-- **[Context]** Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart, S., Tang, E., Song, D., Steinhardt, J. *Measuring Mathematical Problem Solving With the MATH Dataset.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2103.03874
+- **[Method]** Miller, E. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* Anthropic, 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Method]** Rodriguez, P., Barrow, J., Hoyle, A., Lalor, J. P., Jia, R., Boyd-Graber, J. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.346)
+- **[Survey]** Bowman, S. R., Dahl, G. E. *What Will It Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — [arXiv:2104.02145](https://arxiv.org/abs/2104.02145) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.385)
+- **[Survey]** Raji, I. D., Bender, E. M., Paullada, A., Denton, E., Hanna, A. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2111.15366](https://arxiv.org/abs/2111.15366)
+- **[Survey]** Tedeschi, S., Bos, J., Declerck, T., Hajič, J., Hershcovich, D., Hovy, E., Koller, A., Krek, S., Schockaert, S., Sennrich, R., Shutova, E., Navigli, R. *What's the Meaning of Superhuman Performance in Today's NLU?* ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-long.697)
+- **[Context]** Hendrycks, D., Burns, C., Basart, S., Zou, A., Mazeika, M., Song, D., Steinhardt, J. *Measuring Massive Multitask Language Understanding.* ICLR, 2021. — [arXiv:2009.03300](https://arxiv.org/abs/2009.03300)
+- **[Context]** Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart, S., Tang, E., Song, D., Steinhardt, J. *Measuring Mathematical Problem Solving With the MATH Dataset.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2103.03874](https://arxiv.org/abs/2103.03874)
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
+- **[SOTA]** Yubo Wang, Xueguang Ma, et al.. *MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark.* 2024. — [DOI](https://doi.org/10.52202/079017-3018)
 
 ## 10. Worked Example
 

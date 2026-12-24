@@ -4,10 +4,11 @@ title: "Provable Utility Bounds for Differentially Private Synthetic Tabular Dat
 topic: 30-synthetic-data
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Utility Bounds for Differentially Private Synthetic Tabular Data
@@ -98,6 +99,8 @@ Compute is not the obstruction: AIM on $d=15$ runs in minutes.
 - Auditing-side work (De Cristofaro and collaborators; Stadler et al. line) measuring whether reported utility survives independent reimplementation. Reproduction failure rate for GAN-based DP tabular methods is high. *(frontier — verify)*
 - LLM-based tabular synthesis under DP fine-tuning. Reported numbers exist; no accuracy theorem, and the privacy unit is often not the table row. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hu et al. (2024) on *SoK: Privacy-Preserving Data Synthesis* ([DOI](https://doi.org/10.1109/sp54263.2024.00002)); and Drechsler et al. (2024) on *30 Years of Synthetic Data* ([DOI](https://doi.org/10.1214/24-sts927)).
+
 ## 8. Concrete Next Experiment
 
 **The bound-vs-measurement scaling test.**
@@ -112,18 +115,20 @@ Cost: order $10^2$ mechanism runs, single machine, under a week.
 ## 9. Key References
 
 - **[Foundational]** A. Blum, K. Ligett, A. Roth. *A Learning Theory Approach to Non-Interactive Database Privacy.* STOC 2008; JACM 2013.
-- **[Foundational]** C. Dwork, M. Naor, O. Reingold, G. Rothblum, S. Vadhan. *On the Complexity of Differentially Private Data Release: Efficient Algorithms and Hardness Results.* STOC 2009.
-- **[Foundational]** J. Ullman, S. Vadhan. *PCPs and the Hardness of Generating Private Synthetic Data.* TCC 2011.
-- **[Foundational]** M. Hardt, K. Ligett, F. McSherry. *A Simple and Practical Algorithm for Differentially Private Data Release.* NIPS 2012. — arXiv:1012.4763
-- **[Foundational]** M. Bun, J. Ullman, S. Vadhan. *Fingerprinting Codes and the Price of Approximate Differential Privacy.* STOC 2014.
-- **[SOTA]** R. McKenna, G. Miklau, D. Sheldon. *Winning the NIST Contest: A Scalable and General Approach to Differentially Private Synthetic Data.* Journal of Privacy and Confidentiality, 2021.
-- **[SOTA]** R. McKenna, B. Mullins, D. Sheldon, G. Miklau. *AIM: An Adaptive and Iterative Mechanism for Differentially Private Synthetic Data.* PVLDB, 2022.
-- **[SOTA]** J. Zhang, G. Cormode, C. Procopiuc, D. Srivastava, X. Xiao. *PrivBayes: Private Data Release via Bayesian Networks.* SIGMOD 2014; ACM TODS 2017.
-- **[SOTA]** T. Liu, G. Vietri, S. Wu. *Iterative Methods for Private Synthetic Data: Unifying Framework and New Methods.* NeurIPS 2021.
-- **[Theory]** M. Boedihardjo, T. Strohmer, R. Vershynin. *Private Measures, Random Walks, and Synthetic Data.* Probability Theory and Related Fields, 2024.
-- **[Theory]** Y. He, R. Vershynin, Y. Zhu. *Algorithmically Effective Differentially Private Synthetic Data.* COLT 2023.
-- **[Survey/Benchmark]** Y. Tao, R. McKenna, M. Hay, A. Machanavajjhala, G. Miklau. *Benchmarking Differentially Private Synthetic Data Generation Algorithms.* 2021.
-- **[Critique]** T. Stadler, B. Oprisanu, C. Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security 2022.
+- **[Foundational]** C. Dwork, M. Naor, O. Reingold, G. Rothblum, S. Vadhan. *On the Complexity of Differentially Private Data Release: Efficient Algorithms and Hardness Results.* STOC 2009 — [DOI](https://doi.org/10.1145/1536414.1536467)
+- **[Foundational]** J. Ullman, S. Vadhan. *PCPs and the Hardness of Generating Private Synthetic Data.* TCC 2011 — [DOI](https://doi.org/10.1007/978-3-642-19571-6_24)
+- **[Foundational]** M. Hardt, K. Ligett, F. McSherry. *A Simple and Practical Algorithm for Differentially Private Data Release.* NIPS 2012. — [arXiv:1012.4763](https://arxiv.org/abs/1012.4763)
+- **[Foundational]** M. Bun, J. Ullman, S. Vadhan. *Fingerprinting Codes and the Price of Approximate Differential Privacy.* STOC 2014 — [DOI](https://doi.org/10.1145/2591796.2591877)
+- **[SOTA]** R. McKenna, G. Miklau, D. Sheldon. *Winning the NIST Contest: A Scalable and General Approach to Differentially Private Synthetic Data.* Journal of Privacy and Confidentiality, 2021 — [DOI](https://doi.org/10.29012/jpc.778)
+- **[SOTA]** R. McKenna, B. Mullins, D. Sheldon, G. Miklau. *AIM: An Adaptive and Iterative Mechanism for Differentially Private Synthetic Data.* PVLDB, 2022 — [arXiv:2201.12677](https://arxiv.org/abs/2201.12677)
+- **[SOTA]** J. Zhang, G. Cormode, C. Procopiuc, D. Srivastava, X. Xiao. *PrivBayes: Private Data Release via Bayesian Networks.* SIGMOD 2014; ACM TODS 2017 — [DOI](https://doi.org/10.1145/3134428)
+- **[SOTA]** T. Liu, G. Vietri, S. Wu. *Iterative Methods for Private Synthetic Data: Unifying Framework and New Methods.* NeurIPS 2021 — [arXiv:2106.07153](https://arxiv.org/abs/2106.07153)
+- **[Theory]** M. Boedihardjo, T. Strohmer, R. Vershynin. *Private Measures, Random Walks, and Synthetic Data.* Probability Theory and Related Fields, 2024 — [DOI](https://doi.org/10.1007/s00440-024-01279-z)
+- **[Theory]** Y. He, R. Vershynin, Y. Zhu. *Algorithmically Effective Differentially Private Synthetic Data.* COLT 2023 — [arXiv:2302.05552](https://arxiv.org/abs/2302.05552)
+- **[Survey/Benchmark]** Y. Tao, R. McKenna, M. Hay, A. Machanavajjhala, G. Miklau. *Benchmarking Differentially Private Synthetic Data Generation Algorithms.* 2021 — [arXiv:2112.09238](https://arxiv.org/abs/2112.09238)
+- **[Critique]** T. Stadler, B. Oprisanu, C. Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security 2022 — [arXiv:2011.07018](https://arxiv.org/abs/2011.07018)
+- **[SOTA]** Yuzheng Hu, Fan Wu, et al.. *SoK: Privacy-Preserving Data Synthesis.* 2024. — [DOI](https://doi.org/10.1109/sp54263.2024.00002)
+- **[SOTA]** Jörg Drechsler, Anna‐Carolina Haensch. *30 Years of Synthetic Data.* 2024. — [DOI](https://doi.org/10.1214/24-sts927)
 
 ## 10. Worked Example
 

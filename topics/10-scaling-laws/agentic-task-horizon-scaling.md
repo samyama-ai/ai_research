@@ -4,10 +4,11 @@ title: "Scaling Laws for Agentic Multi-Step Task Success"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws for Agentic Multi-Step Task Success
@@ -95,6 +96,8 @@ Third, cost. Getting a horizon estimate with usable error bars needs $\sim$150 t
 - **Verifier scaling.** Work following Brown et al. on generative verifiers and process reward models targets the oracle-verifier gap that currently gates the $C_{\text{inf}}$ axis.
 - **Length-metric reform.** Proposals to replace human time with reference-solution step counts or information-theoretic task descriptions circulate but nothing has displaced human baselining, because human time is the only unit that is comparable across environment types.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $H_{50}$ scale as a power law in $C_{\text{train}}$ within a controlled family, and is the exponent stable when inference compute is held fixed?
@@ -107,18 +110,20 @@ Third, cost. Getting a horizon estimate with usable error bars needs $\sim$150 t
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Kwa, West, Becker, et al. (METR). *Measuring AI Ability to Complete Long Tasks.* 2025. — arXiv:2503.14499
-- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[Method]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[Method]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Critique]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Benchmark]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Benchmark]** Wijk, Lin, Becker, et al. (METR). *RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents against Human Experts.* 2024. — arXiv:2411.15114
-- **[Benchmark]** Mialon, Fourrier, Swift, Wolf, LeCun, Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — arXiv:2311.12983
-- **[Benchmark]** Xie, Zhang, Zhou, et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — arXiv:2404.07972
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Kwa, West, Becker, et al. (METR). *Measuring AI Ability to Complete Long Tasks.* 2025. — [arXiv:2503.14499](https://arxiv.org/abs/2503.14499) — [DOI](https://doi.org/10.52202/085713-3086)
+- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Method]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[Method]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Critique]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Benchmark]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Benchmark]** Wijk, Lin, Becker, et al. (METR). *RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents against Human Experts.* 2024. — [arXiv:2411.15114](https://arxiv.org/abs/2411.15114)
+- **[Benchmark]** Mialon, Fourrier, Swift, Wolf, LeCun, Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[Benchmark]** Xie, Zhang, Zhou, et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) — [DOI](https://doi.org/10.52202/079017-1650)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

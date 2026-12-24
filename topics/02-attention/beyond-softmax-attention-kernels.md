@@ -4,10 +4,11 @@ title: "Optimal Attention Kernel Beyond Exponential Softmax"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Attention Kernel Beyond Exponential Softmax
@@ -103,19 +104,19 @@ Expected outcome, stated in advance: arms 2–4 land within $\pm 0.01$ nats of c
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
 - **[Foundational]** Tsai, Bai, Yamada, Morency, Salakhutdinov. *Transformer Dissection: A Unified Understanding of Transformer's Attention via the Lens of Kernel.* EMNLP, 2019.
-- **[Foundational]** Martins, Astudillo. *From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification.* ICML, 2016. — arXiv:1602.02068
-- **[SOTA]** Peters, Niculae, Martins. *Sparse Sequence-to-Sequence Models.* ACL, 2019. — arXiv:1905.05702
-- **[SOTA]** Ramapuram, Danieli, Dhekane, Weers, Busbridge, Ablin, Likhomanenko, Digani, Gu, Zhang, Cuturi. *Theory, Analysis, and Best Practices for Sigmoid Self-Attention.* 2024. — arXiv:2409.04431
-- **[SOTA]** Veličković, Perivolaropoulos, Barbero, Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — arXiv:2410.01104
-- **[SOTA]** Zhang, Backurs, Arora, Ré et al. *The Hedgehog & the Porcupine: Expressive Linear Attentions with Softmax Mimicry.* ICLR, 2024.
-- **[SOTA]** Yang, Wang, Shen, Panda, Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — arXiv:2312.06635
-- **[Theory]** Alman, Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — arXiv:2302.13214
-- **[Theory]** Keles, Wijewardena, Hegde. *On the Computational Complexity of Self-Attention.* ALT, 2023.
-- **[Theory]** Dong, Cordonnier, Loukas. *Attention Is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML, 2021. — arXiv:2103.03404
-- **[Empirical]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — arXiv:2303.06296
-- **[Survey]** Tay, Dehghani, Bahri, Metzler. *Efficient Transformers: A Survey.* ACM Computing Surveys, 2022. — arXiv:2009.06732
+- **[Foundational]** Martins, Astudillo. *From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification.* ICML, 2016. — [arXiv:1602.02068](https://arxiv.org/abs/1602.02068)
+- **[SOTA]** Peters, Niculae, Martins. *Sparse Sequence-to-Sequence Models.* ACL, 2019. — [arXiv:1905.05702](https://arxiv.org/abs/1905.05702) — [DOI](https://doi.org/10.18653/v1/p19-1146)
+- **[SOTA]** Ramapuram, Danieli, Dhekane, Weers, Busbridge, Ablin, Likhomanenko, Digani, Gu, Zhang, Cuturi. *Theory, Analysis, and Best Practices for Sigmoid Self-Attention.* 2024. — [arXiv:2409.04431](https://arxiv.org/abs/2409.04431)
+- **[SOTA]** Veličković, Perivolaropoulos, Barbero, Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — [arXiv:2410.01104](https://arxiv.org/abs/2410.01104)
+- **[SOTA]** Zhang, Backurs, Arora, Ré et al. *The Hedgehog & the Porcupine: Expressive Linear Attentions with Softmax Mimicry.* ICLR, 2024 — [arXiv:2402.04347](https://arxiv.org/abs/2402.04347)
+- **[SOTA]** Yang, Wang, Shen, Panda, Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[Theory]** Alman, Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Theory]** Keles, Wijewardena, Hegde. *On the Computational Complexity of Self-Attention.* ALT, 2023 — [arXiv:2209.04881](https://arxiv.org/abs/2209.04881)
+- **[Theory]** Dong, Cordonnier, Loukas. *Attention Is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth.* ICML, 2021. — [arXiv:2103.03404](https://arxiv.org/abs/2103.03404)
+- **[Empirical]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Survey]** Tay, Dehghani, Bahri, Metzler. *Efficient Transformers: A Survey.* ACM Computing Surveys, 2022. — [arXiv:2009.06732](https://arxiv.org/abs/2009.06732) — [DOI](https://doi.org/10.1145/3530811)
 
 ## 10. Worked Example
 

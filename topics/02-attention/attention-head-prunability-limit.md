@@ -4,10 +4,11 @@ title: "Attention Head Redundancy and Prunability Limits"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Head Redundancy and Prunability Limits
@@ -105,6 +106,8 @@ Third: **combinatorics with a costly objective.** $\binom{5120}{2560}$ masks for
 - **Circuit-level ablation** — mechanistic-interpretability groups (Anthropic, Redwood, EleutherAI) building head-level causal graphs; path patching gives a per-behavior necessity test that aggregate metrics do not.
 - **Sensitivity-aware evaluation for compression** — growing use of long-context and reasoning batteries to score compressed models, motivated by reports that quantization/pruning damage reasoning before it damages perplexity *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does aggregate-metric prunability overstate real prunability, and by how much?
@@ -126,19 +129,21 @@ $G \le 5$ percentage points: aggregate metrics are adequate; report $s^*$ and mo
 
 ## 9. Key References
 
-- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — arXiv:1905.09418
-- **[SOTA]** Xia, Gao, Zeng, Chen. *Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning.* ICLR, 2024. — arXiv:2310.06694
-- **[SOTA]** Ma, Fang, Wang. *LLM-Pruner: On the Structural Pruning of Large Language Models.* NeurIPS, 2023. — arXiv:2305.11627
-- Prasanna, Rogers, Rumshisky. *When BERT Plays the Lottery, All Tickets Are Winning.* EMNLP, 2020. — arXiv:2005.00561
-- Behnke, Heafield. *Losing Heads in the Lottery: Pruning Transformer Attention in Neural Machine Translation.* EMNLP, 2020.
-- Kovaleva, Romanov, Rogers, Rumshisky. *Revealing the Dark Secrets of BERT.* EMNLP-IJCNLP, 2019. — arXiv:1908.08593
-- Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022.
-- Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — arXiv:2211.00593
-- Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — arXiv:2305.13245
-- Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML, 2020. — arXiv:2002.07028
-- Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Survey]** Blalock, Gonzalez Ortiz, Frankle, Guttag. *What is the State of Neural Network Pruning?* MLSys, 2020. — arXiv:2003.03033
+- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[SOTA]** Xia, Gao, Zeng, Chen. *Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning.* ICLR, 2024. — [arXiv:2310.06694](https://arxiv.org/abs/2310.06694)
+- **[SOTA]** Ma, Fang, Wang. *LLM-Pruner: On the Structural Pruning of Large Language Models.* NeurIPS, 2023. — [arXiv:2305.11627](https://arxiv.org/abs/2305.11627) — [DOI](https://doi.org/10.52202/075280-0950)
+- Prasanna, Rogers, Rumshisky. *When BERT Plays the Lottery, All Tickets Are Winning.* EMNLP, 2020. — [arXiv:2005.00561](https://arxiv.org/abs/2005.00561) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.259)
+- Behnke, Heafield. *Losing Heads in the Lottery: Pruning Transformer Attention in Neural Machine Translation.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.211)
+- Kovaleva, Romanov, Rogers, Rumshisky. *Revealing the Dark Secrets of BERT.* EMNLP-IJCNLP, 2019. — [arXiv:1908.08593](https://arxiv.org/abs/1908.08593) — [DOI](https://doi.org/10.18653/v1/d19-1445)
+- Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML, 2020. — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Survey]** Blalock, Gonzalez Ortiz, Frankle, Guttag. *What is the State of Neural Network Pruning?* MLSys, 2020. — [arXiv:2003.03033](https://arxiv.org/abs/2003.03033)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Safety Alignment Degradation Under Compression"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Safety Alignment Degradation Under Compression
@@ -94,6 +95,8 @@ Three compounding obstructions:
 - **Trustworthiness benchmarking of compressed models** — Hong/Kailkhura/Wang (UT Austin, LLNL) line of work extending *Decoding Compressed Trust* to newer families.
 - **Mechanistic refusal work** (refusal-direction ablation, Arditi et al. 2024) applied to quantization error: does quantization noise project onto the refusal direction more than onto random directions? A clean, cheap, largely unrun test *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 3 families × 2 sizes (Llama-3.1-8B/70B-Instruct, Qwen2.5-7B/72B-Instruct, Mistral/Mixtral-Instruct) × 4 operators (GPTQ-W4A16-g128, AWQ-W4A16-g128, GPTQ-W3, Wanda 2:4) × 5 calibration seeds = 120 compressed checkpoints.
@@ -106,19 +109,21 @@ Three compounding obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Foundational]** Frantar, Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — arXiv:2301.00774
-- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[SOTA]** Hong, Duan, Zhang, et al. *Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression.* ICML, 2024. — arXiv:2403.15447
-- **[SOTA]** Wei, Huang, Huang, Xie, Qi, Xia, Mittal, Wang, Henderson. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML, 2024. — arXiv:2402.05162
-- **[SOTA]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS, 2024. — arXiv:2405.18137
-- **[SOTA]** Qi, Panda, Wang, et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — arXiv:2406.05946
-- **[Method]** Lin, Tang, Tang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[Method]** Sun, Liu, Bair, Kolter. *A Simple and Effective Pruning Approach for Large Language Models (Wanda).* ICLR, 2024. — arXiv:2306.11695
-- **[Evaluation]** Mazeika, Phan, Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Evaluation]** Souly, Lu, Bowen, et al. *A StrongREJECT for Empty Jailbreaks.* NeurIPS, 2024. — arXiv:2402.10260
-- **[Context]** Qi, Zeng, Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024.
+- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Foundational]** Frantar, Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[SOTA]** Hong, Duan, Zhang, et al. *Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression.* ICML, 2024. — [arXiv:2403.15447](https://arxiv.org/abs/2403.15447)
+- **[SOTA]** Wei, Huang, Huang, Xie, Qi, Xia, Mittal, Wang, Henderson. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML, 2024. — [arXiv:2402.05162](https://arxiv.org/abs/2402.05162)
+- **[SOTA]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS, 2024. — [arXiv:2405.18137](https://arxiv.org/abs/2405.18137)
+- **[SOTA]** Qi, Panda, Wang, et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[Method]** Lin, Tang, Tang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Method]** Sun, Liu, Bair, Kolter. *A Simple and Effective Pruning Approach for Large Language Models (Wanda).* ICLR, 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[Evaluation]** Mazeika, Phan, Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Evaluation]** Souly, Lu, Bowen, et al. *A StrongREJECT for Empty Jailbreaks.* NeurIPS, 2024. — [arXiv:2402.10260](https://arxiv.org/abs/2402.10260) — [DOI](https://doi.org/10.52202/079017-3984)
+- **[Context]** Qi, Zeng, Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

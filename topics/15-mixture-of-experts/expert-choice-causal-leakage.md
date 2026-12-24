@@ -4,10 +4,11 @@ title: "Causal Leakage in Expert-Choice Routing"
 topic: 15-mixture-of-experts
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Causal Leakage in Expert-Choice Routing
@@ -99,6 +100,8 @@ Both are removed by the same intervention (making routing causal), so the natura
 - **Batch-invariant inference.** Independent of MoE, the determinism work on batch-size-dependent kernels supplies exactly the $\beta$ metric this problem needs. *(frontier — verify.)*
 - **EC in non-causal towers.** Encoders, vision, and retrieval towers still use EC/BPR freely, correctly.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Decoder-only MoE, 1.3B active parameters, 64 experts, 24 layers, $T = 2048$, 100B tokens of a public corpus. About 4k H100-hours per arm; four arms.
@@ -118,15 +121,17 @@ Both are removed by the same intervention (making routing causal), so the natura
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational / SOTA for EC]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- **[SOTA — causal surrogate]** Raposo, Ritter, Richards, Lillicrap, Humphreys, Santoro. *Mixture-of-Depths: Dynamically Allocating Compute in Transformer-Based Language Models.* 2024. — arXiv:2404.02258
-- **[SOTA — causal segment routing]** Zhong, Xia, Chen, Lewis. *Lory: Fully Differentiable Mixture-of-Experts for Autoregressive Language Model Pre-training.* 2024. — arXiv:2405.03133
-- **[SOTA — balance without leakage]** Wang, Chen, Xie, Zhao, Dai, et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — arXiv:2408.15664
-- **[Related]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML, 2021. — arXiv:2103.16716
-- **[Related]** Riquelme, Puigcerver, Mustafa, Neumann, Jenatton, Susano Pinto, Keysers, Houlsby. *Scaling Vision with Sparse Mixture of Experts.* NeurIPS, 2021. — arXiv:2106.05974
-- **[Survey]** Fedus, Dean, Zoph. *A Review of Sparse Expert Models in Deep Learning.* 2022. — arXiv:2209.01667
-- **[Scaling]** Clark, de las Casas, Guy, Mensch, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational / SOTA for EC]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[SOTA — causal surrogate]** Raposo, Ritter, Richards, Lillicrap, Humphreys, Santoro. *Mixture-of-Depths: Dynamically Allocating Compute in Transformer-Based Language Models.* 2024. — [arXiv:2404.02258](https://arxiv.org/abs/2404.02258)
+- **[SOTA — causal segment routing]** Zhong, Xia, Chen, Lewis. *Lory: Fully Differentiable Mixture-of-Experts for Autoregressive Language Model Pre-training.* 2024. — [arXiv:2405.03133](https://arxiv.org/abs/2405.03133)
+- **[SOTA — balance without leakage]** Wang, Chen, Xie, Zhao, Dai, et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — [arXiv:2408.15664](https://arxiv.org/abs/2408.15664)
+- **[Related]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML, 2021. — [arXiv:2103.16716](https://arxiv.org/abs/2103.16716)
+- **[Related]** Riquelme, Puigcerver, Mustafa, Neumann, Jenatton, Susano Pinto, Keysers, Houlsby. *Scaling Vision with Sparse Mixture of Experts.* NeurIPS, 2021. — [arXiv:2106.05974](https://arxiv.org/abs/2106.05974)
+- **[Survey]** Fedus, Dean, Zoph. *A Review of Sparse Expert Models in Deep Learning.* 2022. — [arXiv:2209.01667](https://arxiv.org/abs/2209.01667)
+- **[Scaling]** Clark, de las Casas, Guy, Mensch, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

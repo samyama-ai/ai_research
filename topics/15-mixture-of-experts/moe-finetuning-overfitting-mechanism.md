@@ -4,10 +4,11 @@ title: "MoE Fine-Tuning Overfitting Mechanism"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MoE Fine-Tuning Overfitting Mechanism
@@ -91,6 +92,8 @@ They are not separable by the standard protocol. Freezing experts tests (1) and 
 - **Upcycling-aware SFT** — treating expert differentiation as a budget to be spent, from the sparse-upcycling line (Google Brain/DeepMind).
 - Surveys: Cai et al., *A Survey on Mixture of Experts* (2024), collects the empirical claims but does not adjudicate mechanism.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain four models on an identical 300B-token corpus at $\approx$1.3B active parameters: dense control; MoE with $(E,k) \in \{(8,2), (32,2), (32,8)\}$. The $(32,2)$ vs $(32,8)$ pair holds total parameters fixed while changing $n_e$ by $4\times$; $(8,2)$ vs $(32,2)$ holds $n_e$-per-active-slot pattern while changing total parameters $4\times$. This is the minimal design that separates capacity from sample starvation. Train all four to matched pretraining validation loss (early-stop the faster arms).
@@ -103,16 +106,17 @@ They are not separable by the standard protocol. Freezing experts tests (1) and 
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Zoph, Bello, Kumar, Du, Huang, Dean, Shazeer, Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[SOTA]** Shen, Hou, Zhou, Du, Longpre, Wei, Chung, Zoph, Fedus, Chen, Vu, Wu, Chen, Webson, Li, Zhou, Chen, Zhou, Le, Dean, Devlin, Chi. *Mixture-of-Experts Meets Instruction Tuning: A Winning Combination for Large Language Models.* 2023. — arXiv:2305.14705
-- **[Theory]** Chen, Deng, Wu, Gu, Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022.
-- **[Related]** Komatsuzaki, Puigcerver, Lee-Thorp, Ruiz, Mustafa, Ainslie, Tay, Dehghani, Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — arXiv:2212.05055
-- **[Related]** Chi, Dong, Huang, Dai, Ma, Patra, Ma, Song, et al. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS, 2022. — arXiv:2204.09179
-- **[Related]** Dou, Zhou, Liu, Gao, Shen, Xiong, et al. *LoRAMoE: Alleviating World Knowledge Forgetting in Large Language Models via MoE-Style Plugin.* ACL, 2024. — arXiv:2312.09979
-- **[Related]** Ludziejewski, Krajewski, Adamczewski, Pióro, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — arXiv:2402.07871
-- **[Survey]** Cai, Jiang, Wang, Tang, Kim, Huang. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Zoph, Bello, Kumar, Du, Huang, Dean, Shazeer, Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[SOTA]** Shen, Hou, Zhou, Du, Longpre, Wei, Chung, Zoph, Fedus, Chen, Vu, Wu, Chen, Webson, Li, Zhou, Chen, Zhou, Le, Dean, Devlin, Chi. *Mixture-of-Experts Meets Instruction Tuning: A Winning Combination for Large Language Models.* 2023. — [arXiv:2305.14705](https://arxiv.org/abs/2305.14705)
+- **[Theory]** Chen, Deng, Wu, Gu, Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Related]** Komatsuzaki, Puigcerver, Lee-Thorp, Ruiz, Mustafa, Ainslie, Tay, Dehghani, Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — [arXiv:2212.05055](https://arxiv.org/abs/2212.05055)
+- **[Related]** Chi, Dong, Huang, Dai, Ma, Patra, Ma, Song, et al. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS, 2022. — [arXiv:2204.09179](https://arxiv.org/abs/2204.09179)
+- **[Related]** Dou, Zhou, Liu, Gao, Shen, Xiong, et al. *LoRAMoE: Alleviating World Knowledge Forgetting in Large Language Models via MoE-Style Plugin.* ACL, 2024. — [arXiv:2312.09979](https://arxiv.org/abs/2312.09979)
+- **[Related]** Ludziejewski, Krajewski, Adamczewski, Pióro, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Survey]** Cai, Jiang, Wang, Tang, Kim, Huang. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

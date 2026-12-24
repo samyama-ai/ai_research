@@ -4,10 +4,11 @@ title: "Associative Recall Lower Bounds for Constant-State Models"
 topic: 16-state-space-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Associative Recall Lower Bounds for Constant-State Models
@@ -88,6 +89,8 @@ Second obstruction: **the evaluation does not measure what it names.** Needle-in
 - **Approximate / distributional lower bounds** — sketching and streaming theory applied to LM recall; the natural tool is the heavy-hitters lower bound, largely unexploited here *(frontier — verify)*.
 - **Test-time-training and long-memory modules** — treating the state as a fast-weight learner, which changes the effective $M$ per token and complicates any static bound.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the empirical capacity exponent $\alpha$ in $M^\*(N)\propto N^\alpha$ equal to 1 (theory is tight) or below 1 (theory is loose in practice)?
@@ -100,16 +103,18 @@ Second obstruction: **the evaluation does not measure what it names.** Needle-in
 
 ## 9. Key References
 
-- **[Foundational]** S. Arora, S. Eyuboglu, A. Timalsina, I. Johnson, M. Poli, J. Zou, A. Rudra, C. Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Foundational]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Foundational]** K. Wen, X. Dang, K. Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — arXiv:2402.18510
-- **[SOTA]** S. Arora, S. Eyuboglu, M. Zhang, A. Timalsina, S. Alberti, D. Zinsley, J. Zou, A. Rudra, C. Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — arXiv:2402.18668
-- **[SOTA]** S. Yang, B. Wang, Y. Zhang, Y. Shen, Y. Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024. — arXiv:2406.06484
-- **[SOTA]** S. Yang, J. Kautz, A. Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — arXiv:2412.06464
-- **[SOTA]** T. Dao, A. Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[Context]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Context]** R. Grazzi, J. Siems, J. K. H. Franke, A. Zela, F. Hutter, M. Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — arXiv:2411.12537
-- **[Survey]** E. Kushilevitz, N. Nisan. *Communication Complexity.* Cambridge University Press, 1997. (Source of the one-way INDEX bound used by every lower bound above.)
+- **[Foundational]** S. Arora, S. Eyuboglu, A. Timalsina, I. Johnson, M. Poli, J. Zou, A. Rudra, C. Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Foundational]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Foundational]** K. Wen, X. Dang, K. Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — [arXiv:2402.18510](https://arxiv.org/abs/2402.18510)
+- **[SOTA]** S. Arora, S. Eyuboglu, M. Zhang, A. Timalsina, S. Alberti, D. Zinsley, J. Zou, A. Rudra, C. Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[SOTA]** S. Yang, B. Wang, Y. Zhang, Y. Shen, Y. Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** S. Yang, J. Kautz, A. Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[SOTA]** T. Dao, A. Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Context]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Context]** R. Grazzi, J. Siems, J. K. H. Franke, A. Zela, F. Hutter, M. Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Survey]** E. Kushilevitz, N. Nisan. *Communication Complexity.* Cambridge University Press, 1997. (Source of the one-way INDEX bound used by every lower bound above.) — [DOI](https://doi.org/10.1017/cbo9780511574948)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "I/O Lower Bounds for Exact Attention"
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # I/O Lower Bounds for Exact Attention
@@ -85,6 +86,8 @@ Second obstruction: the no-cancellation restriction. Removing it requires a lowe
 - **Kernel side.** Tri Dao's group (Princeton/Together), plus Triton and CUTLASS/ThunderKittens work, targeting Blackwell's larger per-SM memory and 5th-gen tensor cores. The interesting question there is whether a larger $M$ shifts the shape into the unresolved regime *(frontier — verify)*.
 - **Distributed variants.** Ring Attention (Liu, Zaharia & Abbeel, ICLR 2024) moves the bottleneck to inter-device bandwidth, where a separate and less-studied lower bound applies.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Warner et al. (2025) on *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.127)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does measured shared-memory↔HBM traffic in FlashAttention-2 scale as $N^2d^2/M$, and what is the empirical constant?
@@ -97,17 +100,19 @@ Second obstruction: the no-cancellation restriction. Removing it requires a lowe
 
 ## 9. Key References
 
-- **[Foundational]** Hong Jia-Wei, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981.
-- **[Foundational]** Dror Irony, Sivan Toledo, Alexander Tiskin. *Communication Lower Bounds for Distributed-Memory Matrix Multiplication.* Journal of Parallel and Distributed Computing, 2004.
-- **[Foundational]** Grey Ballard, James Demmel, Olga Holtz, Oded Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM Journal on Matrix Analysis and Applications, 2011.
-- **[SOTA — theory]** Barna Saha, Christopher Ye. *The I/O Complexity of Attention, or How Optimal Is FlashAttention?* ICML, 2024. — arXiv:2402.07443
-- **[SOTA — systems]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[SOTA — systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[SOTA — systems]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — arXiv:2407.08608
-- **[Related hardness]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — arXiv:2302.13214
-- **[Related hardness]** Feyza Duman Keles, Pruthuvi Mahesakya Wijewardena, Chinmay Hegde. *On the Computational Complexity of Self-Attention.* ALT, 2023.
+- **[Foundational]** Hong Jia-Wei, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981 — [DOI](https://doi.org/10.1145/800076.802486)
+- **[Foundational]** Dror Irony, Sivan Toledo, Alexander Tiskin. *Communication Lower Bounds for Distributed-Memory Matrix Multiplication.* Journal of Parallel and Distributed Computing, 2004 — [DOI](https://doi.org/10.1016/j.jpdc.2004.03.021)
+- **[Foundational]** Grey Ballard, James Demmel, Olga Holtz, Oded Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM Journal on Matrix Analysis and Applications, 2011 — [DOI](https://doi.org/10.1137/090769156)
+- **[SOTA — theory]** Barna Saha, Christopher Ye. *The I/O Complexity of Attention, or How Optimal Is FlashAttention?* ICML, 2024. — [arXiv:2402.07443](https://arxiv.org/abs/2402.07443)
+- **[SOTA — systems]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[SOTA — systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[SOTA — systems]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) — [DOI](https://doi.org/10.52202/079017-2193)
+- **[Related hardness]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Related hardness]** Feyza Duman Keles, Pruthuvi Mahesakya Wijewardena, Chinmay Hegde. *On the Computational Complexity of Self-Attention.* ALT, 2023 — [arXiv:2209.04881](https://arxiv.org/abs/2209.04881)
 - **[Related]** Tyler Michael Smith, Robert van de Geijn. *Pushing the Bounds for Matrix-Matrix Multiplication.* 2017 (constant-tight matmul I/O bound).
-- **[Survey]** Grey Ballard, Erin Carson, James Demmel, Mark Hoemmen, Nicholas Knight, Oded Schwartz. *Communication Lower Bounds and Optimal Algorithms for Numerical Linear Algebra.* Acta Numerica, 2014.
+- **[Survey]** Grey Ballard, Erin Carson, James Demmel, Mark Hoemmen, Nicholas Knight, Oded Schwartz. *Communication Lower Bounds and Optimal Algorithms for Numerical Linear Algebra.* Acta Numerica, 2014 — [DOI](https://doi.org/10.1017/s0962492914000038)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Benjamin C. Warner, Antoine Chaffin, et al.. *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.127)
 
 ## 10. Worked Example
 

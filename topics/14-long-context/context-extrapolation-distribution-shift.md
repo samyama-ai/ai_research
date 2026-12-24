@@ -4,10 +4,11 @@ title: "Context Length Extrapolation Under Distribution Shift"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Context Length Extrapolation Under Distribution Shift
@@ -96,6 +97,8 @@ Compute is real but not the binding constraint: the decisive experiment fits wel
 - **Recurrent / state-space hybrids** (Mamba-2, Griffin, Jamba) shift the question: they have no position index, so their failure mode is state capacity, not extrapolation. Whether $\Delta_{\text{int}}$ is smaller for them is open. *(frontier — verify)*
 - **Mechanistic work** on retrieval heads and induction-head reuse at long range, asking whether the same heads fire out-of-domain. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **The crossed $\lambda \times \delta$ ablation.**
@@ -107,20 +110,22 @@ Compute is real but not the binding constraint: the decisive experiment fits wel
 
 ## 9. Key References
 
-- **[Foundational]** Su, Lu, Pan, Murtadha, Wen, Liu. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024 (arXiv 2021). — arXiv:2104.09864
-- **[Foundational]** Press, Smith, Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR 2022. — arXiv:2108.12409
-- **[Foundational]** Anil, Wu, Andreassen, Lewkowycz, Misra, Ramasesh, Slone, Gur-Ari, Dyer, Neyshabur. *Exploring Length Generalization in Large Language Models.* NeurIPS 2022. — arXiv:2207.04901
-- **[SOTA]** Chen, Wong, Chen, Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — arXiv:2306.15595
-- **[SOTA]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — arXiv:2309.00071
-- **[SOTA]** Ding, Zhang, Zhang, Xia, Dong, Zhu, Zhu, Chen, Yang. *LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens.* ICML 2024. — arXiv:2402.13753
-- **[SOTA]** Fu, Panda, Niu, Ma, Zhang, Wang, Wang, Chen. *Data Engineering for Scaling Language Models to 128K Context.* ICML 2024. — arXiv:2402.10171
-- **[Analysis]** Kazemnejad, Padhi, Natesan Ramamurthy, Das, Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS 2023. — arXiv:2305.19466
-- **[Analysis]** Zhou, Alon, Chen, Wang, Agarwal, Zhou. *Transformers Can Achieve Length Generalization But Not Robustly.* 2024. — arXiv:2402.09371
-- **[Analysis]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — arXiv:2307.03172
-- **[Benchmark]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Benchmark]** Yen, Gao, Hou, Huang, Xiong, Sun, Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR 2025. — arXiv:2410.02694
-- **[Theory]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — arXiv:2306.02896
-- **[Survey]** Li, Zhang, Do, Yue, Chen. *Long-context LLMs Struggle with Long In-context Learning.* TMLR 2024. — arXiv:2404.02060
+- **[Foundational]** Su, Lu, Pan, Murtadha, Wen, Liu. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024 (arXiv 2021). — [arXiv:2104.09864](https://arxiv.org/abs/2104.09864) — [DOI](https://doi.org/10.1016/j.neucom.2023.127063)
+- **[Foundational]** Press, Smith, Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR 2022. — [arXiv:2108.12409](https://arxiv.org/abs/2108.12409)
+- **[Foundational]** Anil, Wu, Andreassen, Lewkowycz, Misra, Ramasesh, Slone, Gur-Ari, Dyer, Neyshabur. *Exploring Length Generalization in Large Language Models.* NeurIPS 2022. — [arXiv:2207.04901](https://arxiv.org/abs/2207.04901)
+- **[SOTA]** Chen, Wong, Chen, Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — [arXiv:2306.15595](https://arxiv.org/abs/2306.15595)
+- **[SOTA]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[SOTA]** Ding, Zhang, Zhang, Xia, Dong, Zhu, Zhu, Chen, Yang. *LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens.* ICML 2024. — [arXiv:2402.13753](https://arxiv.org/abs/2402.13753)
+- **[SOTA]** Fu, Panda, Niu, Ma, Zhang, Wang, Wang, Chen. *Data Engineering for Scaling Language Models to 128K Context.* ICML 2024. — [arXiv:2402.10171](https://arxiv.org/abs/2402.10171)
+- **[Analysis]** Kazemnejad, Padhi, Natesan Ramamurthy, Das, Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS 2023. — [arXiv:2305.19466](https://arxiv.org/abs/2305.19466) — [DOI](https://doi.org/10.52202/075280-1082)
+- **[Analysis]** Zhou, Alon, Chen, Wang, Agarwal, Zhou. *Transformers Can Achieve Length Generalization But Not Robustly.* 2024. — [arXiv:2402.09371](https://arxiv.org/abs/2402.09371)
+- **[Analysis]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Benchmark]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Benchmark]** Yen, Gao, Hou, Huang, Xiong, Sun, Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
+- **[Theory]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Survey]** Li, Zhang, Do, Yue, Chen. *Long-context LLMs Struggle with Long In-context Learning.* TMLR 2024. — [arXiv:2404.02060](https://arxiv.org/abs/2404.02060)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

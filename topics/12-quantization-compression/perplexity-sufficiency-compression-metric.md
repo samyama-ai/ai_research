@@ -4,10 +4,11 @@ title: "Perplexity as a Sufficient Compression Metric"
 topic: 12-quantization-compression
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Perplexity as a Sufficient Compression Metric
@@ -100,6 +101,8 @@ Secondary obstructions: calibration-set contamination makes $\Delta$ optimistica
 - **Tail-sensitive fidelity metrics.** Quantile-of-per-token-loss and excess-loss-mass statistics instead of the mean *(frontier — verify; largely unpublished as of this review)*.
 - **Long-context and agentic degradation.** Compression effects that only appear past $10^4$ tokens or over multi-step tool use, where teacher-forced perplexity has no purchase at all *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At the $\Delta\mathrm{PPL}$ the field calls lossless, how large is behavioral divergence relative to the divergence between two *equally valid* dense runs?
@@ -113,19 +116,21 @@ Cost: roughly 20 arms × 5,000 prompts × 2 sizes — a few thousand A100-hours.
 
 ## 9. Key References
 
-- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** Frantar, Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — arXiv:2301.00774
-- **[Critique]** Jaiswal, Gan, Du, Zhang, Wang, Yang. *Compressing LLMs: The Truth is Rarely Pure and Never Simple.* ICLR, 2024. — arXiv:2310.01382
-- **[Critique]** Dutta, Krishnan, Kwatra, Ramjee. *Accuracy Is Not All You Need.* NeurIPS, 2024. — arXiv:2407.09141
-- **[Empirical]** Kurtic, Marques, Pandit, Kurtz, Alistarh. *"Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization.* 2024. — arXiv:2411.02355
-- **[Empirical]** Huang, Ma, Qin, et al. *How Good Are Low-bit Quantized LLaMA3 Models? An Empirical Study.* 2024. — arXiv:2404.14047
-- **[Counterpoint]** Huang, Wei, Wang, Song, Fu, et al. *Compression Represents Intelligence Linearly.* COLM, 2024. — arXiv:2404.09937
-- **[Empirical]** Hong, Wang, Zhang, et al. *Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression.* ICML, 2024.
+- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Frantar, Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[Critique]** Jaiswal, Gan, Du, Zhang, Wang, Yang. *Compressing LLMs: The Truth is Rarely Pure and Never Simple.* ICLR, 2024. — [arXiv:2310.01382](https://arxiv.org/abs/2310.01382)
+- **[Critique]** Dutta, Krishnan, Kwatra, Ramjee. *Accuracy Is Not All You Need.* NeurIPS, 2024. — [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — [DOI](https://doi.org/10.52202/079017-3950)
+- **[Empirical]** Kurtic, Marques, Pandit, Kurtz, Alistarh. *"Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization.* 2024. — [arXiv:2411.02355](https://arxiv.org/abs/2411.02355) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1304)
+- **[Empirical]** Huang, Ma, Qin, et al. *How Good Are Low-bit Quantized LLaMA3 Models? An Empirical Study.* 2024. — [arXiv:2404.14047](https://arxiv.org/abs/2404.14047) — [DOI](https://doi.org/10.1007/s44267-024-00070-x)
+- **[Counterpoint]** Huang, Wei, Wang, Song, Fu, et al. *Compression Represents Intelligence Linearly.* COLM, 2024. — [arXiv:2404.09937](https://arxiv.org/abs/2404.09937)
+- **[Empirical]** Hong, Wang, Zhang, et al. *Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression.* ICML, 2024 — [arXiv:2403.15447](https://arxiv.org/abs/2403.15447)
 - **[Empirical]** Marchisio, Dash, Chen, Aumiller, Üstün, Hooker, Ruder. *How Does Quantization Affect Multilinguality of LLMs?* 2024.
-- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024.
+- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

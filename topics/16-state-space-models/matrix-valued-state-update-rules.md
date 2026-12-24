@@ -4,10 +4,11 @@ title: "Higher-Order and Matrix-Valued State Update Rules"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Higher-Order and Matrix-Valued State Update Rules
@@ -91,6 +92,8 @@ Second obstruction: **the evaluation does not measure what it names.** The theor
 - **Kernel engineering.** FLA-library chunkwise kernels for generalized-Householder transitions; the practical question is whether the UT-transform inverse can stay in bf16 at $C{=}64$.
 - **Hybrids.** Most production-scale releases interleave a few full-attention layers with linear-recurrent ones, which quietly removes the state-tracking motivation for the recurrent layers.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Matched-state-bytes ladder.**
@@ -103,19 +106,21 @@ Second obstruction: **the evaluation does not measure what it names.** The theor
 
 ## 9. Key References
 
-- **[Foundational]** Gu, Goel & Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
+- **[Foundational]** Gu, Goel & Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
 - **[Foundational]** Sutskever, Martens & Hinton. *Generating Text with Recurrent Neural Networks.* ICML 2011. (multiplicative/second-order RNN)
 - **[Foundational]** Barrington. *Bounded-width polynomial-size branching programs recognize exactly those languages in $NC^1$.* STOC 1986 / JCSS 1989.
-- **[SOTA]** Dao & Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Yang, Wang, Zhang & Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — arXiv:2406.06484
-- **[SOTA]** Yang, Kautz & Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025. — arXiv:2412.06464
-- **[Theory]** Merrill, Petty & Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Theory]** Sarrof, Veitsman & Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024.
-- **[Theory]** Grazzi, Siems, Franke, Zela, Hutter & Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025. — arXiv:2411.12537
-- **[Frontier]** Siems, Grazzi et al. *DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products.* 2025. — arXiv:2502.10297
-- **[Related]** Sun, Li, Dalal, Xu, Vikram, Zhang, Guestrin, Wang, Hashimoto et al. *Learning to (Learn at Test Time): RNNs with Expressive Hidden States.* 2024. — arXiv:2407.04620
-- **[Related]** Behrouz, Zhong & Mirrokni. *Titans: Learning to Memorize at Test Time.* 2024. — arXiv:2501.00663
-- **[Survey]** Yang, Wang, Shen, Panda & Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — arXiv:2312.06635
+- **[SOTA]** Dao & Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Yang, Wang, Zhang & Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Yang, Kautz & Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[Theory]** Merrill, Petty & Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Sarrof, Veitsman & Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1304)
+- **[Theory]** Grazzi, Siems, Franke, Zela, Hutter & Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Frontier]** Siems, Grazzi et al. *DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products.* 2025. — [arXiv:2502.10297](https://arxiv.org/abs/2502.10297) — [DOI](https://doi.org/10.52202/085713-5141)
+- **[Related]** Sun, Li, Dalal, Xu, Vikram, Zhang, Guestrin, Wang, Hashimoto et al. *Learning to (Learn at Test Time): RNNs with Expressive Hidden States.* 2024. — [arXiv:2407.04620](https://arxiv.org/abs/2407.04620)
+- **[Related]** Behrouz, Zhong & Mirrokni. *Titans: Learning to Memorize at Test Time.* 2024. — [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) — [DOI](https://doi.org/10.52202/085713-3786)
+- **[Survey]** Yang, Wang, Shen, Panda & Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

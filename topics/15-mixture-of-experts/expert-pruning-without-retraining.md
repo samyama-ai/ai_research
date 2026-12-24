@@ -4,10 +4,11 @@ title: "Expert Pruning Without Retraining"
 topic: 15-mixture-of-experts
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expert Pruning Without Retraining
@@ -93,6 +94,8 @@ Third: **coupling.** The top-$k$ operator makes pruning at layer $\ell$ change t
 - **Router repair as a closed-form problem**: after masking, re-solving $W_r$ rows by least squares against the parent's gate outputs, rather than renormalizing. This is the most likely near-term source of real gains and is under-explored. *(frontier — verify)*
 - **Serving-side alternatives** — expert offloading and caching (keeping all experts, paging cold ones to CPU/NVMe) — which sidestep the accuracy question entirely and are, for many deployments, the correct answer. Any pruning paper that does not compare against offloading at matched GPU memory is answering the wrong question.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the reported advantage of reconstruction-error scoring over gate-mass scoring a property of the method, or of the calibration corpus?
@@ -109,17 +112,18 @@ Third: **coupling.** The top-$k$ operator makes pruning at layer $\ell$ change t
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Xudong Lu, Qi Liu, Yuhui Xu, Aojun Zhou, Siyuan Huang, Bo Zhang, Junchi Yan, Hongsheng Li. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL, 2024. — arXiv:2402.14800
-- **[SOTA]** Yeskendir Koishekenov, Alexandre Berard, Vassilina Nikoulina. *Memory-efficient NLLB-200: Language-specific Expert Pruning of a Massively Multilingual Machine Translation Model.* ACL, 2023. — arXiv:2212.09811
-- **[SOTA]** Pingzhi Li, Zhenyu Zhang, Prateek Yadav, Yi-Lin Sung, Yu Cheng, Mohit Bansal, Tianlong Chen. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR, 2024. — arXiv:2310.01334
-- **[Method]** Tianyu Chen, Shaohan Huang, Yuan Xie, Baosong Yang, Daxin Jiang, Linjun Yang, Rangan Majumder, Furu Wei. *Task-Specific Expert Pruning for Sparse Mixture-of-Experts.* 2022. — arXiv:2206.00277
-- **[Baseline]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — arXiv:2301.00774
-- **[Baseline]** Mingjie Sun, Zhuang Liu, Anna Bair, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR, 2024. — arXiv:2306.11695
-- **[Analysis]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Analysis]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Survey]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE / preprint, 2024. — arXiv:2407.06204
+- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Xudong Lu, Qi Liu, Yuhui Xu, Aojun Zhou, Siyuan Huang, Bo Zhang, Junchi Yan, Hongsheng Li. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL, 2024. — [arXiv:2402.14800](https://arxiv.org/abs/2402.14800)
+- **[SOTA]** Yeskendir Koishekenov, Alexandre Berard, Vassilina Nikoulina. *Memory-efficient NLLB-200: Language-specific Expert Pruning of a Massively Multilingual Machine Translation Model.* ACL, 2023. — [arXiv:2212.09811](https://arxiv.org/abs/2212.09811) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.198)
+- **[SOTA]** Pingzhi Li, Zhenyu Zhang, Prateek Yadav, Yi-Lin Sung, Yu Cheng, Mohit Bansal, Tianlong Chen. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR, 2024. — [arXiv:2310.01334](https://arxiv.org/abs/2310.01334)
+- **[Method]** Tianyu Chen, Shaohan Huang, Yuan Xie, Baosong Yang, Daxin Jiang, Linjun Yang, Rangan Majumder, Furu Wei. *Task-Specific Expert Pruning for Sparse Mixture-of-Experts.* 2022. — [arXiv:2206.00277](https://arxiv.org/abs/2206.00277)
+- **[Baseline]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[Baseline]** Mingjie Sun, Zhuang Liu, Anna Bair, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR, 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[Analysis]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Analysis]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Survey]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE / preprint, 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

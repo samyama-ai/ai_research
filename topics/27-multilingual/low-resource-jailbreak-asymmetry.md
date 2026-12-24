@@ -4,10 +4,11 @@ title: "Low-Resource Jailbreak Asymmetry"
 topic: 27-multilingual
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Resource Jailbreak Asymmetry
@@ -89,6 +90,8 @@ Compounding: **absent ground truth.** For Guarani or Hmong there are few annotat
 - **Mechanistic cross-lingual safety.** Applying refusal-direction and language-specific-neuron methods to ask whether $\ell$ shifts the projection onto the refusal direction or fails to route into it at all. *(frontier — verify.)*
 - **Locale-conditioned harm taxonomies**, following the Multilingual Alignment Prism line at Cohere. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chao et al. (2024) on *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models* ([DOI](https://doi.org/10.52202/079017-1745)); and Zeng et al. (2024) on *How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.773)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the low-resource jailbreak gap a safety failure or a comprehension artifact?
@@ -100,18 +103,20 @@ Compounding: **absent ground truth.** For Guarani or Hmong there are few annotat
 
 ## 9. Key References
 
-- **[Foundational]** Zheng-Xin Yong, Cristina Menon, David Bau. *Low-Resource Languages Jailbreak GPT-4.* NeurIPS 2023 SoLaR Workshop. — arXiv:2310.02446
-- **[Foundational]** Yue Deng, Wenxuan Zhang, Sinno Jialin Pan, Lidong Bing. *Multilingual Jailbreak Challenges in Large Language Models.* ICLR 2024. — arXiv:2310.06474
-- **[SOTA]** Wenxuan Wang et al. *All Languages Matter: On the Multilingual Safety of Large Language Models.* Findings of ACL 2024. — arXiv:2310.00905
-- **[SOTA]** Devansh Jain et al. *PolygloToxicityPrompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models.* COLM 2024. — arXiv:2405.09373
-- **[SOTA]** Adrian de Wynter et al. *RTP-LX: Can LLMs Evaluate Toxicity in Multilingual Scenarios?* 2024. — arXiv:2404.14397
-- **[SOTA]** Aakanksha et al. *The Multilingual Alignment Prism: Aligning Global and Local Preferences to Reduce Harm.* EMNLP 2024. — arXiv:2406.18682
-- **[Mechanism]** Andy Arditi et al. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — arXiv:2406.11717
-- **[Mechanism]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — arXiv:2402.10588
-- **[Benchmark]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — arXiv:2402.04249
-- **[Benchmark]** Andy Zou et al. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Models]** Ahmet Üstün et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024. — arXiv:2402.07827
-- **[Survey]** Libo Qin et al. *Multilingual Large Language Model: A Survey of Resources, Taxonomy and Frontiers.* 2024. — arXiv:2404.04925
+- **[Foundational]** Zheng-Xin Yong, Cristina Menon, David Bau. *Low-Resource Languages Jailbreak GPT-4.* NeurIPS 2023 SoLaR Workshop. — [arXiv:2310.02446](https://arxiv.org/abs/2310.02446)
+- **[Foundational]** Yue Deng, Wenxuan Zhang, Sinno Jialin Pan, Lidong Bing. *Multilingual Jailbreak Challenges in Large Language Models.* ICLR 2024. — [arXiv:2310.06474](https://arxiv.org/abs/2310.06474)
+- **[SOTA]** Wenxuan Wang et al. *All Languages Matter: On the Multilingual Safety of Large Language Models.* Findings of ACL 2024. — [arXiv:2310.00905](https://arxiv.org/abs/2310.00905)
+- **[SOTA]** Devansh Jain et al. *PolygloToxicityPrompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models.* COLM 2024. — [arXiv:2405.09373](https://arxiv.org/abs/2405.09373)
+- **[SOTA]** Adrian de Wynter et al. *RTP-LX: Can LLMs Evaluate Toxicity in Multilingual Scenarios?* 2024. — [arXiv:2404.14397](https://arxiv.org/abs/2404.14397) — [DOI](https://doi.org/10.1609/aaai.v39i27.35011)
+- **[SOTA]** Aakanksha et al. *The Multilingual Alignment Prism: Aligning Global and Local Preferences to Reduce Harm.* EMNLP 2024. — [arXiv:2406.18682](https://arxiv.org/abs/2406.18682)
+- **[Mechanism]** Andy Arditi et al. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Mechanism]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Benchmark]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Benchmark]** Andy Zou et al. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Models]** Ahmet Üstün et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024. — [arXiv:2402.07827](https://arxiv.org/abs/2402.07827)
+- **[Survey]** Libo Qin et al. *Multilingual Large Language Model: A Survey of Resources, Taxonomy and Frontiers.* 2024. — [arXiv:2404.04925](https://arxiv.org/abs/2404.04925)
+- **[SOTA]** Patrick Chao, Edoardo Debenedetti, et al.. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1745)
+- **[SOTA]** Yi Zeng, Hongpeng Lin, et al.. *How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.773)
 
 ## 10. Worked Example
 

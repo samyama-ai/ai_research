@@ -4,10 +4,11 @@ title: "Grammar-Book Prompting for Unseen Languages"
 topic: 27-multilingual
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grammar-Book Prompting for Unseen Languages
@@ -108,15 +109,15 @@ All arms padded to identical context length $C$ with neutral filler. Report $\rh
 
 ## 9. Key References
 
-- **[Foundational]** Garrett Tanzer, Mirac Suzgun, Eline Visser, Dan Jurafsky, Luke Melas-Kyriazi. *A Benchmark for Learning to Translate a New Language from One Grammar Book.* ICLR 2024. — arXiv:2309.16575
-- **[SOTA / ablation]** Seth Aycock, David Stap, Di Wu, Christof Monz, Khalil Sima'an. *Can LLMs Really Learn to Translate a Low-Resource Language from One Grammar Book?* ICLR 2025. — arXiv:2409.19151
-- **[SOTA]** Chen Zhang, Xiao Liu, Jiuheng Lin, Yansong Feng. *Teaching Large Language Models an Unseen Language on the Fly.* Findings of ACL 2024. — arXiv:2402.19167
-- **[Method]** Jonathan Hus, Antonios Anastasopoulos. *Back to School: Translation Using Grammar Books.* EMNLP 2024.
-- **[Method]** Kexun Zhang, Yee Man Choi, Zhenqiao Song, Taiqi He, William Yang Wang, Lei Li. *Hire a Linguist!: Learning Endangered Languages with In-Context Linguistic Descriptions.* Findings of ACL 2024. — arXiv:2402.18025
-- **[Foundational]** Micha Elsner, Jordan Needle. *Translating a low-resource language using GPT-3 and a human-readable dictionary.* SIGMORPHON 2023.
-- **[Resource]** Eline Visser. *A Grammar of Kalamang.* Language Science Press, 2022.
-- **[Systems]** Gemini Team, Google DeepMind. *Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context.* Technical report, 2024. — arXiv:2403.05530
-- **[Survey]** NLLB Team et al. *No Language Left Behind: Scaling Human-Centered Machine Translation.* Nature, 2024.
+- **[Foundational]** Garrett Tanzer, Mirac Suzgun, Eline Visser, Dan Jurafsky, Luke Melas-Kyriazi. *A Benchmark for Learning to Translate a New Language from One Grammar Book.* ICLR 2024. — [arXiv:2309.16575](https://arxiv.org/abs/2309.16575)
+- **[SOTA / ablation]** Seth Aycock, David Stap, Di Wu, Christof Monz, Khalil Sima'an. *Can LLMs Really Learn to Translate a Low-Resource Language from One Grammar Book?* ICLR 2025. — [arXiv:2409.19151](https://arxiv.org/abs/2409.19151)
+- **[SOTA]** Chen Zhang, Xiao Liu, Jiuheng Lin, Yansong Feng. *Teaching Large Language Models an Unseen Language on the Fly.* Findings of ACL 2024. — [arXiv:2402.19167](https://arxiv.org/abs/2402.19167) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.519)
+- **[Method]** Jonathan Hus, Antonios Anastasopoulos. *Back to School: Translation Using Grammar Books.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1127)
+- **[Method]** Kexun Zhang, Yee Man Choi, Zhenqiao Song, Taiqi He, William Yang Wang, Lei Li. *Hire a Linguist!: Learning Endangered Languages with In-Context Linguistic Descriptions.* Findings of ACL 2024. — [arXiv:2402.18025](https://arxiv.org/abs/2402.18025)
+- **[Foundational]** Micha Elsner, Jordan Needle. *Translating a low-resource language using GPT-3 and a human-readable dictionary.* SIGMORPHON 2023 — [DOI](https://doi.org/10.18653/v1/2023.sigmorphon-1.2)
+- **[Resource]** Eline Visser. *A Grammar of Kalamang.* Language Science Press, 2022 — [DOI](https://doi.org/10.5281/zenodo.6499927)
+- **[Systems]** Gemini Team, Google DeepMind. *Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context.* Technical report, 2024. — [arXiv:2403.05530](https://arxiv.org/abs/2403.05530)
+- **[Survey]** NLLB Team et al. *No Language Left Behind: Scaling Human-Centered Machine Translation.* Nature, 2024 — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
 
 ## 10. Worked Example
 

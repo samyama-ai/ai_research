@@ -4,10 +4,11 @@ title: "Credit Assignment Through Differentiable Model Rollouts"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Credit Assignment Through Differentiable Model Rollouts
@@ -114,16 +115,16 @@ Secondary cost: a matched-FLOPs comparison must count the backward pass through 
 
 ## 9. Key References
 
-- **[Foundational]** N. Heess, G. Wayne, D. Silver, T. Lillicrap, Y. Tassa, T. Erez. *Learning Continuous Control Policies by Stochastic Value Gradients.* NeurIPS, 2015. — arXiv:1510.09142
+- **[Foundational]** N. Heess, G. Wayne, D. Silver, T. Lillicrap, Y. Tassa, T. Erez. *Learning Continuous Control Policies by Stochastic Value Gradients.* NeurIPS, 2015. — [arXiv:1510.09142](https://arxiv.org/abs/1510.09142)
 - **[Foundational]** M. Deisenroth, C. Rasmussen. *PILCO: A Model-Based and Data-Efficient Approach to Policy Search.* ICML, 2011.
-- **[Key negative result]** L. Metz, C. D. Freeman, S. S. Schoenholz, T. Kachman. *Gradients are Not All You Need.* arXiv, 2021. — arXiv:2111.05803
-- **[Key negative result]** H. J. T. Suh, M. Simchowitz, K. Zhang, R. Tedrake. *Do Differentiable Simulators Give Better Policy Gradients?* ICML, 2022. — arXiv:2202.00817
-- **[SOTA]** J. Xu, V. Makoviychuk, Y. Narang, F. Ramos, W. Matusik, A. Garg, M. Macklin. *Accelerated Policy Learning with Parallel Differentiable Simulation.* ICLR, 2022. — arXiv:2204.07137
-- **[SOTA]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025 (preprint 2023). — arXiv:2301.04104
-- **[SOTA]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — arXiv:2310.16828
-- **[Method]** P. Parmas, C. E. Rasmussen, J. Peters, K. Doya. *PIPPS: Flexible Model-Based Policy Search Robust to the Curse of Chaos.* ICML, 2018.
-- **[Method]** S. H. Son, L. Zheng, R. Sullivan, Y.-L. Qiao, M. Lin. *Gradient Informed Proximal Policy Optimization.* NeurIPS, 2023.
-- **[Method]** R. Ghugare, H. Bharadhwaj, B. Eysenbach, S. Levine, R. Salakhutdinov. *Simplifying Model-Based RL: Learning Representations, Latent-Space Models, and Policies with One Objective.* ICLR, 2023. — arXiv:2209.08466
+- **[Key negative result]** L. Metz, C. D. Freeman, S. S. Schoenholz, T. Kachman. *Gradients are Not All You Need.* arXiv, 2021. — [arXiv:2111.05803](https://arxiv.org/abs/2111.05803)
+- **[Key negative result]** H. J. T. Suh, M. Simchowitz, K. Zhang, R. Tedrake. *Do Differentiable Simulators Give Better Policy Gradients?* ICML, 2022. — [arXiv:2202.00817](https://arxiv.org/abs/2202.00817)
+- **[SOTA]** J. Xu, V. Makoviychuk, Y. Narang, F. Ramos, W. Matusik, A. Garg, M. Macklin. *Accelerated Policy Learning with Parallel Differentiable Simulation.* ICLR, 2022. — [arXiv:2204.07137](https://arxiv.org/abs/2204.07137)
+- **[SOTA]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025 (preprint 2023). — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- **[SOTA]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
+- **[Method]** P. Parmas, C. E. Rasmussen, J. Peters, K. Doya. *PIPPS: Flexible Model-Based Policy Search Robust to the Curse of Chaos.* ICML, 2018 — [DOI](https://doi.org/10.17863/cam.27143)
+- **[Method]** S. H. Son, L. Zheng, R. Sullivan, Y.-L. Qiao, M. Lin. *Gradient Informed Proximal Policy Optimization.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0384)
+- **[Method]** R. Ghugare, H. Bharadhwaj, B. Eysenbach, S. Levine, R. Salakhutdinov. *Simplifying Model-Based RL: Learning Representations, Latent-Space Models, and Policies with One Objective.* ICLR, 2023. — [arXiv:2209.08466](https://arxiv.org/abs/2209.08466)
 
 ## 10. Worked Example
 

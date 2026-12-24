@@ -4,10 +4,11 @@ title: "Active Preference Query Selection at Scale"
 topic: 04-alignment
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Active Preference Query Selection at Scale
@@ -103,6 +104,8 @@ Three named obstructions.
 - **AI-feedback substitution.** With RLAIF labels the marginal label cost collapses, shifting the question from "which query" to "which query is worth a *human*" — a hybrid routing problem *(frontier — verify)*.
 - **Design-based theory.** Optimal-design and elimination algorithms for preference feedback with instance-dependent rates (Das et al. and successors).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does active selection beat random at equal total compute?
@@ -114,20 +117,22 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Yue, Broder, Kleinberg & Joachims. *The K-armed Dueling Bandits Problem.* Journal of Computer and System Sciences, 2012.
-- **[Foundational]** Christiano, Leike, Brown, Martic, Legg & Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS 2017. — arXiv:1706.03741
-- **[Foundational]** Sadigh, Dragan, Sastry & Seshia. *Active Preference-Based Learning of Reward Functions.* RSS 2017.
-- **[Foundational]** Houlsby, Huszár, Ghahramani & Lengyel. *Bayesian Active Learning for Classification and Preference Learning.* 2011. — arXiv:1112.5745
-- **[SOTA-theory]** Zhu, Jordan & Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML 2024.
-- **[SOTA-theory]** Faury, Abeille, Calauzènes & Fercoq. *Improved Optimistic Algorithms for Logistic Bandits.* ICML 2020.
-- **[SOTA-empirical]** Dwaracherla, Asghari, Hao & Van Roy. *Efficient Exploration for LLMs.* ICML 2024.
-- **[SOTA-empirical]** Muldrew, Hayes, Zhang & Barber. *Active Preference Learning for Large Language Models.* ICML 2024.
-- **[SOTA-empirical]** Das, Chakraborty, Pacchiano & Ray Chowdhury. *Active Preference Optimization for Sample Efficient RLHF.* 2024.
-- **[Context]** Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei & Christiano. *Learning to Summarize from Human Feedback.* NeurIPS 2020. — arXiv:2009.01325
-- **[Context]** Bai et al. *Training a Helpful and Harmless Assistant with RLHF.* 2022. — arXiv:2204.05862
-- **[Negative result]** Lowell, Lipton & Wallace. *Practical Obstacles to Deploying Active Learning.* EMNLP 2019.
+- **[Foundational]** Yue, Broder, Kleinberg & Joachims. *The K-armed Dueling Bandits Problem.* Journal of Computer and System Sciences, 2012 — [DOI](https://doi.org/10.1016/j.jcss.2011.12.028)
+- **[Foundational]** Christiano, Leike, Brown, Martic, Legg & Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS 2017. — [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
+- **[Foundational]** Sadigh, Dragan, Sastry & Seshia. *Active Preference-Based Learning of Reward Functions.* RSS 2017 — [DOI](https://doi.org/10.15607/rss.2017.xiii.053)
+- **[Foundational]** Houlsby, Huszár, Ghahramani & Lengyel. *Bayesian Active Learning for Classification and Preference Learning.* 2011. — [arXiv:1112.5745](https://arxiv.org/abs/1112.5745)
+- **[SOTA-theory]** Zhu, Jordan & Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML 2024 — [arXiv:2301.11270](https://arxiv.org/abs/2301.11270)
+- **[SOTA-theory]** Faury, Abeille, Calauzènes & Fercoq. *Improved Optimistic Algorithms for Logistic Bandits.* ICML 2020 — [arXiv:2002.07530](https://arxiv.org/abs/2002.07530)
+- **[SOTA-empirical]** Dwaracherla, Asghari, Hao & Van Roy. *Efficient Exploration for LLMs.* ICML 2024 — [arXiv:2402.00396](https://arxiv.org/abs/2402.00396)
+- **[SOTA-empirical]** Muldrew, Hayes, Zhang & Barber. *Active Preference Learning for Large Language Models.* ICML 2024 — [arXiv:2402.08114](https://arxiv.org/abs/2402.08114)
+- **[SOTA-empirical]** Das, Chakraborty, Pacchiano & Ray Chowdhury. *Active Preference Optimization for Sample Efficient RLHF.* 2024 — [DOI](https://doi.org/10.1007/978-3-032-06096-9_6)
+- **[Context]** Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei & Christiano. *Learning to Summarize from Human Feedback.* NeurIPS 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[Context]** Bai et al. *Training a Helpful and Harmless Assistant with RLHF.* 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[Negative result]** Lowell, Lipton & Wallace. *Practical Obstacles to Deploying Active Learning.* EMNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1003)
 - **[Survey]** Settles. *Active Learning Literature Survey.* Univ. of Wisconsin–Madison TR 1648, 2009.
 - **[Survey]** Bıyık, Losey, Palan, Landolfi, Shevchuk & Sadigh. *Learning Reward Functions from Diverse Sources of Human Feedback.* IJRR, 2022.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

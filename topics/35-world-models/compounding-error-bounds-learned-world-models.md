@@ -4,10 +4,11 @@ title: "Compounding Error Bounds for Learned World Models"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compounding Error Bounds for Learned World Models
@@ -82,6 +83,8 @@ Secondary, and independent: **absent ground truth in the divergence**. For pixel
 - **Frontier video world models as environments** — Genie 3 (DeepMind), Cosmos (NVIDIA), and agent-training-in-video efforts. Claims are consistency-duration claims, not error-bound claims. *(frontier — verify.)*
 - **Conformal / distribution-free rollout intervals** — replacing TV with calibrated coverage on held-out trajectories; the most likely route around the methodological block.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ding et al. (2025) on *Understanding World or Predicting Future? A Comprehensive Survey of World Models* ([DOI](https://doi.org/10.1145/3746449)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the realized value gap of a modern latent world model quadratic in $H$, or closer to linear?
@@ -96,20 +99,21 @@ Secondary, and independent: **absent ground truth in the divergence**. For pixel
 
 ## 9. Key References
 
-- **[Foundational]** Michael Kearns, Satinder Singh. *Near-Optimal Reinforcement Learning in Polynomial Time.* Machine Learning 49, 2002. — simulation lemma.
-- **[Foundational]** Stéphane Ross, J. Andrew Bagnell. *Efficient Reductions for Imitation Learning.* AISTATS, 2010. — $O(H^2\varepsilon)$ and its tightness.
-- **[Foundational]** Stéphane Ross, Geoffrey Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — arXiv:1011.0686
-- **[Foundational]** Stéphane Ross, J. Andrew Bagnell. *Agnostic System Identification for Model-Based Reinforcement Learning.* ICML, 2012. — arXiv:1203.1007
-- **[SOTA]** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine. *When to Trust Your Model: Model-Based Policy Optimization.* NeurIPS, 2019. — arXiv:1906.08253
-- **[SOTA]** Yuping Luo, Huazhe Xu, Yuanzhi Li, Yuandong Tian, Trevor Darrell, Tengyu Ma. *Algorithmic Framework for Model-based Deep Reinforcement Learning with Theoretical Guarantees.* ICLR, 2019. — arXiv:1807.03858
-- **[SOTA]** Tian Xu, Ziniu Li, Yang Yu. *Error Bounds of Imitating Policies and Environments.* NeurIPS, 2020. — arXiv:2010.11876
-- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering diverse control tasks through world models.* Nature 640, 2025.
+- **[Foundational]** Michael Kearns, Satinder Singh. *Near-Optimal Reinforcement Learning in Polynomial Time.* Machine Learning 49, 2002. — simulation lemma — [DOI](https://doi.org/10.1023/a:1017984413808)
+- **[Foundational]** Stéphane Ross, J. Andrew Bagnell. *Efficient Reductions for Imitation Learning.* AISTATS, 2010. — $O(H^2\varepsilon)$ and its tightness — [DOI](https://doi.org/10.1184/r1/6554699)
+- **[Foundational]** Stéphane Ross, Geoffrey Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — [arXiv:1011.0686](https://arxiv.org/abs/1011.0686) — [DOI](https://doi.org/10.1184/r1/6550949)
+- **[Foundational]** Stéphane Ross, J. Andrew Bagnell. *Agnostic System Identification for Model-Based Reinforcement Learning.* ICML, 2012. — [arXiv:1203.1007](https://arxiv.org/abs/1203.1007)
+- **[SOTA]** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine. *When to Trust Your Model: Model-Based Policy Optimization.* NeurIPS, 2019. — [arXiv:1906.08253](https://arxiv.org/abs/1906.08253)
+- **[SOTA]** Yuping Luo, Huazhe Xu, Yuanzhi Li, Yuandong Tian, Trevor Darrell, Tengyu Ma. *Algorithmic Framework for Model-based Deep Reinforcement Learning with Theoretical Guarantees.* ICLR, 2019. — [arXiv:1807.03858](https://arxiv.org/abs/1807.03858)
+- **[SOTA]** Tian Xu, Ziniu Li, Yang Yu. *Error Bounds of Imitating Policies and Environments.* NeurIPS, 2020. — [arXiv:2010.11876](https://arxiv.org/abs/2010.11876)
+- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering diverse control tasks through world models.* Nature 640, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
 - **[Method]** Amir-massoud Farahmand, André Barreto, Daniel Nikovski. *Value-Aware Loss Function for Model-based Reinforcement Learning.* AISTATS, 2017.
-- **[Method]** Kavosh Asadi, Dipendra Misra, Michael Littman. *Lipschitz Continuity in Model-based Reinforcement Learning.* ICML, 2018. — arXiv:1804.07193
-- **[Method]** Erik Talvitie. *Self-Correcting Models for Model-Based Reinforcement Learning.* AAAI, 2017.
-- **[Method]** Arun Venkatraman, Martial Hebert, J. Andrew Bagnell. *Improving Multi-step Prediction of Learned Time Series Models.* AAAI, 2015.
-- **[Context]** Nathan Lambert, Brandon Amos, Omry Yadan, Roberto Calandra. *Objective Mismatch in Model-based Reinforcement Learning.* L4DC, 2020. — arXiv:2002.04523
+- **[Method]** Kavosh Asadi, Dipendra Misra, Michael Littman. *Lipschitz Continuity in Model-based Reinforcement Learning.* ICML, 2018. — [arXiv:1804.07193](https://arxiv.org/abs/1804.07193)
+- **[Method]** Erik Talvitie. *Self-Correcting Models for Model-Based Reinforcement Learning.* AAAI, 2017 — [DOI](https://doi.org/10.1609/aaai.v31i1.10850)
+- **[Method]** Arun Venkatraman, Martial Hebert, J. Andrew Bagnell. *Improving Multi-step Prediction of Learned Time Series Models.* AAAI, 2015 — [DOI](https://doi.org/10.1609/aaai.v29i1.9590)
+- **[Context]** Nathan Lambert, Brandon Amos, Omry Yadan, Roberto Calandra. *Objective Mismatch in Model-based Reinforcement Learning.* L4DC, 2020. — [arXiv:2002.04523](https://arxiv.org/abs/2002.04523)
 - **[Survey]** Alekh Agarwal, Nan Jiang, Sham Kakade, Wen Sun. *Reinforcement Learning: Theory and Algorithms.* Monograph, 2022. — simulation-lemma and model-based chapters.
+- **[SOTA]** Jingtao Ding, Yunke Zhang, et al.. *Understanding World or Predicting Future? A Comprehensive Survey of World Models.* 2025. — [DOI](https://doi.org/10.1145/3746449)
 
 ## 10. Worked Example
 

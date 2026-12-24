@@ -4,10 +4,11 @@ title: "Chiplet Interconnect Topology Optimal for Transformer Workloads"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chiplet Interconnect Topology Optimal for Transformer Workloads
@@ -90,6 +91,8 @@ Assumptions and their status:
 - **Communication-aware mapping** — Alpa-style automatic parallelization (Zheng et al., OSDI 2022) applied with non-uniform link costs; the search space is the same, the cost matrix is not.
 - **MoE-driven interest in all-to-all** — as sparse models dominate serving, the binding collective shifts from all-reduce to all-to-all, which rewards higher bisection over lower diameter.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Miao et al. (2025) on *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems* ([DOI](https://doi.org/10.1145/3754448)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 8-chiplet test vehicle, or an FPGA/emulation platform with programmable D2D links, running a 70B-class dense model at $p=8$ tensor parallel plus a 8×A2 MoE layer stack.
@@ -105,15 +108,16 @@ Assumptions and their status:
 
 ## 9. Key References
 
-- **[Foundational]** W. J. Dally. *Performance Analysis of k-ary n-cube Interconnection Networks.* IEEE Transactions on Computers, 1990.
-- **[Foundational]** J. Kim, J. Balfour, W. J. Dally. *Flattened Butterfly Topology for On-Chip Networks.* MICRO, 2007.
-- **[Foundational]** J. Kim, W. J. Dally, S. Scott, D. Abts. *Technology-Driven, Highly-Scalable Dragonfly Topology.* ISCA, 2008.
-- **[SOTA]** Y. S. Shao, J. Clemons, R. Venkatesan, et al. *Simba: Scaling Deep-Learning Inference with Multi-Chip-Module-Based Architecture.* MICRO, 2019.
-- **[SOTA]** N. Jouppi, G. Kurian, S. Li, et al. *TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning with Hardware Support for Embeddings.* ISCA, 2023.
-- **[SOTA]** H. Peng, S. Davidson, R. Shi, S. L. Song, M. Taylor. *Chiplet Cloud: Building AI Supercomputers for Serving Large Generative Language Models.* 2023 — arXiv:2307.02666.
+- **[Foundational]** W. J. Dally. *Performance Analysis of k-ary n-cube Interconnection Networks.* IEEE Transactions on Computers, 1990 — [DOI](https://doi.org/10.1109/12.53599)
+- **[Foundational]** J. Kim, J. Balfour, W. J. Dally. *Flattened Butterfly Topology for On-Chip Networks.* MICRO, 2007 — [DOI](https://doi.org/10.1109/micro.2007.29)
+- **[Foundational]** J. Kim, W. J. Dally, S. Scott, D. Abts. *Technology-Driven, Highly-Scalable Dragonfly Topology.* ISCA, 2008 — [DOI](https://doi.org/10.1109/isca.2008.19)
+- **[SOTA]** Y. S. Shao, J. Clemons, R. Venkatesan, et al. *Simba: Scaling Deep-Learning Inference with Multi-Chip-Module-Based Architecture.* MICRO, 2019 — [DOI](https://doi.org/10.1145/3352460.3358302)
+- **[SOTA]** N. Jouppi, G. Kurian, S. Li, et al. *TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning with Hardware Support for Embeddings.* ISCA, 2023 — [DOI](https://doi.org/10.1145/3579371.3589350)
+- **[SOTA]** H. Peng, S. Davidson, R. Shi, S. L. Song, M. Taylor. *Chiplet Cloud: Building AI Supercomputers for Serving Large Generative Language Models.* 2023 — [arXiv:2307.02666](https://arxiv.org/abs/2307.02666).
 - **[Systems]** S. Naffziger, N. Beck, T. Burd, et al. *Pioneering Chiplet Technology and Design for the AMD EPYC and Ryzen Processor Families.* ISCA, 2021.
-- **[Systems]** L. Zheng, Z. Li, H. Zhang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022.
+- **[Systems]** L. Zheng, Z. Li, H. Zhang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022 — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
 - **[Standard]** UCIe Consortium. *Universal Chiplet Interconnect Express (UCIe) Specification*, rev. 1.0 (2022) and later revisions.
+- **[SOTA]** Xupeng Miao, Gabriele Oliaro, et al.. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems.* 2025. — [DOI](https://doi.org/10.1145/3754448)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Hybrid Attention-SSM Layer Ratio Optimality"
 topic: 16-state-space-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hybrid Attention-SSM Layer Ratio Optimality
@@ -105,6 +106,8 @@ Third, cost. A single $\rho$ point at 8B/1T tokens is on the order of $10^5$ GPU
 - **Theory: NYU / AI2 / Harvard** — circuit-complexity characterizations of SSMs and of attention-augmented recurrences; the natural next result is a separation as a function of attention-layer count.
 - **Distillation route** — converting trained transformers to hybrids at several $\rho$ values (MOHAWK, Mamba-in-the-Llama) is two orders of magnitude cheaper than pretraining and is being used as a proxy for the pretraining sweep. Whether the proxy is faithful is itself unestablished.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** does $\rho^\*$ shift with scale?
@@ -119,22 +122,24 @@ Third, cost. A single $\rho$ point at 8B/1T tokens is on the order of $10^5$ GPU
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
-- **[SOTA]** Opher Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — arXiv:2403.19887
-- **[SOTA]** Liliang Ren et al. *Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling.* ICLR, 2025. — arXiv:2406.07522
-- **[SOTA]** Soham De et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
-- **[SOTA]** NVIDIA. *Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models.* 2025. — arXiv:2504.03624
-- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Method]** Simran Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Method]** Simran Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — arXiv:2402.18668
-- **[Method]** Michael Poli et al. *Mechanistic Design and Scaling of Hybrid Architectures.* 2024. — arXiv:2403.17844
-- **[Method]** Junxiong Wang et al. *The Mamba in the Llama: Distilling and Accelerating Hybrid Models.* NeurIPS, 2024. — arXiv:2408.15237
-- **[Related]** Xin Dong et al. *Hymba: A Hybrid-head Architecture for Small Language Models.* ICLR, 2025. — arXiv:2411.13676
-- **[Related]** Paolo Glorioso et al. *Zamba: A Compact 7B SSM Hybrid Model.* 2024. — arXiv:2405.16712
-- **[Related]** MiniMax. *MiniMax-01: Scaling Foundation Models with Lightning Attention.* 2025. — arXiv:2501.08313
+- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA]** Opher Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — [arXiv:2403.19887](https://arxiv.org/abs/2403.19887)
+- **[SOTA]** Liliang Ren et al. *Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling.* ICLR, 2025. — [arXiv:2406.07522](https://arxiv.org/abs/2406.07522)
+- **[SOTA]** Soham De et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[SOTA]** NVIDIA. *Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models.* 2025. — [arXiv:2504.03624](https://arxiv.org/abs/2504.03624)
+- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Method]** Simran Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Method]** Simran Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Method]** Michael Poli et al. *Mechanistic Design and Scaling of Hybrid Architectures.* 2024. — [arXiv:2403.17844](https://arxiv.org/abs/2403.17844)
+- **[Method]** Junxiong Wang et al. *The Mamba in the Llama: Distilling and Accelerating Hybrid Models.* NeurIPS, 2024. — [arXiv:2408.15237](https://arxiv.org/abs/2408.15237) — [DOI](https://doi.org/10.52202/079017-1996)
+- **[Related]** Xin Dong et al. *Hymba: A Hybrid-head Architecture for Small Language Models.* ICLR, 2025. — [arXiv:2411.13676](https://arxiv.org/abs/2411.13676)
+- **[Related]** Paolo Glorioso et al. *Zamba: A Compact 7B SSM Hybrid Model.* 2024. — [arXiv:2405.16712](https://arxiv.org/abs/2405.16712)
+- **[Related]** MiniMax. *MiniMax-01: Scaling Foundation Models with Lightning Attention.* 2025. — [arXiv:2501.08313](https://arxiv.org/abs/2501.08313)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

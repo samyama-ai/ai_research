@@ -4,10 +4,11 @@ title: "Multi-Agent Debate Versus Equal-Compute Single-Model Sampling"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Agent Debate Versus Equal-Compute Single-Model Sampling
@@ -104,6 +105,8 @@ The obstruction is **confounded measurement compounded by a moving control arm**
 - **Heterogeneous ensembles and routing.** Replacing self-debate with mixed-model committees, where diversity is architectural rather than sampled. Reported gains here are ensembling, not debate.
 - **Debate on top of reasoning-RL models.** Whether MAD adds anything over a model already trained to produce long self-checking chains is the live question; early reports suggest sharply diminished returns. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two open-weights models per class — one instruction-tuned (Llama-3.3-70B-class), one reasoning-trained (R1-distill-70B-class). Four task sets: GSM8K (saturating), MATH-500 (hard, verifiable), GPQA-Diamond (knowledge-bound), and one information-asymmetric set (QuALITY with the passage hidden from the judge). $\ge 500$ questions each, 5 seeds.
@@ -121,19 +124,21 @@ The obstruction is **confounded measurement compounded by a moving control arm**
 
 ## 9. Key References
 
-- **[Foundational]** Du, Li, Torralba, Tenenbaum, Mordatch. *Improving Factuality and Reasoning in Language Models through Multiagent Debate.* ICML, 2024. — arXiv:2305.14325
-- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
-- **[Foundational]** Irving, Christiano, Amodei. *AI Safety via Debate.* 2018. — arXiv:1805.00899
-- **[SOTA / negative result]** Smit, Duckworth, Grinsztajn, Barrett, Pretorius. *Should We Be Going MAD? A Look at Multi-Agent Debate Strategies for LLMs.* ICML, 2024. — arXiv:2311.17371
-- **[SOTA / negative result]** Wang, Wang, Wang, Zhao, Chen, Zhang, Chang. *Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?* ACL, 2024. — arXiv:2402.18272
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Khan, Hughes, Valentine, Ruis, Sachan, Radhakrishnan, Grefenstette, Bowman, Rocktäschel, Perez. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* ICML, 2024. — arXiv:2402.06782
-- **[Mechanism]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — arXiv:2310.01798
-- **[Mechanism]** Kenton, Siegel, Kramár, Brown-Cohen, Albanie, Bulian, Agarwal, Lindner, Tang, Goodman, Irving. *On Scalable Oversight with Weak LLMs Judging Strong LLMs.* 2024. — arXiv:2407.04622
-- **[Related]** Liang, He, Jiao, Wang, Wang, Wang, Yang, Tu, Shi. *Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate.* EMNLP, 2024. — arXiv:2305.19118
-- **[Related]** Chen, Saha, Bansal. *ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs.* ACL, 2024. — arXiv:2309.13007
-- **[Survey]** Guo, Chen, Wang, Chang, Pei, Yang, Chen, Cheng, Zhang. *Large Language Model based Multi-Agents: A Survey of Progress and Challenges.* IJCAI, 2024. — arXiv:2402.01680
+- **[Foundational]** Du, Li, Torralba, Tenenbaum, Mordatch. *Improving Factuality and Reasoning in Language Models through Multiagent Debate.* ICML, 2024. — [arXiv:2305.14325](https://arxiv.org/abs/2305.14325)
+- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Foundational]** Irving, Christiano, Amodei. *AI Safety via Debate.* 2018. — [arXiv:1805.00899](https://arxiv.org/abs/1805.00899)
+- **[SOTA / negative result]** Smit, Duckworth, Grinsztajn, Barrett, Pretorius. *Should We Be Going MAD? A Look at Multi-Agent Debate Strategies for LLMs.* ICML, 2024. — [arXiv:2311.17371](https://arxiv.org/abs/2311.17371)
+- **[SOTA / negative result]** Wang, Wang, Wang, Zhao, Chen, Zhang, Chang. *Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?* ACL, 2024. — [arXiv:2402.18272](https://arxiv.org/abs/2402.18272) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.331)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Khan, Hughes, Valentine, Ruis, Sachan, Radhakrishnan, Grefenstette, Bowman, Rocktäschel, Perez. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* ICML, 2024. — [arXiv:2402.06782](https://arxiv.org/abs/2402.06782)
+- **[Mechanism]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Mechanism]** Kenton, Siegel, Kramár, Brown-Cohen, Albanie, Bulian, Agarwal, Lindner, Tang, Goodman, Irving. *On Scalable Oversight with Weak LLMs Judging Strong LLMs.* 2024. — [arXiv:2407.04622](https://arxiv.org/abs/2407.04622) — [DOI](https://doi.org/10.52202/079017-2395)
+- **[Related]** Liang, He, Jiao, Wang, Wang, Wang, Yang, Tu, Shi. *Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate.* EMNLP, 2024. — [arXiv:2305.19118](https://arxiv.org/abs/2305.19118) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.992)
+- **[Related]** Chen, Saha, Bansal. *ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs.* ACL, 2024. — [arXiv:2309.13007](https://arxiv.org/abs/2309.13007) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.381)
+- **[Survey]** Guo, Chen, Wang, Chang, Pei, Yang, Chen, Cheng, Zhang. *Large Language Model based Multi-Agents: A Survey of Progress and Challenges.* IJCAI, 2024. — [arXiv:2402.01680](https://arxiv.org/abs/2402.01680)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

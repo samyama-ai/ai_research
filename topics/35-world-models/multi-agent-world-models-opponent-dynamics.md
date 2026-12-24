@@ -4,10 +4,11 @@ title: "Multi-Agent World Models with Opponent Dynamics"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Agent World Models with Opponent Dynamics
@@ -111,21 +112,21 @@ $\rho < 0.7$ with non-overlapping 95% CIs over 5 seeds: opponent structure must 
 
 ## 9. Key References
 
-- **[Foundational]** Bernstein, Givan, Immerman, Zilberstein. *The Complexity of Decentralized Control of Markov Decision Processes.* Mathematics of Operations Research 27(4), 2002.
-- **[Foundational]** Gmytrasiewicz, Doshi. *A Framework for Sequential Planning in Multi-Agent Settings.* JAIR 24, 2005.
-- **[Foundational]** Foerster, Chen, Al-Shedivat, Whiteson, Abbeel, Mordatch. *Learning with Opponent-Learning Awareness.* AAMAS, 2018. — arXiv:1709.04326
-- **[Foundational]** Rabinowitz, Perbet, Song, Zhang, Eslami, Botvinick. *Machine Theory of Mind.* ICML, 2018. — arXiv:1802.07740
-- **[SOTA]** Brown, Bakhtin, Lerer, Gong. *Combining Deep Reinforcement Learning and Search for Imperfect-Information Games.* NeurIPS, 2020. — arXiv:2007.13544
-- **[SOTA]** Schmid, Moravčík, Burch, et al. *Student of Games: A unified learning algorithm for both perfect and imperfect information games.* Science Advances, 2023. — arXiv:2112.03178
-- **[SOTA]** Perolat, De Vylder, Hennes, et al. *Mastering the game of Stratego with model-free multiagent reinforcement learning.* Science 378, 2022.
-- **[SOTA]** Meta FAIR Diplomacy Team (Bakhtin, Brown, Dinan, et al.). *Human-level play in the game of Diplomacy by combining language models with strategic reasoning.* Science 378, 2022.
-- **[SOTA]** Hafner, Pasukonis, Ba, Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025. — arXiv:2301.04104
-- **[SOTA]** Egorov, Shpilman. *Scalable Multi-Agent Model-Based Reinforcement Learning.* AAMAS, 2022.
-- **[Survey]** Bard, Foerster, Chandar, et al. *The Hanabi Challenge: A New Frontier for AI Research.* Artificial Intelligence 280, 2020. — arXiv:1902.00506
-- **[Survey]** Zhang, Yang, Başar. *Multi-Agent Reinforcement Learning: A Selective Overview of Theories and Algorithms.* Handbook of RL and Control, 2021.
-- **[Benchmark]** Agapiou, Vezhnevets, Duéñez-Guzmán, et al. *Melting Pot 2.0.* Technical report, DeepMind, 2022.
-- **[Related]** Hu, Lerer, Cui, Pineda, Brown, Foerster. *Off-Belief Learning.* ICML, 2021. — arXiv:2103.04000
-- **[Related]** Bruce, Dennis, Edwards, et al. *Genie: Generative Interactive Environments.* ICML, 2024. — arXiv:2402.15391
+- **[Foundational]** Bernstein, Givan, Immerman, Zilberstein. *The Complexity of Decentralized Control of Markov Decision Processes.* Mathematics of Operations Research 27(4), 2002 — [DOI](https://doi.org/10.1287/moor.27.4.819.297)
+- **[Foundational]** Gmytrasiewicz, Doshi. *A Framework for Sequential Planning in Multi-Agent Settings.* JAIR 24, 2005 — [DOI](https://doi.org/10.1613/jair.1579)
+- **[Foundational]** Foerster, Chen, Al-Shedivat, Whiteson, Abbeel, Mordatch. *Learning with Opponent-Learning Awareness.* AAMAS, 2018. — [arXiv:1709.04326](https://arxiv.org/abs/1709.04326) — [DOI](https://doi.org/10.65109/hgwa8807)
+- **[Foundational]** Rabinowitz, Perbet, Song, Zhang, Eslami, Botvinick. *Machine Theory of Mind.* ICML, 2018. — [arXiv:1802.07740](https://arxiv.org/abs/1802.07740)
+- **[SOTA]** Brown, Bakhtin, Lerer, Gong. *Combining Deep Reinforcement Learning and Search for Imperfect-Information Games.* NeurIPS, 2020. — [arXiv:2007.13544](https://arxiv.org/abs/2007.13544)
+- **[SOTA]** Schmid, Moravčík, Burch, et al. *Student of Games: A unified learning algorithm for both perfect and imperfect information games.* Science Advances, 2023. — [arXiv:2112.03178](https://arxiv.org/abs/2112.03178) — [DOI](https://doi.org/10.1126/sciadv.adg3256)
+- **[SOTA]** Perolat, De Vylder, Hennes, et al. *Mastering the game of Stratego with model-free multiagent reinforcement learning.* Science 378, 2022 — [DOI](https://doi.org/10.1126/science.add4679)
+- **[SOTA]** Meta FAIR Diplomacy Team (Bakhtin, Brown, Dinan, et al.). *Human-level play in the game of Diplomacy by combining language models with strategic reasoning.* Science 378, 2022 — [DOI](https://doi.org/10.1126/science.ade9097)
+- **[SOTA]** Hafner, Pasukonis, Ba, Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025. — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- **[SOTA]** Egorov, Shpilman. *Scalable Multi-Agent Model-Based Reinforcement Learning.* AAMAS, 2022 — [DOI](https://doi.org/10.65109/zyeh4087)
+- **[Survey]** Bard, Foerster, Chandar, et al. *The Hanabi Challenge: A New Frontier for AI Research.* Artificial Intelligence 280, 2020. — [arXiv:1902.00506](https://arxiv.org/abs/1902.00506) — [DOI](https://doi.org/10.1016/j.artint.2019.103216)
+- **[Survey]** Zhang, Yang, Başar. *Multi-Agent Reinforcement Learning: A Selective Overview of Theories and Algorithms.* Handbook of RL and Control, 2021 — [DOI](https://doi.org/10.1007/978-3-030-60990-0_12)
+- **[Benchmark]** Agapiou, Vezhnevets, Duéñez-Guzmán, et al. *Melting Pot 2.0.* Technical report, DeepMind, 2022 — [arXiv:2211.13746](https://arxiv.org/abs/2211.13746)
+- **[Related]** Hu, Lerer, Cui, Pineda, Brown, Foerster. *Off-Belief Learning.* ICML, 2021. — [arXiv:2103.04000](https://arxiv.org/abs/2103.04000)
+- **[Related]** Bruce, Dennis, Edwards, et al. *Genie: Generative Interactive Environments.* ICML, 2024. — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
 
 ## 10. Worked Example
 

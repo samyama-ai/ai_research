@@ -4,10 +4,11 @@ title: "Linear Representation of Values in Activations"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Linear Representation of Values in Activations
@@ -99,6 +100,8 @@ The second obstruction: there is no ground truth to appeal to. For "Paris is in 
 - **MIT (Tegmark group)** — geometry of truth, non-linear feature manifolds.
 - **Pluralistic alignment (AI2, Oxford: Sorensen, Kirk et al.)** — value taxonomies and disagreement-aware preference data; mostly behavioural, increasingly paired with representational probes *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **The transfer test that nobody has run at agentic scale.**
@@ -113,19 +116,21 @@ Cost estimate: ~$3$–$5$k GPU-hours on 8×H100, dominated by 500 episodes × 3 
 
 ## 9. Key References
 
-- **[Foundational]** Nelson Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022.
-- **[Foundational]** Kiho Park, Yo Joong Choe, Victor Veitch. *The Linear Representation Hypothesis and the Geometry of Large Language Models.* ICML, 2024. — arXiv:2311.03658
-- **[SOTA]** Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[SOTA]** Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — arXiv:2306.03341
-- **[SOTA]** Nora Belrose, David Schneider-Joseph, Shauli Ravfogel, Ryan Cotterell, Edward Raff, Stella Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS, 2023. — arXiv:2306.03819
-- **[Method]** Andy Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* Preprint, 2023. — arXiv:2310.01405
-- **[Method]** Nina Rimsky, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, Alexander Matt Turner. *Steering Llama 2 via Contrastive Activation Addition.* ACL, 2024. — arXiv:2312.06681
-- **[Negative result]** Daniel Tan, David Chanin, Aengus Lynch, Dimitrios Kanoulas, Brooks Paige, Adrià Garriga-Alonso, Robert Kirk. *Analysing the Generalisation and Reliability of Steering Vectors.* NeurIPS, 2024.
-- **[Negative result]** Zhengxuan Wu, Aryaman Arora, Atticus Geiger, Zheng Wang, Jing Huang, Dan Jurafsky, Christopher D. Manning, Christopher Potts. *AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders.* 2025.
-- **[Evidence against strict linearity]** Joshua Engels, Eric J. Michaud, Isaac Liao, Wes Gurnee, Max Tegmark. *Not All Language Model Features Are Linear.* 2024. — arXiv:2405.14860
-- **[Empirical]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM Representations of True/False Datasets.* COLM, 2024. — arXiv:2310.06824
+- **[Foundational]** Nelson Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[Foundational]** Kiho Park, Yo Joong Choe, Victor Veitch. *The Linear Representation Hypothesis and the Geometry of Large Language Models.* ICML, 2024. — [arXiv:2311.03658](https://arxiv.org/abs/2311.03658)
+- **[SOTA]** Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[SOTA]** Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — [arXiv:2306.03341](https://arxiv.org/abs/2306.03341) — [DOI](https://doi.org/10.52202/075280-1797)
+- **[SOTA]** Nora Belrose, David Schneider-Joseph, Shauli Ravfogel, Ryan Cotterell, Edward Raff, Stella Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS, 2023. — [arXiv:2306.03819](https://arxiv.org/abs/2306.03819) — [DOI](https://doi.org/10.52202/075280-2884)
+- **[Method]** Andy Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* Preprint, 2023. — [arXiv:2310.01405](https://arxiv.org/abs/2310.01405)
+- **[Method]** Nina Rimsky, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, Alexander Matt Turner. *Steering Llama 2 via Contrastive Activation Addition.* ACL, 2024. — [arXiv:2312.06681](https://arxiv.org/abs/2312.06681)
+- **[Negative result]** Daniel Tan, David Chanin, Aengus Lynch, Dimitrios Kanoulas, Brooks Paige, Adrià Garriga-Alonso, Robert Kirk. *Analysing the Generalisation and Reliability of Steering Vectors.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4417)
+- **[Negative result]** Zhengxuan Wu, Aryaman Arora, Atticus Geiger, Zheng Wang, Jing Huang, Dan Jurafsky, Christopher D. Manning, Christopher Potts. *AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders.* 2025 — [arXiv:2501.17148](https://arxiv.org/abs/2501.17148)
+- **[Evidence against strict linearity]** Joshua Engels, Eric J. Michaud, Isaac Liao, Wes Gurnee, Max Tegmark. *Not All Language Model Features Are Linear.* 2024. — [arXiv:2405.14860](https://arxiv.org/abs/2405.14860)
+- **[Empirical]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM Representations of True/False Datasets.* COLM, 2024. — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
 - **[Survey/behavioural]** Saffron Huang et al. *Values in the Wild: Discovering and Analyzing Values in Real-World Language Model Interactions.* Anthropic, 2025.
-- **[Context]** Taylor Sorensen et al. *A Roadmap to Pluralistic Alignment.* ICML, 2024.
+- **[Context]** Taylor Sorensen et al. *A Roadmap to Pluralistic Alignment.* ICML, 2024 — [arXiv:2402.05070](https://arxiv.org/abs/2402.05070)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Calibration of Chain-of-Thought Reasoning Traces"
 topic: 33-uncertainty-calibration
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration of Chain-of-Thought Reasoning Traces
@@ -100,6 +101,8 @@ Compounding it:
 - **Conformal prediction over generations** (Stanford, CMU) — distribution-free coverage on answer sets; gives marginal, not conditional, guarantees.
 - *(frontier — verify)* Internal-state probes reading a "correctness" direction from residual activations mid-trace, reported to beat verbalized confidence; independent replication across model families is thin.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does extended RL-trained reasoning improve calibration, or only accuracy?
@@ -114,22 +117,24 @@ Compounding it:
 
 ## 9. Key References
 
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Foundational]** Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Method]** Wang et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
-- **[Method]** Kuhn, Gal, Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — arXiv:2302.09664
-- **[SOTA]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024.
-- **[SOTA]** Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Xiong et al. *Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs.* ICLR, 2024. — arXiv:2306.13063
-- **[Method]** Tian et al. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023. — arXiv:2305.14975
-- **[Critique]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Critique]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — arXiv:2307.13702
-- **[Critique]** Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[Theory]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[Theory]** Gupta, Podkopaev, Ramdas. *Distribution-free binary classification: prediction sets, confidence intervals and calibration.* NeurIPS, 2020.
-- **[Theory]** Perdomo, Zrnic, Mendler-Dünner, Hardt. *Performative Prediction.* ICML, 2020. — arXiv:2002.06673
-- **[Survey]** Geng et al. *A Survey of Confidence Estimation and Calibration in Large Language Models.* NAACL, 2024.
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Foundational]** Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Method]** Wang et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Method]** Kuhn, Gal, Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — [arXiv:2302.09664](https://arxiv.org/abs/2302.09664)
+- **[SOTA]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[SOTA]** Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Xiong et al. *Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs.* ICLR, 2024. — [arXiv:2306.13063](https://arxiv.org/abs/2306.13063)
+- **[Method]** Tian et al. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023. — [arXiv:2305.14975](https://arxiv.org/abs/2305.14975)
+- **[Critique]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Critique]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Critique]** Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[Theory]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Theory]** Gupta, Podkopaev, Ramdas. *Distribution-free binary classification: prediction sets, confidence intervals and calibration.* NeurIPS, 2020 — [arXiv:2006.10564](https://arxiv.org/abs/2006.10564)
+- **[Theory]** Perdomo, Zrnic, Mendler-Dünner, Hardt. *Performative Prediction.* ICML, 2020. — [arXiv:2002.06673](https://arxiv.org/abs/2002.06673)
+- **[Survey]** Geng et al. *A Survey of Confidence Estimation and Calibration in Large Language Models.* NAACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.naacl-long.366)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

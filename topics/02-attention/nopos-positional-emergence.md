@@ -4,10 +4,11 @@ title: "Positional Information Emergence Without Explicit Encoding"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Positional Information Emergence Without Explicit Encoding
@@ -91,14 +92,14 @@ Cost: about $2 \times 2.5 \times 10^{21}$ FLOPs, roughly 4k A100-days total. Wit
 
 ## 9. Key References
 
-- **[Foundational]** Adi Haviv, Ori Ram, Ofir Press, Peter Izsak, Omer Levy. *Transformer Language Models without Positional Encodings Still Learn Positional Information.* Findings of EMNLP, 2022. — arXiv:2203.16634
-- **[Foundational]** Ta-Chung Chi, Ting-Han Fan, Alexander I. Rudnicky, Peter J. Ramadge. *Latent Positional Information is in the Self-Attention Variance of Transformer Language Models Without Positional Embeddings.* ACL (short), 2023.
-- **[SOTA]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS, 2023. — arXiv:2305.19466
-- **[SOTA]** Yongchao Zhou, Uri Alon, Xinyun Chen, Xuezhi Wang, Rishabh Agarwal, Denny Zhou. *Transformers Can Achieve Length Generalization But Not Robustly.* 2024. — arXiv:2402.09371
-- **[Analysis]** Federico Barbero, Alex Vitvitskyi, Christos Perivolaropoulos, Razvan Pascanu, Petar Veličković. *Round and Round We Go! What Makes Rotary Positional Encodings Useful?* 2024. — arXiv:2410.06205
-- **[Method]** Olga Golovneva, Tianlu Wang, Jason Weston, Sainbayar Sukhbaatar. *Contextual Position Encoding: Learning to Count What's Important.* 2024. — arXiv:2405.18719
-- **[Theory]** Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR, 2024. — arXiv:2310.16028
-- **[Related]** Md Amirul Islam, Sen Jia, Neil D. B. Bruce. *How Much Position Information Do Convolutional Neural Networks Encode?* ICLR, 2020. — the same emergence phenomenon from zero-padding rather than causal masking.
+- **[Foundational]** Adi Haviv, Ori Ram, Ofir Press, Peter Izsak, Omer Levy. *Transformer Language Models without Positional Encodings Still Learn Positional Information.* Findings of EMNLP, 2022. — [arXiv:2203.16634](https://arxiv.org/abs/2203.16634) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.99)
+- **[Foundational]** Ta-Chung Chi, Ting-Han Fan, Alexander I. Rudnicky, Peter J. Ramadge. *Latent Positional Information is in the Self-Attention Variance of Transformer Language Models Without Positional Embeddings.* ACL (short), 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-short.102)
+- **[SOTA]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS, 2023. — [arXiv:2305.19466](https://arxiv.org/abs/2305.19466) — [DOI](https://doi.org/10.52202/075280-1082)
+- **[SOTA]** Yongchao Zhou, Uri Alon, Xinyun Chen, Xuezhi Wang, Rishabh Agarwal, Denny Zhou. *Transformers Can Achieve Length Generalization But Not Robustly.* 2024. — [arXiv:2402.09371](https://arxiv.org/abs/2402.09371)
+- **[Analysis]** Federico Barbero, Alex Vitvitskyi, Christos Perivolaropoulos, Razvan Pascanu, Petar Veličković. *Round and Round We Go! What Makes Rotary Positional Encodings Useful?* 2024. — [arXiv:2410.06205](https://arxiv.org/abs/2410.06205)
+- **[Method]** Olga Golovneva, Tianlu Wang, Jason Weston, Sainbayar Sukhbaatar. *Contextual Position Encoding: Learning to Count What's Important.* 2024. — [arXiv:2405.18719](https://arxiv.org/abs/2405.18719)
+- **[Theory]** Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR, 2024. — [arXiv:2310.16028](https://arxiv.org/abs/2310.16028)
+- **[Related]** Md Amirul Islam, Sen Jia, Neil D. B. Bruce. *How Much Position Information Do Convolutional Neural Networks Encode?* ICLR, 2020. — the same emergence phenomenon from zero-padding rather than causal masking — [arXiv:2001.08248](https://arxiv.org/abs/2001.08248)
 
 ## 10. Worked Example
 

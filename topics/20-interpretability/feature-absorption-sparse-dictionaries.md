@@ -4,10 +4,11 @@ title: "Feature Absorption in Sparse Dictionaries"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Feature Absorption in Sparse Dictionaries
@@ -99,6 +100,8 @@ Compute is *not* the obstruction: absorption is visible on GPT-2-small SAEs trai
 - **Parameter decomposition** approaches (Apollo Research) that decompose weights rather than activations, sidestepping the activation-sparsity objective that creates the incentive *(frontier — verify)*.
 - **Open Problems in Mechanistic Interpretability** (Sharkey et al., arXiv:2501.16496, 2025) lists absorption and non-canonicality among the central SAE failures.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)); and Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does reducing absorption buy anything downstream, or is it a metric optimised for its own sake?
@@ -112,18 +115,20 @@ Compute is *not* the obstruction: absorption is visible on GPT-2-small SAEs trai
 ## 9. Key References
 
 - **[Foundational]** Bricken, Templeton, Batson, et al. *Towards Monosemanticity: Decomposing Language Models With Dictionary Learning.* Transformer Circuits Thread, 2023.
-- **[Foundational]** Cunningham, Ewart, Riggs, Huben, Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR 2024. — arXiv:2309.08600
-- **[SOTA / defining paper]** Chanin, Wilken-Smith, Dulka, Bhatnagar, Bloom. *A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders.* 2024. — arXiv:2409.14507
-- **[SOTA / mitigation]** Bussmann, Leask, Nanda. *Learning Multi-Level Features with Matryoshka Sparse Autoencoders.* 2025. — arXiv:2503.17547
-- **[Benchmark]** Karvonen, Rager, Lin, et al. *SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability.* 2025. — arXiv:2503.09532
-- **[Related failure]** Leask, Bussmann, Pearce, Bloom, Nanda, et al. *Sparse Autoencoders Do Not Find Canonical Units of Analysis.* 2025. — arXiv:2502.04878
-- **[Architecture]** Rajamanoharan, Lieberum, Sonnerat, et al. *Jumping Ahead: Improving Reconstruction Fidelity with JumpReLU Sparse Autoencoders.* 2024. — arXiv:2407.14435
-- **[Architecture]** Gao, la Tour, Tillman, et al. *Scaling and Evaluating Sparse Autoencoders.* ICLR 2025. — arXiv:2406.04093
-- **[Artifacts]** Lieberum, Rajamanoharan, Conmy, et al. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* BlackboxNLP 2024. — arXiv:2408.05147
-- **[Negative result]** Wu, Geiger, Arora, et al. *AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders.* 2025. — arXiv:2501.17148
-- **[Theory background]** Spielman, Wang, Wright. *Exact Recovery of Sparsely-Used Dictionaries.* COLT 2012.
+- **[Foundational]** Cunningham, Ewart, Riggs, Huben, Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR 2024. — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[SOTA / defining paper]** Chanin, Wilken-Smith, Dulka, Bhatnagar, Bloom. *A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders.* 2024. — [arXiv:2409.14507](https://arxiv.org/abs/2409.14507) — [DOI](https://doi.org/10.52202/085713-2755)
+- **[SOTA / mitigation]** Bussmann, Leask, Nanda. *Learning Multi-Level Features with Matryoshka Sparse Autoencoders.* 2025. — [arXiv:2503.17547](https://arxiv.org/abs/2503.17547)
+- **[Benchmark]** Karvonen, Rager, Lin, et al. *SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability.* 2025. — [arXiv:2503.09532](https://arxiv.org/abs/2503.09532)
+- **[Related failure]** Leask, Bussmann, Pearce, Bloom, Nanda, et al. *Sparse Autoencoders Do Not Find Canonical Units of Analysis.* 2025. — [arXiv:2502.04878](https://arxiv.org/abs/2502.04878)
+- **[Architecture]** Rajamanoharan, Lieberum, Sonnerat, et al. *Jumping Ahead: Improving Reconstruction Fidelity with JumpReLU Sparse Autoencoders.* 2024. — [arXiv:2407.14435](https://arxiv.org/abs/2407.14435)
+- **[Architecture]** Gao, la Tour, Tillman, et al. *Scaling and Evaluating Sparse Autoencoders.* ICLR 2025. — [arXiv:2406.04093](https://arxiv.org/abs/2406.04093)
+- **[Artifacts]** Lieberum, Rajamanoharan, Conmy, et al. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* BlackboxNLP 2024. — [arXiv:2408.05147](https://arxiv.org/abs/2408.05147)
+- **[Negative result]** Wu, Geiger, Arora, et al. *AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders.* 2025. — [arXiv:2501.17148](https://arxiv.org/abs/2501.17148)
+- **[Theory background]** Spielman, Wang, Wright. *Exact Recovery of Sparsely-Used Dictionaries.* COLT 2012 — [arXiv:1206.5882](https://arxiv.org/abs/1206.5882)
 - **[Theory background]** Donoho, Elad. *Optimally sparse representation in general (nonorthogonal) dictionaries via $\ell_1$ minimization.* PNAS 100(5), 2003.
-- **[Survey]** Sharkey, Chughtai, Batson, et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
+- **[Survey]** Sharkey, Chughtai, Batson, et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

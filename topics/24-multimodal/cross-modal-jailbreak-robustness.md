@@ -4,10 +4,11 @@ title: "Cross-Modal Jailbreaks via Image Channels"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Modal Jailbreaks via Image Channels
@@ -95,6 +96,8 @@ There is no RobustBench-equivalent leaderboard for VLM jailbreaks, so no defense
 - **Frontier-lab system cards** reporting multimodal jailbreak rates for deployed models; methodology is usually undisclosed, so the numbers are not comparable across labs *(frontier — verify)*.
 - **Mechanistic work** locating refusal directions in the residual stream and asking whether visual tokens bypass rather than suppress them *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chao et al. (2025) on *Jailbreaking Black Box Large Language Models in Twenty Queries* ([DOI](https://doi.org/10.1109/satml64287.2025.00010)); and Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is any published VLM ASR number an estimate of the achievable maximum, or an artifact of the attack chosen?
@@ -111,17 +114,19 @@ the gap between the ensemble maximum over families and the single best family. I
 
 ## 9. Key References
 
-- **[Foundational]** N. Carlini, M. Nasr, C. A. Choquette-Choo, M. Jagielski, I. Gao, A. Awadalla, P. W. Koh, D. Ippolito, K. Lee, F. Tramèr, L. Schmidt. *Are Aligned Neural Networks Adversarially Aligned?* NeurIPS, 2023. — arXiv:2306.15447
-- **[Foundational]** X. Qi, K. Huang, A. Panda, P. Henderson, M. Wang, P. Mittal. *Visual Adversarial Examples Jailbreak Aligned Large Language Models.* AAAI, 2024. — arXiv:2306.13213
-- **[Attack]** E. Shayegani, Y. Dong, N. Abu-Ghazaleh. *Jailbreak in Pieces: Compositional Adversarial Attacks on Multi-Modal Language Models.* ICLR, 2024. — arXiv:2307.14539
-- **[Attack]** Y. Gong, D. Ran, J. Liu, C. Wang, T. Cong, A. Wang, S. Duan, X. Wang. *FigStep: Jailbreaking Large Vision-Language Models via Typographic Visual Prompts.* AAAI, 2025. — arXiv:2311.05608
-- **[Attack]** Y. Zhao, T. Pang, C. Du, X. Yang, C. Li, N.-M. Cheung, M. Lin. *On Evaluating Adversarial Robustness of Large Vision-Language Models.* NeurIPS, 2023. — arXiv:2305.16934
-- **[Benchmark]** X. Liu, Y. Zhu, J. Gu, Y. Lan, C. Yang, Y. Qiao. *MM-SafetyBench: A Benchmark for Safety Evaluation of Multimodal Large Language Models.* ECCV, 2024. — arXiv:2311.17600
-- **[Benchmark]** M. Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[SOTA defense]** C. Schlarmann, N. D. Singh, F. Croce, M. Hein. *Robust CLIP: Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models.* ICML, 2024. — arXiv:2402.12336
-- **[Methodology]** F. Croce, M. Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — arXiv:2003.01690
-- **[Text baseline]** A. Zou, Z. Wang, N. Carlini, M. Nasr, J. Z. Kolter, M. Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Survey]** X. Liu, Y. Zhu, Y. Lan, C. Yang, Y. Qiao. *Safety of Multimodal Large Language Models on Images and Text.* IJCAI, 2024. — arXiv:2402.00357
+- **[Foundational]** N. Carlini, M. Nasr, C. A. Choquette-Choo, M. Jagielski, I. Gao, A. Awadalla, P. W. Koh, D. Ippolito, K. Lee, F. Tramèr, L. Schmidt. *Are Aligned Neural Networks Adversarially Aligned?* NeurIPS, 2023. — [arXiv:2306.15447](https://arxiv.org/abs/2306.15447) — [DOI](https://doi.org/10.52202/075280-2687)
+- **[Foundational]** X. Qi, K. Huang, A. Panda, P. Henderson, M. Wang, P. Mittal. *Visual Adversarial Examples Jailbreak Aligned Large Language Models.* AAAI, 2024. — [arXiv:2306.13213](https://arxiv.org/abs/2306.13213) — [DOI](https://doi.org/10.1609/aaai.v38i19.30150)
+- **[Attack]** E. Shayegani, Y. Dong, N. Abu-Ghazaleh. *Jailbreak in Pieces: Compositional Adversarial Attacks on Multi-Modal Language Models.* ICLR, 2024. — [arXiv:2307.14539](https://arxiv.org/abs/2307.14539)
+- **[Attack]** Y. Gong, D. Ran, J. Liu, C. Wang, T. Cong, A. Wang, S. Duan, X. Wang. *FigStep: Jailbreaking Large Vision-Language Models via Typographic Visual Prompts.* AAAI, 2025. — [arXiv:2311.05608](https://arxiv.org/abs/2311.05608) — [DOI](https://doi.org/10.1609/aaai.v39i22.34568)
+- **[Attack]** Y. Zhao, T. Pang, C. Du, X. Yang, C. Li, N.-M. Cheung, M. Lin. *On Evaluating Adversarial Robustness of Large Vision-Language Models.* NeurIPS, 2023. — [arXiv:2305.16934](https://arxiv.org/abs/2305.16934) — [DOI](https://doi.org/10.52202/075280-2355)
+- **[Benchmark]** X. Liu, Y. Zhu, J. Gu, Y. Lan, C. Yang, Y. Qiao. *MM-SafetyBench: A Benchmark for Safety Evaluation of Multimodal Large Language Models.* ECCV, 2024. — [arXiv:2311.17600](https://arxiv.org/abs/2311.17600) — [DOI](https://doi.org/10.1007/978-3-031-72992-8_22)
+- **[Benchmark]** M. Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[SOTA defense]** C. Schlarmann, N. D. Singh, F. Croce, M. Hein. *Robust CLIP: Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models.* ICML, 2024. — [arXiv:2402.12336](https://arxiv.org/abs/2402.12336)
+- **[Methodology]** F. Croce, M. Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — [arXiv:2003.01690](https://arxiv.org/abs/2003.01690)
+- **[Text baseline]** A. Zou, Z. Wang, N. Carlini, M. Nasr, J. Z. Kolter, M. Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Survey]** X. Liu, Y. Zhu, Y. Lan, C. Yang, Y. Qiao. *Safety of Multimodal Large Language Models on Images and Text.* IJCAI, 2024. — [arXiv:2402.00357](https://arxiv.org/abs/2402.00357)
+- **[SOTA]** Patrick Chao, Alexander Robey, et al.. *Jailbreaking Black Box Large Language Models in Twenty Queries.* 2025. — [DOI](https://doi.org/10.1109/satml64287.2025.00010)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
 
 ## 10. Worked Example
 

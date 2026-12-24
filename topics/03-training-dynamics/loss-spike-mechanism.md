@@ -4,10 +4,11 @@ title: "Loss Spike Mechanism and Prevention"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Spike Mechanism and Prevention
@@ -92,6 +93,8 @@ A fourth, softer obstruction: the reported metric is training loss on the consum
 - **Low-precision interaction** — FP8 and MX-format training reintroduce spikes that BF16 recipes had removed; DeepSeek and NVIDIA report per-tensor scaling fixes. *(frontier — verify)*
 - **Reframing spikes as beneficial** — a minority line arguing spike-and-recover improves generalization. Little evidence either way.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is attention-logit growth the *necessary* precursor of spikes at scale, or one of several routes?
@@ -103,17 +106,19 @@ A fourth, softer obstruction: the reported metric is training loss on the consum
 
 ## 9. Key References
 
-- **[Foundational]** Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 24, 2023. — arXiv:2204.02311
-- **[Foundational]** Cohen, Kaur, Li, Kolter, Talwalkar. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR 2021. — arXiv:2103.00065
-- **[SOTA]** Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — arXiv:2309.14322
-- **[SOTA]** Takase, Kiyono, Kobayashi, Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* 2023/2025. — arXiv:2312.16903
-- **[Mechanism]** Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — arXiv:2304.09871
-- **[Mechanism]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — arXiv:2303.06296
-- **[Mechanism]** He, Noci, Paliotta, Schlag, Hofmann. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS 2024.
-- **[Empirical]** Zhang et al. *OPT: Open Pre-trained Transformer Language Models.* 2022 (with the public training logbook). — arXiv:2205.01068
-- **[Empirical]** Zeng et al. *GLM-130B: An Open Bilingual Pre-trained Model.* ICLR 2023. — arXiv:2210.02414
-- **[Empirical]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Method]** Huang et al. *SPAM: Spike-Aware Adam with Momentum Reset for Stable LLM Training.* ICLR 2025.
+- **[Foundational]** Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 24, 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[Foundational]** Cohen, Kaur, Li, Kolter, Talwalkar. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR 2021. — [arXiv:2103.00065](https://arxiv.org/abs/2103.00065)
+- **[SOTA]** Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Takase, Kiyono, Kobayashi, Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* 2023/2025. — [arXiv:2312.16903](https://arxiv.org/abs/2312.16903)
+- **[Mechanism]** Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- **[Mechanism]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Mechanism]** He, Noci, Paliotta, Schlag, Hofmann. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2664)
+- **[Empirical]** Zhang et al. *OPT: Open Pre-trained Transformer Language Models.* 2022 (with the public training logbook). — [arXiv:2205.01068](https://arxiv.org/abs/2205.01068) — [DOI](https://doi.org/10.4230/oasics.slate.2022.19)
+- **[Empirical]** Zeng et al. *GLM-130B: An Open Bilingual Pre-trained Model.* ICLR 2023. — [arXiv:2210.02414](https://arxiv.org/abs/2210.02414)
+- **[Empirical]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Method]** Huang et al. *SPAM: Spike-Aware Adam with Momentum Reset for Stable LLM Training.* ICLR 2025 — [arXiv:2501.06842](https://arxiv.org/abs/2501.06842)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

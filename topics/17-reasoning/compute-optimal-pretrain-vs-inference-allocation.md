@@ -4,10 +4,11 @@ title: "Compute-Optimal Allocation Between Pretraining and Inference-Time Search
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Allocation Between Pretraining and Inference-Time Search
@@ -99,6 +100,8 @@ Three named obstructions.
 - **RL-for-reasoning vs. search substitution:** whether RL-trained long CoT is a cheaper way to buy the same accuracy as parallel search (DeepSeek, Qwen, open replications).
 - **Compound-system scaling:** Chen et al.'s law for number of LLM calls, extended to agent scaffolds.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Muennighoff et al. (2025) on *s1: Simple test-time scaling* ([DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1025)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain a $3\times3$ grid on one corpus: $N \in \{0.5\text{B}, 1.5\text{B}, 7\text{B}\}$, $D \in \{1\times, 4\times, 16\times\}$ Chinchilla-optimal tokens. Total $\approx 5\times10^{22}$ training FLOPs.
@@ -113,16 +116,18 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* ICLR 2025. — arXiv:2408.03314
-- **[SOTA]** Yangzhen Wu, Zhiqing Sun, Shanda Li, Sean Welleck, Yiming Yang. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models.* ICML 2025. — arXiv:2408.00724
-- **[SOTA]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024/2025. — arXiv:2401.00448
-- **[Empirical]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[Empirical]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling $f$Laws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Empirical]** Niklas Muennighoff, Zitong Yang, Weijia Shi, et al. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[Theory]** Lingjiao Chen, Jared Quincy Davis, Boris Hanin, Peter Bailis, Ion Stoica, Matei Zaharia, James Zou. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS 2024.
-- **[Related]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
+- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* ICLR 2025. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Yangzhen Wu, Zhiqing Sun, Shanda Li, Sean Welleck, Yiming Yang. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models.* ICML 2025. — [arXiv:2408.00724](https://arxiv.org/abs/2408.00724)
+- **[SOTA]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024/2025. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Empirical]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[Empirical]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling $f$Laws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Empirical]** Niklas Muennighoff, Zitong Yang, Weijia Shi, et al. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Theory]** Lingjiao Chen, Jared Quincy Davis, Boris Hanin, Peter Bailis, Ion Stoica, Matei Zaharia, James Zou. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS 2024 — [arXiv:2403.02419](https://arxiv.org/abs/2403.02419)
+- **[Related]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Niklas Muennighoff, Zitong Yang, et al.. *s1: Simple test-time scaling.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1025)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Expert Specialization Metric Definition"
 topic: 15-mixture-of-experts
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expert Specialization Metric Definition
@@ -99,6 +100,8 @@ Three named obstructions, all present at once:
 - **Shared-expert / fine-grained designs** (DeepSeek-V3, Qwen MoE) that assume specialization is the objective, making a validated metric a prerequisite for their own design claims.
 - **Synthetic benchmarks with planted skills** as calibration harnesses for $S$ — the natural fix for obstruction 1, not yet standard.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is any published specialization metric stable under the two nuisance parameters it is supposed to ignore?
@@ -110,17 +113,19 @@ Three named obstructions, all present at once:
 
 ## 9. Key References
 
-- **[Foundational]** Robert A. Jacobs, Michael I. Jordan, Steven J. Nowlan, Geoffrey E. Hinton. *Adaptive Mixtures of Local Experts.* Neural Computation 3(1), 1991.
-- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Method]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — arXiv:2101.03961
-- **[Empirical]** Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, William Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[Theory]** Zixiang Chen, Yihe Deng, Yue Wu, Quanquan Gu, Yuanzhi Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS 2022.
-- **[Methodology]** Sarthak Mittal, Yoshua Bengio, Guillaume Lajoie. *Is a Modular Architecture Enough?* NeurIPS 2022. — arXiv:2206.02713
-- **[SOTA]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — arXiv:2401.06066
-- **[Empirical]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Empirical]** Fuzhao Xue, Zian Zheng, Yao Fu, Jinjie Ni, Zangwei Zheng, Wangchunshu Zhou, Yang You. *OpenMoE: An Early Effort on Open Mixture-of-Experts Language Models.* ICML 2024. — arXiv:2402.01739
-- **[Empirical]** Niklas Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Analysis]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — arXiv:2407.06204
+- **[Foundational]** Robert A. Jacobs, Michael I. Jordan, Steven J. Nowlan, Geoffrey E. Hinton. *Adaptive Mixtures of Local Experts.* Neural Computation 3(1), 1991 — [DOI](https://doi.org/10.1162/neco.1991.3.1.79)
+- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Method]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Empirical]** Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, William Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[Theory]** Zixiang Chen, Yihe Deng, Yue Wu, Quanquan Gu, Yuanzhi Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Methodology]** Sarthak Mittal, Yoshua Bengio, Guillaume Lajoie. *Is a Modular Architecture Enough?* NeurIPS 2022. — [arXiv:2206.02713](https://arxiv.org/abs/2206.02713) — [DOI](https://doi.org/10.52202/068431-2084)
+- **[SOTA]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Empirical]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Empirical]** Fuzhao Xue, Zian Zheng, Yao Fu, Jinjie Ni, Zangwei Zheng, Wangchunshu Zhou, Yang You. *OpenMoE: An Early Effort on Open Mixture-of-Experts Language Models.* ICML 2024. — [arXiv:2402.01739](https://arxiv.org/abs/2402.01739)
+- **[Empirical]** Niklas Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Analysis]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

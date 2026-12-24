@@ -4,10 +4,11 @@ title: "Compute-Optimal Embedding Dimension Scaling"
 topic: 07-embeddings
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Embedding Dimension Scaling
@@ -112,16 +113,16 @@ Three specific obstructions, in order of bite:
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* arXiv, 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Yin, Shen. *On the Dimensionality of Word Embedding.* NeurIPS, 2018. — arXiv:1812.04224
-- **[SOTA]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023.
-- **[SOTA]** Tao, Liu, Ni, et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[SOTA]** Kusupati, Bhatt, Rege, et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — arXiv:2205.13147
-- **[Method]** Tay, Dehghani, Rao, et al. *Scale Efficiently: Insights from Pretraining and Finetuning Transformers.* ICLR, 2022. — arXiv:2109.10686
-- **[Theory]** Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-Head Attention Models.* ICML, 2020.
-- **[Method]** Lan, Chen, Goodman, Gimpel, Sharma, Soricut. *ALBERT: A Lite BERT for Self-Supervised Learning of Language Representations.* ICLR, 2020. — arXiv:1909.11942
-- **[Survey/Benchmark]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* arXiv, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Yin, Shen. *On the Dimensionality of Word Embedding.* NeurIPS, 2018. — [arXiv:1812.04224](https://arxiv.org/abs/1812.04224)
+- **[SOTA]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0722)
+- **[SOTA]** Tao, Liu, Ni, et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[SOTA]** Kusupati, Bhatt, Rege, et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — [arXiv:2205.13147](https://arxiv.org/abs/2205.13147) — [DOI](https://doi.org/10.52202/068431-2192)
+- **[Method]** Tay, Dehghani, Rao, et al. *Scale Efficiently: Insights from Pretraining and Finetuning Transformers.* ICLR, 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
+- **[Theory]** Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-Head Attention Models.* ICML, 2020 — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- **[Method]** Lan, Chen, Goodman, Gimpel, Sharma, Soricut. *ALBERT: A Lite BERT for Self-Supervised Learning of Language Representations.* ICLR, 2020. — [arXiv:1909.11942](https://arxiv.org/abs/1909.11942)
+- **[Survey/Benchmark]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
 
 ## 10. Worked Example
 

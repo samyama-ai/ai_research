@@ -4,10 +4,11 @@ title: "Optimal Chunking Granularity for Dense Retrieval"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Chunking Granularity for Dense Retrieval
@@ -99,6 +100,8 @@ No published method predicts granularity from corpus statistics without running 
 - **Learned/adaptive granularity.** Mix-of-Granularity-style routers that select a granularity per query. *(frontier — verify: reported gains are small and single-corpus.)*
 - **Evaluation reform.** Interest in token-budget-normalised retrieval metrics is visible in workshop discussion but no adopted benchmark. This is the gap that would unblock the rest.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does chunking policy matter once the comparison is normalised to a fixed retrieved-token budget?
@@ -115,19 +118,21 @@ Estimated cost: ~8 embedding passes over 500k passages plus reader inference on 
 
 ## 9. Key References
 
-- **[Foundational]** J. Callan. *Passage-Level Evidence in Document Retrieval.* SIGIR, 1994.
-- **[Foundational]** M. Kaszkiel, J. Zobel. *Passage Retrieval Revisited.* SIGIR, 1997.
-- **[Foundational]** V. Karpukhin, B. Oğuz, S. Min, P. Lewis, L. Wu, S. Edunov, D. Chen, W. Yih. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP, 2020. — arXiv:2004.04906
-- **[Foundational]** P. Lewis et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS, 2020. — arXiv:2005.11401
-- **[SOTA]** T. Chen, H. Wang, S. Chen, W. Yu, K. Ma, X. Zhao, H. Zhang, D. Yu. *Dense X Retrieval: What Retrieval Granularity Should We Use?* EMNLP, 2024. — arXiv:2312.06648
-- **[SOTA]** P. Sarthi, S. Abdullah, A. Tuli, S. Khanna, A. Goldie, C. D. Manning. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval.* ICLR, 2024. — arXiv:2401.18059
-- **[SOTA]** M. Günther et al. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models.* 2024. — arXiv:2409.04701
-- **[SOTA]** O. Khattab, M. Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — arXiv:2004.12832
-- **[Negative result]** R. Qu, R. Tu, F. S. Bao. *Is Semantic Chunking Worth the Computational Cost?* 2024. (arXiv preprint; identifier omitted as uncertain.)
-- **[Evaluation]** N. Thakur, N. Reimers, A. Rücklé, A. Srivastava, I. Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Evaluation]** N. F. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, P. Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Domain]** A. J. Yepes, Y. You, J. Milczek, S. Laverde, R. Li. *Financial Report Chunking for Effective Retrieval Augmented Generation.* 2024. — arXiv:2402.05131
-- **[Survey]** Y. Gao, Y. Xiong, X. Gao, K. Jia, J. Pan, Y. Bi, Y. Dai, J. Sun, H. Wang. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — arXiv:2312.10997
+- **[Foundational]** J. Callan. *Passage-Level Evidence in Document Retrieval.* SIGIR, 1994 — [DOI](https://doi.org/10.5555/188490.188589)
+- **[Foundational]** M. Kaszkiel, J. Zobel. *Passage Retrieval Revisited.* SIGIR, 1997 — [DOI](https://doi.org/10.1145/258525.258561)
+- **[Foundational]** V. Karpukhin, B. Oğuz, S. Min, P. Lewis, L. Wu, S. Edunov, D. Chen, W. Yih. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP, 2020. — [arXiv:2004.04906](https://arxiv.org/abs/2004.04906) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.550)
+- **[Foundational]** P. Lewis et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS, 2020. — [arXiv:2005.11401](https://arxiv.org/abs/2005.11401)
+- **[SOTA]** T. Chen, H. Wang, S. Chen, W. Yu, K. Ma, X. Zhao, H. Zhang, D. Yu. *Dense X Retrieval: What Retrieval Granularity Should We Use?* EMNLP, 2024. — [arXiv:2312.06648](https://arxiv.org/abs/2312.06648) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.845)
+- **[SOTA]** P. Sarthi, S. Abdullah, A. Tuli, S. Khanna, A. Goldie, C. D. Manning. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval.* ICLR, 2024. — [arXiv:2401.18059](https://arxiv.org/abs/2401.18059)
+- **[SOTA]** M. Günther et al. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models.* 2024. — [arXiv:2409.04701](https://arxiv.org/abs/2409.04701)
+- **[SOTA]** O. Khattab, M. Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — [arXiv:2004.12832](https://arxiv.org/abs/2004.12832)
+- **[Negative result]** R. Qu, R. Tu, F. S. Bao. *Is Semantic Chunking Worth the Computational Cost?* 2024. (arXiv preprint; identifier omitted as uncertain.) — [arXiv:2410.13070](https://arxiv.org/abs/2410.13070)
+- **[Evaluation]** N. Thakur, N. Reimers, A. Rücklé, A. Srivastava, I. Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Evaluation]** N. F. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, P. Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Domain]** A. J. Yepes, Y. You, J. Milczek, S. Laverde, R. Li. *Financial Report Chunking for Effective Retrieval Augmented Generation.* 2024. — [arXiv:2402.05131](https://arxiv.org/abs/2402.05131)
+- **[Survey]** Y. Gao, Y. Xiong, X. Gao, K. Jia, J. Pan, Y. Bi, Y. Dai, J. Sun, H. Wang. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — [arXiv:2312.10997](https://arxiv.org/abs/2312.10997)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Diffusion Loss Weighting and Likelihood Versus Sample Quality"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Diffusion Loss Weighting and Likelihood Versus Sample Quality
@@ -88,6 +89,8 @@ Three named obstructions.
 - **Perceptual-space objectives.** Training in latent/perceptual spaces where the $\sigma$-axis is closer to perceptual scale, making the trade-off geometry different. Active in the video/image generation groups. *(frontier — verify)*
 - **Metric replacement.** DINOv2-feature FID and human-preference models (from the Stein et al. line) as the quality axis — a prerequisite for settling the measurement variant.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)); and Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)).
+
 ## 8. Concrete Next Experiment
 
 **The frontier sweep with $p(\sigma)$ decoupled from $w(\sigma)$.**
@@ -100,20 +103,22 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS 2020. — arXiv:2006.11239
-- **[Foundational]** Song, Sohl-Dickstein, Kingma, Kumar, Ermon, Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — arXiv:2011.13456
-- **[Theory]** Song, Durkan, Murray, Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS 2021. — arXiv:2101.09258
-- **[Theory]** Kingma, Salimans, Poole, Ho. *Variational Diffusion Models.* NeurIPS 2021. — arXiv:2107.00630
-- **[SOTA / theory]** Kingma, Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023. — arXiv:2303.00848
-- **[SOTA]** Karras, Aittala, Aila, Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — arXiv:2206.00364
-- **[SOTA]** Karras, Aittala, Lehtinen, Hellsten, Aila, Laine. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR 2024. — arXiv:2312.02696
-- **[SOTA]** Hang, Gu, Li, Chen, et al. *Efficient Diffusion Training via Min-SNR Weighting Strategy.* ICCV 2023. — arXiv:2303.09556
-- **[Method]** Nichol, Dhariwal. *Improved Denoising Diffusion Probabilistic Models.* ICML 2021. — arXiv:2102.09672
-- **[Method]** Salimans, Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR 2022. — arXiv:2202.00512
-- **[Method]** Esser, Kulal, Blattmann, et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML 2024. — arXiv:2403.03206
-- **[Evaluation]** Theis, van den Oord, Bethge. *A Note on the Evaluation of Generative Models.* ICLR 2016. — arXiv:1511.01844
-- **[Evaluation]** Kynkäänniemi, Karras, Aittala, Aila, Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023. — arXiv:2203.06026
-- **[Evaluation]** Stein, Cresswell, Hosseinzadeh, et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023. — arXiv:2306.04675
+- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Song, Sohl-Dickstein, Kingma, Kumar, Ermon, Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[Theory]** Song, Durkan, Murray, Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS 2021. — [arXiv:2101.09258](https://arxiv.org/abs/2101.09258)
+- **[Theory]** Kingma, Salimans, Poole, Ho. *Variational Diffusion Models.* NeurIPS 2021. — [arXiv:2107.00630](https://arxiv.org/abs/2107.00630)
+- **[SOTA / theory]** Kingma, Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023. — [arXiv:2303.00848](https://arxiv.org/abs/2303.00848) — [DOI](https://doi.org/10.52202/075280-2858)
+- **[SOTA]** Karras, Aittala, Aila, Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[SOTA]** Karras, Aittala, Lehtinen, Hellsten, Aila, Laine. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR 2024. — [arXiv:2312.02696](https://arxiv.org/abs/2312.02696) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02282)
+- **[SOTA]** Hang, Gu, Li, Chen, et al. *Efficient Diffusion Training via Min-SNR Weighting Strategy.* ICCV 2023. — [arXiv:2303.09556](https://arxiv.org/abs/2303.09556) — [DOI](https://doi.org/10.1109/iccv51070.2023.00684)
+- **[Method]** Nichol, Dhariwal. *Improved Denoising Diffusion Probabilistic Models.* ICML 2021. — [arXiv:2102.09672](https://arxiv.org/abs/2102.09672)
+- **[Method]** Salimans, Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR 2022. — [arXiv:2202.00512](https://arxiv.org/abs/2202.00512)
+- **[Method]** Esser, Kulal, Blattmann, et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
+- **[Evaluation]** Theis, van den Oord, Bethge. *A Note on the Evaluation of Generative Models.* ICLR 2016. — [arXiv:1511.01844](https://arxiv.org/abs/1511.01844)
+- **[Evaluation]** Kynkäänniemi, Karras, Aittala, Aila, Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023. — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[Evaluation]** Stein, Cresswell, Hosseinzadeh, et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023. — [arXiv:2306.04675](https://arxiv.org/abs/2306.04675) — [DOI](https://doi.org/10.52202/075280-0165)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Decision-Theoretic Calibration Sufficiency"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decision-Theoretic Calibration Sufficiency
@@ -98,6 +99,8 @@ The specific obstruction is **an evaluation that does not measure what it names,
 - **LLM-specific decision calibration** *(frontier — verify)*: applying these conditions to verbalised confidence and to agentic tool-use decisions, where the action set is large and implicit. Claimed gains here are almost entirely benchmark numbers with no regret measurement.
 - **Distributional shift certificates** *(frontier — verify)*: conformal-style wrappers that preserve a decision-calibration guarantee under bounded shift.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does enforcing $\mathcal{L}_K$-decision calibration reduce realised swap regret beyond what temperature scaling achieves, on a task with real asymmetric costs?
@@ -111,18 +114,19 @@ The specific obstruction is **an evaluation that does not measure what it names,
 ## 9. Key References
 
 - **[Foundational]** Hébert-Johnson, Kim, Reingold, Rothblum. *Multicalibration: Calibration for the (Computationally-Identifiable) Masses.* ICML 2018.
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — arXiv:1706.04599
-- **[SOTA]** Zhao, Ma, Ermon. *Calibrating Predictions to Decisions: A Novel Approach to Multi-Class Calibration.* NeurIPS 2021. — arXiv:2107.05719
-- **[SOTA]** Gopalan, Kalai, Reingold, Sharan, Wieder. *Omnipredictors.* ITCS 2022. — arXiv:2109.05389
-- **[SOTA]** Kleinberg, Paes Leme, Schneider, Teng. *U-Calibration: Forecasting for an Unknown Agent.* COLT/NeurIPS-era work, 2023.
-- **[SOTA]** Hu, Wu. *Calibration Error for Decision Making.* FOCS 2024.
-- **[SOTA]** Błasiok, Gopalan, Hu, Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023.
-- **[Established]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — arXiv:1909.10155
-- **[Established]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating Model Calibration in Classification.* AISTATS 2019.
-- **[Established]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran, Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS 2021.
-- **[Established]** Qiao, Valiant. *Stronger Calibration Lower Bounds via Sidestepping.* STOC 2021.
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[SOTA]** Zhao, Ma, Ermon. *Calibrating Predictions to Decisions: A Novel Approach to Multi-Class Calibration.* NeurIPS 2021. — [arXiv:2107.05719](https://arxiv.org/abs/2107.05719)
+- **[SOTA]** Gopalan, Kalai, Reingold, Sharan, Wieder. *Omnipredictors.* ITCS 2022. — [arXiv:2109.05389](https://arxiv.org/abs/2109.05389) — [DOI](https://doi.org/10.4230/lipics.forc.2025.7)
+- **[SOTA]** Kleinberg, Paes Leme, Schneider, Teng. *U-Calibration: Forecasting for an Unknown Agent.* COLT/NeurIPS-era work, 2023 — [arXiv:2307.00168](https://arxiv.org/abs/2307.00168)
+- **[SOTA]** Hu, Wu. *Calibration Error for Decision Making.* FOCS 2024 — [DOI](https://doi.org/10.2139/ssrn.7591299)
+- **[SOTA]** Błasiok, Gopalan, Hu, Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023 — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[Established]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Established]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating Model Calibration in Classification.* AISTATS 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Established]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran, Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS 2021 — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[Established]** Qiao, Valiant. *Stronger Calibration Lower Bounds via Sidestepping.* STOC 2021 — [DOI](https://doi.org/10.1145/3406325.3451050)
 - **[Related]** Sahoo, Zhao, Chen, Ermon. *Reliable Decisions with Threshold Calibration.* NeurIPS 2021.
-- **[Survey]** Silva Filho, Song, Perello-Nieto, Santos-Rodriguez, Kull, Flach. *Classifier Calibration: A Survey on How to Assess and Improve Predicted Class Probabilities.* Machine Learning, 2023.
+- **[Survey]** Silva Filho, Song, Perello-Nieto, Santos-Rodriguez, Kull, Flach. *Classifier Calibration: A Survey on How to Assess and Improve Predicted Class Probabilities.* Machine Learning, 2023 — [DOI](https://doi.org/10.1007/s10994-023-06336-7)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

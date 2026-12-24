@@ -4,10 +4,11 @@ title: "Fine-Tuning on Unfamiliar Facts Induces Hallucination"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fine-Tuning on Unfamiliar Facts Induces Hallucination
@@ -95,6 +96,8 @@ Compute is not the obstruction at 7B; it is at 70B+ with a five-point $\alpha$-s
 - **Latent-vs-elicited knowledge.** Work separating what a model contains from what it emits (sample-and-rerank gaps, probing) attacks the measurement block directly; Gekhman and colleagues have pushed here since the 2024 paper. *(frontier — verify)*
 - **RL-era restatement.** Whether the SFT result survives when post-training is RLVR is being probed by several groups; no published $\alpha$-sweep. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalai et al. (2026) on *Evaluating large language models for accuracy incentivizes hallucinations* ([DOI](https://doi.org/10.1038/s41586-026-10549-w)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided.** Is the degradation *behavioral guessing* or *knowledge displacement*?
@@ -111,15 +114,16 @@ Cost estimate: ~$45$ fine-tuning runs; feasible on 8×H100 for the 8B leg, a mul
 
 ## 9. Key References
 
-- **[SOTA]** Zorik Gekhman, Gal Yona, Roee Aharoni, Matan Eyal, Amir Feder, Roi Reichart, Jonathan Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP 2024. — arXiv:2405.05904
-- **[SOTA]** Katie Kang, Eric Wallace, Claire Tomlin, Aviral Kumar, Sergey Levine. *Unfamiliar Finetuning Examples Control How Language Models Hallucinate.* NAACL 2025. — arXiv:2403.05612
-- **[Foundational]** Gaurav Ghosal, Tatsunori Hashimoto, Aditi Raghunathan. *Understanding Finetuning for Factual Knowledge Extraction.* ICML 2024. — arXiv:2406.14785
-- **[Foundational]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC 2024. — arXiv:2311.14648
-- **[Foundational]** Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[Foundational]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[SOTA]** Hanning Zhang, Shizhe Diao, Yong Lin, Yi R. Fung, Qing Han, Hanze Dong, Manan Shah, Tong Zhang, Heng Ji. *R-Tuning: Instructing Large Language Models to Say 'I Don't Know'.* NAACL 2024 (Outstanding Paper). — arXiv:2311.09677
-- **[Foundational]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Survey]** Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong, Zhangyin Feng, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, Ting Liu. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
+- **[SOTA]** Zorik Gekhman, Gal Yona, Roee Aharoni, Matan Eyal, Amir Feder, Roi Reichart, Jonathan Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP 2024. — [arXiv:2405.05904](https://arxiv.org/abs/2405.05904) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.444)
+- **[SOTA]** Katie Kang, Eric Wallace, Claire Tomlin, Aviral Kumar, Sergey Levine. *Unfamiliar Finetuning Examples Control How Language Models Hallucinate.* NAACL 2025. — [arXiv:2403.05612](https://arxiv.org/abs/2403.05612)
+- **[Foundational]** Gaurav Ghosal, Tatsunori Hashimoto, Aditi Raghunathan. *Understanding Finetuning for Factual Knowledge Extraction.* ICML 2024. — [arXiv:2406.14785](https://arxiv.org/abs/2406.14785)
+- **[Foundational]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Foundational]** Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[Foundational]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[SOTA]** Hanning Zhang, Shizhe Diao, Yong Lin, Yi R. Fung, Qing Han, Hanze Dong, Manan Shah, Tong Zhang, Heng Ji. *R-Tuning: Instructing Large Language Models to Say 'I Don't Know'.* NAACL 2024 (Outstanding Paper). — [arXiv:2311.09677](https://arxiv.org/abs/2311.09677)
+- **[Foundational]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Survey]** Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong, Zhangyin Feng, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, Ting Liu. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, et al.. *Evaluating large language models for accuracy incentivizes hallucinations.* 2026. — [DOI](https://doi.org/10.1038/s41586-026-10549-w)
 
 ## 10. Worked Example
 

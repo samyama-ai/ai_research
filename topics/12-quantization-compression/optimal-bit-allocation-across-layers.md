@@ -4,10 +4,11 @@ title: "Optimal Bit Allocation Across Layers"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Bit Allocation Across Layers
@@ -95,6 +96,8 @@ The specific obstruction is **non-identifiability of per-layer sensitivity plus 
 - **Rotation-first pipelines** (QuaRot, SpinQuant): incoherence processing flattens outliers, which flattens the sensitivity spread and shrinks the headroom for allocation. If rotations equalize layers, optimal allocation converges to uniform — a live hypothesis, not established.
 - **Learned/differentiable allocation** (successors to DNAS, Wu et al. 2018) is largely dormant for LLMs: too expensive, and the surrogate problem is unfixed.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Ashkboos et al. (2024) on *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs* ([DOI](https://doi.org/10.52202/079017-3180)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B and Qwen2.5-7B (two families). 224 quantizable linear tensors each. Budget: $\bar b = 4.00$ **effective** bits, verified by checkpoint bytes / parameter count, $\pm 0.02$.
@@ -112,21 +115,23 @@ The specific obstruction is **non-identifiability of per-layer sensitivity plus 
 
 ## 9. Key References
 
-- **[Foundational]** T. Cover, J. Thomas. *Elements of Information Theory*, 2nd ed. Wiley, 2006. — reverse water-filling for parallel Gaussian sources, Ch. 10.
+- **[Foundational]** T. Cover, J. Thomas. *Elements of Information Theory*, 2nd ed. Wiley, 2006. — reverse water-filling for parallel Gaussian sources, Ch. 10 — [DOI](https://doi.org/10.1002/047174882x)
 - **[Foundational]** Y. LeCun, J. Denker, S. Solla. *Optimal Brain Damage.* NeurIPS, 1989.
-- **[Foundational]** Z. Dong, Z. Yao, A. Gholami, M. Mahoney, K. Keutzer. *HAWQ: Hessian AWare Quantization of Neural Networks with Mixed-Precision.* ICCV, 2019. — arXiv:1905.03696
-- **[Foundational]** Z. Dong, Z. Yao, Y. Cai, D. Arfeen, A. Gholami, M. Mahoney, K. Keutzer. *HAWQ-V2: Hessian Aware trace-Weighted Quantization of Neural Networks.* NeurIPS, 2020. — arXiv:1911.03852
-- **[Foundational]** K. Wang, Z. Liu, Y. Lin, J. Lin, S. Han. *HAQ: Hardware-Aware Automated Quantization with Mixed Precision.* CVPR, 2019. — arXiv:1811.08886
-- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** J. Lin, J. Tang, H. Tang, S. Yang, W.-M. Chen, W.-C. Wang, G. Xiao, X. Dang, C. Gan, S. Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** T. Dettmers, R. Svirschevski, V. Egiazarian, D. Kuznedelev, E. Frantar, S. Ashkboos, A. Borzunov, T. Hoefler, D. Alistarh. *SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression.* 2023. — arXiv:2306.03078
-- **[SOTA]** V. Egiazarian, A. Panferov, D. Kuznedelev, E. Frantar, A. Babenko, D. Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — arXiv:2401.06118
+- **[Foundational]** Z. Dong, Z. Yao, A. Gholami, M. Mahoney, K. Keutzer. *HAWQ: Hessian AWare Quantization of Neural Networks with Mixed-Precision.* ICCV, 2019. — [arXiv:1905.03696](https://arxiv.org/abs/1905.03696) — [DOI](https://doi.org/10.1109/iccv.2019.00038)
+- **[Foundational]** Z. Dong, Z. Yao, Y. Cai, D. Arfeen, A. Gholami, M. Mahoney, K. Keutzer. *HAWQ-V2: Hessian Aware trace-Weighted Quantization of Neural Networks.* NeurIPS, 2020. — [arXiv:1911.03852](https://arxiv.org/abs/1911.03852)
+- **[Foundational]** K. Wang, Z. Liu, Y. Lin, J. Lin, S. Han. *HAQ: Hardware-Aware Automated Quantization with Mixed Precision.* CVPR, 2019. — [arXiv:1811.08886](https://arxiv.org/abs/1811.08886) — [DOI](https://doi.org/10.1109/cvpr.2019.00881)
+- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** J. Lin, J. Tang, H. Tang, S. Yang, W.-M. Chen, W.-C. Wang, G. Xiao, X. Dang, C. Gan, S. Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** T. Dettmers, R. Svirschevski, V. Egiazarian, D. Kuznedelev, E. Frantar, S. Ashkboos, A. Borzunov, T. Hoefler, D. Alistarh. *SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression.* 2023. — [arXiv:2306.03078](https://arxiv.org/abs/2306.03078)
+- **[SOTA]** V. Egiazarian, A. Panferov, D. Kuznedelev, E. Frantar, A. Babenko, D. Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — [arXiv:2401.06118](https://arxiv.org/abs/2401.06118)
 - **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024.
-- **[SOTA]** S. Kim, C. Hooper, A. Gholami, Z. Dong, X. Li, S. Shen, M. Mahoney, K. Keutzer. *SqueezeLLM: Dense-and-Sparse Quantization.* ICML, 2024. — arXiv:2306.07629
-- **[SOTA]** T. Kumar, Z. Ankner, B. Spector, B. Bordelon, N. Muennighoff, M. Paul, C. Pehlevan, C. Ré, A. Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[Survey]** M. Nagel, M. Fournarakis, R. A. Amjad, Y. Bondarenko, M. van Baalen, T. Blankevoort. *A White Paper on Neural Network Quantization.* Qualcomm AI Research, 2021. — arXiv:2106.08295
-- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — arXiv:2103.13630
+- **[SOTA]** S. Kim, C. Hooper, A. Gholami, Z. Dong, X. Li, S. Shen, M. Mahoney, K. Keutzer. *SqueezeLLM: Dense-and-Sparse Quantization.* ICML, 2024. — [arXiv:2306.07629](https://arxiv.org/abs/2306.07629)
+- **[SOTA]** T. Kumar, Z. Ankner, B. Spector, B. Bordelon, N. Muennighoff, M. Paul, C. Pehlevan, C. Ré, A. Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Survey]** M. Nagel, M. Fournarakis, R. A. Amjad, Y. Bondarenko, M. van Baalen, T. Blankevoort. *A White Paper on Neural Network Quantization.* Qualcomm AI Research, 2021. — [arXiv:2106.08295](https://arxiv.org/abs/2106.08295)
+- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Saleh Ashkboos, Amirkeivan Mohtashami, et al.. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* 2024. — [DOI](https://doi.org/10.52202/079017-3180)
 
 ## 10. Worked Example
 

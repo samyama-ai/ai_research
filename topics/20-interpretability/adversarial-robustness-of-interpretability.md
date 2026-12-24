@@ -4,10 +4,11 @@ title: "Adversarial Robustness of Interpretability Methods"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adversarial Robustness of Interpretability Methods
@@ -106,6 +107,8 @@ Assumptions, and which fail:
 - **Unfaithfulness of chain-of-thought under perturbation** — Turpin et al. (NeurIPS 2023) show biasing features change CoT-stated reasons without being mentioned; the model-channel attack for verbal explanations. Active at NYU/Anthropic.
 - **Feature-visualization unreliability** — Geirhos et al., *Don't trust your eyes* (2023), constructs networks whose visualizations are arbitrary.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lyu et al. (2024) on *Towards Faithful Model Explanation in NLP: A Survey* ([DOI](https://doi.org/10.1162/coli_a_00511)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does an explanation shift of a given size change what an auditor decides?
@@ -120,20 +123,21 @@ Assumptions, and which fail:
 
 ## 9. Key References
 
-- **[Foundational]** Ghorbani, Abid, Zou. *Interpretation of Neural Networks Is Fragile.* AAAI, 2019. — arXiv:1710.10547
-- **[Foundational]** Adebayo, Gilmer, Muelly, Goodfellow, Hardt, Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — arXiv:1810.03292
-- **[Foundational]** Kindermans, Hooker, Adebayo, Alber, Schütt, Dähne, Erhan, Kim. *The (Un)reliability of Saliency Methods.* Explainable AI (Springer LNCS), 2019. — arXiv:1711.00867
-- **[SOTA — attack]** Dombrowski, Alber, Anders, Ackermann, Müller, Kessel. *Explanations Can Be Manipulated and Geometry Is to Blame.* NeurIPS, 2019. — arXiv:1906.07983
-- **[SOTA — attack]** Heo, Joo, Moon. *Fooling Neural Network Interpretations via Adversarial Model Manipulation.* NeurIPS, 2019. — arXiv:1902.02041
-- **[SOTA — attack]** Slack, Hilgard, Jia, Singh, Lakkaraju. *Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods.* AIES, 2020. — arXiv:1911.02508
-- **[SOTA — defense]** Chen, Wu, Rastogi, Liang, Jha. *Robust Attribution Regularization.* NeurIPS, 2019. — arXiv:1905.09957
-- **[SOTA — defense]** Wang, Wang, Ramkumar, Mardziel, Fredrikson, Datta. *Smoothed Geometry for Robust Attribution.* NeurIPS, 2020.
-- **[SOTA — certification]** Wicker, Heo, Costabello, Weller. *Robust Explanation Constraints for Neural Networks.* ICLR, 2023.
-- **[Related]** Anders, Pasliev, Dombrowski, Müller, Kessel. *Fairwashing Explanations with Off-Manifold Detergent.* ICML, 2020. — arXiv:2007.09969
-- **[Related]** Aïvodji, Arai, Fortineau, Gambs, Hara, Tapp. *Fairwashing: the Risk of Rationalization.* ICML, 2019.
-- **[Related]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[Related]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Survey]** Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
+- **[Foundational]** Ghorbani, Abid, Zou. *Interpretation of Neural Networks Is Fragile.* AAAI, 2019. — [arXiv:1710.10547](https://arxiv.org/abs/1710.10547) — [DOI](https://doi.org/10.1609/aaai.v33i01.33013681)
+- **[Foundational]** Adebayo, Gilmer, Muelly, Goodfellow, Hardt, Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — [arXiv:1810.03292](https://arxiv.org/abs/1810.03292)
+- **[Foundational]** Kindermans, Hooker, Adebayo, Alber, Schütt, Dähne, Erhan, Kim. *The (Un)reliability of Saliency Methods.* Explainable AI (Springer LNCS), 2019. — [arXiv:1711.00867](https://arxiv.org/abs/1711.00867) — [DOI](https://doi.org/10.1007/978-3-030-28954-6_14)
+- **[SOTA — attack]** Dombrowski, Alber, Anders, Ackermann, Müller, Kessel. *Explanations Can Be Manipulated and Geometry Is to Blame.* NeurIPS, 2019. — [arXiv:1906.07983](https://arxiv.org/abs/1906.07983)
+- **[SOTA — attack]** Heo, Joo, Moon. *Fooling Neural Network Interpretations via Adversarial Model Manipulation.* NeurIPS, 2019. — [arXiv:1902.02041](https://arxiv.org/abs/1902.02041)
+- **[SOTA — attack]** Slack, Hilgard, Jia, Singh, Lakkaraju. *Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods.* AIES, 2020. — [arXiv:1911.02508](https://arxiv.org/abs/1911.02508)
+- **[SOTA — defense]** Chen, Wu, Rastogi, Liang, Jha. *Robust Attribution Regularization.* NeurIPS, 2019. — [arXiv:1905.09957](https://arxiv.org/abs/1905.09957)
+- **[SOTA — defense]** Wang, Wang, Ramkumar, Mardziel, Fredrikson, Datta. *Smoothed Geometry for Robust Attribution.* NeurIPS, 2020 — [arXiv:2006.06643](https://arxiv.org/abs/2006.06643)
+- **[SOTA — certification]** Wicker, Heo, Costabello, Weller. *Robust Explanation Constraints for Neural Networks.* ICLR, 2023 — [arXiv:2212.08507](https://arxiv.org/abs/2212.08507)
+- **[Related]** Anders, Pasliev, Dombrowski, Müller, Kessel. *Fairwashing Explanations with Off-Manifold Detergent.* ICML, 2020. — [arXiv:2007.09969](https://arxiv.org/abs/2007.09969)
+- **[Related]** Aïvodji, Arai, Fortineau, Gambs, Hara, Tapp. *Fairwashing: the Risk of Rationalization.* ICML, 2019 — [arXiv:1901.09749](https://arxiv.org/abs/1901.09749)
+- **[Related]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[Related]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Survey]** Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[SOTA]** Qing Lyu, Marianna Apidianaki, Chris Callison-Burch. *Towards Faithful Model Explanation in NLP: A Survey.* 2024. — [DOI](https://doi.org/10.1162/coli_a_00511)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Early Fusion versus Late Fusion at Scale"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Early Fusion versus Late Fusion at Scale
@@ -100,6 +101,8 @@ Secondary obstruction: cost. Resolving an exponent difference of $\Delta\alpha \
 - **Hybrid objectives** — Transfusion-style models combining next-token prediction on text with diffusion on continuous image latents. These sit between the two families and make the loss-comparability problem worse, not better.
 - **Any-to-any and audio/video extension** — whether the early-fusion advantage grows with the number of modalities (more encoders to amortize) is being asked but not yet answered with matched-compute arms *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Six points per arm on a log-spaced compute ladder: $N \in \{0.5, 1, 3, 8, 15, 30\}$B, each trained Chinchilla-optimally ($D \approx 20N$), on one frozen data mixture (say 60% text / 40% interleaved image-text), one shared BPE text tokenizer, and one shared image representation for both arms — e.g. the same VQ tokenizer, used as input to the early-fusion trunk and as the target for the late-fusion arm's projector. Two seeds at the three smallest points to estimate fit noise. Total $\approx 3\times10^{23}$ FLOPs per arm.
@@ -114,18 +117,20 @@ with a bootstrap 95% CI on held-out $L_{\text{text}}$ (the only cross-family-com
 
 ## 9. Key References
 
-- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Alec Radford, Jong Wook Kim, Chris Hallacy, et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
-- **[Foundational]** Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — arXiv:2204.14198
-- **[SOTA]** Mustafa Shukor, Enrico Fini, Victor Guilherme Turrisi da Costa, Matthieu Cord, Joshua Susskind, Alaaeldin El-Nouby. *Scaling Laws for Native Multimodal Models.* Apple, 2025. (identifier omitted — verify before citing)
-- **[SOTA]** Chameleon Team (Meta FAIR). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
-- **[SOTA]** Xi Victoria Lin, Akshat Shrivastava, Liang Luo, et al. *MoMa: Efficient Early-Fusion Pre-training with Mixture of Modality-Aware Experts.* 2024. — arXiv:2407.21770
-- **[SOTA]** Chunting Zhou, Lili Yu, Arun Babu, et al. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* ICLR, 2025. — arXiv:2408.11039
-- **[Ablation]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What matters when building vision-language models?* NeurIPS, 2024. — arXiv:2405.02246
-- **[Empirical]** Mehdi Cherti, Romain Beaumont, Ross Wightman, et al. *Reproducible scaling laws for contrastive language-image learning.* CVPR, 2023. — arXiv:2212.07143
-- **[Survey]** Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML, 2023. — arXiv:2301.12597
-- **[Survey]** Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee. *Visual Instruction Tuning.* NeurIPS, 2023. — arXiv:2304.08485
+- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Alec Radford, Jong Wook Kim, Chris Hallacy, et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Foundational]** Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[SOTA]** Mustafa Shukor, Enrico Fini, Victor Guilherme Turrisi da Costa, Matthieu Cord, Joshua Susskind, Alaaeldin El-Nouby. *Scaling Laws for Native Multimodal Models.* Apple, 2025. (identifier omitted — verify before citing) — [DOI](https://doi.org/10.1109/iccv51701.2025.00009)
+- **[SOTA]** Chameleon Team (Meta FAIR). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[SOTA]** Xi Victoria Lin, Akshat Shrivastava, Liang Luo, et al. *MoMa: Efficient Early-Fusion Pre-training with Mixture of Modality-Aware Experts.* 2024. — [arXiv:2407.21770](https://arxiv.org/abs/2407.21770)
+- **[SOTA]** Chunting Zhou, Lili Yu, Arun Babu, et al. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* ICLR, 2025. — [arXiv:2408.11039](https://arxiv.org/abs/2408.11039)
+- **[Ablation]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What matters when building vision-language models?* NeurIPS, 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[Empirical]** Mehdi Cherti, Romain Beaumont, Ross Wightman, et al. *Reproducible scaling laws for contrastive language-image learning.* CVPR, 2023. — [arXiv:2212.07143](https://arxiv.org/abs/2212.07143) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00276)
+- **[Survey]** Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML, 2023. — [arXiv:2301.12597](https://arxiv.org/abs/2301.12597)
+- **[Survey]** Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee. *Visual Instruction Tuning.* NeurIPS, 2023. — [arXiv:2304.08485](https://arxiv.org/abs/2304.08485)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

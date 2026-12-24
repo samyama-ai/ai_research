@@ -4,10 +4,11 @@ title: "Editing Facts the Model Never Knew"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Facts the Model Never Knew
@@ -88,6 +89,8 @@ with $k_*$ the layer-$\ell$ key at the last subject token, averaged over random 
 - **Editor evaluation reform** — matched-control designs and cross-lingual/multi-hop consistency suites (Zhejiang / EasyEdit group, Geva's group at Tel Aviv). *(frontier — verify)*
 - Claims that in-context or LoRA-based insertion closes the gap at 70B scale are circulating but I have not seen a matched-control ablation. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** GPT-J-6B and Llama-3-8B (both with open checkpoints and known cutoffs). $|\mathcal{U}| = 500$ facts about entities whose Wikipedia page first appeared after the cutoff (ECBD construction), verified Unknown by SliCK at $m=4$, $k=16$, $\tau=0.5$. $|\mathcal{K}| = 500$ facts verified Known, matched one-to-one on relation, object type, and subject subword count.
@@ -104,21 +107,23 @@ Secondary readout: $\rho = (k_*^\top C^{-1} k')/(k_*^\top C^{-1} k_*)$ averaged 
 
 ## 9. Key References
 
-- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[SOTA]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[SOTA]** Hartvigsen, Sankaranarayanan, Palangi, Kim, Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023. — arXiv:2211.11031
-- **[Key evidence]** Gekhman, Yona, Aharoni, Eyal, Feder, Reichart, Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP 2024. — arXiv:2405.05904
-- **[Key evidence]** Allen-Zhu, Li. *Physics of Language Models: Part 3.1, Knowledge Storage and Extraction.* ICML 2024. — arXiv:2309.14316
-- **[Key evidence]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Evaluation]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — arXiv:2307.12976
-- **[Evaluation]** Zhong, Wu, Manning, Potts, Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP 2023. — arXiv:2305.14795
-- **[Evaluation]** Hoelscher-Obermaier, Persson, Kran, Konstas, Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023.
-- **[Unknown entities]** Onoe, Zhang, Choi, Durrett. *Entity Cloze By Date: What LMs Know About Unseen Entities.* Findings of NAACL 2022. — arXiv:2205.02832
-- **[Unknown entities]** Onoe, Zhang, Padmanabhan, Durrett, Choi. *Can LMs Learn New Entities from Descriptions? Challenges in Propagating Injected Knowledge.* ACL 2023.
-- **[Propagation]** Padmanabhan, Onoe, Zhang, Durrett, Choi. *Propagating Knowledge Updates to LMs Through Distillation.* NeurIPS 2023.
-- **[Degradation]** Gupta, Rao, Anumanchipalli. *Model Editing at Scale Leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024.
-- **[Method]** Mitchell, Lin, Bosselut, Finn, Manning. *Fast Model Editing at Scale.* ICLR 2022. — arXiv:2110.11309
-- **[Survey]** Yao, Wang, Tian, Cheng, Xi, Deng, Chen, Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — arXiv:2305.13172
+- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[SOTA]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Hartvigsen, Sankaranarayanan, Palangi, Kim, Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023. — [arXiv:2211.11031](https://arxiv.org/abs/2211.11031) — [DOI](https://doi.org/10.52202/075280-2079)
+- **[Key evidence]** Gekhman, Yona, Aharoni, Eyal, Feder, Reichart, Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP 2024. — [arXiv:2405.05904](https://arxiv.org/abs/2405.05904) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.444)
+- **[Key evidence]** Allen-Zhu, Li. *Physics of Language Models: Part 3.1, Knowledge Storage and Extraction.* ICML 2024. — [arXiv:2309.14316](https://arxiv.org/abs/2309.14316) — [DOI](https://doi.org/10.2139/ssrn.5250633)
+- **[Key evidence]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Evaluation]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Evaluation]** Zhong, Wu, Manning, Potts, Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP 2023. — [arXiv:2305.14795](https://arxiv.org/abs/2305.14795) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[Evaluation]** Hoelscher-Obermaier, Persson, Kran, Konstas, Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Unknown entities]** Onoe, Zhang, Choi, Durrett. *Entity Cloze By Date: What LMs Know About Unseen Entities.* Findings of NAACL 2022. — [arXiv:2205.02832](https://arxiv.org/abs/2205.02832) — [DOI](https://doi.org/10.18653/v1/2022.findings-naacl.52)
+- **[Unknown entities]** Onoe, Zhang, Padmanabhan, Durrett, Choi. *Can LMs Learn New Entities from Descriptions? Challenges in Propagating Injected Knowledge.* ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-long.300)
+- **[Propagation]** Padmanabhan, Onoe, Zhang, Durrett, Choi. *Propagating Knowledge Updates to LMs Through Distillation.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-2041)
+- **[Degradation]** Gupta, Rao, Anumanchipalli. *Model Editing at Scale Leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Method]** Mitchell, Lin, Bosselut, Finn, Manning. *Fast Model Editing at Scale.* ICLR 2022. — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[Survey]** Yao, Wang, Tian, Cheng, Xi, Deng, Chen, Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
 
 ## 10. Worked Example
 

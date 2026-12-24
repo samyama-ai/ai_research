@@ -4,10 +4,11 @@ title: "Transfer Scaling Law for Fine-Tuning"
 topic: 10-scaling-laws
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Transfer Scaling Law for Fine-Tuning
@@ -103,6 +104,8 @@ The specific obstruction is **non-identifiability of $(E, B, \beta)$ over the sw
 - **PEFT-aware laws** treating LoRA rank as a capacity variable alongside $N$. Active at Meta AI, Google DeepMind, and Databricks/Mosaic. *(frontier — verify)*
 - **RL/post-training compute laws** — whether the same transfer form covers preference optimization and RLVR. Early, contested. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the fine-tuning-data exponent $\beta$ invariant to base model scale, or does it drift?
@@ -115,18 +118,20 @@ Secondary readout: $\hat{D}_T$ from the from-scratch inversion versus $D_T$ pred
 
 ## 9. Key References
 
-- **[Foundational]** Hernandez, D., Kaplan, J., Henighan, T., McCandlish, S. *Scaling Laws for Transfer.* arXiv preprint, 2021. — arXiv:2102.01293
-- **[Foundational]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan, J. et al. *Scaling Laws for Neural Language Models.* arXiv preprint, 2020. — arXiv:2001.08361
-- **[SOTA]** Zhang, B. et al. *When Scaling Meets LLM Finetuning: The Effect of Data, Model and Finetuning Method.* ICLR, 2024. — arXiv:2402.17193
-- **[SOTA]** Isik, B., Ponomareva, N., Hazimeh, H., Paparas, D., Vassilvitskii, S., Koyejo, S. *Scaling Laws for Downstream Task Performance in Machine Translation.* ICLR, 2025. — arXiv:2402.04177
-- **[SOTA]** Lin, H. et al. *Selecting Large Language Model to Fine-tune via Rectified Scaling Law.* ICML, 2024. — arXiv:2402.02314
-- **[SOTA]** Biderman, D. et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[Method]** Hu, E. J. et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Method]** Muennighoff, N. et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Method]** Ruan, Y., Maddison, C. J., Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[Theory]** Bahri, Y., Dyer, E., Kaplan, J., Lee, J., Sharma, U. *Explaining Neural Scaling Laws.* PNAS, 2024. — arXiv:2102.06701
-- **[Context]** Zhou, C. et al. *LIMA: Less Is More for Alignment.* NeurIPS, 2023. — arXiv:2305.11206
+- **[Foundational]** Hernandez, D., Kaplan, J., Henighan, T., McCandlish, S. *Scaling Laws for Transfer.* arXiv preprint, 2021. — [arXiv:2102.01293](https://arxiv.org/abs/2102.01293)
+- **[Foundational]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan, J. et al. *Scaling Laws for Neural Language Models.* arXiv preprint, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Zhang, B. et al. *When Scaling Meets LLM Finetuning: The Effect of Data, Model and Finetuning Method.* ICLR, 2024. — [arXiv:2402.17193](https://arxiv.org/abs/2402.17193)
+- **[SOTA]** Isik, B., Ponomareva, N., Hazimeh, H., Paparas, D., Vassilvitskii, S., Koyejo, S. *Scaling Laws for Downstream Task Performance in Machine Translation.* ICLR, 2025. — [arXiv:2402.04177](https://arxiv.org/abs/2402.04177)
+- **[SOTA]** Lin, H. et al. *Selecting Large Language Model to Fine-tune via Rectified Scaling Law.* ICML, 2024. — [arXiv:2402.02314](https://arxiv.org/abs/2402.02314)
+- **[SOTA]** Biderman, D. et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Method]** Hu, E. J. et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Method]** Muennighoff, N. et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Method]** Ruan, Y., Maddison, C. J., Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[Theory]** Bahri, Y., Dyer, E., Kaplan, J., Lee, J., Sharma, U. *Explaining Neural Scaling Laws.* PNAS, 2024. — [arXiv:2102.06701](https://arxiv.org/abs/2102.06701) — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Context]** Zhou, C. et al. *LIMA: Less Is More for Alignment.* NeurIPS, 2023. — [arXiv:2305.11206](https://arxiv.org/abs/2305.11206) — [DOI](https://doi.org/10.52202/075280-2400)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

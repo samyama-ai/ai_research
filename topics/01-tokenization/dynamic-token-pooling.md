@@ -4,10 +4,11 @@ title: "Dynamic Token Pooling and Boundary Prediction"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dynamic Token Pooling and Boundary Prediction
@@ -120,17 +121,17 @@ with $\rho^\star$ a target rate. Gradients through $b_t$ use Gumbel-sigmoid stra
 
 ## 9. Key References
 
-- **[Foundational]** Nawrot, Tworkowski, Tyrolski, Kaiser, Wu, Szegedy, Michalewski. *Hierarchical Transformers Are More Efficient Language Models.* Findings of NAACL, 2022. — arXiv:2110.13711
-- **[Foundational]** Nawrot, Chorowski, Łańcucki, Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — arXiv:2211.09761
-- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — arXiv:2103.06874
-- **[Foundational]** Tay, Tran, Ruder, Gupta, Chung, Bahri, Qin, Baumgartner, Yu, Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — arXiv:2106.12672
-- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024/2025. — arXiv:2412.09871
+- **[Foundational]** Nawrot, Tworkowski, Tyrolski, Kaiser, Wu, Szegedy, Michalewski. *Hierarchical Transformers Are More Efficient Language Models.* Findings of NAACL, 2022. — [arXiv:2110.13711](https://arxiv.org/abs/2110.13711) — [DOI](https://doi.org/10.18653/v1/2022.findings-naacl.117)
+- **[Foundational]** Nawrot, Chorowski, Łańcucki, Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — [arXiv:2211.09761](https://arxiv.org/abs/2211.09761) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.353)
+- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[Foundational]** Tay, Tran, Ruder, Gupta, Chung, Bahri, Qin, Baumgartner, Yu, Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR, 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024/2025. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
 - **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling (H-Net).* 2025.
-- **[SOTA]** Yu, Simig, Aghajanyan, Zettlemoyer. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
-- **[Control]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS, 2024. — arXiv:2404.14408
-- **[Method]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR, 2017. — arXiv:1611.01144
-- **[Method]** Bengio, Léonard, Courville. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation.* 2013. — arXiv:1308.3432
-- **[Related]** Wang, Gu et al. *MambaByte: Token-free Selective State Space Model.* COLM, 2024. — arXiv:2401.13660
+- **[SOTA]** Yu, Simig, Aghajanyan, Zettlemoyer. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[Control]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS, 2024. — [arXiv:2404.14408](https://arxiv.org/abs/2404.14408) — [DOI](https://doi.org/10.52202/079017-3967)
+- **[Method]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR, 2017. — [arXiv:1611.01144](https://arxiv.org/abs/1611.01144)
+- **[Method]** Bengio, Léonard, Courville. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation.* 2013. — [arXiv:1308.3432](https://arxiv.org/abs/1308.3432)
+- **[Related]** Wang, Gu et al. *MambaByte: Token-free Selective State Space Model.* COLM, 2024. — [arXiv:2401.13660](https://arxiv.org/abs/2401.13660)
 
 ## 10. Worked Example
 

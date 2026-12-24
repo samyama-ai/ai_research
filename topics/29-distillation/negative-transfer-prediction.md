@@ -4,10 +4,11 @@ title: "Negative Transfer Prediction"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Negative Transfer Prediction
@@ -110,22 +111,22 @@ Concretely:
 ## 9. Key References
 
 - **[Foundational]** Rosenstein, Marx, Kaelbling, Dietterich. *To Transfer or Not To Transfer.* NIPS 2005 Workshop on Inductive Transfer.
-- **[Foundational]** Ben-David, Blitzer, Crammer, Kulesza, Pereira, Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010.
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop — arXiv:1503.02531.
-- **[SOTA]** You, Liu, Wang, Long. *LogME: Practical Assessment of Pre-trained Models for Transfer Learning.* ICML 2021 — arXiv:2102.11005.
-- **[SOTA]** Nguyen, Hassner, Seeger, Archambeau. *LEEP: A New Measure to Evaluate Transferability of Learned Representations.* ICML 2020 — arXiv:2002.12462.
-- **[SOTA]** Fifty, Amid, Zhao, Yu, Anil, Finn. *Efficiently Identifying Task Groupings for Multi-Task Learning.* NeurIPS 2021 — arXiv:2109.04617.
-- **[SOTA]** Engstrom, Feldmann, Madry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024 — arXiv:2401.12926.
-- **[Empirical]** Pruksachatkun, Phang, Liu, et al. *Intermediate-Task Transfer Learning with Pretrained Language Models: When and Why Does It Work?* ACL 2020.
-- **[Empirical]** Vu, Wang, Munkhdalai, et al. *Exploring and Predicting Transferability across NLP Tasks.* EMNLP 2020.
-- **[Empirical]** Cho, Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV 2019.
-- **[Empirical]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS 2021 — arXiv:2106.05945.
-- **[Empirical]** Kumar, Raghunathan, Jones, Ma, Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR 2022 — arXiv:2202.10054.
-- **[Empirical]** Hernandez, Kaplan, Henighan, McCandlish. *Scaling Laws for Transfer.* 2021 — arXiv:2102.01293.
+- **[Foundational]** Ben-David, Blitzer, Crammer, Kulesza, Pereira, Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531).
+- **[SOTA]** You, Liu, Wang, Long. *LogME: Practical Assessment of Pre-trained Models for Transfer Learning.* ICML 2021 — [arXiv:2102.11005](https://arxiv.org/abs/2102.11005).
+- **[SOTA]** Nguyen, Hassner, Seeger, Archambeau. *LEEP: A New Measure to Evaluate Transferability of Learned Representations.* ICML 2020 — [arXiv:2002.12462](https://arxiv.org/abs/2002.12462).
+- **[SOTA]** Fifty, Amid, Zhao, Yu, Anil, Finn. *Efficiently Identifying Task Groupings for Multi-Task Learning.* NeurIPS 2021 — [arXiv:2109.04617](https://arxiv.org/abs/2109.04617).
+- **[SOTA]** Engstrom, Feldmann, Madry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024 — [arXiv:2401.12926](https://arxiv.org/abs/2401.12926).
+- **[Empirical]** Pruksachatkun, Phang, Liu, et al. *Intermediate-Task Transfer Learning with Pretrained Language Models: When and Why Does It Work?* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.467)
+- **[Empirical]** Vu, Wang, Munkhdalai, et al. *Exploring and Predicting Transferability across NLP Tasks.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.635)
+- **[Empirical]** Cho, Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV 2019 — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[Empirical]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS 2021 — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945).
+- **[Empirical]** Kumar, Raghunathan, Jones, Ma, Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR 2022 — [arXiv:2202.10054](https://arxiv.org/abs/2202.10054).
+- **[Empirical]** Hernandez, Kaplan, Henighan, McCandlish. *Scaling Laws for Transfer.* 2021 — [arXiv:2102.01293](https://arxiv.org/abs/2102.01293).
 - **[Theory]** Menon, Rawat, Reddi, Kim, Kumar. *A Statistical Perspective on Distillation.* ICML 2021.
-- **[Reliability]** Agostinelli, Pándy, Uijlings, Mensink, Ferrari. *How Stable are Transferability Metrics Evaluations?* ECCV 2022.
-- **[Survey]** Zhang, Deng, Lu, Wu. *A Survey on Negative Transfer.* IEEE/CAA Journal of Automatica Sinica, 2023 — arXiv:2009.00909.
-- **[Survey]** Wang, Dai, Póczos, Carbonell. *Characterizing and Avoiding Negative Transfer.* CVPR 2019 — arXiv:1811.09751.
+- **[Reliability]** Agostinelli, Pándy, Uijlings, Mensink, Ferrari. *How Stable are Transferability Metrics Evaluations?* ECCV 2022 — [DOI](https://doi.org/10.1007/978-3-031-19830-4_18)
+- **[Survey]** Zhang, Deng, Lu, Wu. *A Survey on Negative Transfer.* IEEE/CAA Journal of Automatica Sinica, 2023 — [arXiv:2009.00909](https://arxiv.org/abs/2009.00909) — [DOI](https://doi.org/10.1109/jas.2022.106004)
+- **[Survey]** Wang, Dai, Póczos, Carbonell. *Characterizing and Avoiding Negative Transfer.* CVPR 2019 — [arXiv:1811.09751](https://arxiv.org/abs/1811.09751) — [DOI](https://doi.org/10.1109/cvpr.2019.01155)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Emergence as Metric Artifact"
 topic: 10-scaling-laws
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Emergence as Metric Artifact
@@ -90,6 +91,8 @@ The specific obstruction is **an evaluation that does not measure what it names,
 - Fine-tuning-based early warning: measuring how much task-specific fine-tuning a small model needs to reach a threshold, and extrapolating the "emergence point" (Snell et al., 2024). *(frontier — verify.)*
 - Survey coverage: Berti, Giorgi and Kasneci, *Emergent Abilities in Large Language Models: A Survey* (2025).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train 8 decoder-only models, 20M → 3B non-embedding parameters, spaced $\sim0.36$ dex, Chinchilla-optimal ($\approx 20$ tokens/parameter), identical corpus, identical data order prefix, identical tokenizer. Total $\approx 1.5\times10^{21}$ FLOPs — a few thousand H100-hours.
@@ -102,20 +105,21 @@ The specific obstruction is **an evaluation that does not measure what it names,
 
 ## 9. Key References
 
-- **[Foundational]** Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — arXiv:2206.07682
-- **[SOTA]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023 (Outstanding Paper). — arXiv:2304.15004
-- **[SOTA]** Shengding Hu, Xin Liu, Xu Han, Xinrong Zhang, Chaoqun He, Weilin Zhao, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — arXiv:2310.03262
-- **[SOTA]** Zhengxiao Du, Aohan Zeng, Yuxiao Dong, Jie Tang. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* 2024. — arXiv:2403.15796
-- **[SOTA]** Yangjun Ruan, Chris J. Maddison, Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[Theory]** Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — arXiv:2303.13506
-- **[Mechanism]** Catherine Olsson, Nelson Elhage, Neel Nanda, Nicholas Joseph, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — arXiv:2209.11895
-- **[Benchmark]** Aarohi Srivastava et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — arXiv:2206.04615
-- **[Context]** Deep Ganguli, Danny Hernandez, Liane Lovitt, et al. *Predictability and Surprise in Large Generative Models.* ACM FAccT, 2022. — arXiv:2202.07785
-- **[Related]** Stella Biderman, USVSN Sai Prashanth, Lintang Sutawika, et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- **[Related]** Sheng Lu, Irina Bigoulaeva, Rachneet Sachdeva, Harish Tayyar Madabushi, Iryna Gurevych. *Are Emergent Abilities in Large Language Models just In-Context Learning?* ACL, 2024.
-- **[Related]** Rylan Schaeffer, Hailey Schoelkopf, Brando Miranda, Gabriel Mukobi, Varun Madan, Adam Ibrahim, Herbie Bradley, Stella Biderman, Sanmi Koyejo. *Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?* 2024.
-- **[Survey]** Leonardo Berti, Flavio Giorgi, Gjergji Kasneci. *Emergent Abilities in Large Language Models: A Survey.* 2025.
-- **[Baseline]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
+- **[Foundational]** Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — [arXiv:2206.07682](https://arxiv.org/abs/2206.07682)
+- **[SOTA]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023 (Outstanding Paper). — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[SOTA]** Shengding Hu, Xin Liu, Xu Han, Xinrong Zhang, Chaoqun He, Weilin Zhao, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — [arXiv:2310.03262](https://arxiv.org/abs/2310.03262)
+- **[SOTA]** Zhengxiao Du, Aohan Zeng, Yuxiao Dong, Jie Tang. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* 2024. — [arXiv:2403.15796](https://arxiv.org/abs/2403.15796) — [DOI](https://doi.org/10.52202/079017-1683)
+- **[SOTA]** Yangjun Ruan, Chris J. Maddison, Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[Theory]** Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[Mechanism]** Catherine Olsson, Nelson Elhage, Neel Nanda, Nicholas Joseph, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Benchmark]** Aarohi Srivastava et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — [arXiv:2206.04615](https://arxiv.org/abs/2206.04615)
+- **[Context]** Deep Ganguli, Danny Hernandez, Liane Lovitt, et al. *Predictability and Surprise in Large Generative Models.* ACM FAccT, 2022. — [arXiv:2202.07785](https://arxiv.org/abs/2202.07785) — [DOI](https://doi.org/10.1145/3531146.3533229)
+- **[Related]** Stella Biderman, USVSN Sai Prashanth, Lintang Sutawika, et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- **[Related]** Sheng Lu, Irina Bigoulaeva, Rachneet Sachdeva, Harish Tayyar Madabushi, Iryna Gurevych. *Are Emergent Abilities in Large Language Models just In-Context Learning?* ACL, 2024 — [arXiv:2309.01809](https://arxiv.org/abs/2309.01809)
+- **[Related]** Rylan Schaeffer, Hailey Schoelkopf, Brando Miranda, Gabriel Mukobi, Varun Madan, Adam Ibrahim, Herbie Bradley, Stella Biderman, Sanmi Koyejo. *Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?* 2024 — [arXiv:2406.04391](https://arxiv.org/abs/2406.04391)
+- **[Survey]** Leonardo Berti, Flavio Giorgi, Gjergji Kasneci. *Emergent Abilities in Large Language Models: A Survey.* 2025 — [arXiv:2503.05788](https://arxiv.org/abs/2503.05788)
+- **[Baseline]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

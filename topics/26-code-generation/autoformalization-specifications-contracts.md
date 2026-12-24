@@ -4,10 +4,11 @@ title: "Autoformalization of Informal Specifications into Checkable Contracts"
 topic: 26-code-generation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Autoformalization of Informal Specifications into Checkable Contracts
@@ -90,6 +91,8 @@ Second obstruction: **confounded measurement in the verifier**. A failed Dafny p
 - **Interactive disambiguation.** Systems that ask the author a bounded number of clarifying questions before emitting the contract; almost no quantitative results yet.
 - **Industrial deployment.** AWS (Dafny, Kani), Meta (Infer-adjacent), and Galois-style assurance work on ACSL/Frama-C pipelines *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2026) on *A survey on large language models for software engineering* ([DOI](https://doi.org/10.1007/s11432-025-4670-0)); and Ma et al. (2025) on *SpecGen: Automated Generation of Formal Program Specifications via Large Language Models* ([DOI](https://doi.org/10.1109/icse55347.2025.00129)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any current method produce contracts that are simultaneously sound and discriminating, or does apparent progress come entirely from spec weakening?
@@ -109,17 +112,19 @@ Cost estimate: ~2M output tokens plus ~10 CPU-hours of test execution. Runnable 
 
 ## 9. Key References
 
-- **[Foundational]** Yuhuai Wu, Albert Q. Jiang, Wenda Li, Markus N. Rabe, Charles Staats, Mateja Jamnik, Christian Szegedy. *Autoformalization with Large Language Models.* NeurIPS, 2022. — arXiv:2205.12615
-- **[Foundational]** Zhangir Azerbayev, Bartosz Piotrowski, Hailey Schoelkopf, Edward W. Ayers, Dragomir Radev, Jeremy Avigad. *ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics.* 2023. — arXiv:2302.12433
-- **[SOTA]** Madeline Endres, Sarah Fakhoury, Saikat Chakraborty, Shuvendu K. Lahiri. *Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?* FSE, 2024. — arXiv:2310.01831
-- **[SOTA]** Chuyue Sun, Ying Sheng, Oded Padon, Clark Barrett. *Clover: Closed-Loop Verifiable Code Generation.* SAIV, 2024. — arXiv:2310.17807
-- **[SOTA]** Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, James Noble. *Towards AI-Assisted Synthesis of Verified Dafny Methods.* FSE, 2024.
-- **[Benchmark]** Chloe Loughridge, Qinyi Sun, Seth Ahrenbach, Federico Cassano, Chuyue Sun, Ying Sheng, Anish Mudide, Md Rakib Hossain Misu, Nada Amin, Max Tegmark. *DafnyBench: A Benchmark for Formal Software Verification.* 2024. — arXiv:2406.08467
-- **[Measurement]** Shuvendu K. Lahiri. *Evaluating LLM-driven User-Intent Formalization for Verification-Aware Languages.* 2024. — arXiv:2406.09757
-- **[Method]** Cheng Wen, Jialun Cao, Jie Su, Zhiwu Xu, Shengchao Qin, Mengda He, Haokun Li, Shing-Chi Cheung, Cong Tian. *Enchanting Program Specification Synthesis by Large Language Models Using Static Analysis and Program Verification.* CAV, 2024.
-- **[Method]** Saikat Chakraborty, Shuvendu K. Lahiri, Sarah Fakhoury, Madanlal Musuvathi, Akash Lal, Aseem Rastogi, Aditya Senthilnathan, Rahul Sharma, Nikhil Swamy. *Ranking LLM-Generated Loop Invariants for Program Verification.* Findings of EMNLP, 2023.
-- **[Method]** Matthias Cosler, Christopher Hahn, Daniel Mendoza, Frederik Schmitt, Caroline Trippel. *nl2spec: Interactively Translating Unstructured Natural Language to Temporal Logics with Large Language Models.* CAV, 2023. — arXiv:2303.04864
-- **[Survey]** Xinyi Hou, Yanjie Zhao, Yue Liu, Zhou Yang, Kailong Wang, Li Li, Xiapu Luo, David Lo, John Grundy, Haoyu Wang. *Large Language Models for Software Engineering: A Systematic Literature Review.* ACM TOSEM, 2024.
+- **[Foundational]** Yuhuai Wu, Albert Q. Jiang, Wenda Li, Markus N. Rabe, Charles Staats, Mateja Jamnik, Christian Szegedy. *Autoformalization with Large Language Models.* NeurIPS, 2022. — [arXiv:2205.12615](https://arxiv.org/abs/2205.12615)
+- **[Foundational]** Zhangir Azerbayev, Bartosz Piotrowski, Hailey Schoelkopf, Edward W. Ayers, Dragomir Radev, Jeremy Avigad. *ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics.* 2023. — [arXiv:2302.12433](https://arxiv.org/abs/2302.12433)
+- **[SOTA]** Madeline Endres, Sarah Fakhoury, Saikat Chakraborty, Shuvendu K. Lahiri. *Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?* FSE, 2024. — [arXiv:2310.01831](https://arxiv.org/abs/2310.01831) — [DOI](https://doi.org/10.1145/3660791)
+- **[SOTA]** Chuyue Sun, Ying Sheng, Oded Padon, Clark Barrett. *Clover: Closed-Loop Verifiable Code Generation.* SAIV, 2024. — [arXiv:2310.17807](https://arxiv.org/abs/2310.17807) — [DOI](https://doi.org/10.1007/978-3-031-65112-0_7)
+- **[SOTA]** Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, James Noble. *Towards AI-Assisted Synthesis of Verified Dafny Methods.* FSE, 2024 — [DOI](https://doi.org/10.1145/3643763)
+- **[Benchmark]** Chloe Loughridge, Qinyi Sun, Seth Ahrenbach, Federico Cassano, Chuyue Sun, Ying Sheng, Anish Mudide, Md Rakib Hossain Misu, Nada Amin, Max Tegmark. *DafnyBench: A Benchmark for Formal Software Verification.* 2024. — [arXiv:2406.08467](https://arxiv.org/abs/2406.08467)
+- **[Measurement]** Shuvendu K. Lahiri. *Evaluating LLM-driven User-Intent Formalization for Verification-Aware Languages.* 2024. — [arXiv:2406.09757](https://arxiv.org/abs/2406.09757) — [DOI](https://doi.org/10.34727/2024/isbn.978-3-85448-065-5_19)
+- **[Method]** Cheng Wen, Jialun Cao, Jie Su, Zhiwu Xu, Shengchao Qin, Mengda He, Haokun Li, Shing-Chi Cheung, Cong Tian. *Enchanting Program Specification Synthesis by Large Language Models Using Static Analysis and Program Verification.* CAV, 2024 — [DOI](https://doi.org/10.1007/978-3-031-65630-9_16)
+- **[Method]** Saikat Chakraborty, Shuvendu K. Lahiri, Sarah Fakhoury, Madanlal Musuvathi, Akash Lal, Aseem Rastogi, Aditya Senthilnathan, Rahul Sharma, Nikhil Swamy. *Ranking LLM-Generated Loop Invariants for Program Verification.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.614)
+- **[Method]** Matthias Cosler, Christopher Hahn, Daniel Mendoza, Frederik Schmitt, Caroline Trippel. *nl2spec: Interactively Translating Unstructured Natural Language to Temporal Logics with Large Language Models.* CAV, 2023. — [arXiv:2303.04864](https://arxiv.org/abs/2303.04864)
+- **[Survey]** Xinyi Hou, Yanjie Zhao, Yue Liu, Zhou Yang, Kailong Wang, Li Li, Xiapu Luo, David Lo, John Grundy, Haoyu Wang. *Large Language Models for Software Engineering: A Systematic Literature Review.* ACM TOSEM, 2024 — [DOI](https://doi.org/10.1145/3695988)
+- **[SOTA]** Quanjun Zhang, Chunrong Fang, et al.. *A survey on large language models for software engineering.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4670-0)
+- **[SOTA]** Lezhi Ma, Shangqing Liu, et al.. *SpecGen: Automated Generation of Formal Program Specifications via Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/icse55347.2025.00129)
 
 ## 10. Worked Example
 

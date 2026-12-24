@@ -4,10 +4,11 @@ title: "Hardware-Faithful Compression Benchmarking"
 topic: 12-quantization-compression
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hardware-Faithful Compression Benchmarking
@@ -108,6 +109,8 @@ Secondary: the cost surface is 4-dimensional (hardware × batch × sequence × s
 - **Behavioral divergence metrics** — flip-rate and KL-to-baseline as replacements for aggregate accuracy, following Dutta et al. Not yet standardized.
 - **MLPerf Inference** continues adding LLM workloads with accuracy floors; the open question is whether the research community will adopt its discipline outside of vendor submissions. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **The kernel-parity ablation.**
@@ -119,18 +122,20 @@ Secondary: the cost surface is 4-dimensional (hardware × batch × sequence × s
 
 ## 9. Key References
 
-- **[Foundational]** V. J. Reddi, C. Cheng, D. Kanter, et al. *MLPerf Inference Benchmark.* ISCA, 2020. — arXiv:1911.02549
-- **[Foundational]** D. Blalock, J. J. Gonzalez Ortiz, J. Frankle, J. Guttag. *What is the State of Neural Network Pruning?* MLSys, 2020. — arXiv:2003.03033
-- **[Foundational]** M. Dehghani, A. Arnab, L. Beyer, A. Vaswani, Y. Tay. *The Efficiency Misnomer.* ICLR, 2022. — arXiv:2110.12894
-- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** E. Frantar, R. L. Castro, J. Chen, T. Hoefler, D. Alistarh. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models.* PPoPP, 2025.
-- **[SOTA]** J. Lin, J. Tang, H. Tang, S. Yang, W.-M. Chen, W.-C. Wang, G. Xiao, X. Dang, C. Gan, S. Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Evaluation]** A. Dutta, S. Krishnan, N. Kwatra, R. Ramjee. *Accuracy is Not All You Need.* NeurIPS, 2024. — arXiv:2407.09141
-- **[Systems]** W. Kwon, Z. Li, S. Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Survey]** T. Hoefler, D. Alistarh, T. Ben-Nun, N. Dryden, A. Peste. *Sparsity in Deep Learning: Pruning and Growth for Efficient Inference and Training in Neural Networks.* JMLR 22(241), 2021. — arXiv:2102.00554
-- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. W. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — arXiv:2103.13630
+- **[Foundational]** V. J. Reddi, C. Cheng, D. Kanter, et al. *MLPerf Inference Benchmark.* ISCA, 2020. — [arXiv:1911.02549](https://arxiv.org/abs/1911.02549) — [DOI](https://doi.org/10.4230/oasics.parma-ditam.2021.4)
+- **[Foundational]** D. Blalock, J. J. Gonzalez Ortiz, J. Frankle, J. Guttag. *What is the State of Neural Network Pruning?* MLSys, 2020. — [arXiv:2003.03033](https://arxiv.org/abs/2003.03033)
+- **[Foundational]** M. Dehghani, A. Arnab, L. Beyer, A. Vaswani, Y. Tay. *The Efficiency Misnomer.* ICLR, 2022. — [arXiv:2110.12894](https://arxiv.org/abs/2110.12894)
+- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** E. Frantar, R. L. Castro, J. Chen, T. Hoefler, D. Alistarh. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models.* PPoPP, 2025 — [arXiv:2408.11743](https://arxiv.org/abs/2408.11743)
+- **[SOTA]** J. Lin, J. Tang, H. Tang, S. Yang, W.-M. Chen, W.-C. Wang, G. Xiao, X. Dang, C. Gan, S. Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Evaluation]** A. Dutta, S. Krishnan, N. Kwatra, R. Ramjee. *Accuracy is Not All You Need.* NeurIPS, 2024. — [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — [DOI](https://doi.org/10.52202/079017-3950)
+- **[Systems]** W. Kwon, Z. Li, S. Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Survey]** T. Hoefler, D. Alistarh, T. Ben-Nun, N. Dryden, A. Peste. *Sparsity in Deep Learning: Pruning and Growth for Efficient Inference and Training in Neural Networks.* JMLR 22(241), 2021. — [arXiv:2102.00554](https://arxiv.org/abs/2102.00554) — [DOI](https://doi.org/10.3929/ethz-b-000519202)
+- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. W. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Differentiable Discrete Routing Without Auxiliary Losses"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Differentiable Discrete Routing Without Auxiliary Losses
@@ -95,6 +96,8 @@ Secondary: the effect size is small (typically 1–3% perplexity) and the scale 
 - **Allen Institute (OLMoE)** — fully open MoE training with published router-saturation and domain-specialization traces; the best public dataset for defining a specialization metric.
 - Academic work on discrete-relaxation estimators (Gumbel-Rao, REINFORCE with learned baselines) applied to routing at small scale; no scaling-law-grade result yet. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the loss-free-balancing gain caused by removing gradient interference, or by achieving a different balance level?
@@ -113,20 +116,22 @@ Secondary: the effect size is small (typically 1–3% perplexity) and the scale 
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR 2017. — arXiv:1611.01144
-- **[Foundational]** Maddison, Mnih, Teh. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables.* ICLR 2017. — arXiv:1611.00712
-- **[Foundational]** Bengio, Léonard, Courville. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation.* 2013. — arXiv:1308.3432
-- **[SOTA]** Wang, Chen, Xie, Zhao, Dai, et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — arXiv:2408.15664
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[SOTA]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — arXiv:2202.09368
-- **[SOTA]** Puigcerver, Riquelme, Mustafa, Houlsby. *From Sparse to Soft Mixtures of Experts.* ICLR 2024. — arXiv:2308.00951
-- **[Key result]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — arXiv:2101.03961
-- **[Key result]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML 2021. — arXiv:2103.16716
-- **[Key result]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS 2021. — arXiv:2106.04426
-- **[Key result]** Zoph, Bello, Kumar, Du, Huang, Dean, Shazeer, Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[Survey/Scaling]** Clark, de las Casas, Guy, Mensch, Paganini, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[Open model]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR 2017. — [arXiv:1611.01144](https://arxiv.org/abs/1611.01144)
+- **[Foundational]** Maddison, Mnih, Teh. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables.* ICLR 2017. — [arXiv:1611.00712](https://arxiv.org/abs/1611.00712)
+- **[Foundational]** Bengio, Léonard, Courville. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation.* 2013. — [arXiv:1308.3432](https://arxiv.org/abs/1308.3432)
+- **[SOTA]** Wang, Chen, Xie, Zhao, Dai, et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — [arXiv:2408.15664](https://arxiv.org/abs/2408.15664)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[SOTA]** Puigcerver, Riquelme, Mustafa, Houlsby. *From Sparse to Soft Mixtures of Experts.* ICLR 2024. — [arXiv:2308.00951](https://arxiv.org/abs/2308.00951)
+- **[Key result]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Key result]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML 2021. — [arXiv:2103.16716](https://arxiv.org/abs/2103.16716)
+- **[Key result]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS 2021. — [arXiv:2106.04426](https://arxiv.org/abs/2106.04426)
+- **[Key result]** Zoph, Bello, Kumar, Du, Huang, Dean, Shazeer, Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[Survey/Scaling]** Clark, de las Casas, Guy, Mensch, Paganini, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Open model]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

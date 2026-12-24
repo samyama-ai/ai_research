@@ -4,10 +4,11 @@ title: "Provable Certified Robustness Beyond Randomized Smoothing Radii"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Certified Robustness Beyond Randomized Smoothing Radii
@@ -97,6 +98,8 @@ Three distinct obstructions.
 - **Beyond $\ell_p$.** Certified patch defenses (Levine & Feizi; Xiang et al.), semantic certification via parameterized transformation intervals, and early work on certified guarantees for LLM prompt perturbations via smoothing over token deletions. The last is *(frontier — verify)*: soundness depends on a perturbation set definition that is currently stipulated, not derived.
 - **Floating-point-sound verification.** Small but real line of work on directed-rounding verifiers; most published certificates are not FP-sound.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qi et al. (2024) on *Visual Adversarial Examples Jailbreak Aligned Large Language Models* ([DOI](https://doi.org/10.1609/aaai.v38i19.30150)); and Vassilev (2025) on *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations* ([DOI](https://doi.org/10.6028/nist.ai.100-2e2025)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does certified $\ell_\infty$ accuracy at a fixed, meaningful $\epsilon$ improve with model scale, or is it flat?
@@ -111,19 +114,21 @@ Cost: roughly 3,000 A100-hours training plus 800 GPU-hours verification.
 
 ## 9. Key References
 
-- **[Foundational]** Jeremy Cohen, Elan Rosenfeld, J. Zico Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML 2019. — arXiv:1902.02918
-- **[Foundational]** Guy Katz, Clark Barrett, David Dill, Kyle Julian, Mykel Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV 2017. — arXiv:1702.01135
+- **[Foundational]** Jeremy Cohen, Elan Rosenfeld, J. Zico Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML 2019. — [arXiv:1902.02918](https://arxiv.org/abs/1902.02918)
+- **[Foundational]** Guy Katz, Clark Barrett, David Dill, Kyle Julian, Mykel Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV 2017. — [arXiv:1702.01135](https://arxiv.org/abs/1702.01135)
 - **[Barrier]** Avrim Blum, Travis Dick, Naren Manoj, Hongyang Zhang. *Random Smoothing Might be Unable to Certify $\ell_\infty$ Robustness for High-Dimensional Images.* JMLR, 2020.
-- **[Barrier]** Aounon Kumar, Alexander Levine, Soheil Feizi, Tom Goldstein. *Curse of Dimensionality on Randomized Smoothing for Certifiable Robustness.* ICML 2020.
-- **[Barrier]** Hadi Salman, Greg Yang, Huan Zhang, Cho-Jui Hsieh, Pengchuan Zhang. *A Convex Relaxation Barrier to Tight Robustness Verification of Neural Networks.* NeurIPS 2019.
-- **[Theory]** Greg Yang, Tony Duan, J. Edward Hu, Hadi Salman, Ilya Razenshteyn, Jerry Li. *Randomized Smoothing of All Shapes and Sizes.* ICML 2020.
-- **[SOTA]** Nicholas Carlini, Florian Tramèr, Krishnamurthy Dvijotham, Leslie Rice, Mingjie Sun, J. Zico Kolter. *(Certified!!) Adversarial Robustness for Free!* ICLR 2023.
+- **[Barrier]** Aounon Kumar, Alexander Levine, Soheil Feizi, Tom Goldstein. *Curse of Dimensionality on Randomized Smoothing for Certifiable Robustness.* ICML 2020 — [arXiv:2002.03239](https://arxiv.org/abs/2002.03239)
+- **[Barrier]** Hadi Salman, Greg Yang, Huan Zhang, Cho-Jui Hsieh, Pengchuan Zhang. *A Convex Relaxation Barrier to Tight Robustness Verification of Neural Networks.* NeurIPS 2019 — [arXiv:1902.08722](https://arxiv.org/abs/1902.08722)
+- **[Theory]** Greg Yang, Tony Duan, J. Edward Hu, Hadi Salman, Ilya Razenshteyn, Jerry Li. *Randomized Smoothing of All Shapes and Sizes.* ICML 2020 — [arXiv:2002.08118](https://arxiv.org/abs/2002.08118)
+- **[SOTA]** Nicholas Carlini, Florian Tramèr, Krishnamurthy Dvijotham, Leslie Rice, Mingjie Sun, J. Zico Kolter. *(Certified!!) Adversarial Robustness for Free!* ICLR 2023 — [arXiv:2206.10550](https://arxiv.org/abs/2206.10550)
 - **[SOTA]** Shiqi Wang, Huan Zhang, Kaidi Xu, Xue Lin, Suman Jana, Cho-Jui Hsieh, J. Zico Kolter. *Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Neural Network Robustness Verification.* NeurIPS 2021.
-- **[SOTA]** Mark Niklas Müller, Franziska Eckert, Marc Fischer, Martin Vechev. *Certified Training: Small Boxes are All You Need.* ICLR 2023.
-- **[Method]** Hadi Salman, Jerry Li, Ilya Razenshteyn, Pengchuan Zhang, Huan Zhang, Sébastien Bubeck, Greg Yang. *Provably Robust Deep Learning via Adversarially Trained Smoothed Classifiers.* NeurIPS 2019.
-- **[Method]** Zhouxing Shi, Yihan Wang, Huan Zhang, Jinfeng Yi, Cho-Jui Hsieh. *Fast Certified Robust Training with Short Warmup.* NeurIPS 2021.
+- **[SOTA]** Mark Niklas Müller, Franziska Eckert, Marc Fischer, Martin Vechev. *Certified Training: Small Boxes are All You Need.* ICLR 2023 — [DOI](https://doi.org/10.3929/ethz-b-000645856)
+- **[Method]** Hadi Salman, Jerry Li, Ilya Razenshteyn, Pengchuan Zhang, Huan Zhang, Sébastien Bubeck, Greg Yang. *Provably Robust Deep Learning via Adversarially Trained Smoothed Classifiers.* NeurIPS 2019 — [arXiv:1906.04584](https://arxiv.org/abs/1906.04584)
+- **[Method]** Zhouxing Shi, Yihan Wang, Huan Zhang, Jinfeng Yi, Cho-Jui Hsieh. *Fast Certified Robust Training with Short Warmup.* NeurIPS 2021 — [arXiv:2103.17268](https://arxiv.org/abs/2103.17268)
 - **[Caveat]** Aounon Kumar, et al. / Mohapatra et al. *The Hidden Cost of Randomized Smoothing.* AISTATS 2021.
-- **[Survey]** Linyi Li, Tao Xie, Bo Li. *SoK: Certified Robustness for Deep Neural Networks.* IEEE Symposium on Security and Privacy, 2023.
+- **[Survey]** Linyi Li, Tao Xie, Bo Li. *SoK: Certified Robustness for Deep Neural Networks.* IEEE Symposium on Security and Privacy, 2023 — [DOI](https://doi.org/10.1109/sp46215.2023.10179303)
+- **[SOTA]** Xiangyu Qi, Kaixuan Huang, et al.. *Visual Adversarial Examples Jailbreak Aligned Large Language Models.* 2024. — [DOI](https://doi.org/10.1609/aaai.v38i19.30150)
+- **[SOTA]** Apostol Vassilev. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations.* 2025. — [DOI](https://doi.org/10.6028/nist.ai.100-2e2025)
 
 ## 10. Worked Example
 

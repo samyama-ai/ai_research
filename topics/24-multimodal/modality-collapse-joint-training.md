@@ -4,10 +4,11 @@ title: "Modality Collapse in Joint Training"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Modality Collapse in Joint Training
@@ -89,6 +90,8 @@ Three concrete obstructions, in order of severity.
 - Information-theoretic usage estimators (partial information decomposition: redundancy / uniqueness / synergy) applied to multimodal models — the most promising route to a gauge-invariant measurement, currently limited by estimator variance in high dimension. *(frontier — verify)*
 - Modality-collapse analysis in multimodal generative models (VAEs, diffusion with multiple conditioning streams), still largely separate from the discriminative literature.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liang et al. (2024) on *Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3656580)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** does any published rebalancing method beat matched-compute decoupled training, once usage is measured gauge-invariantly?
@@ -101,16 +104,17 @@ Three concrete obstructions, in order of severity.
 
 ## 9. Key References
 
-- **[Foundational]** Weiyao Wang, Du Tran, Matt Feiszli. *What Makes Training Multi-Modal Classification Networks Hard?* CVPR, 2020. — arXiv:1905.12681
-- **[Theory]** Yu Huang, Junyang Lin, Chang Zhou, Hongxia Yang, Longbo Huang. *Modality Competition: What Makes Joint Training of Multi-modal Network Fail in Deep Learning? (Provably).* ICML, 2022. — arXiv:2203.12221
-- **[SOTA]** Xiaokang Peng, Yake Wei, Andong Deng, Dong Wang, Di Hu. *Balanced Multimodal Learning via On-the-fly Gradient Modulation.* CVPR, 2022. — arXiv:2203.15332
-- **[Diagnosis]** Nan Wu, Stanisław Jastrzębski, Kyunghyun Cho, Krzysztof J. Geras. *Characterizing and Overcoming the Greedy Nature of Learning in Multi-modal Deep Neural Networks.* ICML, 2022. — arXiv:2202.05306
-- **[Generative]** Adrián Javaloy, Maryam Meghdadi, Isabel Valera. *Mitigating Modality Collapse in Multimodal VAEs via Impartial Optimization.* ICML, 2022. — arXiv:2206.04496
-- **[Generative]** Imant Daunhawer, Thomas M. Sutter, Kieran Chin-Cheong, Emanuele Palumbo, Julia E. Vogt. *On the Limitations of Multimodal VAEs.* ICLR, 2022. — arXiv:2110.04121
-- **[Scale]** Armen Aghajanyan, Lili Yu, Alexis Conneau, Wei-Ning Hsu, Karen Hambardzumyan, Susan Zhang, Stephen Roller, Naman Goyal, Omer Levy, Luke Zettlemoyer. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — arXiv:2301.03728
-- **[Related]** Victor Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — arXiv:2203.02053
-- **[SOTA]** Xiaohui Zhang, Jaehong Yoon, Mohit Bansal, Huaxiu Yao. *Multimodal Representation Learning by Alternating Unimodal Adaptation.* CVPR, 2024. — arXiv:2311.10707
-- **[Survey]** Tadas Baltrušaitis, Chaitanya Ahuja, Louis-Philippe Morency. *Multimodal Machine Learning: A Survey and Taxonomy.* IEEE TPAMI, 2019.
+- **[Foundational]** Weiyao Wang, Du Tran, Matt Feiszli. *What Makes Training Multi-Modal Classification Networks Hard?* CVPR, 2020. — [arXiv:1905.12681](https://arxiv.org/abs/1905.12681) — [DOI](https://doi.org/10.1109/cvpr42600.2020.01271)
+- **[Theory]** Yu Huang, Junyang Lin, Chang Zhou, Hongxia Yang, Longbo Huang. *Modality Competition: What Makes Joint Training of Multi-modal Network Fail in Deep Learning? (Provably).* ICML, 2022. — [arXiv:2203.12221](https://arxiv.org/abs/2203.12221)
+- **[SOTA]** Xiaokang Peng, Yake Wei, Andong Deng, Dong Wang, Di Hu. *Balanced Multimodal Learning via On-the-fly Gradient Modulation.* CVPR, 2022. — [arXiv:2203.15332](https://arxiv.org/abs/2203.15332) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00806)
+- **[Diagnosis]** Nan Wu, Stanisław Jastrzębski, Kyunghyun Cho, Krzysztof J. Geras. *Characterizing and Overcoming the Greedy Nature of Learning in Multi-modal Deep Neural Networks.* ICML, 2022. — [arXiv:2202.05306](https://arxiv.org/abs/2202.05306)
+- **[Generative]** Adrián Javaloy, Maryam Meghdadi, Isabel Valera. *Mitigating Modality Collapse in Multimodal VAEs via Impartial Optimization.* ICML, 2022. — [arXiv:2206.04496](https://arxiv.org/abs/2206.04496)
+- **[Generative]** Imant Daunhawer, Thomas M. Sutter, Kieran Chin-Cheong, Emanuele Palumbo, Julia E. Vogt. *On the Limitations of Multimodal VAEs.* ICLR, 2022. — [arXiv:2110.04121](https://arxiv.org/abs/2110.04121)
+- **[Scale]** Armen Aghajanyan, Lili Yu, Alexis Conneau, Wei-Ning Hsu, Karen Hambardzumyan, Susan Zhang, Stephen Roller, Naman Goyal, Omer Levy, Luke Zettlemoyer. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — [arXiv:2301.03728](https://arxiv.org/abs/2301.03728)
+- **[Related]** Victor Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — [arXiv:2203.02053](https://arxiv.org/abs/2203.02053)
+- **[SOTA]** Xiaohui Zhang, Jaehong Yoon, Mohit Bansal, Huaxiu Yao. *Multimodal Representation Learning by Alternating Unimodal Adaptation.* CVPR, 2024. — [arXiv:2311.10707](https://arxiv.org/abs/2311.10707) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02592)
+- **[Survey]** Tadas Baltrušaitis, Chaitanya Ahuja, Louis-Philippe Morency. *Multimodal Machine Learning: A Survey and Taxonomy.* IEEE TPAMI, 2019 — [DOI](https://doi.org/10.1109/tpami.2018.2798607)
+- **[SOTA]** Paul Pu Liang, Amir Zadeh, Louis‐Philippe Morency. *Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions.* 2024. — [DOI](https://doi.org/10.1145/3656580)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Verifiable Reward Design for Multimodal Reinforcement Learning"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Verifiable Reward Design for Multimodal Reinforcement Learning
@@ -94,6 +95,8 @@ Compounding it: the natural fix (a model-based verifier that reads the image) re
 - **Multimodal process reward models.** Step-level scoring of visual reasoning traces, trained on Monte-Carlo rollout labels rather than humans. The main open question is whether MC labels are informative when the base model is blind on the same step.
 - **Verifier robustness auditing.** Building held-out "reward-hacking probes" — responses engineered to score high and be wrong.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does an image-conditioned reward buy grounding, or only benchmark points?
@@ -112,18 +115,19 @@ Compounding it: the natural fix (a model-based verifier that reads the image) re
 
 ## 9. Key References
 
-- **[Foundational]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Foundational]** H. Lightman, V. Kosaraju, Y. Burda, H. Edwards, B. Baker, T. Lee, J. Leike, J. Schulman, I. Sutskever, K. Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[Foundational]** J. Uesato, N. Kushman, R. Kumar, F. Song, N. Siegel, L. Wang, A. Creswell, G. Irving, I. Higgins. *Solving Math Word Problems with Process- and Outcome-Based Feedback.* 2022.
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
-- **[SOTA]** Kimi Team. *Kimi k1.5: Scaling Reinforcement Learning with LLMs.* 2025. — arXiv:2501.12599
-- **[SOTA]** N. Lambert et al. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — arXiv:2411.15124
-- **[Contested]** Y. Yue, Z. Chen, R. Lu, A. Zhao, Z. Wang, Y. Yue, S. Song, G. Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025.
-- **[Contested]** R. Shao et al. *Spurious Rewards: Rethinking Training Signals in RLVR.* 2025.
-- **[Benchmark]** P. Lu, H. Bansal, T. Xia, J. Liu, C. Li, H. Hajishirzi, H. Cheng, K.-W. Chang, M. Galley, J. Gao. *MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts.* ICLR, 2024. — arXiv:2310.02255
-- **[Benchmark]** X. Yue et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR, 2024. — arXiv:2311.16502
-- **[Benchmark]** R. Zhang, D. Jiang, Y. Zhang, H. Lin, Z. Guo, P. Qiu, A. Zhou, P. Lu, K.-W. Chang, P. Gao, H. Li. *MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?* ECCV, 2024.
-- **[Method]** T. Yu, Y. Yao, H. Zhang, T. He, Y. Han, G. Cui, J. Hu, Z. Liu, H.-T. Zheng, M. Sun, T.-S. Chua. *RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-grained Correctional Human Feedback.* CVPR, 2024.
+- **[Foundational]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Foundational]** H. Lightman, V. Kosaraju, Y. Burda, H. Edwards, B. Baker, T. Lee, J. Leike, J. Schulman, I. Sutskever, K. Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Foundational]** J. Uesato, N. Kushman, R. Kumar, F. Song, N. Siegel, L. Wang, A. Creswell, G. Irving, I. Higgins. *Solving Math Word Problems with Process- and Outcome-Based Feedback.* 2022 — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Kimi Team. *Kimi k1.5: Scaling Reinforcement Learning with LLMs.* 2025. — [arXiv:2501.12599](https://arxiv.org/abs/2501.12599)
+- **[SOTA]** N. Lambert et al. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — [arXiv:2411.15124](https://arxiv.org/abs/2411.15124)
+- **[Contested]** Y. Yue, Z. Chen, R. Lu, A. Zhao, Z. Wang, Y. Yue, S. Song, G. Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025 — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Contested]** R. Shao et al. *Spurious Rewards: Rethinking Training Signals in RLVR.* 2025 — [arXiv:2506.10947](https://arxiv.org/abs/2506.10947)
+- **[Benchmark]** P. Lu, H. Bansal, T. Xia, J. Liu, C. Li, H. Hajishirzi, H. Cheng, K.-W. Chang, M. Galley, J. Gao. *MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts.* ICLR, 2024. — [arXiv:2310.02255](https://arxiv.org/abs/2310.02255)
+- **[Benchmark]** X. Yue et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR, 2024. — [arXiv:2311.16502](https://arxiv.org/abs/2311.16502) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00913)
+- **[Benchmark]** R. Zhang, D. Jiang, Y. Zhang, H. Lin, Z. Guo, P. Qiu, A. Zhou, P. Lu, K.-W. Chang, P. Gao, H. Li. *MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?* ECCV, 2024 — [DOI](https://doi.org/10.1007/978-3-031-73242-3_10)
+- **[Method]** T. Yu, Y. Yao, H. Zhang, T. He, Y. Han, G. Cui, J. Hu, Z. Liu, H.-T. Zheng, M. Sun, T.-S. Chua. *RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-grained Correctional Human Feedback.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.01310)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

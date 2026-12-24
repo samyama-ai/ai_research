@@ -4,10 +4,11 @@ title: "Sim-to-Real Gap Prediction Without Real Rollouts"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sim-to-Real Gap Prediction Without Real Rollouts
@@ -109,18 +110,18 @@ Cost estimate: ~3 robot-months. That is the entire reason this has not been run.
 
 ## 9. Key References
 
-- **[Foundational]** S. Ben-David, J. Blitzer, K. Crammer, A. Kulesza, F. Pereira, J. W. Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010.
+- **[Foundational]** S. Ben-David, J. Blitzer, K. Crammer, A. Kulesza, F. Pereira, J. W. Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
 - **[Foundational]** S. Ben-David, T. Lu, T. Luu, D. Pál. *Impossibility Theorems for Domain Adaptation.* AISTATS, 2010.
-- **[Foundational]** Y. Mansour, M. Mohri, A. Rostamizadeh. *Domain Adaptation: Learning Bounds and Algorithms.* COLT, 2009. — arXiv:0902.3430
-- **[Foundational]** J. Tobin, R. Fong, A. Ray, J. Schneider, W. Zaremba, P. Abbeel. *Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World.* IROS, 2017. — arXiv:1703.06907
-- **[SOTA]** A. Kadian, J. Truong, A. Gokaslan, A. Clegg, E. Wijmans, S. Lee, M. Savva, S. Chernova, D. Batra. *Sim2Real Predictivity: Does Evaluation in Simulation Predict Real-World Performance?* IEEE RA-L, 2020. — arXiv:1912.06321
-- **[SOTA]** F. Muratore, M. Gienger, J. Peters. *Assessing Transferability from Simulation to Reality for Reinforcement Learning.* IEEE TPAMI 43(4), 2021.
-- **[SOTA]** B. Acosta, W. Yang, M. Posa. *Validating Robotics Simulators on Real-World Impacts.* IEEE RA-L, 2022.
-- **[SOTA]** Y. Chebotar, A. Handa, V. Makoviychuk, M. Macklin, J. Issac, N. Ratliff, D. Fox. *Closing the Sim-to-Real Loop: Adapting Simulation Randomization with Real World Experience.* ICRA, 2019.
-- **[SOTA]** F. Ramos, R. Carvalhaes Possas, D. Fox. *BayesSim: Adaptive Domain Randomization via Probabilistic Inference for Robotics Simulators.* RSS, 2019.
-- **[Related]** X. B. Peng, M. Andrychowicz, W. Zaremba, P. Abbeel. *Sim-to-Real Transfer of Robotic Control with Dynamics Randomization.* ICRA, 2018.
-- **[Related]** P. S. Thomas, E. Brunskill. *High-Confidence Off-Policy Evaluation.* AAAI, 2015.
-- **[Survey]** F. Muratore, F. Ramos, G. Turk, W. Yu, M. Gienger, J. Peters. *Robot Learning from Randomized Simulations: A Review.* Frontiers in Robotics and AI, 2022.
+- **[Foundational]** Y. Mansour, M. Mohri, A. Rostamizadeh. *Domain Adaptation: Learning Bounds and Algorithms.* COLT, 2009. — [arXiv:0902.3430](https://arxiv.org/abs/0902.3430)
+- **[Foundational]** J. Tobin, R. Fong, A. Ray, J. Schneider, W. Zaremba, P. Abbeel. *Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World.* IROS, 2017. — [arXiv:1703.06907](https://arxiv.org/abs/1703.06907) — [DOI](https://doi.org/10.1109/iros.2017.8202133)
+- **[SOTA]** A. Kadian, J. Truong, A. Gokaslan, A. Clegg, E. Wijmans, S. Lee, M. Savva, S. Chernova, D. Batra. *Sim2Real Predictivity: Does Evaluation in Simulation Predict Real-World Performance?* IEEE RA-L, 2020. — [arXiv:1912.06321](https://arxiv.org/abs/1912.06321) — [DOI](https://doi.org/10.1109/lra.2020.3013848)
+- **[SOTA]** F. Muratore, M. Gienger, J. Peters. *Assessing Transferability from Simulation to Reality for Reinforcement Learning.* IEEE TPAMI 43(4), 2021 — [DOI](https://doi.org/10.1109/tpami.2019.2952353)
+- **[SOTA]** B. Acosta, W. Yang, M. Posa. *Validating Robotics Simulators on Real-World Impacts.* IEEE RA-L, 2022 — [DOI](https://doi.org/10.1109/lra.2022.3174367)
+- **[SOTA]** Y. Chebotar, A. Handa, V. Makoviychuk, M. Macklin, J. Issac, N. Ratliff, D. Fox. *Closing the Sim-to-Real Loop: Adapting Simulation Randomization with Real World Experience.* ICRA, 2019 — [DOI](https://doi.org/10.1109/icra.2019.8793789)
+- **[SOTA]** F. Ramos, R. Carvalhaes Possas, D. Fox. *BayesSim: Adaptive Domain Randomization via Probabilistic Inference for Robotics Simulators.* RSS, 2019 — [DOI](https://doi.org/10.15607/rss.2019.xv.029)
+- **[Related]** X. B. Peng, M. Andrychowicz, W. Zaremba, P. Abbeel. *Sim-to-Real Transfer of Robotic Control with Dynamics Randomization.* ICRA, 2018 — [DOI](https://doi.org/10.1109/icra.2018.8460528)
+- **[Related]** P. S. Thomas, E. Brunskill. *High-Confidence Off-Policy Evaluation.* AAAI, 2015 — [DOI](https://doi.org/10.1609/aaai.v29i1.9541)
+- **[Survey]** F. Muratore, F. Ramos, G. Turk, W. Yu, M. Gienger, J. Peters. *Robot Learning from Randomized Simulations: A Review.* Frontiers in Robotics and AI, 2022 — [DOI](https://doi.org/10.3389/frobt.2022.799893)
 
 ## 10. Worked Example
 

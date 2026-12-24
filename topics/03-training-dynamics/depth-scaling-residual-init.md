@@ -4,10 +4,11 @@ title: "Depth Scaling of Residual Branch Initialization"
 topic: 03-training-dynamics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Depth Scaling of Residual Branch Initialization
@@ -87,6 +88,8 @@ The specific obstruction is **confounded measurement compounded by a quadratic s
 - **Joint width–depth limits**: characterizing when the two limits commute (Hayou & Yang, ICML 2023) and what breaks when they do not.
 - Practical deep-stack recipes in production LLMs (e.g. very deep, narrow models) where $\alpha_L$ is folded into per-layer init constants and rarely reported.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *Why Transformers Need Adam: A Hessian Perspective* ([DOI](https://doi.org/10.52202/079017-4190)); and Zhu et al. (2025) on *Transformers without Normalization* ([DOI](https://doi.org/10.1109/cvpr52734.2025.01388)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pre-LN decoder transformer, $n = 1024$, standard $d=2$ SwiGLU MLP, RMSNorm, AdamW, 20B tokens of a fixed corpus. Depths $L \in \{16, 32, 64, 128\}$ with tokens and *total non-embedding parameters held fixed* by shrinking the MLP ratio, so depth is the only varying axis. Peak learning rate swept over 7 log-spaced points, 2 seeds. Cost: $\approx 112$ runs of $\approx 1.5\times10^{19}$ FLOPs each.
@@ -97,17 +100,19 @@ The specific obstruction is **confounded measurement compounded by a quadratic s
 
 ## 9. Key References
 
-- **[Foundational]** Hongyi Zhang, Yann N. Dauphin, Tengyu Ma. *Fixup Initialization: Residual Learning Without Normalization.* ICLR 2019. — arXiv:1901.09321
-- **[Foundational]** Soham De, Samuel L. Smith. *Batch Normalization Biases Residual Blocks Towards the Identity Function in Deep Networks.* NeurIPS 2020. — arXiv:2002.10444
-- **[Foundational]** Thomas Bachlechner, Bodhisattwa Prasad Majumder, Huanru Henry Mao, Garrison W. Cottrell, Julian McAuley. *ReZero is All You Need: Fast Convergence at Large Depth.* UAI 2021. — arXiv:2003.04887
-- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* 2023. — arXiv:2310.02244
-- **[SOTA]** Soufiane Hayou, Eugenio Clerico, Bobby He, George Deligiannidis, Arnaud Doucet, Judith Rousseau. *Stable ResNet.* AISTATS 2021. — arXiv:2010.12859
-- **[SOTA]** Hongyu Wang, Shuming Ma, Li Dong, Shaohan Huang, Dongdong Zhang, Furu Wei. *DeepNet: Scaling Transformers to 1,000 Layers.* 2022. — arXiv:2203.00555
-- Mufan Bill Li, Mihai Nica, Daniel M. Roy. *The Future is Log-Gaussian: ResNets and Their Infinite-Depth-and-Width Limit at Initialization.* NeurIPS 2021.
-- Lorenzo Noci, Sotiris Anagnostidis, Luca Biggio, Antonio Orvieto, Sidak Pal Singh, Aurelien Lucchi. *Signal Propagation in Transformers: Theoretical Perspectives and the Role of Rank Collapse.* NeurIPS 2022.
-- Soufiane Hayou, Greg Yang. *Width and Depth Limits Commute in Residual Networks.* ICML 2023.
-- Liyuan Liu, Xiaodong Liu, Jianfeng Gao, Weizhu Chen, Jiawei Han. *Understanding the Difficulty of Training Transformers.* EMNLP 2020.
-- **[Survey]** Samuel S. Schoenholz, Justin Gilmer, Surya Ganguli, Jascha Sohl-Dickstein. *Deep Information Propagation.* ICLR 2017.
+- **[Foundational]** Hongyi Zhang, Yann N. Dauphin, Tengyu Ma. *Fixup Initialization: Residual Learning Without Normalization.* ICLR 2019. — [arXiv:1901.09321](https://arxiv.org/abs/1901.09321)
+- **[Foundational]** Soham De, Samuel L. Smith. *Batch Normalization Biases Residual Blocks Towards the Identity Function in Deep Networks.* NeurIPS 2020. — [arXiv:2002.10444](https://arxiv.org/abs/2002.10444)
+- **[Foundational]** Thomas Bachlechner, Bodhisattwa Prasad Majumder, Huanru Henry Mao, Garrison W. Cottrell, Julian McAuley. *ReZero is All You Need: Fast Convergence at Large Depth.* UAI 2021. — [arXiv:2003.04887](https://arxiv.org/abs/2003.04887)
+- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* 2023. — [arXiv:2310.02244](https://arxiv.org/abs/2310.02244)
+- **[SOTA]** Soufiane Hayou, Eugenio Clerico, Bobby He, George Deligiannidis, Arnaud Doucet, Judith Rousseau. *Stable ResNet.* AISTATS 2021. — [arXiv:2010.12859](https://arxiv.org/abs/2010.12859)
+- **[SOTA]** Hongyu Wang, Shuming Ma, Li Dong, Shaohan Huang, Dongdong Zhang, Furu Wei. *DeepNet: Scaling Transformers to 1,000 Layers.* 2022. — [arXiv:2203.00555](https://arxiv.org/abs/2203.00555) — [DOI](https://doi.org/10.1109/tpami.2024.3386927)
+- Mufan Bill Li, Mihai Nica, Daniel M. Roy. *The Future is Log-Gaussian: ResNets and Their Infinite-Depth-and-Width Limit at Initialization.* NeurIPS 2021 — [arXiv:2106.04013](https://arxiv.org/abs/2106.04013)
+- Lorenzo Noci, Sotiris Anagnostidis, Luca Biggio, Antonio Orvieto, Sidak Pal Singh, Aurelien Lucchi. *Signal Propagation in Transformers: Theoretical Perspectives and the Role of Rank Collapse.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1972)
+- Soufiane Hayou, Greg Yang. *Width and Depth Limits Commute in Residual Networks.* ICML 2023 — [arXiv:2302.00453](https://arxiv.org/abs/2302.00453)
+- Liyuan Liu, Xiaodong Liu, Jianfeng Gao, Weizhu Chen, Jiawei Han. *Understanding the Difficulty of Training Transformers.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.463)
+- **[Survey]** Samuel S. Schoenholz, Justin Gilmer, Surya Ganguli, Jascha Sohl-Dickstein. *Deep Information Propagation.* ICLR 2017 — [arXiv:1611.01232](https://arxiv.org/abs/1611.01232)
+- **[SOTA]** Yushun Zhang, Congliang Chen, et al.. *Why Transformers Need Adam: A Hessian Perspective.* 2024. — [DOI](https://doi.org/10.52202/079017-4190)
+- **[SOTA]** Jiachen Zhu, Xinlei Chen, et al.. *Transformers without Normalization.* 2025. — [DOI](https://doi.org/10.1109/cvpr52734.2025.01388)
 
 ## 10. Worked Example
 

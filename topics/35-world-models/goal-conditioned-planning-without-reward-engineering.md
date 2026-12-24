@@ -4,10 +4,11 @@ title: "Goal-Conditioned Planning Without Reward Engineering"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Goal-Conditioned Planning Without Reward Engineering
@@ -110,6 +111,8 @@ $$V^\pi(s, g) = \mathbb{E}_\pi\!\left[ \gamma^{\,T_g} \right], \quad T_g = \inf\
 - **Video-generation planners:** UniPi (Du et al., NeurIPS 2023) and SuSIE (Black et al., ICLR 2024) generate subgoal images and track them, sidestepping value learning entirely; long-horizon compounding is untested.
 - **Hierarchical latent planning** — Director-lineage work at Google DeepMind; TD-MPC2 (Hansen et al., ICLR 2024) as the strong model-based control baseline to beat, though it is reward-driven.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ma et al. (2026) on *A Survey on Vision--Language--Action Models for Embodied AI* ([DOI](https://doi.org/10.1109/tnnls.2025.3650584)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At matched environment-step budget, does any reward-free goal-conditioned agent match a dense-reward oracle when $\kappa \ge 3$?
@@ -131,18 +134,19 @@ $$V^\pi(s, g) = \mathbb{E}_\pi\!\left[ \gamma^{\,T_g} \right], \quad T_g = \inf\
 
 - **[Foundational]** Kaelbling, L. P. *Learning to Achieve Goals.* IJCAI, 1993.
 - **[Foundational]** Schaul, T., Horgan, D., Gregor, K., Silver, D. *Universal Value Function Approximators.* ICML, 2015.
-- **[Foundational]** Andrychowicz, M. et al. *Hindsight Experience Replay.* NeurIPS, 2017. — arXiv:1707.01495
-- **[Method]** Ghosh, D. et al. *Learning to Reach Goals via Iterated Supervised Learning.* ICLR, 2021.
-- **[Method]** Eysenbach, B., Salakhutdinov, R., Levine, S. *Search on the Replay Buffer: Bridging Planning and Reinforcement Learning.* NeurIPS, 2019.
-- **[Method]** Mendonca, R., Rybkin, O., Daniilidis, K., Hafner, D., Pathak, D. *Discovering and Achieving Goals via World Models.* NeurIPS, 2021.
-- **[Method]** Hafner, D., Lee, K.-H., Fischer, I., Abbeel, P. *Deep Hierarchical Planning from Pixels.* NeurIPS, 2022.
-- **[SOTA]** Eysenbach, B., Zhang, T., Levine, S., Salakhutdinov, R. *Contrastive Learning as Goal-Conditioned Reinforcement Learning.* NeurIPS, 2022.
-- **[SOTA]** Wang, T., Torralba, A., Isola, P., Zhang, A. *Optimal Goal-Reaching Reinforcement Learning via Quasimetric Learning.* ICML, 2023.
-- **[SOTA]** Park, S., Ghosh, D., Eysenbach, B., Levine, S. *HIQL: Offline Goal-Conditioned RL with Latent States as Actions.* NeurIPS, 2023.
-- **[Benchmark]** Park, S., Frans, K., Eysenbach, B., Levine, S. *OGBench: Benchmarking Offline Goal-Conditioned RL.* ICML, 2025.
-- **[Related]** Ma, Y. J. et al. *VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training.* ICLR, 2023.
-- **[Related]** Du, Y. et al. *Learning Universal Policies via Text-Guided Video Generation.* NeurIPS, 2023.
-- **[Theory]** Jin, C., Krishnamurthy, A., Simchowitz, M., Yu, T. *Reward-Free Exploration for Reinforcement Learning.* ICML, 2020.
+- **[Foundational]** Andrychowicz, M. et al. *Hindsight Experience Replay.* NeurIPS, 2017. — [arXiv:1707.01495](https://arxiv.org/abs/1707.01495)
+- **[Method]** Ghosh, D. et al. *Learning to Reach Goals via Iterated Supervised Learning.* ICLR, 2021 — [arXiv:1912.06088](https://arxiv.org/abs/1912.06088)
+- **[Method]** Eysenbach, B., Salakhutdinov, R., Levine, S. *Search on the Replay Buffer: Bridging Planning and Reinforcement Learning.* NeurIPS, 2019 — [arXiv:1906.05253](https://arxiv.org/abs/1906.05253)
+- **[Method]** Mendonca, R., Rybkin, O., Daniilidis, K., Hafner, D., Pathak, D. *Discovering and Achieving Goals via World Models.* NeurIPS, 2021 — [arXiv:2110.09514](https://arxiv.org/abs/2110.09514)
+- **[Method]** Hafner, D., Lee, K.-H., Fischer, I., Abbeel, P. *Deep Hierarchical Planning from Pixels.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1892)
+- **[SOTA]** Eysenbach, B., Zhang, T., Levine, S., Salakhutdinov, R. *Contrastive Learning as Goal-Conditioned Reinforcement Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2580)
+- **[SOTA]** Wang, T., Torralba, A., Isola, P., Zhang, A. *Optimal Goal-Reaching Reinforcement Learning via Quasimetric Learning.* ICML, 2023 — [arXiv:2304.01203](https://arxiv.org/abs/2304.01203)
+- **[SOTA]** Park, S., Ghosh, D., Eysenbach, B., Levine, S. *HIQL: Offline Goal-Conditioned RL with Latent States as Actions.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1515)
+- **[Benchmark]** Park, S., Frans, K., Eysenbach, B., Levine, S. *OGBench: Benchmarking Offline Goal-Conditioned RL.* ICML, 2025 — [arXiv:2410.20092](https://arxiv.org/abs/2410.20092)
+- **[Related]** Ma, Y. J. et al. *VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training.* ICLR, 2023 — [arXiv:2210.00030](https://arxiv.org/abs/2210.00030)
+- **[Related]** Du, Y. et al. *Learning Universal Policies via Text-Guided Video Generation.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0403)
+- **[Theory]** Jin, C., Krishnamurthy, A., Simchowitz, M., Yu, T. *Reward-Free Exploration for Reinforcement Learning.* ICML, 2020 — [arXiv:2002.02794](https://arxiv.org/abs/2002.02794)
+- **[SOTA]** Yueen Ma, Zixing Song, et al.. *A Survey on Vision--Language--Action Models for Embodied AI.* 2026. — [DOI](https://doi.org/10.1109/tnnls.2025.3650584)
 
 ## 10. Worked Example
 

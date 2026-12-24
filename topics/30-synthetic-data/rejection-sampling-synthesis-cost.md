@@ -4,10 +4,11 @@ title: "Exact Cost of Rejection Sampling in Data Synthesis Pipelines"
 topic: 30-synthetic-data
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Cost of Rejection Sampling in Data Synthesis Pipelines
@@ -93,6 +94,8 @@ Second: FLOP accounting is not additive under batched serving. Rejected samples 
 - **Verifier-cost-aware pipelines.** Treating verification as the dominant term when the verifier is itself a large model or a sandboxed test suite; cascade designs with cheap filters first.
 - **Reward-model ensembles and thresholds** to delay overoptimization (Coste et al., ICLR 2024), which changes where the useful-$n$ ceiling sits.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does per-prompt acceptance heterogeneity, not the pooled rate, determine synthesis cost — and by how much?
@@ -106,19 +109,21 @@ Second: FLOP accounting is not additive under batched serving. Rejected samples 
 ## 9. Key References
 
 - **[Foundational]** J. von Neumann. *Various techniques used in connection with random digits.* National Bureau of Standards, Applied Mathematics Series 12, 1951.
-- **[Foundational]** L. Devroye. *Non-Uniform Random Variate Generation.* Springer, 1986.
-- **[Foundational]** S. Chatterjee, P. Diaconis. *The sample size required in importance sampling.* Annals of Applied Probability, 2018.
-- **[Foundational]** E. Zelikman, Y. Wu, J. Mu, N. D. Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS, 2022. — arXiv:2203.14465
-- **[SOTA]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** A. Beirami, A. Agarwal, J. Berant, A. D'Amour, J. Eisenstein, C. Nagpal, A. T. Suresh. *Theoretical guarantees on the best-of-n alignment policy.* 2024. — arXiv:2401.01879
-- **[SOTA]** B. Brown, J. Juravsky, R. Ehrlich, R. Clark, Q. V. Le, C. Ré, A. Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** A. Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR, 2024. — arXiv:2312.06585
-- **[SOTA]** H. Dong, W. Xiong, D. Goyal, Y. Zhang, W. Chow, R. Pan, S. Diao, J. Zhang, K. Shum, T. Zhang. *RAFT: Reward rAnked FineTuning for Generative Foundation Model Alignment.* TMLR, 2023. — arXiv:2304.06767
-- **[SOTA]** Z. Yuan, H. Yuan, C. Li, G. Dong, K. Lu, C. Tan, C. Zhou, J. Zhou. *Scaling Relationship on Learning Mathematical Reasoning with Large Language Models.* 2023. — arXiv:2308.01825
-- **[SOTA]** Y. Leviathan, M. Kalman, Y. Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- **[SOTA]** L. Gui, C. Gârbacea, V. Veitch. *BoNBoN Alignment for Large Language Models and the Sweetness of Best-of-n Sampling.* NeurIPS, 2024. — arXiv:2406.00832
-- **[Survey]** H. Touvron et al. *Llama 2: Open Foundation and Fine-Tuned Chat Models.* 2023. — arXiv:2307.09288 (rejection-sampling fine-tuning stage, §3.2)
-- **[Survey]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
+- **[Foundational]** L. Devroye. *Non-Uniform Random Variate Generation.* Springer, 1986 — [DOI](https://doi.org/10.1007/978-1-4613-8643-8)
+- **[Foundational]** S. Chatterjee, P. Diaconis. *The sample size required in importance sampling.* Annals of Applied Probability, 2018 — [DOI](https://doi.org/10.1214/17-aap1326)
+- **[Foundational]** E. Zelikman, Y. Wu, J. Mu, N. D. Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS, 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[SOTA]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** A. Beirami, A. Agarwal, J. Berant, A. D'Amour, J. Eisenstein, C. Nagpal, A. T. Suresh. *Theoretical guarantees on the best-of-n alignment policy.* 2024. — [arXiv:2401.01879](https://arxiv.org/abs/2401.01879)
+- **[SOTA]** B. Brown, J. Juravsky, R. Ehrlich, R. Clark, Q. V. Le, C. Ré, A. Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** A. Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR, 2024. — [arXiv:2312.06585](https://arxiv.org/abs/2312.06585)
+- **[SOTA]** H. Dong, W. Xiong, D. Goyal, Y. Zhang, W. Chow, R. Pan, S. Diao, J. Zhang, K. Shum, T. Zhang. *RAFT: Reward rAnked FineTuning for Generative Foundation Model Alignment.* TMLR, 2023. — [arXiv:2304.06767](https://arxiv.org/abs/2304.06767)
+- **[SOTA]** Z. Yuan, H. Yuan, C. Li, G. Dong, K. Lu, C. Tan, C. Zhou, J. Zhou. *Scaling Relationship on Learning Mathematical Reasoning with Large Language Models.* 2023. — [arXiv:2308.01825](https://arxiv.org/abs/2308.01825)
+- **[SOTA]** Y. Leviathan, M. Kalman, Y. Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[SOTA]** L. Gui, C. Gârbacea, V. Veitch. *BoNBoN Alignment for Large Language Models and the Sweetness of Best-of-n Sampling.* NeurIPS, 2024. — [arXiv:2406.00832](https://arxiv.org/abs/2406.00832) — [DOI](https://doi.org/10.52202/079017-0094)
+- **[Survey]** H. Touvron et al. *Llama 2: Open Foundation and Fine-Tuned Chat Models.* 2023. — [arXiv:2307.09288](https://arxiv.org/abs/2307.09288) (rejection-sampling fine-tuning stage, §3.2)
+- **[Survey]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

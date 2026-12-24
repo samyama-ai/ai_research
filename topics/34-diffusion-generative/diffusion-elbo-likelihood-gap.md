@@ -4,10 +4,11 @@ title: "Exact Likelihood Gap Between Diffusion ELBO and True Data Log-Likelihood
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Likelihood Gap Between Diffusion ELBO and True Data Log-Likelihood
@@ -96,6 +97,8 @@ Second obstruction: **non-identifiability of the target**. "The model's likeliho
 - **Discrete/latent diffusion ELBOs** (MDLM, SEDD-style masked diffusion) where the ELBO is over a discrete space and the gap has a different, possibly tractable structure.
 - **Kingma & Gao's ELBO-with-augmentation view** being extended to flow matching / rectified flow objectives, where whether a likelihood bound exists at all is contested *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cao et al. (2024) on *A Survey on Generative Diffusion Models* ([DOI](https://doi.org/10.1109/tkde.2024.3361474)); and Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** CIFAR-10, $d = 3072$. One 50M-parameter DDPM++ checkpoint, evaluated on a fixed 256-image subset of the test set.
@@ -110,17 +113,19 @@ Second obstruction: **non-identifiability of the target**. "The model's likeliho
 
 ## 9. Key References
 
-- **[Foundational]** Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, Surya Ganguli. *Deep Unsupervised Learning using Nonequilibrium Thermodynamics.* ICML, 2015. — arXiv:1503.03585
-- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — arXiv:2011.13456
-- **[SOTA, theory]** Yang Song, Conor Durkan, Iain Murray, Stefano Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS, 2021. — arXiv:2101.09258
-- **[SOTA, theory]** Chin-Wei Huang, Jae Hyun Lim, Aaron Courville. *A Variational Perspective on Diffusion-Based Generative Models and Score Matching.* NeurIPS, 2021. — arXiv:2106.02808
-- **[SOTA, bound]** Diederik P. Kingma, Tim Salimans, Ben Poole, Jonathan Ho. *Variational Diffusion Models.* NeurIPS, 2021. — arXiv:2107.00630
-- **[SOTA, ODE gap]** Cheng Lu, Kaiwen Zheng, Fan Bao, Jianfei Chen, Chongxuan Li, Jun Zhu. *Maximum Likelihood Training for Score-Based Diffusion ODEs by High-Order Denoising Score Matching.* ICML, 2022. — arXiv:2206.08265
-- **[SOTA, estimator]** Kaiwen Zheng, Cheng Lu, Jianfei Chen, Jun Zhu. *Improved Techniques for Maximum Likelihood Estimation for Diffusion ODEs.* ICML, 2023. — arXiv:2305.03935
-- **[SOTA, unification]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS, 2023. — arXiv:2303.00848
-- **[Method, measurement]** Yuhuai Wu, Yuri Burda, Ruslan Salakhutdinov, Roger Grosse. *On the Quantitative Analysis of Decoder-Based Generative Models.* ICLR, 2017. — arXiv:1611.04273
-- **[Foundational]** Alex Nichol, Prafulla Dhariwal. *Improved Denoising Diffusion Probabilistic Models.* ICML, 2021. — arXiv:2102.09672
+- **[Foundational]** Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, Surya Ganguli. *Deep Unsupervised Learning using Nonequilibrium Thermodynamics.* ICML, 2015. — [arXiv:1503.03585](https://arxiv.org/abs/1503.03585)
+- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[SOTA, theory]** Yang Song, Conor Durkan, Iain Murray, Stefano Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS, 2021. — [arXiv:2101.09258](https://arxiv.org/abs/2101.09258)
+- **[SOTA, theory]** Chin-Wei Huang, Jae Hyun Lim, Aaron Courville. *A Variational Perspective on Diffusion-Based Generative Models and Score Matching.* NeurIPS, 2021. — [arXiv:2106.02808](https://arxiv.org/abs/2106.02808)
+- **[SOTA, bound]** Diederik P. Kingma, Tim Salimans, Ben Poole, Jonathan Ho. *Variational Diffusion Models.* NeurIPS, 2021. — [arXiv:2107.00630](https://arxiv.org/abs/2107.00630)
+- **[SOTA, ODE gap]** Cheng Lu, Kaiwen Zheng, Fan Bao, Jianfei Chen, Chongxuan Li, Jun Zhu. *Maximum Likelihood Training for Score-Based Diffusion ODEs by High-Order Denoising Score Matching.* ICML, 2022. — [arXiv:2206.08265](https://arxiv.org/abs/2206.08265)
+- **[SOTA, estimator]** Kaiwen Zheng, Cheng Lu, Jianfei Chen, Jun Zhu. *Improved Techniques for Maximum Likelihood Estimation for Diffusion ODEs.* ICML, 2023. — [arXiv:2305.03935](https://arxiv.org/abs/2305.03935)
+- **[SOTA, unification]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS, 2023. — [arXiv:2303.00848](https://arxiv.org/abs/2303.00848) — [DOI](https://doi.org/10.52202/075280-2858)
+- **[Method, measurement]** Yuhuai Wu, Yuri Burda, Ruslan Salakhutdinov, Roger Grosse. *On the Quantitative Analysis of Decoder-Based Generative Models.* ICLR, 2017. — [arXiv:1611.04273](https://arxiv.org/abs/1611.04273)
+- **[Foundational]** Alex Nichol, Prafulla Dhariwal. *Improved Denoising Diffusion Probabilistic Models.* ICML, 2021. — [arXiv:2102.09672](https://arxiv.org/abs/2102.09672)
+- **[SOTA]** Hanqun Cao, Cheng Tan, et al.. *A Survey on Generative Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3361474)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
 
 ## 10. Worked Example
 

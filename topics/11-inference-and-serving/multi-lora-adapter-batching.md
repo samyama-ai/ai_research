@@ -4,10 +4,11 @@ title: "Optimal Multi-LoRA Adapter Batching"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Multi-LoRA Adapter Batching
@@ -105,6 +106,8 @@ The specific obstruction is **confounded measurement compounded by absent ground
 - **Speculative decoding × multi-LoRA** — draft models shared across adapters; interaction with batch composition unstudied *(frontier — verify)*.
 - Groups: UW (Punica lineage), UC Berkeley Sky Computing / LMSYS (S-LoRA, vLLM, SGLang), Peking University (dLoRA), ETH Zurich (Chameleon), Microsoft Research, Predibase.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Establish the missing ground truth: measure the optimality gap of current schedulers.**
@@ -119,17 +122,18 @@ The specific obstruction is **confounded measurement compounded by absent ground
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
 - **[Foundational]** Gyeong-In Yu, Joo Seong Jeong, Geon-Woo Kim, Soojeong Kim, Byung-Gon Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** Lequn Chen, Zihao Ye, Yongji Wu, Danyang Zhuo, Luis Ceze, Arvind Krishnamurthy. *Punica: Multi-Tenant LoRA Serving.* MLSys, 2024. — arXiv:2310.18547
-- **[SOTA]** Ying Sheng, Shiyi Cao, Dacheng Li, Coleman Hooper, Nicholas Lee, Shuo Yang, Christopher Chou, Banghua Zhu, Lianmin Zheng, Kurt Keutzer, Joseph E. Gonzalez, Ion Stoica. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters.* MLSys, 2024. — arXiv:2311.03285
+- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** Lequn Chen, Zihao Ye, Yongji Wu, Danyang Zhuo, Luis Ceze, Arvind Krishnamurthy. *Punica: Multi-Tenant LoRA Serving.* MLSys, 2024. — [arXiv:2310.18547](https://arxiv.org/abs/2310.18547)
+- **[SOTA]** Ying Sheng, Shiyi Cao, Dacheng Li, Coleman Hooper, Nicholas Lee, Shuo Yang, Christopher Chou, Banghua Zhu, Lianmin Zheng, Kurt Keutzer, Joseph E. Gonzalez, Ion Stoica. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters.* MLSys, 2024. — [arXiv:2311.03285](https://arxiv.org/abs/2311.03285)
 - **[SOTA]** Bingyang Wu, Ruidong Zhu, Zili Zhang, Peng Sun, Xuanzhe Liu, Xin Jin. *dLoRA: Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving.* OSDI, 2024.
-- **[Related]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
-- **[Related]** Zhengxin Zhang, Dan Zhao, Xupeng Miao, et al. *CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference.* arXiv preprint, 2024.
-- **[Related]** Nikoleta Iliakopoulou, Jovan Stojkovic, Chloe Alverti, Tianyin Xu, Hubertus Franke, Josep Torrellas. *Chameleon: Adaptive Caching and Scheduling for Many-Adapter LLM Inference Environments.* arXiv preprint, 2024.
+- **[Related]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[Related]** Zhengxin Zhang, Dan Zhao, Xupeng Miao, et al. *CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference.* arXiv preprint, 2024 — [arXiv:2401.11240](https://arxiv.org/abs/2401.11240)
+- **[Related]** Nikoleta Iliakopoulou, Jovan Stojkovic, Chloe Alverti, Tianyin Xu, Hubertus Franke, Josep Torrellas. *Chameleon: Adaptive Caching and Scheduling for Many-Adapter LLM Inference Environments.* arXiv preprint, 2024 — [DOI](https://doi.org/10.1145/3725843.3756083)
 - **[Related]** Zhen-Zhe Zhou, Xuanzhe Liu, et al. *PetS: A Unified Framework for Parameter-Efficient Transformers Serving.* USENIX ATC, 2022.
-- **[Workload evidence]** Justin Zhao, Timothy Wang, Wael Abid, Geoffrey Angus, Arnav Garg, Jeffery Kinnison, Alex Sherstinsky, Piero Molino, Travis Addair, Devvret Rishi. *LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report.* arXiv preprint, 2024. — arXiv:2405.00732
+- **[Workload evidence]** Justin Zhao, Timothy Wang, Wael Abid, Geoffrey Angus, Arnav Garg, Jeffery Kinnison, Alex Sherstinsky, Piero Molino, Travis Addair, Devvret Rishi. *LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report.* arXiv preprint, 2024. — [arXiv:2405.00732](https://arxiv.org/abs/2405.00732)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

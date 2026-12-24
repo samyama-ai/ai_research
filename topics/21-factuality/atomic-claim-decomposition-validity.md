@@ -4,10 +4,11 @@ title: "Atomic Claim Decomposition Validity"
 topic: 21-factuality
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Atomic Claim Decomposition Validity
@@ -103,16 +104,16 @@ Second obstruction: the metric is a *ratio*, so it is sensitive to redundancy, w
 
 ## 9. Key References
 
-- **[Foundational]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — arXiv:2305.14251
-- **[SOTA]** Wei, Yang, Song, Lu, Hu, Zhou, Tran, Peng, Liu, Huang, Zhou, Le. *Long-form Factuality in Large Language Models.* NeurIPS 2024. — arXiv:2403.18802
-- **[SOTA]** Song, Kim, Iyyer. *VeriScore: Evaluating the Factuality of Verifiable Claims in Long-Form Text Generation.* EMNLP 2024. — arXiv:2406.19276
-- **[Core]** Wanner, Ebner, Jiang, Dredze, Van Durme. *A Closer Look at Claim Decomposition.* *SEM 2024. — arXiv:2403.11903
-- **[Core]** Gunjal, Durrett. *Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification.* Findings of EMNLP 2024. — arXiv:2406.20079
-- **[Core]** Metropolitansky, Larson. *Towards Effective Extraction and Evaluation of Factual Claims.* Microsoft Research, 2025 (Claimify). — arXiv:2502.10855
+- **[Foundational]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[SOTA]** Wei, Yang, Song, Lu, Hu, Zhou, Tran, Peng, Liu, Huang, Zhou, Le. *Long-form Factuality in Large Language Models.* NeurIPS 2024. — [arXiv:2403.18802](https://arxiv.org/abs/2403.18802) — [DOI](https://doi.org/10.52202/079017-2567)
+- **[SOTA]** Song, Kim, Iyyer. *VeriScore: Evaluating the Factuality of Verifiable Claims in Long-Form Text Generation.* EMNLP 2024. — [arXiv:2406.19276](https://arxiv.org/abs/2406.19276) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.552)
+- **[Core]** Wanner, Ebner, Jiang, Dredze, Van Durme. *A Closer Look at Claim Decomposition.* *SEM 2024. — [arXiv:2403.11903](https://arxiv.org/abs/2403.11903) — [DOI](https://doi.org/10.18653/v1/2024.starsem-1.13)
+- **[Core]** Gunjal, Durrett. *Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification.* Findings of EMNLP 2024. — [arXiv:2406.20079](https://arxiv.org/abs/2406.20079) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.215)
+- **[Core]** Metropolitansky, Larson. *Towards Effective Extraction and Evaluation of Factual Claims.* Microsoft Research, 2025 (Claimify). — [arXiv:2502.10855](https://arxiv.org/abs/2502.10855) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.348)
 - **[Related]** Jiang, Wanner, Van Durme, et al. *CORE: Robust Factual Precision with Fine-Grained Claim Extraction.* 2024 preprint.
-- **[Related]** Gao, Dai, Pasupat, Chen, Chaganty, Fan, Zhao, Lao, Lee, Juan, Guu. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL 2023. — arXiv:2210.08726
-- **[Related]** Kamoi, Goyal, Rodriguez, Durrett. *WiCE: Real-World Entailment for Claims in Wikipedia.* EMNLP 2023. — arXiv:2303.01432
-- **[Survey]** Augenstein, Baldwin, Bontcheva, et al. *Factuality Challenges in the Era of Large Language Models and Opportunities for Fact-Checking.* Nature Machine Intelligence, 2024.
+- **[Related]** Gao, Dai, Pasupat, Chen, Chaganty, Fan, Zhao, Lao, Lee, Juan, Guu. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL 2023. — [arXiv:2210.08726](https://arxiv.org/abs/2210.08726)
+- **[Related]** Kamoi, Goyal, Rodriguez, Durrett. *WiCE: Real-World Entailment for Claims in Wikipedia.* EMNLP 2023. — [arXiv:2303.01432](https://arxiv.org/abs/2303.01432) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.470)
+- **[Survey]** Augenstein, Baldwin, Bontcheva, et al. *Factuality Challenges in the Era of Large Language Models and Opportunities for Fact-Checking.* Nature Machine Intelligence, 2024 — [DOI](https://doi.org/10.1038/s42256-024-00881-z)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Inference-Cost-Optimal Architecture Design"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inference-Cost-Optimal Architecture Design
@@ -101,6 +102,8 @@ $$\min_{a,D} \;\; \pi\!\left[C_{\text{train}}(a,D) + \frac{N_{\text{inf}}}{T(a,W
 - **Co-designed serving.** Disaggregated prefill/decode and speculative decoding as architecture constraints rather than post-hoc optimizations.
 - **Hardware-aware NAS revival at LLM scale.** Small but growing; the vision-era methods (Once-for-All supernets) have not been made to work for autoregressive decoding cost. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does FLOP-based ranking of architectures predict dollar-cost ranking at realistic serving points?
@@ -114,21 +117,23 @@ This is small enough to run in a week and its outcome is binary.
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Sardana, Portes, Doubov, Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — arXiv:2401.00448
-- **[SOTA]** Ainslie, Lee-Thorp, de Jong, et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — arXiv:2305.13245
-- **[SOTA]** Kwon, Li, Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** Pope, Douglas, Chowdhery, et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — arXiv:2211.05102
-- **[Key negative result]** Dehghani, Tay, Arnab, Beyer, Vaswani. *The Efficiency Misnomer.* ICLR, 2022. — arXiv:2110.12894
-- **[Key negative result]** Tay, Dehghani, Abnar, et al. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP, 2023. — arXiv:2207.10551
-- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Method]** Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- **[Method]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- **[Method]** Cai, Gan, Wang, Zhang, Han. *Once-for-All: Train One Network and Specialize It for Efficient Deployment.* ICLR, 2020. — arXiv:1908.09791
-- **[Related]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
-- **[Related]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[Survey]** Williams, Waterman, Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM, 2009.
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Sardana, Portes, Doubov, Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[SOTA]** Ainslie, Lee-Thorp, de Jong, et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[SOTA]** Kwon, Li, Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** Pope, Douglas, Chowdhery, et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[Key negative result]** Dehghani, Tay, Arnab, Beyer, Vaswani. *The Efficiency Misnomer.* ICLR, 2022. — [arXiv:2110.12894](https://arxiv.org/abs/2110.12894)
+- **[Key negative result]** Tay, Dehghani, Abnar, et al. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP, 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Method]** Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[Method]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Method]** Cai, Gan, Wang, Zhang, Han. *Once-for-All: Train One Network and Specialize It for Efficient Deployment.* ICLR, 2020. — [arXiv:1908.09791](https://arxiv.org/abs/1908.09791)
+- **[Related]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Related]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Survey]** Williams, Waterman, Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM, 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

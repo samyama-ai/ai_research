@@ -4,10 +4,11 @@ title: "Compute-Communication Overlap Limits in Pipeline Parallelism"
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Communication Overlap Limits in Pipeline Parallelism
@@ -86,6 +87,8 @@ The specific obstruction is **confounded measurement plus non-identifiability**.
 - Automatic parallelism search (Alpa, OSDI 2022, and successors) now increasingly includes overlap as a cost-model term rather than an afterthought.
 - Hardware direction: NVLink-domain scale-up (GB200 NVL72) shrinks $c_p$ enough that pipeline parallelism may be replaced by tensor parallelism at these depths — which would dissolve the problem rather than solve it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the zero-bubble advantage survive cross-node pipeline depth, and how much of the residual is exposed communication rather than bubble?
@@ -103,16 +106,18 @@ The specific obstruction is **confounded measurement plus non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** Y. Huang et al. *GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism.* NeurIPS, 2019. — arXiv:1811.06965
-- **[Foundational]** D. Narayanan et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019.
-- **[Foundational]** D. Narayanan et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — arXiv:2104.04473
-- **[SOTA]** P. Qi, X. Wan, G. Huang, M. Lin. *Zero Bubble Pipeline Parallelism.* ICLR, 2024. — arXiv:2401.10241
-- **[SOTA]** S. Li, T. Hoefler. *Chimera: Efficiently Training Large-Scale Neural Networks with Bidirectional Pipelines.* SC, 2021.
-- **[SOTA]** S. Wang et al. *Overlap Communication with Dependent Computation via Decomposition in Large Deep Learning Models.* ASPLOS, 2023.
-- **[Systems]** Z. Sun et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024. — arXiv:2402.15627
-- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Systems]** L. Zheng et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — arXiv:2201.12023
-- **[Related]** S. Fan et al. *DAPPLE: A Pipelined Data Parallel Approach for Training Large Models.* PPoPP, 2021. — arXiv:2007.01045
+- **[Foundational]** Y. Huang et al. *GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism.* NeurIPS, 2019. — [arXiv:1811.06965](https://arxiv.org/abs/1811.06965)
+- **[Foundational]** D. Narayanan et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359646)
+- **[Foundational]** D. Narayanan et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[SOTA]** P. Qi, X. Wan, G. Huang, M. Lin. *Zero Bubble Pipeline Parallelism.* ICLR, 2024. — [arXiv:2401.10241](https://arxiv.org/abs/2401.10241)
+- **[SOTA]** S. Li, T. Hoefler. *Chimera: Efficiently Training Large-Scale Neural Networks with Bidirectional Pipelines.* SC, 2021 — [DOI](https://doi.org/10.1145/3458817.3476145)
+- **[SOTA]** S. Wang et al. *Overlap Communication with Dependent Computation via Decomposition in Large Deep Learning Models.* ASPLOS, 2023 — [DOI](https://doi.org/10.1145/3567955.3567959)
+- **[Systems]** Z. Sun et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024. — [arXiv:2402.15627](https://arxiv.org/abs/2402.15627)
+- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Systems]** L. Zheng et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
+- **[Related]** S. Fan et al. *DAPPLE: A Pipelined Data Parallel Approach for Training Large Models.* PPoPP, 2021. — [arXiv:2007.01045](https://arxiv.org/abs/2007.01045)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Consistency Model Distillation Without Quality Ceiling"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Consistency Model Distillation Without Quality Ceiling
@@ -91,6 +92,8 @@ Third, **compute**. Distinguishing (a) from (c) requires training a teacher to g
 - Score-divergence distillation without discriminators: SiD (Zhou et al., ICML 2024) and variants, which claim teacher-surpassing FID from a purely score-based objective — the cleanest existing challenge to the ceiling hypothesis, and the one most in need of independent replication with recall reported.
 - Metric work: FD$_{\text{DINOv2}}$ (Stein et al., NeurIPS 2023) adoption as the primary number, plus per-prompt preference protocols for text-to-image *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2025) on *From Slow Bidirectional to Fast Autoregressive Video Diffusion Models* ([DOI](https://doi.org/10.1109/cvpr52734.2025.02138)); and Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the residual gap caused by teacher score error, or by the student's trajectory-map capacity?
@@ -107,18 +110,20 @@ Third, **compute**. Distinguishing (a) from (c) requires training a teacher to g
 
 ## 9. Key References
 
-- **[Foundational]** Song, Y., Dhariwal, P., Chen, M., Sutskever, I. *Consistency Models.* ICML 2023. — arXiv:2303.01469
-- **[Foundational]** Karras, T., Aittala, M., Aila, T., Laine, S. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — arXiv:2206.00364
-- **[Foundational]** Salimans, T., Ho, J. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR 2022. — arXiv:2202.00512
-- **[SOTA]** Lu, C., Song, Y. *Simplifying, Stabilizing and Scaling Continuous-Time Consistency Models.* ICLR 2025. — arXiv:2410.11081
-- **[SOTA]** Song, Y., Dhariwal, P. *Improved Techniques for Training Consistency Models.* ICLR 2024. — arXiv:2310.14189
-- **[SOTA]** Yin, T., Gharbi, M., Park, T., Zhang, R., Shechtman, E., Durand, F., Freeman, W. T. *Improved Distribution Matching Distillation for Fast Image Synthesis.* NeurIPS 2024. — arXiv:2405.14867
-- **[SOTA]** Zhou, M., Zheng, H., Wang, Z., Yin, M., Huang, H. *Score Identity Distillation: Exponentially Fast Distillation of Pretrained Diffusion Models for One-Step Generation.* ICML 2024.
-- **[Related]** Kim, D., Lai, C.-H., Liao, W.-H., Murata, N., Takida, Y., Uesaka, T., He, Y., Mitsufuji, Y., Ermon, S. *Consistency Trajectory Models.* ICLR 2024. — arXiv:2310.02279
-- **[Related]** Geng, Z., Deng, M., Bai, X., Kolter, J. Z., He, K. *Mean Flows for One-step Generative Modeling.* 2025. — arXiv:2505.13447
-- **[Related]** Frans, K., Hafner, D., Levine, S., Abbeel, P. *One Step Diffusion via Shortcut Models.* ICLR 2025. — arXiv:2410.12557
-- **[Metric]** Stein, G., et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023. — arXiv:2306.04675
-- **[Metric]** Kynkäänniemi, T., Karras, T., Laine, S., Lehtinen, J., Aila, T. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — arXiv:1904.06991
+- **[Foundational]** Song, Y., Dhariwal, P., Chen, M., Sutskever, I. *Consistency Models.* ICML 2023. — [arXiv:2303.01469](https://arxiv.org/abs/2303.01469)
+- **[Foundational]** Karras, T., Aittala, M., Aila, T., Laine, S. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[Foundational]** Salimans, T., Ho, J. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR 2022. — [arXiv:2202.00512](https://arxiv.org/abs/2202.00512)
+- **[SOTA]** Lu, C., Song, Y. *Simplifying, Stabilizing and Scaling Continuous-Time Consistency Models.* ICLR 2025. — [arXiv:2410.11081](https://arxiv.org/abs/2410.11081)
+- **[SOTA]** Song, Y., Dhariwal, P. *Improved Techniques for Training Consistency Models.* ICLR 2024. — [arXiv:2310.14189](https://arxiv.org/abs/2310.14189)
+- **[SOTA]** Yin, T., Gharbi, M., Park, T., Zhang, R., Shechtman, E., Durand, F., Freeman, W. T. *Improved Distribution Matching Distillation for Fast Image Synthesis.* NeurIPS 2024. — [arXiv:2405.14867](https://arxiv.org/abs/2405.14867) — [DOI](https://doi.org/10.52202/079017-1505)
+- **[SOTA]** Zhou, M., Zheng, H., Wang, Z., Yin, M., Huang, H. *Score Identity Distillation: Exponentially Fast Distillation of Pretrained Diffusion Models for One-Step Generation.* ICML 2024 — [arXiv:2404.04057](https://arxiv.org/abs/2404.04057)
+- **[Related]** Kim, D., Lai, C.-H., Liao, W.-H., Murata, N., Takida, Y., Uesaka, T., He, Y., Mitsufuji, Y., Ermon, S. *Consistency Trajectory Models.* ICLR 2024. — [arXiv:2310.02279](https://arxiv.org/abs/2310.02279)
+- **[Related]** Geng, Z., Deng, M., Bai, X., Kolter, J. Z., He, K. *Mean Flows for One-step Generative Modeling.* 2025. — [arXiv:2505.13447](https://arxiv.org/abs/2505.13447) — [DOI](https://doi.org/10.52202/085713-2534)
+- **[Related]** Frans, K., Hafner, D., Levine, S., Abbeel, P. *One Step Diffusion via Shortcut Models.* ICLR 2025. — [arXiv:2410.12557](https://arxiv.org/abs/2410.12557)
+- **[Metric]** Stein, G., et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023. — [arXiv:2306.04675](https://arxiv.org/abs/2306.04675) — [DOI](https://doi.org/10.52202/075280-0165)
+- **[Metric]** Kynkäänniemi, T., Karras, T., Laine, S., Lehtinen, J., Aila, T. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[SOTA]** Tianwei Yin, Qiang Zhang, et al.. *From Slow Bidirectional to Fast Autoregressive Video Diffusion Models.* 2025. — [DOI](https://doi.org/10.1109/cvpr52734.2025.02138)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
 
 ## 10. Worked Example
 

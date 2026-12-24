@@ -4,10 +4,11 @@ title: "Loss Function Choice for Extreme Class Imbalance"
 topic: 08-loss-and-heads
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Function Choice for Extreme Class Imbalance
@@ -87,6 +88,8 @@ Cost is not the obstruction: the decisive experiment fits on a handful of GPUs.
 - **Long-tail in foundation models.** Whether pretrained representations dissolve the problem — fine-tuning a CLIP/DINOv2 backbone on a $\rho=10^3$ task and finding the loss choice irrelevant *(frontier — verify; scattered reports, no controlled study)*.
 - **Extreme multi-label** (millions of labels, $\pi_{\min}<10^{-6}$): negative sampling and propensity-scored losses; here the loss choice interacts with the sampler and cannot be studied alone.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *A survey on imbalanced learning: latest research, applications and future directions* ([DOI](https://doi.org/10.1007/s10462-024-10759-6)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** CIFAR-100-LT and ImageNet-LT, plus a synthetic $\rho=10^4$ variant of ImageNet-LT ($n_{\min}=1$–$5$). ResNet-32 and ResNet-50. Grid: $\rho\in\{10,10^2,10^3,10^4\}$ × loss $\in$ {CE, focal($\gamma{=}2$), CB($\beta{=}0.9999$), LDAM, LA} × 5 seeds. Weight decay and learning rate tuned *per cell* by equal-budget random search (20 trials), so no method wins by hyperparameter accident. Two schedules: 200 epochs and 600 epochs, to expose implicit-bias decay. Cost: about 1,600 short runs ≈ 2–3k A100-hours.
@@ -100,20 +103,21 @@ Report per-class test counts alongside every number; refuse to report a metric w
 ## 9. Key References
 
 - **[Foundational]** Charles Elkan. *The Foundations of Cost-Sensitive Learning.* IJCAI, 2001.
-- **[Foundational]** Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. *Focal Loss for Dense Object Detection.* ICCV, 2017. — arXiv:1708.02002
-- **[SOTA]** Aditya Krishna Menon, Sadeep Jayasumana, Ankit Singh Rawat, Himanshu Jain, Andreas Veit, Sanjiv Kumar. *Long-tail learning via logit adjustment.* ICLR, 2021. — arXiv:2007.07314
-- **[SOTA]** Bingyi Kang, Saining Xie, Marcus Rohrbach, Zhicheng Yan, Albert Gordo, Jiashi Feng, Yannis Kalantidis. *Decoupling Representation and Classifier for Long-Tailed Recognition.* ICLR, 2020. — arXiv:1910.09217
-- **[SOTA]** Shaden Alshammari, Yu-Xiong Wang, Deva Ramanan, Shu Kong. *Long-Tailed Recognition via Weight Balancing.* CVPR, 2022. — arXiv:2203.14197
-- **[Theory]** Ganesh Ramachandra Kini, Orestis Paraskevas, Samet Oymak, Christos Thrampoulidis. *Label-Imbalanced and Group-Sensitive Classification under Overparameterization.* NeurIPS, 2021. — arXiv:2103.01550
-- **[Theory]** Cong Fang, Hangfeng He, Qi Long, Weijie J. Su. *Exploring deep neural networks via layer-peeled model: Minority collapse in imbalanced training.* PNAS, 2021.
-- **[Theory]** Jonathon Byrd, Zachary C. Lipton. *What is the Effect of Importance Weighting in Deep Learning?* ICML, 2019. — arXiv:1812.03372
-- **[Theory]** Nontawat Charoenphakdee, Jayakorn Vongkulbhisal, Nuttapong Chairatanakul, Masashi Sugiyama. *On Focal Loss for Class-Posterior Probability Estimation: A Theoretical Perspective.* CVPR, 2021.
-- **[Method]** Yin Cui, Menglin Jia, Tsung-Yi Lin, Yang Song, Serge Belongie. *Class-Balanced Loss Based on Effective Number of Samples.* CVPR, 2019. — arXiv:1901.05555
-- **[Method]** Kaidi Cao, Colin Wei, Adrien Gaidon, Nikos Arechiga, Tengyu Ma. *Learning Imbalanced Datasets with Label-Distribution-Aware Margin Loss.* NeurIPS, 2019. — arXiv:1906.07413
-- **[Calibration]** Jishnu Mukhoti, Viveka Kulharia, Amartya Sanyal, Stuart Golodetz, Philip H.S. Torr, Puneet K. Dokania. *Calibrating Deep Neural Networks using Focal Loss.* NeurIPS, 2020. — arXiv:2002.09437
-- **[Segmentation]** Jun Ma et al. *Loss odyssey in medical image segmentation.* Medical Image Analysis, 2021.
-- **[Segmentation]** Tom Eelbode et al. *Optimization for Medical Image Segmentation: Theory and Practice When Evaluating With Dice Score or Jaccard Index.* IEEE Transactions on Medical Imaging, 2020.
-- **[Survey]** Yifan Zhang, Bingyi Kang, Bryan Hooi, Shuicheng Yan, Jiashi Feng. *Deep Long-Tailed Learning: A Survey.* IEEE TPAMI, 2023. — arXiv:2110.04596
+- **[Foundational]** Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. *Focal Loss for Dense Object Detection.* ICCV, 2017. — [arXiv:1708.02002](https://arxiv.org/abs/1708.02002)
+- **[SOTA]** Aditya Krishna Menon, Sadeep Jayasumana, Ankit Singh Rawat, Himanshu Jain, Andreas Veit, Sanjiv Kumar. *Long-tail learning via logit adjustment.* ICLR, 2021. — [arXiv:2007.07314](https://arxiv.org/abs/2007.07314)
+- **[SOTA]** Bingyi Kang, Saining Xie, Marcus Rohrbach, Zhicheng Yan, Albert Gordo, Jiashi Feng, Yannis Kalantidis. *Decoupling Representation and Classifier for Long-Tailed Recognition.* ICLR, 2020. — [arXiv:1910.09217](https://arxiv.org/abs/1910.09217)
+- **[SOTA]** Shaden Alshammari, Yu-Xiong Wang, Deva Ramanan, Shu Kong. *Long-Tailed Recognition via Weight Balancing.* CVPR, 2022. — [arXiv:2203.14197](https://arxiv.org/abs/2203.14197) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00677)
+- **[Theory]** Ganesh Ramachandra Kini, Orestis Paraskevas, Samet Oymak, Christos Thrampoulidis. *Label-Imbalanced and Group-Sensitive Classification under Overparameterization.* NeurIPS, 2021. — [arXiv:2103.01550](https://arxiv.org/abs/2103.01550)
+- **[Theory]** Cong Fang, Hangfeng He, Qi Long, Weijie J. Su. *Exploring deep neural networks via layer-peeled model: Minority collapse in imbalanced training.* PNAS, 2021 — [DOI](https://doi.org/10.1073/pnas.2103091118)
+- **[Theory]** Jonathon Byrd, Zachary C. Lipton. *What is the Effect of Importance Weighting in Deep Learning?* ICML, 2019. — [arXiv:1812.03372](https://arxiv.org/abs/1812.03372)
+- **[Theory]** Nontawat Charoenphakdee, Jayakorn Vongkulbhisal, Nuttapong Chairatanakul, Masashi Sugiyama. *On Focal Loss for Class-Posterior Probability Estimation: A Theoretical Perspective.* CVPR, 2021 — [DOI](https://doi.org/10.1109/cvpr46437.2021.00516)
+- **[Method]** Yin Cui, Menglin Jia, Tsung-Yi Lin, Yang Song, Serge Belongie. *Class-Balanced Loss Based on Effective Number of Samples.* CVPR, 2019. — [arXiv:1901.05555](https://arxiv.org/abs/1901.05555) — [DOI](https://doi.org/10.1109/cvpr.2019.00949)
+- **[Method]** Kaidi Cao, Colin Wei, Adrien Gaidon, Nikos Arechiga, Tengyu Ma. *Learning Imbalanced Datasets with Label-Distribution-Aware Margin Loss.* NeurIPS, 2019. — [arXiv:1906.07413](https://arxiv.org/abs/1906.07413)
+- **[Calibration]** Jishnu Mukhoti, Viveka Kulharia, Amartya Sanyal, Stuart Golodetz, Philip H.S. Torr, Puneet K. Dokania. *Calibrating Deep Neural Networks using Focal Loss.* NeurIPS, 2020. — [arXiv:2002.09437](https://arxiv.org/abs/2002.09437)
+- **[Segmentation]** Jun Ma et al. *Loss odyssey in medical image segmentation.* Medical Image Analysis, 2021 — [DOI](https://doi.org/10.1016/j.media.2021.102035)
+- **[Segmentation]** Tom Eelbode et al. *Optimization for Medical Image Segmentation: Theory and Practice When Evaluating With Dice Score or Jaccard Index.* IEEE Transactions on Medical Imaging, 2020 — [DOI](https://doi.org/10.1109/tmi.2020.3002417)
+- **[Survey]** Yifan Zhang, Bingyi Kang, Bryan Hooi, Shuicheng Yan, Jiashi Feng. *Deep Long-Tailed Learning: A Survey.* IEEE TPAMI, 2023. — [arXiv:2110.04596](https://arxiv.org/abs/2110.04596) — [DOI](https://doi.org/10.1109/tpami.2023.3268118)
+- **[SOTA]** Wuxing Chen, Kaixiang Yang, et al.. *A survey on imbalanced learning: latest research, applications and future directions.* 2024. — [DOI](https://doi.org/10.1007/s10462-024-10759-6)
 
 ## 10. Worked Example
 

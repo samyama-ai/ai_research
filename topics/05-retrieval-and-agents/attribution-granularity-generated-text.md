@@ -4,10 +4,11 @@ title: "Attribution Granularity for Generated Text"
 topic: 05-retrieval-and-agents
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attribution Granularity for Generated Text
@@ -105,18 +106,18 @@ That makes the denominator of every recall-style metric a free parameter. And it
 
 ## 9. Key References
 
-- **[Foundational]** Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm, Lora Aroyo, Michael Collins, Dipanjan Das, Slav Petrov, Gaurav Singh Tomar, Iulia Turc, David Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023.
-- **[Foundational]** Eunsol Choi, Jennimaria Palomaki, Matthew Lamm, Tom Kwiatkowski, Dipanjan Das, Michael Collins. *Decontextualization: Making Sentences Stand-Alone.* TACL, 2021.
-- **[SOTA]** Tianyu Gao, Howard Yen, Jiatong Yu, Danqi Chen. *Enabling Large Language Models to Generate Text with Citations.* EMNLP, 2023. — arXiv:2305.14627
-- **[SOTA]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[SOTA]** Liyan Tang, Philippe Laban, Greg Durrett. *MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents.* EMNLP, 2024.
-- **[SOTA]** Benjamin Cohen-Wang, Harshay Shah, Kristian Georgiev, Aleksander Madry. *ContextCite: Attributing Model Generation to Context.* NeurIPS, 2024.
-- **[Evidence]** Nelson F. Liu, Tianyi Zhang, Percy Liang. *Evaluating Verifiability in Generative Search Engines.* Findings of EMNLP, 2023.
-- **[Evidence]** Miriam Wanner, Seth Ebner, Zhengping Jiang, Mark Dredze, Benjamin Van Durme. *A Closer Look at Claim Decomposition.* *SEM, 2024.
-- **[Evidence]** Anisha Gunjal, Greg Durrett. *Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification.* Findings of EMNLP, 2024.
-- **[Evidence]** Ryo Kamoi, Tanya Goyal, Juan Diego Rodriguez, Greg Durrett. *WICE: Real-World Entailment for Claims in Wikipedia.* EMNLP, 2023.
-- **[Related]** Luyu Gao, Zhuyun Dai, Panupong Pasupat, et al. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL, 2023.
-- **[Related]** Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024.
+- **[Foundational]** Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm, Lora Aroyo, Michael Collins, Dipanjan Das, Slav Petrov, Gaurav Singh Tomar, Iulia Turc, David Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023 — [arXiv:2112.12870](https://arxiv.org/abs/2112.12870)
+- **[Foundational]** Eunsol Choi, Jennimaria Palomaki, Matthew Lamm, Tom Kwiatkowski, Dipanjan Das, Michael Collins. *Decontextualization: Making Sentences Stand-Alone.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00377)
+- **[SOTA]** Tianyu Gao, Howard Yen, Jiatong Yu, Danqi Chen. *Enabling Large Language Models to Generate Text with Citations.* EMNLP, 2023. — [arXiv:2305.14627](https://arxiv.org/abs/2305.14627) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.398)
+- **[SOTA]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[SOTA]** Liyan Tang, Philippe Laban, Greg Durrett. *MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.499)
+- **[SOTA]** Benjamin Cohen-Wang, Harshay Shah, Kristian Georgiev, Aleksander Madry. *ContextCite: Attributing Model Generation to Context.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3035)
+- **[Evidence]** Nelson F. Liu, Tianyi Zhang, Percy Liang. *Evaluating Verifiability in Generative Search Engines.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.467)
+- **[Evidence]** Miriam Wanner, Seth Ebner, Zhengping Jiang, Mark Dredze, Benjamin Van Durme. *A Closer Look at Claim Decomposition.* *SEM, 2024 — [DOI](https://doi.org/10.18653/v1/2024.starsem-1.13)
+- **[Evidence]** Anisha Gunjal, Greg Durrett. *Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification.* Findings of EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.215)
+- **[Evidence]** Ryo Kamoi, Tanya Goyal, Juan Diego Rodriguez, Greg Durrett. *WICE: Real-World Entailment for Claims in Wikipedia.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.470)
+- **[Related]** Luyu Gao, Zhuyun Dai, Panupong Pasupat, et al. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL, 2023 — [arXiv:2210.08726](https://arxiv.org/abs/2210.08726)
+- **[Related]** Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024 — [arXiv:2310.11511](https://arxiv.org/abs/2310.11511)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Group-Conditional Calibration with Intersecting Attributes"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Group-Conditional Calibration with Intersecting Attributes
@@ -97,6 +98,8 @@ Secondary obstruction: **non-identifiability of the group family**. Multicalibra
 - **Online/adversarial multivalid uncertainty.** Bastani, Gupta, Jung, Noarov, Ramalingam, Roth (NeurIPS 2022) — multivalid conformal prediction giving group-conditional coverage without distributional assumptions; sidesteps the estimation problem by making the guarantee sequential rather than a post-hoc audit.
 - **Negative-result consolidation.** Follow-ups to Hansen et al. 2024 asking when post-processing *is* needed (distribution shift, small pretraining data, non-ERM objectives) *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Caton et al. (2024) on *Fairness in Machine Learning: A Survey* ([DOI](https://doi.org/10.1145/3616865)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does multicalibration post-processing improve intersectional calibration beyond the noise floor of the audit?
@@ -109,19 +112,20 @@ Secondary obstruction: **non-identifiability of the group family**. Multicalibra
 ## 9. Key References
 
 - **[Foundational]** Úrsula Hébert-Johnson, Michael P. Kim, Omer Reingold, Guy N. Rothblum. *Multicalibration: Calibration for the (Computationally-Identifiable) Masses.* ICML 2018.
-- **[Foundational]** Michael Kearns, Seth Neel, Aaron Roth, Zhiwei Steven Wu. *Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness.* ICML 2018. — arXiv:1711.05144
-- **[Foundational]** Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan. *Inherent Trade-Offs in the Fair Determination of Risk Scores.* ITCS 2017. — arXiv:1609.05807
-- **[Theory]** Eliran Shabat, Lee Cohen, Yishay Mansour. *Sample Complexity of Uniform Convergence for Multicalibration.* NeurIPS 2020.
-- **[Theory]** Parikshit Gopalan, Michael P. Kim, Mihir Singhal, Shengjia Zhao. *Low-Degree Multicalibration.* COLT 2022.
-- **[Theory]** Parikshit Gopalan, Adam Tauman Kalai, Omer Reingold, Vatsal Sharan, Udi Wieder. *Omnipredictors.* ITCS 2022.
-- **[Measurement]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — arXiv:1909.10155
-- **[Measurement]** Rebecca Roelofs, Nicholas Cain, Jonathon Shlens, Michael C. Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022.
-- **[Measurement]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023.
-- **[SOTA / negative]** Dutch Hansen, Siddartha Devic, Preetum Nakkiran, Vatsal Sharan. *When is Multicalibration Post-Processing Necessary?* NeurIPS 2024.
-- **[SOTA / applied]** Gianluca Detommaso, Martin Bertran, Riccardo Fogliato, Aaron Roth. *Multicalibration for Confidence Scoring in LLMs.* ICML 2024.
-- **[Related]** Osbert Bastani, Varun Gupta, Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth. *Practical Adversarial Multivalid Conformal Prediction.* NeurIPS 2022.
+- **[Foundational]** Michael Kearns, Seth Neel, Aaron Roth, Zhiwei Steven Wu. *Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness.* ICML 2018. — [arXiv:1711.05144](https://arxiv.org/abs/1711.05144)
+- **[Foundational]** Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan. *Inherent Trade-Offs in the Fair Determination of Risk Scores.* ITCS 2017. — [arXiv:1609.05807](https://arxiv.org/abs/1609.05807) — [DOI](https://doi.org/10.4230/lipics.itcs.2017.43)
+- **[Theory]** Eliran Shabat, Lee Cohen, Yishay Mansour. *Sample Complexity of Uniform Convergence for Multicalibration.* NeurIPS 2020 — [arXiv:2005.01757](https://arxiv.org/abs/2005.01757)
+- **[Theory]** Parikshit Gopalan, Michael P. Kim, Mihir Singhal, Shengjia Zhao. *Low-Degree Multicalibration.* COLT 2022 — [arXiv:2203.01255](https://arxiv.org/abs/2203.01255)
+- **[Theory]** Parikshit Gopalan, Adam Tauman Kalai, Omer Reingold, Vatsal Sharan, Udi Wieder. *Omnipredictors.* ITCS 2022 — [DOI](https://doi.org/10.4230/lipics.itcs.2022.79)
+- **[Measurement]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Measurement]** Rebecca Roelofs, Nicholas Cain, Jonathon Shlens, Michael C. Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Measurement]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023 — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA / negative]** Dutch Hansen, Siddartha Devic, Preetum Nakkiran, Vatsal Sharan. *When is Multicalibration Post-Processing Necessary?* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1213)
+- **[SOTA / applied]** Gianluca Detommaso, Martin Bertran, Riccardo Fogliato, Aaron Roth. *Multicalibration for Confidence Scoring in LLMs.* ICML 2024 — [arXiv:2404.04689](https://arxiv.org/abs/2404.04689)
+- **[Related]** Osbert Bastani, Varun Gupta, Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth. *Practical Adversarial Multivalid Conformal Prediction.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-2129)
 - **[Empirical motivation]** Joy Buolamwini, Timnit Gebru. *Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.* FAT* 2018.
 - **[Survey]** Aaron Roth. *Uncertain: Modern Topics in Uncertainty Estimation.* Lecture notes, University of Pennsylvania, 2022–.
+- **[SOTA]** Simon J. Caton, Christian Stefan Haas. *Fairness in Machine Learning: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3616865)
 
 ## 10. Worked Example
 

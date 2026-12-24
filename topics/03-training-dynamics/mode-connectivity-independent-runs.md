@@ -4,10 +4,11 @@ title: "Loss Landscape Connectivity of Independently Trained Models"
 topic: 03-training-dynamics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Landscape Connectivity of Independently Trained Models
@@ -85,6 +86,8 @@ The obstruction is **non-identifiability under an intractable symmetry group com
 - Tightening width requirements in the optimal-transport proof, and searching for small-width counterexamples by direct barrier maximization.
 - Groups active in this line include Gidel's at Mila, Srinivasa/Hayase at UW, Dziugaite/Roy on instability, and Zhou/Ma on feature-level connectivity. *(frontier — verify current affiliations)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2026) on *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities* ([DOI](https://doi.org/10.1145/3787849)); and Goddard et al. (2024) on *Arcee’s MergeKit: A Toolkit for Merging Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.36)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the residual ImageNet barrier a search failure or a real one?
@@ -99,19 +102,21 @@ Cost: order 1,000 GPU-hours total, dominated by search, not training.
 
 ## 9. Key References
 
-- **[Foundational]** Garipov, Izmailov, Podoprikhin, Vetrov & Wilson. *Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs.* NeurIPS, 2018. — arXiv:1802.10026
-- **[Foundational]** Draxler, Veschgini, Salmhofer & Hamprecht. *Essentially No Barriers in Neural Network Energy Landscape.* ICML, 2018. — arXiv:1803.00885
-- **[Foundational]** Frankle, Dziugaite, Roy & Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML, 2020. — arXiv:1912.05671
-- **[SOTA — conjecture]** Entezari, Sedghi, Saukh & Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR, 2022. — arXiv:2110.06296
-- **[SOTA — method]** Ainsworth, Hayase & Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — arXiv:2209.04836
-- **[SOTA — measurement]** Jordan, Sedghi, Saukh, Entezari & Neyshabur. *REPAIR: REnormalizing Permuted Activations for Interpolation Repair.* ICLR, 2023. — arXiv:2211.08403
-- **[SOTA — theory]** Ferbach, Goujaud, Gidel & Dieuleveut. *Proving Linear Mode Connectivity of Neural Networks via Optimal Transport.* AISTATS, 2024.
-- Kuditipudi, Wang, Lee, Zhang, Li, Hu, Ge & Arora. *Explaining Landscape Connectivity of Low-cost Solutions for Multilayer Nets.* NeurIPS, 2019.
-- Simsek, Ged, Jacot, Spadaro, Hongler, Gerstner & Brea. *Geometry of the Loss Landscape in Overparameterized Neural Networks: Symmetries and Invariances.* ICML, 2021.
-- Lubana, Bigelow, Dick, Krueger & Tanaka. *Mechanistic Mode Connectivity.* ICML, 2023.
-- Zhou, Yang, Yang, Yan & Wang. *Going Beyond Linear Mode Connectivity: The Layerwise Linear Feature Connectivity.* NeurIPS, 2023.
-- **[Applied]** Wortsman et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy Without Increasing Inference Time.* ICML, 2022. — arXiv:2203.05482
-- **[Survey]** Nguyen. *On Connected Sublevel Sets in Deep Learning.* ICML, 2019.
+- **[Foundational]** Garipov, Izmailov, Podoprikhin, Vetrov & Wilson. *Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs.* NeurIPS, 2018. — [arXiv:1802.10026](https://arxiv.org/abs/1802.10026)
+- **[Foundational]** Draxler, Veschgini, Salmhofer & Hamprecht. *Essentially No Barriers in Neural Network Energy Landscape.* ICML, 2018. — [arXiv:1803.00885](https://arxiv.org/abs/1803.00885)
+- **[Foundational]** Frankle, Dziugaite, Roy & Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML, 2020. — [arXiv:1912.05671](https://arxiv.org/abs/1912.05671)
+- **[SOTA — conjecture]** Entezari, Sedghi, Saukh & Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR, 2022. — [arXiv:2110.06296](https://arxiv.org/abs/2110.06296)
+- **[SOTA — method]** Ainsworth, Hayase & Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[SOTA — measurement]** Jordan, Sedghi, Saukh, Entezari & Neyshabur. *REPAIR: REnormalizing Permuted Activations for Interpolation Repair.* ICLR, 2023. — [arXiv:2211.08403](https://arxiv.org/abs/2211.08403)
+- **[SOTA — theory]** Ferbach, Goujaud, Gidel & Dieuleveut. *Proving Linear Mode Connectivity of Neural Networks via Optimal Transport.* AISTATS, 2024 — [arXiv:2310.19103](https://arxiv.org/abs/2310.19103)
+- Kuditipudi, Wang, Lee, Zhang, Li, Hu, Ge & Arora. *Explaining Landscape Connectivity of Low-cost Solutions for Multilayer Nets.* NeurIPS, 2019 — [arXiv:1906.06247](https://arxiv.org/abs/1906.06247)
+- Simsek, Ged, Jacot, Spadaro, Hongler, Gerstner & Brea. *Geometry of the Loss Landscape in Overparameterized Neural Networks: Symmetries and Invariances.* ICML, 2021 — [arXiv:2105.12221](https://arxiv.org/abs/2105.12221)
+- Lubana, Bigelow, Dick, Krueger & Tanaka. *Mechanistic Mode Connectivity.* ICML, 2023 — [arXiv:2211.08422](https://arxiv.org/abs/2211.08422)
+- Zhou, Yang, Yang, Yan & Wang. *Going Beyond Linear Mode Connectivity: The Layerwise Linear Feature Connectivity.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2659)
+- **[Applied]** Wortsman et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy Without Increasing Inference Time.* ICML, 2022. — [arXiv:2203.05482](https://arxiv.org/abs/2203.05482)
+- **[Survey]** Nguyen. *On Connected Sublevel Sets in Deep Learning.* ICML, 2019 — [arXiv:1901.07417](https://arxiv.org/abs/1901.07417)
+- **[SOTA]** Enneng Yang, Li Shen, et al.. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities.* 2026. — [DOI](https://doi.org/10.1145/3787849)
+- **[SOTA]** Charles Goddard, Shamane Siriwardhana, et al.. *Arcee’s MergeKit: A Toolkit for Merging Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.36)
 
 ## 10. Worked Example
 

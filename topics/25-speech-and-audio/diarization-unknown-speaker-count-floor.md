@@ -4,10 +4,11 @@ title: "Speaker Diarization Error Floor at Unknown Speaker Count"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Speaker Diarization Error Floor at Unknown Speaker Count
@@ -89,6 +90,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Challenge tracks** — CHiME-7/8 DASR (Cornell et al.) push multi-channel, unknown-$S$ meeting audio and score joint diarization+ASR (tcpWER), which sidesteps some DER conventions.
 - **Simulated-conversation and count-balanced training data** to give attractor stopping supervision across the full $S$ range *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Landini et al. (2024) on *DiaPer: End-to-End Neural Diarization With Perceiver-Based Attractors* ([DOI](https://doi.org/10.1109/taslp.2024.3422818)); and Han et al. (2025) on *Leveraging Self-Supervised Learning for Speaker Diarization* ([DOI](https://doi.org/10.1109/icassp49660.2025.10889475)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the DER rise with $S$ caused by count errors, or would it persist with $S$ given?
@@ -110,18 +113,20 @@ Either outcome redirects the field; the ambiguity today is that nobody publishes
 
 ## 9. Key References
 
-- **[Foundational]** Fujita, Kanda, Horiguchi, Xue, Nagamatsu, Watanabe. *End-to-End Neural Speaker Diarization with Self-Attention.* ASRU, 2019.
-- **[Foundational]** Horiguchi, Fujita, Watanabe, Xue, Nagamatsu. *End-to-End Speaker Diarization for an Unknown Number of Speakers with Encoder-Decoder Based Attractors.* Interspeech, 2020.
-- **[SOTA]** Landini, Profant, Diez, Burget. *Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks.* Computer Speech & Language, 2022.
-- **[SOTA]** Plaquet, Bredin. *Powerset multi-class cross entropy loss for neural speaker diarization.* Interspeech, 2023.
-- **[SOTA]** Bredin. *pyannote.audio 2.1 speaker diarization pipeline: principle, benchmark, and recipe.* Interspeech, 2023.
-- **[SOTA]** Kinoshita, Delcroix, Tawara. *Integrating end-to-end neural and clustering-based diarization: getting the best of both worlds.* ICASSP, 2021.
-- **[Benchmark]** Ryant, Singh, Bhagat, Church, Cieri, Du, Ganapathy, Liberman. *The Third DIHARD Diarization Challenge.* Interspeech, 2021.
-- **[Method]** Park, Han, Kumar, Narayanan. *Auto-Tuning Spectral Clustering for Speaker Diarization Using Normalized Maximum Eigengap.* IEEE Signal Processing Letters, 2020.
-- **[Method]** Raj, Garcia-Perera, Huang, Watanabe, Povey, Stolcke, Dehak. *DOVER-Lap: A Method for Combining Overlap-Aware Diarization Outputs.* IEEE SLT, 2021.
-- **[Method]** Landini, Lozano-Diez, Diez, Burget. *From Simulated Mixtures to Simulated Conversations as Training Data for End-to-End Neural Diarization.* Interspeech, 2022.
-- **[Frontier]** Wang, Zhang, Cui, Han, et al. *DiarizationLM: Speaker Diarization Post-Processing with Large Language Models.* Google, 2024.
-- **[Survey]** Park, Kanda, Dimitriadis, Han, Watanabe, Narayanan. *A Review of Speaker Diarization: Recent Advances with Deep Learning.* Computer Speech & Language, 2022.
+- **[Foundational]** Fujita, Kanda, Horiguchi, Xue, Nagamatsu, Watanabe. *End-to-End Neural Speaker Diarization with Self-Attention.* ASRU, 2019 — [DOI](https://doi.org/10.1109/asru46091.2019.9003959)
+- **[Foundational]** Horiguchi, Fujita, Watanabe, Xue, Nagamatsu. *End-to-End Speaker Diarization for an Unknown Number of Speakers with Encoder-Decoder Based Attractors.* Interspeech, 2020 — [DOI](https://doi.org/10.21437/interspeech.2020-1022)
+- **[SOTA]** Landini, Profant, Diez, Burget. *Bayesian HMM clustering of x-vector sequences (VBx) in speaker diarization: theory, implementation and analysis on standard tasks.* Computer Speech & Language, 2022 — [DOI](https://doi.org/10.1016/j.csl.2021.101254)
+- **[SOTA]** Plaquet, Bredin. *Powerset multi-class cross entropy loss for neural speaker diarization.* Interspeech, 2023 — [DOI](https://doi.org/10.21437/interspeech.2023-205)
+- **[SOTA]** Bredin. *pyannote.audio 2.1 speaker diarization pipeline: principle, benchmark, and recipe.* Interspeech, 2023 — [DOI](https://doi.org/10.21437/interspeech.2023-105)
+- **[SOTA]** Kinoshita, Delcroix, Tawara. *Integrating end-to-end neural and clustering-based diarization: getting the best of both worlds.* ICASSP, 2021 — [DOI](https://doi.org/10.1109/icassp39728.2021.9414333)
+- **[Benchmark]** Ryant, Singh, Bhagat, Church, Cieri, Du, Ganapathy, Liberman. *The Third DIHARD Diarization Challenge.* Interspeech, 2021 — [DOI](https://doi.org/10.21437/interspeech.2021-1208)
+- **[Method]** Park, Han, Kumar, Narayanan. *Auto-Tuning Spectral Clustering for Speaker Diarization Using Normalized Maximum Eigengap.* IEEE Signal Processing Letters, 2020 — [DOI](https://doi.org/10.1109/lsp.2019.2961071)
+- **[Method]** Raj, Garcia-Perera, Huang, Watanabe, Povey, Stolcke, Dehak. *DOVER-Lap: A Method for Combining Overlap-Aware Diarization Outputs.* IEEE SLT, 2021 — [DOI](https://doi.org/10.1109/slt48900.2021.9383490)
+- **[Method]** Landini, Lozano-Diez, Diez, Burget. *From Simulated Mixtures to Simulated Conversations as Training Data for End-to-End Neural Diarization.* Interspeech, 2022 — [DOI](https://doi.org/10.21437/interspeech.2022-10451)
+- **[Frontier]** Wang, Zhang, Cui, Han, et al. *DiarizationLM: Speaker Diarization Post-Processing with Large Language Models.* Google, 2024 — [DOI](https://doi.org/10.21437/interspeech.2024-209)
+- **[Survey]** Park, Kanda, Dimitriadis, Han, Watanabe, Narayanan. *A Review of Speaker Diarization: Recent Advances with Deep Learning.* Computer Speech & Language, 2022 — [DOI](https://doi.org/10.1016/j.csl.2021.101317)
+- **[SOTA]** Federico Landini, Mireia Díez, et al.. *DiaPer: End-to-End Neural Diarization With Perceiver-Based Attractors.* 2024. — [DOI](https://doi.org/10.1109/taslp.2024.3422818)
+- **[SOTA]** Jiangyu Han, Federico Landini, et al.. *Leveraging Self-Supervised Learning for Speaker Diarization.* 2025. — [DOI](https://doi.org/10.1109/icassp49660.2025.10889475)
 
 ## 10. Worked Example
 

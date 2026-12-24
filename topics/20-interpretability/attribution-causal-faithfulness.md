@@ -4,10 +4,11 @@ title: "Causal Faithfulness of Attribution Methods"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Causal Faithfulness of Attribution Methods
@@ -90,6 +91,8 @@ Compounding it: **self-repair** breaks the additivity that would let single-node
 - **Robustness of faithfulness metrics.** Follow-ups to Miller et al. (2024) pushing for reporting faithfulness curves across ablation distributions rather than a single number. *(frontier — verify)*
 - **Scalable patching.** DeepMind (AtP\* line), Redwood/ARC-adjacent groups, and EleutherAI on cheap estimators with error bars rather than point estimates.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is a published attribution method's ranking of components stable across the ablation distributions that all count as legitimate?
@@ -102,22 +105,24 @@ Compounding it: **self-repair** breaks the additivity that would let single-node
 
 ## 9. Key References
 
-- **[Foundational]** M. Sundararajan, A. Taly, Q. Yan. *Axiomatic Attribution for Deep Networks.* ICML, 2017. — arXiv:1703.01365
-- **[Foundational]** S. Lundberg, S.-I. Lee. *A Unified Approach to Interpreting Model Predictions.* NeurIPS, 2017. — arXiv:1705.07874
-- **[Foundational]** J. Adebayo, J. Gilmer, M. Muelly, I. Goodfellow, M. Hardt, B. Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — arXiv:1810.03292
-- **[Foundational]** S. Hooker, D. Erhan, P.-J. Kindermans, B. Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019. — arXiv:1806.10758
-- **[SOTA/theory]** B. Bilodeau, N. Jaques, P. W. Koh, B. Kim. *Impossibility Theorems for Feature Attribution.* PNAS, 2024. — arXiv:2212.11870
-- **[SOTA]** L. Sixt, M. Granz, T. Landgraf. *When Explanations Lie: Why Many Modified BP Attributions Fail.* ICML, 2020. — arXiv:1912.09818
-- **[SOTA]** A. Conmy, A. Mavor-Parker, A. Lynch, S. Heimersheim, A. Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — arXiv:2304.14997
-- **[SOTA]** J. Kramár, T. Lieberum, R. Shah, N. Nanda. *AtP\*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components.* 2024. — arXiv:2403.00745
-- **[SOTA]** K. Wang, A. Variengien, A. Conmy, B. Shlegeris, J. Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — arXiv:2211.00593
-- **[Critique]** J. Miller, B. Chughtai, W. Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM, 2024. — arXiv:2407.08734
-- **[Critique]** A. Makelov, G. Lange, N. Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[Critique]** T. McGrath, M. Rahtz, J. Kramár, V. Mikulik, S. Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — arXiv:2307.15771
-- **[Method]** A. Syed, C. Rager, A. Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — arXiv:2310.10348
-- **[Method]** S. Marks, C. Rager, E. J. Michaud, Y. Belinkov, D. Bau, A. Mueller. *Sparse Feature Circuits.* 2024. — arXiv:2403.19647
-- **[Survey]** F. Zhang, N. Nanda. *Towards Best Practices of Activation Patching in Language Models.* ICLR, 2024. — arXiv:2309.16042
-- **[Survey]** T. Han, S. Srinivas, H. Lakkaraju. *Which Explanation Should I Choose? A Function Approximation Perspective.* NeurIPS, 2022. — arXiv:2206.01254
+- **[Foundational]** M. Sundararajan, A. Taly, Q. Yan. *Axiomatic Attribution for Deep Networks.* ICML, 2017. — [arXiv:1703.01365](https://arxiv.org/abs/1703.01365)
+- **[Foundational]** S. Lundberg, S.-I. Lee. *A Unified Approach to Interpreting Model Predictions.* NeurIPS, 2017. — [arXiv:1705.07874](https://arxiv.org/abs/1705.07874)
+- **[Foundational]** J. Adebayo, J. Gilmer, M. Muelly, I. Goodfellow, M. Hardt, B. Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — [arXiv:1810.03292](https://arxiv.org/abs/1810.03292)
+- **[Foundational]** S. Hooker, D. Erhan, P.-J. Kindermans, B. Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019. — [arXiv:1806.10758](https://arxiv.org/abs/1806.10758)
+- **[SOTA/theory]** B. Bilodeau, N. Jaques, P. W. Koh, B. Kim. *Impossibility Theorems for Feature Attribution.* PNAS, 2024. — [arXiv:2212.11870](https://arxiv.org/abs/2212.11870) — [DOI](https://doi.org/10.1073/pnas.2304406120)
+- **[SOTA]** L. Sixt, M. Granz, T. Landgraf. *When Explanations Lie: Why Many Modified BP Attributions Fail.* ICML, 2020. — [arXiv:1912.09818](https://arxiv.org/abs/1912.09818)
+- **[SOTA]** A. Conmy, A. Mavor-Parker, A. Lynch, S. Heimersheim, A. Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** J. Kramár, T. Lieberum, R. Shah, N. Nanda. *AtP\*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components.* 2024. — [arXiv:2403.00745](https://arxiv.org/abs/2403.00745)
+- **[SOTA]** K. Wang, A. Variengien, A. Conmy, B. Shlegeris, J. Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[Critique]** J. Miller, B. Chughtai, W. Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM, 2024. — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Critique]** A. Makelov, G. Lange, N. Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[Critique]** T. McGrath, M. Rahtz, J. Kramár, V. Mikulik, S. Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — [arXiv:2307.15771](https://arxiv.org/abs/2307.15771)
+- **[Method]** A. Syed, C. Rager, A. Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[Method]** S. Marks, C. Rager, E. J. Michaud, Y. Belinkov, D. Bau, A. Mueller. *Sparse Feature Circuits.* 2024. — [arXiv:2403.19647](https://arxiv.org/abs/2403.19647)
+- **[Survey]** F. Zhang, N. Nanda. *Towards Best Practices of Activation Patching in Language Models.* ICLR, 2024. — [arXiv:2309.16042](https://arxiv.org/abs/2309.16042)
+- **[Survey]** T. Han, S. Srinivas, H. Lakkaraju. *Which Explanation Should I Choose? A Function Approximation Perspective.* NeurIPS, 2022. — [arXiv:2206.01254](https://arxiv.org/abs/2206.01254) — [DOI](https://doi.org/10.52202/068431-0380)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

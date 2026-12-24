@@ -4,10 +4,11 @@ title: "Activation Steering Reliability Versus Prompting"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Activation Steering Reliability Versus Prompting
@@ -96,6 +97,8 @@ $$\Delta(\kappa) = R(\hat\theta_{\text{steer}};\mathcal{D}') - R(\hat p;\mathcal
 - **Robustness / weight-space consolidation.** Distilling a steering vector back into weights so it cannot be prompt-overridden; overlaps with tamper-resistance work *(frontier — verify)*.
 - **Theory of linear behaviour directions.** Linear-representation-hypothesis formalisations (Park et al.) applied to behaviours rather than concepts; no separation result yet.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two models: Llama-3.1-8B-Instruct and Gemma-2-9B-it (add a 70B arm if budget allows). 20 behaviours: 7 CAA behaviours + 13 drawn from safety and persona evals. Per behaviour: 500 contrast pairs (vector fit), 200 dev prompts (selection), 400 test prompts drawn from a **different** generator and format (open-ended, not A/B).
@@ -111,15 +114,17 @@ Both selected only on dev. Both capped at $\Delta\mathrm{Cap} \le 1.0$ point on 
 
 ## 9. Key References
 
-- **[Foundational]** Alexander Matt Turner, Lisa Thiergart, Gavin Leech, David Udell, Juan J. Vazquez, Ulisse Mini, Monte MacDiarmid. *Steering Language Models With Activation Engineering.* 2023. — arXiv:2308.10248
-- **[Foundational]** Andy Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — arXiv:2310.01405
-- **[Foundational]** Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — arXiv:2306.03341
-- **[SOTA]** Nina Rimsky, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, Alexander Matt Turner. *Steering Llama 2 via Contrastive Activation Addition.* ACL, 2024. — arXiv:2312.06681
-- **[SOTA]** Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[SOTA]** Zhengxuan Wu, Aryaman Arora, Atticus Geiger, Zheng Wang, Jing Huang, Dan Jurafsky, Christopher D. Manning, Christopher Potts. *AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders.* ICML, 2025. — arXiv:2501.17148
-- **[Evaluation]** Daniel Tan, David Chanin, Aengus Lynch, Dimitrios Kanoulas, Brooks Paige, Adrià Garriga-Alonso, Robert Kirk. *Analysing the Generalisation and Reliability of Steering Vectors.* NeurIPS, 2024. — arXiv:2407.12404
-- **[Evaluation]** Itamar Pres, Laura Ruis, Ekdeep Singh Lubana, David Krueger. *Towards Reliable Evaluation of Behavior Steering Interventions in LLMs.* 2024. — arXiv:2410.17245
+- **[Foundational]** Alexander Matt Turner, Lisa Thiergart, Gavin Leech, David Udell, Juan J. Vazquez, Ulisse Mini, Monte MacDiarmid. *Steering Language Models With Activation Engineering.* 2023. — [arXiv:2308.10248](https://arxiv.org/abs/2308.10248)
+- **[Foundational]** Andy Zou et al. *Representation Engineering: A Top-Down Approach to AI Transparency.* 2023. — [arXiv:2310.01405](https://arxiv.org/abs/2310.01405)
+- **[Foundational]** Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS, 2023. — [arXiv:2306.03341](https://arxiv.org/abs/2306.03341) — [DOI](https://doi.org/10.52202/075280-1797)
+- **[SOTA]** Nina Rimsky, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, Alexander Matt Turner. *Steering Llama 2 via Contrastive Activation Addition.* ACL, 2024. — [arXiv:2312.06681](https://arxiv.org/abs/2312.06681)
+- **[SOTA]** Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[SOTA]** Zhengxuan Wu, Aryaman Arora, Atticus Geiger, Zheng Wang, Jing Huang, Dan Jurafsky, Christopher D. Manning, Christopher Potts. *AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders.* ICML, 2025. — [arXiv:2501.17148](https://arxiv.org/abs/2501.17148)
+- **[Evaluation]** Daniel Tan, David Chanin, Aengus Lynch, Dimitrios Kanoulas, Brooks Paige, Adrià Garriga-Alonso, Robert Kirk. *Analysing the Generalisation and Reliability of Steering Vectors.* NeurIPS, 2024. — [arXiv:2407.12404](https://arxiv.org/abs/2407.12404)
+- **[Evaluation]** Itamar Pres, Laura Ruis, Ekdeep Singh Lubana, David Krueger. *Towards Reliable Evaluation of Behavior Steering Interventions in LLMs.* 2024. — [arXiv:2410.17245](https://arxiv.org/abs/2410.17245)
 - **[Survey]** Kai Konen et al. / related steering-taxonomy surveys, 2024–2025 — see arXiv listings under "activation steering survey"; identifiers omitted where unverified.
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

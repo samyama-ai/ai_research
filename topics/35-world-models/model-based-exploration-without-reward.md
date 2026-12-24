@@ -4,10 +4,11 @@ title: "Model-Based Exploration Without Reward Signals"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model-Based Exploration Without Reward Signals
@@ -102,21 +103,21 @@ The core obstruction is **confounded measurement compounded by non-identifiabili
 
 ## 9. Key References
 
-- **[Foundational]** J. Schmidhuber. *A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers.* SAB, 1991.
-- **[Foundational]** R. Houthooft, X. Chen, Y. Duan, J. Schulman, F. De Turck, P. Abbeel. *VIME: Variational Information Maximizing Exploration.* NeurIPS, 2016. — arXiv:1605.09674
-- **[Foundational]** D. Pathak, P. Agrawal, A. Efros, T. Darrell. *Curiosity-driven Exploration by Self-supervised Prediction.* ICML, 2017. — arXiv:1705.05363
-- **[SOTA, method]** R. Sekar, O. Rybkin, K. Daniilidis, P. Abbeel, D. Hafner, D. Pathak. *Planning to Explore via Self-Supervised World Models.* ICML, 2020. — arXiv:2005.05960
-- **[SOTA, method]** P. Shyam, W. Jaśkowski, F. Gomez. *Model-Based Active Exploration.* ICML, 2019. — arXiv:1810.12162
-- **[SOTA, theory]** C. Jin, A. Krishnamurthy, M. Simchowitz, T. Yu. *Reward-Free Exploration for Reinforcement Learning.* ICML, 2020. — arXiv:2002.02794
-- **[SOTA, theory]** P. Ménard, O. D. Domingues, A. Jonsson, E. Kaufmann, E. Leurent, M. Valko. *Fast Active Learning for Pure Exploration in Reinforcement Learning.* ICML, 2021.
-- **[SOTA, theory]** Z. Zhang, S. S. Du, X. Ji. *Nearly Minimax Optimal Reward-free Reinforcement Learning.* ICML, 2021.
-- **[Benchmark]** M. Laskin, D. Yarats, H. Liu, K. Lee, A. Zhan, K. Lu, C. Cang, L. Pinto, P. Abbeel. *URLB: Unsupervised Reinforcement Learning Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2110.15191
-- **[SOTA, empirical]** S. Rajeswar, P. Mazzaglia, T. Verbelen, A. Piché, B. Dhoedt, A. Courville, A. Lacoste. *Mastering the Unsupervised Reinforcement Learning Benchmark from Pixels.* ICML, 2023.
-- **[Established result]** Y. Burda, H. Edwards, D. Pathak, A. Storkey, T. Darrell, A. Efros. *Large-Scale Study of Curiosity-Driven Learning.* ICLR, 2019. — arXiv:1808.04355
-- **[Established result]** D. Pathak, D. Gandhi, A. Gupta. *Self-Supervised Exploration via Disagreement.* ICML, 2019. — arXiv:1906.04161
-- **[Noise fix]** D. Jarrett, C. Tallec, F. Altché, T. Mesnard, R. Munos, M. Valko. *Curiosity in Hindsight: Intrinsic Exploration in Stochastic Environments.* ICML, 2023.
-- **[Context]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025.
-- **[Context]** A. Ecoffet, J. Huizinga, J. Lehman, K. O. Stanley, J. Clune. *First Return, Then Explore.* Nature, 2021.
+- **[Foundational]** J. Schmidhuber. *A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers.* SAB, 1991 — [DOI](https://doi.org/10.7551/mitpress/3115.003.0030)
+- **[Foundational]** R. Houthooft, X. Chen, Y. Duan, J. Schulman, F. De Turck, P. Abbeel. *VIME: Variational Information Maximizing Exploration.* NeurIPS, 2016. — [arXiv:1605.09674](https://arxiv.org/abs/1605.09674)
+- **[Foundational]** D. Pathak, P. Agrawal, A. Efros, T. Darrell. *Curiosity-driven Exploration by Self-supervised Prediction.* ICML, 2017. — [arXiv:1705.05363](https://arxiv.org/abs/1705.05363) — [DOI](https://doi.org/10.1109/cvprw.2017.70)
+- **[SOTA, method]** R. Sekar, O. Rybkin, K. Daniilidis, P. Abbeel, D. Hafner, D. Pathak. *Planning to Explore via Self-Supervised World Models.* ICML, 2020. — [arXiv:2005.05960](https://arxiv.org/abs/2005.05960)
+- **[SOTA, method]** P. Shyam, W. Jaśkowski, F. Gomez. *Model-Based Active Exploration.* ICML, 2019. — [arXiv:1810.12162](https://arxiv.org/abs/1810.12162)
+- **[SOTA, theory]** C. Jin, A. Krishnamurthy, M. Simchowitz, T. Yu. *Reward-Free Exploration for Reinforcement Learning.* ICML, 2020. — [arXiv:2002.02794](https://arxiv.org/abs/2002.02794)
+- **[SOTA, theory]** P. Ménard, O. D. Domingues, A. Jonsson, E. Kaufmann, E. Leurent, M. Valko. *Fast Active Learning for Pure Exploration in Reinforcement Learning.* ICML, 2021 — [arXiv:2007.13442](https://arxiv.org/abs/2007.13442)
+- **[SOTA, theory]** Z. Zhang, S. S. Du, X. Ji. *Nearly Minimax Optimal Reward-free Reinforcement Learning.* ICML, 2021 — [arXiv:2010.05901](https://arxiv.org/abs/2010.05901)
+- **[Benchmark]** M. Laskin, D. Yarats, H. Liu, K. Lee, A. Zhan, K. Lu, C. Cang, L. Pinto, P. Abbeel. *URLB: Unsupervised Reinforcement Learning Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2110.15191](https://arxiv.org/abs/2110.15191)
+- **[SOTA, empirical]** S. Rajeswar, P. Mazzaglia, T. Verbelen, A. Piché, B. Dhoedt, A. Courville, A. Lacoste. *Mastering the Unsupervised Reinforcement Learning Benchmark from Pixels.* ICML, 2023 — [arXiv:2209.12016](https://arxiv.org/abs/2209.12016)
+- **[Established result]** Y. Burda, H. Edwards, D. Pathak, A. Storkey, T. Darrell, A. Efros. *Large-Scale Study of Curiosity-Driven Learning.* ICLR, 2019. — [arXiv:1808.04355](https://arxiv.org/abs/1808.04355)
+- **[Established result]** D. Pathak, D. Gandhi, A. Gupta. *Self-Supervised Exploration via Disagreement.* ICML, 2019. — [arXiv:1906.04161](https://arxiv.org/abs/1906.04161)
+- **[Noise fix]** D. Jarrett, C. Tallec, F. Altché, T. Mesnard, R. Munos, M. Valko. *Curiosity in Hindsight: Intrinsic Exploration in Stochastic Environments.* ICML, 2023 — [arXiv:2211.10515](https://arxiv.org/abs/2211.10515)
+- **[Context]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[Context]** A. Ecoffet, J. Huizinga, J. Lehman, K. O. Stanley, J. Clune. *First Return, Then Explore.* Nature, 2021 — [DOI](https://doi.org/10.1038/s41586-020-03157-9)
 
 ## 10. Worked Example
 

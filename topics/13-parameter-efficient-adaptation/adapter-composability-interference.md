@@ -4,10 +4,11 @@ title: "Composability of Independently Trained Adapters"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Composability of Independently Trained Adapters
@@ -100,6 +101,8 @@ Assumptions and their status:
 - Orthogonality-constrained PEFT: training adapters in mutually orthogonal subspaces by construction so sums commute. *(frontier — verify: results are mostly at ViT and <3B scale.)*
 - Subspace-geometry diagnostics of merged models, following the intruder-dimension result. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does pairwise subspace overlap $\rho_{ij}$ predict pairwise interference $I_{ij}$?
@@ -115,20 +118,21 @@ Assumptions and their status:
 
 ## 9. Key References
 
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — arXiv:1902.00751
-- **[Foundational]** Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021. — arXiv:2005.00247
-- **[SOTA]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — arXiv:2306.01708
-- **[SOTA]** Yu, Yu, Yu, Huang, Li. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch.* ICML 2024. — arXiv:2311.03099
-- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — arXiv:2305.12827
-- **[SOTA]** Huang, Liu, Lin, Pang, Du, Lin. *LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition.* COLM 2024. — arXiv:2307.13269
-- **[SOTA]** Wortsman, Ilharco, Gadre, Roelofs, Gontijo-Lopes, Morcos, Namkoong, Farhadi, Carmon, Kornblith, Schmidt. *Model Soups: Averaging Weights of Multiple Fine-Tuned Models Improves Accuracy Without Increasing Inference Time.* ICML 2022. — arXiv:2203.05482
-- **[SOTA]** Zhang, Chen, Liu, Yang, Zhu, Sun, Yang, Wang. *Composing Parameter-Efficient Modules with Arithmetic Operations.* NeurIPS 2023. — arXiv:2306.14870
-- **[SOTA]** Ostapenko, Su, Ponti, Charlin, Le Roux, Caccia, Sordoni. *Towards Modular LLMs by Building and Reusing a Library of LoRAs.* ICML 2024. — arXiv:2405.11157
-- **[Analysis]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Analysis]** Biderman, Portes, Ortiz, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR 2024. — arXiv:2405.09673
-- **[Survey]** Lialin, Deshpande, Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — arXiv:2303.15647
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021. — [arXiv:2005.00247](https://arxiv.org/abs/2005.00247) — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.39)
+- **[SOTA]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[SOTA]** Yu, Yu, Yu, Huang, Li. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch.* ICML 2024. — [arXiv:2311.03099](https://arxiv.org/abs/2311.03099)
+- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- **[SOTA]** Huang, Liu, Lin, Pang, Du, Lin. *LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition.* COLM 2024. — [arXiv:2307.13269](https://arxiv.org/abs/2307.13269)
+- **[SOTA]** Wortsman, Ilharco, Gadre, Roelofs, Gontijo-Lopes, Morcos, Namkoong, Farhadi, Carmon, Kornblith, Schmidt. *Model Soups: Averaging Weights of Multiple Fine-Tuned Models Improves Accuracy Without Increasing Inference Time.* ICML 2022. — [arXiv:2203.05482](https://arxiv.org/abs/2203.05482)
+- **[SOTA]** Zhang, Chen, Liu, Yang, Zhu, Sun, Yang, Wang. *Composing Parameter-Efficient Modules with Arithmetic Operations.* NeurIPS 2023. — [arXiv:2306.14870](https://arxiv.org/abs/2306.14870)
+- **[SOTA]** Ostapenko, Su, Ponti, Charlin, Le Roux, Caccia, Sordoni. *Towards Modular LLMs by Building and Reusing a Library of LoRAs.* ICML 2024. — [arXiv:2405.11157](https://arxiv.org/abs/2405.11157)
+- **[Analysis]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Analysis]** Biderman, Portes, Ortiz, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Survey]** Lialin, Deshpande, Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — [arXiv:2303.15647](https://arxiv.org/abs/2303.15647)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
 
 ## 10. Worked Example
 

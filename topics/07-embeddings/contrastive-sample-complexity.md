@@ -4,10 +4,11 @@ title: "Contrastive Learning Sample Complexity Bounds"
 topic: 07-embeddings
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contrastive Learning Sample Complexity Bounds
@@ -88,6 +89,8 @@ Second obstruction: **absent ground truth for $\mathcal{C}$**. $\tau$, $C$ and t
 - Sharper statistical rates for contrastive risk minimization with mild $k$-dependence (Lei et al. and follow-ups) *(frontier — verify)*.
 - Sample complexity of multimodal contrastive learning (CLIP-type) as a distinct object, where positives are cross-modal and the redundancy assumption is more nearly true *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2024) on *A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT* ([DOI](https://doi.org/10.1007/s13042-024-02443-6)); and Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the contrastive $\varepsilon(M)$ curve governed by distinct images or by total positive pairs seen?
@@ -98,17 +101,19 @@ Second obstruction: **absent ground truth for $\mathcal{C}$**. $\tau$, $C$ and t
 
 ## 9. Key References
 
-- **[Foundational]** Arora, Khandeparkar, Khodak, Plevrakis, Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — arXiv:1902.09229
-- **[Foundational]** Tosh, Krishnamurthy, Hsu. *Contrastive learning, multi-view redundancy, and linear models.* ALT, 2021. — arXiv:2008.10150
-- **[SOTA-theory]** HaoChen, Wei, Gaidon, Ma. *Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss.* NeurIPS, 2021. — arXiv:2106.04156
-- **[SOTA-theory]** Saunshi, Ash, Goel, Misra, Zhang, Arora, Kakade, Krishnamurthy. *Understanding Contrastive Learning Requires Incorporating Inductive Biases.* ICML, 2022. — arXiv:2202.14037
-- **[SOTA-theory]** Awasthi, Dikkala, Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML, 2022. — arXiv:2205.01789
-- **[SOTA-theory]** Lei, Yang, Ying, Zhou. *Generalization Analysis for Contrastive Representation Learning.* ICML, 2023.
-- **[Empirical]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML, 2020. — arXiv:2002.05709
-- **[Empirical]** Ash, Goel, Krishnamurthy, Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS, 2022. — arXiv:2106.09943
-- **[Empirical]** Cherti, Beaumont, Wightman, Wortsman, Ilharco, Gordon, Schuhmann, Schmidt, Jitsev. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR, 2023. — arXiv:2212.07143
-- **[Related]** Zimmermann, Sharma, Schneider, Bethge, Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML, 2021. — arXiv:2102.08850
-- **[Survey]** Balestriero, Ibrahim, Sobal, Morcos, Shekhar, Goldstein, Bordes, Bardes, Mialon, Tian, Schwarzschild, Wilson, Geiping, Garrido, Fernandez, Bar, Pirsiavash, LeCun, Goldblum. *A Cookbook of Self-Supervised Learning.* arXiv, 2023. — arXiv:2304.12210
+- **[Foundational]** Arora, Khandeparkar, Khodak, Plevrakis, Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — [arXiv:1902.09229](https://arxiv.org/abs/1902.09229)
+- **[Foundational]** Tosh, Krishnamurthy, Hsu. *Contrastive learning, multi-view redundancy, and linear models.* ALT, 2021. — [arXiv:2008.10150](https://arxiv.org/abs/2008.10150)
+- **[SOTA-theory]** HaoChen, Wei, Gaidon, Ma. *Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss.* NeurIPS, 2021. — [arXiv:2106.04156](https://arxiv.org/abs/2106.04156)
+- **[SOTA-theory]** Saunshi, Ash, Goel, Misra, Zhang, Arora, Kakade, Krishnamurthy. *Understanding Contrastive Learning Requires Incorporating Inductive Biases.* ICML, 2022. — [arXiv:2202.14037](https://arxiv.org/abs/2202.14037)
+- **[SOTA-theory]** Awasthi, Dikkala, Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML, 2022. — [arXiv:2205.01789](https://arxiv.org/abs/2205.01789)
+- **[SOTA-theory]** Lei, Yang, Ying, Zhou. *Generalization Analysis for Contrastive Representation Learning.* ICML, 2023 — [arXiv:2302.12383](https://arxiv.org/abs/2302.12383)
+- **[Empirical]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML, 2020. — [arXiv:2002.05709](https://arxiv.org/abs/2002.05709)
+- **[Empirical]** Ash, Goel, Krishnamurthy, Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS, 2022. — [arXiv:2106.09943](https://arxiv.org/abs/2106.09943)
+- **[Empirical]** Cherti, Beaumont, Wightman, Wortsman, Ilharco, Gordon, Schuhmann, Schmidt, Jitsev. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR, 2023. — [arXiv:2212.07143](https://arxiv.org/abs/2212.07143) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00276)
+- **[Related]** Zimmermann, Sharma, Schneider, Bethge, Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML, 2021. — [arXiv:2102.08850](https://arxiv.org/abs/2102.08850)
+- **[Survey]** Balestriero, Ibrahim, Sobal, Morcos, Shekhar, Goldstein, Bordes, Bardes, Mialon, Tian, Schwarzschild, Wilson, Geiping, Garrido, Fernandez, Bar, Pirsiavash, LeCun, Goldblum. *A Cookbook of Self-Supervised Learning.* arXiv, 2023. — [arXiv:2304.12210](https://arxiv.org/abs/2304.12210)
+- **[SOTA]** Ce Zhou, Qian Li, et al.. *A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT.* 2024. — [DOI](https://doi.org/10.1007/s13042-024-02443-6)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
 
 ## 10. Worked Example
 

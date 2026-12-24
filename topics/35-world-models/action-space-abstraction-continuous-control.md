@@ -4,10 +4,11 @@ title: "Action Space Abstraction for Continuous Control Planning"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Action Space Abstraction for Continuous Control Planning
@@ -106,19 +107,19 @@ Assumptions, with the ones violated in practice flagged:
 
 ## 9. Key References
 
-- **[Foundational]** R. Sutton, D. Precup, S. Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999.
+- **[Foundational]** R. Sutton, D. Precup, S. Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999 — [DOI](https://doi.org/10.1016/s0004-3702(99)00052-1)
 - **[Foundational]** T. Mann, S. Mannor. *Scaling Up Approximate Value Iteration with Options: Better Policies with Fewer Iterations.* ICML 2014.
-- **[Theory]** O. Nachum, S. Gu, H. Lee, S. Levine. *Near-Optimal Representation Learning for Hierarchical Reinforcement Learning.* ICLR 2019.
-- **[Negative result]** N. Jong, T. Hester, P. Stone. *The Utility of Temporal Abstraction in Reinforcement Learning.* AAMAS 2008.
-- **[Negative result]** O. Nachum, H. Tang, X. Lu, S. Gu, H. Lee, S. Levine. *Why Does Hierarchy (Sometimes) Work So Well in Reinforcement Learning?* 2019.
-- **[SOTA, flat]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR 2024.
-- **[SOTA, hierarchical]** D. Hafner, K. Lee, I. Fischer, P. Abbeel. *Deep Hierarchical Planning from Pixels.* NeurIPS 2022.
-- **[SOTA, model]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025.
-- **[Skills]** K. Pertsch, Y. Lee, J. Lim. *Accelerating Reinforcement Learning with Learned Skill Priors.* CoRL 2020.
-- **[Skills]** A. Ajay, A. Kumar, P. Agrawal, S. Levine, O. Nachum. *OPAL: Offline Primitive Discovery for Accelerating Offline Reinforcement Learning.* ICLR 2021.
-- **[Skills]** A. Sharma, S. Gu, S. Levine, V. Kumar, K. Hausman. *Dynamics-Aware Unsupervised Discovery of Skills.* ICLR 2020.
-- **[Planner]** C. Pinneri et al. *Sample-efficient Cross-Entropy Method for Real-time Planning.* CoRL 2020.
-- **[Benchmark]** C. Sferrazza et al. *HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation.* 2024.
+- **[Theory]** O. Nachum, S. Gu, H. Lee, S. Levine. *Near-Optimal Representation Learning for Hierarchical Reinforcement Learning.* ICLR 2019 — [arXiv:1810.01257](https://arxiv.org/abs/1810.01257)
+- **[Negative result]** N. Jong, T. Hester, P. Stone. *The Utility of Temporal Abstraction in Reinforcement Learning.* AAMAS 2008 — [DOI](https://doi.org/10.5555/1402383.1402429)
+- **[Negative result]** O. Nachum, H. Tang, X. Lu, S. Gu, H. Lee, S. Levine. *Why Does Hierarchy (Sometimes) Work So Well in Reinforcement Learning?* 2019 — [arXiv:1909.10618](https://arxiv.org/abs/1909.10618)
+- **[SOTA, flat]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR 2024 — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
+- **[SOTA, hierarchical]** D. Hafner, K. Lee, I. Fischer, P. Abbeel. *Deep Hierarchical Planning from Pixels.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1892)
+- **[SOTA, model]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[Skills]** K. Pertsch, Y. Lee, J. Lim. *Accelerating Reinforcement Learning with Learned Skill Priors.* CoRL 2020 — [arXiv:2010.11944](https://arxiv.org/abs/2010.11944)
+- **[Skills]** A. Ajay, A. Kumar, P. Agrawal, S. Levine, O. Nachum. *OPAL: Offline Primitive Discovery for Accelerating Offline Reinforcement Learning.* ICLR 2021 — [arXiv:2010.13611](https://arxiv.org/abs/2010.13611)
+- **[Skills]** A. Sharma, S. Gu, S. Levine, V. Kumar, K. Hausman. *Dynamics-Aware Unsupervised Discovery of Skills.* ICLR 2020 — [arXiv:1907.01657](https://arxiv.org/abs/1907.01657)
+- **[Planner]** C. Pinneri et al. *Sample-efficient Cross-Entropy Method for Real-time Planning.* CoRL 2020 — [arXiv:2008.06389](https://arxiv.org/abs/2008.06389)
+- **[Benchmark]** C. Sferrazza et al. *HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation.* 2024 — [DOI](https://doi.org/10.15607/rss.2024.xx.061)
 
 ## 10. Worked Example
 

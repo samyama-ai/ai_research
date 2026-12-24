@@ -4,10 +4,11 @@ title: "Ensemble Distillation Diversity Loss"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ensemble Distillation Diversity Loss
@@ -100,18 +101,18 @@ Third, **the diversity lives where the transfer set is not**. Members agree on-m
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[Foundational]** Cristian Buciluă, Rich Caruana, Alexandru Niculescu-Mizil. *Model Compression.* KDD, 2006.
-- **[SOTA]** Andrey Malinin, Bruno Mlodozeniec, Mark Gales. *Ensemble Distribution Distillation.* ICLR, 2020. — arXiv:1905.00076
-- **[SOTA]** Max Ryabinin, Andrey Malinin, Mark Gales. *Scaling Ensemble Distribution Distillation to Many Classes with Proxy Targets.* NeurIPS, 2021.
-- **[SOTA]** Giung Nam, Jongmin Yoon, Yoonho Lee, Juho Lee. *Diversity Matters When Learning From Ensembles.* NeurIPS, 2021.
-- Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- Stefan Depeweg, José Miguel Hernández-Lobato, Finale Doshi-Velez, Steffen Udluft. *Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and Risk-sensitive Learning.* ICML, 2018.
-- Zeyuan Allen-Zhu, Yuanzhi Li. *Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning.* ICLR, 2023. — arXiv:2012.09816
-- Marton Havasi, Rodolphe Jenatton, Stanislav Fort, Jeremiah Zhe Liu, Jasper Snoek, Balaji Lakshminarayanan, Andrew M. Dai, Dustin Tran. *Training Independent Subnetworks for Robust Prediction.* ICLR, 2021. — arXiv:2010.06610
-- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — arXiv:2006.05525
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[Foundational]** Cristian Buciluă, Rich Caruana, Alexandru Niculescu-Mizil. *Model Compression.* KDD, 2006 — [DOI](https://doi.org/10.1145/1150402.1150464)
+- **[SOTA]** Andrey Malinin, Bruno Mlodozeniec, Mark Gales. *Ensemble Distribution Distillation.* ICLR, 2020. — [arXiv:1905.00076](https://arxiv.org/abs/1905.00076) — [DOI](https://doi.org/10.17863/cam.49348)
+- **[SOTA]** Max Ryabinin, Andrey Malinin, Mark Gales. *Scaling Ensemble Distribution Distillation to Many Classes with Proxy Targets.* NeurIPS, 2021 — [arXiv:2105.06987](https://arxiv.org/abs/2105.06987)
+- **[SOTA]** Giung Nam, Jongmin Yoon, Yoonho Lee, Juho Lee. *Diversity Matters When Learning From Ensembles.* NeurIPS, 2021 — [arXiv:2110.14149](https://arxiv.org/abs/2110.14149)
+- Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- Stefan Depeweg, José Miguel Hernández-Lobato, Finale Doshi-Velez, Steffen Udluft. *Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and Risk-sensitive Learning.* ICML, 2018 — [arXiv:1710.07283](https://arxiv.org/abs/1710.07283)
+- Zeyuan Allen-Zhu, Yuanzhi Li. *Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning.* ICLR, 2023. — [arXiv:2012.09816](https://arxiv.org/abs/2012.09816)
+- Marton Havasi, Rodolphe Jenatton, Stanislav Fort, Jeremiah Zhe Liu, Jasper Snoek, Balaji Lakshminarayanan, Andrew M. Dai, Dustin Tran. *Training Independent Subnetworks for Robust Prediction.* ICLR, 2021. — [arXiv:2010.06610](https://arxiv.org/abs/2010.06610)
+- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
 
 ## 10. Worked Example
 

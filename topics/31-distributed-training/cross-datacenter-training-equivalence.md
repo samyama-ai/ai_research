@@ -4,10 +4,11 @@ title: "Low-Bandwidth Cross-Datacenter Pretraining Equivalence"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Bandwidth Cross-Datacenter Pretraining Equivalence
@@ -118,17 +119,17 @@ Report wide-area bytes/token measured at the switch and the stall fraction $\rho
 
 ## 9. Key References
 
-- **[Foundational]** Sebastian U. Stich. *Local SGD Converges Fast and Communicates Little.* ICLR 2019. — arXiv:1805.09767
-- **[Foundational]** Tao Lin, Sebastian U. Stich, Kumar Kshitij Patel, Martin Jaggi. *Don't Use Large Mini-Batches, Use Local SGD.* ICLR 2020. — arXiv:1808.07217
-- **[Foundational]** Arthur Douillard, Qixuan Feng, Andrei A. Rusu, Rachita Chhaparia, Yani Donchev, Adhiguna Kuncoro, Marc'Aurelio Ranzato, Arthur Szlam, Jiajun Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[SOTA]** Zachary Charles, Gabriel Teston, Lucio Dery, Keith Rush, Nova Fallen, Zachary Garrett, Arthur Douillard, Arthur Szlam. *Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo.* 2025. — arXiv:2503.09799
-- **[SOTA]** Arthur Douillard et al. *Streaming DiLoCo with Overlapping Communication: Towards a Distributed Free Lunch.* 2025. — arXiv:2501.18512
-- **[Systems]** Sami Jaghouar, Jack Min Ong, Johannes Hagemann. *OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.* 2024. — arXiv:2407.07852
-- **[Systems]** Prime Intellect team. *INTELLECT-1 Technical Report.* 2024. — arXiv:2412.01152
-- **[Method]** Bo Liu, Rachita Chhaparia, Arthur Douillard, Satyen Kale, Andrei A. Rusu, Jiajun Shen, Arthur Szlam, Marc'Aurelio Ranzato. *Asynchronous Local-SGD Training for Language Modeling.* 2024. — arXiv:2401.09135
-- **[Method]** Bowen Peng, Jeffrey Quesnelle, Diederik P. Kingma. *DeMo: Decoupled Momentum Optimization.* 2024. — arXiv:2411.19870
-- **[Method]** Max Ryabinin, Tim Dettmers, Michael Diskin, Alexander Borzunov. *SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient.* ICML 2023. — arXiv:2301.11913
-- **[Method]** Thijs Vogels, Sai Praneeth Karimireddy, Martin Jaggi. *PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization.* NeurIPS 2019.
+- **[Foundational]** Sebastian U. Stich. *Local SGD Converges Fast and Communicates Little.* ICLR 2019. — [arXiv:1805.09767](https://arxiv.org/abs/1805.09767)
+- **[Foundational]** Tao Lin, Sebastian U. Stich, Kumar Kshitij Patel, Martin Jaggi. *Don't Use Large Mini-Batches, Use Local SGD.* ICLR 2020. — [arXiv:1808.07217](https://arxiv.org/abs/1808.07217)
+- **[Foundational]** Arthur Douillard, Qixuan Feng, Andrei A. Rusu, Rachita Chhaparia, Yani Donchev, Adhiguna Kuncoro, Marc'Aurelio Ranzato, Arthur Szlam, Jiajun Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[SOTA]** Zachary Charles, Gabriel Teston, Lucio Dery, Keith Rush, Nova Fallen, Zachary Garrett, Arthur Douillard, Arthur Szlam. *Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo.* 2025. — [arXiv:2503.09799](https://arxiv.org/abs/2503.09799) — [DOI](https://doi.org/10.52202/085713-3559)
+- **[SOTA]** Arthur Douillard et al. *Streaming DiLoCo with Overlapping Communication: Towards a Distributed Free Lunch.* 2025. — [arXiv:2501.18512](https://arxiv.org/abs/2501.18512)
+- **[Systems]** Sami Jaghouar, Jack Min Ong, Johannes Hagemann. *OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.* 2024. — [arXiv:2407.07852](https://arxiv.org/abs/2407.07852)
+- **[Systems]** Prime Intellect team. *INTELLECT-1 Technical Report.* 2024. — [arXiv:2412.01152](https://arxiv.org/abs/2412.01152)
+- **[Method]** Bo Liu, Rachita Chhaparia, Arthur Douillard, Satyen Kale, Andrei A. Rusu, Jiajun Shen, Arthur Szlam, Marc'Aurelio Ranzato. *Asynchronous Local-SGD Training for Language Modeling.* 2024. — [arXiv:2401.09135](https://arxiv.org/abs/2401.09135)
+- **[Method]** Bowen Peng, Jeffrey Quesnelle, Diederik P. Kingma. *DeMo: Decoupled Momentum Optimization.* 2024. — [arXiv:2411.19870](https://arxiv.org/abs/2411.19870)
+- **[Method]** Max Ryabinin, Tim Dettmers, Michael Diskin, Alexander Borzunov. *SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient.* ICML 2023. — [arXiv:2301.11913](https://arxiv.org/abs/2301.11913)
+- **[Method]** Thijs Vogels, Sai Praneeth Karimireddy, Martin Jaggi. *PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization.* NeurIPS 2019 — [arXiv:1905.13727](https://arxiv.org/abs/1905.13727)
 - **[Survey]** Jianyu Wang, Gauri Joshi. *Cooperative SGD: A Unified Framework for the Design and Analysis of Local-Update SGD Algorithms.* JMLR 2021.
 
 ## 10. Worked Example

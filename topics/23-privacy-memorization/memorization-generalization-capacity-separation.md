@@ -4,10 +4,11 @@ title: "Provable Separation Between Memorization and Generalization Capacity"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Separation Between Memorization and Generalization Capacity
@@ -106,20 +107,20 @@ The binding obstruction is **non-identifiability under a compute wall**. The def
 
 ## 9. Key References
 
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Foundational]** Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, Oriol Vinyals. *Understanding Deep Learning Requires Rethinking Generalization.* ICLR, 2017. — arXiv:1611.03530
-- **[SOTA-theory]** Gavin Brown, Mark Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *When Is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?* STOC, 2021. — arXiv:2012.06421
-- **[SOTA-theory]** Idan Attias, Gintare Karolina Dziugaite, Mahdi Haghifam, Roi Livni, Daniel M. Roy. *Information Complexity of Stochastic Convex Optimization: Applications to Generalization and Memorization.* ICML, 2024. — arXiv:2402.09327
-- **[Measurement]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — arXiv:2008.03703
-- **[SOTA-empirical]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Empirical]** Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — arXiv:2112.12938
-- **[Empirical]** Kushal Tirumala, Aram H. Markosyan, Luke Zettlemoyer, Armen Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — arXiv:2205.10770
-- **[Empirical]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- **[Capacity]** John X. Morris et al. *How Much Do Language Models Memorize?* arXiv preprint, 2025. — arXiv:2505.24832
-- **[Upper bound]** Soham De, Leonard Berrada, Jamie Hayes, Samuel L. Smith, Borja Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* arXiv preprint, 2022. — arXiv:2204.13650
-- **[Upper bound]** Rohan Anil, Badih Ghazi, Vineet Gupta, Ravi Kumar, Pasin Manurangsi. *Large-Scale Differentially Private BERT.* Findings of EMNLP, 2022.
-- **[Equivalence]** Mark Bun, Roi Livni, Shay Moran. *An Equivalence Between Private Classification and Online Prediction.* FOCS, 2020.
-- **[Measurement]** Avi Schwarzschild, Zhili Feng, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter. *Rethinking LLM Memorization through the Lens of Adversarial Compression.* NeurIPS, 2024. — arXiv:2404.15146
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, Oriol Vinyals. *Understanding Deep Learning Requires Rethinking Generalization.* ICLR, 2017. — [arXiv:1611.03530](https://arxiv.org/abs/1611.03530)
+- **[SOTA-theory]** Gavin Brown, Mark Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *When Is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?* STOC, 2021. — [arXiv:2012.06421](https://arxiv.org/abs/2012.06421) — [DOI](https://doi.org/10.1145/3406325.3451131)
+- **[SOTA-theory]** Idan Attias, Gintare Karolina Dziugaite, Mahdi Haghifam, Roi Livni, Daniel M. Roy. *Information Complexity of Stochastic Convex Optimization: Applications to Generalization and Memorization.* ICML, 2024. — [arXiv:2402.09327](https://arxiv.org/abs/2402.09327)
+- **[Measurement]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[SOTA-empirical]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Empirical]** Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — [arXiv:2112.12938](https://arxiv.org/abs/2112.12938) — [DOI](https://doi.org/10.52202/075280-1708)
+- **[Empirical]** Kushal Tirumala, Aram H. Markosyan, Luke Zettlemoyer, Armen Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — [arXiv:2205.10770](https://arxiv.org/abs/2205.10770) — [DOI](https://doi.org/10.52202/068431-2773)
+- **[Empirical]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- **[Capacity]** John X. Morris et al. *How Much Do Language Models Memorize?* arXiv preprint, 2025. — [arXiv:2505.24832](https://arxiv.org/abs/2505.24832)
+- **[Upper bound]** Soham De, Leonard Berrada, Jamie Hayes, Samuel L. Smith, Borja Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* arXiv preprint, 2022. — [arXiv:2204.13650](https://arxiv.org/abs/2204.13650)
+- **[Upper bound]** Rohan Anil, Badih Ghazi, Vineet Gupta, Ravi Kumar, Pasin Manurangsi. *Large-Scale Differentially Private BERT.* Findings of EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.484)
+- **[Equivalence]** Mark Bun, Roi Livni, Shay Moran. *An Equivalence Between Private Classification and Online Prediction.* FOCS, 2020 — [DOI](https://doi.org/10.1109/focs46700.2020.00044)
+- **[Measurement]** Avi Schwarzschild, Zhili Feng, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter. *Rethinking LLM Memorization through the Lens of Adversarial Compression.* NeurIPS, 2024. — [arXiv:2404.15146](https://arxiv.org/abs/2404.15146) — [DOI](https://doi.org/10.52202/079017-1790)
 
 ## 10. Worked Example
 

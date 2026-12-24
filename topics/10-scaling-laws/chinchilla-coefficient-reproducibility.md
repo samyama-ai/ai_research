@@ -4,10 +4,11 @@ title: "Chinchilla Coefficient Reproducibility"
 topic: 10-scaling-laws
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chinchilla Coefficient Reproducibility
@@ -98,6 +99,8 @@ Third: the raw loss table for Chinchilla was never released. Replication had to 
 - **Optimizer-dependent exponents.** *(frontier — verify)* Reports that second-order/orthogonalized optimizers shift the compute-optimal frontier; whether they shift $a$ or only the multiplicative constant is unresolved.
 - **Inference-aware allocation.** Sardana et al. (2024) reframe the objective to include serving cost, which changes the *decision* even if $a = 0.5$ holds.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** is $a = 0.5$ recoverable from a clean, tuned IsoFLOP sweep, and how wide is the honest interval?
@@ -112,15 +115,16 @@ Release the full $(N, D, L)$ table. That single artifact would have prevented th
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[SOTA / replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* Epoch AI, 2024. — arXiv:2404.10102
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA / replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* Epoch AI, 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
 - **[SOTA / reconciliation]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Neural Networks.* NeurIPS 2024.
-- **[Methodology]** Choshen, Zhang, Andreas, et al. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024.
-- **[Related]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[Related]** Hägele, Bakouch, Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024.
-- **[Related]** Sardana, Portes, Young, Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024.
-- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023.
+- **[Methodology]** Choshen, Zhang, Andreas, et al. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024 — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[Related]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Related]** Hägele, Bakouch, Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2427)
+- **[Related]** Sardana, Portes, Young, Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024 — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023 — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

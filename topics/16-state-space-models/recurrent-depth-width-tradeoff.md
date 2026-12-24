@@ -4,10 +4,11 @@ title: "Recurrent Depth Versus Width Tradeoff for Sequence Reasoning"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Recurrent Depth Versus Width Tradeoff for Sequence Reasoning
@@ -97,6 +98,8 @@ Three secondary obstructions:
 - **State expansion** — Mamba-2 / SSD (Dao & Gu, ICML 2024) makes $N$ cheap to scale to 64–256, which for the first time makes an orthogonal $(L, N)$ grid affordable.
 - **Circuit-complexity characterisation of recurrence** — Merrill, Sabharwal and collaborators (NYU / AI2).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The orthogonalised grid.**
@@ -108,22 +111,24 @@ Three secondary obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** Dehghani, Gouws, Vinyals, Uszkoreit, Kaiser. *Universal Transformers.* ICLR 2019. — arXiv:1807.03819
-- **[Foundational]** Bai, Kolter, Koltun. *Deep Equilibrium Models.* NeurIPS 2019. — arXiv:1909.01377
-- **[Foundational]** Gu, Goel, Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[Theory SOTA]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023.
-- **[Theory SOTA]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Theory SOTA]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — arXiv:2402.12875
-- **[Theory SOTA]** Sanford, Hsu, Telgarsky. *Transformers, Parallel Computation, and Logarithmic Depth.* ICML 2024. — arXiv:2402.09268
-- **[Theory]** Liu, Ash, Goel, Krishnamurthy, Zhang. *Transformers Learn Shortcuts to Automata.* ICLR 2023. — arXiv:2210.10749
-- **[Empirical SOTA]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Empirical SOTA]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — arXiv:2312.04927
-- **[SOTA]** Geiping, McLeish, Jain, Kirchenbauer, Singh, Bartoldson, Kailkhura, Bhatele, Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[SOTA]** Saunshi, Dikkala, Li, Kumar, Reddi. *Reasoning with Latent Thoughts: On the Power of Looped Transformers.* ICLR 2025.
-- **[SOTA]** Dao, Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[Related]** Wen, Dang, Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024.
+- **[Foundational]** Dehghani, Gouws, Vinyals, Uszkoreit, Kaiser. *Universal Transformers.* ICLR 2019. — [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)
+- **[Foundational]** Bai, Kolter, Koltun. *Deep Equilibrium Models.* NeurIPS 2019. — [arXiv:1909.01377](https://arxiv.org/abs/1909.01377)
+- **[Foundational]** Gu, Goel, Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Theory SOTA]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory SOTA]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory SOTA]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory SOTA]** Sanford, Hsu, Telgarsky. *Transformers, Parallel Computation, and Logarithmic Depth.* ICML 2024. — [arXiv:2402.09268](https://arxiv.org/abs/2402.09268)
+- **[Theory]** Liu, Ash, Goel, Krishnamurthy, Zhang. *Transformers Learn Shortcuts to Automata.* ICLR 2023. — [arXiv:2210.10749](https://arxiv.org/abs/2210.10749)
+- **[Empirical SOTA]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Empirical SOTA]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Geiping, McLeish, Jain, Kirchenbauer, Singh, Bartoldson, Kailkhura, Bhatele, Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Saunshi, Dikkala, Li, Kumar, Reddi. *Reasoning with Latent Thoughts: On the Power of Looped Transformers.* ICLR 2025 — [arXiv:2502.17416](https://arxiv.org/abs/2502.17416)
+- **[SOTA]** Dao, Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Related]** Wen, Dang, Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024 — [arXiv:2402.18510](https://arxiv.org/abs/2402.18510)
 - **[Survey]** Wang, Tsepa, Ma, Zheng, et al. *State Space Model for New-Generation Network Alternative to Transformers: A Survey.* 2024. (arXiv preprint; identifier omitted.)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

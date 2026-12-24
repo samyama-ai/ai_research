@@ -4,10 +4,11 @@ title: "Cross-Vendor Kernel Portability Without Performance Loss"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Vendor Kernel Portability Without Performance Loss
@@ -107,6 +108,8 @@ Third: search cost is multiplicative. $|K| \times |V| \times$ (thousands of auto
 - **Mojo / Modular MAX** — claims single-source NVIDIA+AMD kernels at vendor-library parity *(frontier — verify; published comparisons are vendor-run benchmark numbers)*.
 - **LLM-driven kernel generation** (KernelBench, Ouyang et al., 2025, and successors) — search over kernel source with an LLM proposer. Promising because it attacks the effort-asymmetry confound directly: equal LLM budget per vendor is a defensible definition of matched effort.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Warner et al. (2025) on *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.127)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is $\epsilon_{\max} \le 0.05$ reachable from one Triton source on NVIDIA + AMD at matched numerics and matched effort?
@@ -122,19 +125,21 @@ Third: search cost is multiplicative. $|K| \times |V| \times$ (thousands of auto
 ## 9. Key References
 
 - **[Foundational]** J. Ragan-Kelley, C. Barnes, A. Adams, S. Paris, F. Durand, S. Amarasinghe. *Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines.* PLDI, 2013.
-- **[Foundational]** S. Williams, A. Waterman, D. Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* Communications of the ACM 52(4), 2009.
-- **[Foundational]** T. Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — arXiv:1802.04799
-- **[Foundational]** P. Tillet, H.-T. Kung, D. Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL @ PLDI, 2019.
-- **[Foundational]** C. Lattner et al. *MLIR: Scaling Compiler Infrastructure for Domain Specific Computation.* CGO, 2021.
-- **[SOTA]** L. Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — arXiv:2006.06762
-- **[SOTA]** T. Dao, D. Y. Fu, S. Ermon, A. Rudra, C. Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[SOTA]** T. Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[SOTA]** J. Shah, G. Bikshandi, Y. Zhang, V. Thakkar, P. Ramani, T. Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — arXiv:2407.08608
-- **[SOTA]** J. Ansel et al. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* ASPLOS, 2024.
-- **[SOTA]** Y. Ding et al. *Hidet: Task-Mapping Programming Paradigm for Deep Learning Tensor Programs.* ASPLOS, 2023. — arXiv:2210.09603
-- **[Related]** H. C. Edwards, C. R. Trott, D. Sunderland. *Kokkos: Enabling Manycore Performance Portability through Polymorphic Memory Access Patterns.* Journal of Parallel and Distributed Computing 74(12), 2014.
-- **[Related]** N. Vasilache et al. *Tensor Comprehensions: Framework-Agnostic High-Performance Machine Learning Abstractions.* 2018. — arXiv:1802.04730
-- **[Benchmark]** A. Ouyang, S. Guo, S. Arora, A. L. Zhang, W. Hu, C. Ré, A. Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* 2025. — arXiv:2502.10517
+- **[Foundational]** S. Williams, A. Waterman, D. Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* Communications of the ACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[Foundational]** T. Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — [arXiv:1802.04799](https://arxiv.org/abs/1802.04799)
+- **[Foundational]** P. Tillet, H.-T. Kung, D. Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL @ PLDI, 2019 — [DOI](https://doi.org/10.1145/3315508.3329973)
+- **[Foundational]** C. Lattner et al. *MLIR: Scaling Compiler Infrastructure for Domain Specific Computation.* CGO, 2021 — [DOI](https://doi.org/10.1109/cgo51591.2021.9370308)
+- **[SOTA]** L. Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — [arXiv:2006.06762](https://arxiv.org/abs/2006.06762)
+- **[SOTA]** T. Dao, D. Y. Fu, S. Ermon, A. Rudra, C. Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[SOTA]** T. Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[SOTA]** J. Shah, G. Bikshandi, Y. Zhang, V. Thakkar, P. Ramani, T. Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) — [DOI](https://doi.org/10.52202/079017-2193)
+- **[SOTA]** J. Ansel et al. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* ASPLOS, 2024 — [DOI](https://doi.org/10.1145/3620665.3640366)
+- **[SOTA]** Y. Ding et al. *Hidet: Task-Mapping Programming Paradigm for Deep Learning Tensor Programs.* ASPLOS, 2023. — [arXiv:2210.09603](https://arxiv.org/abs/2210.09603) — [DOI](https://doi.org/10.1145/3575693.3575702)
+- **[Related]** H. C. Edwards, C. R. Trott, D. Sunderland. *Kokkos: Enabling Manycore Performance Portability through Polymorphic Memory Access Patterns.* Journal of Parallel and Distributed Computing 74(12), 2014 — [DOI](https://doi.org/10.1016/j.jpdc.2014.07.003)
+- **[Related]** N. Vasilache et al. *Tensor Comprehensions: Framework-Agnostic High-Performance Machine Learning Abstractions.* 2018. — [arXiv:1802.04730](https://arxiv.org/abs/1802.04730)
+- **[Benchmark]** A. Ouyang, S. Guo, S. Arora, A. L. Zhang, W. Hu, C. Ré, A. Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* 2025. — [arXiv:2502.10517](https://arxiv.org/abs/2502.10517)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Benjamin C. Warner, Antoine Chaffin, et al.. *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.127)
 
 ## 10. Worked Example
 

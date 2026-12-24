@@ -4,10 +4,11 @@ title: "Interpretability-Based Safety Audits That Beat Behavioral Red-Teaming"
 topic: 22-safety-robustness
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Interpretability-Based Safety Audits That Beat Behavioral Red-Teaming
@@ -102,6 +103,8 @@ Second obstruction: **absent ground truth.** For naturally arising misalignment,
 - **Persona/trait vectors** as monitoring primitives for emergent misalignment *(frontier — verify)*.
 - **Formal backdoor detectability.** Follow-ups to Goldwasser et al. on average-case and weight-access settings.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chao et al. (2024) on *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models* ([DOI](https://doi.org/10.52202/079017-1745)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **The blind two-arm audit bake-off.**
@@ -115,17 +118,19 @@ Second obstruction: **absent ground truth.** For naturally arising misalignment,
 
 ## 9. Key References
 
-- **[Foundational]** Hubinger, Denison, Mu, et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — arXiv:2401.05566
-- **[SOTA]** Marks, Treutlein, Bricken, et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — arXiv:2503.10965
-- **[Foundational]** Goldwasser, Kim, Vaikuntanathan, Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — arXiv:2204.06974
-- **[Position]** Casper, Ezell, Siegmann, et al. *Black-Box Access is Insufficient for Rigorous AI Audits.* ACM FAccT, 2024. — arXiv:2401.14446
-- **[SOTA]** Templeton, Conerly, Marcus, et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, 2024.
-- **[Evaluation]** Kantamneni, Engels, Rajamanoharan, Tegmark, Nanda. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* ICML, 2025. — arXiv:2502.16681
-- **[Negative result]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[Behavioral SOTA]** Zou, Wang, Carlini, et al. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Behavioral SOTA]** Mazeika, Phan, Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Related]** Greenblatt, Denison, Wright, et al. *Alignment Faking in Large Language Models.* Anthropic / Redwood Research, 2024. — arXiv:2412.14093
-- **[Survey]** Sharkey, Chughtai, Batson, et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
+- **[Foundational]** Hubinger, Denison, Mu, et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Marks, Treutlein, Bricken, et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[Foundational]** Goldwasser, Kim, Vaikuntanathan, Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — [arXiv:2204.06974](https://arxiv.org/abs/2204.06974)
+- **[Position]** Casper, Ezell, Siegmann, et al. *Black-Box Access is Insufficient for Rigorous AI Audits.* ACM FAccT, 2024. — [arXiv:2401.14446](https://arxiv.org/abs/2401.14446) — [DOI](https://doi.org/10.1145/3630106.3659037)
+- **[SOTA]** Templeton, Conerly, Marcus, et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, 2024 — [arXiv:2605.29358](https://arxiv.org/abs/2605.29358)
+- **[Evaluation]** Kantamneni, Engels, Rajamanoharan, Tegmark, Nanda. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* ICML, 2025. — [arXiv:2502.16681](https://arxiv.org/abs/2502.16681)
+- **[Negative result]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[Behavioral SOTA]** Zou, Wang, Carlini, et al. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Behavioral SOTA]** Mazeika, Phan, Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Related]** Greenblatt, Denison, Wright, et al. *Alignment Faking in Large Language Models.* Anthropic / Redwood Research, 2024. — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[Survey]** Sharkey, Chughtai, Batson, et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[SOTA]** Patrick Chao, Edoardo Debenedetti, et al.. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1745)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Gradient Compression Without Loss Degradation at Frontier Scale"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gradient Compression Without Loss Degradation at Frontier Scale
@@ -105,19 +106,19 @@ If this slope is $\le 0$ with a CI excluding $+0.01$/decade, compression is scal
 
 ## 9. Key References
 
-- **[Foundational]** Frank Seide, Hao Fu, Jasha Droppo, Gang Li, Dong Yu. *1-Bit Stochastic Gradient Descent and its Application to Data-Parallel Distributed Training of Speech DNNs.* Interspeech, 2014.
-- **[Foundational]** Dan Alistarh, Demjan Grubic, Jerry Li, Ryota Tomioka, Milan Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — arXiv:1610.02132
-- **[Foundational]** Sebastian U. Stich, Jean-Baptiste Cordonnier, Martin Jaggi. *Sparsified SGD with Memory.* NeurIPS, 2018. — arXiv:1809.07599
-- **[Foundational]** Yujun Lin, Song Han, Huizi Mao, Yu Wang, William J. Dally. *Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training.* ICLR, 2018. — arXiv:1712.01887
-- **[SOTA]** Thijs Vogels, Sai Praneeth Karimireddy, Martin Jaggi. *PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization.* NeurIPS, 2019. — arXiv:1905.13727
-- **[SOTA]** Peter Richtárik, Igor Sokolov, Ilyas Fatkhullin. *EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback.* NeurIPS, 2021. — arXiv:2106.05203
-- **[SOTA]** Sai Praneeth Karimireddy, Quentin Rebjock, Sebastian U. Stich, Martin Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — arXiv:1901.09847
-- **[SOTA]** Arthur Douillard, Qixuan Feng, Andrei A. Rusu, Rachita Chhaparia, Yani Donchev, Adhiguna Kuncoro, Marc'Aurelio Ranzato, Arthur Szlam, Jiajun Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[SOTA]** Ilia Markov, Adrian Vladu, Qi Guo, Dan Alistarh. *Quantized Distributed Training of Large Models with Convergence Guarantees.* ICML, 2023. — arXiv:2302.02390
-- **[Critical audit]** Saurabh Agarwal, Hongyi Wang, Shivaram Venkataraman, Dimitris Papailiopoulos. *On the Utility of Gradient Compression in Distributed Training Systems.* MLSys, 2022. — arXiv:2103.00543
-- **[Deployment]** Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec Radford, Mark Chen, Ilya Sutskever. *Zero-Shot Text-to-Image Generation.* ICML, 2021. — arXiv:2102.12092 (PowerSGD at 12B params)
-- **[Scaling law]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Survey]** Hang Xu, Chen-Yu Ho, Ahmed M. Abdelmoniem, Aritra Dutta, El Houcine Bergou, Konstantinos Kanellopoulos, Marco Canini, Panos Kalnis. *GRACE: A Compressed Communication Framework for Distributed Machine Learning.* ICDCS, 2021.
+- **[Foundational]** Frank Seide, Hao Fu, Jasha Droppo, Gang Li, Dong Yu. *1-Bit Stochastic Gradient Descent and its Application to Data-Parallel Distributed Training of Speech DNNs.* Interspeech, 2014 — [DOI](https://doi.org/10.21437/interspeech.2014-274)
+- **[Foundational]** Dan Alistarh, Demjan Grubic, Jerry Li, Ryota Tomioka, Milan Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — [arXiv:1610.02132](https://arxiv.org/abs/1610.02132)
+- **[Foundational]** Sebastian U. Stich, Jean-Baptiste Cordonnier, Martin Jaggi. *Sparsified SGD with Memory.* NeurIPS, 2018. — [arXiv:1809.07599](https://arxiv.org/abs/1809.07599)
+- **[Foundational]** Yujun Lin, Song Han, Huizi Mao, Yu Wang, William J. Dally. *Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training.* ICLR, 2018. — [arXiv:1712.01887](https://arxiv.org/abs/1712.01887)
+- **[SOTA]** Thijs Vogels, Sai Praneeth Karimireddy, Martin Jaggi. *PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization.* NeurIPS, 2019. — [arXiv:1905.13727](https://arxiv.org/abs/1905.13727)
+- **[SOTA]** Peter Richtárik, Igor Sokolov, Ilyas Fatkhullin. *EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback.* NeurIPS, 2021. — [arXiv:2106.05203](https://arxiv.org/abs/2106.05203)
+- **[SOTA]** Sai Praneeth Karimireddy, Quentin Rebjock, Sebastian U. Stich, Martin Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — [arXiv:1901.09847](https://arxiv.org/abs/1901.09847)
+- **[SOTA]** Arthur Douillard, Qixuan Feng, Andrei A. Rusu, Rachita Chhaparia, Yani Donchev, Adhiguna Kuncoro, Marc'Aurelio Ranzato, Arthur Szlam, Jiajun Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[SOTA]** Ilia Markov, Adrian Vladu, Qi Guo, Dan Alistarh. *Quantized Distributed Training of Large Models with Convergence Guarantees.* ICML, 2023. — [arXiv:2302.02390](https://arxiv.org/abs/2302.02390)
+- **[Critical audit]** Saurabh Agarwal, Hongyi Wang, Shivaram Venkataraman, Dimitris Papailiopoulos. *On the Utility of Gradient Compression in Distributed Training Systems.* MLSys, 2022. — [arXiv:2103.00543](https://arxiv.org/abs/2103.00543)
+- **[Deployment]** Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec Radford, Mark Chen, Ilya Sutskever. *Zero-Shot Text-to-Image Generation.* ICML, 2021. — [arXiv:2102.12092](https://arxiv.org/abs/2102.12092) (PowerSGD at 12B params)
+- **[Scaling law]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Survey]** Hang Xu, Chen-Yu Ho, Ahmed M. Abdelmoniem, Aritra Dutta, El Houcine Bergou, Konstantinos Kanellopoulos, Marco Canini, Panos Kalnis. *GRACE: A Compressed Communication Framework for Distributed Machine Learning.* ICDCS, 2021 — [DOI](https://doi.org/10.1109/icdcs51616.2021.00060)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Dataset Inference for Ownership Without False Positives"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dataset Inference for Ownership Without False Positives
@@ -96,6 +97,8 @@ Compute is *not* the bottleneck: a DI run on a 7B model with 2,000 examples and 
 - **Test-side rigor.** Use of conformal $p$-values and e-values for anytime-valid auditing is being explored to replace the $t$-test's parametric null *(frontier — verify)*.
 - **Randomized-controlled pretraining runs.** Small open training runs with pre-registered inclusion/exclusion of candidate corpora are the emerging gold standard; OLMo-class open-data models make this feasible.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Maini et al. (2024) on *TOFU: A Task of Fictitious Unlearning for LLMs* ([DOI](https://doi.org/10.52202/087200-0029)); and Jin et al. (2024) on *Machine Unlearning of Pre-trained Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.457)).
+
 ## 8. Concrete Next Experiment
 
 **The negative-control FPR audit.**
@@ -109,17 +112,19 @@ Cost estimate: $10^7$ document scorings across two models, roughly 3–5 GPU-wee
 
 ## 9. Key References
 
-- **[Foundational]** Pratyush Maini, Mohammad Yaghini, Nicolas Papernot. *Dataset Inference: Ownership Resolution in Machine Learning.* ICLR 2021. — arXiv:2104.10706
-- **[SOTA]** Pratyush Maini, Hengrui Jia, Nicolas Papernot, Adam Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS 2024. — arXiv:2406.06443
-- **[Negative result]** Michael Zhang, Debeshee Das, Gautam Kamath, Florian Tramèr. *Membership Inference Attacks Cannot Prove that a Model Was Trained On Your Data.* IEEE SaTML 2025. — arXiv:2409.19798
-- **[Negative result]** Debeshee Das, Jie Zhang, Florian Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — arXiv:2406.16201
-- **[Empirical]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — arXiv:2402.07841
-- **[Method]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR 2024. — arXiv:2310.16789
-- **[Method]** Johnny Tian-Zheng Wei, Ryan Yixiang Wang, Robin Jia. *Proving Membership in LLM Pretraining Data via Data Watermarks.* Findings of ACL 2024. — arXiv:2402.10892
-- **[Method]** Matthieu Meeus, Igor Shilov, Manuel Faysse, Yves-Alexandre de Montjoye. *Copyright Traps for Large Language Models.* ICML 2024. — arXiv:2402.09363
-- **[Foundational]** Alexandre Sablayrolles, Matthijs Douze, Cordelia Schmid, Hervé Jégou. *Radioactive Data: Tracing Through Training.* ICML 2020. — arXiv:2002.00937
-- **[Foundational]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P 2022. — arXiv:2112.03570
-- **[Survey]** Matthieu Meeus, Igor Shilov, Shubham Jain, Manuel Faysse, Marek Rei, Yves-Alexandre de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML 2025. — arXiv:2406.17975
+- **[Foundational]** Pratyush Maini, Mohammad Yaghini, Nicolas Papernot. *Dataset Inference: Ownership Resolution in Machine Learning.* ICLR 2021. — [arXiv:2104.10706](https://arxiv.org/abs/2104.10706)
+- **[SOTA]** Pratyush Maini, Hengrui Jia, Nicolas Papernot, Adam Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS 2024. — [arXiv:2406.06443](https://arxiv.org/abs/2406.06443) — [DOI](https://doi.org/10.52202/079017-3941)
+- **[Negative result]** Michael Zhang, Debeshee Das, Gautam Kamath, Florian Tramèr. *Membership Inference Attacks Cannot Prove that a Model Was Trained On Your Data.* IEEE SaTML 2025. — [arXiv:2409.19798](https://arxiv.org/abs/2409.19798)
+- **[Negative result]** Debeshee Das, Jie Zhang, Florian Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — [arXiv:2406.16201](https://arxiv.org/abs/2406.16201) — [DOI](https://doi.org/10.1109/spw67851.2025.00016)
+- **[Empirical]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Method]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[Method]** Johnny Tian-Zheng Wei, Ryan Yixiang Wang, Robin Jia. *Proving Membership in LLM Pretraining Data via Data Watermarks.* Findings of ACL 2024. — [arXiv:2402.10892](https://arxiv.org/abs/2402.10892) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.788)
+- **[Method]** Matthieu Meeus, Igor Shilov, Manuel Faysse, Yves-Alexandre de Montjoye. *Copyright Traps for Large Language Models.* ICML 2024. — [arXiv:2402.09363](https://arxiv.org/abs/2402.09363)
+- **[Foundational]** Alexandre Sablayrolles, Matthijs Douze, Cordelia Schmid, Hervé Jégou. *Radioactive Data: Tracing Through Training.* ICML 2020. — [arXiv:2002.00937](https://arxiv.org/abs/2002.00937)
+- **[Foundational]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[Survey]** Matthieu Meeus, Igor Shilov, Shubham Jain, Manuel Faysse, Marek Rei, Yves-Alexandre de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML 2025. — [arXiv:2406.17975](https://arxiv.org/abs/2406.17975) — [DOI](https://doi.org/10.1109/satml64287.2025.00028)
+- **[SOTA]** Pratyush Maini, Zhili Feng, et al.. *TOFU: A Task of Fictitious Unlearning for LLMs.* 2024. — [DOI](https://doi.org/10.52202/087200-0029)
+- **[SOTA]** Yao Jin, Eli Chien, et al.. *Machine Unlearning of Pre-trained Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.457)
 
 ## 10. Worked Example
 

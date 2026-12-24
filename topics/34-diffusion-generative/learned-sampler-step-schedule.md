@@ -4,10 +4,11 @@ title: "Optimal Sampler Step Schedule Learned per Model"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Sampler Step Schedule Learned per Model
@@ -102,6 +103,8 @@ Assumptions and their status:
 - **Flow-matching models with straighter trajectories** (SD3, Flux-class) reduce the schedule's leverage: as trajectories straighten, the optimal schedule approaches uniform in $t$. *(frontier — verify)*
 - **Metric reform** — FD$_\text{DINOv2}$ and $\text{FID}_\infty$ adoption is the precondition for settling this problem, not a side quest.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cao et al. (2024) on *A Survey on Generative Diffusion Models* ([DOI](https://doi.org/10.1109/tkde.2024.3361474)); and Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** is the optimal schedule per-*model* or per-*family*?
@@ -118,20 +121,22 @@ Assumptions and their status:
 
 ## 9. Key References
 
-- **[Foundational]** Jiaming Song, Chenlin Meng, Stefano Ermon. *Denoising Diffusion Implicit Models.* ICLR, 2021. — arXiv:2010.02502
-- **[Foundational]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — arXiv:2206.00364
-- **[Foundational]** Daniel Watson, Jonathan Ho, Mohammad Norouzi, William Chan. *Learning to Efficiently Sample from Diffusion Probabilistic Models.* 2021. — arXiv:2106.03802
-- **[SOTA]** Amirmojtaba Sabour, Sanja Fidler, Karsten Kreis. *Align Your Steps: Optimizing Sampling Schedules in Diffusion Models.* ICML, 2024. — arXiv:2404.14507
-- **[SOTA]** Cheng Lu, Yuhao Zhou, Fan Bao, Jianfei Chen, Chongxuan Li, Jun Zhu. *DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps.* NeurIPS, 2022. — arXiv:2206.00927
-- **[SOTA]** Daniel Watson, William Chan, Jonathan Ho, Mohammad Norouzi. *Learning Fast Samplers for Diffusion Models by Differentiating Through Sample Quality.* ICLR, 2022. — arXiv:2202.05830
-- **[SOTA]** Neta Shaul, Juan Perez, Ricky T. Q. Chen, Ali Thabet, Albert Pumarola, Yaron Lipman. *Bespoke Solvers for Generative Flow Models.* ICLR, 2024.
-- **[SOTA]** Defang Chen, Zhenyu Zhou, Can Wang, Chunhua Shen, Siwei Lyu. *On the Trajectory Regularity of ODE-based Diffusion Sampling.* ICML, 2024.
-- **[SOTA]** Lijiang Li et al. *AutoDiffusion: Training-Free Optimization of Time Steps and Architectures for Automated Diffusion Model Acceleration.* ICCV, 2023.
-- **[Theory]** Joe Benton, Valentin De Bortoli, Arnaud Doucet, George Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024.
-- **[Theory]** Sitan Chen, Sinho Chewi, Jerry Li, Yuanzhi Li, Adil Salim, Anru R. Zhang. *Sampling Is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023.
-- **[Evaluation]** George Stein et al. *Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models.* NeurIPS, 2023.
-- **[Evaluation]** Min Jin Chong, David Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR, 2020.
-- **[Evaluation]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023.
+- **[Foundational]** Jiaming Song, Chenlin Meng, Stefano Ermon. *Denoising Diffusion Implicit Models.* ICLR, 2021. — [arXiv:2010.02502](https://arxiv.org/abs/2010.02502)
+- **[Foundational]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[Foundational]** Daniel Watson, Jonathan Ho, Mohammad Norouzi, William Chan. *Learning to Efficiently Sample from Diffusion Probabilistic Models.* 2021. — [arXiv:2106.03802](https://arxiv.org/abs/2106.03802)
+- **[SOTA]** Amirmojtaba Sabour, Sanja Fidler, Karsten Kreis. *Align Your Steps: Optimizing Sampling Schedules in Diffusion Models.* ICML, 2024. — [arXiv:2404.14507](https://arxiv.org/abs/2404.14507)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, Fan Bao, Jianfei Chen, Chongxuan Li, Jun Zhu. *DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps.* NeurIPS, 2022. — [arXiv:2206.00927](https://arxiv.org/abs/2206.00927) — [DOI](https://doi.org/10.52202/068431-0418)
+- **[SOTA]** Daniel Watson, William Chan, Jonathan Ho, Mohammad Norouzi. *Learning Fast Samplers for Diffusion Models by Differentiating Through Sample Quality.* ICLR, 2022. — [arXiv:2202.05830](https://arxiv.org/abs/2202.05830)
+- **[SOTA]** Neta Shaul, Juan Perez, Ricky T. Q. Chen, Ali Thabet, Albert Pumarola, Yaron Lipman. *Bespoke Solvers for Generative Flow Models.* ICLR, 2024 — [arXiv:2310.19075](https://arxiv.org/abs/2310.19075)
+- **[SOTA]** Defang Chen, Zhenyu Zhou, Can Wang, Chunhua Shen, Siwei Lyu. *On the Trajectory Regularity of ODE-based Diffusion Sampling.* ICML, 2024 — [arXiv:2405.11326](https://arxiv.org/abs/2405.11326)
+- **[SOTA]** Lijiang Li et al. *AutoDiffusion: Training-Free Optimization of Time Steps and Architectures for Automated Diffusion Model Acceleration.* ICCV, 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.00654)
+- **[Theory]** Joe Benton, Valentin De Bortoli, Arnaud Doucet, George Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024 — [arXiv:2308.03686](https://arxiv.org/abs/2308.03686)
+- **[Theory]** Sitan Chen, Sinho Chewi, Jerry Li, Yuanzhi Li, Adil Salim, Anru R. Zhang. *Sampling Is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023 — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[Evaluation]** George Stein et al. *Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0165)
+- **[Evaluation]** Min Jin Chong, David Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR, 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.00611)
+- **[Evaluation]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023 — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[SOTA]** Hanqun Cao, Cheng Tan, et al.. *A Survey on Generative Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3361474)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
 
 ## 10. Worked Example
 

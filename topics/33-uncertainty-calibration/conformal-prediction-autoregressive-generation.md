@@ -4,10 +4,11 @@ title: "Conformal Prediction for Autoregressive Generation"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Prediction for Autoregressive Generation
@@ -99,6 +100,8 @@ The specific obstruction is **guarantee/target mismatch compounded by an unmeasu
 - **Conformal control for agents and RAG.** Calibrated abstain/escalate thresholds under risk control, rather than set prediction. *(frontier — verify)*
 - **Judge-noise-aware calibration.** Treating $A$ as a noisy label and correcting the quantile. Active, no accepted method. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2025) on *Conformal Prediction: A Data Perspective* ([DOI](https://doi.org/10.1145/3736575)); and Angelopoulos et al. (2025) on *Learn then test: Calibrating predictive algorithms to achieve risk control* ([DOI](https://doi.org/10.1214/24-aoas1998)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does conformal claim-backoff deliver its guarantee under a realistic prompt shift, and does a learned score buy efficiency?
@@ -110,19 +113,21 @@ The specific obstruction is **guarantee/target mismatch compounded by an unmeasu
 
 ## 9. Key References
 
-- **[Foundational]** Vovk, Gammerman, Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[Foundational]** Lei, G'Sell, Rinaldo, Tibshirani, Wasserman. *Distribution-Free Predictive Inference for Regression.* JASA, 2018.
-- **[Foundational]** Barber, Candès, Ramdas, Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics, 2023.
-- **[Foundational]** Barber, Candès, Ramdas, Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021.
-- **[SOTA]** Quach, Fisch, Schuster, Yala, Sohn, Jaakkola, Barzilay. *Conformal Language Modeling.* ICLR, 2024.
-- **[SOTA]** Mohri, Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024.
-- **[SOTA]** Cherian, Gibbs, Candès. *Large language model validity via enhanced conformal prediction methods.* NeurIPS, 2024.
-- **[SOTA]** Angelopoulos, Bates, Fisch, Lei, Schuster. *Conformal Risk Control.* ICLR, 2024.
-- **[SOTA]** Gibbs, Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021.
+- **[Foundational]** Vovk, Gammerman, Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[Foundational]** Lei, G'Sell, Rinaldo, Tibshirani, Wasserman. *Distribution-Free Predictive Inference for Regression.* JASA, 2018 — [arXiv:1604.04173](https://arxiv.org/abs/1604.04173)
+- **[Foundational]** Barber, Candès, Ramdas, Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics, 2023 — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[Foundational]** Barber, Candès, Ramdas, Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021 — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[SOTA]** Quach, Fisch, Schuster, Yala, Sohn, Jaakkola, Barzilay. *Conformal Language Modeling.* ICLR, 2024 — [arXiv:2306.10193](https://arxiv.org/abs/2306.10193)
+- **[SOTA]** Mohri, Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024 — [arXiv:2402.10978](https://arxiv.org/abs/2402.10978)
+- **[SOTA]** Cherian, Gibbs, Candès. *Large language model validity via enhanced conformal prediction methods.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3645)
+- **[SOTA]** Angelopoulos, Bates, Fisch, Lei, Schuster. *Conformal Risk Control.* ICLR, 2024 — [arXiv:2208.02814](https://arxiv.org/abs/2208.02814)
+- **[SOTA]** Gibbs, Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021 — [arXiv:2106.00170](https://arxiv.org/abs/2106.00170)
 - **[Related]** Ulmer, Zerva, Martins. *Non-Exchangeable Conformal Language Generation with Nearest Neighbors.* Findings of EACL, 2024.
-- **[Related]** Ravfogel, Goldberg, Goldberger. *Conformal Nucleus Sampling.* Findings of ACL, 2023.
-- **[Related]** Rubin-Toles et al. *Conformal Language Model Reasoning with Coherent Factuality.* ICLR, 2025.
-- **[Survey]** Angelopoulos, Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* Foundations and Trends in Machine Learning, 2023.
+- **[Related]** Ravfogel, Goldberg, Goldberger. *Conformal Nucleus Sampling.* Findings of ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.3)
+- **[Related]** Rubin-Toles et al. *Conformal Language Model Reasoning with Coherent Factuality.* ICLR, 2025 — [arXiv:2505.17126](https://arxiv.org/abs/2505.17126)
+- **[Survey]** Angelopoulos, Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* Foundations and Trends in Machine Learning, 2023 — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[SOTA]** Xiaofan Zhou, Baiting Chen, et al.. *Conformal Prediction: A Data Perspective.* 2025. — [DOI](https://doi.org/10.1145/3736575)
+- **[SOTA]** Anastasios Nikolas Angelopoulos, Stephen Bates, et al.. *Learn then test: Calibrating predictive algorithms to achieve risk control.* 2025. — [DOI](https://doi.org/10.1214/24-aoas1998)
 
 ## 10. Worked Example
 

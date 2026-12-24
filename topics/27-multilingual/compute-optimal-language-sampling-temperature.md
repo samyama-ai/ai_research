@@ -4,10 +4,11 @@ title: "Compute-Optimal Language Sampling Temperature"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Language Sampling Temperature
@@ -89,6 +90,8 @@ The specific obstruction is **non-identifiability between three effects that $\a
 - **Epoch-capped and curriculum sampling** — UniMax variants with $\alpha$ annealed over training (high $\alpha$ early, low late). Reported informally in open-model tech reports; no controlled ablation known.
 - **Byte- and token-free models** (MegaByte-style, BLT) sidestep the tokenizer confound and would make the loss comparison better-posed. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Penedo et al. (2024) on *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale* ([DOI](https://doi.org/10.52202/079017-0970)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Five decoder-only models, $N \in \{70\text{M}, 160\text{M}, 410\text{M}, 1.0\text{B}, 1.7\text{B}\}$, each trained at $D = 20N$ tokens (Chinchilla-matched), on a fixed 20-language subset of CC-100/mC4 spanning four families and a 200× resource range. Sweep $\alpha \in \{0.1, 0.2, \dots, 1.0\}$. Total: 50 runs, ~3,000 A100-hours.
@@ -99,19 +102,21 @@ The specific obstruction is **non-identifiability between three effects that $\a
 
 ## 9. Key References
 
-- **[Foundational]** G. Lample, A. Conneau. *Cross-lingual Language Model Pretraining.* NeurIPS 2019. — arXiv:1901.07291
-- **[Foundational]** A. Conneau, K. Khandelwal, N. Goyal, et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Foundational]** N. Arivazhagan, A. Bapna, O. Firat, et al. *Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges.* 2019. — arXiv:1907.05019
-- **[SOTA]** H. W. Chung, N. Constant, X. Garcia, et al. *UniMax: Fairer and More Effective Language Sampling for Large-Scale Multilingual Pretraining.* ICLR 2023.
-- **[SOTA]** S. M. Xie, H. Pham, X. Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
-- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** J. Ye, P. Liu, Q. Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024.
-- **[Evidence]** T. Chang, C. Arnett, Z. Tu, B. Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* EMNLP 2024.
-- **[Evidence]** P. Fernandes, B. Ghorbani, X. Garcia, et al. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023.
-- **[Evidence]** X. Wang, Z. C. Lipton, Y. Tsvetkov. *Balancing Training for Multilingual Neural Machine Translation.* ACL 2020.
-- **[Evidence]** T. Blevins, L. Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022.
-- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Survey]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022. — arXiv:2207.04672
+- **[Foundational]** G. Lample, A. Conneau. *Cross-lingual Language Model Pretraining.* NeurIPS 2019. — [arXiv:1901.07291](https://arxiv.org/abs/1901.07291)
+- **[Foundational]** A. Conneau, K. Khandelwal, N. Goyal, et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Foundational]** N. Arivazhagan, A. Bapna, O. Firat, et al. *Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges.* 2019. — [arXiv:1907.05019](https://arxiv.org/abs/1907.05019)
+- **[SOTA]** H. W. Chung, N. Constant, X. Garcia, et al. *UniMax: Fairer and More Effective Language Sampling for Large-Scale Multilingual Pretraining.* ICLR 2023 — [arXiv:2304.09151](https://arxiv.org/abs/2304.09151)
+- **[SOTA]** S. M. Xie, H. Pham, X. Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** J. Ye, P. Liu, Q. Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024 — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[Evidence]** T. Chang, C. Arnett, Z. Tu, B. Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.236)
+- **[Evidence]** P. Fernandes, B. Ghorbani, X. Garcia, et al. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023 — [arXiv:2302.09650](https://arxiv.org/abs/2302.09650)
+- **[Evidence]** X. Wang, Z. C. Lipton, Y. Tsvetkov. *Balancing Training for Multilingual Neural Machine Translation.* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.754)
+- **[Evidence]** T. Blevins, L. Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022 — [arXiv:2204.08110](https://arxiv.org/abs/2204.08110)
+- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Survey]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022. — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, et al.. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* 2024. — [DOI](https://doi.org/10.52202/079017-0970)
 
 ## 10. Worked Example
 

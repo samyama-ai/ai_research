@@ -4,10 +4,11 @@ title: "Ground-Truth Counterfactuals for Edit Evaluation"
 topic: 28-knowledge-editing
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ground-Truth Counterfactuals for Edit Evaluation
@@ -109,6 +110,8 @@ Two further obstructions:
 - **Influence-function surrogates** for $\Theta^\star$ — approximating "retrain with $D'$" by a first-order term (Anthropic, Grosse et al. lineage). Cheap; accuracy against a true retrain unvalidated for factual edits.
 - **In-context / memory-based editing** (WISE, Wang et al., NeurIPS 2024; retrieval editors) sidestepping parametric edits altogether, which changes what the counterfactual target even means.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Build the oracle at the largest scale where retraining is cheap, then test whether benchmarks agree with it.**
@@ -123,18 +126,19 @@ Secondary readout: the absolute gap $1 - \widehat{S}_{\text{oracle}}$ for the be
 
 ## 9. Key References
 
-- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[Foundational]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[SOTA/critique]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — arXiv:2307.12976
-- **[Critique]** Hoelscher-Obermaier, Persson, Kran, Konstas, Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023. — arXiv:2305.17553
-- **[Critique]** Zhong, Wu, Manning, Potts, Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP 2023. — arXiv:2305.14795
-- **[Critique]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Critique]** Gupta, Sajnani, Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024. — arXiv:2401.07453
-- **[Oracle protocol]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM 2024. — arXiv:2401.06121
-- **[Oracle protocol]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P 2021. — arXiv:1912.03817
-- **[Controlled corpus]** Allen-Zhu, Li. *Physics of Language Models: Part 3.2, Knowledge Manipulation.* 2023–2024. — arXiv:2309.14402
-- **[Approximation]** Grosse et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — arXiv:2308.03296
-- **[Survey]** Yao, Wang, Tian, Cheng, Wang, Zhang, Ni, Chen, Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — arXiv:2305.13172
+- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA/critique]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Critique]** Hoelscher-Obermaier, Persson, Kran, Konstas, Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023. — [arXiv:2305.17553](https://arxiv.org/abs/2305.17553) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Critique]** Zhong, Wu, Manning, Potts, Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP 2023. — [arXiv:2305.14795](https://arxiv.org/abs/2305.14795) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[Critique]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Critique]** Gupta, Sajnani, Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Oracle protocol]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Oracle protocol]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P 2021. — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Controlled corpus]** Allen-Zhu, Li. *Physics of Language Models: Part 3.2, Knowledge Manipulation.* 2023–2024. — [arXiv:2309.14402](https://arxiv.org/abs/2309.14402) — [DOI](https://doi.org/10.2139/ssrn.5250621)
+- **[Approximation]** Grosse et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — [arXiv:2308.03296](https://arxiv.org/abs/2308.03296)
+- **[Survey]** Yao, Wang, Tian, Cheng, Wang, Zhang, Ni, Chen, Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

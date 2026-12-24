@@ -4,10 +4,11 @@ title: "Learned End-to-End Segmentation That Beats BPE"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learned End-to-End Segmentation That Beats BPE
@@ -89,6 +90,8 @@ Second obstruction: the gradient does not exist. Every reported end-to-end resul
 - **Stanford / ETH / Cambridge (Kallini, Pimentel, Cotterell and co-authors)** — MrT5 (ICLR 2025), token deletion inside a byte encoder; and the tokenization-complexity line.
 - **Tokenizer-free multilingual work** — motivated by the measured 2–5× token-cost penalty non-Latin scripts pay under English-fit BPE (Ahia et al., EMNLP 2023; Petrov et al., NeurIPS 2023).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)); and Kumar (2024) on *Large language models (LLMs): survey, technical frameworks, and future challenges* ([DOI](https://doi.org/10.1007/s10462-024-10888-y)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.3B non-embedding params, 100B bytes of FineWeb-Edu, four arms, FLOP-matched to within 2% on *realized* compute (measure $\rho$ every 1k steps and log actual FLOPs).
@@ -103,21 +106,23 @@ Second obstruction: the gradient does not exist. Every reported end-to-end resul
 
 ## 9. Key References
 
-- **[Foundational]** Sennrich, Haddow & Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Kudo. *Subword Regularization: Improving NMT Models with Multiple Subword Candidates.* ACL 2018. — arXiv:1804.10959
-- **[SOTA]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. — arXiv:2412.09871
-- **[SOTA]** Hwang, Wang & Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[SOTA]** Yu et al. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — arXiv:2305.07185
-- **[Baseline]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS 2024. — arXiv:2404.14408
-- **[Method]** Nawrot, Chorowski, Łańcucki & Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL 2023. — arXiv:2211.09761
-- **[Method]** Tay et al. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR 2022. — arXiv:2106.12672
-- **[Method]** Xue et al. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL 2022. — arXiv:2105.13626
-- **[Theory]** Whittington, Bachmann & Pimentel. *Tokenisation is NP-Complete.* ACL 2025. — arXiv:2412.15210
-- **[Theory]** Kozma & Voderholzer. *Theoretical Analysis of Byte-Pair Encoding.* 2024. — arXiv:2411.08671
-- **[Theory]** Rajaraman, Jiao & Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — arXiv:2404.08335
-- **[Evaluation]** Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter & Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — arXiv:2402.18376
-- **[Evaluation]** Zouhar, Meister, Gastaldi, Du, Sachan & Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023. — arXiv:2306.16842
-- **[Survey/Context]** Mielke et al. *Between words and characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021. — arXiv:2112.10508
+- **[Foundational]** Sennrich, Haddow & Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Kudo. *Subword Regularization: Improving NMT Models with Multiple Subword Candidates.* ACL 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[SOTA]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Hwang, Wang & Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[SOTA]** Yu et al. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[Baseline]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS 2024. — [arXiv:2404.14408](https://arxiv.org/abs/2404.14408) — [DOI](https://doi.org/10.52202/079017-3967)
+- **[Method]** Nawrot, Chorowski, Łańcucki & Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL 2023. — [arXiv:2211.09761](https://arxiv.org/abs/2211.09761) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.353)
+- **[Method]** Tay et al. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[Method]** Xue et al. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Theory]** Whittington, Bachmann & Pimentel. *Tokenisation is NP-Complete.* ACL 2025. — [arXiv:2412.15210](https://arxiv.org/abs/2412.15210)
+- **[Theory]** Kozma & Voderholzer. *Theoretical Analysis of Byte-Pair Encoding.* 2024. — [arXiv:2411.08671](https://arxiv.org/abs/2411.08671) — [DOI](https://doi.org/10.4230/lipics.esa.2026.80)
+- **[Theory]** Rajaraman, Jiao & Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — [arXiv:2404.08335](https://arxiv.org/abs/2404.08335)
+- **[Evaluation]** Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter & Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[Evaluation]** Zouhar, Meister, Gastaldi, Du, Sachan & Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023. — [arXiv:2306.16842](https://arxiv.org/abs/2306.16842) — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- **[Survey/Context]** Mielke et al. *Between words and characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021. — [arXiv:2112.10508](https://arxiv.org/abs/2112.10508)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
+- **[SOTA]** Pranjal Kumar. *Large language models (LLMs): survey, technical frameworks, and future challenges.* 2024. — [DOI](https://doi.org/10.1007/s10462-024-10888-y)
 
 ## 10. Worked Example
 

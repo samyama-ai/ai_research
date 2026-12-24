@@ -4,10 +4,11 @@ title: "Scaling Laws for Memorization Versus Generalization"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws for Memorization Versus Generalization
@@ -92,6 +93,8 @@ Consequently the memorization axis of any scaling law is fitted on a proxy whose
 - **Data-constrained allocation.** Extending Muennighoff-style repetition laws into the $\ge 5$-epoch regime now that high-quality web text is a binding constraint. *(frontier — verify)*
 - **Interpretability-side attribution.** Locating memorized content in specific parameter subsets to make $\mathrm{mem}$ structurally identifiable rather than behaviorally inferred. Early and unvalidated. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Test whether $\kappa$ is a constant or a fitting artifact.**
@@ -102,19 +105,20 @@ Consequently the memorization axis of any scaling law is fitted on a proxy whose
 
 ## 9. Key References
 
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Foundational]** Gavin Brown, Mark Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *When is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?* STOC, 2021. — arXiv:2012.06421
-- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Jack Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar. *How Much Do Language Models Memorize?* 2025. — arXiv:2505.24832
-- **[SOTA]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[SOTA]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, Teven Le Scao, Aleksandra Piktus, Nouamane Tazi, Sampo Pyysalo, Thomas Wolf, Colin Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[SOTA]** Stella Biderman, USVSN Sai Prashanth, Lintang Sutawika, Hailey Schoelkopf, Quentin Anthony, Shivanshu Purohit, Edward Raff. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — arXiv:2112.12938
-- Kushal Tirumala, Aram H. Markosyan, Luke Zettlemoyer, Armen Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — arXiv:2205.10770
-- Danny Hernandez, Tom Brown, Tom Conerly, Nova DasSarma, Dawn Drain, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* 2022. — arXiv:2205.10487
-- Katherine Lee, Daphne Ippolito, Andrew Nystrom, Chiyuan Zhang, Douglas Eck, Chris Callison-Burch, Nicholas Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — arXiv:2107.06499
-- Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Survey]** Milad Nasr, Nicholas Carlini, Jonathan Hayase, Matthew Jagielski, A. Feder Cooper, Daphne Ippolito, Christopher A. Choquette-Choo, Eric Wallace, Florian Tramèr, Katherine Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Gavin Brown, Mark Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *When is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?* STOC, 2021. — [arXiv:2012.06421](https://arxiv.org/abs/2012.06421) — [DOI](https://doi.org/10.1145/3406325.3451131)
+- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Jack Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar. *How Much Do Language Models Memorize?* 2025. — [arXiv:2505.24832](https://arxiv.org/abs/2505.24832)
+- **[SOTA]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[SOTA]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, Teven Le Scao, Aleksandra Piktus, Nouamane Tazi, Sampo Pyysalo, Thomas Wolf, Colin Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Stella Biderman, USVSN Sai Prashanth, Lintang Sutawika, Hailey Schoelkopf, Quentin Anthony, Shivanshu Purohit, Edward Raff. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — [arXiv:2112.12938](https://arxiv.org/abs/2112.12938) — [DOI](https://doi.org/10.52202/075280-1708)
+- Kushal Tirumala, Aram H. Markosyan, Luke Zettlemoyer, Armen Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — [arXiv:2205.10770](https://arxiv.org/abs/2205.10770) — [DOI](https://doi.org/10.52202/068431-2773)
+- Danny Hernandez, Tom Brown, Tom Conerly, Nova DasSarma, Dawn Drain, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* 2022. — [arXiv:2205.10487](https://arxiv.org/abs/2205.10487)
+- Katherine Lee, Daphne Ippolito, Andrew Nystrom, Chiyuan Zhang, Douglas Eck, Chris Callison-Burch, Nicholas Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Survey]** Milad Nasr, Nicholas Carlini, Jonathan Hayase, Matthew Jagielski, A. Feder Cooper, Daphne Ippolito, Christopher A. Choquette-Choo, Eric Wallace, Florian Tramèr, Katherine Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

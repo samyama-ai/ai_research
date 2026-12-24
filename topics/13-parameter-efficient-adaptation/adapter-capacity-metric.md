@@ -4,10 +4,11 @@ title: "Adapter Capacity Metric Definition"
 topic: 13-parameter-efficient-adaptation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adapter Capacity Metric Definition
@@ -85,6 +86,8 @@ Three named obstructions.
 - **Loss-landscape capacity** — effective-dimensionality and Hessian-spectrum tooling applied to adapters. *(frontier — verify)* No published cross-family validation known to us.
 - Groups active in PEFT theory/measurement include Microsoft Research (LoRA lineage), NVIDIA (DoRA), Princeton/EPFL (LoRA optimization theory), and Databricks (LoRA-vs-full-FT at scale).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any candidate capacity metric predict cross-family iso-performance better than trainable-parameter count?
@@ -97,20 +100,22 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Neil Houlsby, Andrei Giurgiu, Stanisław Jastrzębski, et al. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — arXiv:1902.00751
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR, 2018. — arXiv:1804.08838
-- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[SOTA — theory]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — arXiv:2310.17513
-- **[SOTA — empirical]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** Shih-Yang Liu, Chien-Yi Wang, Hongxu Yin, et al. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — arXiv:2402.09353
-- **[SOTA]** Qingru Zhang, Minshuo Chen, Alexander Bukharin, et al. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR, 2023. — arXiv:2303.10512
-- **[Unifying]** Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR, 2022. — arXiv:2110.04366
-- **[Measure]** Wesley Maddox, Gregory Benton, Andrew Gordon Wilson. *Rethinking Parameter Counting in Deep Models: Effective Dimensionality Revisited.* NeurIPS, 2020. — arXiv:2003.02139
-- **[Method]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* Preprint, 2023. — arXiv:2312.03732
-- **[Method]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — arXiv:2402.12354
-- **[Survey]** Ning Ding, Yujia Qin, Guang Yang, et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023.
-- **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* Preprint, 2023. — arXiv:2303.15647
+- **[Foundational]** Neil Houlsby, Andrei Giurgiu, Stanisław Jastrzębski, et al. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR, 2018. — [arXiv:1804.08838](https://arxiv.org/abs/1804.08838)
+- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[SOTA — theory]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[SOTA — empirical]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Shih-Yang Liu, Chien-Yi Wang, Hongxu Yin, et al. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — [arXiv:2402.09353](https://arxiv.org/abs/2402.09353)
+- **[SOTA]** Qingru Zhang, Minshuo Chen, Alexander Bukharin, et al. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR, 2023. — [arXiv:2303.10512](https://arxiv.org/abs/2303.10512)
+- **[Unifying]** Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR, 2022. — [arXiv:2110.04366](https://arxiv.org/abs/2110.04366)
+- **[Measure]** Wesley Maddox, Gregory Benton, Andrew Gordon Wilson. *Rethinking Parameter Counting in Deep Models: Effective Dimensionality Revisited.* NeurIPS, 2020. — [arXiv:2003.02139](https://arxiv.org/abs/2003.02139)
+- **[Method]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* Preprint, 2023. — [arXiv:2312.03732](https://arxiv.org/abs/2312.03732)
+- **[Method]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — [arXiv:2402.12354](https://arxiv.org/abs/2402.12354)
+- **[Survey]** Ning Ding, Yujia Qin, Guang Yang, et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023 — [DOI](https://doi.org/10.1038/s42256-023-00626-4)
+- **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* Preprint, 2023. — [arXiv:2303.15647](https://arxiv.org/abs/2303.15647)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

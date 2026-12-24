@@ -4,10 +4,11 @@ title: "Attention Head Pruning Redundancy Limit"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Head Pruning Redundancy Limit
@@ -94,6 +95,8 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 - **Head sharing over head deletion** — GQA/MLA-style latent KV compression has largely displaced head pruning in deployed models, which is why the pure head-pruning frontier at scale remains unmeasured: industry solved the memory problem a different way.
 - **Post-training structured sparsity** — SparseGPT (Frantar & Alistarh, ICML 2023) and Wanda (Sun et al., ICLR 2024) operate at weight granularity; head-granularity variants exist but are reported jointly with other structure.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cheng et al. (2024) on *A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations* ([DOI](https://doi.org/10.1109/tpami.2024.3447085)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Isolate the head-pruning frontier from the metric.**
@@ -106,16 +109,18 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 
 ## 9. Key References
 
-- **[Foundational]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — arXiv:1905.10650
-- **[Foundational]** Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, Ivan Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — arXiv:1905.09418
-- **[SOTA — method]** Jiaoda Li, Ryan Cotterell, Mrinmaya Sachan. *Differentiable Subset Pruning of Transformer Heads.* TACL 2021. — arXiv:2108.04657
-- **[Key negative result]** Sai Prasanna, Anna Rogers, Anna Rumshisky. *When BERT Plays the Lottery, All Tickets Are Winning.* EMNLP 2020. — arXiv:2005.00561
-- **[Metric critique]** Michael Hassid, Hao Peng, Daniel Rotem, Jungo Kasai, Ivan Montero, Noah A. Smith, Roy Schwartz. *How Much Does Attention Actually Attend? Questioning the Importance of Attention in Pretrained Transformers.* Findings of EMNLP 2022. — arXiv:2211.03495
-- **[Non-redundant heads]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022.
-- **[Non-redundant heads]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — arXiv:2404.15574
-- **[Sharing, not pruning]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[Scale-up context]** Mengzhou Xia, Tianyu Gao, Zhiyuan Zeng, Danqi Chen. *Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning.* ICLR 2024. — arXiv:2310.06694
-- **[Survey]** Anna Rogers, Olga Kovaleva, Anna Rumshisky. *A Primer in BERTology: What We Know About How BERT Works.* TACL 2020. — arXiv:2002.12327
+- **[Foundational]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, Ivan Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[SOTA — method]** Jiaoda Li, Ryan Cotterell, Mrinmaya Sachan. *Differentiable Subset Pruning of Transformer Heads.* TACL 2021. — [arXiv:2108.04657](https://arxiv.org/abs/2108.04657) — [DOI](https://doi.org/10.1162/tacl_a_00436)
+- **[Key negative result]** Sai Prasanna, Anna Rogers, Anna Rumshisky. *When BERT Plays the Lottery, All Tickets Are Winning.* EMNLP 2020. — [arXiv:2005.00561](https://arxiv.org/abs/2005.00561) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.259)
+- **[Metric critique]** Michael Hassid, Hao Peng, Daniel Rotem, Jungo Kasai, Ivan Montero, Noah A. Smith, Roy Schwartz. *How Much Does Attention Actually Attend? Questioning the Importance of Attention in Pretrained Transformers.* Findings of EMNLP 2022. — [arXiv:2211.03495](https://arxiv.org/abs/2211.03495) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.101)
+- **[Non-redundant heads]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Non-redundant heads]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[Sharing, not pruning]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Scale-up context]** Mengzhou Xia, Tianyu Gao, Zhiyuan Zeng, Danqi Chen. *Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning.* ICLR 2024. — [arXiv:2310.06694](https://arxiv.org/abs/2310.06694)
+- **[Survey]** Anna Rogers, Olga Kovaleva, Anna Rumshisky. *A Primer in BERTology: What We Know About How BERT Works.* TACL 2020. — [arXiv:2002.12327](https://arxiv.org/abs/2002.12327) — [DOI](https://doi.org/10.1162/tacl_a_00349)
+- **[SOTA]** Hongrong Cheng, Miao Zhang, Qinfeng Shi. *A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3447085)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

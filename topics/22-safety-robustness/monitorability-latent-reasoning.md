@@ -4,10 +4,11 @@ title: "Monitorability of Neuralese and Latent Reasoning"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Monitorability of Neuralese and Latent Reasoning
@@ -99,6 +100,8 @@ The core obstruction is **confounded measurement compounded by absent ground tru
 - **Academic latent reasoning** (Meta FAIR, Maryland/ELLIS, Tsinghua) — Coconut successors, recurrent depth, latent-token compression; primarily capability-motivated.
 - *(frontier — verify)* Reported work on **monitorability taxes** — measuring the capability cost of constraining models to legible traces — and on **cross-model probe transfer** as a monitor-hardening technique. Treat specific numbers as unverified.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a latent-state monitor recover the text-CoT monitoring lift, and does it survive adversarial training?
@@ -113,22 +116,23 @@ The core obstruction is **confounded measurement compounded by absent ground tru
 
 ## 9. Key References
 
-- **[Foundational]** Turpin, Michael, Grosse, Perez. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Foundational]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[SOTA]** Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[SOTA]** Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[SOTA]** Emmons et al. *When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors.* Google DeepMind, 2025. — arXiv:2507.05246
-- **[Method]** Hao, Sukhbaatar, Su, Li, Hu, Weston, Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — arXiv:2412.06769
-- **[Method]** Geiping et al. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory/Empirical]** Pfau, Merrill, Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[Method]** Goyal, Ji, Rawat, Menon, Kumar, Nagarajan. *Think before you speak: Training Language Models With Pause Tokens.* ICLR, 2024. — arXiv:2310.02226
-- **[Adversarial]** Roger, Greenblatt. *Preventing Language Models From Hiding Their Reasoning.* 2023. — arXiv:2310.18512
-- **[Adversarial]** Motwani et al. *Secret Collusion among AI Agents: Multi-Agent Deception via Steganography.* NeurIPS, 2024. — arXiv:2402.07510
-- **[Tooling]** Belrose et al. *Eliciting Latent Predictions from Transformers with the Tuned Lens.* 2023. — arXiv:2303.08112
-- **[Tooling]** Ghandeharioun, Caciularu, Pearce, Dixon, Geva. *Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models.* ICML, 2024. — arXiv:2401.06102
-- **[Survey/Position]** Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — arXiv:2507.11473
-- **[Empirical]** Arcuschin et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025. — arXiv:2503.08679
+- **[Foundational]** Turpin, Michael, Grosse, Perez. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Foundational]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[SOTA]** Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[SOTA]** Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[SOTA]** Emmons et al. *When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors.* Google DeepMind, 2025. — [arXiv:2507.05246](https://arxiv.org/abs/2507.05246)
+- **[Method]** Hao, Sukhbaatar, Su, Li, Hu, Weston, Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — [arXiv:2412.06769](https://arxiv.org/abs/2412.06769)
+- **[Method]** Geiping et al. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory/Empirical]** Pfau, Merrill, Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Method]** Goyal, Ji, Rawat, Menon, Kumar, Nagarajan. *Think before you speak: Training Language Models With Pause Tokens.* ICLR, 2024. — [arXiv:2310.02226](https://arxiv.org/abs/2310.02226)
+- **[Adversarial]** Roger, Greenblatt. *Preventing Language Models From Hiding Their Reasoning.* 2023. — [arXiv:2310.18512](https://arxiv.org/abs/2310.18512)
+- **[Adversarial]** Motwani et al. *Secret Collusion among AI Agents: Multi-Agent Deception via Steganography.* NeurIPS, 2024. — [arXiv:2402.07510](https://arxiv.org/abs/2402.07510) — [DOI](https://doi.org/10.52202/079017-2336)
+- **[Tooling]** Belrose et al. *Eliciting Latent Predictions from Transformers with the Tuned Lens.* 2023. — [arXiv:2303.08112](https://arxiv.org/abs/2303.08112)
+- **[Tooling]** Ghandeharioun, Caciularu, Pearce, Dixon, Geva. *Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models.* ICML, 2024. — [arXiv:2401.06102](https://arxiv.org/abs/2401.06102)
+- **[Survey/Position]** Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — [arXiv:2507.11473](https://arxiv.org/abs/2507.11473)
+- **[Empirical]** Arcuschin et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025. — [arXiv:2503.08679](https://arxiv.org/abs/2503.08679)
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
 
 ## 10. Worked Example
 

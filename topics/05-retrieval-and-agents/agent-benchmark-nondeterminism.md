@@ -4,10 +4,11 @@ title: "Environment Non-Determinism in Agent Benchmark Reproducibility"
 topic: 05-retrieval-and-agents
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Environment Non-Determinism in Agent Benchmark Reproducibility
@@ -91,6 +92,8 @@ Third: the grader does not measure what it names. "Resolved" means "the held-out
 - **Snapshot-frozen web environments.** WebArena/VisualWebArena self-host their sites in containers rather than hitting the live web — the strongest existing mitigation, and the reason WebArena is more reproducible than any live-browsing benchmark.
 - **Variance-aware reporting.** Proposals to require $K$-repeat reporting and confidence intervals in agent leaderboards are circulating but not yet standard *(frontier — verify adoption)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zhu et al. (2025) on *Large Language Models for Information Retrieval: A Survey* ([DOI](https://doi.org/10.1145/3748304)).
+
 ## 8. Concrete Next Experiment
 
 **The five-way variance decomposition, run once, properly.**
@@ -101,17 +104,19 @@ Third: the grader does not measure what it names. "Resolved" means "the held-out
 
 ## 9. Key References
 
-- **[Foundational]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR 2024. — arXiv:2310.06770
-- **[Foundational]** Zhou, Xu, Zhu, Zhou, Lo, Sridhar, Cheng, Ou, Bisk, Fried, Alon, Neubig. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR 2024. — arXiv:2307.13854
-- **[SOTA]** Xie, Zhang, Zhou, Yiheng Xu, et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS 2024. — arXiv:2404.07972
-- **[SOTA]** Kapoor, Stroebl, Siegel, Nadgir, Narayanan. *AI Agents That Matter.* 2024. — arXiv:2407.01502
-- **[SOTA]** He, Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab technical blog, 2025.
-- **[Empirical]** Atil, Chittams, Fu, Ture, Xu, Baldwin. *LLM Stability: A Detailed Analysis with Some Surprises.* 2024. — arXiv:2408.04667
-- **[Empirical]** Aleithan, Xue, Mohajer, Nnorom, Uddin, Wang. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. — arXiv:2410.06992
-- **[Survey]** Biderman, Schoelkopf, Sutawika, et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — arXiv:2405.14782
-- **[Benchmark]** Mialon, Fourrier, Swift, Wolf, LeCun, Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR 2024. — arXiv:2311.12983
-- **[Benchmark]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[Benchmark]** Xu, Jain, Li, et al. *TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks.* 2024. — arXiv:2412.14161
+- **[Foundational]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Foundational]** Zhou, Xu, Zhu, Zhou, Lo, Sridhar, Cheng, Ou, Bisk, Fried, Alon, Neubig. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[SOTA]** Xie, Zhang, Zhou, Yiheng Xu, et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS 2024. — [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) — [DOI](https://doi.org/10.52202/079017-1650)
+- **[SOTA]** Kapoor, Stroebl, Siegel, Nadgir, Narayanan. *AI Agents That Matter.* 2024. — [arXiv:2407.01502](https://arxiv.org/abs/2407.01502)
+- **[SOTA]** He, Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab technical blog, 2025 — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[Empirical]** Atil, Chittams, Fu, Ture, Xu, Baldwin. *LLM Stability: A Detailed Analysis with Some Surprises.* 2024. — [arXiv:2408.04667](https://arxiv.org/abs/2408.04667)
+- **[Empirical]** Aleithan, Xue, Mohajer, Nnorom, Uddin, Wang. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. — [arXiv:2410.06992](https://arxiv.org/abs/2410.06992)
+- **[Survey]** Biderman, Schoelkopf, Sutawika, et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — [arXiv:2405.14782](https://arxiv.org/abs/2405.14782)
+- **[Benchmark]** Mialon, Fourrier, Swift, Wolf, LeCun, Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[Benchmark]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Benchmark]** Xu, Jain, Li, et al. *TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks.* 2024. — [arXiv:2412.14161](https://arxiv.org/abs/2412.14161) — [DOI](https://doi.org/10.52202/085713-0315)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yutao Zhu, Huaying Yuan, et al.. *Large Language Models for Information Retrieval: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3748304)
 
 ## 10. Worked Example
 

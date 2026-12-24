@@ -4,10 +4,11 @@ title: "The Cold Posterior Effect Explanation"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Cold Posterior Effect Explanation
@@ -96,6 +97,8 @@ A fourth, minor: the evaluation does not measure what it names. $T^\star$ is cho
 - **Diagnosis via bounds.** PAC-Bayes framings in which the CPE is read as *underfitting* of the tempered predictive rather than overconfidence (Pitas & Arbel, TMLR) *(frontier — verify)*.
 - **Scaling.** Whether the CPE appears at all for fine-tuned foundation models with low-rank Bayesian posteriors, where $d_{\text{eff}} \ll n$ *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arbel et al. (2026) on *A Primer on Bayesian Neural Networks: Review and Debates* ([DOI](https://doi.org/10.1214/24-sts969)).
+
 ## 8. Concrete Next Experiment
 
 **Design.** A $2\times2\times2$ factorial on CIFAR-10, ResNet-20-FRN ($d\approx2.7\times10^5$), one codebase, 5 seeds per cell:
@@ -112,18 +115,19 @@ Prior fixed to $\mathcal{N}(0,\alpha^2 I)$ with $\alpha$ **tuned separately at e
 
 ## 9. Key References
 
-- **[Foundational]** F. Wenzel, K. Roth, B. S. Veeling, J. Świątkowski, L. Tran, S. Mandt, J. Snoek, T. Salimans, R. Jenatton, S. Nowozin. *How Good is the Bayes Posterior in Deep Neural Networks Really?* ICML, 2020. — arXiv:2002.02405
-- **[SOTA]** P. Izmailov, S. Vikram, M. D. Hoffman, A. G. Wilson. *What Are Bayesian Neural Network Posteriors Really Like?* ICML, 2021. — arXiv:2104.14421
-- **[Theory]** L. Aitchison. *A Statistical Theory of Cold Posteriors in Deep Neural Networks.* ICLR, 2021. — arXiv:2008.05912
-- **[Ablation]** L. Noci, K. Roth, G. Bachmann, S. Nowozin, T. Hofmann. *Disentangling the Roles of Curation, Data-Augmentation and the Prior in the Cold Posterior Effect.* NeurIPS, 2021. — arXiv:2106.06596
-- **[Theory]** G. Bachmann, L. Noci, T. Hofmann. *How Tempering Fixes Data Augmentation in Bayesian Neural Networks.* ICML, 2022. — arXiv:2205.13900
-- **[Ablation]** S. Nabarro, S. Ganev, A. Garriga-Alonso, V. Fortuin, M. van der Wilk, L. Aitchison. *Data Augmentation in Bayesian Neural Networks and the Cold Posterior Effect.* UAI, 2022. — arXiv:2106.05586
-- **[SOTA]** S. Kapoor, W. J. Maddox, P. Izmailov, A. G. Wilson. *On Uncertainty, Tempering, and Data Augmentation in Bayesian Neural Networks.* NeurIPS, 2022. — arXiv:2203.16481
-- **[Priors]** V. Fortuin, A. Garriga-Alonso, S. W. Ober, F. Wenzel, G. Rätsch, R. E. Turner, M. van der Wilk, L. Aitchison. *Bayesian Neural Network Priors Revisited.* ICLR, 2022. — arXiv:2102.06571
-- **[Foundational, statistics]** P. Grünwald, T. van Ommen. *Inconsistency of Bayesian Inference for Misspecified Linear Models, and a Proposal for Repairing It.* Bayesian Analysis, 2017.
-- **[Data]** J. C. Peterson, R. M. Battleday, T. L. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019. (CIFAR-10H)
-- **[Context]** A. G. Wilson, P. Izmailov. *Bayesian Deep Learning and a Probabilistic Perspective of Generalization.* NeurIPS, 2020. — arXiv:2002.08791
-- **[Bounds]** K. Pitas, J. Arbel. *Cold Posteriors through PAC-Bayes.* 2022. — arXiv:2206.11173
+- **[Foundational]** F. Wenzel, K. Roth, B. S. Veeling, J. Świątkowski, L. Tran, S. Mandt, J. Snoek, T. Salimans, R. Jenatton, S. Nowozin. *How Good is the Bayes Posterior in Deep Neural Networks Really?* ICML, 2020. — [arXiv:2002.02405](https://arxiv.org/abs/2002.02405)
+- **[SOTA]** P. Izmailov, S. Vikram, M. D. Hoffman, A. G. Wilson. *What Are Bayesian Neural Network Posteriors Really Like?* ICML, 2021. — [arXiv:2104.14421](https://arxiv.org/abs/2104.14421)
+- **[Theory]** L. Aitchison. *A Statistical Theory of Cold Posteriors in Deep Neural Networks.* ICLR, 2021. — [arXiv:2008.05912](https://arxiv.org/abs/2008.05912)
+- **[Ablation]** L. Noci, K. Roth, G. Bachmann, S. Nowozin, T. Hofmann. *Disentangling the Roles of Curation, Data-Augmentation and the Prior in the Cold Posterior Effect.* NeurIPS, 2021. — [arXiv:2106.06596](https://arxiv.org/abs/2106.06596)
+- **[Theory]** G. Bachmann, L. Noci, T. Hofmann. *How Tempering Fixes Data Augmentation in Bayesian Neural Networks.* ICML, 2022. — [arXiv:2205.13900](https://arxiv.org/abs/2205.13900)
+- **[Ablation]** S. Nabarro, S. Ganev, A. Garriga-Alonso, V. Fortuin, M. van der Wilk, L. Aitchison. *Data Augmentation in Bayesian Neural Networks and the Cold Posterior Effect.* UAI, 2022. — [arXiv:2106.05586](https://arxiv.org/abs/2106.05586)
+- **[SOTA]** S. Kapoor, W. J. Maddox, P. Izmailov, A. G. Wilson. *On Uncertainty, Tempering, and Data Augmentation in Bayesian Neural Networks.* NeurIPS, 2022. — [arXiv:2203.16481](https://arxiv.org/abs/2203.16481) — [DOI](https://doi.org/10.52202/068431-1324)
+- **[Priors]** V. Fortuin, A. Garriga-Alonso, S. W. Ober, F. Wenzel, G. Rätsch, R. E. Turner, M. van der Wilk, L. Aitchison. *Bayesian Neural Network Priors Revisited.* ICLR, 2022. — [arXiv:2102.06571](https://arxiv.org/abs/2102.06571)
+- **[Foundational, statistics]** P. Grünwald, T. van Ommen. *Inconsistency of Bayesian Inference for Misspecified Linear Models, and a Proposal for Repairing It.* Bayesian Analysis, 2017 — [DOI](https://doi.org/10.1214/17-ba1085)
+- **[Data]** J. C. Peterson, R. M. Battleday, T. L. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019. (CIFAR-10H) — [DOI](https://doi.org/10.1109/iccv.2019.00971)
+- **[Context]** A. G. Wilson, P. Izmailov. *Bayesian Deep Learning and a Probabilistic Perspective of Generalization.* NeurIPS, 2020. — [arXiv:2002.08791](https://arxiv.org/abs/2002.08791)
+- **[Bounds]** K. Pitas, J. Arbel. *Cold Posteriors through PAC-Bayes.* 2022. — [arXiv:2206.11173](https://arxiv.org/abs/2206.11173)
+- **[SOTA]** Julyan Arbel, Konstantinos Pitas, et al.. *A Primer on Bayesian Neural Networks: Review and Debates.* 2026. — [DOI](https://doi.org/10.1214/24-sts969)
 
 ## 10. Worked Example
 

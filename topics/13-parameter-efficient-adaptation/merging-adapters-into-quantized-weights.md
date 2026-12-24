@@ -4,10 +4,11 @@ title: "Merging Adapters Into Quantized Base Weights"
 topic: 13-parameter-efficient-adaptation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Merging Adapters Into Quantized Base Weights
@@ -89,6 +90,8 @@ Secondary: exact-merge methods buy their exactness by constraining $A$, so they 
 - **Merge-free serving** — Punica/S-LoRA lineage, arguing merging is the wrong goal above batch ~16; groups at UW, Berkeley, and MIT-HAN.
 - **Adapter-aware requantization** — using the adapter itself to weight the requantization objective (an AWQ-style saliency signal derived from $\Delta$) *(frontier — verify; no strong published result)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does dequantize-merge-requantize lose accuracy because of the adapter, or because requantization perturbs the base?
@@ -105,17 +108,19 @@ Secondary: exact-merge methods buy their exactness by constraining $A$, so they 
 
 ## 9. Key References
 
-- **[Foundational]** Hu, E., Shen, Y., Wallis, P., et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Dettmers, T., Pagnoni, A., Holtzman, A., Zettlemoyer, L. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[SOTA]** Xu, Y., Xie, L., Gu, X., et al. *QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models.* ICLR, 2024. — arXiv:2309.14717
-- **[SOTA]** Li, Y., Yu, Y., Liang, C., et al. *LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models.* ICLR, 2024. — arXiv:2310.08659
-- **[SOTA]** Guo, H., Greengard, P., Xing, E., Kim, Y. *LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning.* ICLR, 2024. — arXiv:2311.12023
-- **[Systems]** Frantar, E., Ashkboos, S., Hoefler, T., Alistarh, D. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Systems]** Lin, J., Tang, J., Tang, H., et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[Systems]** Sheng, Y., Cao, S., Li, D., et al. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters.* MLSys, 2024. — arXiv:2311.03285
-- **[Related]** Ashkboos, S., Mohtashami, A., Croci, M., et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[Related]** Liao, B., Monz, C. *ApiQ: Finetuning of 2-Bit Quantized Large Language Model.* EMNLP, 2024.
-- **[Survey]** Han, Z., Gao, C., Liu, J., et al. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
+- **[Foundational]** Hu, E., Shen, Y., Wallis, P., et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Dettmers, T., Pagnoni, A., Holtzman, A., Zettlemoyer, L. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** Xu, Y., Xie, L., Gu, X., et al. *QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models.* ICLR, 2024. — [arXiv:2309.14717](https://arxiv.org/abs/2309.14717)
+- **[SOTA]** Li, Y., Yu, Y., Liang, C., et al. *LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models.* ICLR, 2024. — [arXiv:2310.08659](https://arxiv.org/abs/2310.08659)
+- **[SOTA]** Guo, H., Greengard, P., Xing, E., Kim, Y. *LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning.* ICLR, 2024. — [arXiv:2311.12023](https://arxiv.org/abs/2311.12023)
+- **[Systems]** Frantar, E., Ashkboos, S., Hoefler, T., Alistarh, D. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Systems]** Lin, J., Tang, J., Tang, H., et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Systems]** Sheng, Y., Cao, S., Li, D., et al. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters.* MLSys, 2024. — [arXiv:2311.03285](https://arxiv.org/abs/2311.03285)
+- **[Related]** Ashkboos, S., Mohtashami, A., Croci, M., et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[Related]** Liao, B., Monz, C. *ApiQ: Finetuning of 2-Bit Quantized Large Language Model.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1168)
+- **[Survey]** Han, Z., Gao, C., Liu, J., et al. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

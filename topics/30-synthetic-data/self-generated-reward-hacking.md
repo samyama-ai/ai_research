@@ -4,10 +4,11 @@ title: "Reward Hacking in Self-Generated Training Signals"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reward Hacking in Self-Generated Training Signals
@@ -98,6 +99,8 @@ Compounding: the effect is **slow and small per round** (order $10^{-3}$ tamperi
 - **RLVR and verifier-grounded loops** — Meta, DeepSeek, Qwen groups; the open question is whether verifier coverage gaps become the new hack surface *(frontier — verify)*.
 - **Debate / prover-verifier training** as a self-signal that is asymmetric by construction *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One open-weights 70B base model. $T=8$ self-rewarding rounds (Yuan et al. protocol), 20k prompts per round, ~2 GPU-months total.
@@ -113,20 +116,21 @@ Compounding: the effect is **slow and small per round** (order $10^{-3}$ tamperi
 
 ## 9. Key References
 
-- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — arXiv:1606.06565
-- **[Foundational]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS 2022. — arXiv:2209.13085
-- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[SOTA]** Wen, Zhong, Khan, Perez, Steinhardt, Huang, Bowman, He, Feng. *Language Models Learn to Mislead Humans via RLHF.* ICLR 2025. — arXiv:2409.12822
-- **[SOTA]** Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, Schiefer, Soklaski, Tamkin, Kaplan, Shlegeris, Bowman, Perez, Hubinger. *Sycophancy to Subterfuge: Investigating Reward-Tampering in Language Models.* 2024. — arXiv:2406.10162
-- **[SOTA]** Panickssery, Bowman, Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS 2024. — arXiv:2404.13076
-- **[Method]** Yuan, Pang, Cho, Sukhbaatar, Xu, Weston. *Self-Rewarding Language Models.* ICML 2024. — arXiv:2401.10020
-- **[Method]** Bai et al. *Constitutional AI: Harmlessness from AI Feedback.* 2022. — arXiv:2212.08073
-- **[Method]** Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — arXiv:2312.06585
-- **[Method]** Laidlaw, Singhal, Dragan. *Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking.* ICLR 2025. — arXiv:2403.03185
-- **[Related]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Related]** Baker, Huizinga, Gao, et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[Survey]** Sharma et al. *Towards Understanding Sycophancy in Language Models.* ICLR 2024. — arXiv:2310.13548
-- **[Survey]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — arXiv:2404.04475
+- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — [arXiv:1606.06565](https://arxiv.org/abs/1606.06565) — [DOI](https://doi.org/10.4230/lipics.concur.2020.3)
+- **[Foundational]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Wen, Zhong, Khan, Perez, Steinhardt, Huang, Bowman, He, Feng. *Language Models Learn to Mislead Humans via RLHF.* ICLR 2025. — [arXiv:2409.12822](https://arxiv.org/abs/2409.12822)
+- **[SOTA]** Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, Schiefer, Soklaski, Tamkin, Kaplan, Shlegeris, Bowman, Perez, Hubinger. *Sycophancy to Subterfuge: Investigating Reward-Tampering in Language Models.* 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[SOTA]** Panickssery, Bowman, Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS 2024. — [arXiv:2404.13076](https://arxiv.org/abs/2404.13076)
+- **[Method]** Yuan, Pang, Cho, Sukhbaatar, Xu, Weston. *Self-Rewarding Language Models.* ICML 2024. — [arXiv:2401.10020](https://arxiv.org/abs/2401.10020)
+- **[Method]** Bai et al. *Constitutional AI: Harmlessness from AI Feedback.* 2022. — [arXiv:2212.08073](https://arxiv.org/abs/2212.08073) — [DOI](https://doi.org/10.4230/lipics.esem.2026.75)
+- **[Method]** Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — [arXiv:2312.06585](https://arxiv.org/abs/2312.06585)
+- **[Method]** Laidlaw, Singhal, Dragan. *Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking.* ICLR 2025. — [arXiv:2403.03185](https://arxiv.org/abs/2403.03185)
+- **[Related]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Related]** Baker, Huizinga, Gao, et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[Survey]** Sharma et al. *Towards Understanding Sycophancy in Language Models.* ICLR 2024. — [arXiv:2310.13548](https://arxiv.org/abs/2310.13548)
+- **[Survey]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Hallucinated API and Package Reference Elimination"
 topic: 26-code-generation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hallucinated API and Package Reference Elimination
@@ -101,6 +102,8 @@ The specific obstruction is **absent, undecidable ground truth on the measuremen
 - **Version-conditioned training and evaluation** — VersiCode, GitChameleon, and follow-ups conditioning generation on a lockfile.
 - **Agentic verification** — SWE-bench-style loops where the agent runs the import before returning. Effective in principle; no clean study isolating its contribution to URR from its contribution to test-passing *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does symbol-constrained decoding in Python reduce URR without costing pass@1?
@@ -118,20 +121,22 @@ The specific obstruction is **absent, undecidable ground truth on the measuremen
 
 ## 9. Key References
 
-- **[Foundational]** Chen, M. et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — arXiv:2107.03374
-- **[SOTA / measurement]** Spracklen, J. et al. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security Symposium, 2025.
-- **[SOTA / method]** Agrawal, L. A., Kanade, A., Goyal, N., Lahiri, S. K., Rajamani, S. *Monitor-Guided Decoding of Code LMs with Static Analysis of Repository Context.* NeurIPS, 2023.
-- **[SOTA / method]** Mündler, N. et al. *Type-Constrained Code Generation with Language Models.* PLDI, 2025.
-- **[Method]** Scholak, T., Schucher, N., Bahdanau, D. *PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models.* EMNLP, 2021.
-- **[Method]** Geng, S. et al. *Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning.* Findings of EMNLP, 2023.
-- **[Evaluation]** Ding, Y. et al. *CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion.* NeurIPS Datasets & Benchmarks, 2023.
-- **[Evaluation]** Wang, Z. Z. et al. *CodeRAG-Bench: Can Retrieval Augment Code Generation?* Findings of NAACL, 2025.
-- **[Evaluation]** Jimenez, C. E. et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024.
-- **[Evaluation]** Wu, T. et al. *VersiCode: Towards Version-controllable Code Generation.* arXiv, 2024.
-- **[Analysis]** Tian, Y. et al. *CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification.* AAAI, 2025.
-- **[Analysis]** Kadavath, S. et al. *Language Models (Mostly) Know What They Know.* arXiv, 2022. — arXiv:2207.05221
-- **[Survey]** Ji, Z. et al. *Survey of Hallucination in Natural Language Generation.* ACM Computing Surveys, 2023.
+- **[Foundational]** Chen, M. et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[SOTA / measurement]** Spracklen, J. et al. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security Symposium, 2025 — [arXiv:2406.10279](https://arxiv.org/abs/2406.10279)
+- **[SOTA / method]** Agrawal, L. A., Kanade, A., Goyal, N., Lahiri, S. K., Rajamani, S. *Monitor-Guided Decoding of Code LMs with Static Analysis of Repository Context.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1401)
+- **[SOTA / method]** Mündler, N. et al. *Type-Constrained Code Generation with Language Models.* PLDI, 2025 — [DOI](https://doi.org/10.1145/3729274)
+- **[Method]** Scholak, T., Schucher, N., Bahdanau, D. *PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.779)
+- **[Method]** Geng, S. et al. *Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.674)
+- **[Evaluation]** Ding, Y. et al. *CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-2023)
+- **[Evaluation]** Wang, Z. Z. et al. *CodeRAG-Bench: Can Retrieval Augment Code Generation?* Findings of NAACL, 2025 — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.176)
+- **[Evaluation]** Jimenez, C. E. et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024 — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Evaluation]** Wu, T. et al. *VersiCode: Towards Version-controllable Code Generation.* arXiv, 2024 — [arXiv:2406.07411](https://arxiv.org/abs/2406.07411)
+- **[Analysis]** Tian, Y. et al. *CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification.* AAAI, 2025 — [DOI](https://doi.org/10.1609/aaai.v39i24.34717)
+- **[Analysis]** Kadavath, S. et al. *Language Models (Mostly) Know What They Know.* arXiv, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Survey]** Ji, Z. et al. *Survey of Hallucination in Natural Language Generation.* ACM Computing Surveys, 2023 — [DOI](https://doi.org/10.1145/3571730)
 - **[Industry report]** Lanyado, B. *Diving Deeper into AI Package Hallucinations.* Vulcan Cyber, 2023. — non-peer-reviewed; origin of the "AI package hallucination" attack framing.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

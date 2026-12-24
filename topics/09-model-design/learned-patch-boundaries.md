@@ -4,10 +4,11 @@ title: "Optimal Patch or Chunk Boundary Learning"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Patch or Chunk Boundary Learning
@@ -110,20 +111,20 @@ Layered on top: the loss appears to be nearly flat across a wide family of segme
 
 ## 9. Key References
 
-- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 2022. — arXiv:2103.06874
-- **[Foundational]** Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis. *MegaByte: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — arXiv:2305.07185
-- **[SOTA]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. — arXiv:2412.09871
-- **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[SOTA]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS 2024. — arXiv:2404.14408
-- **[Method]** Nawrot, Chorowski, Łańcucki, Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL 2023. — arXiv:2211.09761
-- **[Method]** Tay et al. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR 2022. — arXiv:2106.12672
-- **[Theory]** Rajaraman, Jiao, Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — arXiv:2404.08335
-- **[Measurement]** Zouhar, Meister, Gastaldi, Du, Sachan, Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023. — arXiv:2306.16842
-- **[Measurement]** Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter, Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — arXiv:2402.18376
-- **[Measurement]** Bostrom, Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP 2020. — arXiv:2004.03720
-- **[Vision]** Beyer et al. *FlexiViT: One Model for All Patch Sizes.* CVPR 2023. — arXiv:2212.08013
-- **[Related]** Wang et al. *MambaByte: Token-free Selective State Space Model.* COLM 2024. — arXiv:2401.13660
+- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[Foundational]** Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis. *MegaByte: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[SOTA]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS 2024. — [arXiv:2404.14408](https://arxiv.org/abs/2404.14408) — [DOI](https://doi.org/10.52202/079017-3967)
+- **[Method]** Nawrot, Chorowski, Łańcucki, Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL 2023. — [arXiv:2211.09761](https://arxiv.org/abs/2211.09761) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.353)
+- **[Method]** Tay et al. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[Theory]** Rajaraman, Jiao, Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — [arXiv:2404.08335](https://arxiv.org/abs/2404.08335)
+- **[Measurement]** Zouhar, Meister, Gastaldi, Du, Sachan, Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023. — [arXiv:2306.16842](https://arxiv.org/abs/2306.16842) — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- **[Measurement]** Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter, Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[Measurement]** Bostrom, Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP 2020. — [arXiv:2004.03720](https://arxiv.org/abs/2004.03720) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[Vision]** Beyer et al. *FlexiViT: One Model for All Patch Sizes.* CVPR 2023. — [arXiv:2212.08013](https://arxiv.org/abs/2212.08013) — [DOI](https://doi.org/10.1109/cvpr52729.2023.01393)
+- **[Related]** Wang et al. *MambaByte: Token-free Selective State Space Model.* COLM 2024. — [arXiv:2401.13660](https://arxiv.org/abs/2401.13660)
 
 ## 10. Worked Example
 

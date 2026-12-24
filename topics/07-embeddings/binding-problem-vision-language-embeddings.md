@@ -4,10 +4,11 @@ title: "Binding Problem in Vision-Language Embeddings"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Binding Problem in Vision-Language Embeddings
@@ -106,18 +107,18 @@ Confounded measurement: the natural fix — build swap negatives — makes the n
 
 ## 9. Key References
 
-- **[Foundational]** Paul Smolensky. *Tensor product variable binding and the representation of symbolic structures in connectionist systems.* Artificial Intelligence, 1990.
-- **[Foundational]** Anne Treisman, Garry Gelade. *A feature-integration theory of attention.* Cognitive Psychology, 1980.
-- **[Foundational]** Klaus Greff, Sjoerd van Steenkiste, Jürgen Schmidhuber. *On the binding problem in artificial neural networks.* Preprint, 2020. — arXiv:2012.05208
-- **[Foundational]** Alec Radford et al. *Learning transferable visual models from natural language supervision.* ICML, 2021. — arXiv:2103.00020
-- **[SOTA]** Tristan Thrush et al. *Winoground: Probing vision and language models for visio-linguistic compositionality.* CVPR, 2022. — arXiv:2204.03162
-- **[SOTA]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and why vision-language models behave like bags-of-words, and what to do about it?* ICLR, 2023. — arXiv:2210.01936
-- **[SOTA]** Cheng-Yu Hsieh et al. *SugarCrepe: Fixing hackable benchmarks for vision-language compositionality.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.14610
-- **[Analysis]** Anuj Diwan, Layne Berry, Eunsol Choi, David Harwath, Kyle Mahowald. *Why is Winoground hard? Investigating failures in visuolinguistic compositionality.* EMNLP, 2022. — arXiv:2211.00768
-- **[Analysis]** Declan Campbell, Sunayana Rane, Tyler Giallanza, et al. *Understanding the limits of vision language models through the lens of the binding problem.* NeurIPS, 2024.
-- **[Analysis]** Martha Lewis, Nihal V. Nayak, Peilin Yu, Qinan Yu, Jack Merullo, Stephen H. Bach, Ellie Pavlick. *Does CLIP bind concepts? Probing compositionality in large image models.* EACL Findings, 2024.
-- **[Theory]** Thaddäus Wiedemer, Prasanna Mayilvahanan, Matthias Bethge, Wieland Brendel. *Compositional generalization from first principles.* NeurIPS, 2023.
-- **[Survey]** Ranjay Krishna et al. *Visual Genome: Connecting language and vision using crowdsourced dense image annotations.* IJCV, 2017. — the annotation source most binding benchmarks are built from.
+- **[Foundational]** Paul Smolensky. *Tensor product variable binding and the representation of symbolic structures in connectionist systems.* Artificial Intelligence, 1990 — [DOI](https://doi.org/10.1016/0004-3702(90)90007-m)
+- **[Foundational]** Anne Treisman, Garry Gelade. *A feature-integration theory of attention.* Cognitive Psychology, 1980 — [DOI](https://doi.org/10.1016/0010-0285(80)90005-5)
+- **[Foundational]** Klaus Greff, Sjoerd van Steenkiste, Jürgen Schmidhuber. *On the binding problem in artificial neural networks.* Preprint, 2020. — [arXiv:2012.05208](https://arxiv.org/abs/2012.05208)
+- **[Foundational]** Alec Radford et al. *Learning transferable visual models from natural language supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[SOTA]** Tristan Thrush et al. *Winoground: Probing vision and language models for visio-linguistic compositionality.* CVPR, 2022. — [arXiv:2204.03162](https://arxiv.org/abs/2204.03162) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[SOTA]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and why vision-language models behave like bags-of-words, and what to do about it?* ICLR, 2023. — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[SOTA]** Cheng-Yu Hsieh et al. *SugarCrepe: Fixing hackable benchmarks for vision-language compositionality.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.14610](https://arxiv.org/abs/2306.14610) — [DOI](https://doi.org/10.52202/075280-1355)
+- **[Analysis]** Anuj Diwan, Layne Berry, Eunsol Choi, David Harwath, Kyle Mahowald. *Why is Winoground hard? Investigating failures in visuolinguistic compositionality.* EMNLP, 2022. — [arXiv:2211.00768](https://arxiv.org/abs/2211.00768) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.143)
+- **[Analysis]** Declan Campbell, Sunayana Rane, Tyler Giallanza, et al. *Understanding the limits of vision language models through the lens of the binding problem.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3604)
+- **[Analysis]** Martha Lewis, Nihal V. Nayak, Peilin Yu, Qinan Yu, Jack Merullo, Stephen H. Bach, Ellie Pavlick. *Does CLIP bind concepts? Probing compositionality in large image models.* EACL Findings, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-eacl.101)
+- **[Theory]** Thaddäus Wiedemer, Prasanna Mayilvahanan, Matthias Bethge, Wieland Brendel. *Compositional generalization from first principles.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0304)
+- **[Survey]** Ranjay Krishna et al. *Visual Genome: Connecting language and vision using crowdsourced dense image annotations.* IJCV, 2017. — the annotation source most binding benchmarks are built from — [DOI](https://doi.org/10.1007/s11263-016-0981-7)
 
 ## 10. Worked Example
 

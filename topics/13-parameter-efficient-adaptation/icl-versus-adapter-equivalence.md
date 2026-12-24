@@ -4,10 +4,11 @@ title: "In-Context Learning Versus Adapter Equivalence"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # In-Context Learning Versus Adapter Equivalence
@@ -92,6 +93,8 @@ Two further obstructions:
 - **LoRA-vs-full-FT spectral pathology** (intruder dimensions, Shuttleworth et al.), relevant because it predicts equivalence holds on $D_\tau$ and breaks off it.
 - **ICL-as-Bayesian-task-selection vs ICL-as-learning** — if selection dominates, $r^*$ is small and $k$-independent; this is the sharpest testable fork.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B base, replicated on Qwen2.5-7B base (open weights, full logits). 40 tasks: 30 from Super-NaturalInstructions spanning classification, extraction, and algorithmic transduction, plus 10 synthetic function classes in the Garg et al. style (where the ground-truth task is known and label randomization cannot rescue the model). $k \in \{4, 16, 64\}$.
@@ -111,28 +114,30 @@ Pre-registered fork: **$r^* \le 4$ and flat in $k$** supports ICL as latent-task
 
 ## 9. Key References
 
-- **[Foundational]** Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — arXiv:1902.00751
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Aghajanyan, Gupta, Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — arXiv:2012.13255
-- **[Foundational]** Xie, Raghunathan, Liang, Ma. *An Explanation of In-context Learning as Implicit Bayesian Inference.* ICLR 2022. — arXiv:2111.02080
-- **[Foundational]** Garg, Tsipras, Liang, Valiant. *What Can Transformers Learn In-Context? A Case Study of Simple Function Classes.* NeurIPS 2022. — arXiv:2208.01066
-- **[Theory SOTA]** He, Zhou, Ma, Berg-Kirkpatrick, Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR 2022. — arXiv:2110.04366
-- **[Theory SOTA]** Petrov, Torr, Bibi. *When Do Prompting and Prefix-Tuning Work? A Theory of Capabilities and Limitations.* ICLR 2024. — arXiv:2310.19698
-- **[Theory]** Petrov, Torr, Bibi. *Prompting a Pretrained Transformer Can Be a Universal Approximator.* ICML 2024. — arXiv:2402.14753
-- **[Theory]** Wang, Chauhan, Wang, Hsieh. *Universality and Limitations of Prompt Tuning.* NeurIPS 2023. — arXiv:2305.18787
-- **[Mechanism, contested]** von Oswald, Niklasson, Randazzo, Sacramento, Mordvintsev, Zhmoginov, Vladymyrov. *Transformers Learn In-Context by Gradient Descent.* ICML 2023. — arXiv:2212.07677
-- **[Mechanism, contested]** Akyürek, Schuurmans, Andreas, Ma, Zhou. *What Learning Algorithm Is In-Context Learning? Investigations with Linear Models.* ICLR 2023. — arXiv:2211.15661
-- **[Rebuttal]** Shen, Mishra, Khashabi. *Do Pretrained Transformers Learn In-Context by Gradient Descent?* ICML 2024. — arXiv:2310.08540
-- **[Empirical SOTA]** Liu, Tam, Muqeeth, Mohta, Huang, Bansal, Raffel. *Few-Shot Parameter-Efficient Fine-Tuning Is Better and Cheaper than In-Context Learning.* NeurIPS 2022. — arXiv:2205.05638
-- **[Empirical SOTA]** Mu, Li, Goodman. *Learning to Compress Prompts with Gist Tokens.* NeurIPS 2023. — arXiv:2304.08467
-- **[Empirical]** Mosbach, Pimentel, Ravfogel, Klakow, Elazar. *Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation.* ACL Findings 2023. — arXiv:2305.16938
-- **[Empirical]** Hendel, Geva, Globerson. *In-Context Learning Creates Task Vectors.* EMNLP Findings 2023. — arXiv:2310.15916
-- **[Empirical]** Todd, Li, Sharma, Mueller, Wallace, Bau. *Function Vectors in Large Language Models.* ICLR 2024. — arXiv:2310.15213
-- **[Empirical]** Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — arXiv:2405.09673
-- **[Empirical]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Empirical]** Min, Lyu, Holtzman, Artetxe, Lewis, Hajishirzi, Zettlemoyer. *Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?* EMNLP 2022. — arXiv:2202.12837
-- **[Survey]** Dong et al. *A Survey on In-context Learning.* EMNLP 2024. — arXiv:2301.00234
-- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — arXiv:2403.14608
+- **[Foundational]** Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Aghajanyan, Gupta, Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Foundational]** Xie, Raghunathan, Liang, Ma. *An Explanation of In-context Learning as Implicit Bayesian Inference.* ICLR 2022. — [arXiv:2111.02080](https://arxiv.org/abs/2111.02080)
+- **[Foundational]** Garg, Tsipras, Liang, Valiant. *What Can Transformers Learn In-Context? A Case Study of Simple Function Classes.* NeurIPS 2022. — [arXiv:2208.01066](https://arxiv.org/abs/2208.01066) — [DOI](https://doi.org/10.52202/068431-2217)
+- **[Theory SOTA]** He, Zhou, Ma, Berg-Kirkpatrick, Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR 2022. — [arXiv:2110.04366](https://arxiv.org/abs/2110.04366)
+- **[Theory SOTA]** Petrov, Torr, Bibi. *When Do Prompting and Prefix-Tuning Work? A Theory of Capabilities and Limitations.* ICLR 2024. — [arXiv:2310.19698](https://arxiv.org/abs/2310.19698)
+- **[Theory]** Petrov, Torr, Bibi. *Prompting a Pretrained Transformer Can Be a Universal Approximator.* ICML 2024. — [arXiv:2402.14753](https://arxiv.org/abs/2402.14753)
+- **[Theory]** Wang, Chauhan, Wang, Hsieh. *Universality and Limitations of Prompt Tuning.* NeurIPS 2023. — [arXiv:2305.18787](https://arxiv.org/abs/2305.18787) — [DOI](https://doi.org/10.52202/075280-3305)
+- **[Mechanism, contested]** von Oswald, Niklasson, Randazzo, Sacramento, Mordvintsev, Zhmoginov, Vladymyrov. *Transformers Learn In-Context by Gradient Descent.* ICML 2023. — [arXiv:2212.07677](https://arxiv.org/abs/2212.07677)
+- **[Mechanism, contested]** Akyürek, Schuurmans, Andreas, Ma, Zhou. *What Learning Algorithm Is In-Context Learning? Investigations with Linear Models.* ICLR 2023. — [arXiv:2211.15661](https://arxiv.org/abs/2211.15661)
+- **[Rebuttal]** Shen, Mishra, Khashabi. *Do Pretrained Transformers Learn In-Context by Gradient Descent?* ICML 2024. — [arXiv:2310.08540](https://arxiv.org/abs/2310.08540)
+- **[Empirical SOTA]** Liu, Tam, Muqeeth, Mohta, Huang, Bansal, Raffel. *Few-Shot Parameter-Efficient Fine-Tuning Is Better and Cheaper than In-Context Learning.* NeurIPS 2022. — [arXiv:2205.05638](https://arxiv.org/abs/2205.05638) — [DOI](https://doi.org/10.52202/068431-0142)
+- **[Empirical SOTA]** Mu, Li, Goodman. *Learning to Compress Prompts with Gist Tokens.* NeurIPS 2023. — [arXiv:2304.08467](https://arxiv.org/abs/2304.08467) — [DOI](https://doi.org/10.52202/075280-0848)
+- **[Empirical]** Mosbach, Pimentel, Ravfogel, Klakow, Elazar. *Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation.* ACL Findings 2023. — [arXiv:2305.16938](https://arxiv.org/abs/2305.16938) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.779)
+- **[Empirical]** Hendel, Geva, Globerson. *In-Context Learning Creates Task Vectors.* EMNLP Findings 2023. — [arXiv:2310.15916](https://arxiv.org/abs/2310.15916) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.624)
+- **[Empirical]** Todd, Li, Sharma, Mueller, Wallace, Bau. *Function Vectors in Large Language Models.* ICLR 2024. — [arXiv:2310.15213](https://arxiv.org/abs/2310.15213)
+- **[Empirical]** Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Empirical]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Empirical]** Min, Lyu, Holtzman, Artetxe, Lewis, Hajishirzi, Zettlemoyer. *Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?* EMNLP 2022. — [arXiv:2202.12837](https://arxiv.org/abs/2202.12837) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.759)
+- **[Survey]** Dong et al. *A Survey on In-context Learning.* EMNLP 2024. — [arXiv:2301.00234](https://arxiv.org/abs/2301.00234)
+- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
 
 ## 10. Worked Example
 

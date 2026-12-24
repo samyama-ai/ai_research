@@ -4,10 +4,11 @@ title: "Attention Weights as Faithful Explanations"
 topic: 02-attention
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Weights as Faithful Explanations
@@ -97,6 +98,8 @@ Redundancy makes it worse: with two copies of the evidence, both single-token ef
 - **Attention in long-context and MoE decoders** — whether sparse attention patterns in 100k+ context models are more attributable because they are sparser. *(frontier — verify.)*
 - **Construct-validity work on faithfulness itself**, following Jacovi & Goldberg (ACL 2020), arguing for graded, task-relative faithfulness rather than a binary predicate.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lyu et al. (2024) on *Towards Faithful Model Explanation in NLP: A Survey* ([DOI](https://doi.org/10.1162/coli_a_00511)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does raw attention mass rank causally-important heads and positions above unimportant ones, when ground truth comes from a *verified circuit* rather than from deletion?
@@ -114,20 +117,22 @@ Redundancy makes it worse: with two copies of the evidence, both single-token ef
 
 ## 9. Key References
 
-- **[Foundational]** Sarthak Jain, Byron C. Wallace. *Attention is not Explanation.* NAACL, 2019. — arXiv:1902.10186
-- **[Foundational]** Sarah Wiegreffe, Yuval Pinter. *Attention is not not Explanation.* EMNLP, 2019. — arXiv:1908.04626
-- **[Foundational]** Sofia Serrano, Noah A. Smith. *Is Attention Interpretable?* ACL, 2019. — arXiv:1906.03731
-- **[Theory]** Gino Brunner, Yang Liu, Damián Pascual, Oliver Richter, Massimiliano Ciaramita, Roger Wattenhofer. *On Identifiability in Transformers.* ICLR, 2020.
-- **[SOTA]** Goro Kobayashi, Tatsuki Kuribayashi, Sho Yokoi, Kentaro Inui. *Attention is Not Only a Weight: Analyzing Transformers with Vector Norms.* EMNLP, 2020.
-- **[SOTA]** Javier Ferrando, Gerard I. Gállego, Marta R. Costa-jussà. *Measuring the Mixing of Contextual Information in the Transformer.* EMNLP, 2022.
-- **[SOTA]** Samira Abnar, Willem Zuidema. *Quantifying Attention Flow in Transformers.* ACL, 2020.
-- **[Evidence]** Danish Pruthi, Mansi Gupta, Bhuwan Dhingra, Graham Neubig, Zachary C. Lipton. *Learning to Deceive with Attention-Based Explanations.* ACL, 2020.
-- **[Evaluation]** Jay DeYoung, Sarthak Jain, Nazneen Fatema Rajani, Eric Lehman, Caiming Xiong, Richard Socher, Byron C. Wallace. *ERASER: A Benchmark to Evaluate Rationalized NLP Models.* ACL, 2020.
-- **[Evaluation]** Sara Hooker, Dumitru Erhan, Pieter-Jan Kindermans, Been Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019.
-- **[Conceptual]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020.
-- **[Mechanistic]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023.
-- **[Survey]** Adrien Bibal, Rémi Cardon, David Alfter, Rodrigo Wilkens, Xiaoou Wang, Thomas François, Patrick Watrin. *Is Attention Explanation? An Introduction to the Debate.* ACL, 2022.
-- **[Survey]** Javier Ferrando, Gabriele Sarti, Arianna Bisazza, Marta R. Costa-jussà. *A Primer on the Inner Workings of Transformer-based Language Models.* 2024.
+- **[Foundational]** Sarthak Jain, Byron C. Wallace. *Attention is not Explanation.* NAACL, 2019. — [arXiv:1902.10186](https://arxiv.org/abs/1902.10186)
+- **[Foundational]** Sarah Wiegreffe, Yuval Pinter. *Attention is not not Explanation.* EMNLP, 2019. — [arXiv:1908.04626](https://arxiv.org/abs/1908.04626) — [DOI](https://doi.org/10.18653/v1/d19-1002)
+- **[Foundational]** Sofia Serrano, Noah A. Smith. *Is Attention Interpretable?* ACL, 2019. — [arXiv:1906.03731](https://arxiv.org/abs/1906.03731) — [DOI](https://doi.org/10.18653/v1/p19-1282)
+- **[Theory]** Gino Brunner, Yang Liu, Damián Pascual, Oliver Richter, Massimiliano Ciaramita, Roger Wattenhofer. *On Identifiability in Transformers.* ICLR, 2020 — [arXiv:1908.04211](https://arxiv.org/abs/1908.04211)
+- **[SOTA]** Goro Kobayashi, Tatsuki Kuribayashi, Sho Yokoi, Kentaro Inui. *Attention is Not Only a Weight: Analyzing Transformers with Vector Norms.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.574)
+- **[SOTA]** Javier Ferrando, Gerard I. Gállego, Marta R. Costa-jussà. *Measuring the Mixing of Contextual Information in the Transformer.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.595)
+- **[SOTA]** Samira Abnar, Willem Zuidema. *Quantifying Attention Flow in Transformers.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.385)
+- **[Evidence]** Danish Pruthi, Mansi Gupta, Bhuwan Dhingra, Graham Neubig, Zachary C. Lipton. *Learning to Deceive with Attention-Based Explanations.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.432)
+- **[Evaluation]** Jay DeYoung, Sarthak Jain, Nazneen Fatema Rajani, Eric Lehman, Caiming Xiong, Richard Socher, Byron C. Wallace. *ERASER: A Benchmark to Evaluate Rationalized NLP Models.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.408)
+- **[Evaluation]** Sara Hooker, Dumitru Erhan, Pieter-Jan Kindermans, Been Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019 — [arXiv:1806.10758](https://arxiv.org/abs/1806.10758)
+- **[Conceptual]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Mechanistic]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023 — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[Survey]** Adrien Bibal, Rémi Cardon, David Alfter, Rodrigo Wilkens, Xiaoou Wang, Thomas François, Patrick Watrin. *Is Attention Explanation? An Introduction to the Debate.* ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.269)
+- **[Survey]** Javier Ferrando, Gabriele Sarti, Arianna Bisazza, Marta R. Costa-jussà. *A Primer on the Inner Workings of Transformer-based Language Models.* 2024 — [arXiv:2405.00208](https://arxiv.org/abs/2405.00208)
+- **[SOTA]** Qing Lyu, Marianna Apidianaki, Chris Callison-Burch. *Towards Faithful Model Explanation in NLP: A Survey.* 2024. — [DOI](https://doi.org/10.1162/coli_a_00511)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "The Curse of Multilinguality Threshold"
 topic: 27-multilingual
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Curse of Multilinguality Threshold
@@ -98,6 +99,8 @@ Cost then blocks the fix: a controlled 4-point sweep at 7B parameters over 1T to
 - **Massively multilingual continued pretraining** — Glot500/MaLA (LMU Munich, CIS), Cohere Labs Aya — extending coverage to 500+ languages; these measure coverage benefit, not the threshold.
 - **Data-centric accounts** — Chang, Arnett, Bergen and collaborators (UCSD) arguing the curse is mostly a data-quantity and relatedness artifact.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qin et al. (2025) on *A survey of multilingual large language models* ([DOI](https://doi.org/10.1016/j.patter.2024.101118)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the curse survive removal of the tokenizer confound, and does $L^*$ grow with $N$?
@@ -116,17 +119,18 @@ Cost then blocks the fix: a controlled 4-point sweep at 7B parameters over 1T to
 
 ## 9. Key References
 
-- **[Foundational]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, Veselin Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Foundational]** Naveen Arivazhagan et al. *Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges.* 2019. — arXiv:1907.05019
-- **[SOTA]** Jonas Pfeiffer, Naman Goyal, Xi Victoria Lin, Xian Li, James Cross, Sebastian Riedel, Mikel Artetxe. *Lifting the Curse of Multilinguality by Pre-training Modular Transformers.* NAACL 2022. — arXiv:2205.06266
-- **[SOTA]** Terra Blevins, Tomasz Limisiewicz, Suchin Gururangan, Margaret Li, Hila Gonen, Noah A. Smith, Luke Zettlemoyer. *Breaking the Curse of Multilinguality with Cross-lingual Expert Language Models.* EMNLP 2024. — arXiv:2401.10440
-- **[Evidence]** Tyler A. Chang, Catherine Arnett, Zhuowen Tu, Benjamin K. Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* 2023. — arXiv:2311.09205
-- **[Evidence]** Zirui Wang, Zachary C. Lipton, Yulia Tsvetkov. *On Negative Interference in Multilingual Models: Findings and a Meta-Learning Treatment.* EMNLP 2020.
-- **[Evidence]** Patrick Fernandes, Behrooz Ghorbani, Xavier Garcia, Markus Freitag, Orhan Firat. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023. — arXiv:2302.09650
-- **[Measurement]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023.
-- **[Coverage]** Ayyoob Imani et al. *Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages.* ACL 2023.
-- **[Survey]** Ahmet Üstün et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024.
-- **[Contrast]** Uri Shaham et al. *Multilingual Instruction Tuning With Just a Pinch of Multilinguality.* Findings of ACL 2024.
+- **[Foundational]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, Veselin Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Foundational]** Naveen Arivazhagan et al. *Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges.* 2019. — [arXiv:1907.05019](https://arxiv.org/abs/1907.05019)
+- **[SOTA]** Jonas Pfeiffer, Naman Goyal, Xi Victoria Lin, Xian Li, James Cross, Sebastian Riedel, Mikel Artetxe. *Lifting the Curse of Multilinguality by Pre-training Modular Transformers.* NAACL 2022. — [arXiv:2205.06266](https://arxiv.org/abs/2205.06266)
+- **[SOTA]** Terra Blevins, Tomasz Limisiewicz, Suchin Gururangan, Margaret Li, Hila Gonen, Noah A. Smith, Luke Zettlemoyer. *Breaking the Curse of Multilinguality with Cross-lingual Expert Language Models.* EMNLP 2024. — [arXiv:2401.10440](https://arxiv.org/abs/2401.10440)
+- **[Evidence]** Tyler A. Chang, Catherine Arnett, Zhuowen Tu, Benjamin K. Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* 2023. — [arXiv:2311.09205](https://arxiv.org/abs/2311.09205) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.236)
+- **[Evidence]** Zirui Wang, Zachary C. Lipton, Yulia Tsvetkov. *On Negative Interference in Multilingual Models: Findings and a Meta-Learning Treatment.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.359)
+- **[Evidence]** Patrick Fernandes, Behrooz Ghorbani, Xavier Garcia, Markus Freitag, Orhan Firat. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023. — [arXiv:2302.09650](https://arxiv.org/abs/2302.09650)
+- **[Measurement]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Coverage]** Ayyoob Imani et al. *Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages.* ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-long.61)
+- **[Survey]** Ahmet Üstün et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024 — [arXiv:2402.07827](https://arxiv.org/abs/2402.07827)
+- **[Contrast]** Uri Shaham et al. *Multilingual Instruction Tuning With Just a Pinch of Multilinguality.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.136)
+- **[SOTA]** Libo Qin, Qiguang Chen, et al.. *A survey of multilingual large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2024.101118)
 
 ## 10. Worked Example
 

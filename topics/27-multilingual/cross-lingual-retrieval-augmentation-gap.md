@@ -4,10 +4,11 @@ title: "Retrieval Augmentation When the Corpus Language Differs"
 topic: 27-multilingual
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Retrieval Augmentation When the Corpus Language Differs
@@ -101,6 +102,8 @@ The specific obstruction is **confounded measurement plus absent ground truth on
 - **Pivot-language interpretability** — whether generators internally translate to English before reasoning (Wendler et al., ACL 2024) and whether that explains the $\Delta_{\text{gen}}$ term *(frontier — verify)*.
 - Groups: Waterloo (Lin, Thakur, Zhang — MIRACL/NoMIRACL/SWIM-IR), Naver Labs Europe (multilingual RAG), JHU HLTCOE (NeuCLIR, ColBERT-X), Masakhane (African-language QA).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *Retrieval-Augmented Generation for AI-Generated Content: A Survey* ([DOI](https://doi.org/10.1007/s41019-025-00335-5)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the cross-lingual RAG gap mostly retrieval or mostly generation?
@@ -117,19 +120,20 @@ If $\rho < 0.3$ averaged over the four lower-resource languages, the gap is a re
 
 ## 9. Key References
 
-- **[Foundational]** Akari Asai, Jungo Kasai, Jonathan H. Clark, Kenton Lee, Eunsol Choi, Hannaneh Hajishirzi. *XOR QA: Cross-lingual Open-Retrieval Question Answering.* NAACL 2021. — arXiv:2010.11856
-- **[Foundational]** Jonathan H. Clark et al. *TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages.* TACL 2020.
-- **[Foundational]** Akari Asai, Xinyan Yu, Jungo Kasai, Hannaneh Hajishirzi. *One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval (CORA).* NeurIPS 2021. — arXiv:2107.11976
-- **[SOTA]** Xinyu Zhang, Nandan Thakur, Odunayo Ogundepo, Ehsan Kamalloo, David Alfonso-Hermelo, Xiaoguang Li, Qun Liu, Mehdi Rezagholizadeh, Jimmy Lin. *MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages.* TACL 2023. — arXiv:2210.09984
-- **[SOTA]** Jianlv Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian, Zheng Liu. *BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings.* Findings of ACL 2024. — arXiv:2402.03216
-- **[SOTA]** Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang, Rangan Majumder, Furu Wei. *Multilingual E5 Text Embeddings: A Technical Report.* 2024. — arXiv:2402.05672
-- **[Method]** Nandan Thakur, Jianmo Ni, Gustavo Hernández Ábrego, John Wieting, Jimmy Lin, Daniel Cer. *Leveraging LLMs for Synthesizing Training Data Across Many Languages in Multilingual Dense Retrieval (SWIM-IR).* NAACL 2024. — arXiv:2311.05800
+- **[Foundational]** Akari Asai, Jungo Kasai, Jonathan H. Clark, Kenton Lee, Eunsol Choi, Hannaneh Hajishirzi. *XOR QA: Cross-lingual Open-Retrieval Question Answering.* NAACL 2021. — [arXiv:2010.11856](https://arxiv.org/abs/2010.11856)
+- **[Foundational]** Jonathan H. Clark et al. *TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages.* TACL 2020 — [arXiv:2003.05002](https://arxiv.org/abs/2003.05002)
+- **[Foundational]** Akari Asai, Xinyan Yu, Jungo Kasai, Hannaneh Hajishirzi. *One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval (CORA).* NeurIPS 2021. — [arXiv:2107.11976](https://arxiv.org/abs/2107.11976)
+- **[SOTA]** Xinyu Zhang, Nandan Thakur, Odunayo Ogundepo, Ehsan Kamalloo, David Alfonso-Hermelo, Xiaoguang Li, Qun Liu, Mehdi Rezagholizadeh, Jimmy Lin. *MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages.* TACL 2023. — [arXiv:2210.09984](https://arxiv.org/abs/2210.09984)
+- **[SOTA]** Jianlv Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian, Zheng Liu. *BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings.* Findings of ACL 2024. — [arXiv:2402.03216](https://arxiv.org/abs/2402.03216) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.137)
+- **[SOTA]** Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang, Rangan Majumder, Furu Wei. *Multilingual E5 Text Embeddings: A Technical Report.* 2024. — [arXiv:2402.05672](https://arxiv.org/abs/2402.05672)
+- **[Method]** Nandan Thakur, Jianmo Ni, Gustavo Hernández Ábrego, John Wieting, Jimmy Lin, Daniel Cer. *Leveraging LLMs for Synthesizing Training Data Across Many Languages in Multilingual Dense Retrieval (SWIM-IR).* NAACL 2024. — [arXiv:2311.05800](https://arxiv.org/abs/2311.05800)
 - **[Method]** Suraj Nair, Eugene Yang, Dawn Lawrie, Kevin Duh, Paul McNamee, Douglas W. Oard, James Mayfield. *Transfer Learning Approaches for Building Cross-Language Dense Retrieval Models (ColBERT-X).* ECIR 2022.
-- **[Empirical]** Nadezhda Chirkova, David Rau, Hervé Déjean, Thibault Formal, Stéphane Clinchant, Vassilina Nikoulina. *Retrieval-Augmented Generation in Multilingual Settings.* KnowLLM Workshop, ACL 2024.
+- **[Empirical]** Nadezhda Chirkova, David Rau, Hervé Déjean, Thibault Formal, Stéphane Clinchant, Vassilina Nikoulina. *Retrieval-Augmented Generation in Multilingual Settings.* KnowLLM Workshop, ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.knowllm-1.15)
 - **[Empirical]** Nandan Thakur, Luiz Bonifacio, Xinyu Zhang, Odunayo Ogundepo, Ehsan Kamalloo, et al. *NoMIRACL: Knowing When You Don't Know for Robust Multilingual Retrieval-Augmented Generation.* 2023.
-- **[Empirical]** Odunayo Ogundepo et al. *AfriQA: Cross-lingual Open-Retrieval Question Answering for African Languages.* Findings of EMNLP 2023.
-- **[Analysis]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — arXiv:2402.10588
-- **[Survey]** Yunfan Gao et al. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — arXiv:2312.10997
+- **[Empirical]** Odunayo Ogundepo et al. *AfriQA: Cross-lingual Open-Retrieval Question Answering for African Languages.* Findings of EMNLP 2023 — [arXiv:2305.06897](https://arxiv.org/abs/2305.06897)
+- **[Analysis]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Survey]** Yunfan Gao et al. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — [arXiv:2312.10997](https://arxiv.org/abs/2312.10997)
+- **[SOTA]** Penghao Zhao, Hailin Zhang, et al.. *Retrieval-Augmented Generation for AI-Generated Content: A Survey.* 2026. — [DOI](https://doi.org/10.1007/s41019-025-00335-5)
 
 ## 10. Worked Example
 

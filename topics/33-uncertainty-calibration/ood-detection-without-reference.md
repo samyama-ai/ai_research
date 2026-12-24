@@ -4,10 +4,11 @@ title: "Out-of-Distribution Detection Without a Reference Distribution"
 topic: 33-uncertainty-calibration
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Out-of-Distribution Detection Without a Reference Distribution
@@ -112,17 +113,17 @@ Confounded measurement: reported gains conflate (a) better score, (b) better bac
 
 ## 9. Key References
 
-- **[Foundational]** Hendrycks, Gimpel. *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks.* ICLR 2017. — arXiv:1610.02136
-- **[Foundational]** Nalisnick, Matsukawa, Teh, Gorur, Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR 2019. — arXiv:1810.09136
-- **[Theory]** Fang, Li, Lu, Gong, Han, Liu. *Is Out-of-Distribution Detection Learnable?* NeurIPS 2022. — arXiv:2210.14707
-- **[Theory]** Le Lan, Dinh. *Perfect Density Models Cannot Guarantee Anomaly Detection.* Entropy, 2021. — arXiv:2012.03808
-- **[SOTA/Benchmark]** Zhang, Yang, Wang, et al. *OpenOOD v1.5: Enhanced Benchmark for Out-of-Distribution Detection.* 2023. — arXiv:2306.09301
-- **[SOTA/Benchmark]** Bitterwolf, Müller, Hein. *In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation.* ICML 2023.
-- **[SOTA]** Sun, Ming, Zhu, Li. *Out-of-Distribution Detection with Deep Nearest Neighbors.* ICML 2022. — arXiv:2204.06507
-- **[SOTA]** Liu, Wang, Owens, Li. *Energy-based Out-of-distribution Detection.* NeurIPS 2020. — arXiv:2010.03759
-- **[Analysis]** Serrà, Álvarez, Gómez, Slizovskaia, Núñez, Luque. *Input Complexity and Out-of-Distribution Detection with Likelihood-based Generative Models.* ICLR 2020. — arXiv:1909.11480
-- **[Analysis]** Vaze, Han, Vedaldi, Zisserman. *Open-Set Recognition: A Good Closed-Set Classifier is All You Need?* ICLR 2022.
-- **[Survey]** Yang, Zhou, Li, Liu. *Generalized Out-of-Distribution Detection: A Survey.* IJCV, 2024. — arXiv:2110.11334
+- **[Foundational]** Hendrycks, Gimpel. *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks.* ICLR 2017. — [arXiv:1610.02136](https://arxiv.org/abs/1610.02136)
+- **[Foundational]** Nalisnick, Matsukawa, Teh, Gorur, Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR 2019. — [arXiv:1810.09136](https://arxiv.org/abs/1810.09136)
+- **[Theory]** Fang, Li, Lu, Gong, Han, Liu. *Is Out-of-Distribution Detection Learnable?* NeurIPS 2022. — [arXiv:2210.14707](https://arxiv.org/abs/2210.14707) — [DOI](https://doi.org/10.52202/068431-2696)
+- **[Theory]** Le Lan, Dinh. *Perfect Density Models Cannot Guarantee Anomaly Detection.* Entropy, 2021. — [arXiv:2012.03808](https://arxiv.org/abs/2012.03808) — [DOI](https://doi.org/10.3390/e23121690)
+- **[SOTA/Benchmark]** Zhang, Yang, Wang, et al. *OpenOOD v1.5: Enhanced Benchmark for Out-of-Distribution Detection.* 2023. — [arXiv:2306.09301](https://arxiv.org/abs/2306.09301)
+- **[SOTA/Benchmark]** Bitterwolf, Müller, Hein. *In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation.* ICML 2023 — [arXiv:2306.00826](https://arxiv.org/abs/2306.00826)
+- **[SOTA]** Sun, Ming, Zhu, Li. *Out-of-Distribution Detection with Deep Nearest Neighbors.* ICML 2022. — [arXiv:2204.06507](https://arxiv.org/abs/2204.06507)
+- **[SOTA]** Liu, Wang, Owens, Li. *Energy-based Out-of-distribution Detection.* NeurIPS 2020. — [arXiv:2010.03759](https://arxiv.org/abs/2010.03759)
+- **[Analysis]** Serrà, Álvarez, Gómez, Slizovskaia, Núñez, Luque. *Input Complexity and Out-of-Distribution Detection with Likelihood-based Generative Models.* ICLR 2020. — [arXiv:1909.11480](https://arxiv.org/abs/1909.11480)
+- **[Analysis]** Vaze, Han, Vedaldi, Zisserman. *Open-Set Recognition: A Good Closed-Set Classifier is All You Need?* ICLR 2022 — [arXiv:2110.06207](https://arxiv.org/abs/2110.06207)
+- **[Survey]** Yang, Zhou, Li, Liu. *Generalized Out-of-Distribution Detection: A Survey.* IJCV, 2024. — [arXiv:2110.11334](https://arxiv.org/abs/2110.11334) — [DOI](https://doi.org/10.1007/s11263-024-02117-4)
 
 ## 10. Worked Example
 

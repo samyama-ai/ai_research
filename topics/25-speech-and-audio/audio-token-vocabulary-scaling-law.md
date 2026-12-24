@@ -4,10 +4,11 @@ title: "Discrete Audio Token Vocabulary Scaling Law"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Discrete Audio Token Vocabulary Scaling Law
@@ -98,6 +99,8 @@ Second obstruction: **the evaluation does not measure what it names.** sWUGGY an
 - **Tokenizer benchmarking as a service.** DASB and Codec-SUPERB maintainers are extending to more downstream tasks; the scaling axis is not yet part of either. *(frontier — verify)*
 - **Rate–distortion analysis of RVQ for generative modeling.** Sparse activity; no established result. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fix the codec architecture (DAC-style, factorized lookup) and train 9 codecs on 1K hours of LibriLight: $V \in \{256, 1024, 4096\}$ crossed with $Q \in \{2, 4, 8\}$, all at $f = 25$ Hz. Report $V_{\text{eff}} = 2^{\mathbb{H}(z_q)}$ per codebook and ViSQOL for each. Then train speech LMs at three IsoFLOP budgets — $3\times10^{18}$, $3\times10^{19}$, $3\times10^{20}$ FLOPs — on each tokenizer, choosing $N$ Chinchilla-optimally within each budget. That is 27 LM runs; the largest is roughly a 1B model on 15K hours, about 1,500–2,500 A100-hours in total.
@@ -108,18 +111,19 @@ Second obstruction: **the evaluation does not measure what it names.** sWUGGY an
 
 ## 9. Key References
 
-- **[Foundational]** Lakhotia, Kharitonov, Hsu, Adi, Polyak, Bolte, Nguyen, Copet, Baevski, Mohamed, Dupoux. *On Generative Spoken Language Modeling from Raw Audio.* TACL, 2021.
-- **[Foundational]** Zeghidour, Luebs, Omran, Skoglund, Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2021.
-- **[Foundational]** Borsos, Marinier, Vincent, Kharitonov, Pietquin, Sharifi, Roblek, Teboul, Grangier, Tagliasacchi, Zeghidour. *AudioLM: A Language Modeling Approach to Audio Generation.* IEEE/ACM TASLP, 2023.
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022.
-- **[SOTA]** Tao, Liu, Hou, Sun, King, Lyu. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* 2024. — closest existing law, text only.
-- **[SOTA]** Cuervo, Marxer. *Scaling Properties of Speech Language Models.* EMNLP, 2024.
-- **[SOTA]** Défossez, Mazaré, Orsini, Royer, Pérez, Jégou, Grave, Zeghidour. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* 2024. — the Mimi codec, 12.5 Hz.
-- **[SOTA]** Kumar, Seetharaman, Luebs, Kumar, Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — codebook utilization.
-- **[SOTA]** Hassid, Remez, Nguyen, Gat, Conneau, Kreuk, Copet, Défossez, Synnaeve, Dupoux, Schwartz, Adi. *Textually Pretrained Speech Language Models.* NeurIPS, 2023.
+- **[Foundational]** Lakhotia, Kharitonov, Hsu, Adi, Polyak, Bolte, Nguyen, Copet, Baevski, Mohamed, Dupoux. *On Generative Spoken Language Modeling from Raw Audio.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00430)
+- **[Foundational]** Zeghidour, Luebs, Omran, Skoglund, Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2021 — [DOI](https://doi.org/10.1109/taslp.2021.3129994)
+- **[Foundational]** Borsos, Marinier, Vincent, Kharitonov, Pietquin, Sharifi, Roblek, Teboul, Grangier, Tagliasacchi, Zeghidour. *AudioLM: A Language Modeling Approach to Audio Generation.* IEEE/ACM TASLP, 2023 — [DOI](https://doi.org/10.1109/taslp.2023.3288409)
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Tao, Liu, Hou, Sun, King, Lyu. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* 2024. — closest existing law, text only — [DOI](https://doi.org/10.52202/079017-3626)
+- **[SOTA]** Cuervo, Marxer. *Scaling Properties of Speech Language Models.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.21)
+- **[SOTA]** Défossez, Mazaré, Orsini, Royer, Pérez, Jégou, Grave, Zeghidour. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* 2024. — the Mimi codec, 12.5 Hz — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[SOTA]** Kumar, Seetharaman, Luebs, Kumar, Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — codebook utilization — [DOI](https://doi.org/10.52202/075280-1214)
+- **[SOTA]** Hassid, Remez, Nguyen, Gat, Conneau, Kreuk, Copet, Défossez, Synnaeve, Dupoux, Schwartz, Adi. *Textually Pretrained Speech Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2771)
 - **[SOTA]** Zhang, Zhou, Zhang, Wang, Wang, Qiu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024.
-- **[Survey]** Mousavi, Della Libera, Duret, Ploujnikov, Subakan, Ravanelli. *DASB — Discrete Audio and Speech Benchmark.* 2024.
-- **[Survey]** Wu, Chung, Chen, et al. *Codec-SUPERB: An In-Depth Analysis of Sound Codec Models.* 2024.
+- **[Survey]** Mousavi, Della Libera, Duret, Ploujnikov, Subakan, Ravanelli. *DASB — Discrete Audio and Speech Benchmark.* 2024 — [arXiv:2406.14294](https://arxiv.org/abs/2406.14294)
+- **[Survey]** Wu, Chung, Chen, et al. *Codec-SUPERB: An In-Depth Analysis of Sound Codec Models.* 2024 — [arXiv:2402.13071](https://arxiv.org/abs/2402.13071)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
 
 ## 10. Worked Example
 

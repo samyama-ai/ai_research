@@ -4,10 +4,11 @@ title: "Neural Audio Codec Rate-Distortion-Perception Frontier"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Neural Audio Codec Rate-Distortion-Perception Frontier
@@ -94,6 +95,8 @@ Compute is not the obstruction. A 24 kHz codec trains in ~24 GPU-hours.
 - **RDP theory with limited common randomness.** Wagner, Theis, and coauthors; extensions to conditional/per-realization perception measures. Active but image-focused.
 - **Codec evaluation.** Codec-SUPERB and successor benchmarks; ITU-T work on objective metrics for generative codecs. *(frontier — verify)* A standardized realism metric is not yet ratified.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed rate and architecture, what does perfect realism cost in distortion, and does common randomness reduce that cost?
@@ -110,20 +113,21 @@ $\rho \approx 1$ means today's codecs are not on any frontier and adversarial tr
 
 ## 9. Key References
 
-- **[Foundational]** Y. Blau, T. Michaeli. *The Perception-Distortion Tradeoff.* CVPR, 2018. — arXiv:1711.06077
-- **[Foundational]** Y. Blau, T. Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML, 2019. — arXiv:1901.07821
-- **[Theory]** L. Theis, A. B. Wagner. *A Coding Theorem for the Rate-Distortion-Perception Function.* ICLR Neural Compression Workshop, 2021. — arXiv:2104.13662
-- **[Theory]** A. B. Wagner. *The Rate-Distortion-Perception Tradeoff: The Role of Common Randomness.* 2022. — arXiv:2202.04147
-- **[Theory]** D. Freirich, T. Michaeli, R. Meir. *A Theory of the Distortion-Perception Tradeoff in Wasserstein Space.* NeurIPS, 2021.
-- **[Theory]** G. Zhang, J. Qian, J. Chen, A. Khisti. *Universal Rate-Distortion-Perception Representations for Lossy Compression.* NeurIPS, 2021. — arXiv:2106.10311
-- **[SOTA]** N. Zeghidour, A. Luebs, A. Omran, J. Skoglund, M. Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2021. — arXiv:2107.03312
-- **[SOTA]** A. Défossez, J. Copet, G. Synnaeve, Y. Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023. — arXiv:2210.13438
-- **[SOTA]** R. Kumar, P. Seetharaman, A. Luebs, I. Kumar, K. Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — arXiv:2306.06546
-- **[SOTA]** A. Défossez, L. Mazaré, M. Orsini, A. Royer, P. Pérez, H. Jégou, E. Grave, N. Zeghidour. *Moshi: a speech-text foundation model for real-time dialogue.* 2024. — arXiv:2410.00037
-- **[SOTA]** X. Zhang, D. Zhang, S. Li, Y. Zhou, X. Qiu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Large Language Models.* ICLR, 2024. — arXiv:2308.16692
-- **[Benchmark]** H.-H. Wu et al. *Codec-SUPERB: An In-Depth Analysis of Sound Codec Models.* Findings of ACL, 2024. — arXiv:2402.13071
-- **[Metric]** M. Chinen, F. S. C. Lim, J. Skoglund, N. Gureev, F. O'Gorman, A. Hines. *ViSQOL v3: An Open Source Production Ready Objective Speech and Audio Metric.* QoMEX, 2020. — arXiv:2004.09584
+- **[Foundational]** Y. Blau, T. Michaeli. *The Perception-Distortion Tradeoff.* CVPR, 2018. — [arXiv:1711.06077](https://arxiv.org/abs/1711.06077) — [DOI](https://doi.org/10.1109/cvpr.2018.00652)
+- **[Foundational]** Y. Blau, T. Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML, 2019. — [arXiv:1901.07821](https://arxiv.org/abs/1901.07821)
+- **[Theory]** L. Theis, A. B. Wagner. *A Coding Theorem for the Rate-Distortion-Perception Function.* ICLR Neural Compression Workshop, 2021. — [arXiv:2104.13662](https://arxiv.org/abs/2104.13662)
+- **[Theory]** A. B. Wagner. *The Rate-Distortion-Perception Tradeoff: The Role of Common Randomness.* 2022. — [arXiv:2202.04147](https://arxiv.org/abs/2202.04147)
+- **[Theory]** D. Freirich, T. Michaeli, R. Meir. *A Theory of the Distortion-Perception Tradeoff in Wasserstein Space.* NeurIPS, 2021 — [arXiv:2107.02555](https://arxiv.org/abs/2107.02555)
+- **[Theory]** G. Zhang, J. Qian, J. Chen, A. Khisti. *Universal Rate-Distortion-Perception Representations for Lossy Compression.* NeurIPS, 2021. — [arXiv:2106.10311](https://arxiv.org/abs/2106.10311) — [DOI](https://doi.org/10.1109/tit.2025.3584291)
+- **[SOTA]** N. Zeghidour, A. Luebs, A. Omran, J. Skoglund, M. Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2021. — [arXiv:2107.03312](https://arxiv.org/abs/2107.03312) — [DOI](https://doi.org/10.1109/taslp.2021.3129994)
+- **[SOTA]** A. Défossez, J. Copet, G. Synnaeve, Y. Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023. — [arXiv:2210.13438](https://arxiv.org/abs/2210.13438)
+- **[SOTA]** R. Kumar, P. Seetharaman, A. Luebs, I. Kumar, K. Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — [arXiv:2306.06546](https://arxiv.org/abs/2306.06546) — [DOI](https://doi.org/10.52202/075280-1214)
+- **[SOTA]** A. Défossez, L. Mazaré, M. Orsini, A. Royer, P. Pérez, H. Jégou, E. Grave, N. Zeghidour. *Moshi: a speech-text foundation model for real-time dialogue.* 2024. — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[SOTA]** X. Zhang, D. Zhang, S. Li, Y. Zhou, X. Qiu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Large Language Models.* ICLR, 2024. — [arXiv:2308.16692](https://arxiv.org/abs/2308.16692)
+- **[Benchmark]** H.-H. Wu et al. *Codec-SUPERB: An In-Depth Analysis of Sound Codec Models.* Findings of ACL, 2024. — [arXiv:2402.13071](https://arxiv.org/abs/2402.13071)
+- **[Metric]** M. Chinen, F. S. C. Lim, J. Skoglund, N. Gureev, F. O'Gorman, A. Hines. *ViSQOL v3: An Open Source Production Ready Objective Speech and Audio Metric.* QoMEX, 2020. — [arXiv:2004.09584](https://arxiv.org/abs/2004.09584) — [DOI](https://doi.org/10.1109/qomex48832.2020.9123150)
 - **[Standard]** ITU-R. *BS.1534-3: Method for the subjective assessment of intermediate quality level of audio systems (MUSHRA).* 2015.
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
 
 ## 10. Worked Example
 

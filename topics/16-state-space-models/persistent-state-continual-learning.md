@@ -4,10 +4,11 @@ title: "Continual Learning via Persistent Recurrent State"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continual Learning via Persistent Recurrent State
@@ -90,6 +91,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 - **Continual pretraining with replay** remains the practical alternative and the honest control arm.
 - *(frontier — verify)* Work on state compression/eviction for recurrent models, and on writing to state at inference without gradients, is active but unconsolidated.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 1.3B Gated DeltaNet or Mamba-2, weights frozen, pretrained on ~100B tokens. Build an 8-episode stream, $1.25 \times 10^6$ tokens per episode, $10^7$ tokens total, each episode a distinct domain corpus. Into episode 1 inject 500 natural-language facts with entity names sampled from the corpus's own name distribution (not synthetic tokens). Probe after each subsequent episode: 8 probe points, $\Delta$ from $10^5$ to $8.75 \times 10^6$.
@@ -104,20 +107,22 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — arXiv:2111.00396
-- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021. — arXiv:2102.11174
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — arXiv:2412.06464
-- **[SOTA]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024. — arXiv:2406.06484
-- **[SOTA]** Yu Sun, Xinhao Li, Karan Dalal, et al. *Learning to (Learn at Test Time): RNNs with Expressive Hidden States.* 2024. — arXiv:2407.04620
-- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2024. — arXiv:2501.00663
-- **[Limits]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Limits]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Measurement]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Measurement]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Foundational]** James Kirkpatrick, Razvan Pascanu, Neil Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017.
-- **[Survey]** Liyuan Wang, Xingxing Zhang, Hang Su, Jun Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — arXiv:2302.00487
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021. — [arXiv:2102.11174](https://arxiv.org/abs/2102.11174)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Yu Sun, Xinhao Li, Karan Dalal, et al. *Learning to (Learn at Test Time): RNNs with Expressive Hidden States.* 2024. — [arXiv:2407.04620](https://arxiv.org/abs/2407.04620)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2024. — [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) — [DOI](https://doi.org/10.52202/085713-3786)
+- **[Limits]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Limits]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Measurement]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Measurement]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Foundational]** James Kirkpatrick, Razvan Pascanu, Neil Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017 — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Survey]** Liyuan Wang, Xingxing Zhang, Hang Su, Jun Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — [arXiv:2302.00487](https://arxiv.org/abs/2302.00487) — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Architecture Choices That Determine Quantizability"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Architecture Choices That Determine Quantizability
@@ -86,6 +87,8 @@ The specific obstruction is **confounded measurement compounded by a moving refe
 - **Precision-aware scaling laws** — extending Kumar et al. to architecture-conditioned coefficients (CMU/Harvard/Databricks lines of work). *(frontier — verify)*
 - **Attention-sink-aware design** — explicit sink tokens, off-by-one softmax, gated attention variants appearing in open frontier model releases. Public model cards note the choices; ablations are rarely published.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Hooper et al. (2024) on *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization* ([DOI](https://doi.org/10.52202/079017-0040)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a training-time outlier fix still buy bits once rotation-based PTQ is used?
@@ -104,18 +107,20 @@ The specific obstruction is **confounded measurement compounded by a moving refe
 
 ## 9. Key References
 
-- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Foundational]** Bondarenko, Nagel, Blankevoort. *Understanding and Overcoming the Challenges of Efficient Transformer Quantization.* EMNLP, 2021. — arXiv:2109.12948
-- **[SOTA]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — arXiv:2306.12929
-- **[SOTA]** Ashkboos, Mohtashami, Croci, Li, Jaggi, Alistarh, Hoefler, Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[SOTA]** Liu, Zhao, Fedorov, Soran, Choudhary, Krishnamoorthi, Chandra, Tian, Blankevoort. *SpinQuant: LLM Quantization with Learned Rotations.* 2024. — arXiv:2405.16406
-- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Key result]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Key result]** Kumar, Ankner, Blumofe, Frankle, et al. *Scaling Laws for Precision.* 2024. — arXiv:2411.04330
-- **[Key result]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
-- **[Related]** Xiao, Lin, Seznec, Wu, Demouth, Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — arXiv:2211.10438
-- **[Related]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
+- **[Foundational]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Bondarenko, Nagel, Blankevoort. *Understanding and Overcoming the Challenges of Efficient Transformer Quantization.* EMNLP, 2021. — [arXiv:2109.12948](https://arxiv.org/abs/2109.12948) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.627)
+- **[SOTA]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[SOTA]** Ashkboos, Mohtashami, Croci, Li, Jaggi, Alistarh, Hoefler, Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[SOTA]** Liu, Zhao, Fedorov, Soran, Choudhary, Krishnamoorthi, Chandra, Tian, Blankevoort. *SpinQuant: LLM Quantization with Learned Rotations.* 2024. — [arXiv:2405.16406](https://arxiv.org/abs/2405.16406)
+- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Key result]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Key result]** Kumar, Ankner, Blumofe, Frankle, et al. *Scaling Laws for Precision.* 2024. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Key result]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Related]** Xiao, Lin, Seznec, Wu, Demouth, Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — [arXiv:2211.10438](https://arxiv.org/abs/2211.10438)
+- **[Related]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Coleman Richard Charles Hooper, Sehoon Kim, et al.. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* 2024. — [DOI](https://doi.org/10.52202/079017-0040)
 
 ## 10. Worked Example
 

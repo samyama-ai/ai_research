@@ -4,10 +4,11 @@ title: "Low-Rank Plus Quantized Decomposition Optimality"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Rank Plus Quantized Decomposition Optimality
@@ -91,6 +92,8 @@ Second obstruction: **compute cost of the decisive measurement.** Deciding the r
 - **Hardware co-design.** Whether a rank-$r$ side path is worth its latency; fused kernels that compute $Qx + A(Bx)$ in one pass. The rank at which the low-rank path stops being free is a systems number that varies by kernel and has not been standardized.
 - **Theory.** Hardness and approximability of quantized-plus-low-rank matrix approximation. No published result yet resolves it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at a fixed effective bit budget, does spending bits on rank beat spending them on the quantizer?
@@ -116,21 +119,23 @@ Cost estimate: about 12 decomposition runs at 70B plus evaluation; on the order 
 
 ## 9. Key References
 
-- **[Foundational]** Carl Eckart, Gale Young. *The approximation of one matrix by another of lower rank.* Psychometrika, 1936.
-- **[Foundational]** Nicolas Gillis, François Glineur. *Low-rank matrix approximation with weights or missing data is NP-hard.* SIAM Journal on Matrix Analysis and Applications, 2011.
-- **[Foundational]** Emmanuel Candès, Xiaodong Li, Yi Ma, John Wright. *Robust Principal Component Analysis?* Journal of the ACM, 2011. — the low-rank-plus-structured template this problem generalizes
-- **[SOTA]** Rajarshi Saha, Naomi Sagan, Varun Srivastava, Andrea Goldsmith, Mert Pilanci. *Compressing Large Language Models using Low Rank and Low Precision Decomposition (CALDERA).* NeurIPS, 2024. — arXiv:2405.18886
-- **[SOTA]** Rajarshi Saha, Varun Srivastava, Mert Pilanci. *Matrix Compression via Randomized Low Rank and Low Precision Factorization.* NeurIPS, 2023. — arXiv:2310.11028
-- **[SOTA]** Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, Christopher De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — arXiv:2402.04396
-- **[SOTA]** Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, Christopher De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — arXiv:2307.13304
-- **[Method]** Yixiao Li, Yifan Yu, Chen Liang, Pengcheng He, Nikos Karampatziakis, Weizhu Chen, Tuo Zhao. *LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models.* ICLR, 2024. — arXiv:2310.08659
-- **[Method]** Han Guo, Philip Greengard, Eric P. Xing, Yoon Kim. *LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning.* ICLR, 2024. — arXiv:2311.12023
-- **[Method]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[Method]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Method]** Zhihang Yuan, Yuzhang Shang, Yue Song, Qiang Wu, Yan Yan, Guangyu Sun. *ASVD: Activation-aware Singular Value Decomposition for Compressing Large Language Models.* 2023. — arXiv:2312.05821
-- **[Method]** Xin Wang, Yu Zheng, Zhongwei Wan, Mi Zhang. *SVD-LLM: Truncation-aware Singular Value Decomposition for Large Language Model Compression.* ICLR, 2025. — arXiv:2403.07378
-- **[Survey]** Xunyu Zhu, Jian Li, Yong Liu, Can Ma, Weiping Wang. *A Survey on Model Compression for Large Language Models.* Transactions of the ACL, 2024.
-- **[Survey]** Amir Gholami, Sehoon Kim, Zhen Dong, Zhewei Yao, Michael W. Mahoney, Kurt Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — arXiv:2103.13630
+- **[Foundational]** Carl Eckart, Gale Young. *The approximation of one matrix by another of lower rank.* Psychometrika, 1936 — [DOI](https://doi.org/10.1007/bf02288367)
+- **[Foundational]** Nicolas Gillis, François Glineur. *Low-rank matrix approximation with weights or missing data is NP-hard.* SIAM Journal on Matrix Analysis and Applications, 2011 — [DOI](https://doi.org/10.1137/110820361)
+- **[Foundational]** Emmanuel Candès, Xiaodong Li, Yi Ma, John Wright. *Robust Principal Component Analysis?* Journal of the ACM, 2011. — the low-rank-plus-structured template this problem generalizes — [DOI](https://doi.org/10.1145/1970392.1970395)
+- **[SOTA]** Rajarshi Saha, Naomi Sagan, Varun Srivastava, Andrea Goldsmith, Mert Pilanci. *Compressing Large Language Models using Low Rank and Low Precision Decomposition (CALDERA).* NeurIPS, 2024. — [arXiv:2405.18886](https://arxiv.org/abs/2405.18886) — [DOI](https://doi.org/10.52202/079017-2823)
+- **[SOTA]** Rajarshi Saha, Varun Srivastava, Mert Pilanci. *Matrix Compression via Randomized Low Rank and Low Precision Factorization.* NeurIPS, 2023. — [arXiv:2310.11028](https://arxiv.org/abs/2310.11028) — [DOI](https://doi.org/10.52202/075280-0826)
+- **[SOTA]** Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, Christopher De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[SOTA]** Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, Christopher De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — [arXiv:2307.13304](https://arxiv.org/abs/2307.13304)
+- **[Method]** Yixiao Li, Yifan Yu, Chen Liang, Pengcheng He, Nikos Karampatziakis, Weizhu Chen, Tuo Zhao. *LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models.* ICLR, 2024. — [arXiv:2310.08659](https://arxiv.org/abs/2310.08659)
+- **[Method]** Han Guo, Philip Greengard, Eric P. Xing, Yoon Kim. *LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning.* ICLR, 2024. — [arXiv:2311.12023](https://arxiv.org/abs/2311.12023)
+- **[Method]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[Method]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Method]** Zhihang Yuan, Yuzhang Shang, Yue Song, Qiang Wu, Yan Yan, Guangyu Sun. *ASVD: Activation-aware Singular Value Decomposition for Compressing Large Language Models.* 2023. — [arXiv:2312.05821](https://arxiv.org/abs/2312.05821)
+- **[Method]** Xin Wang, Yu Zheng, Zhongwei Wan, Mi Zhang. *SVD-LLM: Truncation-aware Singular Value Decomposition for Large Language Model Compression.* ICLR, 2025. — [arXiv:2403.07378](https://arxiv.org/abs/2403.07378)
+- **[Survey]** Xunyu Zhu, Jian Li, Yong Liu, Can Ma, Weiping Wang. *A Survey on Model Compression for Large Language Models.* Transactions of the ACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[Survey]** Amir Gholami, Sehoon Kim, Zhen Dong, Zhewei Yao, Michael W. Mahoney, Kurt Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

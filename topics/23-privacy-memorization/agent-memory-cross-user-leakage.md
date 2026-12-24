@@ -4,10 +4,11 @@ title: "Agent Memory Stores and Cross-User Leakage"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Agent Memory Stores and Cross-User Leakage
@@ -103,18 +104,18 @@ Compounding: the base rate is tiny. If true $\mathrm{CUL} = 10^{-4}$, detecting 
 ## 9. Key References
 
 - **[Foundational]** Helen Nissenbaum. *Privacy as Contextual Integrity.* Washington Law Review 79(1), 2004.
-- **[Foundational]** Nicholas Carlini, Florian Tramèr, Eric Wallace, Matthew Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Niloofar Mireshghallah, Hyunwoo Kim, Xuhui Zhou, Yulia Tsvetkov, Maarten Sap, Reza Shokri, Yejin Choi. *Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory.* ICLR, 2024. — arXiv:2310.17884
-- **[SOTA]** Yijia Shao, Tianshi Li, Weiyan Shi, Yanchen Liu, Diyi Yang. *PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action.* NeurIPS Datasets & Benchmarks, 2024.
-- **[SOTA]** Shenglai Zeng, Jiankun Zhang, Pengfei He, Yue Xing, et al. *The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG).* Findings of ACL, 2024.
-- **[SOTA]** Zhenting Qi, Hanlin Zhang, Eric Xing, Sham Kakade, Himabindu Lakkaraju. *Follow My Instruction and Spill the Beans: Scalable Data Extraction from Retrieval-Augmented Generation Systems.* 2024.
-- **[SOTA]** Eugene Bagdasaryan, Ren Yi, Sahra Ghalebikesabi, Peter Kairouz, et al. *AirGapAgent: Protecting Privacy-Conscious Conversational Agents.* ACM CCS, 2024.
-- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — arXiv:2310.06816
-- **[Survey/Benchmark]** Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Benchmark]** Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, Mario Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec@CCS, 2023.
-- **[Systems]** Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, et al. *MemGPT: Towards LLMs as Operating Systems.* 2023.
-- **[Benchmark]** Adyasha Maharana, Dong-Ho Lee, Sergey Tulyakov, Mohit Bansal, Francesco Barbieri, Yuwei Fang. *Evaluating Very Long-Term Conversational Memory of LLM Agents.* ACL, 2024.
+- **[Foundational]** Nicholas Carlini, Florian Tramèr, Eric Wallace, Matthew Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Niloofar Mireshghallah, Hyunwoo Kim, Xuhui Zhou, Yulia Tsvetkov, Maarten Sap, Reza Shokri, Yejin Choi. *Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory.* ICLR, 2024. — [arXiv:2310.17884](https://arxiv.org/abs/2310.17884)
+- **[SOTA]** Yijia Shao, Tianshi Li, Weiyan Shi, Yanchen Liu, Diyi Yang. *PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-2837)
+- **[SOTA]** Shenglai Zeng, Jiankun Zhang, Pengfei He, Yue Xing, et al. *The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG).* Findings of ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.267)
+- **[SOTA]** Zhenting Qi, Hanlin Zhang, Eric Xing, Sham Kakade, Himabindu Lakkaraju. *Follow My Instruction and Spill the Beans: Scalable Data Extraction from Retrieval-Augmented Generation Systems.* 2024 — [arXiv:2402.17840](https://arxiv.org/abs/2402.17840)
+- **[SOTA]** Eugene Bagdasaryan, Ren Yi, Sahra Ghalebikesabi, Peter Kairouz, et al. *AirGapAgent: Protecting Privacy-Conscious Conversational Agents.* ACM CCS, 2024 — [DOI](https://doi.org/10.1145/3658644.3690350)
+- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — [arXiv:2310.06816](https://arxiv.org/abs/2310.06816) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.765)
+- **[Survey/Benchmark]** Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024 — [arXiv:2406.13352](https://arxiv.org/abs/2406.13352)
+- **[Benchmark]** Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, Mario Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec@CCS, 2023 — [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+- **[Systems]** Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, et al. *MemGPT: Towards LLMs as Operating Systems.* 2023 — [arXiv:2310.08560](https://arxiv.org/abs/2310.08560)
+- **[Benchmark]** Adyasha Maharana, Dong-Ho Lee, Sergey Tulyakov, Mohit Bansal, Francesco Barbieri, Yuwei Fang. *Evaluating Very Long-Term Conversational Memory of LLM Agents.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.747)
 
 ## 10. Worked Example
 

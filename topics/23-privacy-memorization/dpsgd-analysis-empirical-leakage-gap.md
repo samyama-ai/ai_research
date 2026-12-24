@@ -4,10 +4,11 @@ title: "The Gap Between DP-SGD Analysis and Empirical Leakage"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Gap Between DP-SGD Analysis and Empirical Leakage
@@ -89,6 +90,8 @@ Secondary obstructions, both concrete: statistical slack caps $\varepsilon_{\mat
 - **Hidden-state analysis beyond convexity** — Altschuler, Talwar, Feldman and collaborators. *(frontier — verify)* No non-convex final-iterate improvement has been established.
 - **Auditing DP fine-tuning of production-scale LLMs** *(frontier — verify)*: reported informally; no peer-reviewed tight audit at $\ge 7$B parameters known to this catalog.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Duan et al. (2024) on *Do Membership Inference Attacks Work on Large Language Models?* ([DOI](https://doi.org/10.52202/087200-0161)); and Maini et al. (2024) on *TOFU: A Task of Fictitious Unlearning for LLMs* ([DOI](https://doi.org/10.52202/087200-0029)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At LLM fine-tuning scale, is the black-box audit gap real privacy surplus or adversary weakness?
@@ -107,20 +110,22 @@ Secondary obstructions, both concrete: statistical slack caps $\varepsilon_{\mat
 
 ## 9. Key References
 
-- **[Foundational]** M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, L. Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- **[Foundational]** C. Dwork, F. McSherry, K. Nissim, A. Smith. *Calibrating Noise to Sensitivity in Private Data Analysis.* TCC, 2006.
-- **[Foundational]** V. Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[SOTA]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[SOTA]** M. Nasr, J. Hayes, T. Steinke, B. Balle, F. Tramèr, M. Jagielski, N. Carlini, A. Terzis. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security, 2023. — arXiv:2302.07956
-- **[SOTA]** M. Nasr, S. Songi, A. Thakurta, N. Papernot, N. Carlini. *Adversary Instantiation: Lower Bounds for Differentially Private Machine Learning.* IEEE S&P, 2021. — arXiv:2101.04535
-- **[SOTA]** M. A. Annamalai, E. De Cristofaro. *Nearly Tight Black-Box Auditing of Differentially Private Machine Learning.* NeurIPS, 2024. — arXiv:2405.14106
-- **[SOTA]** L. Chua, B. Ghazi, P. Kamath, R. Kumar, P. Manurangsi, A. Sinha, C. Zhang. *How Private are DP-SGD Implementations?* ICML, 2024. — arXiv:2403.17673
-- **[Key]** M. Jagielski, J. Ullman, A. Oprea. *Auditing Differentially Private Machine Learning: How Private is Private SGD?* NeurIPS, 2020. — arXiv:2006.07709
-- **[Key]** S. Gopi, Y. T. Lee, L. Wutschitz. *Numerical Composition of Differential Privacy.* NeurIPS, 2021. — arXiv:2106.02848
-- **[Key]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Key]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[Key]** M. Aerni, J. Zhang, F. Tramèr. *Evaluations of Machine Learning Privacy Defenses are Misleading.* ACM CCS, 2024. — arXiv:2404.17399
-- **[Survey]** N. Ponomareva, H. Hazimeh, A. Kurakin, Z. Xu, C. Denison, H. B. McMahan, S. Vassilvitskii, S. Chien, A. Thakurta. *How to DP-fy ML: A Practical Guide to Machine Learning with Differential Privacy.* JAIR, 2023. — arXiv:2303.00654
+- **[Foundational]** M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, L. Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[Foundational]** C. Dwork, F. McSherry, K. Nissim, A. Smith. *Calibrating Noise to Sensitivity in Private Data Analysis.* TCC, 2006 — [DOI](https://doi.org/10.1007/11681878_14)
+- **[Foundational]** V. Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[SOTA]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[SOTA]** M. Nasr, J. Hayes, T. Steinke, B. Balle, F. Tramèr, M. Jagielski, N. Carlini, A. Terzis. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security, 2023. — [arXiv:2302.07956](https://arxiv.org/abs/2302.07956)
+- **[SOTA]** M. Nasr, S. Songi, A. Thakurta, N. Papernot, N. Carlini. *Adversary Instantiation: Lower Bounds for Differentially Private Machine Learning.* IEEE S&P, 2021. — [arXiv:2101.04535](https://arxiv.org/abs/2101.04535) — [DOI](https://doi.org/10.1109/sp40001.2021.00069)
+- **[SOTA]** M. A. Annamalai, E. De Cristofaro. *Nearly Tight Black-Box Auditing of Differentially Private Machine Learning.* NeurIPS, 2024. — [arXiv:2405.14106](https://arxiv.org/abs/2405.14106) — [DOI](https://doi.org/10.52202/079017-4179)
+- **[SOTA]** L. Chua, B. Ghazi, P. Kamath, R. Kumar, P. Manurangsi, A. Sinha, C. Zhang. *How Private are DP-SGD Implementations?* ICML, 2024. — [arXiv:2403.17673](https://arxiv.org/abs/2403.17673)
+- **[Key]** M. Jagielski, J. Ullman, A. Oprea. *Auditing Differentially Private Machine Learning: How Private is Private SGD?* NeurIPS, 2020. — [arXiv:2006.07709](https://arxiv.org/abs/2006.07709)
+- **[Key]** S. Gopi, Y. T. Lee, L. Wutschitz. *Numerical Composition of Differential Privacy.* NeurIPS, 2021. — [arXiv:2106.02848](https://arxiv.org/abs/2106.02848)
+- **[Key]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Key]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[Key]** M. Aerni, J. Zhang, F. Tramèr. *Evaluations of Machine Learning Privacy Defenses are Misleading.* ACM CCS, 2024. — [arXiv:2404.17399](https://arxiv.org/abs/2404.17399) — [DOI](https://doi.org/10.1145/3658644.3690194)
+- **[Survey]** N. Ponomareva, H. Hazimeh, A. Kurakin, Z. Xu, C. Denison, H. B. McMahan, S. Vassilvitskii, S. Chien, A. Thakurta. *How to DP-fy ML: A Practical Guide to Machine Learning with Differential Privacy.* JAIR, 2023. — [arXiv:2303.00654](https://arxiv.org/abs/2303.00654) — [DOI](https://doi.org/10.1613/jair.1.14649)
+- **[SOTA]** Michael Duan, Anshuman Suri, et al.. *Do Membership Inference Attacks Work on Large Language Models?.* 2024. — [DOI](https://doi.org/10.52202/087200-0161)
+- **[SOTA]** Pratyush Maini, Zhili Feng, et al.. *TOFU: A Task of Fictitious Unlearning for LLMs.* 2024. — [DOI](https://doi.org/10.52202/087200-0029)
 
 ## 10. Worked Example
 

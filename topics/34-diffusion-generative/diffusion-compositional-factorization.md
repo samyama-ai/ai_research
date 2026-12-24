@@ -4,10 +4,11 @@ title: "Whether Diffusion Models Learn a Compositional Factorization"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Whether Diffusion Models Learn a Compositional Factorization
@@ -116,20 +117,20 @@ Report jointly with held-out-cell FID so a low $\varepsilon$ from a degenerate m
 ## 9. Key References
 
 - **[Foundational]** Yilun Du, Shuang Li, Igor Mordatch. *Compositional Visual Generation with Energy Based Models.* NeurIPS, 2020.
-- **[Foundational]** Nan Liu, Shuang Li, Yilun Du, Antonio Torralba, Joshua B. Tenenbaum. *Compositional Visual Generation with Composable Diffusion Models.* ECCV, 2022. — arXiv:2206.01714
-- **[SOTA — theory]** Antonio Sclocchi, Alessandro Favero, Matthieu Wyart. *A phase transition in diffusion models reveals the hierarchical nature of data.* PNAS, 2025. — arXiv:2402.16991
-- **[SOTA — theory]** Mason Kamb, Surya Ganguli. *An analytic theory of creativity in convolutional diffusion models.* 2024. — arXiv:2412.20292
-- **[SOTA — theory]** Alessandro Favero, Antonio Sclocchi, Francesco Cagnetta, Matthieu Wyart. *How Compositional Generalization and Creativity Improve as Diffusion Models are Trained.* ICML, 2025. — arXiv:2502.12089
-- **[SOTA — empirical]** Maya Okawa, Ekdeep Singh Lubana, Robert P. Dick, Hidenori Tanaka. *Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task.* NeurIPS, 2023. — arXiv:2310.09336
-- **[SOTA — empirical]** Core Francisco Park, Maya Okawa, Andrew Lee, Ekdeep Singh Lubana, Hidenori Tanaka. *Emergence of Hidden Capabilities: Exploring Learning Dynamics in Concept Space.* NeurIPS, 2024. — arXiv:2406.19370
-- **[Theory of generalization]** Zahra Kadkhodaie, Florentin Guth, Eero P. Simoncelli, Stéphane Mallat. *Generalization in diffusion models arises from geometry-adaptive harmonic representations.* ICLR, 2024. — arXiv:2310.02557
-- **[Concept structure]** Zihao Wang, Lin Gui, Jeffrey Negrea, Victor Veitch. *Concept Algebra for (Score-Based) Text-Controlled Generative Models.* NeurIPS, 2023. — arXiv:2302.03693
-- **[Benchmark]** Kaiyi Huang, Kaiyue Sun, Enze Xie, Zhenguo Li, Xihui Liu. *T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2307.06350
-- **[Benchmark]** Dhruba Ghosh, Hannaneh Hajishirzi, Ludwig Schmidt. *GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment.* NeurIPS, 2023. — arXiv:2310.11513
-- **[Intervention]** Hila Chefer, Yuval Alaluf, Yael Vinker, Lior Wolf, Daniel Cohen-Or. *Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models.* SIGGRAPH, 2023. — arXiv:2301.13826
-- **[Position]** Yilun Du, Leslie Kaelbling. *Compositional Generative Modeling: A Single Model Is Not All You Need.* ICML, 2024. — arXiv:2402.01103
-- **[Identifiability]** Aapo Hyvärinen, Petteri Pajunen. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks, 1999.
-- **[Disentanglement metric]** Ricky T. Q. Chen, Xuechen Li, Roger Grosse, David Duvenaud. *Isolating Sources of Disentanglement in VAEs.* NeurIPS, 2018. — arXiv:1802.04942
+- **[Foundational]** Nan Liu, Shuang Li, Yilun Du, Antonio Torralba, Joshua B. Tenenbaum. *Compositional Visual Generation with Composable Diffusion Models.* ECCV, 2022. — [arXiv:2206.01714](https://arxiv.org/abs/2206.01714) — [DOI](https://doi.org/10.1007/978-3-031-19790-1_26)
+- **[SOTA — theory]** Antonio Sclocchi, Alessandro Favero, Matthieu Wyart. *A phase transition in diffusion models reveals the hierarchical nature of data.* PNAS, 2025. — [arXiv:2402.16991](https://arxiv.org/abs/2402.16991) — [DOI](https://doi.org/10.1073/pnas.2408799121)
+- **[SOTA — theory]** Mason Kamb, Surya Ganguli. *An analytic theory of creativity in convolutional diffusion models.* 2024. — [arXiv:2412.20292](https://arxiv.org/abs/2412.20292)
+- **[SOTA — theory]** Alessandro Favero, Antonio Sclocchi, Francesco Cagnetta, Matthieu Wyart. *How Compositional Generalization and Creativity Improve as Diffusion Models are Trained.* ICML, 2025. — [arXiv:2502.12089](https://arxiv.org/abs/2502.12089)
+- **[SOTA — empirical]** Maya Okawa, Ekdeep Singh Lubana, Robert P. Dick, Hidenori Tanaka. *Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task.* NeurIPS, 2023. — [arXiv:2310.09336](https://arxiv.org/abs/2310.09336)
+- **[SOTA — empirical]** Core Francisco Park, Maya Okawa, Andrew Lee, Ekdeep Singh Lubana, Hidenori Tanaka. *Emergence of Hidden Capabilities: Exploring Learning Dynamics in Concept Space.* NeurIPS, 2024. — [arXiv:2406.19370](https://arxiv.org/abs/2406.19370) — [DOI](https://doi.org/10.52202/079017-2689)
+- **[Theory of generalization]** Zahra Kadkhodaie, Florentin Guth, Eero P. Simoncelli, Stéphane Mallat. *Generalization in diffusion models arises from geometry-adaptive harmonic representations.* ICLR, 2024. — [arXiv:2310.02557](https://arxiv.org/abs/2310.02557)
+- **[Concept structure]** Zihao Wang, Lin Gui, Jeffrey Negrea, Victor Veitch. *Concept Algebra for (Score-Based) Text-Controlled Generative Models.* NeurIPS, 2023. — [arXiv:2302.03693](https://arxiv.org/abs/2302.03693) — [DOI](https://doi.org/10.52202/075280-1535)
+- **[Benchmark]** Kaiyi Huang, Kaiyue Sun, Enze Xie, Zhenguo Li, Xihui Liu. *T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2307.06350](https://arxiv.org/abs/2307.06350) — [DOI](https://doi.org/10.1109/tpami.2025.3531907)
+- **[Benchmark]** Dhruba Ghosh, Hannaneh Hajishirzi, Ludwig Schmidt. *GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment.* NeurIPS, 2023. — [arXiv:2310.11513](https://arxiv.org/abs/2310.11513) — [DOI](https://doi.org/10.52202/075280-2270)
+- **[Intervention]** Hila Chefer, Yuval Alaluf, Yael Vinker, Lior Wolf, Daniel Cohen-Or. *Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models.* SIGGRAPH, 2023. — [arXiv:2301.13826](https://arxiv.org/abs/2301.13826) — [DOI](https://doi.org/10.1145/3592116)
+- **[Position]** Yilun Du, Leslie Kaelbling. *Compositional Generative Modeling: A Single Model Is Not All You Need.* ICML, 2024. — [arXiv:2402.01103](https://arxiv.org/abs/2402.01103)
+- **[Identifiability]** Aapo Hyvärinen, Petteri Pajunen. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks, 1999 — [DOI](https://doi.org/10.1016/s0893-6080(98)00140-3)
+- **[Disentanglement metric]** Ricky T. Q. Chen, Xuechen Li, Roger Grosse, David Duvenaud. *Isolating Sources of Disentanglement in VAEs.* NeurIPS, 2018. — [arXiv:1802.04942](https://arxiv.org/abs/1802.04942)
 
 ## 10. Worked Example
 

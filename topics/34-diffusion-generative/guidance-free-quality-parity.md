@@ -4,10 +4,11 @@ title: "Guidance-Free Training Objectives Matching Guided Quality"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Guidance-Free Training Objectives Matching Guided Quality
@@ -95,6 +96,8 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 - **Evaluation reform** — DINOv2-feature FID, VQAScore, and human-preference-calibrated metrics as replacements for Inception FID. Necessary for §5's blocked item.
 - **Few-step distillation** (consistency/adversarial) increasingly bakes $w$ into the student, which *removes the practical pressure* to solve this problem and may be why it stays open. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sauer et al. (2024) on *Adversarial Diffusion Distillation* ([DOI](https://doi.org/10.1007/978-3-031-73016-0_6)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a guidance-free objective survive a matched-FLOP control at scale?
@@ -111,19 +114,20 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 
 ## 9. Key References
 
-- **[Foundational]** Ho, J., Salimans, T. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models, 2022. — arXiv:2207.12598
-- **[Foundational]** Dhariwal, P., Nichol, A. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021. — arXiv:2105.05233
-- **[Baseline]** Peebles, W., Xie, S. *Scalable Diffusion Models with Transformers.* ICCV 2023. — arXiv:2212.09748
-- **[SOTA]** Karras, T., Aittala, M., Kynkäänniemi, T., Lehtinen, J., Aila, T., Laine, S. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024. — arXiv:2406.02507
-- **[SOTA]** Kynkäänniemi, T., Aittala, M., Karras, T., Laine, S., Aila, T., Lehtinen, J. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024. — arXiv:2404.07724
-- **[SOTA]** Chen, H., Jiang, Y., Zheng, K., Zhu, J., et al. *Toward Guidance-Free AR Visual Generation via Condition Contrastive Alignment.* ICLR 2025.
-- **[Practical alternative]** Meng, C., Rombach, R., Gao, R., Kingma, D., Ermon, S., Ho, J., Salimans, T. *On Distillation of Guided Diffusion Models.* CVPR 2023. — arXiv:2210.03142
-- **[Theory]** Bradley, A., Nakkiran, P. *Classifier-Free Guidance is a Predictor-Corrector.* Preprint, 2024.
-- **[Theory]** Chidambaram, M., Gatmiry, K., Chen, S., Lee, H., Lu, J. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024.
-- **[Theory]** Wu, Y., Chen, M., Li, Z., Wang, M., Wei, Y. *Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models.* ICML 2024.
-- **[Training dynamics]** Karras, T., Aittala, M., Lehtinen, J., Hellsten, J., Aila, T., Laine, S. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR 2024. — arXiv:2312.02696
-- **[Evaluation]** Stein, G., Cresswell, J., et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023. — arXiv:2306.04675
-- **[Related]** Sadat, S., Buhmann, J., Bradley, D., Hilliges, O., Weber, R. *CADS: Unleashing the Diversity of Diffusion Models through Condition-Annealed Sampling.* ICLR 2024.
+- **[Foundational]** Ho, J., Salimans, T. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models, 2022. — [arXiv:2207.12598](https://arxiv.org/abs/2207.12598)
+- **[Foundational]** Dhariwal, P., Nichol, A. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021. — [arXiv:2105.05233](https://arxiv.org/abs/2105.05233)
+- **[Baseline]** Peebles, W., Xie, S. *Scalable Diffusion Models with Transformers.* ICCV 2023. — [arXiv:2212.09748](https://arxiv.org/abs/2212.09748) — [DOI](https://doi.org/10.1109/iccv51070.2023.00387)
+- **[SOTA]** Karras, T., Aittala, M., Kynkäänniemi, T., Lehtinen, J., Aila, T., Laine, S. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024. — [arXiv:2406.02507](https://arxiv.org/abs/2406.02507)
+- **[SOTA]** Kynkäänniemi, T., Aittala, M., Karras, T., Laine, S., Aila, T., Lehtinen, J. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024. — [arXiv:2404.07724](https://arxiv.org/abs/2404.07724)
+- **[SOTA]** Chen, H., Jiang, Y., Zheng, K., Zhu, J., et al. *Toward Guidance-Free AR Visual Generation via Condition Contrastive Alignment.* ICLR 2025 — [arXiv:2410.09347](https://arxiv.org/abs/2410.09347)
+- **[Practical alternative]** Meng, C., Rombach, R., Gao, R., Kingma, D., Ermon, S., Ho, J., Salimans, T. *On Distillation of Guided Diffusion Models.* CVPR 2023. — [arXiv:2210.03142](https://arxiv.org/abs/2210.03142)
+- **[Theory]** Bradley, A., Nakkiran, P. *Classifier-Free Guidance is a Predictor-Corrector.* Preprint, 2024 — [arXiv:2408.09000](https://arxiv.org/abs/2408.09000)
+- **[Theory]** Chidambaram, M., Gatmiry, K., Chen, S., Lee, H., Lu, J. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2698)
+- **[Theory]** Wu, Y., Chen, M., Li, Z., Wang, M., Wei, Y. *Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models.* ICML 2024 — [arXiv:2403.01639](https://arxiv.org/abs/2403.01639)
+- **[Training dynamics]** Karras, T., Aittala, M., Lehtinen, J., Hellsten, J., Aila, T., Laine, S. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR 2024. — [arXiv:2312.02696](https://arxiv.org/abs/2312.02696) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02282)
+- **[Evaluation]** Stein, G., Cresswell, J., et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023. — [arXiv:2306.04675](https://arxiv.org/abs/2306.04675) — [DOI](https://doi.org/10.52202/075280-0165)
+- **[Related]** Sadat, S., Buhmann, J., Bradley, D., Hilliges, O., Weber, R. *CADS: Unleashing the Diversity of Diffusion Models through Condition-Annealed Sampling.* ICLR 2024 — [arXiv:2310.17347](https://arxiv.org/abs/2310.17347)
+- **[SOTA]** Axel Sauer, Dominik Lorenz, et al.. *Adversarial Diffusion Distillation.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-73016-0_6)
 
 ## 10. Worked Example
 

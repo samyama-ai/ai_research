@@ -4,10 +4,11 @@ title: "Object and Attribute Hallucination in Vision-Language Models"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Object and Attribute Hallucination in Vision-Language Models
@@ -93,6 +94,8 @@ Numbers above are at 7B–13B open-weight scale on COCO/MSCOCO-derived sets unle
 - **Data-side auditing:** measuring the annotation-error base rate in LAION/CC-derived caption corpora and re-training on filtered subsets. *(frontier — verify)*
 - **Benchmark hardening:** open-vocabulary and attribute-level hallucination sets with human adjudication; grounded-segmentation-based scoring in place of string matching.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Yin et al. (2024) on *A survey on multimodal large language models* ([DOI](https://doi.org/10.1093/nsr/nwae403)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** For each hallucinated object mention, was the evidence present in the visual tokens?
@@ -114,15 +117,17 @@ Whether $\rho$ shifts with the encoder swap but not the LM swap (or vice versa) 
 
 ## 9. Key References
 
-- **[Foundational]** Anna Rohrbach, Lisa Anne Hendricks, Kaylee Burns, Trevor Darrell, Kate Saenko. *Object Hallucination in Image Captioning.* EMNLP 2018. — arXiv:1809.02156
-- **[Foundational/Benchmark]** Yifan Li, Yifan Du, Kun Zhou, Jinpeng Wang, Wayne Xin Zhao, Ji-Rong Wen. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP 2023. — arXiv:2305.10355
-- **[SOTA — encoder limits]** Shengbang Tong, Zhuang Liu, Yuexiang Zhai, Yi Ma, Yann LeCun, Saining Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR 2024. — arXiv:2401.06209
-- **[SOTA — decoding]** Sicong Leng, Hang Zhang, Guanzheng Chen, Xin Li, Shijian Lu, Chunyan Miao, Lidong Bing. *Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding.* CVPR 2024.
-- **[SOTA — attention]** Qidong Huang, Xiaoyi Dong, Pan Zhang, Bin Wang, Conghui He, Jiaqi Wang, Dahua Lin, Weiming Zhang, Nenghai Yu. *OPERA: Alleviating Hallucination in Multi-Modal Large Language Models via Over-Trust Penalty and Retrospection-Allocation.* CVPR 2024.
-- **[Analysis]** Yiyang Zhou, Chenhang Cui, Jaehong Yoon, Linjun Zhang, Zhun Deng, Chelsea Finn, Mohit Bansal, Huaxiu Yao. *Analyzing and Mitigating Object Hallucination in Large Vision-Language Models.* ICLR 2024.
-- **[Benchmark]** Tianrui Guan, Fuxiao Liu, Xiyang Wu, Ruiqi Xian, Zongxia Li, Xiaoyu Liu, Xijun Wang, Lichang Chen, Furong Huang, Yaser Yacoob, Dinesh Manocha, Tianyi Zhou. *HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models.* CVPR 2024.
-- **[Alignment]** Zhiqing Sun, Sheng Shen, Shengcao Cao, Haotian Liu, Chunyuan Li, et al. *Aligning Large Multimodal Models with Factually Augmented RLHF.* 2023.
+- **[Foundational]** Anna Rohrbach, Lisa Anne Hendricks, Kaylee Burns, Trevor Darrell, Kate Saenko. *Object Hallucination in Image Captioning.* EMNLP 2018. — [arXiv:1809.02156](https://arxiv.org/abs/1809.02156) — [DOI](https://doi.org/10.18653/v1/d18-1437)
+- **[Foundational/Benchmark]** Yifan Li, Yifan Du, Kun Zhou, Jinpeng Wang, Wayne Xin Zhao, Ji-Rong Wen. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP 2023. — [arXiv:2305.10355](https://arxiv.org/abs/2305.10355) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.20)
+- **[SOTA — encoder limits]** Shengbang Tong, Zhuang Liu, Yuexiang Zhai, Yi Ma, Yann LeCun, Saining Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR 2024. — [arXiv:2401.06209](https://arxiv.org/abs/2401.06209) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
+- **[SOTA — decoding]** Sicong Leng, Hang Zhang, Guanzheng Chen, Xin Li, Shijian Lu, Chunyan Miao, Lidong Bing. *Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding.* CVPR 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.01316)
+- **[SOTA — attention]** Qidong Huang, Xiaoyi Dong, Pan Zhang, Bin Wang, Conghui He, Jiaqi Wang, Dahua Lin, Weiming Zhang, Nenghai Yu. *OPERA: Alleviating Hallucination in Multi-Modal Large Language Models via Over-Trust Penalty and Retrospection-Allocation.* CVPR 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.01274)
+- **[Analysis]** Yiyang Zhou, Chenhang Cui, Jaehong Yoon, Linjun Zhang, Zhun Deng, Chelsea Finn, Mohit Bansal, Huaxiu Yao. *Analyzing and Mitigating Object Hallucination in Large Vision-Language Models.* ICLR 2024 — [arXiv:2310.00754](https://arxiv.org/abs/2310.00754)
+- **[Benchmark]** Tianrui Guan, Fuxiao Liu, Xiyang Wu, Ruiqi Xian, Zongxia Li, Xiaoyu Liu, Xijun Wang, Lichang Chen, Furong Huang, Yaser Yacoob, Dinesh Manocha, Tianyi Zhou. *HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models.* CVPR 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.01363)
+- **[Alignment]** Zhiqing Sun, Sheng Shen, Shengcao Cao, Haotian Liu, Chunyuan Li, et al. *Aligning Large Multimodal Models with Factually Augmented RLHF.* 2023 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.775)
 - **[Survey]** Zechen Bai, Pichao Wang, Tianjun Xiao, Tong He, Zongbo Han, Zheng Zhang, Mike Zheng Shou. *Hallucination of Multimodal Large Language Models: A Survey.* 2024.
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Shukang Yin, Chaoyou Fu, et al.. *A survey on multimodal large language models.* 2024. — [DOI](https://doi.org/10.1093/nsr/nwae403)
 
 ## 10. Worked Example
 

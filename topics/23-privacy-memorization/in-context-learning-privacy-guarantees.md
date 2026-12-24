@@ -4,10 +4,11 @@ title: "Privacy Guarantees for In-Context Learning"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Privacy Guarantees for In-Context Learning
@@ -110,18 +111,18 @@ Second obstruction, **confounded measurement**: reported $U(\varepsilon)$ is alm
 
 ## 9. Key References
 
-- **[Foundational]** Cynthia Dwork, Aaron Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in Theoretical Computer Science, 2014.
-- **[Foundational]** Nicolas Papernot, Martín Abadi, Úlfar Erlingsson, Ian Goodfellow, Kunal Talwar. *Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data.* ICLR, 2017. — arXiv:1610.05755
-- **[SOTA]** Tong Wu, Ashwinee Panda, Jiachen T. Wang, Prateek Mittal. *Privacy-Preserving In-Context Learning for Large Language Models.* ICLR, 2024. — arXiv:2305.01639
-- **[SOTA]** Xinyu Tang, Richard Shin, Huseyin A. Inan, Andre Manoel, Fatemehsadat Mireshghallah, Zinan Lin, Sivakanth Gopi, Janardhan Kulkarni, Robert Sim. *Privacy-Preserving In-Context Learning with Differentially Private Few-Shot Generation.* ICLR, 2024. — arXiv:2309.11765
-- **[SOTA]** Haonan Duan, Adam Dziedzic, Nicolas Papernot, Franziska Boenisch. *Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models.* NeurIPS, 2023. — arXiv:2305.15594
-- **[SOTA]** Junyuan Hong, Jiachen T. Wang, Chenhui Zhang, Zhangheng Li, Bo Li, Zhangyang Wang. *DP-OPT: Make Large Language Model Your Privacy-Preserving Prompt Engineer.* ICLR, 2024. — arXiv:2312.03724
-- **[Attack]** Rui Wen, Zheng Li, Michael Backes, Yang Zhang. *Membership Inference Attacks Against In-Context Learning.* ACM CCS, 2024.
-- **[Attack]** Haonan Duan, Adam Dziedzic, Mohammad Yaghini, Nicolas Papernot, Franziska Boenisch. *On the Privacy Risk of In-context Learning.* TrustNLP @ ACL, 2023.
-- **[Attack]** Yiming Zhang, Nicholas Carlini, Daphne Ippolito. *Effective Prompt Extraction from Language Models.* COLM, 2024.
-- **[Method]** Thomas Steinke, Milad Nasr, Matthew Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[Method]** Kareem Amin, Alex Bie, Weiwei Kong, Andres Muñoz Medina, Sergei Vassilvitskii. *Private Prediction for Large-Scale Synthetic Text Generation.* Findings of EMNLP, 2024.
-- **[Survey]** Seth Neel, Peter Chang. *Privacy Issues in Large Language Models: A Survey.* 2023.
+- **[Foundational]** Cynthia Dwork, Aaron Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in Theoretical Computer Science, 2014 — [DOI](https://doi.org/10.1561/0400000042)
+- **[Foundational]** Nicolas Papernot, Martín Abadi, Úlfar Erlingsson, Ian Goodfellow, Kunal Talwar. *Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data.* ICLR, 2017. — [arXiv:1610.05755](https://arxiv.org/abs/1610.05755)
+- **[SOTA]** Tong Wu, Ashwinee Panda, Jiachen T. Wang, Prateek Mittal. *Privacy-Preserving In-Context Learning for Large Language Models.* ICLR, 2024. — [arXiv:2305.01639](https://arxiv.org/abs/2305.01639)
+- **[SOTA]** Xinyu Tang, Richard Shin, Huseyin A. Inan, Andre Manoel, Fatemehsadat Mireshghallah, Zinan Lin, Sivakanth Gopi, Janardhan Kulkarni, Robert Sim. *Privacy-Preserving In-Context Learning with Differentially Private Few-Shot Generation.* ICLR, 2024. — [arXiv:2309.11765](https://arxiv.org/abs/2309.11765)
+- **[SOTA]** Haonan Duan, Adam Dziedzic, Nicolas Papernot, Franziska Boenisch. *Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models.* NeurIPS, 2023. — [arXiv:2305.15594](https://arxiv.org/abs/2305.15594)
+- **[SOTA]** Junyuan Hong, Jiachen T. Wang, Chenhui Zhang, Zhangheng Li, Bo Li, Zhangyang Wang. *DP-OPT: Make Large Language Model Your Privacy-Preserving Prompt Engineer.* ICLR, 2024. — [arXiv:2312.03724](https://arxiv.org/abs/2312.03724)
+- **[Attack]** Rui Wen, Zheng Li, Michael Backes, Yang Zhang. *Membership Inference Attacks Against In-Context Learning.* ACM CCS, 2024 — [DOI](https://doi.org/10.1145/3658644.3690306)
+- **[Attack]** Haonan Duan, Adam Dziedzic, Mohammad Yaghini, Nicolas Papernot, Franziska Boenisch. *On the Privacy Risk of In-context Learning.* TrustNLP @ ACL, 2023 — [arXiv:2411.10512](https://arxiv.org/abs/2411.10512)
+- **[Attack]** Yiming Zhang, Nicholas Carlini, Daphne Ippolito. *Effective Prompt Extraction from Language Models.* COLM, 2024 — [arXiv:2307.06865](https://arxiv.org/abs/2307.06865)
+- **[Method]** Thomas Steinke, Milad Nasr, Matthew Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[Method]** Kareem Amin, Alex Bie, Weiwei Kong, Andres Muñoz Medina, Sergei Vassilvitskii. *Private Prediction for Large-Scale Synthetic Text Generation.* Findings of EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.425)
+- **[Survey]** Seth Neel, Peter Chang. *Privacy Issues in Large Language Models: A Survey.* 2023 — [DOI](https://doi.org/10.1016/j.compeleceng.2024.109698)
 
 ## 10. Worked Example
 

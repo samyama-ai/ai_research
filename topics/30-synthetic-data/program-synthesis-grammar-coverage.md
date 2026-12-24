@@ -4,10 +4,11 @@ title: "Formal Grammar Coverage Limits for Program Synthesis Data"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Formal Grammar Coverage Limits for Program Synthesis Data
@@ -126,24 +127,24 @@ measured by executing every program on $I$ and hashing the output vector. Cost: 
 
 ## 9. Key References
 
-- **[Foundational]** Purdom, P. *A sentence generator for testing parsers.* BIT Numerical Mathematics 12(3), 1972.
-- **[Foundational]** Gold, E. M. *Language identification in the limit.* Information and Control 10(5), 1967.
-- **[Foundational]** Kearns, M., Valiant, L. *Cryptographic limitations on learning Boolean formulae and finite automata.* JACM 41(1), 1994.
-- **[Foundational]** Mairson, H. *Generating words in a context-free language uniformly at random.* Information Processing Letters 49(2), 1994.
-- **[Foundational]** Flajolet, P., Sedgewick, R. *Analytic Combinatorics.* Cambridge University Press, 2009.
-- **[SOTA]** Shin, R., Kant, N., Gupta, K., Bender, C., Trabucco, B., Singh, R., Song, D. *Synthetic Datasets for Neural Program Synthesis.* ICLR 2019.
-- **[SOTA]** Yang, X., Chen, Y., Eide, E., Regehr, J. *Finding and Understanding Bugs in C Compilers.* PLDI 2011.
-- **[SOTA]** Balog, M., Gaunt, A., Brockschmidt, M., Nowozin, S., Tarlow, D. *DeepCoder: Learning to Write Programs.* ICLR 2017. — arXiv:1611.01989
-- **[SOTA]** Devlin, J., Uesato, J., Bhupatiraju, S., Singh, R., Mohamed, A., Kohli, P. *RobustFill: Neural Program Learning under Noisy I/O.* ICML 2017. — arXiv:1703.07469
-- **[SOTA]** Odena, A., Shi, K., Bieber, D., Singh, R., Sutton, C., Dai, H. *BUSTLE: Bottom-Up Program Synthesis Through Learning-Guided Exploration.* ICLR 2021. — arXiv:2007.14381
-- **[SOTA]** Ellis, K., Wong, C., Nye, M., Sablé-Meyer, M., Morales, L., Hewitt, L., Cary, L., Solar-Lezama, A., Tenenbaum, J. *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning.* PLDI 2021. — arXiv:2006.08381
-- **[SOTA]** Udupa, A., Raghavan, A., Deshmukh, J., Mador-Haim, S., Martin, M., Alur, R. *TRANSIT: Specifying Protocols with Concolic Snippets.* PLDI 2013.
-- **[Context]** Alur, R., Bodík, R., Juniwal, G., Martin, M., Raghothaman, M., Seshia, S., Singh, R., Solar-Lezama, A., Torlak, E., Udupa, A. *Syntax-Guided Synthesis.* FMCAD 2013.
-- **[Context]** Lämmel, R., Schulte, W. *Controllable Combinatorial Coverage in Grammar-Based Testing.* TestCom 2006.
-- **[Context]** Hindle, A., Barr, E., Su, Z., Gabel, M., Devanbu, P. *On the Naturalness of Software.* ICSE 2012.
-- **[Context]** Muennighoff, N., Rush, A., Barak, B., Le Scao, T., Piktus, A., Tazi, N., Pyysalo, S., Wolf, T., Raffel, C. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[Survey]** Chaudhuri, S., Ellis, K., Polozov, O., Singh, R., Solar-Lezama, A., Yue, Y. *Neurosymbolic Programming.* Foundations and Trends in Programming Languages, 2021.
-- **[Survey]** Zhu, H., Hall, P., May, J. *Software Unit Test Coverage and Adequacy.* ACM Computing Surveys 29(4), 1997.
+- **[Foundational]** Purdom, P. *A sentence generator for testing parsers.* BIT Numerical Mathematics 12(3), 1972 — [DOI](https://doi.org/10.1007/bf01932975)
+- **[Foundational]** Gold, E. M. *Language identification in the limit.* Information and Control 10(5), 1967 — [DOI](https://doi.org/10.1016/s0019-9958(67)91165-5)
+- **[Foundational]** Kearns, M., Valiant, L. *Cryptographic limitations on learning Boolean formulae and finite automata.* JACM 41(1), 1994 — [DOI](https://doi.org/10.1145/174644.174647)
+- **[Foundational]** Mairson, H. *Generating words in a context-free language uniformly at random.* Information Processing Letters 49(2), 1994 — [DOI](https://doi.org/10.1016/0020-0190(94)90033-7)
+- **[Foundational]** Flajolet, P., Sedgewick, R. *Analytic Combinatorics.* Cambridge University Press, 2009 — [DOI](https://doi.org/10.1017/cbo9780511801655)
+- **[SOTA]** Shin, R., Kant, N., Gupta, K., Bender, C., Trabucco, B., Singh, R., Song, D. *Synthetic Datasets for Neural Program Synthesis.* ICLR 2019 — [arXiv:1912.12345](https://arxiv.org/abs/1912.12345)
+- **[SOTA]** Yang, X., Chen, Y., Eide, E., Regehr, J. *Finding and Understanding Bugs in C Compilers.* PLDI 2011 — [DOI](https://doi.org/10.1145/1993498.1993532)
+- **[SOTA]** Balog, M., Gaunt, A., Brockschmidt, M., Nowozin, S., Tarlow, D. *DeepCoder: Learning to Write Programs.* ICLR 2017. — [arXiv:1611.01989](https://arxiv.org/abs/1611.01989)
+- **[SOTA]** Devlin, J., Uesato, J., Bhupatiraju, S., Singh, R., Mohamed, A., Kohli, P. *RobustFill: Neural Program Learning under Noisy I/O.* ICML 2017. — [arXiv:1703.07469](https://arxiv.org/abs/1703.07469)
+- **[SOTA]** Odena, A., Shi, K., Bieber, D., Singh, R., Sutton, C., Dai, H. *BUSTLE: Bottom-Up Program Synthesis Through Learning-Guided Exploration.* ICLR 2021. — [arXiv:2007.14381](https://arxiv.org/abs/2007.14381)
+- **[SOTA]** Ellis, K., Wong, C., Nye, M., Sablé-Meyer, M., Morales, L., Hewitt, L., Cary, L., Solar-Lezama, A., Tenenbaum, J. *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning.* PLDI 2021. — [arXiv:2006.08381](https://arxiv.org/abs/2006.08381) — [DOI](https://doi.org/10.1098/rsta.2022.0050)
+- **[SOTA]** Udupa, A., Raghavan, A., Deshmukh, J., Mador-Haim, S., Martin, M., Alur, R. *TRANSIT: Specifying Protocols with Concolic Snippets.* PLDI 2013 — [DOI](https://doi.org/10.1145/2491956.2462174)
+- **[Context]** Alur, R., Bodík, R., Juniwal, G., Martin, M., Raghothaman, M., Seshia, S., Singh, R., Solar-Lezama, A., Torlak, E., Udupa, A. *Syntax-Guided Synthesis.* FMCAD 2013 — [DOI](https://doi.org/10.1109/fmcad.2013.6679385)
+- **[Context]** Lämmel, R., Schulte, W. *Controllable Combinatorial Coverage in Grammar-Based Testing.* TestCom 2006 — [DOI](https://doi.org/10.1007/11754008_2)
+- **[Context]** Hindle, A., Barr, E., Su, Z., Gabel, M., Devanbu, P. *On the Naturalness of Software.* ICSE 2012 — [DOI](https://doi.org/10.5555/2337223.2337322)
+- **[Context]** Muennighoff, N., Rush, A., Barak, B., Le Scao, T., Piktus, A., Tazi, N., Pyysalo, S., Wolf, T., Raffel, C. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Survey]** Chaudhuri, S., Ellis, K., Polozov, O., Singh, R., Solar-Lezama, A., Yue, Y. *Neurosymbolic Programming.* Foundations and Trends in Programming Languages, 2021 — [DOI](https://doi.org/10.1561/2500000049)
+- **[Survey]** Zhu, H., Hall, P., May, J. *Software Unit Test Coverage and Adequacy.* ACM Computing Surveys 29(4), 1997 — [DOI](https://doi.org/10.1145/267580.267590)
 
 ## 10. Worked Example
 

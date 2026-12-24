@@ -4,10 +4,11 @@ title: "Attention Head Superposition and Polysemanticity"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Head Superposition and Polysemanticity
@@ -101,6 +102,8 @@ Compounding this: **self-repair confounds the measurement.** Backup name-movers 
 - **Attribution-patching and edge-level circuit discovery at scale** (successors to ACDC), aimed at making $\mathrm{CE}$ cheap enough for exhaustive head sweeps at 7B+.
 - **Toy models of QK superposition** — extending Elhage-style phase diagrams to attention-pattern selection rather than feature encoding. Small literature; the theory gap in §5 is live.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is cross-head feature loading in attention SAEs a property of the model or of the dictionary?
@@ -123,18 +126,20 @@ Secondary readout: per-feature head-participation entropy, $\exp(-\sum_i q_i \lo
 ## 9. Key References
 
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, 2021.
-- **[Foundational]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, 2022. — arXiv:2209.10652
-- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — arXiv:2209.11895
-- **[Theory]** Scherlis, Sachan, Jermyn, Shlegeris, Hadfield-Menell. *Polysemanticity and Capacity in Neural Networks.* 2022. — arXiv:2210.01892
-- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — arXiv:1905.10650
-- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — arXiv:1905.09418
-- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — arXiv:2211.00593
-- **[SOTA]** Kissane, Krzyzanowski, Bloom, Conmy, Nanda. *Interpreting Attention Layer Outputs with Sparse Autoencoders.* 2024. — arXiv:2406.17759
-- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — arXiv:2304.14997
-- **[SOTA]** Lieberum, Rahtz, Kramár, et al. *Does Circuit Analysis Interpretability Scale? Evidence from Multiple Choice Capabilities in Chinchilla.* 2023. — arXiv:2307.09458
-- **[Related]** Merullo, Eickhoff, Pavlick. *Talking Heads: Understanding Inter-Layer Communication in Transformer Language Models.* NeurIPS 2024.
-- **[Related]** Cunningham, Ewart, Riggs, Huben, Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR 2024. — arXiv:2309.08600
-- **[Survey]** Bereska, Gavves. *Mechanistic Interpretability for AI Safety — A Review.* TMLR, 2024. — arXiv:2404.14082
+- **[Foundational]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, 2022. — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Theory]** Scherlis, Sachan, Jermyn, Shlegeris, Hadfield-Menell. *Polysemanticity and Capacity in Neural Networks.* 2022. — [arXiv:2210.01892](https://arxiv.org/abs/2210.01892)
+- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Kissane, Krzyzanowski, Bloom, Conmy, Nanda. *Interpreting Attention Layer Outputs with Sparse Autoencoders.* 2024. — [arXiv:2406.17759](https://arxiv.org/abs/2406.17759)
+- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Lieberum, Rahtz, Kramár, et al. *Does Circuit Analysis Interpretability Scale? Evidence from Multiple Choice Capabilities in Chinchilla.* 2023. — [arXiv:2307.09458](https://arxiv.org/abs/2307.09458)
+- **[Related]** Merullo, Eickhoff, Pavlick. *Talking Heads: Understanding Inter-Layer Communication in Transformer Language Models.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1962)
+- **[Related]** Cunningham, Ewart, Riggs, Huben, Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR 2024. — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[Survey]** Bereska, Gavves. *Mechanistic Interpretability for AI Safety — A Review.* TMLR, 2024. — [arXiv:2404.14082](https://arxiv.org/abs/2404.14082)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

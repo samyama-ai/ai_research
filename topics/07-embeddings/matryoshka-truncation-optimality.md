@@ -4,10 +4,11 @@ title: "Matryoshka Truncation Optimality"
 topic: 07-embeddings
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Matryoshka Truncation Optimality
@@ -96,6 +97,8 @@ Compute is *not* the obstruction here — that is what makes this empirically op
 - Joint width×depth nesting (ESE / 2D-Matryoshka) and Matryoshka-style nesting in multimodal token budgets *(frontier — verify)*.
 - Quantization-aware nesting: whether $m=256$ at int8 beats $m=1024$ at 2-bit at equal bytes. Actively discussed by vector-DB vendors; no controlled public study.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *mGTE: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.103)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One backbone, BERT-base or Qwen3-0.6B-Embedding class, $d=768$. Train on a fixed 20M-pair contrastive mixture, identical schedule, 5 seeds. Evaluate exact search on 6 BEIR sets (SciFact, NFCorpus, FiQA, TREC-COVID, ArguAna, SCIDOCS), nDCG@10.
@@ -113,16 +116,17 @@ Compute is *not* the obstruction here — that is what makes this empirically op
 
 ## 9. Key References
 
-- **[Foundational]** Kusupati, Bhatt, Rege, Wallingford, Sinha, Ramanujan, Howard-Snyder, Chen, Kakade, Jain, Farhadi. *Matryoshka Representation Learning.* NeurIPS, 2022. — arXiv:2205.13147
-- **[Foundational]** Eckart, Young. *The approximation of one matrix by another of lower rank.* Psychometrika, 1936.
-- **[Foundational]** Johnson, Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984.
-- **[SOTA]** Kusupati, Wallingford, Ramanujan, Somani, Park, Pillutla, Jain, Kakade, Farhadi. *AdANNS: A Framework for Adaptive Semantic Search.* NeurIPS, 2023. — arXiv:2305.19435
-- **[SOTA]** Nussbaum, Morris, Duderstadt, Mulyar. *Nomic Embed: Training a Reproducible Long Context Text Embedder.* 2024. — arXiv:2402.01613
-- **[SOTA]** Sturua, Mohr, Akram, Günther, Wang, et al. *jina-embeddings-v3: Multilingual Embeddings With Task LoRA.* 2024. — arXiv:2409.10173
-- **[SOTA]** Lee, Dai, Duddu, Ren, Zhang, et al. *Gemini Embedding: Generalizable Embeddings from Gemini.* 2025. — arXiv:2503.07891
-- **[Related]** Li, Li. *ESE: Espresso Sentence Embeddings.* 2024. — arXiv:2402.14776
-- **[Survey]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
-- **[Related]** Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP, 2019. — arXiv:1909.00512
+- **[Foundational]** Kusupati, Bhatt, Rege, Wallingford, Sinha, Ramanujan, Howard-Snyder, Chen, Kakade, Jain, Farhadi. *Matryoshka Representation Learning.* NeurIPS, 2022. — [arXiv:2205.13147](https://arxiv.org/abs/2205.13147) — [DOI](https://doi.org/10.52202/068431-2192)
+- **[Foundational]** Eckart, Young. *The approximation of one matrix by another of lower rank.* Psychometrika, 1936 — [DOI](https://doi.org/10.1007/bf02288367)
+- **[Foundational]** Johnson, Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984 — [DOI](https://doi.org/10.1090/conm/026/737400)
+- **[SOTA]** Kusupati, Wallingford, Ramanujan, Somani, Park, Pillutla, Jain, Kakade, Farhadi. *AdANNS: A Framework for Adaptive Semantic Search.* NeurIPS, 2023. — [arXiv:2305.19435](https://arxiv.org/abs/2305.19435) — [DOI](https://doi.org/10.52202/075280-3336)
+- **[SOTA]** Nussbaum, Morris, Duderstadt, Mulyar. *Nomic Embed: Training a Reproducible Long Context Text Embedder.* 2024. — [arXiv:2402.01613](https://arxiv.org/abs/2402.01613)
+- **[SOTA]** Sturua, Mohr, Akram, Günther, Wang, et al. *jina-embeddings-v3: Multilingual Embeddings With Task LoRA.* 2024. — [arXiv:2409.10173](https://arxiv.org/abs/2409.10173)
+- **[SOTA]** Lee, Dai, Duddu, Ren, Zhang, et al. *Gemini Embedding: Generalizable Embeddings from Gemini.* 2025. — [arXiv:2503.07891](https://arxiv.org/abs/2503.07891)
+- **[Related]** Li, Li. *ESE: Espresso Sentence Embeddings.* 2024. — [arXiv:2402.14776](https://arxiv.org/abs/2402.14776)
+- **[Survey]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[Related]** Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP, 2019. — [arXiv:1909.00512](https://arxiv.org/abs/1909.00512) — [DOI](https://doi.org/10.18653/v1/d19-1006)
+- **[SOTA]** Xin Zhang, Yanzhao Zhang, et al.. *mGTE: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.103)
 
 ## 10. Worked Example
 

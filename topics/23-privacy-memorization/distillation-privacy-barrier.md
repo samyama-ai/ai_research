@@ -4,10 +4,11 @@ title: "Knowledge Distillation as a Privacy Barrier"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Knowledge Distillation as a Privacy Barrier
@@ -110,17 +111,17 @@ Extension arm, same protocol: sweep $m \in \{1\mathrm{k}, 10\mathrm{k}, 100\math
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — arXiv:1503.02531
-- **[Foundational]** Nicolas Papernot, Martín Abadi, Úlfar Erlingsson, Ian Goodfellow, Kunal Talwar. *Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data.* ICLR 2017. — arXiv:1610.05755
-- **[Foundational]** Nicolas Papernot, Shuang Song, Ilya Mironov, Ananth Raghunathan, Kunal Talwar, Úlfar Erlingsson. *Scalable Private Learning with PATE.* ICLR 2018. — arXiv:1802.08908
-- **[SOTA — attack]** Matthew Jagielski, Milad Nasr, Katherine Lee, Christopher A. Choquette-Choo, Nicholas Carlini, Florian Tramèr. *Students Parrot Their Teachers: Membership Inference on Model Distillation.* NeurIPS 2023. — arXiv:2303.03446
-- **[SOTA — measurement]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P 2022. — arXiv:2112.03570
-- **[SOTA — defense]** Virat Shejwalkar, Amir Houmansadr. *Membership Privacy for Machine Learning Models Through Knowledge Transfer.* AAAI 2021.
-- **[Related]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — arXiv:2202.07646
-- **[Related]** Fatemehsadat Mireshghallah, Arturs Backurs, Huseyin A. Inan, Lukas Wutschitz, Janardhan Kulkarni. *Differentially Private Model Compression.* NeurIPS 2022. — arXiv:2206.01838
-- **[Cautionary precedent]** Nicholas Carlini, David Wagner. *Defensive Distillation is Not Robust to Adversarial Examples.* 2016. — arXiv:1607.04311
-- **[Mechanism]** Hossein Mobahi, Mehrdad Farajtabar, Peter L. Bartlett. *Self-Distillation Amplifies Regularization in Hilbert Space.* NeurIPS 2020. — arXiv:2002.05715
-- **[Survey]** Jiao Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — arXiv:2006.05525
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Nicolas Papernot, Martín Abadi, Úlfar Erlingsson, Ian Goodfellow, Kunal Talwar. *Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data.* ICLR 2017. — [arXiv:1610.05755](https://arxiv.org/abs/1610.05755)
+- **[Foundational]** Nicolas Papernot, Shuang Song, Ilya Mironov, Ananth Raghunathan, Kunal Talwar, Úlfar Erlingsson. *Scalable Private Learning with PATE.* ICLR 2018. — [arXiv:1802.08908](https://arxiv.org/abs/1802.08908)
+- **[SOTA — attack]** Matthew Jagielski, Milad Nasr, Katherine Lee, Christopher A. Choquette-Choo, Nicholas Carlini, Florian Tramèr. *Students Parrot Their Teachers: Membership Inference on Model Distillation.* NeurIPS 2023. — [arXiv:2303.03446](https://arxiv.org/abs/2303.03446) — [DOI](https://doi.org/10.52202/075280-1921)
+- **[SOTA — measurement]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA — defense]** Virat Shejwalkar, Amir Houmansadr. *Membership Privacy for Machine Learning Models Through Knowledge Transfer.* AAAI 2021 — [DOI](https://doi.org/10.1609/aaai.v35i11.17150)
+- **[Related]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Related]** Fatemehsadat Mireshghallah, Arturs Backurs, Huseyin A. Inan, Lukas Wutschitz, Janardhan Kulkarni. *Differentially Private Model Compression.* NeurIPS 2022. — [arXiv:2206.01838](https://arxiv.org/abs/2206.01838) — [DOI](https://doi.org/10.52202/068431-2137)
+- **[Cautionary precedent]** Nicholas Carlini, David Wagner. *Defensive Distillation is Not Robust to Adversarial Examples.* 2016. — [arXiv:1607.04311](https://arxiv.org/abs/1607.04311)
+- **[Mechanism]** Hossein Mobahi, Mehrdad Farajtabar, Peter L. Bartlett. *Self-Distillation Amplifies Regularization in Hilbert Space.* NeurIPS 2020. — [arXiv:2002.05715](https://arxiv.org/abs/2002.05715)
+- **[Survey]** Jiao Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
 
 ## 10. Worked Example
 

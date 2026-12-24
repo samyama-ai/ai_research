@@ -4,10 +4,11 @@ title: "Fixed-State Memory Capacity Scaling Law"
 topic: 16-state-space-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fixed-State Memory Capacity Scaling Law
@@ -89,6 +90,8 @@ Three named obstructions.
 - **Hybrid ratio search.** NVIDIA, AI21 (Jamba), and Falcon-Mamba lines treat "how few attention layers suffice" as the practical form of this question. Reported sweet spots cluster near one attention layer per 6–8 recurrent layers. *(frontier — verify)*
 - **Theory.** Merrill/Sabharwal-style circuit-complexity work continues to bound what fixed state cannot do; it does not yet quantify what it can store.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Mamba-2 at ~350M parameters, trained on 20B tokens of a fixed corpus (e.g. FineWeb-Edu), context 8192. Sweep state size over eight points spanning $2^{20}$ to $2^{27}$ bits by varying $N \in \{8,16,32,64,128,256,512,1024\}$, holding $d_{\text{model}}$, $L$, token budget, and tuned LR schedule fixed. Repeat the full sweep for a second family (Gated DeltaNet or Based) to test family-independence. ~3,000 A100-hours total.
@@ -105,16 +108,18 @@ Secondary readout: correlation between $\log C$ and the natural-language *AR-hit
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James Zou, Atri Rudra, Christopher Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — arXiv:2312.04927
-- **[SOTA]** Simran Arora, Sabri Eyuboglu, Michael Zhang, Aman Timalsina, Silas Alberti, Dylan Zinsley, James Zou, Atri Rudra, Christopher Ré. *Simple Linear Attention Language Models Balance the Recall–Throughput Tradeoff.* ICML 2024. — arXiv:2402.18668
-- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham M. Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Theory]** Kaiyue Wen, Xingyu Dang, Kaifeng Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — arXiv:2402.18510
-- **[Empirical]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — arXiv:2406.07887
-- **[Method]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — arXiv:2406.06484
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James Zou, Atri Rudra, Christopher Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Simran Arora, Sabri Eyuboglu, Michael Zhang, Aman Timalsina, Silas Alberti, Dylan Zinsley, James Zou, Atri Rudra, Christopher Ré. *Simple Linear Attention Language Models Balance the Recall–Throughput Tradeoff.* ICML 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham M. Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Kaiyue Wen, Xingyu Dang, Kaifeng Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — [arXiv:2402.18510](https://arxiv.org/abs/2402.18510)
+- **[Empirical]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Method]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

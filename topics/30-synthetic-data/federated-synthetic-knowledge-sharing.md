@@ -4,10 +4,11 @@ title: "Guarantees for Synthetic Data in Federated Knowledge Sharing"
 topic: 30-synthetic-data
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Guarantees for Synthetic Data in Federated Knowledge Sharing
@@ -89,6 +90,8 @@ Secondary but real: fidelity has no ground truth without a fixed query class, an
 - **Distributed discrete Gaussian / secure-aggregation noise for generative training**, extending the Google line on federated DP (Kairouz, McMahan, Thakurta and collaborators) from model updates to synthesis.
 - **Cross-silo medical consortia** (MELLODDY-style, and DP synthetic EHR work) reporting downstream-AUC parity claims; guarantees are usually record-level and the client-overlap assumption goes unstated. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *Federated Learning for Generalization, Robustness, Fairness: A Survey and Benchmark* ([DOI](https://doi.org/10.1109/tpami.2024.3418862)); and Zhang et al. (2024) on *Towards Building The Federatedgpt: Federated Instruction Tuning* ([DOI](https://doi.org/10.1109/icassp48485.2024.10447454)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does federated DP synthetic sharing lose utility relative to centralized DP synthesis at matched privacy — and is the loss attributable to heterogeneity or to noise placement?
@@ -106,25 +109,27 @@ Secondary but real: fidelity has no ground truth without a fixed query class, an
 ## 9. Key References
 
 - **[Foundational]** Blum, A., Ligett, K., Roth, A. *A Learning Theory Approach to Non-Interactive Database Privacy.* STOC 2008 / JACM 2013.
-- **[Foundational]** Ullman, J., Vadhan, S. *PCPs and the Hardness of Generating Private Synthetic Data.* TCC 2011.
-- **[Foundational]** Dwork, C., Naor, M., Reingold, O., Rothblum, G., Vadhan, S. *On the Complexity of Differentially Private Data Release.* STOC 2009.
-- **[Foundational]** McMahan, H. B., Moore, E., Ramage, D., Hampson, S., Agüera y Arcas, B. *Communication-Efficient Learning of Deep Networks from Decentralized Data.* AISTATS 2017. — arXiv:1602.05629
-- **[Foundational]** Hardt, M., Ligett, K., McSherry, F. *A Simple and Practical Algorithm for Differentially Private Data Release.* NeurIPS 2012.
-- **[SOTA]** McKenna, R., Miklau, G., Sheldon, D. *AIM: An Adaptive and Iterative Mechanism for Differentially Private Synthetic Data.* VLDB 2022. — arXiv:2201.12677
-- **[SOTA]** Lin, Z., Gopi, S., Kulkarni, J., Nori, H., Yekhanin, S. *Differentially Private Synthetic Data via Foundation Model APIs 1: Images.* ICLR 2024. — arXiv:2305.15560
-- **[SOTA]** Xie, C., Lin, Z., Backurs, A., Gopi, S., Yu, D., Inan, H. A., et al. *Differentially Private Synthetic Data via Foundation Model APIs 2: Text.* ICML 2024. — arXiv:2403.01749
-- **[SOTA]** Kairouz, P., McMahan, H. B., Song, S., Thakkar, O., Thakurta, A., Xu, Z. *Practical and Private (Deep) Learning without Sampling or Shuffling.* ICML 2021.
-- **[SOTA]** Xu, Z., Zhang, Y., Andrew, G., Choquette-Choo, C., Kairouz, P., McMahan, H. B., et al. *Federated Learning of Gboard Language Models with Differential Privacy.* ACL 2023 (Industry Track).
-- **[Critique]** Stadler, T., Oprisanu, B., Troncoso, C. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security 2022. — arXiv:2011.07018
-- **[Critique]** Annamalai, M. S. M. S., Ganev, G., De Cristofaro, E. *"What do you want from theory alone?" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation.* USENIX Security 2024.
-- **[Critique]** Nasr, M., Hayes, J., Steinke, T., Balle, B., Tramèr, F., Jagielski, M., Carlini, N., Terzis, A. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security 2023.
-- **[Method]** Zhu, Z., Hong, J., Zhou, J. *Data-Free Knowledge Distillation for Heterogeneous Federated Learning.* ICML 2021.
-- **[Method]** Zhang, J., Chen, C., Li, B., Lyu, L., Wu, S., Ding, S., Shen, C., Wu, C. *DENSE: Data-Free One-Shot Federated Learning.* NeurIPS 2022.
-- **[Method]** Augenstein, S., McMahan, H. B., Ramage, D., Ramaswamy, S., Kairouz, P., Chen, M., et al. *Generative Models for Effective ML on Private, Decentralized Datasets.* ICLR 2020. — arXiv:1911.06679
-- **[Survey]** Kairouz, P., McMahan, H. B., et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in Machine Learning, 2021. — arXiv:1912.04977
-- **[Survey]** Hu, Y., Wu, F., Li, Q., et al. *SoK: Privacy-Preserving Data Synthesis.* IEEE Symposium on Security and Privacy, 2024.
-- **[Benchmark]** Tao, Y., McKenna, R., Hay, M., Machanavajjhala, A., Miklau, G. *Benchmarking Differentially Private Synthetic Data Generation Algorithms.* 2021. — arXiv:2112.09238
-- **[Context]** Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., Gal, Y. *AI Models Collapse When Trained on Recursively Generated Data.* Nature, 2024.
+- **[Foundational]** Ullman, J., Vadhan, S. *PCPs and the Hardness of Generating Private Synthetic Data.* TCC 2011 — [DOI](https://doi.org/10.1007/978-3-642-19571-6_24)
+- **[Foundational]** Dwork, C., Naor, M., Reingold, O., Rothblum, G., Vadhan, S. *On the Complexity of Differentially Private Data Release.* STOC 2009 — [DOI](https://doi.org/10.1145/1536414.1536467)
+- **[Foundational]** McMahan, H. B., Moore, E., Ramage, D., Hampson, S., Agüera y Arcas, B. *Communication-Efficient Learning of Deep Networks from Decentralized Data.* AISTATS 2017. — [arXiv:1602.05629](https://arxiv.org/abs/1602.05629)
+- **[Foundational]** Hardt, M., Ligett, K., McSherry, F. *A Simple and Practical Algorithm for Differentially Private Data Release.* NeurIPS 2012 — [arXiv:1012.4763](https://arxiv.org/abs/1012.4763)
+- **[SOTA]** McKenna, R., Miklau, G., Sheldon, D. *AIM: An Adaptive and Iterative Mechanism for Differentially Private Synthetic Data.* VLDB 2022. — [arXiv:2201.12677](https://arxiv.org/abs/2201.12677)
+- **[SOTA]** Lin, Z., Gopi, S., Kulkarni, J., Nori, H., Yekhanin, S. *Differentially Private Synthetic Data via Foundation Model APIs 1: Images.* ICLR 2024. — [arXiv:2305.15560](https://arxiv.org/abs/2305.15560)
+- **[SOTA]** Xie, C., Lin, Z., Backurs, A., Gopi, S., Yu, D., Inan, H. A., et al. *Differentially Private Synthetic Data via Foundation Model APIs 2: Text.* ICML 2024. — [arXiv:2403.01749](https://arxiv.org/abs/2403.01749)
+- **[SOTA]** Kairouz, P., McMahan, H. B., Song, S., Thakkar, O., Thakurta, A., Xu, Z. *Practical and Private (Deep) Learning without Sampling or Shuffling.* ICML 2021 — [arXiv:2103.00039](https://arxiv.org/abs/2103.00039)
+- **[SOTA]** Xu, Z., Zhang, Y., Andrew, G., Choquette-Choo, C., Kairouz, P., McMahan, H. B., et al. *Federated Learning of Gboard Language Models with Differential Privacy.* ACL 2023 (Industry Track) — [DOI](https://doi.org/10.18653/v1/2023.acl-industry.60)
+- **[Critique]** Stadler, T., Oprisanu, B., Troncoso, C. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security 2022. — [arXiv:2011.07018](https://arxiv.org/abs/2011.07018)
+- **[Critique]** Annamalai, M. S. M. S., Ganev, G., De Cristofaro, E. *"What do you want from theory alone?" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation.* USENIX Security 2024 — [arXiv:2405.10994](https://arxiv.org/abs/2405.10994)
+- **[Critique]** Nasr, M., Hayes, J., Steinke, T., Balle, B., Tramèr, F., Jagielski, M., Carlini, N., Terzis, A. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security 2023 — [arXiv:2302.07956](https://arxiv.org/abs/2302.07956)
+- **[Method]** Zhu, Z., Hong, J., Zhou, J. *Data-Free Knowledge Distillation for Heterogeneous Federated Learning.* ICML 2021 — [arXiv:2105.10056](https://arxiv.org/abs/2105.10056)
+- **[Method]** Zhang, J., Chen, C., Li, B., Lyu, L., Wu, S., Ding, S., Shen, C., Wu, C. *DENSE: Data-Free One-Shot Federated Learning.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1556)
+- **[Method]** Augenstein, S., McMahan, H. B., Ramage, D., Ramaswamy, S., Kairouz, P., Chen, M., et al. *Generative Models for Effective ML on Private, Decentralized Datasets.* ICLR 2020. — [arXiv:1911.06679](https://arxiv.org/abs/1911.06679)
+- **[Survey]** Kairouz, P., McMahan, H. B., et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in Machine Learning, 2021. — [arXiv:1912.04977](https://arxiv.org/abs/1912.04977) — [DOI](https://doi.org/10.1561/2200000083)
+- **[Survey]** Hu, Y., Wu, F., Li, Q., et al. *SoK: Privacy-Preserving Data Synthesis.* IEEE Symposium on Security and Privacy, 2024 — [DOI](https://doi.org/10.1109/sp54263.2024.00002)
+- **[Benchmark]** Tao, Y., McKenna, R., Hay, M., Machanavajjhala, A., Miklau, G. *Benchmarking Differentially Private Synthetic Data Generation Algorithms.* 2021. — [arXiv:2112.09238](https://arxiv.org/abs/2112.09238)
+- **[Context]** Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., Gal, Y. *AI Models Collapse When Trained on Recursively Generated Data.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[SOTA]** Wenke Huang, Mang Ye, et al.. *Federated Learning for Generalization, Robustness, Fairness: A Survey and Benchmark.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3418862)
+- **[SOTA]** Jianyi Zhang, Saeed Vahidian, et al.. *Towards Building The Federatedgpt: Federated Instruction Tuning.* 2024. — [DOI](https://doi.org/10.1109/icassp48485.2024.10447454)
 
 ## 10. Worked Example
 

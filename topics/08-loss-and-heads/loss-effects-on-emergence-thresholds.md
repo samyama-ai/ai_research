@@ -4,10 +4,11 @@ title: "Loss Function Effects on Emergent Capability Thresholds"
 topic: 08-loss-and-heads
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Function Effects on Emergent Capability Thresholds
@@ -90,6 +91,8 @@ estimated by fitting a monotone curve to checkpoints and inverting; report a boo
 - Tokenizer-free / byte-level models (MegaByte, byte-latent architectures) are the closest thing to a fix for the axis problem, since BPB is native there. Whether they can host denoising objectives comparably is untested. *(frontier — verify)*
 - Developmental interpretability (Michaud-style quanta, circuit-formation timing) aims to supply the missing ground truth for "appeared."
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four sizes — 150M, 400M, 1.4B, 6.9B non-embedding params — Chinchilla-optimal tokens (~20 tokens/param), one fixed data mixture, one fixed 32k tokenizer, ≥30 logged checkpoints each. Five arms: (1) plain CE **[control]**, (2) CE + z-loss $10^{-4}\log^2 Z$, (3) CE + label smoothing 0.1, (4) CE + 4-token-prediction auxiliary heads (main head unchanged at inference), (5) UL2 mixture-of-denoisers. Cost ≈ $4\times10^{22}$ FLOPs total, ~1.1k H100-days at $4\times10^{14}$ effective FLOP/s.
@@ -102,18 +105,20 @@ estimated by fitting a monotone curve to checkpoints and inverting; report a boo
 
 ## 9. Key References
 
-- **[Foundational]** Wei, Tay, Bommasani, Raffel, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — arXiv:2206.07682
-- **[Foundational]** Srivastava et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — arXiv:2206.04615
-- **[SOTA]** Du, Zeng, Hou, Dong, Tang, et al. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* 2024. — arXiv:2403.15796
-- **[SOTA]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[SOTA]** Hu, Song, Zhu, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — arXiv:2310.03262
-- **[SOTA]** Gloeckle, Idrissi, Rozière, Lopez-Paz, Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML, 2024. — arXiv:2404.19737
-- **[SOTA]** Gadre et al. *Language Models Scale Reliably with Over-training and on Downstream Tasks.* 2024. — arXiv:2403.08540
-- **[Method]** Tay, Dehghani, Tran, et al. *UL2: Unifying Language Learning Paradigms.* ICLR, 2023. — arXiv:2205.05131
-- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — arXiv:2303.13506
-- **[Theory]** Liu, Michaud, Tegmark. *Omnigrok: Grokking Beyond Algorithmic Data.* ICLR, 2023. — arXiv:2210.01117
-- **[Context]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Survey]** McKenzie et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023. — arXiv:2306.09479
+- **[Foundational]** Wei, Tay, Bommasani, Raffel, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — [arXiv:2206.07682](https://arxiv.org/abs/2206.07682)
+- **[Foundational]** Srivastava et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — [arXiv:2206.04615](https://arxiv.org/abs/2206.04615)
+- **[SOTA]** Du, Zeng, Hou, Dong, Tang, et al. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* 2024. — [arXiv:2403.15796](https://arxiv.org/abs/2403.15796) — [DOI](https://doi.org/10.52202/079017-1683)
+- **[SOTA]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[SOTA]** Hu, Song, Zhu, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — [arXiv:2310.03262](https://arxiv.org/abs/2310.03262)
+- **[SOTA]** Gloeckle, Idrissi, Rozière, Lopez-Paz, Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML, 2024. — [arXiv:2404.19737](https://arxiv.org/abs/2404.19737)
+- **[SOTA]** Gadre et al. *Language Models Scale Reliably with Over-training and on Downstream Tasks.* 2024. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[Method]** Tay, Dehghani, Tran, et al. *UL2: Unifying Language Learning Paradigms.* ICLR, 2023. — [arXiv:2205.05131](https://arxiv.org/abs/2205.05131)
+- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[Theory]** Liu, Michaud, Tegmark. *Omnigrok: Grokking Beyond Algorithmic Data.* ICLR, 2023. — [arXiv:2210.01117](https://arxiv.org/abs/2210.01117)
+- **[Context]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Survey]** McKenzie et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023. — [arXiv:2306.09479](https://arxiv.org/abs/2306.09479)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

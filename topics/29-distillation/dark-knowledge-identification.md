@@ -4,10 +4,11 @@ title: "Dark Knowledge Identification"
 topic: 29-distillation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dark Knowledge Identification
@@ -112,19 +113,19 @@ $$\alpha \;=\; \frac{e_{\text{shuf}} - e_{\text{KD}}}{e_{\text{hard}} - e_{\text
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Cristian Buciluă, Rich Caruana, Alexandru Niculescu-Mizil. *Model Compression.* KDD, 2006.
-- **[SOTA / negative result]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[SOTA]** Rafael Müller, Simon Kornblith, Geoffrey Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — arXiv:1906.02629
-- **[SOTA]** Li Yuan, Francis E.H. Tay, Guilin Li, Tao Wang, Jiashi Feng. *Revisiting Knowledge Distillation via Label Smoothing Regularization.* CVPR, 2020.
-- **[Decomposition]** Jiaxi Tang, Rakesh Shivanna, Zhe Zhao, Dong Lin, Anima Singh, Ed H. Chi, Sagar Jain. *Understanding and Improving Knowledge Distillation.* 2020. — arXiv:2002.03532
-- **[Theory]** Mary Phuong, Christoph H. Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019.
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Cristian Buciluă, Rich Caruana, Alexandru Niculescu-Mizil. *Model Compression.* KDD, 2006 — [DOI](https://doi.org/10.1145/1150402.1150464)
+- **[SOTA / negative result]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[SOTA]** Rafael Müller, Simon Kornblith, Geoffrey Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — [arXiv:1906.02629](https://arxiv.org/abs/1906.02629)
+- **[SOTA]** Li Yuan, Francis E.H. Tay, Guilin Li, Tao Wang, Jiashi Feng. *Revisiting Knowledge Distillation via Label Smoothing Regularization.* CVPR, 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.00396)
+- **[Decomposition]** Jiaxi Tang, Rakesh Shivanna, Zhe Zhao, Dong Lin, Anima Singh, Ed H. Chi, Sagar Jain. *Understanding and Improving Knowledge Distillation.* 2020. — [arXiv:2002.03532](https://arxiv.org/abs/2002.03532)
+- **[Theory]** Mary Phuong, Christoph H. Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019 — [arXiv:2105.13093](https://arxiv.org/abs/2105.13093)
 - **[Theory]** Aditya Krishna Menon, Ankit Singh Rawat, Sashank Reddi, Seungyeon Kim, Sanjiv Kumar. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Theory]** Zeyuan Allen-Zhu, Yuanzhi Li. *Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning.* ICLR, 2023. — arXiv:2012.09816
-- **[Theory]** Hossein Mobahi, Mehrdad Farajtabar, Peter L. Bartlett. *Self-Distillation Amplifies Regularization in Hilbert Space.* NeurIPS, 2020.
-- **[Empirical]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022.
-- **[Empirical]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019.
-- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* IJCV, 2021.
+- **[Theory]** Zeyuan Allen-Zhu, Yuanzhi Li. *Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning.* ICLR, 2023. — [arXiv:2012.09816](https://arxiv.org/abs/2012.09816)
+- **[Theory]** Hossein Mobahi, Mehrdad Farajtabar, Peter L. Bartlett. *Self-Distillation Amplifies Regularization in Hilbert Space.* NeurIPS, 2020 — [arXiv:2002.05715](https://arxiv.org/abs/2002.05715)
+- **[Empirical]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[Empirical]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019 — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* IJCV, 2021 — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
 
 ## 10. Worked Example
 

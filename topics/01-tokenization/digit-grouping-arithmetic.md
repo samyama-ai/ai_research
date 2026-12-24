@@ -4,10 +4,11 @@ title: "Digit Grouping Schemes for Arithmetic Accuracy"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Digit Grouping Schemes for Arithmetic Accuracy
@@ -101,6 +102,8 @@ Cost is real but secondary: three 1B-parameter runs at 30B tokens is roughly $3 
 - **Numeric benchmarks that vary length systematically.** *Number Cookbook* (Yang et al., 2024) and successors report per-length curves rather than aggregate scores, which is the prerequisite for detecting $n \bmod k$ artefacts.
 - **Hybrid numeric heads.** xVal-style continuous value channels alongside digit tokens, aimed at scientific-text models. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tian et al. (2025) on *Physics of Language Models: Part 2.1, Grade-School Math and the Hidden Reasoning Process* ([DOI](https://doi.org/10.2139/ssrn.5250629)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three 1.4B-parameter decoder-only models, identical architecture, 30B tokens of the same corpus (e.g. a fixed FineWeb-Edu slice), 3 seeds each — 9 runs.
@@ -117,14 +120,15 @@ Cost is real but secondary: three 1B-parameter runs at 30B tokens is roughly $3 
 
 ## 9. Key References
 
-- **[Foundational]** Nayoung Lee, Kartik Sreenivasan, Jason D. Lee, Kangwook Lee, Dimitris Papailiopoulos. *Teaching Arithmetic to Small Transformers.* ICLR 2024. — arXiv:2307.03381
-- **[Foundational]** Aaditya Singh, Daniel Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — arXiv:2402.14903
-- **[SOTA]** Sean McLeish, Arpit Bansal, Alex Stein, Neel Jain, John Kirchenbauer, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Jonas Geiping, Avi Schwarzschild, Tom Goldstein. *Transformers Can Do Arithmetic with the Right Embeddings.* NeurIPS 2024. — arXiv:2405.17399
-- **[SOTA]** Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR 2024. — arXiv:2310.16028
-- **[Mechanism]** Tianyi Zhou, Deqing Fu, Vatsal Sharan, Robin Jia. *Pre-trained Large Language Models Use Fourier Features to Compute Addition.* NeurIPS 2024. — arXiv:2406.03445
-- **[Encoding]** Siavash Golkar, Mariel Pettee, Michael Eickenberg, Alberto Bietti, et al. *xVal: A Continuous Number Encoding for Large Language Models.* NeurIPS 2023 AI4Science Workshop. — arXiv:2310.02989
-- **[Survey/Benchmark]** Haotong Yang, Yi Hu, Shijia Kang, Zhouchen Lin, Muhan Zhang. *Number Cookbook: Number Understanding of Language Models and How to Improve It.* ICLR 2025. — arXiv:2411.03766
-- **[Related]** Samy Jelassi, Stéphane d'Ascoli, Carles Domingo-Enrich, Yuhuai Wu, Yuanzhi Li, François Charton. *Length Generalization in Arithmetic Transformers.* 2023. — arXiv:2306.15400
+- **[Foundational]** Nayoung Lee, Kartik Sreenivasan, Jason D. Lee, Kangwook Lee, Dimitris Papailiopoulos. *Teaching Arithmetic to Small Transformers.* ICLR 2024. — [arXiv:2307.03381](https://arxiv.org/abs/2307.03381)
+- **[Foundational]** Aaditya Singh, Daniel Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — [arXiv:2402.14903](https://arxiv.org/abs/2402.14903)
+- **[SOTA]** Sean McLeish, Arpit Bansal, Alex Stein, Neel Jain, John Kirchenbauer, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Jonas Geiping, Avi Schwarzschild, Tom Goldstein. *Transformers Can Do Arithmetic with the Right Embeddings.* NeurIPS 2024. — [arXiv:2405.17399](https://arxiv.org/abs/2405.17399) — [DOI](https://doi.org/10.52202/079017-3430)
+- **[SOTA]** Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR 2024. — [arXiv:2310.16028](https://arxiv.org/abs/2310.16028)
+- **[Mechanism]** Tianyi Zhou, Deqing Fu, Vatsal Sharan, Robin Jia. *Pre-trained Large Language Models Use Fourier Features to Compute Addition.* NeurIPS 2024. — [arXiv:2406.03445](https://arxiv.org/abs/2406.03445) — [DOI](https://doi.org/10.52202/079017-0792)
+- **[Encoding]** Siavash Golkar, Mariel Pettee, Michael Eickenberg, Alberto Bietti, et al. *xVal: A Continuous Number Encoding for Large Language Models.* NeurIPS 2023 AI4Science Workshop. — [arXiv:2310.02989](https://arxiv.org/abs/2310.02989)
+- **[Survey/Benchmark]** Haotong Yang, Yi Hu, Shijia Kang, Zhouchen Lin, Muhan Zhang. *Number Cookbook: Number Understanding of Language Models and How to Improve It.* ICLR 2025. — [arXiv:2411.03766](https://arxiv.org/abs/2411.03766)
+- **[Related]** Samy Jelassi, Stéphane d'Ascoli, Carles Domingo-Enrich, Yuhuai Wu, Yuanzhi Li, François Charton. *Length Generalization in Arithmetic Transformers.* 2023. — [arXiv:2306.15400](https://arxiv.org/abs/2306.15400)
+- **[SOTA]** Ye Tian, Zicheng Xu, et al.. *Physics of Language Models: Part 2.1, Grade-School Math and the Hidden Reasoning Process.* 2025. — [DOI](https://doi.org/10.2139/ssrn.5250629)
 
 ## 10. Worked Example
 

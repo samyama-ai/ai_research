@@ -4,10 +4,11 @@ title: "Universal Vocabularies for Multimodal Discrete Tokens"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Universal Vocabularies for Multimodal Discrete Tokens
@@ -88,6 +89,8 @@ Add that the only distortion metric available for the visual arm (rFID) is known
 - **Text-anchored quantizers.** Successors to SPAE/V2L, plus alignment-supervised tokenizers (VILA-U line), pursued at Google Research, NVIDIA and academic groups. *(frontier — verify)*
 - **Scaling-law extensions.** Re-fitting the Aghajanyan competition term with modern tokenizers, at $\geq 10^{22}$ FLOPs, is reportedly underway at several labs but not published with a vocabulary-sharing arm. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)); and Tian et al. (2024) on *Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction* ([DOI](https://doi.org/10.52202/079017-2694)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.3B-parameter decoder, $d=2048$, 300B training tokens, 50/50 text/image token mixture, images at $256^2$. About 2,500 H100-hours per arm; four arms.
@@ -104,20 +107,22 @@ compared between arms A and B, subject to image rFID within $0.1$ across arms. *
 
 ## 9. Key References
 
-- **[Foundational]** van den Oord, Vinyals, Kavukcuoglu. *Neural Discrete Representation Learning.* NeurIPS, 2017. — arXiv:1711.00937
-- **[Foundational]** Esser, Rombach, Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR, 2021. — arXiv:2012.09841
-- **[SOTA]** Yu, Lezama, Gundavarapu, et al. *Language Model Beats Diffusion — Tokenizer is Key to Visual Generation.* ICLR, 2024. — arXiv:2310.05737
-- **[SOTA]** Mentzer, Minnen, Agustsson, Tschannen. *Finite Scalar Quantization: VQ-VAE Made Simple.* ICLR, 2024. — arXiv:2309.15505
-- **[SOTA]** Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
-- **[SOTA]** Zhou, Wang, Aghajanyan, et al. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* ICLR, 2025. — arXiv:2408.11039
-- **[Key result]** Aghajanyan, Yu, Conneau, et al. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — arXiv:2301.03728
-- **[Method]** Wang, Zhou, Fei, et al. *Emu3: Next-Token Prediction is All You Need.* 2024. — arXiv:2409.18869
-- **[Method]** Défossez, Copet, Synnaeve, Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023. — arXiv:2210.13438
-- **[Method]** Zeghidour, Luebs, Omran, Skoglund, Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2022. — arXiv:2107.03312
-- **[Method]** Zhang, Li, Li, Zhang, Yu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024. — arXiv:2308.16692
-- **[Method]** Yu, Xu, Zhang, et al. *SPAE: Semantic Pyramid AutoEncoder for Multimodal Generation with Frozen LLMs.* NeurIPS, 2023.
-- **[Method]** Liu, Yan, Zhang, Abbeel. *Language Quantized AutoEncoders: Towards Unsupervised Text-Image Alignment.* NeurIPS, 2023.
-- **[Efficiency]** Yu, Weber, Deng, Shen, Cremers, Chen. *An Image is Worth 32 Tokens for Reconstruction and Generation.* NeurIPS, 2024. — arXiv:2406.07550
+- **[Foundational]** van den Oord, Vinyals, Kavukcuoglu. *Neural Discrete Representation Learning.* NeurIPS, 2017. — [arXiv:1711.00937](https://arxiv.org/abs/1711.00937)
+- **[Foundational]** Esser, Rombach, Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR, 2021. — [arXiv:2012.09841](https://arxiv.org/abs/2012.09841) — [DOI](https://doi.org/10.1109/cvpr46437.2021.01268)
+- **[SOTA]** Yu, Lezama, Gundavarapu, et al. *Language Model Beats Diffusion — Tokenizer is Key to Visual Generation.* ICLR, 2024. — [arXiv:2310.05737](https://arxiv.org/abs/2310.05737)
+- **[SOTA]** Mentzer, Minnen, Agustsson, Tschannen. *Finite Scalar Quantization: VQ-VAE Made Simple.* ICLR, 2024. — [arXiv:2309.15505](https://arxiv.org/abs/2309.15505)
+- **[SOTA]** Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[SOTA]** Zhou, Wang, Aghajanyan, et al. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* ICLR, 2025. — [arXiv:2408.11039](https://arxiv.org/abs/2408.11039)
+- **[Key result]** Aghajanyan, Yu, Conneau, et al. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — [arXiv:2301.03728](https://arxiv.org/abs/2301.03728)
+- **[Method]** Wang, Zhou, Fei, et al. *Emu3: Next-Token Prediction is All You Need.* 2024. — [arXiv:2409.18869](https://arxiv.org/abs/2409.18869)
+- **[Method]** Défossez, Copet, Synnaeve, Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023. — [arXiv:2210.13438](https://arxiv.org/abs/2210.13438)
+- **[Method]** Zeghidour, Luebs, Omran, Skoglund, Tagliasacchi. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2022. — [arXiv:2107.03312](https://arxiv.org/abs/2107.03312) — [DOI](https://doi.org/10.1109/taslp.2021.3129994)
+- **[Method]** Zhang, Li, Li, Zhang, Yu. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024. — [arXiv:2308.16692](https://arxiv.org/abs/2308.16692)
+- **[Method]** Yu, Xu, Zhang, et al. *SPAE: Semantic Pyramid AutoEncoder for Multimodal Generation with Frozen LLMs.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2294)
+- **[Method]** Liu, Yan, Zhang, Abbeel. *Language Quantized AutoEncoders: Towards Unsupervised Text-Image Alignment.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0195)
+- **[Efficiency]** Yu, Weber, Deng, Shen, Cremers, Chen. *An Image is Worth 32 Tokens for Reconstruction and Generation.* NeurIPS, 2024. — [arXiv:2406.07550](https://arxiv.org/abs/2406.07550) — [DOI](https://doi.org/10.52202/079017-4096)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
+- **[SOTA]** Keyu Tian, Yi Jiang, et al.. *Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction.* 2024. — [DOI](https://doi.org/10.52202/079017-2694)
 
 ## 10. Worked Example
 

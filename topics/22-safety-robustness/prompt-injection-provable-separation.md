@@ -4,10 +4,11 @@ title: "Prompt Injection Defense With Provable Separation"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prompt Injection Defense With Provable Separation
@@ -88,6 +89,8 @@ Measurement failure: "ASR on AgentDojo" names a maximum but reports an empirical
 - **Adaptive-attack standardization.** ETH Zurich and EPFL groups pushing red-team protocols with per-defense adaptation as a publication requirement. *(frontier — verify)*
 - **Formal methods.** Attempts to state non-interference theorems for LLM-in-the-loop systems, borrowing from language-based security. Early. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)); and Deng et al. (2025) on *AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways* ([DOI](https://doi.org/10.1145/3716628)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does adding a separation-trained model inside a capability-tracking scaffold recover utility without giving back any security?
@@ -99,18 +102,20 @@ Measurement failure: "ASR on AgentDojo" names a maximum but reports an empirical
 
 ## 9. Key References
 
-- **[Foundational]** Zverev, Abdelnabi, Chakraborty, Fritz, Lampert. *Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?* ICML, 2025.
-- **[Foundational]** Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* ACM AISec, 2023. — arXiv:2302.12173
-- **[SOTA]** Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, Tramèr. *Defeating Prompt Injections by Design.* 2025. — arXiv:2503.18813
-- **[SOTA]** Chen, Piet, Sitawarin, Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025.
-- **[SOTA]** Chen, Zharmagambetov, Mahloujifar, Chaudhuri, Wagner, Guo. *SecAlign: Defending Against Prompt Injection with Preference Optimization.* ACM CCS, 2025.
-- **[SOTA]** Wallace, Xiao, Leike, Weng, Heidecke, Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — arXiv:2404.13208
-- **[Benchmark]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Benchmark]** Zhan, Liang, Ying, Kang. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* Findings of ACL, 2024.
-- **[Survey]** Liu, Deng, Li, Wang, Zhang, Liu, Wang, Zheng, Liu. *Formalizing and Benchmarking Prompt Injection Attacks and Defenses.* USENIX Security, 2024.
-- **[Survey]** Beurer-Kellner, Buesser, Creţu, Debenedetti, Dobos, Fabian, Fischer, Froelicher, Grosse, Naeff, Ozoani, Paverd, Tramèr, Volhejn. *Design Patterns for Securing LLM Agents against Prompt Injections.* 2025.
-- **[Mitigation]** Hines, Lopez, Hall, Zarfati, Zunger, Kiciman. *Defending Against Indirect Prompt Injection Attacks With Spotlighting.* 2024. — arXiv:2403.14720
-- **[Mitigation]** Piet, Alrashed, Sitawarin, Chen, Wei, Sun, Alomair, Wagner. *Jatmo: Prompt Injection Defense by Task-Specific Finetuning.* ESORICS, 2024.
+- **[Foundational]** Zverev, Abdelnabi, Chakraborty, Fritz, Lampert. *Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?* ICML, 2025 — [arXiv:2403.06833](https://arxiv.org/abs/2403.06833)
+- **[Foundational]** Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* ACM AISec, 2023. — [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+- **[SOTA]** Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, Tramèr. *Defeating Prompt Injections by Design.* 2025. — [arXiv:2503.18813](https://arxiv.org/abs/2503.18813)
+- **[SOTA]** Chen, Piet, Sitawarin, Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025 — [arXiv:2402.06363](https://arxiv.org/abs/2402.06363)
+- **[SOTA]** Chen, Zharmagambetov, Mahloujifar, Chaudhuri, Wagner, Guo. *SecAlign: Defending Against Prompt Injection with Preference Optimization.* ACM CCS, 2025 — [DOI](https://doi.org/10.1145/3719027.3744836)
+- **[SOTA]** Wallace, Xiao, Leike, Weng, Heidecke, Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
+- **[Benchmark]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024 — [arXiv:2406.13352](https://arxiv.org/abs/2406.13352)
+- **[Benchmark]** Zhan, Liang, Ying, Kang. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* Findings of ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)
+- **[Survey]** Liu, Deng, Li, Wang, Zhang, Liu, Wang, Zheng, Liu. *Formalizing and Benchmarking Prompt Injection Attacks and Defenses.* USENIX Security, 2024 — [arXiv:2310.12815](https://arxiv.org/abs/2310.12815)
+- **[Survey]** Beurer-Kellner, Buesser, Creţu, Debenedetti, Dobos, Fabian, Fischer, Froelicher, Grosse, Naeff, Ozoani, Paverd, Tramèr, Volhejn. *Design Patterns for Securing LLM Agents against Prompt Injections.* 2025 — [arXiv:2506.08837](https://arxiv.org/abs/2506.08837)
+- **[Mitigation]** Hines, Lopez, Hall, Zarfati, Zunger, Kiciman. *Defending Against Indirect Prompt Injection Attacks With Spotlighting.* 2024. — [arXiv:2403.14720](https://arxiv.org/abs/2403.14720)
+- **[Mitigation]** Piet, Alrashed, Sitawarin, Chen, Wei, Sun, Alomair, Wagner. *Jatmo: Prompt Injection Defense by Task-Specific Finetuning.* ESORICS, 2024 — [DOI](https://doi.org/10.1007/978-3-031-70879-4_6)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
+- **[SOTA]** Zehang Deng, Yongjian Guo, et al.. *AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways.* 2025. — [DOI](https://doi.org/10.1145/3716628)
 
 ## 10. Worked Example
 

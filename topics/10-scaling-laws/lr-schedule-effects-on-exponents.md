@@ -4,10 +4,11 @@ title: "Learning Rate Schedule Effects on Fitted Exponents"
 topic: 10-scaling-laws
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Rate Schedule Effects on Fitted Exponents
@@ -97,6 +98,8 @@ Second obstruction: **cost of the correct control.** Doing this right requires a
 - **Landscape explanations.** River-valley loss-landscape accounts of WSD (Wen et al., 2024) — a mechanism story for why cooldown produces a discrete drop.
 - **Estimator hygiene.** Choshen et al. (2024) on how many runs, at what scales, are needed for a usable scaling-law estimate; directly relevant to whether $\Delta a$ is resolvable at all.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** A $4\times 4$ grid: $N \in \{70\text{M}, 160\text{M}, 410\text{M}, 1.0\text{B}\}$ non-embedding, $D \in \{2, 6, 20, 60\}$ B tokens of a fixed corpus, decoder-only, $\mu$P parameterization. Total $\approx 2\times 10^{21}$ FLOPs per arm — a few thousand H100-hours.
@@ -115,19 +118,21 @@ Below 0.03 with non-overlapping-CI power: exponents are schedule-robust once LR 
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, Buchatskaya, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[SOTA]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS 2024.
-- **[SOTA]** Hägele, Bakouch, Kosson, Allal, von Werra, Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — arXiv:2405.18392
-- **[SOTA]** Luo et al. *A Multi-Power Law for Loss Curve Prediction Across Learning Rate Schedules.* ICLR 2025.
-- **[SOTA]** Bergsma, Dey, Gosal, Gray, Soboleva, Hestness. *Straight to Zero: Why Linearly Decaying the Learning Rate to Zero Works Best for LLMs.* ICLR 2025.
-- **[Theory]** Schaipp, Hägele, Taylor, Simsekli, Bach. *The Surprising Agreement Between Convex Optimization Theory and Learning-Rate Scheduling for Large Model Training.* 2025.
-- **[Theory]** Defazio, Yang, Mehta, Mishchenko, Khaled, Cutkosky. *The Road Less Scheduled.* NeurIPS 2024. — arXiv:2405.15682
-- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Related]** Yang, Hu, Babuschkin, Sidor, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — arXiv:2203.03466
-- **[Related]** Hu, Tu, Han, He, et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024. — arXiv:2404.06395
-- **[Related]** Bi et al. (DeepSeek-AI). *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — arXiv:2401.02954
-- **[Survey]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024.
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, Buchatskaya, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3189)
+- **[SOTA]** Hägele, Bakouch, Kosson, Allal, von Werra, Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[SOTA]** Luo et al. *A Multi-Power Law for Loss Curve Prediction Across Learning Rate Schedules.* ICLR 2025 — [arXiv:2503.12811](https://arxiv.org/abs/2503.12811)
+- **[SOTA]** Bergsma, Dey, Gosal, Gray, Soboleva, Hestness. *Straight to Zero: Why Linearly Decaying the Learning Rate to Zero Works Best for LLMs.* ICLR 2025 — [arXiv:2502.15938](https://arxiv.org/abs/2502.15938)
+- **[Theory]** Schaipp, Hägele, Taylor, Simsekli, Bach. *The Surprising Agreement Between Convex Optimization Theory and Learning-Rate Scheduling for Large Model Training.* 2025 — [arXiv:2501.18965](https://arxiv.org/abs/2501.18965)
+- **[Theory]** Defazio, Yang, Mehta, Mishchenko, Khaled, Cutkosky. *The Road Less Scheduled.* NeurIPS 2024. — [arXiv:2405.15682](https://arxiv.org/abs/2405.15682) — [DOI](https://doi.org/10.52202/079017-0320)
+- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Related]** Yang, Hu, Babuschkin, Sidor, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Related]** Hu, Tu, Han, He, et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024. — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395)
+- **[Related]** Bi et al. (DeepSeek-AI). *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — [arXiv:2401.02954](https://arxiv.org/abs/2401.02954)
+- **[Survey]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024 — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

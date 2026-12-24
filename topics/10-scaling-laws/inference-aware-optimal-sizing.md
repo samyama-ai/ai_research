@@ -4,10 +4,11 @@ title: "Inference-Aware Compute-Optimal Sizing"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inference-Aware Compute-Optimal Sizing
@@ -97,6 +98,8 @@ The obstruction is **confounded measurement plus non-identifiability of the obje
 - **Distillation as a sizing tool.** Busbridge et al. (Apple, 2025), *Distillation Scaling Laws* — gives conditions under which distilling into a small serving model beats pretraining it directly; a direct competitor to shrinking $N$ under the Chinchilla constraint.
 - **Sparsity/precision co-optimisation.** Abnar et al. (Apple) on optimal MoE sparsity; Kumar et al. (Harvard/Stanford) on precision-aware laws. *(frontier — verify)* Reports that frontier labs now size against an internal serving-cost model rather than a FLOP model are credible but not documented publicly.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four models on one fixed corpus, matched to a single iso-loss target $\ell$: $N \in \{1.4\text{B}, 2.8\text{B}, 5.6\text{B}, 11\text{B}\}$, with $D$ set by solving $L(N,D)=\ell$ (roughly 1.5T down to 200B tokens). Total $\approx 3\times10^{22}$ training FLOPs — order 100k H100-hours.
@@ -109,17 +112,19 @@ The obstruction is **confounded measurement plus non-identifiability of the obje
 
 ## 9. Key References
 
-- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** N. Sardana, J. Portes, S. Doubov, J. Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — arXiv:2401.00448
-- **[SOTA]** S. Y. Gadre, G. Smyrnis, V. Shankar, et al. *Language Models Scale Reliably with Over-Training and on Downstream Tasks.* ICLR, 2025. — arXiv:2403.08540
-- **[SOTA]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** T. Kumar, Z. Ankner, B. F. Spector, et al. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[SOTA]** D. Busbridge, A. Shidani, F. Weers, et al. *Distillation Scaling Laws.* 2025. — arXiv:2502.08606
-- **[Replication]** T. Besiroglu, E. Erdil, M. Barnett, J. You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Systems]** R. Pope, S. Douglas, A. Chowdhery, et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — arXiv:2211.05102
-- **[Empirical]** B. Brown, J. Juravsky, R. Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
+- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** N. Sardana, J. Portes, S. Doubov, J. Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[SOTA]** S. Y. Gadre, G. Smyrnis, V. Shankar, et al. *Language Models Scale Reliably with Over-Training and on Downstream Tasks.* ICLR, 2025. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[SOTA]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** T. Kumar, Z. Ankner, B. F. Spector, et al. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[SOTA]** D. Busbridge, A. Shidani, F. Weers, et al. *Distillation Scaling Laws.* 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[Replication]** T. Besiroglu, E. Erdil, M. Barnett, J. You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Systems]** R. Pope, S. Douglas, A. Chowdhery, et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[Empirical]** B. Brown, J. Juravsky, R. Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

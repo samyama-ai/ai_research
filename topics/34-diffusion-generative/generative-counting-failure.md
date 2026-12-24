@@ -4,10 +4,11 @@ title: "Counting and Numeracy Failure in Image Generators"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Counting and Numeracy Failure in Image Generators
@@ -103,18 +104,18 @@ Secondary obstructions: **absent ground truth** for what "seven apples" licenses
 
 ## 9. Key References
 
-- **[Foundational]** Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR 2022. — arXiv:2112.10752
-- **[Foundational]** Roni Paiss, Ariel Ephrat, Omer Tov, Shiran Zada, Inbar Mosseri, Michal Irani, Tali Dekel. *Teaching CLIP to Count to Ten.* ICCV 2023.
-- **[SOTA/Eval]** Dhruba Ghosh, Hannaneh Hajishirzi, Ludwig Schmidt. *GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment.* NeurIPS 2023 Datasets & Benchmarks.
+- **[Foundational]** Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR 2022. — [arXiv:2112.10752](https://arxiv.org/abs/2112.10752)
+- **[Foundational]** Roni Paiss, Ariel Ephrat, Omer Tov, Shiran Zada, Inbar Mosseri, Michal Irani, Tali Dekel. *Teaching CLIP to Count to Ten.* ICCV 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.00294)
+- **[SOTA/Eval]** Dhruba Ghosh, Hannaneh Hajishirzi, Ludwig Schmidt. *GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment.* NeurIPS 2023 Datasets & Benchmarks — [DOI](https://doi.org/10.52202/075280-2270)
 - **[SOTA/Eval]** Ivana Kajić, Olivia Wiles, Isabela Albuquerque, Matthias Bauer, Su Wang, Jordi Pont-Tuset, Aida Nematzadeh. *Evaluating Numerical Reasoning in Text-to-Image Models.* NeurIPS 2024 Datasets & Benchmarks (GeckoNum).
-- **[SOTA/Method]** Lital Binyamin, Yoad Tewel, Hilit Segev, Eran Hirsch, Royi Rassin, Gal Chechik. *Make It Count: Text-to-Image Generation with an Accurate Number of Objects.* CVPR 2025.
-- **[SOTA/Method]** Hila Chefer, Yuval Alaluf, Yael Vinker, Lior Wolf, Daniel Cohen-Or. *Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models.* SIGGRAPH 2023.
-- **[Eval]** Jaemin Cho, Abhay Zala, Mohit Bansal. *DALL-Eval: Probing the Reasoning Skills and Social Biases of Text-to-Image Generation Models.* ICCV 2023.
-- **[Eval]** Eslam Mohamed Bakr, Pengzhan Sun, Xiaoqian Shen, Faizan Farooq Khan, Li Erran Li, Mohamed Elhoseiny. *HRS-Bench: Holistic, Reliable and Scalable Benchmark for Text-to-Image Models.* ICCV 2023.
+- **[SOTA/Method]** Lital Binyamin, Yoad Tewel, Hilit Segev, Eran Hirsch, Royi Rassin, Gal Chechik. *Make It Count: Text-to-Image Generation with an Accurate Number of Objects.* CVPR 2025 — [DOI](https://doi.org/10.1109/cvpr52734.2025.01236)
+- **[SOTA/Method]** Hila Chefer, Yuval Alaluf, Yael Vinker, Lior Wolf, Daniel Cohen-Or. *Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models.* SIGGRAPH 2023 — [DOI](https://doi.org/10.1145/3592116)
+- **[Eval]** Jaemin Cho, Abhay Zala, Mohit Bansal. *DALL-Eval: Probing the Reasoning Skills and Social Biases of Text-to-Image Generation Models.* ICCV 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.00283)
+- **[Eval]** Eslam Mohamed Bakr, Pengzhan Sun, Xiaoqian Shen, Faizan Farooq Khan, Li Erran Li, Mohamed Elhoseiny. *HRS-Bench: Holistic, Reliable and Scalable Benchmark for Text-to-Image Models.* ICCV 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.01834)
 - **[Eval]** Kaiyi Huang, Kaiyue Sun, Enze Xie, Zhenguo Li, Xihui Liu. *T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation.* NeurIPS 2023.
-- **[Theory]** Maya Okawa, Ekdeep Singh Lubana, Robert P. Dick, Hidenori Tanaka. *Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task.* NeurIPS 2023.
-- **[Theory]** Mason Kamb, Surya Ganguli. *An Analytic Theory of Creativity in Convolutional Diffusion Models.* ICML 2025.
-- **[Related]** Manoj Acharya, Kushal Kafle, Christopher Kanan. *TallyQA: Answering Complex Counting Questions.* AAAI 2019.
+- **[Theory]** Maya Okawa, Ekdeep Singh Lubana, Robert P. Dick, Hidenori Tanaka. *Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task.* NeurIPS 2023 — [arXiv:2310.09336](https://arxiv.org/abs/2310.09336)
+- **[Theory]** Mason Kamb, Surya Ganguli. *An Analytic Theory of Creativity in Convolutional Diffusion Models.* ICML 2025 — [arXiv:2412.20292](https://arxiv.org/abs/2412.20292)
+- **[Related]** Manoj Acharya, Kushal Kafle, Christopher Kanan. *TallyQA: Answering Complex Counting Questions.* AAAI 2019 — [DOI](https://doi.org/10.1609/aaai.v33i01.33018076)
 
 ## 10. Worked Example
 

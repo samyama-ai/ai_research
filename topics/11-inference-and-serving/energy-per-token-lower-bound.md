@@ -4,10 +4,11 @@ title: "Energy per Token Lower Bound for Served Models"
 topic: 11-inference-and-serving
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Energy per Token Lower Bound for Served Models
@@ -105,21 +106,21 @@ Cost: roughly 200 GPU-hours plus a $500$ power meter.
 
 ## 9. Key References
 
-- **[Foundational]** R. Landauer. *Irreversibility and Heat Generation in the Computing Process.* IBM Journal of Research and Development, 1961.
-- **[Foundational]** C. H. Bennett. *Logical Reversibility of Computation.* IBM Journal of Research and Development, 1973.
-- **[Foundational]** M. Horowitz. *Computing's Energy Problem (and what we can do about it).* ISSCC, 2014.
-- **[Foundational]** E. Strubell, A. Ganesh, A. McCallum. *Energy and Policy Considerations for Deep Learning in NLP.* ACL, 2019. — arXiv:1906.02243
-- **[SOTA]** A. S. Luccioni, S. Viguier, A.-L. Ligozat. *Estimating the Carbon Footprint of BLOOM, a 176B Parameter Language Model.* JMLR, 2023. — arXiv:2211.02001
-- **[SOTA]** A. S. Luccioni, Y. Jernite, E. Strubell. *Power Hungry Processing: Watts Driving the Cost of AI Deployment?* ACM FAccT, 2024. — arXiv:2311.16863
-- **[SOTA]** S. Samsi et al. *From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference.* IEEE HPEC, 2023. — arXiv:2310.03003
-- **[SOTA]** W. Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** P. Patel et al. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — arXiv:2311.18677
-- **[SOTA]** N. Sardana et al. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — arXiv:2401.00448
-- **[Method]** P. Henderson et al. *Towards the Systematic Reporting of the Energy and Carbon Footprints of Machine Learning.* JMLR, 2020. — arXiv:2002.05651
-- **[Method]** V. J. Reddi et al. *MLPerf Inference Benchmark.* ISCA, 2020. — arXiv:1911.02549
-- **[Survey]** E. Masanet, A. Shehabi, N. Lei, S. Smith, J. Koomey. *Recalibrating Global Data Center Energy-Use Estimates.* Science, 2020.
-- **[Survey]** A. de Vries. *The Growing Energy Footprint of Artificial Intelligence.* Joule, 2023.
-- **[Context]** D. Patterson et al. *Carbon Emissions and Large Neural Network Training.* 2021. — arXiv:2104.10350
+- **[Foundational]** R. Landauer. *Irreversibility and Heat Generation in the Computing Process.* IBM Journal of Research and Development, 1961 — [DOI](https://doi.org/10.1147/rd.53.0183)
+- **[Foundational]** C. H. Bennett. *Logical Reversibility of Computation.* IBM Journal of Research and Development, 1973 — [DOI](https://doi.org/10.1147/rd.176.0525)
+- **[Foundational]** M. Horowitz. *Computing's Energy Problem (and what we can do about it).* ISSCC, 2014 — [DOI](https://doi.org/10.1109/isscc.2014.6757323)
+- **[Foundational]** E. Strubell, A. Ganesh, A. McCallum. *Energy and Policy Considerations for Deep Learning in NLP.* ACL, 2019. — [arXiv:1906.02243](https://arxiv.org/abs/1906.02243) — [DOI](https://doi.org/10.18653/v1/p19-1355)
+- **[SOTA]** A. S. Luccioni, S. Viguier, A.-L. Ligozat. *Estimating the Carbon Footprint of BLOOM, a 176B Parameter Language Model.* JMLR, 2023. — [arXiv:2211.02001](https://arxiv.org/abs/2211.02001)
+- **[SOTA]** A. S. Luccioni, Y. Jernite, E. Strubell. *Power Hungry Processing: Watts Driving the Cost of AI Deployment?* ACM FAccT, 2024. — [arXiv:2311.16863](https://arxiv.org/abs/2311.16863) — [DOI](https://doi.org/10.1145/3630106.3658542)
+- **[SOTA]** S. Samsi et al. *From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference.* IEEE HPEC, 2023. — [arXiv:2310.03003](https://arxiv.org/abs/2310.03003) — [DOI](https://doi.org/10.1109/hpec58863.2023.10363447)
+- **[SOTA]** W. Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** P. Patel et al. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — [arXiv:2311.18677](https://arxiv.org/abs/2311.18677)
+- **[SOTA]** N. Sardana et al. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Method]** P. Henderson et al. *Towards the Systematic Reporting of the Energy and Carbon Footprints of Machine Learning.* JMLR, 2020. — [arXiv:2002.05651](https://arxiv.org/abs/2002.05651)
+- **[Method]** V. J. Reddi et al. *MLPerf Inference Benchmark.* ISCA, 2020. — [arXiv:1911.02549](https://arxiv.org/abs/1911.02549) — [DOI](https://doi.org/10.4230/oasics.parma-ditam.2021.4)
+- **[Survey]** E. Masanet, A. Shehabi, N. Lei, S. Smith, J. Koomey. *Recalibrating Global Data Center Energy-Use Estimates.* Science, 2020 — [DOI](https://doi.org/10.1126/science.aba3758)
+- **[Survey]** A. de Vries. *The Growing Energy Footprint of Artificial Intelligence.* Joule, 2023 — [DOI](https://doi.org/10.1016/j.joule.2023.09.004)
+- **[Context]** D. Patterson et al. *Carbon Emissions and Large Neural Network Training.* 2021. — [arXiv:2104.10350](https://arxiv.org/abs/2104.10350)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Pluralistic Alignment Without Majority Erasure"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pluralistic Alignment Without Majority Erasure
@@ -95,6 +96,8 @@ Second, the standard evaluation — aggregate win rate against a reference, judg
 - Distributional alignment benchmarking — measuring whether a model can *simulate* a group's answer distribution, not just its mode (Meister et al., Stanford). *(frontier — verify)* Reported simulation accuracy is well short of survey ground truth even with explicit demographic prompting.
 - Personalisation risk analysis: Kirk et al., *Nature Machine Intelligence* 2024, on the bounds of individual-level alignment.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Measure the erasure gap against a real per-group ceiling.**
@@ -108,19 +111,21 @@ Pre-registering the partition before seeing results is what makes the number mea
 
 ## 9. Key References
 
-- **[Foundational]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
-- **[Foundational/Theory]** Siththaranjan, Laidlaw, Hadfield-Menell. *Understanding Hidden Context in Preference Learning: Consequences for RLHF.* ICLR, 2024. — arXiv:2312.08358
-- **[Theory]** Ge, Halpern, Micha, Procaccia, Shapira, Vorobeychik, Wu. *Axioms for AI Alignment from Human Feedback.* NeurIPS, 2024.
-- **[Position]** Conitzer, Freedman, Heitzig, et al. *Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback.* ICML, 2024.
-- **[Roadmap]** Sorensen, Moore, Fisher, et al. *A Roadmap to Pluralistic Alignment.* ICML, 2024. — arXiv:2402.05070
-- **[Data/SOTA]** Kirk, Whitefield, Röttger, et al. *The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models.* NeurIPS Datasets & Benchmarks, 2024.
+- **[Foundational]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[Foundational/Theory]** Siththaranjan, Laidlaw, Hadfield-Menell. *Understanding Hidden Context in Preference Learning: Consequences for RLHF.* ICLR, 2024. — [arXiv:2312.08358](https://arxiv.org/abs/2312.08358)
+- **[Theory]** Ge, Halpern, Micha, Procaccia, Shapira, Vorobeychik, Wu. *Axioms for AI Alignment from Human Feedback.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2557)
+- **[Position]** Conitzer, Freedman, Heitzig, et al. *Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback.* ICML, 2024 — [DOI](https://doi.org/10.4230/lipics.forc.2026.7)
+- **[Roadmap]** Sorensen, Moore, Fisher, et al. *A Roadmap to Pluralistic Alignment.* ICML, 2024. — [arXiv:2402.05070](https://arxiv.org/abs/2402.05070)
+- **[Data/SOTA]** Kirk, Whitefield, Röttger, et al. *The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-3342)
 - **[SOTA]** Chakraborty, Qiu, Yuan, et al. *MaxMin-RLHF: Towards Equitable Alignment of Large Language Models with Diverse Human Preferences.* ICML, 2024.
-- **[SOTA]** Poddar, Wan, Ivison, Gupta, Jaques. *Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning.* NeurIPS, 2024.
-- **[Measurement]** Santurkar, Durmus, Ladhak, Lee, Liang, Hashimoto. *Whose Opinions Do Language Models Reflect?* ICML, 2023.
-- **[Measurement]** Durmus, Nguyen, Liao, et al. *Towards Measuring the Representation of Subjective Global Opinions in Language Models.* 2023.
-- **[Deployment]** Huang, Sorensen, Durmus, et al. *Collective Constitutional AI: Aligning a Language Model with Public Input.* ACM FAccT, 2024.
-- **[Survey]** Kirk, Vidgen, Röttger, Hale. *The benefits, risks and bounds of personalizing the alignment of large language models to individuals.* Nature Machine Intelligence, 2024.
-- **[Method]** Ramé, Couairon, Shukor, et al. *Rewarded Soups: Towards Pareto-Optimal Alignment by Interpolating Weights Fine-Tuned on Diverse Rewards.* NeurIPS, 2023.
+- **[SOTA]** Poddar, Wan, Ivison, Gupta, Jaques. *Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1664)
+- **[Measurement]** Santurkar, Durmus, Ladhak, Lee, Liang, Hashimoto. *Whose Opinions Do Language Models Reflect?* ICML, 2023 — [arXiv:2303.17548](https://arxiv.org/abs/2303.17548)
+- **[Measurement]** Durmus, Nguyen, Liao, et al. *Towards Measuring the Representation of Subjective Global Opinions in Language Models.* 2023 — [arXiv:2306.16388](https://arxiv.org/abs/2306.16388)
+- **[Deployment]** Huang, Sorensen, Durmus, et al. *Collective Constitutional AI: Aligning a Language Model with Public Input.* ACM FAccT, 2024 — [DOI](https://doi.org/10.1145/3630106.3658979)
+- **[Survey]** Kirk, Vidgen, Röttger, Hale. *The benefits, risks and bounds of personalizing the alignment of large language models to individuals.* Nature Machine Intelligence, 2024 — [DOI](https://doi.org/10.1038/s42256-024-00820-y)
+- **[Method]** Ramé, Couairon, Shukor, et al. *Rewarded Soups: Towards Pareto-Optimal Alignment by Interpolating Weights Fine-Tuned on Diverse Rewards.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3114)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

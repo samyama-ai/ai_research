@@ -4,10 +4,11 @@ title: "Long-Context Performance Under Multi-Turn Agentic Trajectories"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Performance Under Multi-Turn Agentic Trajectories
@@ -92,6 +93,8 @@ Two aggravating factors. (1) **Absent step ground truth** — you cannot localiz
 - **Multi-turn RL on trajectories.** ArCHer (Zhou et al., ICML 2024) and successors optimize over turns rather than tokens; an open question is whether RL-trained agents learn context hygiene implicitly.
 - **Mechanistic long-context work.** Attention sinks, KV eviction, and retrieval-head analysis — applied to document context, not to self-authored context.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed context length and fixed environment state, does self-authored context cost more accuracy than externally authored context of the same length?
@@ -109,17 +112,18 @@ Two aggravating factors. (1) **Absent step ground truth** — you cannot localiz
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Foundational]** Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — arXiv:2210.03629
-- **[SOTA]** Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville. *LLMs Get Lost in Multi-Turn Conversation.* 2025. — arXiv:2505.06120
-- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — arXiv:2502.05167
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[Empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Empirical]** Xingyao Wang, Zihan Wang, Jiateng Liu, Yangyi Chen, Lifan Yuan, Hao Peng, Heng Ji. *MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback.* ICLR, 2024. — arXiv:2309.10691
-- **[Empirical]** Frank F. Xu, Yufan Song, Boxuan Li, et al. *TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks.* 2024. — arXiv:2412.14161
-- **[Method]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Survey]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Foundational]** Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- **[SOTA]** Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville. *LLMs Get Lost in Multi-Turn Conversation.* 2025. — [arXiv:2505.06120](https://arxiv.org/abs/2505.06120)
+- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — [arXiv:2502.05167](https://arxiv.org/abs/2502.05167)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Empirical]** Xingyao Wang, Zihan Wang, Jiateng Liu, Yangyi Chen, Lifan Yuan, Hao Peng, Heng Ji. *MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback.* ICLR, 2024. — [arXiv:2309.10691](https://arxiv.org/abs/2309.10691)
+- **[Empirical]** Frank F. Xu, Yufan Song, Boxuan Li, et al. *TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks.* 2024. — [arXiv:2412.14161](https://arxiv.org/abs/2412.14161) — [DOI](https://doi.org/10.52202/085713-0315)
+- **[Method]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Survey]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

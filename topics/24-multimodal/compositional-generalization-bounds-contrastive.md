@@ -4,10 +4,11 @@ title: "Compositional Generalization Bounds for Contrastive Pretraining"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositional Generalization Bounds for Contrastive Pretraining
@@ -104,6 +105,8 @@ $$\mathcal{L} = -\frac{1}{B}\sum_{i} \log \frac{e^{s(x_i,t_i)}}{\sum_{j=1}^{B} e
 - **Controlled synthetic testbeds** (procedurally generated scenes with known $z$) as the only setting where $S$ is known exactly; the open question is whether conclusions transfer to web data.
 - **Objective modifications** — hard negatives, captioning losses (CoCa-style), sigmoid losses (SigLIP) — evaluated on benchmarks, not against a bound.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tong et al. (2024) on *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00914)); and Li et al. (2024) on *NaturalBench: Evaluating Vision-Language Models on Natural Adversarial Samples* ([DOI](https://doi.org/10.52202/079017-0542)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does compositional error depend on *marginal* coverage $c_{\min}$ (theory's prediction) or on *joint* combination frequency (Udandarao's prediction)?
@@ -120,19 +123,21 @@ $$\mathcal{L} = -\frac{1}{B}\sum_{i} \log \frac{e^{s(x_i,t_i)}}{\sum_{j=1}^{B} e
 
 ## 9. Key References
 
-- **[Foundational]** Sanjeev Arora, Hrishikesh Khandeparkar, Mikhail Khodak, Orestis Plevrakis, Nikunj Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — arXiv:1902.09229
-- **[Foundational]** Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML, 2021. — arXiv:2102.08850
-- **[Foundational]** Jeff Z. HaoChen, Colin Wei, Adrien Gaidon, Tengyu Ma. *Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss.* NeurIPS, 2021. — arXiv:2106.04156
-- **[SOTA — theory]** Thaddäus Wiedemer, Prasanna Mayilvahanan, Matthias Bethge, Wieland Brendel. *Compositional Generalization from First Principles.* NeurIPS, 2023. — arXiv:2307.05596
-- **[SOTA — theory]** Thaddäus Wiedemer, Jack Brady, Alexander Panfilov, Attila Juhos, Matthias Bethge, Wieland Brendel. *Provable Compositional Generalization for Object-Centric Learning.* ICLR, 2024.
-- **[SOTA — theory]** Imant Daunhawer, Alice Bizeul, Emanuele Palumbo, Alexander Marx, Julia E. Vogt. *Identifiability Results for Multimodal Contrastive Learning.* ICLR, 2023.
-- **[SOTA — empirical]** Vishaal Udandarao, Ameya Prabhu, Adhiraj Ghosh, Yash Sharma, Philip H.S. Torr, Adel Bibi, Samuel Albanie, Matthias Bethge. *No "Zero-Shot" Without Exponential Data: Pretraining Concept Frequency Determines Multimodal Model Performance.* NeurIPS, 2024. — arXiv:2404.04125
-- **[Benchmark]** Tristan Thrush, Ryan Jiang, Max Bartolo, Amanpreet Singh, Adina Williams, Douwe Kiela, Candace Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR, 2022. — arXiv:2204.03162
-- **[Benchmark]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023. — arXiv:2210.01936
-- **[Benchmark / control]** Cheng-Yu Hsieh, Jieyu Zhang, Zixian Ma, Aniruddha Kembhavi, Ranjay Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS, 2023. — arXiv:2306.14610
-- **[Related]** Matthew Trager, Pramuditha Perera, Luca Zancato, Alessandro Achille, Parminder Bhatia, Stefano Soatto. *Linear Spaces of Meanings: Compositional Structures in Vision-Language Models.* ICCV, 2023. — arXiv:2302.14383
-- **[Related]** Vaishnavh Nagarajan, J. Zico Kolter. *Uniform Convergence May Be Unable to Explain Generalization in Deep Learning.* NeurIPS, 2019.
-- **[Survey]** Nikunj Saunshi, Jordan Ash, Surbhi Goel, Dipendra Misra, Cyril Zhang, Sanjeev Arora, Sham Kakade, Akshay Krishnamurthy. *Understanding Contrastive Learning Requires Incorporating Inductive Biases.* ICML, 2022.
+- **[Foundational]** Sanjeev Arora, Hrishikesh Khandeparkar, Mikhail Khodak, Orestis Plevrakis, Nikunj Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — [arXiv:1902.09229](https://arxiv.org/abs/1902.09229)
+- **[Foundational]** Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML, 2021. — [arXiv:2102.08850](https://arxiv.org/abs/2102.08850)
+- **[Foundational]** Jeff Z. HaoChen, Colin Wei, Adrien Gaidon, Tengyu Ma. *Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss.* NeurIPS, 2021. — [arXiv:2106.04156](https://arxiv.org/abs/2106.04156)
+- **[SOTA — theory]** Thaddäus Wiedemer, Prasanna Mayilvahanan, Matthias Bethge, Wieland Brendel. *Compositional Generalization from First Principles.* NeurIPS, 2023. — [arXiv:2307.05596](https://arxiv.org/abs/2307.05596) — [DOI](https://doi.org/10.52202/075280-0304)
+- **[SOTA — theory]** Thaddäus Wiedemer, Jack Brady, Alexander Panfilov, Attila Juhos, Matthias Bethge, Wieland Brendel. *Provable Compositional Generalization for Object-Centric Learning.* ICLR, 2024 — [arXiv:2310.05327](https://arxiv.org/abs/2310.05327)
+- **[SOTA — theory]** Imant Daunhawer, Alice Bizeul, Emanuele Palumbo, Alexander Marx, Julia E. Vogt. *Identifiability Results for Multimodal Contrastive Learning.* ICLR, 2023 — [arXiv:2303.09166](https://arxiv.org/abs/2303.09166)
+- **[SOTA — empirical]** Vishaal Udandarao, Ameya Prabhu, Adhiraj Ghosh, Yash Sharma, Philip H.S. Torr, Adel Bibi, Samuel Albanie, Matthias Bethge. *No "Zero-Shot" Without Exponential Data: Pretraining Concept Frequency Determines Multimodal Model Performance.* NeurIPS, 2024. — [arXiv:2404.04125](https://arxiv.org/abs/2404.04125) — [DOI](https://doi.org/10.52202/079017-1973)
+- **[Benchmark]** Tristan Thrush, Ryan Jiang, Max Bartolo, Amanpreet Singh, Adina Williams, Douwe Kiela, Candace Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR, 2022. — [arXiv:2204.03162](https://arxiv.org/abs/2204.03162) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[Benchmark]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023. — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[Benchmark / control]** Cheng-Yu Hsieh, Jieyu Zhang, Zixian Ma, Aniruddha Kembhavi, Ranjay Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS, 2023. — [arXiv:2306.14610](https://arxiv.org/abs/2306.14610) — [DOI](https://doi.org/10.52202/075280-1355)
+- **[Related]** Matthew Trager, Pramuditha Perera, Luca Zancato, Alessandro Achille, Parminder Bhatia, Stefano Soatto. *Linear Spaces of Meanings: Compositional Structures in Vision-Language Models.* ICCV, 2023. — [arXiv:2302.14383](https://arxiv.org/abs/2302.14383) — [DOI](https://doi.org/10.1109/iccv51070.2023.01412)
+- **[Related]** Vaishnavh Nagarajan, J. Zico Kolter. *Uniform Convergence May Be Unable to Explain Generalization in Deep Learning.* NeurIPS, 2019 — [arXiv:1902.04742](https://arxiv.org/abs/1902.04742)
+- **[Survey]** Nikunj Saunshi, Jordan Ash, Surbhi Goel, Dipendra Misra, Cyril Zhang, Sanjeev Arora, Sham Kakade, Akshay Krishnamurthy. *Understanding Contrastive Learning Requires Incorporating Inductive Biases.* ICML, 2022 — [arXiv:2202.14037](https://arxiv.org/abs/2202.14037)
+- **[SOTA]** Shengbang Tong, Zhuang Liu, et al.. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
+- **[SOTA]** Baiqi Li, Zhiqiu Lin, et al.. *NaturalBench: Evaluating Vision-Language Models on Natural Adversarial Samples.* 2024. — [DOI](https://doi.org/10.52202/079017-0542)
 
 ## 10. Worked Example
 

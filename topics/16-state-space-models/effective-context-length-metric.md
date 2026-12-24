@@ -4,10 +4,11 @@ title: "Effective Context Length Metric for Recurrent Models"
 topic: 16-state-space-models
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Effective Context Length Metric for Recurrent Models
@@ -91,6 +92,8 @@ Assumptions, and which break:
 - **Formal-language characterizations** of what SSMs track (Sarrof, Veitsman & Hahn, NeurIPS 2024) — gives horizon-like bounds for star-free languages, not for LM loss.
 - **Hybrid ratio search** at 8B+ (NVIDIA, AI21 Jamba, Falcon-Mamba), where "effective context" is reported only as benchmark averages.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The metric-agreement study.** Smallest experiment that unblocks the definition.
@@ -102,19 +105,21 @@ Assumptions, and which break:
 
 ## 9. Key References
 
-- **[Foundational]** Gu, A., Goel, K., Ré, C. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
+- **[Foundational]** Gu, A., Goel, K., Ré, C. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
 - **[Foundational]** Jaeger, H. *Short Term Memory in Echo State Networks.* GMD Report 152, 2002.
-- **[Foundational]** Ganguli, S., Huh, D., Sompolinsky, H. *Memory Traces in Dynamical Systems.* PNAS 105(48), 2008.
-- **[SOTA]** Hsieh, C.-P., Sun, S., Kriman, S., Acharya, S., Rekesh, D., Jia, F., Zhang, Y., Ginsburg, B. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[SOTA]** Jelassi, S., Brandfonbrener, D., Kakade, S., Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[SOTA]** Merrill, W., Petty, J., Sabharwal, A. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[SOTA]** Arora, S., Eyuboglu, S., Timalsina, A., Johnson, I., Poli, M., Zou, J., Rudra, A., Ré, C. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — arXiv:2312.04927
-- **[SOTA]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[Empirical]** Waleffe, R., et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — arXiv:2406.07887
-- **[Empirical]** Sun, S., Krishna, K., Mattarella-Micke, A., Iyyer, M. *Do Long-Range Language Models Actually Use Long-Range Context?* EMNLP 2021. — arXiv:2109.09115
-- **[Empirical]** Xiong, W., et al. *Effective Long-Context Scaling of Foundation Models.* NAACL 2024. — arXiv:2309.16039
-- **[Survey]** Tiezzi, M., Casoni, M., Betti, A., Gori, M., Melacci, S. *State-Space Modeling in Long Sequence Processing: A Survey on Recurrence in the Transformer Era.* 2024. — arXiv:2406.09062
+- **[Foundational]** Ganguli, S., Huh, D., Sompolinsky, H. *Memory Traces in Dynamical Systems.* PNAS 105(48), 2008 — [DOI](https://doi.org/10.1073/pnas.0804451105)
+- **[SOTA]** Hsieh, C.-P., Sun, S., Kriman, S., Acharya, S., Rekesh, D., Jia, F., Zhang, Y., Ginsburg, B. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Jelassi, S., Brandfonbrener, D., Kakade, S., Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA]** Merrill, W., Petty, J., Sabharwal, A. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA]** Arora, S., Eyuboglu, S., Timalsina, A., Johnson, I., Poli, M., Zou, J., Rudra, A., Ré, C. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Empirical]** Waleffe, R., et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Empirical]** Sun, S., Krishna, K., Mattarella-Micke, A., Iyyer, M. *Do Long-Range Language Models Actually Use Long-Range Context?* EMNLP 2021. — [arXiv:2109.09115](https://arxiv.org/abs/2109.09115) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.62)
+- **[Empirical]** Xiong, W., et al. *Effective Long-Context Scaling of Foundation Models.* NAACL 2024. — [arXiv:2309.16039](https://arxiv.org/abs/2309.16039)
+- **[Survey]** Tiezzi, M., Casoni, M., Betti, A., Gori, M., Melacci, S. *State-Space Modeling in Long Sequence Processing: A Survey on Recurrence in the Transformer Era.* 2024. — [arXiv:2406.09062](https://arxiv.org/abs/2406.09062) — [DOI](https://doi.org/10.1016/j.neunet.2025.108039)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

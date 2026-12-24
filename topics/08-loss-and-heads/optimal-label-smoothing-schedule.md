@@ -4,10 +4,11 @@ title: "Optimal Label Smoothing Schedule"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Label Smoothing Schedule
@@ -111,18 +112,18 @@ Freeze the LR schedule identically across arms so $\varepsilon_t$ is not confoun
 
 ## 9. Key References
 
-- **[Foundational]** C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, Z. Wojna. *Rethinking the Inception Architecture for Computer Vision.* CVPR, 2016. — arXiv:1512.00567
-- **[Foundational]** G. Pereyra, G. Tucker, J. Chorowski, Ł. Kaiser, G. Hinton. *Regularizing Neural Networks by Penalizing Confident Output Distributions.* ICLR Workshop, 2017. — arXiv:1701.06548
-- **[Foundational]** A. Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[SOTA]** R. Müller, S. Kornblith, G. Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — arXiv:1906.02629
-- **[SOTA]** M. Lukasik, S. Bhojanapalli, A. K. Menon, S. Kumar. *Does Label Smoothing Mitigate Label Noise?* ICML, 2020. — arXiv:2003.02819
-- **[SOTA]** Y. Xu, Y. Xu, Q. Qian, H. Li, R. Jin. *Towards Understanding Label Smoothing.* 2020. — arXiv:2006.11653
-- **[SOTA]** J. Wei, H. Liu, T. Liu, G. Niu, M. Sugiyama, Y. Liu. *To Smooth or Not? When Label Smoothing Meets Noisy Labels.* ICML, 2022.
-- **[SOTA]** K. Chandrasegaran, N.-T. Tran, Y. Zhao, N.-M. Cheung. *Revisiting Label Smoothing and Knowledge Distillation Compatibility: What was Missing?* ICML, 2022.
-- **[Theory]** C. Meister, E. Salesky, R. Cotterell. *Generalized Entropy Regularization, or: There's Nothing Special about Label Smoothing.* ACL, 2020. — arXiv:2005.00820
-- **[Context]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Context]** S. Kornblith, T. Chen, H. Lee, M. Norouzi. *Why Do Better Loss Functions Lead to Less Transferable Features?* NeurIPS, 2021. — arXiv:2010.16402
-- **[Method]** C.-B. Zhang, P.-T. Jiang, Q. Hou, Y. Wei, Q. Han, Z. Li, M.-M. Cheng. *Delving Deep into Label Smoothing.* IEEE TIP, 2021. — arXiv:2011.12562
+- **[Foundational]** C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, Z. Wojna. *Rethinking the Inception Architecture for Computer Vision.* CVPR, 2016. — [arXiv:1512.00567](https://arxiv.org/abs/1512.00567)
+- **[Foundational]** G. Pereyra, G. Tucker, J. Chorowski, Ł. Kaiser, G. Hinton. *Regularizing Neural Networks by Penalizing Confident Output Distributions.* ICLR Workshop, 2017. — [arXiv:1701.06548](https://arxiv.org/abs/1701.06548)
+- **[Foundational]** A. Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[SOTA]** R. Müller, S. Kornblith, G. Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — [arXiv:1906.02629](https://arxiv.org/abs/1906.02629)
+- **[SOTA]** M. Lukasik, S. Bhojanapalli, A. K. Menon, S. Kumar. *Does Label Smoothing Mitigate Label Noise?* ICML, 2020. — [arXiv:2003.02819](https://arxiv.org/abs/2003.02819)
+- **[SOTA]** Y. Xu, Y. Xu, Q. Qian, H. Li, R. Jin. *Towards Understanding Label Smoothing.* 2020. — [arXiv:2006.11653](https://arxiv.org/abs/2006.11653)
+- **[SOTA]** J. Wei, H. Liu, T. Liu, G. Niu, M. Sugiyama, Y. Liu. *To Smooth or Not? When Label Smoothing Meets Noisy Labels.* ICML, 2022 — [arXiv:2106.04149](https://arxiv.org/abs/2106.04149)
+- **[SOTA]** K. Chandrasegaran, N.-T. Tran, Y. Zhao, N.-M. Cheung. *Revisiting Label Smoothing and Knowledge Distillation Compatibility: What was Missing?* ICML, 2022 — [arXiv:2206.14532](https://arxiv.org/abs/2206.14532)
+- **[Theory]** C. Meister, E. Salesky, R. Cotterell. *Generalized Entropy Regularization, or: There's Nothing Special about Label Smoothing.* ACL, 2020. — [arXiv:2005.00820](https://arxiv.org/abs/2005.00820) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.615)
+- **[Context]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Context]** S. Kornblith, T. Chen, H. Lee, M. Norouzi. *Why Do Better Loss Functions Lead to Less Transferable Features?* NeurIPS, 2021. — [arXiv:2010.16402](https://arxiv.org/abs/2010.16402)
+- **[Method]** C.-B. Zhang, P.-T. Jiang, Q. Hou, Y. Wei, Q. Han, Z. Li, M.-M. Cheng. *Delving Deep into Label Smoothing.* IEEE TIP, 2021. — [arXiv:2011.12562](https://arxiv.org/abs/2011.12562) — [DOI](https://doi.org/10.1109/tip.2021.3089942)
 
 ## 10. Worked Example
 

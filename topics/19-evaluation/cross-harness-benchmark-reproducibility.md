@@ -4,10 +4,11 @@ title: "Reproducibility of Reported Benchmark Numbers Across Harnesses"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reproducibility of Reported Benchmark Numbers Across Harnesses
@@ -112,20 +113,20 @@ Two aggravating factors, both concrete:
 
 ## 9. Key References
 
-- **[Foundational]** Matt Post. *A Call for Clarity in Reporting BLEU Scores.* WMT 2018. — arXiv:1804.08771
-- **[Foundational]** Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, Noah A. Smith. *Show Your Work: Improved Reporting of Experimental Results.* EMNLP 2019. — arXiv:1909.03004
-- **[Foundational]** Joelle Pineau et al. *Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program).* JMLR, 2021.
-- **[SOTA]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR 2024. — arXiv:2310.11324
-- **[SOTA]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL 2024. — arXiv:2402.01781
-- **[SOTA]** Moran Mizrahi et al. *State of What Art? A Call for Multi-Prompt LLM Evaluation.* TACL, 2024. — arXiv:2401.00595
-- **[SOTA]** Stella Biderman et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — arXiv:2405.14782
-- **[SOTA]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
-- **[SOTA]** Yotam Perlitz et al. *Efficient Benchmarking (of Language Models).* NAACL 2024. — arXiv:2308.11696
-- **[Survey]** Percy Liang et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — arXiv:2211.09110
-- **[Survey]** Samuel R. Bowman, George E. Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL 2021. — arXiv:2104.02145
-- **[Context]** Benjamin Marie, Atsushi Fujita, Raphael Rubino. *Scientific Credibility of Machine Translation Research: A Meta-Evaluation of 769 Papers.* ACL 2021.
+- **[Foundational]** Matt Post. *A Call for Clarity in Reporting BLEU Scores.* WMT 2018. — [arXiv:1804.08771](https://arxiv.org/abs/1804.08771) — [DOI](https://doi.org/10.18653/v1/w18-6319)
+- **[Foundational]** Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, Noah A. Smith. *Show Your Work: Improved Reporting of Experimental Results.* EMNLP 2019. — [arXiv:1909.03004](https://arxiv.org/abs/1909.03004)
+- **[Foundational]** Joelle Pineau et al. *Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program).* JMLR, 2021 — [arXiv:2003.12206](https://arxiv.org/abs/2003.12206)
+- **[SOTA]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[SOTA]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL 2024. — [arXiv:2402.01781](https://arxiv.org/abs/2402.01781)
+- **[SOTA]** Moran Mizrahi et al. *State of What Art? A Call for Multi-Prompt LLM Evaluation.* TACL, 2024. — [arXiv:2401.00595](https://arxiv.org/abs/2401.00595) — [DOI](https://doi.org/10.1162/tacl_a_00681)
+- **[SOTA]** Stella Biderman et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — [arXiv:2405.14782](https://arxiv.org/abs/2405.14782)
+- **[SOTA]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[SOTA]** Yotam Perlitz et al. *Efficient Benchmarking (of Language Models).* NAACL 2024. — [arXiv:2308.11696](https://arxiv.org/abs/2308.11696)
+- **[Survey]** Percy Liang et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — [arXiv:2211.09110](https://arxiv.org/abs/2211.09110)
+- **[Survey]** Samuel R. Bowman, George E. Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL 2021. — [arXiv:2104.02145](https://arxiv.org/abs/2104.02145) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.385)
+- **[Context]** Benjamin Marie, Atsushi Fujita, Raphael Rubino. *Scientific Credibility of Machine Translation Research: A Meta-Evaluation of 769 Papers.* ACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.566)
 - **[Context]** Clémentine Fourrier et al. *What's going on with the Open LLM Leaderboard?* Hugging Face blog, June 2023. (MMLU implementation discrepancy analysis.)
-- **[Context]** Horace He et al. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab, 2025.
+- **[Context]** Horace He et al. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab, 2025 — [DOI](https://doi.org/10.64434/tml.20250910)
 
 ## 10. Worked Example
 

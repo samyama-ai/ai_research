@@ -4,10 +4,11 @@ title: "In-Context Learning Algorithm Identification"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # In-Context Learning Algorithm Identification
@@ -83,6 +84,8 @@ Reported normalized: $\widehat d_\mathcal{Q}/\mathrm{sd}(y)$. Fitting $\phi$ on 
 - Function/task vectors and their causal transfer as a mechanism-level substrate for language ICL (Todd et al.; Hendel et al.).
 - Training-dynamics accounts: transience, data distributional drivers, and the induction-head phase change as the thing to be explained. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is deep-transformer ICL on linear regression GD-like or Newton-like?
@@ -94,20 +97,22 @@ Reported normalized: $\widehat d_\mathcal{Q}/\mathrm{sd}(y)$. Fitting $\phi$ on 
 
 ## 9. Key References
 
-- **[Foundational]** Garg, Tsipras, Liang, Valiant. *What Can Transformers Learn In-Context? A Case Study of Simple Function Classes.* NeurIPS 2022. — arXiv:2208.01066
-- **[Foundational]** Akyürek, Schuurmans, Andreas, Ma, Zhou. *What learning algorithm is in-context learning? Investigations with linear models.* ICLR 2023. — arXiv:2211.15661
-- **[Foundational]** von Oswald, Niklasson, Randazzo, Sacramento, Mordvintsev, Zhmoginov, Vladymyrov. *Transformers learn in-context by gradient descent.* ICML 2023. — arXiv:2212.07677
-- **[Foundational]** Xie, Raghunathan, Liang, Ma. *An Explanation of In-context Learning as Implicit Bayesian Inference.* ICLR 2022. — arXiv:2111.02080
-- **[SOTA, theory]** Bai, Chen, Wang, Xiong, Mei. *Transformers as Statisticians: Provable In-Context Learning with In-Context Algorithm Selection.* NeurIPS 2023. — arXiv:2306.04637
-- **[SOTA, theory]** Ahn, Cheng, Daneshmand, Sra. *Transformers learn to implement preconditioned gradient descent for in-context learning.* NeurIPS 2023. — arXiv:2306.00297
-- **[SOTA, theory]** Mahankali, Hashimoto, Ma. *One Step of Gradient Descent is Provably the Optimal In-Context Learner with One Layer of Linear Self-Attention.* ICLR 2024. — arXiv:2307.03576
-- **[SOTA, empirical]** Fu, Chen, Jia, Sharan. *Transformers Learn to Achieve Second-Order Convergence Rates for In-Context Linear Regression.* NeurIPS 2024. — arXiv:2310.17086
-- **[Negative result]** Shen, Mishra, Khashabi. *Do pretrained Transformers Learn In-Context by Gradient Descent?* ICML 2024. — arXiv:2310.08540
-- **[Negative result]** Min, Lyu, Holtzman, Artetxe, Lewis, Hajishirzi, Zettlemoyer. *Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?* EMNLP 2022. — arXiv:2202.12837
-- **[Mechanistic]** Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[Mechanistic]** Todd, Li, Sharma, Mueller, Wallace, Bau. *Function Vectors in Large Language Models.* ICLR 2024. — arXiv:2310.15213
-- **[Dynamics]** Chan, Santoro, Lampinen, Wang, Singh, Richemond, McClelland, Hill. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS 2022. — arXiv:2205.05055
-- **[Dynamics]** Singh, Chan, Moskovitz, Grant, Saxe, Hill. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS 2023. — arXiv:2311.08360
+- **[Foundational]** Garg, Tsipras, Liang, Valiant. *What Can Transformers Learn In-Context? A Case Study of Simple Function Classes.* NeurIPS 2022. — [arXiv:2208.01066](https://arxiv.org/abs/2208.01066) — [DOI](https://doi.org/10.52202/068431-2217)
+- **[Foundational]** Akyürek, Schuurmans, Andreas, Ma, Zhou. *What learning algorithm is in-context learning? Investigations with linear models.* ICLR 2023. — [arXiv:2211.15661](https://arxiv.org/abs/2211.15661)
+- **[Foundational]** von Oswald, Niklasson, Randazzo, Sacramento, Mordvintsev, Zhmoginov, Vladymyrov. *Transformers learn in-context by gradient descent.* ICML 2023. — [arXiv:2212.07677](https://arxiv.org/abs/2212.07677)
+- **[Foundational]** Xie, Raghunathan, Liang, Ma. *An Explanation of In-context Learning as Implicit Bayesian Inference.* ICLR 2022. — [arXiv:2111.02080](https://arxiv.org/abs/2111.02080)
+- **[SOTA, theory]** Bai, Chen, Wang, Xiong, Mei. *Transformers as Statisticians: Provable In-Context Learning with In-Context Algorithm Selection.* NeurIPS 2023. — [arXiv:2306.04637](https://arxiv.org/abs/2306.04637) — [DOI](https://doi.org/10.52202/075280-2498)
+- **[SOTA, theory]** Ahn, Cheng, Daneshmand, Sra. *Transformers learn to implement preconditioned gradient descent for in-context learning.* NeurIPS 2023. — [arXiv:2306.00297](https://arxiv.org/abs/2306.00297) — [DOI](https://doi.org/10.52202/075280-1977)
+- **[SOTA, theory]** Mahankali, Hashimoto, Ma. *One Step of Gradient Descent is Provably the Optimal In-Context Learner with One Layer of Linear Self-Attention.* ICLR 2024. — [arXiv:2307.03576](https://arxiv.org/abs/2307.03576)
+- **[SOTA, empirical]** Fu, Chen, Jia, Sharan. *Transformers Learn to Achieve Second-Order Convergence Rates for In-Context Linear Regression.* NeurIPS 2024. — [arXiv:2310.17086](https://arxiv.org/abs/2310.17086) — [DOI](https://doi.org/10.52202/079017-3132)
+- **[Negative result]** Shen, Mishra, Khashabi. *Do pretrained Transformers Learn In-Context by Gradient Descent?* ICML 2024. — [arXiv:2310.08540](https://arxiv.org/abs/2310.08540)
+- **[Negative result]** Min, Lyu, Holtzman, Artetxe, Lewis, Hajishirzi, Zettlemoyer. *Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?* EMNLP 2022. — [arXiv:2202.12837](https://arxiv.org/abs/2202.12837) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.759)
+- **[Mechanistic]** Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Mechanistic]** Todd, Li, Sharma, Mueller, Wallace, Bau. *Function Vectors in Large Language Models.* ICLR 2024. — [arXiv:2310.15213](https://arxiv.org/abs/2310.15213)
+- **[Dynamics]** Chan, Santoro, Lampinen, Wang, Singh, Richemond, McClelland, Hill. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS 2022. — [arXiv:2205.05055](https://arxiv.org/abs/2205.05055) — [DOI](https://doi.org/10.52202/068431-1371)
+- **[Dynamics]** Singh, Chan, Moskovitz, Grant, Saxe, Hill. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS 2023. — [arXiv:2311.08360](https://arxiv.org/abs/2311.08360) — [DOI](https://doi.org/10.52202/075280-1208)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

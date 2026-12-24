@@ -4,10 +4,11 @@ title: "Contamination-Free Evaluation of Web-Browsing Agents"
 topic: 05-retrieval-and-agents
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contamination-Free Evaluation of Web-Browsing Agents
@@ -105,6 +106,8 @@ Compounding it:
 - **Canary strings and provenance markers** in benchmark releases (BIG-bench lineage) — cheap, and detects only naive scraping.
 - **Contamination statistics** — exchangeability and membership-inference tests (Stanford, Arizona) applied to agent trajectories rather than answers. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu et al. (2025) on *Large Language Models for Information Retrieval: A Survey* ([DOI](https://doi.org/10.1145/3748304)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how much of a browsing agent's score is leakage rather than skill?
@@ -127,17 +130,18 @@ Secondary output: per-item $Z$ labels from human adjudication of 300 sampled tra
 
 ## 9. Key References
 
-- **[Foundational]** Grégoire Mialon, Clémentine Fourrier, Craig Swift, Thomas Wolf, Yann LeCun, Thomas Scialom. *GAIA: a benchmark for General AI Assistants.* ICLR 2024. — arXiv:2311.12983
-- **[Foundational]** Shuyan Zhou, Frank F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, Graham Neubig. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR 2024. — arXiv:2307.13854
-- **[SOTA]** Jason Wei, Zhiqing Sun, Spencer Papay, Scott McKinney, Jeffrey Han, Isa Fulford, Hyung Won Chung, Alex Tachard Passos, William Fedus, Amelia Glaese. *BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents.* OpenAI, 2025. — arXiv:2504.12516
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori B. Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[SOTA]** Naman Jain, King Han, Alex Gu, Wen-Ding Li, Fanjia Yan, Tianjun Zhang, Sida Wang, Armando Solar-Lezama, Koushik Sen, Ion Stoica. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR 2025. — arXiv:2403.07974
-- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — arXiv:2406.19314
-- **[Method]** Shahriar Golchin, Mihai Surdeanu. *Time Travel in LLMs: Tracing Data Contamination in Large Language Models.* ICLR 2024. — arXiv:2308.08493
-- **[Method]** Hongliang He, Wenlin Yao, Kaixin Ma, Wenhao Yu, Yong Dai, Hongming Zhang, Zhenzhong Lan, Dong Yu. *WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models.* ACL 2024. — arXiv:2401.13919
-- **[Method]** Ori Yoran, Samuel Joseph Amouyal, Chaitanya Malaviya, Ben Bogin, Ofir Press, Jonathan Berant. *AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?* EMNLP 2024. — arXiv:2407.15711
-- **[Survey]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP 2023. — arXiv:2310.18018
-- **[Systems]** Thibault Le Sellier de Chezelles, Maxime Gasse, Alexandre Drouin, Massimo Caccia, et al. *The BrowserGym Ecosystem for Web Agent Research.* 2024. — arXiv:2412.05467
+- **[Foundational]** Grégoire Mialon, Clémentine Fourrier, Craig Swift, Thomas Wolf, Yann LeCun, Thomas Scialom. *GAIA: a benchmark for General AI Assistants.* ICLR 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[Foundational]** Shuyan Zhou, Frank F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, Graham Neubig. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[SOTA]** Jason Wei, Zhiqing Sun, Spencer Papay, Scott McKinney, Jeffrey Han, Isa Fulford, Hyung Won Chung, Alex Tachard Passos, William Fedus, Amelia Glaese. *BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents.* OpenAI, 2025. — [arXiv:2504.12516](https://arxiv.org/abs/2504.12516)
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori B. Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Naman Jain, King Han, Alex Gu, Wen-Ding Li, Fanjia Yan, Tianjun Zhang, Sida Wang, Armando Solar-Lezama, Koushik Sen, Ion Stoica. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[Method]** Shahriar Golchin, Mihai Surdeanu. *Time Travel in LLMs: Tracing Data Contamination in Large Language Models.* ICLR 2024. — [arXiv:2308.08493](https://arxiv.org/abs/2308.08493)
+- **[Method]** Hongliang He, Wenlin Yao, Kaixin Ma, Wenhao Yu, Yong Dai, Hongming Zhang, Zhenzhong Lan, Dong Yu. *WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models.* ACL 2024. — [arXiv:2401.13919](https://arxiv.org/abs/2401.13919)
+- **[Method]** Ori Yoran, Samuel Joseph Amouyal, Chaitanya Malaviya, Ben Bogin, Ofir Press, Jonathan Berant. *AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?* EMNLP 2024. — [arXiv:2407.15711](https://arxiv.org/abs/2407.15711) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.505)
+- **[Survey]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP 2023. — [arXiv:2310.18018](https://arxiv.org/abs/2310.18018) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[Systems]** Thibault Le Sellier de Chezelles, Maxime Gasse, Alexandre Drouin, Massimo Caccia, et al. *The BrowserGym Ecosystem for Web Agent Research.* 2024. — [arXiv:2412.05467](https://arxiv.org/abs/2412.05467)
+- **[SOTA]** Yutao Zhu, Huaying Yuan, et al.. *Large Language Models for Information Retrieval: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3748304)
 
 ## 10. Worked Example
 

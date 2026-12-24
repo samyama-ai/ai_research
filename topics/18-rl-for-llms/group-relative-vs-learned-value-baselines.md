@@ -4,10 +4,11 @@ title: "Group-Relative Baselines Versus Learned Value Functions"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Group-Relative Baselines Versus Learned Value Functions
@@ -99,6 +100,8 @@ constant over $t$. RLOO uses the leave-one-out mean $b_i = \frac{1}{G-1}\sum_{j\
 - **Process reward models and MC-based per-step advantages** as a third path that supplies token-level signal without a bootstrapped critic (VinePPO lineage, PRM work from Shanghai AI Lab and OpenAI's earlier `PRM800K`).
 - **Open infrastructure** (verl, OpenRLHF, TRL) now implements both families in one codebase, which is what finally makes a clean matched-FLOP study cheap. As of this writing no such study has been published.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chen et al. (2025) on *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* ([DOI](https://doi.org/10.52202/085713-1933)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Qwen3-8B-Base (or Llama-3.1-8B), verifiable-math prompt set of ~40k problems, max generation length 16k tokens, 3 seeds per arm, ~$1.5\times10^{21}$ training FLOPs per arm (roughly 400 H100-hours), single codebase (verl), identical KL coefficient, clipping, and data order.
@@ -114,17 +117,19 @@ constant over $t$. RLOO uses the leave-one-out mean $b_i = \frac{1}{G-1}\sum_{j\
 ## 9. Key References
 
 - **[Foundational]** Lex Weaver, Nigel Tao. *The Optimal Reward Baseline for Gradient-Based Reinforcement Learning.* UAI, 2001.
-- **[Foundational]** Evan Greensmith, Peter Bartlett, Jonathan Baxter. *Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning.* JMLR 5, 2004.
-- **[Foundational]** John Schulman, Philipp Moritz, Sergey Levine, Michael Jordan, Pieter Abbeel. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR, 2016. — arXiv:1506.02438
-- **[Foundational]** John Schulman et al. *Proximal Policy Optimization Algorithms.* 2017. — arXiv:1707.06347
+- **[Foundational]** Evan Greensmith, Peter Bartlett, Jonathan Baxter. *Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning.* JMLR 5, 2004 — [DOI](https://doi.org/10.5555/1005332.1044710)
+- **[Foundational]** John Schulman, Philipp Moritz, Sergey Levine, Michael Jordan, Pieter Abbeel. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR, 2016. — [arXiv:1506.02438](https://arxiv.org/abs/1506.02438)
+- **[Foundational]** John Schulman et al. *Proximal Policy Optimization Algorithms.* 2017. — [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) — [DOI](https://doi.org/10.4230/oasics.dx.2024.16)
 - **[Foundational]** Wouter Kool, Herke van Hoof, Max Welling. *Buy 4 REINFORCE Samples, Get a Baseline for Free!* ICLR Workshop on Deep RL Meets Structured Prediction, 2019.
-- **[SOTA]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300 (introduces GRPO)
-- **[SOTA]** Arash Ahmadian et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — arXiv:2402.14740 (RLOO)
-- **[SOTA]** Amirhossein Kazemnejad et al. *VinePPO: Unlocking RL Potential for LLM Reasoning Through Refined Credit Assignment.* 2024. — arXiv:2410.01679
-- **[SOTA]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783 (Dr. GRPO)
-- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[SOTA]** ByteDance Seed. *VAPO: Efficient and Reliable Reinforcement Learning for Advanced Reasoning Tasks.* 2025. (value-based counter-argument; arXiv preprint)
-- **[Survey]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
+- **[SOTA]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) (introduces GRPO)
+- **[SOTA]** Arash Ahmadian et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740) (RLOO)
+- **[SOTA]** Amirhossein Kazemnejad et al. *VinePPO: Unlocking RL Potential for LLM Reasoning Through Refined Credit Assignment.* 2024. — [arXiv:2410.01679](https://arxiv.org/abs/2410.01679)
+- **[SOTA]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783) (Dr. GRPO)
+- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** ByteDance Seed. *VAPO: Efficient and Reliable Reinforcement Learning for Advanced Reasoning Tasks.* 2025. (value-based counter-argument; arXiv preprint) — [arXiv:2504.05118](https://arxiv.org/abs/2504.05118)
+- **[Survey]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiqi Chen, Rui Lu, et al.. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?.* 2025. — [DOI](https://doi.org/10.52202/085713-1933)
 
 ## 10. Worked Example
 

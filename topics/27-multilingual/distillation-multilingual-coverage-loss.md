@@ -4,10 +4,11 @@ title: "Multilingual Distillation Language Coverage Loss"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multilingual Distillation Language Coverage Loss
@@ -94,6 +95,8 @@ Third: **compute.** Distinguishing mixture from capacity needs a capacity ladder
 - **Masakhane and allied African-NLP groups** — building the tail-language evaluation sets that the measurement variant requires.
 - **Distillation-scaling-law extension to mixtures** — a natural follow-on to Busbridge et al. (2025) combined with Fernandes et al. (2023). *(frontier — verify; no multilingual distillation law published as of this writing.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One open teacher with broad language support (e.g. an 8B multilingual instruct model). Distill into students at $N \in \{0.5\text{B}, 1\text{B}, 3\text{B}\}$, each with transfer mixture $\pi \in \{\pi_{\text{natural}}, \pi_{\text{temp}}\}$ where $\pi_{\text{natural}}$ is the teacher's own pretraining proportions and $\pi_{\text{temp}} \propto \pi_{\text{natural}}^{1/T}$ with $T=5$ (near-uniform over 100 languages). Six runs, 30B transfer tokens each, held identical in objective (forward-KL sequence KD), data source and seed. Total ≈ $6\times 6ND \approx 4\times10^{22}$ FLOPs — roughly a few thousand H100-days.
@@ -106,18 +109,19 @@ If $\Delta_{\text{mix}} > \Delta_{\text{cap}} + 0.05$, coverage loss is a data-m
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, Veselin Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Foundational]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[SOTA]** Orevaoghene Ahia, Julia Kreutzer, Sara Hooker. *The Low-Resource Double Bind: An Empirical Study of Pruning for Low-Resource Machine Translation.* Findings of EMNLP 2021. — arXiv:2110.03036
-- **[SOTA]** Kelechi Ogueji, Orevaoghene Ahia, Gbemileke Onilude, Sebastian Gehrmann, Sara Hooker, Julia Kreutzer. *Intriguing Properties of Compression on Multilingual Models.* EMNLP 2022. — arXiv:2211.02738
-- **[SOTA]** Kelly Marchisio, Saurabh Dash, Hongyu Chen, Dennis Aumiller, Ahmet Üstün, Sara Hooker, Sebastian Ruder. *How Does Quantization Affect Multilingual LLMs?* Findings of EMNLP 2024. — arXiv:2407.03211
-- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR 2024. — arXiv:2306.08543
-- **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes.* ICLR 2024. — arXiv:2306.13649
-- **[SOTA]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022. — arXiv:2207.04672
-- **[SOTA]** Lucas Bandarkar, Davis Liang, Benjamin Muller, Mikel Artetxe, Satya Narayan Shukla, Donald Husa, Naman Goyal, Abhinandan Krishnan, Luke Zettlemoyer, Madian Khabsa. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL 2024. — arXiv:2308.16884
-- **[Survey]** Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, Monojit Choudhury. *The State and Fate of Linguistic Diversity and Inclusion in the NLP World.* ACL 2020. — arXiv:2004.09095
-- **[Survey]** Xiaohan Xu, Ming Li, Chongyang Tao, Tao Shen, Reynold Cheng, Jinyang Li, Can Xu, Dacheng Tao, Tianyi Zhou. *A Survey on Knowledge Distillation of Large Language Models.* 2024. — arXiv:2402.13116
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, Veselin Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Foundational]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[SOTA]** Orevaoghene Ahia, Julia Kreutzer, Sara Hooker. *The Low-Resource Double Bind: An Empirical Study of Pruning for Low-Resource Machine Translation.* Findings of EMNLP 2021. — [arXiv:2110.03036](https://arxiv.org/abs/2110.03036) — [DOI](https://doi.org/10.18653/v1/2021.findings-emnlp.282)
+- **[SOTA]** Kelechi Ogueji, Orevaoghene Ahia, Gbemileke Onilude, Sebastian Gehrmann, Sara Hooker, Julia Kreutzer. *Intriguing Properties of Compression on Multilingual Models.* EMNLP 2022. — [arXiv:2211.02738](https://arxiv.org/abs/2211.02738) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.619)
+- **[SOTA]** Kelly Marchisio, Saurabh Dash, Hongyu Chen, Dennis Aumiller, Ahmet Üstün, Sara Hooker, Sebastian Ruder. *How Does Quantization Affect Multilingual LLMs?* Findings of EMNLP 2024. — [arXiv:2407.03211](https://arxiv.org/abs/2407.03211) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.935)
+- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes.* ICLR 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[SOTA]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022. — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
+- **[SOTA]** Lucas Bandarkar, Davis Liang, Benjamin Muller, Mikel Artetxe, Satya Narayan Shukla, Donald Husa, Naman Goyal, Abhinandan Krishnan, Luke Zettlemoyer, Madian Khabsa. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL 2024. — [arXiv:2308.16884](https://arxiv.org/abs/2308.16884) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.44)
+- **[Survey]** Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, Monojit Choudhury. *The State and Fate of Linguistic Diversity and Inclusion in the NLP World.* ACL 2020. — [arXiv:2004.09095](https://arxiv.org/abs/2004.09095) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.560)
+- **[Survey]** Xiaohan Xu, Ming Li, Chongyang Tao, Tao Shen, Reynold Cheng, Jinyang Li, Can Xu, Dacheng Tao, Tianyi Zhou. *A Survey on Knowledge Distillation of Large Language Models.* 2024. — [arXiv:2402.13116](https://arxiv.org/abs/2402.13116)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

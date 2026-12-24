@@ -4,10 +4,11 @@ title: "Grouped-Query Attention Quality Loss Scaling"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grouped-Query Attention Quality Loss Scaling
@@ -93,6 +94,8 @@ The effect size then makes it worse. The headline GQA-8-vs-MHA gap is ~0.1 bench
 - **Post-hoc conversion.** Uptraining MHA checkpoints to GQA/MLA without full retraining is an active line, motivated by cheaply retrofitting existing open weights *(frontier — verify: several 2025 preprints claim MHA→MLA conversion at 7B scale; third-party replication is thin)*.
 - **Long-context stress.** Whether low $G$ hurts needle-retrieval specifically, rather than average loss, is being probed but with retrieval benchmarks whose difficulty is not calibrated across models *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two model sizes, 400M and 3B non-embedding parameters, trained from scratch at Chinchilla-optimal tokens (8B and 60B). $H = 16$ and $32$ respectively, $d_h = 128$, context 8192.
@@ -111,15 +114,17 @@ with a bootstrap 95% CI over seeds, $\Delta$ in nats/token of validation loss.
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- **[Foundational / SOTA]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[SOTA]** William Brandon, Mayank Mishra, Aniruddha Nrusimha, Rameswar Panda, Jonathan Ragan-Kelley. *Reducing Transformer Key-Value Cache Size with Cross-Layer Attention.* NeurIPS 2024. — arXiv:2405.12981
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — arXiv:2405.04434
-- **[Method]** Yi Tay, Mostafa Dehghani, Samira Abnar, Hyung Won Chung, William Fedus, Jinfeng Rao, Sharan Narang, Vinh Q. Tran, Dani Yogatama, Donald Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — arXiv:2207.10551
-- **[Theory]** Srinadh Bhojanapalli, Chulhee Yun, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — arXiv:2002.07028
-- **[Scaling]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Systems]** Woosuk Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — arXiv:2309.06180
-- **[Method]** Sai Sena Chinnakonduru, Astarag Mohapatra. *Weighted Grouped Query Attention in Transformers.* 2024. — arXiv:2407.10855
+- **[Foundational]** Noam Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Foundational / SOTA]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[SOTA]** William Brandon, Mayank Mishra, Aniruddha Nrusimha, Rameswar Panda, Jonathan Ragan-Kelley. *Reducing Transformer Key-Value Cache Size with Cross-Layer Attention.* NeurIPS 2024. — [arXiv:2405.12981](https://arxiv.org/abs/2405.12981) — [DOI](https://doi.org/10.52202/079017-2758)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — [arXiv:2405.04434](https://arxiv.org/abs/2405.04434)
+- **[Method]** Yi Tay, Mostafa Dehghani, Samira Abnar, Hyung Won Chung, William Fedus, Jinfeng Rao, Sharan Narang, Vinh Q. Tran, Dani Yogatama, Donald Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[Theory]** Srinadh Bhojanapalli, Chulhee Yun, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- **[Scaling]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Systems]** Woosuk Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Method]** Sai Sena Chinnakonduru, Astarag Mohapatra. *Weighted Grouped Query Attention in Transformers.* 2024. — [arXiv:2407.10855](https://arxiv.org/abs/2407.10855)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

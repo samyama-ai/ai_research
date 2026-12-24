@@ -4,10 +4,11 @@ title: "Break-in-Slope Extrapolation Risk"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Break-in-Slope Extrapolation Risk
@@ -99,6 +100,8 @@ Three named obstructions, in order of bite.
 - **Mechanistic breaks.** Follow-ups to the quantization model attempting to predict a break scale from measured token-frequency statistics rather than fitting it *(frontier — verify)*.
 - **Post-training breaks.** Whether RL/inference-scaling compute obeys its own power law and where it saturates. Widely discussed on the basis of released benchmark curves; no public IsoFLOP-quality sweep *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Truncation-and-predict on a public ladder.**
@@ -110,20 +113,21 @@ Three named obstructions, in order of bite.
 
 ## 9. Key References
 
-- **[Foundational]** Hestness, Narang, Ardalani, Diamos, Jun, Kianinejad, Patwary, Yang, Zhou. *Deep Learning Scaling is Predictable, Empirically.* arXiv, 2017. — arXiv:1712.00409
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* arXiv, 2020. — arXiv:2001.08361
-- **[SOTA]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
+- **[Foundational]** Hestness, Narang, Ardalani, Diamos, Jun, Kianinejad, Patwary, Yang, Zhou. *Deep Learning Scaling is Predictable, Empirically.* arXiv, 2017. — [arXiv:1712.00409](https://arxiv.org/abs/1712.00409)
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* arXiv, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
 - **[SOTA]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Neural Networks.* NeurIPS, 2024.
-- **[SOTA]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* arXiv, 2024.
-- **[SOTA]** Caballero, Gupta, Rish, Krueger. *Broken Neural Scaling Laws.* ICLR, 2023.
-- **[SOTA]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* arXiv, 2024.
-- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024.
-- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024.
-- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023.
-- **[Analysis]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023.
-- **[Analysis]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023.
-- **[Survey]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* arXiv, 2024.
-- **[Analysis]** McKenzie, Lyzhov, Pieler, et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023.
+- **[SOTA]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* arXiv, 2024 — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[SOTA]** Caballero, Gupta, Rish, Krueger. *Broken Neural Scaling Laws.* ICLR, 2023 — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- **[SOTA]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* arXiv, 2024 — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024 — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024 — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023 — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[Analysis]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Analysis]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Survey]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* arXiv, 2024 — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[Analysis]** McKenzie, Lyzhov, Pieler, et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023 — [arXiv:2306.09479](https://arxiv.org/abs/2306.09479)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

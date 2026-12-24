@@ -4,10 +4,11 @@ title: "Process versus Outcome Supervision Superiority"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Process versus Outcome Supervision Superiority
@@ -107,6 +108,8 @@ Absent ground truth compounds all three: for a step in the middle of a 4,000-tok
 - **Generative verifiers.** Framing verification as next-token prediction with CoT (Zhang et al., 2024), which reframes the PRM as a critic and sidesteps the step-boundary problem.
 - **Outcome-only RL at frontier scale.** DeepSeek, and open replications (Open-R1, TÜLU-style pipelines), treating rule-based outcome reward as the default. The strongest current empirical position is "outcome supervision plus verifiable rewards is sufficient" *(frontier — verify; based on systems reports, not ablations)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Claim to test.** At matched annotation spend and matched RL compute, process supervision improves held-out pass@1 by $\ge 3$ points.
@@ -125,17 +128,18 @@ Absent ground truth compounds all three: for a step in the middle of a 4,000-tok
 
 ## 9. Key References
 
-- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Uesato, Kushman, Kumar, et al. *Solving math word problems with process- and outcome-based feedback.* 2022. — arXiv:2211.14275
-- **[SOTA]** Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- **[SOTA]** Wang, Li, Shao, et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL 2024. — arXiv:2312.08935
-- **[SOTA]** Setlur, Nagpal, Fisch, et al. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — arXiv:2410.08146
-- **[SOTA]** Luo, Li, Wu, et al. *Improve Mathematical Reasoning in Language Models by Automated Process Supervision.* 2024. — arXiv:2406.06592
-- **[Benchmark]** Zheng, Zhang, Zhang, et al. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* 2024. — arXiv:2412.06559
-- **[Negative result]** Zhang, Zhang, Wang, et al. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — arXiv:2501.07301
-- **[Counter-evidence]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
-- **[Method]** Yuan, Li, Wang, et al. *Free Process Rewards without Process Labels.* 2024. — arXiv:2412.01981
-- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
+- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Uesato, Kushman, Kumar, et al. *Solving math word problems with process- and outcome-based feedback.* 2022. — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[SOTA]** Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Wang, Li, Shao, et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[SOTA]** Setlur, Nagpal, Fisch, et al. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[SOTA]** Luo, Li, Wu, et al. *Improve Mathematical Reasoning in Language Models by Automated Process Supervision.* 2024. — [arXiv:2406.06592](https://arxiv.org/abs/2406.06592)
+- **[Benchmark]** Zheng, Zhang, Zhang, et al. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* 2024. — [arXiv:2412.06559](https://arxiv.org/abs/2412.06559)
+- **[Negative result]** Zhang, Zhang, Wang, et al. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — [arXiv:2501.07301](https://arxiv.org/abs/2501.07301) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.547)
+- **[Counter-evidence]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[Method]** Yuan, Li, Wang, et al. *Free Process Rewards without Process Labels.* 2024. — [arXiv:2412.01981](https://arxiv.org/abs/2412.01981)
+- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

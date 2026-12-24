@@ -4,10 +4,11 @@ title: "Membership Leakage Attributable to Output Head Overconfidence"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Membership Leakage Attributable to Output Head Overconfidence
@@ -94,6 +95,8 @@ $$L_{\text{head}} \;=\; \mathrm{TPR}@\alpha\big(g_W\circ\phi_\psi\big)\;-\;\inf_
 - **LLM membership auditing** has partly shifted from MIA to extraction and to canary-based auditing with injected duplicates, after the null results on pretraining MIA. *(frontier — verify)*
 - **Privacy auditing in one run** (tight empirical $\varepsilon$ from a single training run, Steinke, Nasr, Jagielski, NeurIPS 2023) offers a route around the shadow-model cost and has not yet been applied to a calibration sweep. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das et al. (2025) on *Security and Privacy Challenges of Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3712001)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** CIFAR-100, WideResNet-28-2, $n=25{,}000$ members drawn from a 50k pool; $N=128$ shadow models per configuration (about 5 GPU-days per configuration on one A100-class device).
@@ -106,21 +109,22 @@ $$L_{\text{head}} \;=\; \mathrm{TPR}@\alpha\big(g_W\circ\phi_\psi\big)\;-\;\inf_
 
 ## 9. Key References
 
-- **[Foundational]** R. Shokri, M. Stronati, C. Song, V. Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — arXiv:1610.05820
-- **[Foundational]** S. Yeom, I. Giacomelli, M. Fredrikson, S. Jha. *Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting.* IEEE CSF, 2018. — arXiv:1709.01604
-- **[SOTA]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[SOTA]** J. Ye, A. Maddi, S. K. Sankararaman, R. Shokri et al. *Enhanced Membership Inference Attacks against Machine Learning Models.* ACM CCS, 2022. — arXiv:2111.09679
-- **[SOTA]** L. Watson, C. Guo, G. Cormode, A. Sablayrolles. *On the Importance of Difficulty Calibration in Membership Inference Attacks.* ICLR, 2022. — arXiv:2111.08440
-- C. A. Choquette-Choo, F. Tramèr, N. Carlini, N. Papernot. *Label-Only Membership Inference Attacks.* ICML, 2021. — arXiv:2007.14321
-- C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- R. Müller, S. Kornblith, G. Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — arXiv:1906.02629
-- D. Chen, N. Yu, M. Fritz. *RelaxLoss: Defending Membership Inference Attacks without Losing Utility.* ICLR, 2022. — arXiv:2207.05801
-- X. Tang, S. Mahloujifar, L. Song, V. Sehwag, R. Shokri, P. Mittal. *Mitigating Membership Inference Attacks by Self-Distillation Through a Novel Ensemble Architecture.* USENIX Security, 2022. — arXiv:2110.08324
-- J. Jia, A. Salem, M. Backes, Y. Zhang, N. Z. Gong. *MemGuard: Defending against Black-Box Membership Inference Attacks via Adversarial Examples.* ACM CCS, 2019.
-- **[Survey]** L. Song, P. Mittal. *Systematic Evaluation of Privacy Risks of Machine Learning Models.* USENIX Security, 2021. — arXiv:2003.10595
-- M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- M. Abadi et al. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
+- **[Foundational]** R. Shokri, M. Stronati, C. Song, V. Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — [arXiv:1610.05820](https://arxiv.org/abs/1610.05820)
+- **[Foundational]** S. Yeom, I. Giacomelli, M. Fredrikson, S. Jha. *Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting.* IEEE CSF, 2018. — [arXiv:1709.01604](https://arxiv.org/abs/1709.01604) — [DOI](https://doi.org/10.1109/csf.2018.00027)
+- **[SOTA]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA]** J. Ye, A. Maddi, S. K. Sankararaman, R. Shokri et al. *Enhanced Membership Inference Attacks against Machine Learning Models.* ACM CCS, 2022. — [arXiv:2111.09679](https://arxiv.org/abs/2111.09679) — [DOI](https://doi.org/10.1145/3548606.3560675)
+- **[SOTA]** L. Watson, C. Guo, G. Cormode, A. Sablayrolles. *On the Importance of Difficulty Calibration in Membership Inference Attacks.* ICLR, 2022. — [arXiv:2111.08440](https://arxiv.org/abs/2111.08440)
+- C. A. Choquette-Choo, F. Tramèr, N. Carlini, N. Papernot. *Label-Only Membership Inference Attacks.* ICML, 2021. — [arXiv:2007.14321](https://arxiv.org/abs/2007.14321)
+- C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- R. Müller, S. Kornblith, G. Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — [arXiv:1906.02629](https://arxiv.org/abs/1906.02629)
+- D. Chen, N. Yu, M. Fritz. *RelaxLoss: Defending Membership Inference Attacks without Losing Utility.* ICLR, 2022. — [arXiv:2207.05801](https://arxiv.org/abs/2207.05801)
+- X. Tang, S. Mahloujifar, L. Song, V. Sehwag, R. Shokri, P. Mittal. *Mitigating Membership Inference Attacks by Self-Distillation Through a Novel Ensemble Architecture.* USENIX Security, 2022. — [arXiv:2110.08324](https://arxiv.org/abs/2110.08324)
+- J. Jia, A. Salem, M. Backes, Y. Zhang, N. Z. Gong. *MemGuard: Defending against Black-Box Membership Inference Attacks via Adversarial Examples.* ACM CCS, 2019 — [DOI](https://doi.org/10.1145/3319535.3363201)
+- **[Survey]** L. Song, P. Mittal. *Systematic Evaluation of Privacy Risks of Machine Learning Models.* USENIX Security, 2021. — [arXiv:2003.10595](https://arxiv.org/abs/2003.10595)
+- M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- M. Abadi et al. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[SOTA]** Badhan Chandra Das, M. Hadi Amini, Yanzhao Wu. *Security and Privacy Challenges of Large Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3712001)
 
 ## 10. Worked Example
 

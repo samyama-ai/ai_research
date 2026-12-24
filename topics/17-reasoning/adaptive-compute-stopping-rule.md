@@ -4,10 +4,11 @@ title: "Optimal Stopping Rule for Adaptive Test-Time Compute"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Stopping Rule for Adaptive Test-Time Compute
@@ -105,6 +106,8 @@ Two secondary obstructions:
 - **Inference-aware fine-tuning** — training the policy for the best-of-N or verifier-selection objective it will be deployed under (Chow et al., 2024), which changes the accuracy-vs-$N$ curve and so relocates $\tau^\star$.
 - **Calibration of reasoning traces** — probes on hidden states for "will this answer survive more sampling", including mid-generation self-evaluation (Manvi et al.). Academic groups: MIT (Andreas), Stanford (Ermon), CMU (Welleck), Berkeley (Kumar/Levine-adjacent).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The oracle-gap experiment.** Scale it small enough to run, large enough to be believed.
@@ -121,19 +124,20 @@ Interpretation: $\rho < 0.15$ means current adaptive rules capture almost none o
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
-- **[Foundational]** Wald. *Sequential Tests of Statistical Hypotheses.* Annals of Mathematical Statistics, 1945.
-- **[Foundational]** Chow, Robbins, Siegmund. *Great Expectations: The Theory of Optimal Stopping.* Houghton Mifflin, 1971.
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* ICLR, 2025. — arXiv:2408.03314
-- **[SOTA]** Damani, Shenfeld, Peng, Bobu, Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR, 2025. — arXiv:2410.04707
-- **[SOTA]** Aggarwal, Yang, Mausam, Nakov. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP, 2023. — arXiv:2305.11860
-- **[SOTA]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[Method]** Muennighoff, Yang, Shi, Li, Fei-Fei, Hajishirzi, Zettlemoyer, Liang, Candès, Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[Method]** Manvi, Singh, Ermon. *Adaptive Inference-Time Compute: LLMs Can Predict If They Can Do Better, Even Mid-Generation.* 2024. — arXiv:2410.02725
-- **[Method]** Aggarwal, Welleck. *L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning.* 2025. — arXiv:2503.04697
-- **[Systems]** Fu, Chen, Jia, Sharma et al. *Efficiently Serving LLM Reasoning Programs with Certaindex.* 2024. — arXiv:2412.20993
-- **[Method]** Chow, Tennenholtz, Gur, Zhuang, Dai, Thiagarajan, Boutilier, Agarwal, Kumar, Faust. *Inference-Aware Fine-Tuning for Best-of-N Sampling in Large Language Models.* 2024. — arXiv:2412.15287
-- **[Model]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
+- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Foundational]** Wald. *Sequential Tests of Statistical Hypotheses.* Annals of Mathematical Statistics, 1945 — [DOI](https://doi.org/10.1214/aoms/1177731118)
+- **[Foundational]** Chow, Robbins, Siegmund. *Great Expectations: The Theory of Optimal Stopping.* Houghton Mifflin, 1971 — [DOI](https://doi.org/10.2307/2344690)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* ICLR, 2025. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Damani, Shenfeld, Peng, Bobu, Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR, 2025. — [arXiv:2410.04707](https://arxiv.org/abs/2410.04707)
+- **[SOTA]** Aggarwal, Yang, Mausam, Nakov. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP, 2023. — [arXiv:2305.11860](https://arxiv.org/abs/2305.11860) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.761)
+- **[SOTA]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Method]** Muennighoff, Yang, Shi, Li, Fei-Fei, Hajishirzi, Zettlemoyer, Liang, Candès, Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Method]** Manvi, Singh, Ermon. *Adaptive Inference-Time Compute: LLMs Can Predict If They Can Do Better, Even Mid-Generation.* 2024. — [arXiv:2410.02725](https://arxiv.org/abs/2410.02725)
+- **[Method]** Aggarwal, Welleck. *L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning.* 2025. — [arXiv:2503.04697](https://arxiv.org/abs/2503.04697)
+- **[Systems]** Fu, Chen, Jia, Sharma et al. *Efficiently Serving LLM Reasoning Programs with Certaindex.* 2024. — [arXiv:2412.20993](https://arxiv.org/abs/2412.20993)
+- **[Method]** Chow, Tennenholtz, Gur, Zhuang, Dai, Thiagarajan, Boutilier, Agarwal, Kumar, Faust. *Inference-Aware Fine-Tuning for Best-of-N Sampling in Large Language Models.* 2024. — [arXiv:2412.15287](https://arxiv.org/abs/2412.15287)
+- **[Model]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

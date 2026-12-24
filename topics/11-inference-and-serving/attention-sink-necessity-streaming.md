@@ -4,10 +4,11 @@ title: "Attention Sink Necessity for Streaming Inference"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Sink Necessity for Streaming Inference
@@ -88,6 +89,8 @@ Third, the decisive experiment is a **pretraining** ablation, not an inference t
 - **Quantization-driven interest.** Sink and outlier suppression as a prerequisite for INT4/FP4 KV caches; several serving stacks now special-case sink KV entries in full precision *(frontier — verify)*.
 - **Cache compression that assumes sinks.** SnapKV, PyramidKV, DuoAttention-style retrieval/streaming head splits — all inherit the pinned prefix as an unexamined constant.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling* ([DOI](https://doi.org/10.52202/087201-0181)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the pinned prefix necessary, or is it a repairable softmax artifact?
@@ -110,16 +113,17 @@ Report $\bar\sigma$ and $m_\ell$ per arm as secondary evidence, but do not let t
 
 ## 9. Key References
 
-- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Foundational]** Chi Han, Qifan Wang, Hao Peng, Wenhan Xiong, Yu Chen, Heng Ji, Sinong Wang. *LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models.* NAACL 2024. — arXiv:2308.16137
-- **[SOTA]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[SOTA]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — arXiv:2410.10781
-- **[SOTA]** Federico Barbero, Álvaro Arroyo, Xiangming Gu, Christos Perivolaropoulos, Michael Bronstein, Petar Veličković, Razvan Pascanu. *Why do LLMs attend to the first token?* 2025. — arXiv:2504.02732
-- **[Related]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — arXiv:2306.12929
-- **[Related]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR 2024. — arXiv:2309.16588
-- **[Related]** Zhenyu Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[Related]** Matanel Oren, Michael Hassid, Nir Yarden, Yossi Adi, Roy Schwartz. *Transformers are Multi-State RNNs.* EMNLP 2024.
-- **[Related]** Nicola Cancedda. *Spectral Filters, Dark Signals, and Attention Sinks.* ACL 2024. (identifier omitted — unverified)
+- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Foundational]** Chi Han, Qifan Wang, Hao Peng, Wenhan Xiong, Yu Chen, Heng Ji, Sinong Wang. *LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models.* NAACL 2024. — [arXiv:2308.16137](https://arxiv.org/abs/2308.16137)
+- **[SOTA]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[SOTA]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[SOTA]** Federico Barbero, Álvaro Arroyo, Xiangming Gu, Christos Perivolaropoulos, Michael Bronstein, Petar Veličković, Razvan Pascanu. *Why do LLMs attend to the first token?* 2025. — [arXiv:2504.02732](https://arxiv.org/abs/2504.02732)
+- **[Related]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[Related]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR 2024. — [arXiv:2309.16588](https://arxiv.org/abs/2309.16588)
+- **[Related]** Zhenyu Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Related]** Matanel Oren, Michael Hassid, Nir Yarden, Yossi Adi, Roy Schwartz. *Transformers are Multi-State RNNs.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1043)
+- **[Related]** Nicola Cancedda. *Spectral Filters, Dark Signals, and Attention Sinks.* ACL 2024. (identifier omitted — unverified) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.263)
+- **[SOTA]** Zefan Cai, Yichi Zhang, et al.. *PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling.* 2025. — [DOI](https://doi.org/10.52202/087201-0181)
 
 ## 10. Worked Example
 

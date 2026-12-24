@@ -4,10 +4,11 @@ title: "Compute-Optimal Teacher Size"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Teacher Size
@@ -110,18 +111,18 @@ Third: **non-identifiability** between capacity gap and under-optimization. Beye
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — arXiv:1503.02531
-- **[Foundational]** Seyed-Iman Mirzadeh, Mehrdad Farajtabar, Ang Li, Nir Levine, Akihiro Matsukawa, Hassan Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI 2020. — arXiv:1902.03393
-- **[Foundational]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV 2019. — arXiv:1910.01348
-- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* 2025. — arXiv:2502.08606
-- **[SOTA]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge distillation: A good teacher is patient and consistent.* CVPR 2022. — arXiv:2106.05237
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Seyed-Iman Mirzadeh, Mehrdad Farajtabar, Ang Li, Nir Levine, Akihiro Matsukawa, Hassan Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI 2020. — [arXiv:1902.03393](https://arxiv.org/abs/1902.03393) — [DOI](https://doi.org/10.1609/aaai.v34i04.5963)
+- **[Foundational]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV 2019. — [arXiv:1910.01348](https://arxiv.org/abs/1910.01348) — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[SOTA]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge distillation: A good teacher is patient and consistent.* CVPR 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
 - **[Theory]** Aditya Krishna Menon, Ankit Singh Rawat, Sashank Reddi, Seungyeon Kim, Sanjiv Kumar. *A Statistical Perspective on Distillation.* ICML 2021.
-- **[Theory]** Hrayr Harutyunyan, Ankit Singh Rawat, Aditya Krishna Menon, Seungyeon Kim, Sanjiv Kumar. *Supervision Complexity and its Role in Knowledge Distillation.* ICLR 2023. — arXiv:2301.12245
-- **[Empirical]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS 2021. — arXiv:2106.05945
-- **[Context]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Context]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — arXiv:2401.00448
-- **[Systems]** Saurav Muralidharan et al. *Compact Language Models via Pruning and Knowledge Distillation.* NeurIPS 2024. — arXiv:2407.14679
-- **[Systems]** Gemma Team. *Gemma 2: Improving Open Language Models at a Practical Size.* 2024. — arXiv:2408.00118
+- **[Theory]** Hrayr Harutyunyan, Ankit Singh Rawat, Aditya Krishna Menon, Seungyeon Kim, Sanjiv Kumar. *Supervision Complexity and its Role in Knowledge Distillation.* ICLR 2023. — [arXiv:2301.12245](https://arxiv.org/abs/2301.12245)
+- **[Empirical]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Context]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Context]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Systems]** Saurav Muralidharan et al. *Compact Language Models via Pruning and Knowledge Distillation.* NeurIPS 2024. — [arXiv:2407.14679](https://arxiv.org/abs/2407.14679)
+- **[Systems]** Gemma Team. *Gemma 2: Improving Open Language Models at a Practical Size.* 2024. — [arXiv:2408.00118](https://arxiv.org/abs/2408.00118)
 
 ## 10. Worked Example
 

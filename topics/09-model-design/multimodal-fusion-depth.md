@@ -4,10 +4,11 @@ title: "Modality Fusion Depth in Multimodal Backbones"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Modality Fusion Depth in Multimodal Backbones
@@ -91,6 +92,8 @@ Second obstruction: **the evaluation does not measure the thing it names.** VQA 
 - **Mechanistic localization of fusion** — applying activation patching to find the layer band where visual information enters the text stream in LLaVA-class models *(frontier — verify)*; several 2025 preprints report a narrow mid-stack band, but with different patching baselines and no shared protocol.
 - **Bottleneck/latent fusion at long context** — Perceiver-style latent arrays as the fusion interface, motivated by video token counts rather than by accuracy.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2024) on *Improved Baselines with Visual Instruction Tuning* ([DOI](https://doi.org/10.1109/cvpr52733.2024.02484)); and Chen et al. (2024) on *Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks* ([DOI](https://doi.org/10.1109/cvpr52733.2024.02283)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the compute-optimal fusion fraction $\rho^\*$ move with compute?
@@ -104,19 +107,21 @@ Cost estimate: 20 runs, dominated by the top budget; roughly 200–400 A100-days
 
 ## 9. Key References
 
-- **[Foundational]** Arsha Nagrani, Shan Yang, Anurag Arnab, Aren Jansen, Cordelia Schmid, Chen Sun. *Attention Bottlenecks for Multimodal Fusion.* NeurIPS, 2021. — arXiv:2107.00135
-- **[Foundational]** Jean-Baptiste Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — arXiv:2204.14198
-- **[Foundational]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
-- **[Methodology]** Emanuele Bugliarello, Ryan Cotterell, Naoaki Okazaki, Desmond Elliott. *Multimodal Pretraining Unmasked: A Meta-Analysis and a Unified Framework of Vision-and-Language BERTs.* TACL, 2021. — arXiv:2011.15124
-- **[Methodology]** Stella Frank, Emanuele Bugliarello, Desmond Elliott. *Vision-and-Language or Vision-for-Language? On Cross-Modal Influence in Multimodal Transformers.* EMNLP, 2021. — arXiv:2109.04448
-- **[Methodology]** Lisa Anne Hendricks, John Mellor, Rosalia Schneider, Jean-Baptiste Alayrac, Aida Nematzadeh. *Decoupling the Role of Data, Attention, and Losses in Multimodal Transformers.* TACL, 2021.
-- **[SOTA]** Mustafa Shukor, Enrico Fini, Victor Guilherme Turrisi da Costa, Matthieu Cord, Joshua Susskind, Alaaeldin El-Nouby. *Scaling Laws for Native Multimodal Models.* 2025. — arXiv:2504.07951
-- **[SOTA]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What matters when building vision-language models?* NeurIPS, 2024. — arXiv:2405.02246
-- **[SOTA]** Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
-- **[SOTA]** Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML, 2023. — arXiv:2301.12597
-- **[Theory-adjacent]** Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola. *The Platonic Representation Hypothesis.* ICML, 2024. — arXiv:2405.07987
+- **[Foundational]** Arsha Nagrani, Shan Yang, Anurag Arnab, Aren Jansen, Cordelia Schmid, Chen Sun. *Attention Bottlenecks for Multimodal Fusion.* NeurIPS, 2021. — [arXiv:2107.00135](https://arxiv.org/abs/2107.00135)
+- **[Foundational]** Jean-Baptiste Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[Foundational]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Methodology]** Emanuele Bugliarello, Ryan Cotterell, Naoaki Okazaki, Desmond Elliott. *Multimodal Pretraining Unmasked: A Meta-Analysis and a Unified Framework of Vision-and-Language BERTs.* TACL, 2021. — [arXiv:2011.15124](https://arxiv.org/abs/2011.15124) — [DOI](https://doi.org/10.1162/tacl_a_00408)
+- **[Methodology]** Stella Frank, Emanuele Bugliarello, Desmond Elliott. *Vision-and-Language or Vision-for-Language? On Cross-Modal Influence in Multimodal Transformers.* EMNLP, 2021. — [arXiv:2109.04448](https://arxiv.org/abs/2109.04448) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.775)
+- **[Methodology]** Lisa Anne Hendricks, John Mellor, Rosalia Schneider, Jean-Baptiste Alayrac, Aida Nematzadeh. *Decoupling the Role of Data, Attention, and Losses in Multimodal Transformers.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00385)
+- **[SOTA]** Mustafa Shukor, Enrico Fini, Victor Guilherme Turrisi da Costa, Matthieu Cord, Joshua Susskind, Alaaeldin El-Nouby. *Scaling Laws for Native Multimodal Models.* 2025. — [arXiv:2504.07951](https://arxiv.org/abs/2504.07951) — [DOI](https://doi.org/10.1109/iccv51701.2025.00009)
+- **[SOTA]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What matters when building vision-language models?* NeurIPS, 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[SOTA]** Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[SOTA]** Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML, 2023. — [arXiv:2301.12597](https://arxiv.org/abs/2301.12597)
+- **[Theory-adjacent]** Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola. *The Platonic Representation Hypothesis.* ICML, 2024. — [arXiv:2405.07987](https://arxiv.org/abs/2405.07987)
 - **[Survey]** Paul Pu Liang, Amir Zadeh, Louis-Philippe Morency. *Foundations and Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions.* ACM Computing Surveys, 2024.
-- **[Survey]** Tadas Baltrušaitis, Chaitanya Ahuja, Louis-Philippe Morency. *Multimodal Machine Learning: A Survey and Taxonomy.* IEEE TPAMI, 2019.
+- **[Survey]** Tadas Baltrušaitis, Chaitanya Ahuja, Louis-Philippe Morency. *Multimodal Machine Learning: A Survey and Taxonomy.* IEEE TPAMI, 2019 — [DOI](https://doi.org/10.1109/tpami.2018.2798607)
+- **[SOTA]** Haotian Liu, Chunyuan Li, et al.. *Improved Baselines with Visual Instruction Tuning.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.02484)
+- **[SOTA]** Zhe Chen, Jiannan Wu, et al.. *Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.02283)
 
 ## 10. Worked Example
 

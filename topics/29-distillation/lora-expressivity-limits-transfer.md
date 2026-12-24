@@ -4,10 +4,11 @@ title: "LoRA Expressivity Limits for Transfer"
 topic: 29-distillation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # LoRA Expressivity Limits for Transfer
@@ -82,6 +83,8 @@ Second obstruction: **non-identifiability of the subspace.** Two rank-$r$ update
 - **Extreme compression** — VeRA (Kopiczko et al., ICLR 2024) shares frozen random matrices and trains only scaling vectors, pushing the lower end of the expressivity curve.
 - **PEFT surveys** — Han et al. (TMLR 2024) as the current map.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does $r^*$ scale with model size?
@@ -94,18 +97,19 @@ Second obstruction: **non-identifiability of the subspace.** Two rank-$r$ update
 
 ## 9. Key References
 
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Aghajanyan, Zettlemoyer, Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — arXiv:2012.13255
-- **[Theory SOTA]** Zeng, Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR 2024. — arXiv:2310.17513
-- **[Theory]** Jang, Kim, Hwang, Yun. *LoRA Training in the NTK Regime has No Spurious Local Minima.* ICML 2024. — arXiv:2402.11867
-- **[Empirical SOTA]** Biderman, Ortiz, Portes, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR 2024. — arXiv:2405.09673
-- **[Diagnostic]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Method]** Liu, Wang, Yin, Molchanov, Wang, Cheng, Chen. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML 2024. — arXiv:2402.09353
-- **[Method]** Hayou, Ghosh, Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML 2024. — arXiv:2402.12354
-- **[Method]** Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — arXiv:2312.03732
-- **[Method]** Lialin, Muckatira, Shivagunde, Rumshisky. *ReLoRA: High-Rank Training Through Low-Rank Updates.* ICLR 2024. — arXiv:2307.05695
-- **[Method]** Zhao, Zhang, Chen, Wang, Anandkumar, Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — arXiv:2403.03507
-- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — arXiv:2403.14608
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Aghajanyan, Zettlemoyer, Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Theory SOTA]** Zeng, Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[Theory]** Jang, Kim, Hwang, Yun. *LoRA Training in the NTK Regime has No Spurious Local Minima.* ICML 2024. — [arXiv:2402.11867](https://arxiv.org/abs/2402.11867)
+- **[Empirical SOTA]** Biderman, Ortiz, Portes, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Diagnostic]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Method]** Liu, Wang, Yin, Molchanov, Wang, Cheng, Chen. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML 2024. — [arXiv:2402.09353](https://arxiv.org/abs/2402.09353)
+- **[Method]** Hayou, Ghosh, Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML 2024. — [arXiv:2402.12354](https://arxiv.org/abs/2402.12354)
+- **[Method]** Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — [arXiv:2312.03732](https://arxiv.org/abs/2312.03732)
+- **[Method]** Lialin, Muckatira, Shivagunde, Rumshisky. *ReLoRA: High-Rank Training Through Low-Rank Updates.* ICLR 2024. — [arXiv:2307.05695](https://arxiv.org/abs/2307.05695)
+- **[Method]** Zhao, Zhang, Chen, Wang, Anandkumar, Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — [arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

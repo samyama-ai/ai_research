@@ -4,10 +4,11 @@ title: "Learned Halting Policies for Recursive Inference"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learned Halting Policies for Recursive Inference
@@ -109,6 +110,8 @@ The specific obstruction is **absent and convention-dependent ground truth, comp
 - **Difficulty routing.** Predict required compute before generation and route (Damani et al., ICLR 2025); complementary to online halting and a fair adversary for it.
 - **Efficient-reasoning surveys** consolidating the "overthinking" literature (Sui et al., 2025) — useful as a map, weak as evidence.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a learned online halting policy beat a tuned fixed budget at *matched expected FLOPs*, on a frozen backbone, under easy→hard shift?
@@ -120,19 +123,20 @@ The specific obstruction is **absent and convention-dependent ground truth, comp
 
 ## 9. Key References
 
-- **[Foundational]** Alex Graves. *Adaptive Computation Time for Recurrent Neural Networks.* arXiv preprint, 2016. — arXiv:1603.08983
-- **[Foundational]** Andrea Banino, Jan Balaguer, Charles Blundell. *PonderNet: Learning to Ponder.* ICML 2021 Workshop on Automated Machine Learning. — arXiv:2107.05407
-- **[Foundational]** Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, Łukasz Kaiser. *Universal Transformers.* ICLR 2019. — arXiv:1807.03819
-- **[SOTA]** Tal Schuster, Adam Fisch, Jai Gupta, Mostafa Dehghani, Dara Bahri, Vinh Q. Tran, Yi Tay, Donald Metzler. *Confident Adaptive Language Modeling.* NeurIPS 2022. — arXiv:2207.07061
-- **[SOTA]** Maha Elbayad, Jiatao Gu, Edouard Grave, Michael Auli. *Depth-Adaptive Transformer.* ICLR 2020. — arXiv:1910.10073
-- **[SOTA]** Arpit Bansal, Avi Schwarzschild, Eitan Borgnia, Zeyad Emam, Furong Huang, Micah Goldblum, Tom Goldstein. *End-to-end Algorithm Synthesis with Recurrent Networks: Logical Extrapolation Without Overthinking.* NeurIPS 2022. — arXiv:2202.05826
-- **[SOTA]** Pranjal Aggarwal, Aman Madaan, Yiming Yang, Mausam. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP 2023. — arXiv:2305.11860
-- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* arXiv preprint, 2024. — arXiv:2408.03314
-- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* arXiv preprint, 2025. — arXiv:2502.05171
-- **[SOTA]** Mehul Damani, Idan Shenfeld, Andi Peng, Andreea Bobu, Jacob Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR 2025. — arXiv:2410.04707
-- **[Context]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* arXiv preprint, 2022. — arXiv:2207.05221
-- **[Context]** Xingyu Chen et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* arXiv preprint, 2024. — arXiv:2412.21187
-- **[Survey]** Yang Sui et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* arXiv preprint, 2025. — arXiv:2503.16419
+- **[Foundational]** Alex Graves. *Adaptive Computation Time for Recurrent Neural Networks.* arXiv preprint, 2016. — [arXiv:1603.08983](https://arxiv.org/abs/1603.08983)
+- **[Foundational]** Andrea Banino, Jan Balaguer, Charles Blundell. *PonderNet: Learning to Ponder.* ICML 2021 Workshop on Automated Machine Learning. — [arXiv:2107.05407](https://arxiv.org/abs/2107.05407)
+- **[Foundational]** Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, Łukasz Kaiser. *Universal Transformers.* ICLR 2019. — [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)
+- **[SOTA]** Tal Schuster, Adam Fisch, Jai Gupta, Mostafa Dehghani, Dara Bahri, Vinh Q. Tran, Yi Tay, Donald Metzler. *Confident Adaptive Language Modeling.* NeurIPS 2022. — [arXiv:2207.07061](https://arxiv.org/abs/2207.07061) — [DOI](https://doi.org/10.52202/068431-1269)
+- **[SOTA]** Maha Elbayad, Jiatao Gu, Edouard Grave, Michael Auli. *Depth-Adaptive Transformer.* ICLR 2020. — [arXiv:1910.10073](https://arxiv.org/abs/1910.10073)
+- **[SOTA]** Arpit Bansal, Avi Schwarzschild, Eitan Borgnia, Zeyad Emam, Furong Huang, Micah Goldblum, Tom Goldstein. *End-to-end Algorithm Synthesis with Recurrent Networks: Logical Extrapolation Without Overthinking.* NeurIPS 2022. — [arXiv:2202.05826](https://arxiv.org/abs/2202.05826)
+- **[SOTA]** Pranjal Aggarwal, Aman Madaan, Yiming Yang, Mausam. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP 2023. — [arXiv:2305.11860](https://arxiv.org/abs/2305.11860) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.761)
+- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* arXiv preprint, 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* arXiv preprint, 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Mehul Damani, Idan Shenfeld, Andi Peng, Andreea Bobu, Jacob Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR 2025. — [arXiv:2410.04707](https://arxiv.org/abs/2410.04707)
+- **[Context]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* arXiv preprint, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Context]** Xingyu Chen et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* arXiv preprint, 2024. — [arXiv:2412.21187](https://arxiv.org/abs/2412.21187)
+- **[Survey]** Yang Sui et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* arXiv preprint, 2025. — [arXiv:2503.16419](https://arxiv.org/abs/2503.16419)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

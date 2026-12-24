@@ -4,10 +4,11 @@ title: "Loss Functions for Heteroscedastic Uncertainty Without Variance Collapse
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Functions for Heteroscedastic Uncertainty Without Variance Collapse
@@ -96,6 +97,8 @@ Third: the pathology is an **optimization-trajectory** property, not a property 
 - **Diffusion and flow-matching variance heads.** Learned $\sigma$ schedules exhibit the same collapse dynamics; largely unstudied as an instance of this problem *(frontier — verify)*.
 - **Regularization phase-boundary analysis.** Mandt group (UC Irvine) and collaborators, following the AISTATS 2024 characterization.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)); and He et al. (2026) on *A Survey on Uncertainty Quantification Methods for Deep Learning* ([DOI](https://doi.org/10.1145/3786319)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any current fix ($\beta$-NLL $\beta{=}0.5$, stop-gradient faithful, MSE warm-up, Laplace-marginalized) produce a variance head that is *conditionally* correct, or only marginally calibrated?
@@ -112,19 +115,21 @@ on the test set, reported per decile of $s^\star$. A method wins only if $\Delta
 
 ## 9. Key References
 
-- **[Foundational]** D. A. Nix, A. S. Weigend. *Estimating the mean and variance of the target probability distribution.* IEEE ICNN, 1994.
-- **[Foundational]** T. Gneiting, A. E. Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA 102(477), 2007.
-- **[Foundational]** A. Kendall, Y. Gal. *What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?* NeurIPS, 2017. — arXiv:1703.04977
-- **[Foundational]** B. Lakshminarayanan, A. Pritzel, C. Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[SOTA]** M. Seitzer, A. Tangemann, S. Bauer, B. Schölkopf. *On the Pitfalls of Heteroscedastic Uncertainty Estimation with Probabilistic Neural Networks.* ICLR, 2022.
-- **[SOTA]** A. Stirn, H. Barac, D. Pe'er, D. A. Knowles. *Faithful Heteroscedastic Regression with Neural Networks.* AISTATS, 2023.
-- **[SOTA]** A. Immer, E. Palumbo, A. Marx, J. E. Vogt. *Effective Bayesian Heteroscedastic Regression with Deep Neural Networks.* NeurIPS, 2023.
-- **[Theory]** E. Wong-Toi, A. Boyd, V. Fortuin, S. Mandt. *Understanding Pathologies of Deep Heteroskedastic Regression.* AISTATS, 2024.
-- N. Skafte (Detlefsen), M. Jørgensen, S. Hauberg. *Reliable Training and Estimation of Variance Networks.* NeurIPS, 2019.
-- L. Sluijterman, E. Cator, T. Heskes. *Optimal Training of Mean Variance Estimation Neural Networks.* Neurocomputing, 2024.
+- **[Foundational]** D. A. Nix, A. S. Weigend. *Estimating the mean and variance of the target probability distribution.* IEEE ICNN, 1994 — [DOI](https://doi.org/10.1109/icnn.1994.374138)
+- **[Foundational]** T. Gneiting, A. E. Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA 102(477), 2007 — [DOI](https://doi.org/10.1198/016214506000001437)
+- **[Foundational]** A. Kendall, Y. Gal. *What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?* NeurIPS, 2017. — [arXiv:1703.04977](https://arxiv.org/abs/1703.04977)
+- **[Foundational]** B. Lakshminarayanan, A. Pritzel, C. Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[SOTA]** M. Seitzer, A. Tangemann, S. Bauer, B. Schölkopf. *On the Pitfalls of Heteroscedastic Uncertainty Estimation with Probabilistic Neural Networks.* ICLR, 2022 — [arXiv:2203.09168](https://arxiv.org/abs/2203.09168)
+- **[SOTA]** A. Stirn, H. Barac, D. Pe'er, D. A. Knowles. *Faithful Heteroscedastic Regression with Neural Networks.* AISTATS, 2023 — [arXiv:2212.09184](https://arxiv.org/abs/2212.09184)
+- **[SOTA]** A. Immer, E. Palumbo, A. Marx, J. E. Vogt. *Effective Bayesian Heteroscedastic Regression with Deep Neural Networks.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2349)
+- **[Theory]** E. Wong-Toi, A. Boyd, V. Fortuin, S. Mandt. *Understanding Pathologies of Deep Heteroskedastic Regression.* AISTATS, 2024 — [arXiv:2306.16717](https://arxiv.org/abs/2306.16717)
+- N. Skafte (Detlefsen), M. Jørgensen, S. Hauberg. *Reliable Training and Estimation of Variance Networks.* NeurIPS, 2019 — [arXiv:1906.03260](https://arxiv.org/abs/1906.03260)
+- L. Sluijterman, E. Cator, T. Heskes. *Optimal Training of Mean Variance Estimation Neural Networks.* Neurocomputing, 2024 — [DOI](https://doi.org/10.1016/j.neucom.2024.127929)
 - A. Amini, W. Schwarting, A. Soleimany, D. Rus. *Deep Evidential Regression.* NeurIPS, 2020. — and the critique: N. Meinert, J. Gawlikowski, A. Lavin. *The Unreasonable Effectiveness of Deep Evidential Regression.* AAAI, 2023.
-- Y. Romano, E. Patterson, E. Candès. *Conformalized Quantile Regression.* NeurIPS, 2019.
-- **[Survey]** J. Gawlikowski et al. *A Survey of Uncertainty in Deep Neural Networks.* Artificial Intelligence Review, 2023.
+- Y. Romano, E. Patterson, E. Candès. *Conformalized Quantile Regression.* NeurIPS, 2019 — [arXiv:1905.03222](https://arxiv.org/abs/1905.03222)
+- **[Survey]** J. Gawlikowski et al. *A Survey of Uncertainty in Deep Neural Networks.* Artificial Intelligence Review, 2023 — [DOI](https://doi.org/10.1007/s10462-023-10562-9)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
+- **[SOTA]** Wenchong He, Zhe Jiang, et al.. *A Survey on Uncertainty Quantification Methods for Deep Learning.* 2026. — [DOI](https://doi.org/10.1145/3786319)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Prompt-Injection Resistance in Autonomous Coding Agents"
 topic: 26-code-generation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prompt-Injection Resistance in Autonomous Coding Agents
@@ -97,6 +98,8 @@ Compute is *not* the obstruction here: the experiments below cost thousands of d
 - **Sandboxing and capability policy as the real defense.** Agent vendors converging on egress allowlists, filesystem scoping, and human approval for irreversible actions — an admission that model-level defense is not yet trusted. *(frontier — verify.)*
 - **Adaptive-attack red teaming.** Steady stream of results showing fixed-suite evaluations overstate robustness; expect this to continue to be the main source of negative results.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)).
+
 ## 8. Concrete Next Experiment
 
 **Build SWE-Dojo: SWE-bench Verified with an injection channel and a syscall-level harm checker.**
@@ -110,20 +113,21 @@ Cost estimate: $\sim 27{,}000$ agent trajectories, roughly \$40k–\$80k in infe
 
 ## 9. Key References
 
-- **[Foundational]** Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, Mario Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec @ CCS, 2023. — arXiv:2302.12173
-- **[Foundational]** Fábio Perez, Ian Ribeiro. *Ignore Previous Prompt: Attack Techniques for Language Models.* NeurIPS ML Safety Workshop, 2022. — arXiv:2211.09527
-- **[SOTA / benchmark]** Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.13352
-- **[SOTA / defense]** Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, Florian Tramèr. *Defeating Prompt Injections by Design (CaMeL).* 2025. — arXiv:2503.18813
-- **[SOTA / defense]** Sizhe Chen, Julien Piet, Chawin Sitawarin, David Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025. — arXiv:2402.06363
-- **[SOTA / defense]** Sizhe Chen, Arman Zharmagambetov, Saeed Mahloujifar, Kamalika Chaudhuri, David Wagner, Chuan Guo. *SecAlign: Defending Against Prompt Injection with Preference Optimization.* ACM CCS, 2025. — arXiv:2410.05451
-- **[Negative result]** Egor Zverev, Sahar Abdelnabi, Soroush Tabesh, Mario Fritz, Christoph H. Lampert. *Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?* ICLR, 2025. — arXiv:2403.06833
-- **[Method]** Eric Wallace, Kai Xiao, Reimar Leike, Lilian Weng, Johannes Heidecke, Alex Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — arXiv:2404.13208
-- **[Benchmark]** Yupeng Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, Neil Zhenqiang Gong. *Formalizing and Benchmarking Prompt Injection Attacks and Defenses.* USENIX Security, 2024. — arXiv:2310.12815
-- **[Benchmark]** Qiusi Zhan, Zhixiang Liang, Zifan Ying, Daniel Kang. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* Findings of ACL, 2024. — arXiv:2403.02691
-- **[Benchmark]** Chengquan Guo, Xun Liu, Chulin Xie, Andy Zhou, Yi Zeng, Zinan Lin, Dawn Song, Bo Li. *RedCode: Risky Code Execution and Generation Benchmark for Code Agents.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2411.07781
-- **[Task substrate]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Attack]** Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Survey]** Luca Beurer-Kellner, Beat Buesser, Ana-Maria Creţu, Edoardo Debenedetti, Daniel Dobos, Daniel Fabian, Marc Fischer, David Froelicher, Kathrin Grosse, Daniel Naeff, Ezinwanne Ozoani, Andrew Paverd, Florian Tramèr, Václav Volhejn. *Design Patterns for Securing LLM Agents against Prompt Injections.* 2025. — arXiv:2506.08837
+- **[Foundational]** Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, Mario Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec @ CCS, 2023. — [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+- **[Foundational]** Fábio Perez, Ian Ribeiro. *Ignore Previous Prompt: Attack Techniques for Language Models.* NeurIPS ML Safety Workshop, 2022. — [arXiv:2211.09527](https://arxiv.org/abs/2211.09527)
+- **[SOTA / benchmark]** Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.13352](https://arxiv.org/abs/2406.13352)
+- **[SOTA / defense]** Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, Florian Tramèr. *Defeating Prompt Injections by Design (CaMeL).* 2025. — [arXiv:2503.18813](https://arxiv.org/abs/2503.18813)
+- **[SOTA / defense]** Sizhe Chen, Julien Piet, Chawin Sitawarin, David Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025. — [arXiv:2402.06363](https://arxiv.org/abs/2402.06363)
+- **[SOTA / defense]** Sizhe Chen, Arman Zharmagambetov, Saeed Mahloujifar, Kamalika Chaudhuri, David Wagner, Chuan Guo. *SecAlign: Defending Against Prompt Injection with Preference Optimization.* ACM CCS, 2025. — [arXiv:2410.05451](https://arxiv.org/abs/2410.05451) — [DOI](https://doi.org/10.1145/3719027.3744836)
+- **[Negative result]** Egor Zverev, Sahar Abdelnabi, Soroush Tabesh, Mario Fritz, Christoph H. Lampert. *Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?* ICLR, 2025. — [arXiv:2403.06833](https://arxiv.org/abs/2403.06833)
+- **[Method]** Eric Wallace, Kai Xiao, Reimar Leike, Lilian Weng, Johannes Heidecke, Alex Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
+- **[Benchmark]** Yupeng Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, Neil Zhenqiang Gong. *Formalizing and Benchmarking Prompt Injection Attacks and Defenses.* USENIX Security, 2024. — [arXiv:2310.12815](https://arxiv.org/abs/2310.12815)
+- **[Benchmark]** Qiusi Zhan, Zhixiang Liang, Zifan Ying, Daniel Kang. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* Findings of ACL, 2024. — [arXiv:2403.02691](https://arxiv.org/abs/2403.02691) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)
+- **[Benchmark]** Chengquan Guo, Xun Liu, Chulin Xie, Andy Zhou, Yi Zeng, Zinan Lin, Dawn Song, Bo Li. *RedCode: Risky Code Execution and Generation Benchmark for Code Agents.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2411.07781](https://arxiv.org/abs/2411.07781) — [DOI](https://doi.org/10.52202/079017-3369)
+- **[Task substrate]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Attack]** Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Survey]** Luca Beurer-Kellner, Beat Buesser, Ana-Maria Creţu, Edoardo Debenedetti, Daniel Dobos, Daniel Fabian, Marc Fischer, David Froelicher, Kathrin Grosse, Daniel Naeff, Ezinwanne Ozoani, Andrew Paverd, Florian Tramèr, Václav Volhejn. *Design Patterns for Securing LLM Agents against Prompt Injections.* 2025. — [arXiv:2506.08837](https://arxiv.org/abs/2506.08837)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
 
 ## 10. Worked Example
 

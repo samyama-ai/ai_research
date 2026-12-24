@@ -4,10 +4,11 @@ title: "Lattice versus Learned Quantizers at Extreme Compression"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lattice versus Learned Quantizers at Extreme Compression
@@ -128,27 +129,27 @@ Scalar: $G = 1/12$, $\Delta R = 0.2546$ bits ($1.53$ dB). $G(E_8) = 0.0717 \Righ
 
 ## 9. Key References
 
-- **[Foundational]** A. Gersho. *Asymptotically optimal block quantization.* IEEE Transactions on Information Theory, 1979.
-- **[Foundational]** P. Zador. *Asymptotic quantization error of continuous signals and the quantization dimension.* IEEE Transactions on Information Theory, 1982.
-- **[Foundational]** R. Zamir, M. Feder. *On lattice quantization noise.* IEEE Transactions on Information Theory, 1996.
-- **[Foundational]** J. H. Conway, N. J. A. Sloane. *Sphere Packings, Lattices and Groups.* Springer, 3rd ed., 1999.
-- **[Foundational]** R. Zamir. *Lattice Coding for Signals and Networks.* Cambridge University Press, 2014.
-- **[Theory]** M. Viazovska. *The sphere packing problem in dimension 8.* Annals of Mathematics, 2017.
-- **[Theory]** H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska. *The sphere packing problem in dimension 24.* Annals of Mathematics, 2017.
-- **[Theory]** E. Agrell, B. Allen. *On the best lattice quantizers.* IEEE Transactions on Information Theory, 2023.
-- **[SOTA]** J. Chee, Y. Cai, V. Kuleshov, C. De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023.
+- **[Foundational]** A. Gersho. *Asymptotically optimal block quantization.* IEEE Transactions on Information Theory, 1979 — [DOI](https://doi.org/10.1109/tit.1979.1056067)
+- **[Foundational]** P. Zador. *Asymptotic quantization error of continuous signals and the quantization dimension.* IEEE Transactions on Information Theory, 1982 — [DOI](https://doi.org/10.1109/tit.1982.1056490)
+- **[Foundational]** R. Zamir, M. Feder. *On lattice quantization noise.* IEEE Transactions on Information Theory, 1996 — [DOI](https://doi.org/10.1109/18.508838)
+- **[Foundational]** J. H. Conway, N. J. A. Sloane. *Sphere Packings, Lattices and Groups.* Springer, 3rd ed., 1999 — [DOI](https://doi.org/10.1007/978-1-4757-6568-7)
+- **[Foundational]** R. Zamir. *Lattice Coding for Signals and Networks.* Cambridge University Press, 2014 — [DOI](https://doi.org/10.1017/cbo9781139045520)
+- **[Theory]** M. Viazovska. *The sphere packing problem in dimension 8.* Annals of Mathematics, 2017 — [DOI](https://doi.org/10.4007/annals.2017.185.3.7)
+- **[Theory]** H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska. *The sphere packing problem in dimension 24.* Annals of Mathematics, 2017 — [DOI](https://doi.org/10.4007/annals.2017.185.3.8)
+- **[Theory]** E. Agrell, B. Allen. *On the best lattice quantizers.* IEEE Transactions on Information Theory, 2023 — [DOI](https://doi.org/10.1109/tit.2023.3291313)
+- **[SOTA]** J. Chee, Y. Cai, V. Kuleshov, C. De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023 — [arXiv:2307.13304](https://arxiv.org/abs/2307.13304)
 - **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024.
-- **[SOTA]** A. Tseng, Q. Sun, D. Hou, C. De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS, 2024.
-- **[SOTA]** V. Egiazarian, A. Panferov, D. Kuznedelev, E. Frantar, A. Babenko, D. Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024.
-- **[SOTA]** V. Malinovskii, D. Mazur, I. Ilin, D. Kuznedelev, K. Buredenkov, K. Yi, D. Alistarh, P. Richtarik. *PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression.* NeurIPS, 2024.
-- **[Related]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023.
-- **[Related]** S. Ashkboos, A. Mohtashami, M. Croci, B. Li, M. Jaggi, D. Alistarh, T. Hoefler, J. Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024.
-- **[Related]** H. Jégou, M. Douze, C. Schmid. *Product Quantization for Nearest Neighbor Search.* IEEE TPAMI, 2011.
-- **[Related]** T. Ge, K. He, Q. Ke, J. Sun. *Optimized Product Quantization.* CVPR, 2013.
-- **[Related]** J. Ballé, V. Laparra, E. P. Simoncelli. *End-to-end Optimized Image Compression.* ICLR, 2017.
-- **[Related]** E. Agustsson, L. Theis. *Universally Quantized Neural Compression.* NeurIPS, 2020.
-- **[Related]** X. Zhang, X. Wu. *LVQAC: Lattice Vector Quantization Coupled with Spatially Adaptive Companding for Efficient Learned Image Compression.* CVPR, 2023.
-- **[Survey]** J. Ballé, P. A. Chou, D. Minnen, S. Singh, N. Johnston, E. Agustsson, S. J. Hwang, G. Toderici. *Nonlinear Transform Coding.* IEEE Journal of Selected Topics in Signal Processing, 2021.
+- **[SOTA]** A. Tseng, Q. Sun, D. Hou, C. De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1904)
+- **[SOTA]** V. Egiazarian, A. Panferov, D. Kuznedelev, E. Frantar, A. Babenko, D. Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024 — [arXiv:2401.06118](https://arxiv.org/abs/2401.06118)
+- **[SOTA]** V. Malinovskii, D. Mazur, I. Ilin, D. Kuznedelev, K. Buredenkov, K. Yi, D. Alistarh, P. Richtarik. *PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0165)
+- **[Related]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023 — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Related]** S. Ashkboos, A. Mohtashami, M. Croci, B. Li, M. Jaggi, D. Alistarh, T. Hoefler, J. Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3180)
+- **[Related]** H. Jégou, M. Douze, C. Schmid. *Product Quantization for Nearest Neighbor Search.* IEEE TPAMI, 2011 — [DOI](https://doi.org/10.1109/tpami.2010.57)
+- **[Related]** T. Ge, K. He, Q. Ke, J. Sun. *Optimized Product Quantization.* CVPR, 2013 — [DOI](https://doi.org/10.1109/tpami.2013.240)
+- **[Related]** J. Ballé, V. Laparra, E. P. Simoncelli. *End-to-end Optimized Image Compression.* ICLR, 2017 — [arXiv:1611.01704](https://arxiv.org/abs/1611.01704)
+- **[Related]** E. Agustsson, L. Theis. *Universally Quantized Neural Compression.* NeurIPS, 2020 — [arXiv:2006.09952](https://arxiv.org/abs/2006.09952)
+- **[Related]** X. Zhang, X. Wu. *LVQAC: Lattice Vector Quantization Coupled with Spatially Adaptive Companding for Efficient Learned Image Compression.* CVPR, 2023 — [DOI](https://doi.org/10.1109/cvpr52729.2023.00987)
+- **[Survey]** J. Ballé, P. A. Chou, D. Minnen, S. Singh, N. Johnston, E. Agustsson, S. J. Hwang, G. Toderici. *Nonlinear Transform Coding.* IEEE Journal of Selected Topics in Signal Processing, 2021 — [DOI](https://doi.org/10.1109/jstsp.2020.3034501)
 
 ## 10. Worked Example
 

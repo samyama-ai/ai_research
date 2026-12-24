@@ -4,10 +4,11 @@ title: "Copying Task Separation Between SSMs and Attention"
 topic: 16-state-space-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Copying Task Separation Between SSMs and Attention
@@ -92,6 +93,8 @@ so exact copying requires $S \ge L\log_2 v$. This is the counting argument behin
 - **Test-time / data-order remedies.** Arora et al., *Just Read Twice: Closing the Recall Gap for Recurrent Language Models* (2024): a second pass over context recovers a large part of the recall gap without architecture change — evidence the deficit is partly a *scheduling* problem, not only a capacity one.
 - **Theory of selectivity.** Extensions of the $\mathsf{TC}^0$ and communication-complexity analyses to input-dependent transitions and to chain-of-thought-augmented recurrence. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Parallelizing Linear Transformers with the Delta Rule over Sequence Length* ([DOI](https://doi.org/10.52202/079017-3668)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the SSM copying deficit capacity-bound or optimization-bound?
@@ -108,16 +111,18 @@ on uniform-string copying after identical copy-task fine-tuning (1B tokens).
 
 ## 9. Key References
 
-- **[Foundational]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Foundational]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Theory]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Theory]** Wen, Dang, Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — arXiv:2402.18510
-- **[SOTA, empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
-- **[SOTA, measurement]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[SOTA, method]** Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — arXiv:2402.18668
-- **[Related]** Park, Park, Xiong, Lee, Cho, Oymak, Lee, Papailiopoulos. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — arXiv:2402.04248
-- **[Survey/design]** Poli et al. *Mechanistic Design and Scaling of Hybrid Architectures.* 2024. — arXiv:2403.17844
-- **[Systems]** Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — arXiv:2403.19887
+- **[Foundational]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Foundational]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Theory]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Wen, Dang, Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — [arXiv:2402.18510](https://arxiv.org/abs/2402.18510)
+- **[SOTA, empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA, measurement]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA, method]** Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Related]** Park, Park, Xiong, Lee, Cho, Oymak, Lee, Papailiopoulos. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — [arXiv:2402.04248](https://arxiv.org/abs/2402.04248)
+- **[Survey/design]** Poli et al. *Mechanistic Design and Scaling of Hybrid Architectures.* 2024. — [arXiv:2403.17844](https://arxiv.org/abs/2403.17844)
+- **[Systems]** Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — [arXiv:2403.19887](https://arxiv.org/abs/2403.19887)
+- **[SOTA]** Songlin Yang, Bailin Wang, et al.. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* 2024. — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

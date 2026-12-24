@@ -4,10 +4,11 @@ title: "Load-Balancing Loss Versus Model Quality Tradeoff"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Load-Balancing Loss Versus Model Quality Tradeoff
@@ -101,6 +102,8 @@ Secondary obstructions:
 - **Fine-grained scaling laws.** Ludziejewski et al. (ICML 2024) fit laws in expert granularity; extending them to include $\alpha$ as a fitted variable is the obvious and not-yet-done step.
 - **Balance-free architectures** (Soft MoE, Expert Choice variants adapted for decoding) — active in vision and multimodal groups.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the balance tax nonzero at fixed balance level?
@@ -116,24 +119,26 @@ Secondary obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, Z. Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — arXiv:2101.03961
-- **[SOTA]** L. Wang, H. Gao, C. Zhao, X. Sun, D. Dai. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — arXiv:2408.15664
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[SOTA]** Y. Zhou, T. Lei, H. Liu, N. Du, Y. Huang, V. Zhao, A. Dai, Z. Chen, Q. Le, J. Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- B. Zoph, I. Bello, S. Kumar, N. Du, Y. Huang, J. Dean, N. Shazeer, W. Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- M. Lewis, S. Bhosale, T. Dettmers, N. Goyal, L. Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML, 2021. — arXiv:2103.16716
-- S. Roller, S. Sukhbaatar, A. Szlam, J. Weston. *Hash Layers For Large Sparse Models.* NeurIPS, 2021. — arXiv:2106.04426
-- A. Clark, D. de las Casas, A. Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
-- Z. Chi, L. Dong, S. Huang, D. Dai, S. Ma, B. Patra, S. Singhal, P. Bajaj, X. Song, F. Wei. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS, 2022. — arXiv:2204.09179
-- D. Dai, C. Deng, C. Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- T. Gale, D. Narayanan, C. Young, M. Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — arXiv:2211.15841
-- J. Puigcerver, C. Riquelme, B. Mustafa, N. Houlsby. *From Sparse to Soft Mixtures of Experts.* ICLR, 2024. — arXiv:2308.00951
-- Z. Chen, Y. Deng, Y. Wu, Q. Gu, Y. Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022.
-- N. Dikkala, N. Parulekar, et al. *On the Benefits of Learning to Route in Mixture-of-Experts Models.* EMNLP, 2023.
-- N. Muennighoff, L. Soldaini, D. Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Survey]** W. Cai, J. Jiang, F. Wang, J. Tang, S. Kim, J. Huang. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
+- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, Z. Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** L. Wang, H. Gao, C. Zhao, X. Sun, D. Dai. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — [arXiv:2408.15664](https://arxiv.org/abs/2408.15664)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** Y. Zhou, T. Lei, H. Liu, N. Du, Y. Huang, V. Zhao, A. Dai, Z. Chen, Q. Le, J. Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- B. Zoph, I. Bello, S. Kumar, N. Du, Y. Huang, J. Dean, N. Shazeer, W. Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- M. Lewis, S. Bhosale, T. Dettmers, N. Goyal, L. Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML, 2021. — [arXiv:2103.16716](https://arxiv.org/abs/2103.16716)
+- S. Roller, S. Sukhbaatar, A. Szlam, J. Weston. *Hash Layers For Large Sparse Models.* NeurIPS, 2021. — [arXiv:2106.04426](https://arxiv.org/abs/2106.04426)
+- A. Clark, D. de las Casas, A. Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- Z. Chi, L. Dong, S. Huang, D. Dai, S. Ma, B. Patra, S. Singhal, P. Bajaj, X. Song, F. Wei. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS, 2022. — [arXiv:2204.09179](https://arxiv.org/abs/2204.09179)
+- D. Dai, C. Deng, C. Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- T. Gale, D. Narayanan, C. Young, M. Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- J. Puigcerver, C. Riquelme, B. Mustafa, N. Houlsby. *From Sparse to Soft Mixtures of Experts.* ICLR, 2024. — [arXiv:2308.00951](https://arxiv.org/abs/2308.00951)
+- Z. Chen, Y. Deng, Y. Wu, Q. Gu, Y. Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- N. Dikkala, N. Parulekar, et al. *On the Benefits of Learning to Route in Mixture-of-Experts Models.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.583)
+- N. Muennighoff, L. Soldaini, D. Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Survey]** W. Cai, J. Jiang, F. Wang, J. Tang, S. Kim, J. Huang. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

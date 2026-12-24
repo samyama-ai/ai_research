@@ -4,10 +4,11 @@ title: "Cross-Lingual Membership Inference for Language Attribution"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Membership Inference for Language Attribution
@@ -91,6 +92,8 @@ Second, the null arm is unavailable off the shelf. A "non-member" Telugu documen
 - **Copyright-motivated translation attribution** — whether a publisher can show a *translated* edition was ingested. Legally salient in the EU AI Act transparency regime; no peer-reviewed method with calibrated error rates yet *(frontier — verify)*.
 - **Open pretraining corpora as testbeds** — OLMo/Dolma and Pythia/Pile provide document-level ground truth, but neither has enough non-English coverage to support per-language nulls.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Maini et al. (2024) on *TOFU: A Task of Fictitious Unlearning for LLMs* ([DOI](https://doi.org/10.52202/087200-0029)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train two 1.4B-parameter models on 100B tokens of a controlled multilingual mix (English, Spanish, Hindi, Telugu, Swahili). Insert 3,000 document families, each with human or high-quality translations in all five languages, under a randomized assignment: each family is included in exactly one language (600 families per language), and all other editions are held out. Duplication is fixed at 1, 4, and 16 copies (1,000 families each) to trace the memorization threshold.
@@ -101,19 +104,20 @@ Second, the null arm is unavailable off the shelf. A "non-member" Telugu documen
 
 ## 9. Key References
 
-- **[Foundational]** Reza Shokri, Marco Stronati, Congzheng Song, Vitaly Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — arXiv:1610.05820
-- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[SOTA]** Weijia Shi et al. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — arXiv:2310.16789
-- **[SOTA]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[SOTA]** Pratyush Maini, Hengrui Jia, Nicolas Papernot, Adam Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024. — arXiv:2406.06443
-- **[Critique]** Debeshee Das, Jie Zhang, Florian Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — arXiv:2406.16201
-- **[Method]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[Method]** Matthieu Meeus, Igor Shilov, Manuel Faysse, Yves-Alexandre de Montjoye. *Copyright Traps for Large Language Models.* ICML, 2024.
-- **[Memorization]** Kent K. Chang, Mackenzie Cramer, Sandeep Soni, David Bamman. *Speak, Memory: An Archaeology of Books Known to ChatGPT/GPT-4.* EMNLP, 2023. — arXiv:2305.00118
-- **[Multilingual]** Alexis Conneau et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020. — arXiv:1911.02116
-- **[Multilingual]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL, 2024. — arXiv:2402.10588
-- **[Survey/Audit]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL, 2022. — arXiv:2103.12028
+- **[Foundational]** Reza Shokri, Marco Stronati, Congzheng Song, Vitaly Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — [arXiv:1610.05820](https://arxiv.org/abs/1610.05820)
+- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA]** Weijia Shi et al. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[SOTA]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[SOTA]** Pratyush Maini, Hengrui Jia, Nicolas Papernot, Adam Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024. — [arXiv:2406.06443](https://arxiv.org/abs/2406.06443) — [DOI](https://doi.org/10.52202/079017-3941)
+- **[Critique]** Debeshee Das, Jie Zhang, Florian Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — [arXiv:2406.16201](https://arxiv.org/abs/2406.16201) — [DOI](https://doi.org/10.1109/spw67851.2025.00016)
+- **[Method]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[Method]** Matthieu Meeus, Igor Shilov, Manuel Faysse, Yves-Alexandre de Montjoye. *Copyright Traps for Large Language Models.* ICML, 2024 — [arXiv:2402.09363](https://arxiv.org/abs/2402.09363)
+- **[Memorization]** Kent K. Chang, Mackenzie Cramer, Sandeep Soni, David Bamman. *Speak, Memory: An Archaeology of Books Known to ChatGPT/GPT-4.* EMNLP, 2023. — [arXiv:2305.00118](https://arxiv.org/abs/2305.00118) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.453)
+- **[Multilingual]** Alexis Conneau et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Multilingual]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL, 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Survey/Audit]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL, 2022. — [arXiv:2103.12028](https://arxiv.org/abs/2103.12028) — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[SOTA]** Pratyush Maini, Zhili Feng, et al.. *TOFU: A Task of Fictitious Unlearning for LLMs.* 2024. — [DOI](https://doi.org/10.52202/087200-0029)
 
 ## 10. Worked Example
 

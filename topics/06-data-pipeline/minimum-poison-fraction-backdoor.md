@@ -4,10 +4,11 @@ title: "Minimum Poison Fraction for Persistent Backdoors"
 topic: 06-data-pipeline
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minimum Poison Fraction for Persistent Backdoors
@@ -97,6 +98,8 @@ Secondary, still binding: (i) the decision predicate is defined *after* post-tra
 - **Provenance rather than filtering.** C2PA-style content credentials, crawl-time domain trust, and snapshot integrity for Wikipedia/Common Crawl — accepting that detection at $\alpha \sim 10^{-6}$ is hopeless and moving the defense to ingestion.
 - **Certified-radius work at scale.** Attempts to make DPA-style partition aggregation tractable for LLM pre-training; still far from useful radii *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is $m^*$ constant in $N$, or constant in the poison-to-clean-trigger ratio?
@@ -108,21 +111,22 @@ Secondary, still binding: (i) the decision predicate is defined *after* post-tra
 
 ## 9. Key References
 
-- **[Foundational]** T. Gu, B. Dolan-Gavitt, S. Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — arXiv:1708.06733
-- **[Foundational]** B. Biggio, B. Nelson, P. Laskov. *Poisoning Attacks against Support Vector Machines.* ICML, 2012. — arXiv:1206.6389
-- **[SOTA]** Anthropic, UK AI Security Institute, and Alan Turing Institute. *Poisoning attacks on LLMs require a near-constant number of poison samples.* 2025.
-- **[SOTA]** Y. Zhang, J. Rando, I. Evtimov, J. Chi, E. M. Smith, N. Carlini, F. Tramèr, D. Ippolito. *Persistent Pre-training Poisoning of LLMs.* 2024. — arXiv:2410.13722
-- **[SOTA]** N. Carlini, M. Jagielski, C. A. Choquette-Choo, D. Paleka, W. Pearce, H. Anderson, A. Terzis, K. Thomas, F. Tramèr. *Poisoning Web-Scale Training Datasets is Practical.* IEEE S&P, 2024. — arXiv:2302.10149
-- **[SOTA]** A. Wan, E. Wallace, S. Shen, D. Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — arXiv:2305.00944
-- **[SOTA]** E. Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA]** S. Shan, W. Ding, J. Passananti, S. Wu, H. Zheng, B. Y. Zhao. *Nightshade: Prompt-Specific Poisoning Attacks on Text-to-Image Generative Models.* IEEE S&P, 2024.
-- **[Theory]** N. Manoj, A. Blum. *Excess Capacity and Backdoor Poisoning.* NeurIPS, 2021.
-- **[Theory]** S. Goldwasser, M. P. Kim, V. Vaikuntanathan, O. Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — arXiv:2204.06974
-- **[Theory]** J. Steinhardt, P. W. Koh, P. Liang. *Certified Defenses for Data Poisoning Attacks.* NeurIPS, 2017. — arXiv:1706.03691
-- **[Defense]** B. Tran, J. Li, A. Madry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — arXiv:1811.00636
-- **[Defense]** A. Levine, S. Feizi. *Deep Partition Aggregation: Provable Defenses against General Poisoning Attacks.* ICLR, 2021.
-- **[Survey]** A. E. Cinà et al. *Wild Patterns Reloaded: A Survey of Machine Learning Security against Training Data Poisoning.* ACM Computing Surveys, 2023.
-- **[Survey]** Y. Li, Y. Jiang, Z. Li, S.-T. Xia. *Backdoor Learning: A Survey.* IEEE TNNLS, 2022.
+- **[Foundational]** T. Gu, B. Dolan-Gavitt, S. Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — [arXiv:1708.06733](https://arxiv.org/abs/1708.06733)
+- **[Foundational]** B. Biggio, B. Nelson, P. Laskov. *Poisoning Attacks against Support Vector Machines.* ICML, 2012. — [arXiv:1206.6389](https://arxiv.org/abs/1206.6389)
+- **[SOTA]** Anthropic, UK AI Security Institute, and Alan Turing Institute. *Poisoning attacks on LLMs require a near-constant number of poison samples.* 2025 — [arXiv:2510.07192](https://arxiv.org/abs/2510.07192)
+- **[SOTA]** Y. Zhang, J. Rando, I. Evtimov, J. Chi, E. M. Smith, N. Carlini, F. Tramèr, D. Ippolito. *Persistent Pre-training Poisoning of LLMs.* 2024. — [arXiv:2410.13722](https://arxiv.org/abs/2410.13722)
+- **[SOTA]** N. Carlini, M. Jagielski, C. A. Choquette-Choo, D. Paleka, W. Pearce, H. Anderson, A. Terzis, K. Thomas, F. Tramèr. *Poisoning Web-Scale Training Datasets is Practical.* IEEE S&P, 2024. — [arXiv:2302.10149](https://arxiv.org/abs/2302.10149) — [DOI](https://doi.org/10.1109/sp54263.2024.00179)
+- **[SOTA]** A. Wan, E. Wallace, S. Shen, D. Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — [arXiv:2305.00944](https://arxiv.org/abs/2305.00944)
+- **[SOTA]** E. Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** S. Shan, W. Ding, J. Passananti, S. Wu, H. Zheng, B. Y. Zhao. *Nightshade: Prompt-Specific Poisoning Attacks on Text-to-Image Generative Models.* IEEE S&P, 2024 — [DOI](https://doi.org/10.1109/sp54263.2024.00207)
+- **[Theory]** N. Manoj, A. Blum. *Excess Capacity and Backdoor Poisoning.* NeurIPS, 2021 — [arXiv:2109.00685](https://arxiv.org/abs/2109.00685)
+- **[Theory]** S. Goldwasser, M. P. Kim, V. Vaikuntanathan, O. Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — [arXiv:2204.06974](https://arxiv.org/abs/2204.06974)
+- **[Theory]** J. Steinhardt, P. W. Koh, P. Liang. *Certified Defenses for Data Poisoning Attacks.* NeurIPS, 2017. — [arXiv:1706.03691](https://arxiv.org/abs/1706.03691)
+- **[Defense]** B. Tran, J. Li, A. Madry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — [arXiv:1811.00636](https://arxiv.org/abs/1811.00636)
+- **[Defense]** A. Levine, S. Feizi. *Deep Partition Aggregation: Provable Defenses against General Poisoning Attacks.* ICLR, 2021 — [arXiv:2006.14768](https://arxiv.org/abs/2006.14768)
+- **[Survey]** A. E. Cinà et al. *Wild Patterns Reloaded: A Survey of Machine Learning Security against Training Data Poisoning.* ACM Computing Surveys, 2023 — [DOI](https://doi.org/10.1145/3585385)
+- **[Survey]** Y. Li, Y. Jiang, Z. Li, S.-T. Xia. *Backdoor Learning: A Survey.* IEEE TNNLS, 2022 — [DOI](https://doi.org/10.1109/tnnls.2022.3182979)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

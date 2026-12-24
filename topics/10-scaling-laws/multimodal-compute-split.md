@@ -4,10 +4,11 @@ title: "Multimodal Compute Split"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multimodal Compute Split
@@ -102,6 +103,8 @@ Compute cost is real but secondary: a decisive grid is $\sim 10^{21}$–$10^{22}
 - **Open reproduction.** LAION / open-CLIP-lineage groups continue to publish reproducible contrastive scaling curves, which are the only multimodal scaling results with fully open data and code.
 - **Token-budget-aware VLMs.** Work on adaptive visual token counts moves $T_{\text{img}}$ from a fixed constant into the allocation variable, making $\alpha$ and $\beta$ non-separable. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the compute-optimal text/image data split $\alpha^\star$ move with compute?
@@ -113,19 +116,20 @@ Compute cost is real but secondary: a decisive grid is $\sim 10^{21}$–$10^{22}
 
 ## 9. Key References
 
-- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Tom Henighan, Jared Kaplan, Mor Katz, et al. *Scaling Laws for Autoregressive Generative Modeling.* 2020. — arXiv:2010.14701
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Armen Aghajanyan, Lili Yu, Alexis Conneau, et al. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — arXiv:2301.03728
-- **[SOTA]** Mehdi Cherti, Romain Beaumont, Ross Wightman, et al. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR, 2023. — arXiv:2212.07143
-- **[SOTA]** Ibrahim Alabdulmohsin, Xiaohua Zhai, Alexander Kolesnikov, Lucas Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023. — arXiv:2305.13035
-- **[SOTA]** Brandon McKinzie, Zhe Gan, Jean-Philippe Fauconnier, et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV, 2024. — arXiv:2403.09611
-- **[SOTA]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What Matters When Building Vision-Language Models?* NeurIPS, 2024. — arXiv:2405.02246
-- **[SOTA]** Mustafa Shukor, Enrico Fini, Victor Guilherme Turrisi da Costa, Matthieu Cord, Joshua Susskind, Alaaeldin El-Nouby. *Scaling Laws for Native Multimodal Models.* Apple, 2025. (identifier omitted — verify before citing)
-- **[Related]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Related]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[Related]** Xiaohua Zhai, Xiao Wang, Basil Mustafa, et al. *LiT: Zero-Shot Transfer with Locked-image Text Tuning.* CVPR, 2022. — arXiv:2111.07991
-- **[Survey]** Chameleon Team (FAIR at Meta). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
+- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Tom Henighan, Jared Kaplan, Mor Katz, et al. *Scaling Laws for Autoregressive Generative Modeling.* 2020. — [arXiv:2010.14701](https://arxiv.org/abs/2010.14701)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Armen Aghajanyan, Lili Yu, Alexis Conneau, et al. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — [arXiv:2301.03728](https://arxiv.org/abs/2301.03728)
+- **[SOTA]** Mehdi Cherti, Romain Beaumont, Ross Wightman, et al. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR, 2023. — [arXiv:2212.07143](https://arxiv.org/abs/2212.07143) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00276)
+- **[SOTA]** Ibrahim Alabdulmohsin, Xiaohua Zhai, Alexander Kolesnikov, Lucas Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023. — [arXiv:2305.13035](https://arxiv.org/abs/2305.13035) — [DOI](https://doi.org/10.52202/075280-0722)
+- **[SOTA]** Brandon McKinzie, Zhe Gan, Jean-Philippe Fauconnier, et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV, 2024. — [arXiv:2403.09611](https://arxiv.org/abs/2403.09611)
+- **[SOTA]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What Matters When Building Vision-Language Models?* NeurIPS, 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[SOTA]** Mustafa Shukor, Enrico Fini, Victor Guilherme Turrisi da Costa, Matthieu Cord, Joshua Susskind, Alaaeldin El-Nouby. *Scaling Laws for Native Multimodal Models.* Apple, 2025. (identifier omitted — verify before citing) — [DOI](https://doi.org/10.1109/iccv51701.2025.00009)
+- **[Related]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Related]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[Related]** Xiaohua Zhai, Xiao Wang, Basil Mustafa, et al. *LiT: Zero-Shot Transfer with Locked-image Text Tuning.* CVPR, 2022. — [arXiv:2111.07991](https://arxiv.org/abs/2111.07991) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01759)
+- **[Survey]** Chameleon Team (FAIR at Meta). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Low-Precision Accumulation Error Bounds for Long Reductions"
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Precision Accumulation Error Bounds for Long Reductions
@@ -117,22 +118,22 @@ The specific obstruction is **absent ground truth at the hardware level combined
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM J. Sci. Comput. 14(4), 1993.
-- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. (Ch. 4, summation.)
-- **[Foundational]** William Kahan. *Further Remarks on Reducing Truncation Errors.* Communications of the ACM 8(1), 1965.
-- **[Foundational]** Takeshi Ogita, Siegfried M. Rump, Shin'ichi Oishi. *Accurate Sum and Dot Product.* SIAM J. Sci. Comput. 26(6), 2005.
-- **[SOTA — theory]** Nicholas J. Higham, Théo Mary. *A New Approach to Probabilistic Rounding Error Analysis.* SIAM J. Sci. Comput. 41(5), 2019.
-- **[SOTA — theory]** Michael P. Connolly, Nicholas J. Higham, Théo Mary. *Stochastic Rounding and Its Probabilistic Backward Error Analysis.* SIAM J. Matrix Anal. Appl. 42(3), 2021.
-- **[SOTA — theory]** Pierre Blanchard, Nicholas J. Higham, Théo Mary. *A Class of Fast and Accurate Summation Algorithms.* SIAM J. Sci. Comput. 42(3), 2020.
-- **[SOTA — hardware model]** Pierre Blanchard, Nicholas J. Higham, Florent Lopez, Théo Mary, Srikara Pranesh. *Mixed Precision Block Fused Multiply-Add: Error Analysis and Application to GPU Tensor Cores.* SIAM J. Sci. Comput. 42(3), 2020.
-- **[SOTA — measurement]** Massimiliano Fasi, Nicholas J. Higham, Mantas Mikaitis, Srikara Pranesh. *Numerical Behavior of NVIDIA Tensor Cores.* PeerJ Computer Science 7:e330, 2021.
-- **[SOTA — systems]** Naigang Wang, Jungwook Choi, Daniel Brand, Chia-Yu Chen, Kailash Gopalakrishnan. *Training Deep Neural Networks with 8-bit Floating Point Numbers.* NeurIPS 2018.
-- **[SOTA — systems]** Paulius Micikevicius et al. *Mixed Precision Training.* ICLR 2018 — arXiv:1710.03740.
-- **[SOTA — systems]** Paulius Micikevicius et al. *FP8 Formats for Deep Learning.* 2022 — arXiv:2209.05433.
-- **[SOTA — systems]** Hiroyuki Ootomo, Rio Yokota. *Recovering Single Precision Accuracy from Tensor Cores While Surpassing the FP32 Theoretical Peak Performance.* Int. J. High Performance Computing Applications 36(4), 2022.
-- **[Related]** James Demmel, Hong Diep Nguyen. *Parallel Reproducible Summation.* IEEE Transactions on Computers 64(7), 2015.
-- **[Related]** Alicia Golden et al. *Is Flash Attention Stable?* 2024 — arXiv:2405.02803.
-- **[Survey]** Ahmad Abdelfattah et al. *A Survey of Numerical Linear Algebra Methods Utilizing Mixed-Precision Arithmetic.* Int. J. High Performance Computing Applications 35(4), 2021.
+- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM J. Sci. Comput. 14(4), 1993 — [DOI](https://doi.org/10.1137/0914050)
+- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. (Ch. 4, summation.) — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[Foundational]** William Kahan. *Further Remarks on Reducing Truncation Errors.* Communications of the ACM 8(1), 1965 — [DOI](https://doi.org/10.1145/363707.363723)
+- **[Foundational]** Takeshi Ogita, Siegfried M. Rump, Shin'ichi Oishi. *Accurate Sum and Dot Product.* SIAM J. Sci. Comput. 26(6), 2005 — [DOI](https://doi.org/10.1137/030601818)
+- **[SOTA — theory]** Nicholas J. Higham, Théo Mary. *A New Approach to Probabilistic Rounding Error Analysis.* SIAM J. Sci. Comput. 41(5), 2019 — [DOI](https://doi.org/10.1137/18m1226312)
+- **[SOTA — theory]** Michael P. Connolly, Nicholas J. Higham, Théo Mary. *Stochastic Rounding and Its Probabilistic Backward Error Analysis.* SIAM J. Matrix Anal. Appl. 42(3), 2021 — [DOI](https://doi.org/10.1137/20m1334796)
+- **[SOTA — theory]** Pierre Blanchard, Nicholas J. Higham, Théo Mary. *A Class of Fast and Accurate Summation Algorithms.* SIAM J. Sci. Comput. 42(3), 2020 — [DOI](https://doi.org/10.1137/19m1257780)
+- **[SOTA — hardware model]** Pierre Blanchard, Nicholas J. Higham, Florent Lopez, Théo Mary, Srikara Pranesh. *Mixed Precision Block Fused Multiply-Add: Error Analysis and Application to GPU Tensor Cores.* SIAM J. Sci. Comput. 42(3), 2020 — [DOI](https://doi.org/10.1137/19m1289546)
+- **[SOTA — measurement]** Massimiliano Fasi, Nicholas J. Higham, Mantas Mikaitis, Srikara Pranesh. *Numerical Behavior of NVIDIA Tensor Cores.* PeerJ Computer Science 7:e330, 2021 — [DOI](https://doi.org/10.7717/peerj-cs.330)
+- **[SOTA — systems]** Naigang Wang, Jungwook Choi, Daniel Brand, Chia-Yu Chen, Kailash Gopalakrishnan. *Training Deep Neural Networks with 8-bit Floating Point Numbers.* NeurIPS 2018 — [arXiv:1812.08011](https://arxiv.org/abs/1812.08011)
+- **[SOTA — systems]** Paulius Micikevicius et al. *Mixed Precision Training.* ICLR 2018 — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740).
+- **[SOTA — systems]** Paulius Micikevicius et al. *FP8 Formats for Deep Learning.* 2022 — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433).
+- **[SOTA — systems]** Hiroyuki Ootomo, Rio Yokota. *Recovering Single Precision Accuracy from Tensor Cores While Surpassing the FP32 Theoretical Peak Performance.* Int. J. High Performance Computing Applications 36(4), 2022 — [DOI](https://doi.org/10.1177/10943420221090256)
+- **[Related]** James Demmel, Hong Diep Nguyen. *Parallel Reproducible Summation.* IEEE Transactions on Computers 64(7), 2015 — [DOI](https://doi.org/10.1109/tc.2014.2345391)
+- **[Related]** Alicia Golden et al. *Is Flash Attention Stable?* 2024 — [arXiv:2405.02803](https://arxiv.org/abs/2405.02803).
+- **[Survey]** Ahmad Abdelfattah et al. *A Survey of Numerical Linear Algebra Methods Utilizing Mixed-Precision Arithmetic.* Int. J. High Performance Computing Applications 35(4), 2021 — [DOI](https://doi.org/10.1177/10943420211003313)
 
 ## 10. Worked Example
 

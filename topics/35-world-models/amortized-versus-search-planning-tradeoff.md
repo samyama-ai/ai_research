@@ -4,10 +4,11 @@ title: "Amortized versus Search-Based Planning Tradeoff"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Amortized versus Search-Based Planning Tradeoff
@@ -92,6 +93,8 @@ Add the base cost: a three-decade 2-D sweep at Atari scale is $\mathcal{O}(10^2)
 - **Search-trace distillation.** Meta FAIR (Searchformer line) and follow-ups on distilling A\*/MCTS traces into sequence models.
 - **Adaptive compute allocation** — process-reward-model-guided budget selection per problem; DeepMind and academic groups. Mostly LLM-side. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Two-domain, FLOP-and-latency-matched exchange-rate sweep.**
@@ -103,23 +106,24 @@ Add the base cost: a three-decade 2-D sweep at Atari scale is $\mathcal{O}(10^2)
 
 ## 9. Key References
 
-- **[Foundational]** R. S. Sutton. *Integrated architectures for learning, planning, and reacting based on approximating dynamic programming.* ICML, 1990.
-- **[Foundational]** T. Anthony, Z. Tian, D. Barber. *Thinking Fast and Slow with Deep Learning and Tree Search.* NeurIPS, 2017. — arXiv:1705.08439
-- **[Foundational]** D. Silver et al. *Mastering the game of Go without human knowledge.* Nature 550, 2017.
-- **[SOTA]** J. Schrittwieser et al. *Mastering Atari, Go, chess and shogi by planning with a learned model.* Nature 588, 2020. — arXiv:1911.08265
-- **[SOTA]** J. B. Hamrick et al. *On the role of planning in model-based deep reinforcement learning.* ICLR, 2021. — arXiv:2011.04021
-- **[SOTA]** A. L. Jones. *Scaling Scaling Laws with Board Games.* 2021. — arXiv:2104.03113
-- **[SOTA]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024.
-- **[SOTA]** L. Lehnert et al. *Beyond A\*: Better Planning with Transformers via Search Dynamics Bootstrapping.* COLM, 2024.
-- **[Theory]** J.-B. Grill et al. *Monte-Carlo Tree Search as Regularized Policy Optimization.* ICML, 2020.
-- **[Theory]** G. Bachmann, V. Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML, 2024.
-- **[Empirical]** A. Guez et al. *An Investigation of Model-Free Planning.* ICML, 2019.
-- **[Empirical]** T. Hubert et al. *Learning and Planning in Complex Action Spaces.* ICML, 2021.
-- **[Empirical]** K. Chua, R. Calandra, R. McAllister, S. Levine. *Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models.* NeurIPS, 2018.
-- **[Survey/Critique]** K. Valmeekam et al. *PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change.* NeurIPS Datasets & Benchmarks, 2023.
-- **[Survey/Critique]** I. Momennejad et al. *Evaluating Cognitive Maps and Planning in Large Language Models with CogEval.* NeurIPS, 2023.
-- **[SOTA]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025.
+- **[Foundational]** R. S. Sutton. *Integrated architectures for learning, planning, and reacting based on approximating dynamic programming.* ICML, 1990 — [DOI](https://doi.org/10.1016/b978-1-55860-141-3.50030-4)
+- **[Foundational]** T. Anthony, Z. Tian, D. Barber. *Thinking Fast and Slow with Deep Learning and Tree Search.* NeurIPS, 2017. — [arXiv:1705.08439](https://arxiv.org/abs/1705.08439)
+- **[Foundational]** D. Silver et al. *Mastering the game of Go without human knowledge.* Nature 550, 2017 — [DOI](https://doi.org/10.1038/nature24270)
+- **[SOTA]** J. Schrittwieser et al. *Mastering Atari, Go, chess and shogi by planning with a learned model.* Nature 588, 2020. — [arXiv:1911.08265](https://arxiv.org/abs/1911.08265) — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- **[SOTA]** J. B. Hamrick et al. *On the role of planning in model-based deep reinforcement learning.* ICLR, 2021. — [arXiv:2011.04021](https://arxiv.org/abs/2011.04021)
+- **[SOTA]** A. L. Jones. *Scaling Scaling Laws with Board Games.* 2021. — [arXiv:2104.03113](https://arxiv.org/abs/2104.03113)
+- **[SOTA]** C. Snell, J. Lee, K. Xu, A. Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024 — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
+- **[SOTA]** L. Lehnert et al. *Beyond A\*: Better Planning with Transformers via Search Dynamics Bootstrapping.* COLM, 2024 — [arXiv:2402.14083](https://arxiv.org/abs/2402.14083)
+- **[Theory]** J.-B. Grill et al. *Monte-Carlo Tree Search as Regularized Policy Optimization.* ICML, 2020 — [arXiv:2007.12509](https://arxiv.org/abs/2007.12509)
+- **[Theory]** G. Bachmann, V. Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML, 2024 — [arXiv:2403.06963](https://arxiv.org/abs/2403.06963)
+- **[Empirical]** A. Guez et al. *An Investigation of Model-Free Planning.* ICML, 2019 — [arXiv:1901.03559](https://arxiv.org/abs/1901.03559)
+- **[Empirical]** T. Hubert et al. *Learning and Planning in Complex Action Spaces.* ICML, 2021 — [arXiv:2104.06303](https://arxiv.org/abs/2104.06303)
+- **[Empirical]** K. Chua, R. Calandra, R. McAllister, S. Levine. *Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models.* NeurIPS, 2018 — [arXiv:1805.12114](https://arxiv.org/abs/1805.12114)
+- **[Survey/Critique]** K. Valmeekam et al. *PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-1693)
+- **[Survey/Critique]** I. Momennejad et al. *Evaluating Cognitive Maps and Planning in Large Language Models with CogEval.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3056)
+- **[SOTA]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Compute-Optimal Audio Token Rate"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Audio Token Rate
@@ -100,6 +101,8 @@ The specific obstruction is **confounded measurement plus a data–rate coupling
 - **Scaling laws for speech and interleaved speech-text.** Cuervo & Marxer; Hebrew University (Maimon, Adi) on interleaved scaling. Adding $R$ as a third axis is the obvious next paper. *(frontier — verify)*
 - **Codec benchmarking.** Codec-SUPERB and DASB (Discrete Audio and Speech Benchmark, Interspeech 2024) standardize downstream probes across tokenizers, which is the precondition for a rate sweep; neither yet fixes training compute.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)).
+
 ## 8. Concrete Next Experiment
 
 **Build one tokenizer family, vary only $f$.** Train five RVQ codecs on the same 60k h (Libri-Light), same encoder architecture and parameter count, same $Q=4$, same $V=2048$, differing only in decimation stride: $f \in \{6.25, 12.5, 25, 50, 100\}$ Hz, i.e. $R \in \{25, 50, 100, 200, 400\}$ tokens/s. Report $\Delta$ (ASR-WER on resynthesis) for each — arms whose $\Delta$ differs by more than 1 WER point are excluded rather than adjusted.
@@ -112,23 +115,24 @@ The specific obstruction is **confounded measurement plus a data–rate coupling
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan, J. et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Lakhotia, K. et al. *On Generative Spoken Language Modeling from Raw Audio.* TACL 9, 2021.
-- **[Foundational]** Hsu, W.-N. et al. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP, 2021. — arXiv:2106.07447
-- **[SOTA]** Cuervo, S. and Marxer, R. *Scaling Properties of Speech Language Models.* EMNLP, 2024. — arXiv:2404.00685
-- **[SOTA]** Défossez, A. et al. *Moshi: a speech-text foundation model for real-time dialogue.* 2024. — arXiv:2410.00037
-- **[SOTA]** Parker, J. D. et al. *Scaling Transformers for Low-Bitrate High-Quality Speech Coding.* ICLR, 2025.
-- **[SOTA]** Ji, S. et al. *WavTokenizer: an Efficient Acoustic Discrete Codec Tokenizer for Audio Language Modeling.* ICLR, 2025.
-- **[SOTA]** Baade, A. et al. *SyllableLM: Learning Coarse Semantic Units for Speech Language Models.* ICLR, 2025.
-- **[SOTA]** Zhang, X. et al. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024. — arXiv:2308.16692
-- **[SOTA]** Kumar, R. et al. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — arXiv:2306.06546
-- **[SOTA]** Défossez, A. et al. *High Fidelity Neural Audio Compression.* TMLR, 2023. — arXiv:2210.13438
-- **[SOTA]** Zeghidour, N. et al. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2021. — arXiv:2107.03312
-- **[SOTA]** Borsos, Z. et al. *AudioLM: a Language Modeling Approach to Audio Generation.* IEEE/ACM TASLP, 2023. — arXiv:2209.03143
-- **[Context]** Coupé, C., Oh, Y., Dediu, D., Pellegrino, F. *Different languages, similar encoding efficiency: comparable information rates across the human communicative niche.* Science Advances 5(9), 2019.
-- **[Survey]** Mousavi, P. et al. *DASB — Discrete Audio and Speech Benchmark.* Interspeech, 2024.
-- **[Survey]** Cui, W. et al. *Recent Advances in Speech Language Models: A Survey.* 2024.
+- **[Foundational]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan, J. et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Lakhotia, K. et al. *On Generative Spoken Language Modeling from Raw Audio.* TACL 9, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00430)
+- **[Foundational]** Hsu, W.-N. et al. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP, 2021. — [arXiv:2106.07447](https://arxiv.org/abs/2106.07447) — [DOI](https://doi.org/10.1109/taslp.2021.3122291)
+- **[SOTA]** Cuervo, S. and Marxer, R. *Scaling Properties of Speech Language Models.* EMNLP, 2024. — [arXiv:2404.00685](https://arxiv.org/abs/2404.00685) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.21)
+- **[SOTA]** Défossez, A. et al. *Moshi: a speech-text foundation model for real-time dialogue.* 2024. — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[SOTA]** Parker, J. D. et al. *Scaling Transformers for Low-Bitrate High-Quality Speech Coding.* ICLR, 2025 — [arXiv:2411.19842](https://arxiv.org/abs/2411.19842)
+- **[SOTA]** Ji, S. et al. *WavTokenizer: an Efficient Acoustic Discrete Codec Tokenizer for Audio Language Modeling.* ICLR, 2025 — [arXiv:2408.16532](https://arxiv.org/abs/2408.16532)
+- **[SOTA]** Baade, A. et al. *SyllableLM: Learning Coarse Semantic Units for Speech Language Models.* ICLR, 2025 — [arXiv:2410.04029](https://arxiv.org/abs/2410.04029)
+- **[SOTA]** Zhang, X. et al. *SpeechTokenizer: Unified Speech Tokenizer for Speech Language Models.* ICLR, 2024. — [arXiv:2308.16692](https://arxiv.org/abs/2308.16692)
+- **[SOTA]** Kumar, R. et al. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023. — [arXiv:2306.06546](https://arxiv.org/abs/2306.06546) — [DOI](https://doi.org/10.52202/075280-1214)
+- **[SOTA]** Défossez, A. et al. *High Fidelity Neural Audio Compression.* TMLR, 2023. — [arXiv:2210.13438](https://arxiv.org/abs/2210.13438)
+- **[SOTA]** Zeghidour, N. et al. *SoundStream: An End-to-End Neural Audio Codec.* IEEE/ACM TASLP, 2021. — [arXiv:2107.03312](https://arxiv.org/abs/2107.03312) — [DOI](https://doi.org/10.1109/taslp.2021.3129994)
+- **[SOTA]** Borsos, Z. et al. *AudioLM: a Language Modeling Approach to Audio Generation.* IEEE/ACM TASLP, 2023. — [arXiv:2209.03143](https://arxiv.org/abs/2209.03143) — [DOI](https://doi.org/10.1109/taslp.2023.3288409)
+- **[Context]** Coupé, C., Oh, Y., Dediu, D., Pellegrino, F. *Different languages, similar encoding efficiency: comparable information rates across the human communicative niche.* Science Advances 5(9), 2019 — [DOI](https://doi.org/10.1126/sciadv.aaw2594)
+- **[Survey]** Mousavi, P. et al. *DASB — Discrete Audio and Speech Benchmark.* Interspeech, 2024 — [arXiv:2406.14294](https://arxiv.org/abs/2406.14294)
+- **[Survey]** Cui, W. et al. *Recent Advances in Speech Language Models: A Survey.* 2024 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.682)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
 
 ## 10. Worked Example
 

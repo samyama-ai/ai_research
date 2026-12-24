@@ -4,10 +4,11 @@ title: "Generator-Verifier Gap Scaling"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generator-Verifier Gap Scaling
@@ -96,6 +97,8 @@ Secondary: cost. A clean $3\times3\times$($n$ up to $10^4$) grid on contaminatio
 - **Theory of sharpening and self-improvement**: MIT/Microsoft Research (Foster, Huang, Krishnamurthy).
 - *(frontier — verify)* Reports that RL-trained long-CoT models internalise verification, shrinking the external-verifier gap on math while leaving it wide on open-ended and agentic tasks. Consistent with public leaderboard behaviour but not established by a controlled ablation.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three generator sizes spanning $\sim30\times$ compute (e.g. 1B, 8B, 70B from one open family, identical data recipe) $\times$ three verifier sizes (1B, 8B, 70B ORM/PRM trained on identical labels) $\times$ $n \in \{1,10,10^2,10^3,10^4\}$. Task set: 400 problems released after every model's cutoff — recent olympiad/Putnam-style problems plus code tasks with author-written hidden suites — so contamination is ruled out by construction.
@@ -108,18 +111,20 @@ Secondary: cost. A clean $3\times3\times$($n$ up to $10^4$) grid on contaminatio
 
 ## 9. Key References
 
-- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Wang, Wei, Schuurmans, et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
-- **[SOTA]** Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- **[SOTA]** Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Setlur, Nagpal, Fisch, et al. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — arXiv:2410.08146
-- **[Negative result]** Stroebl, Kapoor, Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Negative result]** Huang, Chen, Mishra, et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — arXiv:2310.01798
-- **[Theory]** Huang, Geuter, Foster, Krishnamurthy, et al. *Self-Improvement in Language Models: The Sharpening Mechanism.* ICLR 2025. — arXiv:2412.01951
-- **[Measurement]** Song, Zhang, et al. *Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models.* ICLR 2025. — arXiv:2412.02674
-- **[Allocation]** Singhi, et al. *When To Solve, When To Verify: Compute-Optimal Problem Solving and Generative Verification for LLM Reasoning.* 2025. — arXiv:2504.01005
-- **[Systems]** Chen, Zaharia, Zou. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS 2024. — arXiv:2403.02419
+- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Wang, Wei, Schuurmans, et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Setlur, Nagpal, Fisch, et al. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[Negative result]** Stroebl, Kapoor, Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Negative result]** Huang, Chen, Mishra, et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Theory]** Huang, Geuter, Foster, Krishnamurthy, et al. *Self-Improvement in Language Models: The Sharpening Mechanism.* ICLR 2025. — [arXiv:2412.01951](https://arxiv.org/abs/2412.01951)
+- **[Measurement]** Song, Zhang, et al. *Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models.* ICLR 2025. — [arXiv:2412.02674](https://arxiv.org/abs/2412.02674)
+- **[Allocation]** Singhi, et al. *When To Solve, When To Verify: Compute-Optimal Problem Solving and Generative Verification for LLM Reasoning.* 2025. — [arXiv:2504.01005](https://arxiv.org/abs/2504.01005)
+- **[Systems]** Chen, Zaharia, Zou. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS 2024. — [arXiv:2403.02419](https://arxiv.org/abs/2403.02419)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

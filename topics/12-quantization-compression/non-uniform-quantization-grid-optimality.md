@@ -4,10 +4,11 @@ title: "Non-Uniform Quantization Grid Optimality"
 topic: 12-quantization-compression
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Non-Uniform Quantization Grid Optimality
@@ -93,6 +94,8 @@ Second obstruction: **absent ground truth for the source**. There is no agreed m
 - **Microscaling (MX) formats.** OCP MX spec (Rouhani et al., 2023) fixes a shared power-of-two scale per 32-element block with FP4/FP6/FP8 elements — a hardware-blessed *mildly* non-uniform grid, now in Blackwell-class silicon. This makes the practical comparison "MXFP4 vs INT4 at matched hardware", not "arbitrary codebook vs uniform".
 - **Loss-aware codebook learning.** Learning $\mathcal{C}$ by straight-through gradient on a calibration objective rather than k-means on weights. Reported gains are small and not independently reproduced. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At matched $\bar b$ and matched rounding, how much perplexity does grid shape buy, and does rotation eliminate it?
@@ -107,24 +110,26 @@ Second obstruction: **absent ground truth for the source**. There is no agreed m
 
 ## 9. Key References
 
-- **[Foundational]** J. Max. *Quantizing for Minimum Distortion.* IRE Transactions on Information Theory, 1960.
+- **[Foundational]** J. Max. *Quantizing for Minimum Distortion.* IRE Transactions on Information Theory, 1960 — [DOI](https://doi.org/10.1109/tit.1960.1057548)
 - **[Foundational]** S. P. Lloyd. *Least Squares Quantization in PCM.* IEEE Transactions on Information Theory, 1982 (written 1957).
-- **[Foundational]** W. R. Bennett. *Spectra of Quantized Signals.* Bell System Technical Journal, 1948.
-- **[Foundational]** H. Gish, J. N. Pierce. *Asymptotically Efficient Quantizing.* IEEE Transactions on Information Theory, 1968.
-- **[Foundational]** P. Zador. *Asymptotic Quantization Error of Continuous Signals and the Quantization Dimension.* IEEE Transactions on Information Theory, 1982.
-- **[Survey]** A. Gersho, R. M. Gray. *Vector Quantization and Signal Compression.* Kluwer, 1992.
-- **[Foundational]** S. Han, H. Mao, W. J. Dally. *Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding.* ICLR, 2016. — arXiv:1510.00149
-- **[SOTA]** Y. Li, X. Dong, W. Wang. *Additive Powers-of-Two Quantization: An Efficient Non-uniform Discretization for Neural Networks.* ICLR, 2020. — arXiv:1909.13144
-- **[SOTA]** T. Dettmers, A. Pagnoni, A. Holtzman, L. Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** D. Yoshida. *NF4 Isn't Information Theoretically Optimal (and that's Good).* 2023. — arXiv:2306.06965
-- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** S. Kim, C. Hooper, A. Gholami, et al. *SqueezeLLM: Dense-and-Sparse Quantization.* ICML, 2024. — arXiv:2306.07629
-- **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — arXiv:2402.04396
-- **[SOTA]** A. Tseng, Q. Sun, D. Hou, C. De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS, 2024. — arXiv:2406.11235
-- **[SOTA]** V. Egiazarian, A. Panferov, D. Kuznedelev, et al. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — arXiv:2401.06118
-- **[SOTA]** J. Lin, J. Tang, H. Tang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** S. Ashkboos, A. Mohtashami, M. Croci, et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
+- **[Foundational]** W. R. Bennett. *Spectra of Quantized Signals.* Bell System Technical Journal, 1948 — [DOI](https://doi.org/10.1002/j.1538-7305.1948.tb01340.x)
+- **[Foundational]** H. Gish, J. N. Pierce. *Asymptotically Efficient Quantizing.* IEEE Transactions on Information Theory, 1968 — [DOI](https://doi.org/10.1109/tit.1968.1054193)
+- **[Foundational]** P. Zador. *Asymptotic Quantization Error of Continuous Signals and the Quantization Dimension.* IEEE Transactions on Information Theory, 1982 — [DOI](https://doi.org/10.1109/tit.1982.1056490)
+- **[Survey]** A. Gersho, R. M. Gray. *Vector Quantization and Signal Compression.* Kluwer, 1992 — [DOI](https://doi.org/10.1007/978-1-4615-3626-0)
+- **[Foundational]** S. Han, H. Mao, W. J. Dally. *Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding.* ICLR, 2016. — [arXiv:1510.00149](https://arxiv.org/abs/1510.00149)
+- **[SOTA]** Y. Li, X. Dong, W. Wang. *Additive Powers-of-Two Quantization: An Efficient Non-uniform Discretization for Neural Networks.* ICLR, 2020. — [arXiv:1909.13144](https://arxiv.org/abs/1909.13144)
+- **[SOTA]** T. Dettmers, A. Pagnoni, A. Holtzman, L. Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** D. Yoshida. *NF4 Isn't Information Theoretically Optimal (and that's Good).* 2023. — [arXiv:2306.06965](https://arxiv.org/abs/2306.06965)
+- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** S. Kim, C. Hooper, A. Gholami, et al. *SqueezeLLM: Dense-and-Sparse Quantization.* ICML, 2024. — [arXiv:2306.07629](https://arxiv.org/abs/2306.07629)
+- **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[SOTA]** A. Tseng, Q. Sun, D. Hou, C. De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS, 2024. — [arXiv:2406.11235](https://arxiv.org/abs/2406.11235) — [DOI](https://doi.org/10.52202/079017-1904)
+- **[SOTA]** V. Egiazarian, A. Panferov, D. Kuznedelev, et al. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — [arXiv:2401.06118](https://arxiv.org/abs/2401.06118)
+- **[SOTA]** J. Lin, J. Tang, H. Tang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** S. Ashkboos, A. Mohtashami, M. Croci, et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

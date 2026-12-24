@@ -4,10 +4,11 @@ title: "Exact Equivalence of Paged and Contiguous Attention"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Equivalence of Paged and Contiguous Attention
@@ -101,6 +102,8 @@ Second obstruction: **confounded measurement**. The paged/contiguous difference 
 - **RL/training-inference mismatch.** The strongest current motivation: on-policy RL requires the sampler's log-probs to match the trainer's. Divergence here is a silent off-policy bias. Several groups report that batch-invariant sampling removes a measured KL gap between sampler and trainer *(frontier — verify)*.
 - **Verification.** Nothing published applies formal FP verification (interval arithmetic, or an SMT-backed ULP bound) to an attention kernel. This is the open lane.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Hsieh et al. (2024) on *RULER: What’s the Real Context Size of Your Long-Context Language Models?* ([DOI](https://doi.org/10.52202/087200-0102)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B-Instruct, bf16 weights, fp32 attention accumulation, single H100 80GB. 2,000 prompts from a mixed pool (1,000 short-context $\le$ 512 tokens, 1,000 long-context 8k–32k), greedy decoding, $T = 512$ tokens each.
@@ -119,15 +122,17 @@ Second obstruction: **confounded measurement**. The paged/contiguous difference 
 
 ## 9. Key References
 
-- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Foundational]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[Foundational]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, 2025.
-- **[SOTA]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision.* NeurIPS, 2024. — arXiv:2407.08608
-- **[SOTA]** Zihao Ye, Lequn Chen, Ruihang Lai, Wuwei Lin, Yineng Zhang, et al. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving.* MLSys, 2025. — arXiv:2501.01005
-- **[Empirical]** Berk Atil, Alexa Chittams, Liseng Fu, Ferhan Ture, Lixinyu Xu, Breck Baldwin. *LLM Stability: A Detailed Analysis with Some Surprises.* 2024. — arXiv:2408.04667
-- **[Survey]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms.* SIAM, 2nd ed., 2002. — Ch. 4, summation error bounds.
-- **[Related]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — arXiv:2312.07104
+- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Foundational]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[Foundational]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, 2025 — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[SOTA]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision.* NeurIPS, 2024. — [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) — [DOI](https://doi.org/10.52202/079017-2193)
+- **[SOTA]** Zihao Ye, Lequn Chen, Ruihang Lai, Wuwei Lin, Yineng Zhang, et al. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving.* MLSys, 2025. — [arXiv:2501.01005](https://arxiv.org/abs/2501.01005)
+- **[Empirical]** Berk Atil, Alexa Chittams, Liseng Fu, Ferhan Ture, Lixinyu Xu, Breck Baldwin. *LLM Stability: A Detailed Analysis with Some Surprises.* 2024. — [arXiv:2408.04667](https://arxiv.org/abs/2408.04667)
+- **[Survey]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms.* SIAM, 2nd ed., 2002. — Ch. 4, summation error bounds — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[Related]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — [arXiv:2312.07104](https://arxiv.org/abs/2312.07104) — [DOI](https://doi.org/10.52202/079017-2000)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, et al.. *RULER: What’s the Real Context Size of Your Long-Context Language Models?.* 2024. — [DOI](https://doi.org/10.52202/087200-0102)
 
 ## 10. Worked Example
 

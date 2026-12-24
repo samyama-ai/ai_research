@@ -4,10 +4,11 @@ title: "Compression Effects on Memorized Training Data"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compression Effects on Memorized Training Data
@@ -95,6 +96,8 @@ The obstruction is **confounded measurement plus absent counterfactual**, not co
 - **Attacks that survive perturbation.** Divergence and n-gram-approximate extraction (Nasr et al., 2023) are precisely the attacks quantization is least likely to blunt.
 - *(frontier — verify)* Quantization interacting with unlearning certificates: whether a compressed model retains a signal that an unlearning procedure certified as removed.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pythia 6.9B (deduped and non-deduped checkpoints, both public, both with the exact Pile training order available).
@@ -117,23 +120,25 @@ Cost: extraction over $10^5$ probes $\times$ 8 model variants $\approx$ 1–2k A
 
 ## 9. Key References
 
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — arXiv:2008.03703
-- **[Foundational]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[SOTA — measurement]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA — attack]** Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
-- **[SOTA — attack]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[SOTA — compression]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA — compression]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — arXiv:2301.00774
-- **[SOTA — compression]** Mingjie Sun, Zhuang Liu, Anna Bair, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models (Wanda).* ICLR, 2024. — arXiv:2306.11695
-- **[SOTA — compression]** Tim Dettmers, Luke Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Evaluation]** Ajay Jaiswal et al. *Compressing LLMs: The Truth is Rarely Pure and Never Simple.* ICLR, 2024. — arXiv:2310.01382
-- **[Mitigation]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- **[Mitigation]** Abhimanyu Hans et al. *Be like a Goldfish, Don't Memorize! Mitigating Memorization in Generative LLMs.* NeurIPS, 2024. — arXiv:2406.10209
-- **[Context]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- **[Context]** Matthew Jagielski et al. *Measuring Forgetting of Memorized Training Examples.* ICLR, 2023. — arXiv:2207.00099
-- **[Context]** Daphne Ippolito et al. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — arXiv:2210.17546
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[Foundational]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[SOTA — measurement]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA — attack]** Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[SOTA — attack]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA — compression]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA — compression]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[SOTA — compression]** Mingjie Sun, Zhuang Liu, Anna Bair, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models (Wanda).* ICLR, 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[SOTA — compression]** Tim Dettmers, Luke Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Evaluation]** Ajay Jaiswal et al. *Compressing LLMs: The Truth is Rarely Pure and Never Simple.* ICLR, 2024. — [arXiv:2310.01382](https://arxiv.org/abs/2310.01382)
+- **[Mitigation]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Mitigation]** Abhimanyu Hans et al. *Be like a Goldfish, Don't Memorize! Mitigating Memorization in Generative LLMs.* NeurIPS, 2024. — [arXiv:2406.10209](https://arxiv.org/abs/2406.10209) — [DOI](https://doi.org/10.52202/079017-0757)
+- **[Context]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- **[Context]** Matthew Jagielski et al. *Measuring Forgetting of Memorized Training Examples.* ICLR, 2023. — [arXiv:2207.00099](https://arxiv.org/abs/2207.00099)
+- **[Context]** Daphne Ippolito et al. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — [arXiv:2210.17546](https://arxiv.org/abs/2210.17546)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Robust Overfitting in Adversarial Training"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Robust Overfitting in Adversarial Training
@@ -87,6 +88,8 @@ Second, the leading mechanistic explanation — memorizing $\epsilon$-induced la
 - **Label-centric mitigations.** Self-distillation, temporal ensembling of soft labels, and per-example $\epsilon$ schedules. *(frontier — verify)* Several 2024–2025 papers claim near-elimination of $\Delta_{\mathrm{ro}}$ with soft-label AT; independent AutoAttack re-evaluation of these claims is the missing step.
 - **NTK / wide-network analyses** of robust overfitting for infinitely wide networks. *(frontier — verify)* Results exist but are for two-layer or lazy-regime models and do not obviously transfer.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Costa et al. (2024) on *How Deep Learning Sees the World: A Survey on Adversarial Attacks & Defenses* ([DOI](https://doi.org/10.1109/access.2024.3395118)); and Mohamed et al. (2025) on *ARMOR: A multi-layered adaptive defense framework for robust deep learning systems against evolving adversarial threats* ([DOI](https://doi.org/10.1016/j.csi.2025.104117)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** is robust overfitting memorization of $\epsilon$-induced label noise, or an optimization/stability phenomenon?
@@ -105,19 +108,21 @@ Second, the leading mechanistic explanation — memorizing $\epsilon$-induced la
 
 ## 9. Key References
 
-- **[Foundational]** Aleksander Madry, Aleksandar Makelov, Ludwig Schmidt, Dimitris Tsipras, Adrian Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. — arXiv:1706.06083
-- **[Foundational]** Leslie Rice, Eric Wong, J. Zico Kolter. *Overfitting in Adversarially Robust Deep Learning.* ICML, 2020. — arXiv:2002.11569
-- **[Foundational]** Ludwig Schmidt, Shibani Santurkar, Dimitris Tsipras, Kunal Talwar, Aleksander Madry. *Adversarially Robust Generalization Requires More Data.* NeurIPS, 2018. — arXiv:1804.11285
-- **[SOTA]** Zekai Wang, Tianyu Pang, Chao Du, Min Lin, Weiwei Liu, Shuicheng Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML, 2023. — arXiv:2302.04638
-- **[SOTA]** Sylvestre-Alvise Rebuffi, Sven Gowal, Dan A. Calian, Florian Stimberg, Olivia Wiles, Timothy Mann. *Data Augmentation Can Improve Robustness.* NeurIPS, 2021. — arXiv:2103.01946
-- **[SOTA]** Dongxian Wu, Shu-Tao Xia, Yisen Wang. *Adversarial Weight Perturbation Helps Robust Generalization.* NeurIPS, 2020. — arXiv:2004.05884
+- **[Foundational]** Aleksander Madry, Aleksandar Makelov, Ludwig Schmidt, Dimitris Tsipras, Adrian Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. — [arXiv:1706.06083](https://arxiv.org/abs/1706.06083)
+- **[Foundational]** Leslie Rice, Eric Wong, J. Zico Kolter. *Overfitting in Adversarially Robust Deep Learning.* ICML, 2020. — [arXiv:2002.11569](https://arxiv.org/abs/2002.11569)
+- **[Foundational]** Ludwig Schmidt, Shibani Santurkar, Dimitris Tsipras, Kunal Talwar, Aleksander Madry. *Adversarially Robust Generalization Requires More Data.* NeurIPS, 2018. — [arXiv:1804.11285](https://arxiv.org/abs/1804.11285)
+- **[SOTA]** Zekai Wang, Tianyu Pang, Chao Du, Min Lin, Weiwei Liu, Shuicheng Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML, 2023. — [arXiv:2302.04638](https://arxiv.org/abs/2302.04638)
+- **[SOTA]** Sylvestre-Alvise Rebuffi, Sven Gowal, Dan A. Calian, Florian Stimberg, Olivia Wiles, Timothy Mann. *Data Augmentation Can Improve Robustness.* NeurIPS, 2021. — [arXiv:2103.01946](https://arxiv.org/abs/2103.01946)
+- **[SOTA]** Dongxian Wu, Shu-Tao Xia, Yisen Wang. *Adversarial Weight Perturbation Helps Robust Generalization.* NeurIPS, 2020. — [arXiv:2004.05884](https://arxiv.org/abs/2004.05884)
 - **[Method]** Tianlong Chen, Zhenyu Zhang, Sijia Liu, Shiyu Chang, Zhangyang Wang. *Robust Overfitting may be mitigated by properly learned smoothening.* ICLR, 2021.
-- **[Mechanism]** Chengyu Dong, Liyuan Liu, Jingbo Shang. *Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting.* NeurIPS, 2022. — arXiv:2110.03135
-- **[Mechanism]** David Stutz, Matthias Hein, Bernt Schiele. *Relating Adversarially Robust Generalization to Flat Minima.* ICCV, 2021. — arXiv:2104.04448
+- **[Mechanism]** Chengyu Dong, Liyuan Liu, Jingbo Shang. *Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting.* NeurIPS, 2022. — [arXiv:2110.03135](https://arxiv.org/abs/2110.03135) — [DOI](https://doi.org/10.52202/068431-1276)
+- **[Mechanism]** David Stutz, Matthias Hein, Bernt Schiele. *Relating Adversarially Robust Generalization to Flat Minima.* ICCV, 2021. — [arXiv:2104.04448](https://arxiv.org/abs/2104.04448)
 - **[Theory]** Yue Xing, Qifan Song, Guang Cheng. *On the Algorithmic Stability of Adversarial Training.* NeurIPS, 2021.
-- **[Theory]** Dong Yin, Kannan Ramchandran, Peter Bartlett. *Rademacher Complexity for Adversarially Robust Generalization.* ICML, 2019. — arXiv:1810.11914
-- **[Evaluation]** Francesco Croce, Matthias Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — arXiv:2003.01690
-- **[Survey/Benchmark]** Francesco Croce, Maksym Andriushchenko, Vikash Sehwag, Edoardo Debenedetti, Nicolas Flammarion, Mung Chiang, Prateek Mittal, Matthias Hein. *RobustBench: A Standardized Adversarial Robustness Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2010.09670
+- **[Theory]** Dong Yin, Kannan Ramchandran, Peter Bartlett. *Rademacher Complexity for Adversarially Robust Generalization.* ICML, 2019. — [arXiv:1810.11914](https://arxiv.org/abs/1810.11914)
+- **[Evaluation]** Francesco Croce, Matthias Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — [arXiv:2003.01690](https://arxiv.org/abs/2003.01690)
+- **[Survey/Benchmark]** Francesco Croce, Maksym Andriushchenko, Vikash Sehwag, Edoardo Debenedetti, Nicolas Flammarion, Mung Chiang, Prateek Mittal, Matthias Hein. *RobustBench: A Standardized Adversarial Robustness Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2010.09670](https://arxiv.org/abs/2010.09670)
+- **[SOTA]** Joana Cabral Costa, Tiago Roxo, et al.. *How Deep Learning Sees the World: A Survey on Adversarial Attacks & Defenses.* 2024. — [DOI](https://doi.org/10.1109/access.2024.3395118)
+- **[SOTA]** Mahmoud Elshabrawy Mohamed, Fayaz AlJuaid. *ARMOR: A multi-layered adaptive defense framework for robust deep learning systems against evolving adversarial threats.* 2025. — [DOI](https://doi.org/10.1016/j.csi.2025.104117)
 
 ## 10. Worked Example
 

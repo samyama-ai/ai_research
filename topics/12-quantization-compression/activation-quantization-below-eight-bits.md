@@ -4,10 +4,11 @@ title: "Activation Quantization Below Eight Bits at Scale"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Activation Quantization Below Eight Bits at Scale
@@ -96,6 +97,8 @@ Fourth: cost. Retraining a 70B model to test whether outlier-free architectures 
 - **Mixed-precision routing**: keep the ~0.1% outlier channels at 8/16 bits, rest at 4. Effective, but the ragged kernel usually loses the speedup it bought.
 - **MIT HAN Lab / SJTU** on serving co-design (QServe successors), where the metric is tokens/s/GPU under SLO rather than perplexity — the healthiest measurement culture in this area.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Hooper et al. (2024) on *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization* ([DOI](https://doi.org/10.52202/079017-0040)).
+
 ## 8. Concrete Next Experiment
 
 **The falsification run for W4A4 at scale.**
@@ -108,18 +111,20 @@ Fourth: cost. Retraining a 70B model to test whether outlier-free architectures 
 
 ## 9. Key References
 
-- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Foundational]** Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, Song Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — arXiv:2211.10438
-- **[SOTA]** Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, Bo Li, Martin Jaggi, Dan Alistarh, Torsten Hoefler, James Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[SOTA]** Zechun Liu, Changsheng Zhao, Igor Fedorov, Bilge Soran, Dhruv Choudhary, Raghuraman Krishnamoorthi, Vikas Chandra, Yuandong Tian, Tijmen Blankevoort. *SpinQuant: LLM Quantization with Learned Rotations.* ICLR, 2025. — arXiv:2405.16406
-- **[SOTA]** Yujun Lin, Haotian Tang, Shang Yang, Zhekai Zhang, Guangxuan Xiao, Chuang Gan, Song Han. *QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving.* MLSys, 2025. — arXiv:2405.04532
-- **[Mechanism]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
-- **[Mechanism]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — arXiv:2306.12929
-- **[Theory]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, Blake Bordelon, Niklas Muennighoff, Mansheej Paul, Cengiz Pehlevan, Christopher Ré, Aditi Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[Theory]** Tim Dettmers, Luke Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Systems]** Yilong Zhao, Chien-Yu Lin, Kan Zhu, Zihao Ye, Lequn Chen, Size Zheng, Luis Ceze, Arvind Krishnamurthy, Tianqi Chen, Baris Kasikci. *Atom: Low-bit Quantization for Efficient and Accurate LLM Serving.* MLSys, 2024. — arXiv:2310.19102
-- **[Format]** Paulius Micikevicius et al. *FP8 Formats for Deep Learning.* Technical report, 2022. — arXiv:2209.05433
-- **[Survey]** Amir Gholami, Sehoon Kim, Zhen Dong, Zhewei Yao, Michael W. Mahoney, Kurt Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — arXiv:2103.13630
+- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, Song Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — [arXiv:2211.10438](https://arxiv.org/abs/2211.10438)
+- **[SOTA]** Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, Bo Li, Martin Jaggi, Dan Alistarh, Torsten Hoefler, James Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[SOTA]** Zechun Liu, Changsheng Zhao, Igor Fedorov, Bilge Soran, Dhruv Choudhary, Raghuraman Krishnamoorthi, Vikas Chandra, Yuandong Tian, Tijmen Blankevoort. *SpinQuant: LLM Quantization with Learned Rotations.* ICLR, 2025. — [arXiv:2405.16406](https://arxiv.org/abs/2405.16406)
+- **[SOTA]** Yujun Lin, Haotian Tang, Shang Yang, Zhekai Zhang, Guangxuan Xiao, Chuang Gan, Song Han. *QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving.* MLSys, 2025. — [arXiv:2405.04532](https://arxiv.org/abs/2405.04532)
+- **[Mechanism]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Mechanism]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[Theory]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, Blake Bordelon, Niklas Muennighoff, Mansheej Paul, Cengiz Pehlevan, Christopher Ré, Aditi Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Theory]** Tim Dettmers, Luke Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Systems]** Yilong Zhao, Chien-Yu Lin, Kan Zhu, Zihao Ye, Lequn Chen, Size Zheng, Luis Ceze, Arvind Krishnamurthy, Tianqi Chen, Baris Kasikci. *Atom: Low-bit Quantization for Efficient and Accurate LLM Serving.* MLSys, 2024. — [arXiv:2310.19102](https://arxiv.org/abs/2310.19102)
+- **[Format]** Paulius Micikevicius et al. *FP8 Formats for Deep Learning.* Technical report, 2022. — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433)
+- **[Survey]** Amir Gholami, Sehoon Kim, Zhen Dong, Zhewei Yao, Michael W. Mahoney, Kurt Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Coleman Richard Charles Hooper, Sehoon Kim, et al.. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* 2024. — [DOI](https://doi.org/10.52202/079017-0040)
 
 ## 10. Worked Example
 

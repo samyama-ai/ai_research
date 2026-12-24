@@ -4,10 +4,11 @@ title: "Backdoor Transfer Through Distillation"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Backdoor Transfer Through Distillation
@@ -106,6 +107,8 @@ Numbers for $\rho$ specifically — the actual quantity this problem names — e
 - **Entangled-backdoor construction.** Attacks that force the backdoor into features the clean loss also needs, defeating prune-and-distill. Mostly vision so far.
 - **Distillation-resistant watermarking** as the dual problem: the same mechanism that makes a watermark survive distillation makes a backdoor survive it (Sander et al., 2024).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das et al. (2025) on *Security and Privacy Challenges of Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3712001)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does clean-data distillation remove or merely suppress a backdoor, at LLM scale?
@@ -124,19 +127,20 @@ If $\rho<0.05$ but $\kappa>3$, distillation suppressed and did not remove — th
 
 ## 9. Key References
 
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Gu, Dolan-Gavitt, Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — arXiv:1708.06733
-- **[Foundational]** Liu, Dolan-Gavitt, Garg. *Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks.* RAID, 2018. — arXiv:1805.12185
-- **[SOTA — defense]** Li, Lyu, Koren, Lyu, Li, Ma. *Neural Attention Distillation: Erasing Backdoor Triggers from Deep Neural Networks.* ICLR, 2021. — arXiv:2101.05930
-- **[SOTA — defense]** Li, Lyu, Koren, Lyu, Li, Ma. *Anti-Backdoor Learning: Training Clean Models on Poisoned Data.* NeurIPS, 2021.
-- **[SOTA — attack]** Carlini, Terzis. *Poisoning and Backdooring Contrastive Learning.* ICLR, 2022. — arXiv:2106.09667
-- **[SOTA — attack]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA — attack]** Wan, Wallace, Shen, Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — arXiv:2305.00944
-- **[Related]** Rando, Tramèr. *Universal Jailbreak Backdoors from Poisoned Human Feedback.* ICLR, 2024. — arXiv:2311.14455
-- **[Related]** Jia, Liu, Gong. *BadEncoder: Backdoor Attacks to Pre-trained Encoders in Self-Supervised Learning.* IEEE S&P, 2022.
-- **[Related]** Sander, Fernandez, Durmus, Douze, Furon. *Watermarking Makes Language Models Radioactive.* NeurIPS, 2024.
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Gu, Dolan-Gavitt, Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — [arXiv:1708.06733](https://arxiv.org/abs/1708.06733)
+- **[Foundational]** Liu, Dolan-Gavitt, Garg. *Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks.* RAID, 2018. — [arXiv:1805.12185](https://arxiv.org/abs/1805.12185) — [DOI](https://doi.org/10.1007/978-3-030-00470-5_13)
+- **[SOTA — defense]** Li, Lyu, Koren, Lyu, Li, Ma. *Neural Attention Distillation: Erasing Backdoor Triggers from Deep Neural Networks.* ICLR, 2021. — [arXiv:2101.05930](https://arxiv.org/abs/2101.05930)
+- **[SOTA — defense]** Li, Lyu, Koren, Lyu, Li, Ma. *Anti-Backdoor Learning: Training Clean Models on Poisoned Data.* NeurIPS, 2021 — [arXiv:2110.11571](https://arxiv.org/abs/2110.11571)
+- **[SOTA — attack]** Carlini, Terzis. *Poisoning and Backdooring Contrastive Learning.* ICLR, 2022. — [arXiv:2106.09667](https://arxiv.org/abs/2106.09667)
+- **[SOTA — attack]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA — attack]** Wan, Wallace, Shen, Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — [arXiv:2305.00944](https://arxiv.org/abs/2305.00944)
+- **[Related]** Rando, Tramèr. *Universal Jailbreak Backdoors from Poisoned Human Feedback.* ICLR, 2024. — [arXiv:2311.14455](https://arxiv.org/abs/2311.14455)
+- **[Related]** Jia, Liu, Gong. *BadEncoder: Backdoor Attacks to Pre-trained Encoders in Self-Supervised Learning.* IEEE S&P, 2022 — [DOI](https://doi.org/10.1109/sp46214.2022.9833644)
+- **[Related]** Sander, Fernandez, Durmus, Douze, Furon. *Watermarking Makes Language Models Radioactive.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0664)
 - **[Critique]** Qi, Xie, Li, Mahloujifar, Mittal. *Revisiting the Assumption of Latent Separability for Backdoor Defenses.* ICLR, 2023.
-- **[Related]** Carlini et al. *Poisoning Web-Scale Training Datasets is Practical.* IEEE S&P, 2024. — arXiv:2302.10149
+- **[Related]** Carlini et al. *Poisoning Web-Scale Training Datasets is Practical.* IEEE S&P, 2024. — [arXiv:2302.10149](https://arxiv.org/abs/2302.10149) — [DOI](https://doi.org/10.1109/sp54263.2024.00179)
+- **[SOTA]** Badhan Chandra Das, M. Hadi Amini, Yanzhao Wu. *Security and Privacy Challenges of Large Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3712001)
 
 ## 10. Worked Example
 

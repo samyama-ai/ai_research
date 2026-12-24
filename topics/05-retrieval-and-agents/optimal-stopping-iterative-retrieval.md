@@ -4,10 +4,11 @@ title: "Optimal Stopping in Iterative Retrieval Agents"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Stopping in Iterative Retrieval Agents
@@ -100,6 +101,8 @@ The specific obstruction is **confounded credit assignment between the stopping 
 - **Test-time-compute scaling laws for agents.** Extending the sample-vs-accuracy scaling picture to sequential tool use; the sequential case has correlated failures, so the parallel-sampling laws do not transfer *(frontier — verify)*.
 - **Deep-research systems** (OpenAI, Google, Anthropic, Perplexity) all ship a stopping mechanism; none is documented. Academic replication is the constraint.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **The oracle-headroom experiment.** Smallest thing that settles whether adaptive stopping is worth pursuing at all.
@@ -115,20 +118,22 @@ Secondary output, nearly free: the fraction of questions where $U_t$ is non-mono
 
 ## 9. Key References
 
-- **[Foundational]** Abraham Wald. *Sequential Tests of Statistical Hypotheses.* Annals of Mathematical Statistics, 1945.
-- **[Foundational]** John C. Gittins. *Bandit Processes and Dynamic Allocation Indices.* Journal of the Royal Statistical Society B, 1979.
-- **[Foundational]** Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR 2023. — arXiv:2210.03629
-- **[SOTA]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions.* ACL 2023. — arXiv:2212.10509
-- **[SOTA]** Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR 2024. — arXiv:2310.11511
-- **[SOTA]** Zhengbao Jiang, Frank F. Xu, Luyu Gao, Zhiqing Sun, Qian Liu, Jane Dwivedi-Yu, Yiming Yang, Jamie Callan, Graham Neubig. *Active Retrieval Augmented Generation (FLARE).* EMNLP 2023. — arXiv:2305.06983
-- **[SOTA]** Soyeong Jeong, Jinheon Baek, Sukmin Cho, Sung Ju Hwang, Jong C. Park. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity.* NAACL 2024. — arXiv:2403.14403
-- **[SOTA]** Bowen Jin, Hansi Zeng, Zhenrui Yue, Jinsung Yoon, Sercan Arik, Dong Wang, Hamed Zamani, Jiawei Han. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning.* 2025. — arXiv:2503.09516
-- **[Evidence]** Alex Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, Hannaneh Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023. — arXiv:2212.10511
-- **[Evidence]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — arXiv:2207.05221
-- **[Evidence]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — arXiv:2307.03172
-- **[Benchmark]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL 2022. — arXiv:2108.00573
-- **[Benchmark]** Jason Wei et al. *BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents.* OpenAI, 2025.
-- **[Survey]** Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, Haofen Wang. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023–2024. — arXiv:2312.10997
+- **[Foundational]** Abraham Wald. *Sequential Tests of Statistical Hypotheses.* Annals of Mathematical Statistics, 1945 — [DOI](https://doi.org/10.1214/aoms/1177731118)
+- **[Foundational]** John C. Gittins. *Bandit Processes and Dynamic Allocation Indices.* Journal of the Royal Statistical Society B, 1979 — [DOI](https://doi.org/10.1111/j.2517-6161.1979.tb01068.x)
+- **[Foundational]** Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR 2023. — [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- **[SOTA]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions.* ACL 2023. — [arXiv:2212.10509](https://arxiv.org/abs/2212.10509) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.557)
+- **[SOTA]** Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR 2024. — [arXiv:2310.11511](https://arxiv.org/abs/2310.11511) — [DOI](https://doi.org/10.4230/lipics.esem.2026.1)
+- **[SOTA]** Zhengbao Jiang, Frank F. Xu, Luyu Gao, Zhiqing Sun, Qian Liu, Jane Dwivedi-Yu, Yiming Yang, Jamie Callan, Graham Neubig. *Active Retrieval Augmented Generation (FLARE).* EMNLP 2023. — [arXiv:2305.06983](https://arxiv.org/abs/2305.06983)
+- **[SOTA]** Soyeong Jeong, Jinheon Baek, Sukmin Cho, Sung Ju Hwang, Jong C. Park. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity.* NAACL 2024. — [arXiv:2403.14403](https://arxiv.org/abs/2403.14403)
+- **[SOTA]** Bowen Jin, Hansi Zeng, Zhenrui Yue, Jinsung Yoon, Sercan Arik, Dong Wang, Hamed Zamani, Jiawei Han. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning.* 2025. — [arXiv:2503.09516](https://arxiv.org/abs/2503.09516)
+- **[Evidence]** Alex Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, Hannaneh Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023. — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[Evidence]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Evidence]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Benchmark]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL 2022. — [arXiv:2108.00573](https://arxiv.org/abs/2108.00573) — [DOI](https://doi.org/10.1162/tacl_a_00475)
+- **[Benchmark]** Jason Wei et al. *BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents.* OpenAI, 2025 — [arXiv:2504.12516](https://arxiv.org/abs/2504.12516)
+- **[Survey]** Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, Haofen Wang. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023–2024. — [arXiv:2312.10997](https://arxiv.org/abs/2312.10997)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

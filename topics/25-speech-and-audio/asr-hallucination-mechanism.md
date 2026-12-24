@@ -4,10 +4,11 @@ title: "Hallucination in End-to-End Speech Recognition"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hallucination in End-to-End Speech Recognition
@@ -95,14 +96,14 @@ Secondary and real: **non-identifiability of mechanism**. Training-data boilerpl
 
 ## 9. Key References
 
-- **[Foundational]** Alex Graves, Santiago Fernández, Faustino Gomez, Jürgen Schmidhuber. *Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks.* ICML, 2006.
-- **[Foundational]** William Chan, Navdeep Jaitly, Quoc V. Le, Oriol Vinyals. *Listen, Attend and Spell.* ICASSP, 2016. — arXiv:1508.01211
-- **[Foundational]** Jan Chorowski, Navdeep Jaitly. *Towards Better Decoding and Language Model Integration in Sequence to Sequence Models.* Interspeech, 2017.
-- **[SOTA]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — arXiv:2212.04356
-- **[SOTA]** Allison Koenecke, Anna Seo Gyeong Choi, Katelyn X. Mengesha, Maximilian Balandat, Shunichi Homma(?) et al. *Careless Whisper: Speech-to-Text Hallucination Harms.* ACM FAccT, 2024. (author list partially uncertain; identifier omitted)
-- **[SOTA]** Rita Frieske, Bertram E. Shi. *Hallucinations in Neural Automatic Speech Recognition: Identifying Errors and Hallucinatory Models.* ACL, 2024.
-- **[Survey]** Rohit Prabhavalkar, Takaaki Hori, Tara N. Sainath, Ralf Schlüter, Shinji Watanabe. *End-to-End Speech Recognition: A Survey.* IEEE/ACM TASLP, 2024.
-- **[Survey]** Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Andrea Madotto, Pascale Fung. *Survey of Hallucination in Natural Language Generation.* ACM Computing Surveys, 2023.
+- **[Foundational]** Alex Graves, Santiago Fernández, Faustino Gomez, Jürgen Schmidhuber. *Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks.* ICML, 2006 — [DOI](https://doi.org/10.1145/1143844.1143891)
+- **[Foundational]** William Chan, Navdeep Jaitly, Quoc V. Le, Oriol Vinyals. *Listen, Attend and Spell.* ICASSP, 2016. — [arXiv:1508.01211](https://arxiv.org/abs/1508.01211)
+- **[Foundational]** Jan Chorowski, Navdeep Jaitly. *Towards Better Decoding and Language Model Integration in Sequence to Sequence Models.* Interspeech, 2017 — [DOI](https://doi.org/10.21437/interspeech.2017-343)
+- **[SOTA]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[SOTA]** Allison Koenecke, Anna Seo Gyeong Choi, Katelyn X. Mengesha, Maximilian Balandat, Shunichi Homma(?) et al. *Careless Whisper: Speech-to-Text Hallucination Harms.* ACM FAccT, 2024. (author list partially uncertain; identifier omitted) — [DOI](https://doi.org/10.1145/3630106.3658996)
+- **[SOTA]** Rita Frieske, Bertram E. Shi. *Hallucinations in Neural Automatic Speech Recognition: Identifying Errors and Hallucinatory Models.* ACL, 2024 — [arXiv:2401.01572](https://arxiv.org/abs/2401.01572)
+- **[Survey]** Rohit Prabhavalkar, Takaaki Hori, Tara N. Sainath, Ralf Schlüter, Shinji Watanabe. *End-to-End Speech Recognition: A Survey.* IEEE/ACM TASLP, 2024 — [DOI](https://doi.org/10.1109/taslp.2023.3328283)
+- **[Survey]** Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Andrea Madotto, Pascale Fung. *Survey of Hallucination in Natural Language Generation.* ACM Computing Surveys, 2023 — [DOI](https://doi.org/10.1145/3571730)
 
 ## 10. Worked Example
 

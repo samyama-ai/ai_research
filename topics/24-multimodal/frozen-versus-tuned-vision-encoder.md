@@ -4,10 +4,11 @@ title: "Frozen versus Unfrozen Vision Encoders"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Frozen versus Unfrozen Vision Encoders
@@ -89,6 +90,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 - **Robustness-preserving fine-tuning transplanted to VLMs** — WiSE-FT-style interpolation of the tuned tower back toward $\theta_0$, evaluated on both VLM benchmarks and retained zero-shot accuracy. Rare in published VLM work. *(frontier — verify)*
 - Groups most active on controlled VLM ablations: Stanford/TRI (Prismatic), NYU (Cambrian, MMVP), HuggingFace (Idefics), Apple (MM1), NVIDIA (VILA, Eagle).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks* ([DOI](https://doi.org/10.1109/cvpr52733.2024.02283)); and Xiang et al. (2024) on *MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00913)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fixed LLM (Qwen2.5-7B or Llama-3.1-8B, identical checkpoint), fixed connector (2-layer MLP), fixed 2-stage recipe: 1M alignment pairs, then 1.5M instruction examples. Encoders: SigLIP-SO400M at 384px and CLIP ViT-L/14 at 336px. Total ≈8 arms × 3 seeds ≈ 6–9k A100-hours.
@@ -101,19 +104,21 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 
 ## 9. Key References
 
-- **[Foundational]** M. Tsimpoukelli, J. Menick, S. Cabi, S. M. A. Eslami, O. Vinyals, F. Hill. *Multimodal Few-Shot Learning with Frozen Language Models.* NeurIPS, 2021. — arXiv:2106.13884
-- **[Foundational]** X. Zhai, X. Wang, B. Mustafa, A. Steiner, D. Keysers, A. Kolesnikov, L. Beyer. *LiT: Zero-Shot Transfer with Locked-image text Tuning.* CVPR, 2022. — arXiv:2111.07991
-- **[Foundational]** A. Kumar, A. Raghunathan, R. Jones, T. Ma, P. Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — arXiv:2202.10054
-- **[Foundational]** M. Wortsman, G. Ilharco, J. W. Kim, M. Li, S. Kornblith, R. Roelofs, R. G. Lopes, H. Hajishirzi, A. Farhadi, H. Namkoong, L. Schmidt. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — arXiv:2109.01903
-- **[Foundational]** J.-B. Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — arXiv:2204.14198
-- **[Foundational]** J. Li, D. Li, S. Savarese, S. Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML, 2023. — arXiv:2301.12597
-- **[SOTA]** S. Karamcheti, S. Nair, A. Balakrishna, P. Liang, T. Kollar, D. Sadigh. *Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models.* ICML, 2024. — arXiv:2402.07865
-- **[SOTA]** S. Tong, E. Brown, P. Wu, S. Woo, et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS, 2024. — arXiv:2406.16860
-- **[SOTA]** B. McKinzie et al. *MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training.* ECCV, 2024. — arXiv:2403.09611
-- **[SOTA]** H. Laurençon, L. Tronchon, M. Cord, V. Sanh. *What matters when building vision-language models?* NeurIPS, 2024. — arXiv:2405.02246
-- **[SOTA]** H. Liu, C. Li, Y. Li, Y. J. Lee. *Improved Baselines with Visual Instruction Tuning.* CVPR, 2024. — arXiv:2310.03744
-- **[SOTA]** J. Lin, H. Yin, W. Ping, Y. Lu, P. Molchanov, A. Tao, H. Mao, J. Kautz, M. Shoeybi, S. Han. *VILA: On Pre-training for Visual Language Models.* CVPR, 2024. — arXiv:2312.07533
-- **[Survey/Diagnostic]** S. Tong, Z. Liu, Y. Zhai, Y. Ma, Y. LeCun, S. Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — arXiv:2401.06209
+- **[Foundational]** M. Tsimpoukelli, J. Menick, S. Cabi, S. M. A. Eslami, O. Vinyals, F. Hill. *Multimodal Few-Shot Learning with Frozen Language Models.* NeurIPS, 2021. — [arXiv:2106.13884](https://arxiv.org/abs/2106.13884)
+- **[Foundational]** X. Zhai, X. Wang, B. Mustafa, A. Steiner, D. Keysers, A. Kolesnikov, L. Beyer. *LiT: Zero-Shot Transfer with Locked-image text Tuning.* CVPR, 2022. — [arXiv:2111.07991](https://arxiv.org/abs/2111.07991) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01759)
+- **[Foundational]** A. Kumar, A. Raghunathan, R. Jones, T. Ma, P. Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — [arXiv:2202.10054](https://arxiv.org/abs/2202.10054)
+- **[Foundational]** M. Wortsman, G. Ilharco, J. W. Kim, M. Li, S. Kornblith, R. Roelofs, R. G. Lopes, H. Hajishirzi, A. Farhadi, H. Namkoong, L. Schmidt. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — [arXiv:2109.01903](https://arxiv.org/abs/2109.01903) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00780)
+- **[Foundational]** J.-B. Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[Foundational]** J. Li, D. Li, S. Savarese, S. Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML, 2023. — [arXiv:2301.12597](https://arxiv.org/abs/2301.12597)
+- **[SOTA]** S. Karamcheti, S. Nair, A. Balakrishna, P. Liang, T. Kollar, D. Sadigh. *Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models.* ICML, 2024. — [arXiv:2402.07865](https://arxiv.org/abs/2402.07865)
+- **[SOTA]** S. Tong, E. Brown, P. Wu, S. Woo, et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS, 2024. — [arXiv:2406.16860](https://arxiv.org/abs/2406.16860) — [DOI](https://doi.org/10.52202/079017-2771)
+- **[SOTA]** B. McKinzie et al. *MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training.* ECCV, 2024. — [arXiv:2403.09611](https://arxiv.org/abs/2403.09611)
+- **[SOTA]** H. Laurençon, L. Tronchon, M. Cord, V. Sanh. *What matters when building vision-language models?* NeurIPS, 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[SOTA]** H. Liu, C. Li, Y. Li, Y. J. Lee. *Improved Baselines with Visual Instruction Tuning.* CVPR, 2024. — [arXiv:2310.03744](https://arxiv.org/abs/2310.03744) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02484)
+- **[SOTA]** J. Lin, H. Yin, W. Ping, Y. Lu, P. Molchanov, A. Tao, H. Mao, J. Kautz, M. Shoeybi, S. Han. *VILA: On Pre-training for Visual Language Models.* CVPR, 2024. — [arXiv:2312.07533](https://arxiv.org/abs/2312.07533) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02520)
+- **[Survey/Diagnostic]** S. Tong, Z. Liu, Y. Zhai, Y. Ma, Y. LeCun, S. Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — [arXiv:2401.06209](https://arxiv.org/abs/2401.06209) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
+- **[SOTA]** Zhe Chen, Jiannan Wu, et al.. *Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.02283)
+- **[SOTA]** Yue Xiang, Yuansheng Ni, et al.. *MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00913)
 
 ## 10. Worked Example
 

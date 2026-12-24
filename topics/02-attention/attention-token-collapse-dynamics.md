@@ -4,10 +4,11 @@ title: "Attention Dynamics as Clustering and Token Collapse"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Dynamics as Clustering and Token Collapse
@@ -95,19 +96,19 @@ Third: **absent ground truth**. There is no independent label for "this layer co
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[Foundational]** Dong, Cordonnier, Loukas. *Attention is not all you need: pure attention loses rank doubly exponentially with depth.* ICML, 2021. — arXiv:2103.03404
-- **[SOTA, theory]** Geshkovski, Letrouit, Polyanskiy, Rigollet. *The emergence of clusters in self-attention dynamics.* NeurIPS, 2023. — arXiv:2305.05465
-- **[SOTA, theory]** Geshkovski, Letrouit, Polyanskiy, Rigollet. *A mathematical perspective on Transformers.* Bulletin of the AMS, 2025. — arXiv:2312.10794
-- **[SOTA, empirical]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[SOTA, empirical]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
-- **[SOTA, empirical]** Darcet, Oquab, Mairal, Bojanowski. *Vision Transformers Need Registers.* ICLR, 2024. — arXiv:2309.16588
-- **[SOTA, empirical]** Gu, Xiang, Hua, Wang, Chen, Wang, You, Liu, Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025. — arXiv:2410.10781
-- Noci, Anagnostidis, Biggio, Orvieto, Singh, Lucchi. *Signal Propagation in Transformers: Theoretical Perspectives and the Role of Rank Collapse.* NeurIPS, 2022. — arXiv:2206.03126
-- Barbero, Banino, Kapturowski, Kumaran, Araújo, Vitvitskyi, Pascanu, Veličković. *Transformers need glasses! Information over-squashing in language tasks.* NeurIPS, 2024. — arXiv:2406.04267
-- Castin, Ablin, Peyré. *How Smooth Is Attention?* ICML, 2024. — arXiv:2312.14820
-- Wang, Zheng, Chen, Wang. *Anti-Oversmoothing in Deep Vision Transformers via the Fourier Domain Analysis.* ICLR, 2022. — arXiv:2203.05962
-- Alcalde, Fantuzzi, Zuazua. *Clustering in pure-attention hardmax transformers and its role in sentiment analysis.* Preprint, 2024. — arXiv:2407.01602
+- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Dong, Cordonnier, Loukas. *Attention is not all you need: pure attention loses rank doubly exponentially with depth.* ICML, 2021. — [arXiv:2103.03404](https://arxiv.org/abs/2103.03404)
+- **[SOTA, theory]** Geshkovski, Letrouit, Polyanskiy, Rigollet. *The emergence of clusters in self-attention dynamics.* NeurIPS, 2023. — [arXiv:2305.05465](https://arxiv.org/abs/2305.05465) — [DOI](https://doi.org/10.52202/075280-2493)
+- **[SOTA, theory]** Geshkovski, Letrouit, Polyanskiy, Rigollet. *A mathematical perspective on Transformers.* Bulletin of the AMS, 2025. — [arXiv:2312.10794](https://arxiv.org/abs/2312.10794) — [DOI](https://doi.org/10.1090/bull/1863)
+- **[SOTA, empirical]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA, empirical]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[SOTA, empirical]** Darcet, Oquab, Mairal, Bojanowski. *Vision Transformers Need Registers.* ICLR, 2024. — [arXiv:2309.16588](https://arxiv.org/abs/2309.16588)
+- **[SOTA, empirical]** Gu, Xiang, Hua, Wang, Chen, Wang, You, Liu, Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- Noci, Anagnostidis, Biggio, Orvieto, Singh, Lucchi. *Signal Propagation in Transformers: Theoretical Perspectives and the Role of Rank Collapse.* NeurIPS, 2022. — [arXiv:2206.03126](https://arxiv.org/abs/2206.03126) — [DOI](https://doi.org/10.52202/068431-1972)
+- Barbero, Banino, Kapturowski, Kumaran, Araújo, Vitvitskyi, Pascanu, Veličković. *Transformers need glasses! Information over-squashing in language tasks.* NeurIPS, 2024. — [arXiv:2406.04267](https://arxiv.org/abs/2406.04267) — [DOI](https://doi.org/10.52202/079017-3114)
+- Castin, Ablin, Peyré. *How Smooth Is Attention?* ICML, 2024. — [arXiv:2312.14820](https://arxiv.org/abs/2312.14820)
+- Wang, Zheng, Chen, Wang. *Anti-Oversmoothing in Deep Vision Transformers via the Fourier Domain Analysis.* ICLR, 2022. — [arXiv:2203.05962](https://arxiv.org/abs/2203.05962)
+- Alcalde, Fantuzzi, Zuazua. *Clustering in pure-attention hardmax transformers and its role in sentiment analysis.* Preprint, 2024. — [arXiv:2407.01602](https://arxiv.org/abs/2407.01602) — [DOI](https://doi.org/10.1137/24m167086x)
 
 ## 10. Worked Example
 

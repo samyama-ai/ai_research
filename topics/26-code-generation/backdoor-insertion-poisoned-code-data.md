@@ -4,10 +4,11 @@ title: "Backdoor Insertion via Poisoned Code Training Data"
 topic: 26-code-generation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Backdoor Insertion via Poisoned Code Training Data
@@ -93,6 +94,8 @@ Third: **compute**. The one experiment that would settle transfer to pre-trainin
 - **Latent-space auditing.** Probing and sparse-autoencoder features as a route to trigger-agnostic detection; promising on toy backdoors, no published success on code models at scale. *(frontier — verify)*
 - **Regulatory pressure.** EU AI Act and US software-supply-chain rules are pushing model-provenance disclosure, which raises the value of a defensible measurement of "backdoor-free". Nothing in the literature currently supports such a claim.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das et al. (2025) on *Security and Privacy Challenges of Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3712001)); and Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the near-constant poison-count result hold for *insecure-code* payloads, and does post-training remove them?
@@ -107,18 +110,20 @@ Third: **compute**. The one experiment that would settle transfer to pre-trainin
 
 ## 9. Key References
 
-- **[Foundational]** Roei Schuster, Congzheng Song, Eran Tromer, Vitaly Shmatikov. *You Autocomplete Me: Poisoning Vulnerabilities in Neural Code Completion.* USENIX Security, 2021. — arXiv:2007.02220
-- **[Foundational]** Goutham Ramakrishnan, Aws Albarghouthi. *Backdoors in Neural Models of Source Code.* ICPR, 2022. — arXiv:2006.06841
-- **[SOTA — attack]** Hojjat Aghakhani, Wei Dai, Andre Manoel, Xavier Fernandes, Anant Kharkar, Christopher Kruegel, Giovanni Vigna, David Evans, Ben Zorn, Robert Sim. *TrojanPuzzle: Covertly Poisoning Code-Suggestion Models.* IEEE Symposium on Security and Privacy, 2024. — arXiv:2301.02344
-- **[SOTA — stealth]** Zhou Yang, Bowen Xu, Jie M. Zhang, Hong Jin Kang, Jieke Shi, Junda He, David Lo. *Stealthy Backdoor Attack for Code Models.* IEEE Transactions on Software Engineering, 2024. — arXiv:2301.02496
-- **[SOTA — persistence]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — arXiv:2401.05566
-- **[SOTA — scaling]** Anthropic, UK AI Security Institute, Alan Turing Institute. *Poisoning Attacks on LLMs Require a Near-Constant Number of Poison Samples.* 2025. — arXiv:2510.07192
-- **[Feasibility]** Nicholas Carlini, Matthew Jagielski, Christopher A. Choquette-Choo, Daniel Paleka, Will Pearce, Hyrum Anderson, Andreas Terzis, Kurt Thomas, Florian Tramèr. *Poisoning Web-Scale Training Datasets Is Practical.* IEEE Symposium on Security and Privacy, 2024. — arXiv:2302.10149
-- **[Defense]** Brandon Tran, Jerry Li, Aleksander Mądry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — arXiv:1811.00636
-- **[Defense]** Fanchao Qi, Yangyi Chen, Mukai Li, Yuan Yao, Zhiyuan Liu, Maosong Sun. *ONION: A Simple and Effective Defense Against Textual Backdoor Attacks.* EMNLP, 2021. — arXiv:2011.10369
-- **[Defense]** Zhensu Sun, Xiaoning Du, Fu Song, Mingze Ni, Li Li. *CoProtector: Protect Open-Source Code against Unauthorized Training Usage with Data Poisoning.* The Web Conference (WWW), 2022. — arXiv:2110.12925
-- **[Related — code search]** Yao Wan, Shijie Zhang, Hongyu Zhang, Yulei Sui, Guandong Xu, Dezhong Yao, Hai Jin, Lichao Sun. *You See What I Want You to See: Poisoning Vulnerabilities in Neural Code Search.* ESEC/FSE, 2022.
-- **[Downstream harm]** Neil Perry, Megha Srivastava, Deepak Kumar, Dan Boneh. *Do Users Write More Insecure Code with AI Assistants?* ACM CCS, 2023. — arXiv:2211.03622
+- **[Foundational]** Roei Schuster, Congzheng Song, Eran Tromer, Vitaly Shmatikov. *You Autocomplete Me: Poisoning Vulnerabilities in Neural Code Completion.* USENIX Security, 2021. — [arXiv:2007.02220](https://arxiv.org/abs/2007.02220)
+- **[Foundational]** Goutham Ramakrishnan, Aws Albarghouthi. *Backdoors in Neural Models of Source Code.* ICPR, 2022. — [arXiv:2006.06841](https://arxiv.org/abs/2006.06841) — [DOI](https://doi.org/10.1109/icpr56361.2022.9956690)
+- **[SOTA — attack]** Hojjat Aghakhani, Wei Dai, Andre Manoel, Xavier Fernandes, Anant Kharkar, Christopher Kruegel, Giovanni Vigna, David Evans, Ben Zorn, Robert Sim. *TrojanPuzzle: Covertly Poisoning Code-Suggestion Models.* IEEE Symposium on Security and Privacy, 2024. — [arXiv:2301.02344](https://arxiv.org/abs/2301.02344) — [DOI](https://doi.org/10.1109/sp54263.2024.00140)
+- **[SOTA — stealth]** Zhou Yang, Bowen Xu, Jie M. Zhang, Hong Jin Kang, Jieke Shi, Junda He, David Lo. *Stealthy Backdoor Attack for Code Models.* IEEE Transactions on Software Engineering, 2024. — [arXiv:2301.02496](https://arxiv.org/abs/2301.02496) — [DOI](https://doi.org/10.1109/tse.2024.3361661)
+- **[SOTA — persistence]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA — scaling]** Anthropic, UK AI Security Institute, Alan Turing Institute. *Poisoning Attacks on LLMs Require a Near-Constant Number of Poison Samples.* 2025. — [arXiv:2510.07192](https://arxiv.org/abs/2510.07192)
+- **[Feasibility]** Nicholas Carlini, Matthew Jagielski, Christopher A. Choquette-Choo, Daniel Paleka, Will Pearce, Hyrum Anderson, Andreas Terzis, Kurt Thomas, Florian Tramèr. *Poisoning Web-Scale Training Datasets Is Practical.* IEEE Symposium on Security and Privacy, 2024. — [arXiv:2302.10149](https://arxiv.org/abs/2302.10149) — [DOI](https://doi.org/10.1109/sp54263.2024.00179)
+- **[Defense]** Brandon Tran, Jerry Li, Aleksander Mądry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — [arXiv:1811.00636](https://arxiv.org/abs/1811.00636)
+- **[Defense]** Fanchao Qi, Yangyi Chen, Mukai Li, Yuan Yao, Zhiyuan Liu, Maosong Sun. *ONION: A Simple and Effective Defense Against Textual Backdoor Attacks.* EMNLP, 2021. — [arXiv:2011.10369](https://arxiv.org/abs/2011.10369) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.752)
+- **[Defense]** Zhensu Sun, Xiaoning Du, Fu Song, Mingze Ni, Li Li. *CoProtector: Protect Open-Source Code against Unauthorized Training Usage with Data Poisoning.* The Web Conference (WWW), 2022. — [arXiv:2110.12925](https://arxiv.org/abs/2110.12925) — [DOI](https://doi.org/10.1145/3485447.3512225)
+- **[Related — code search]** Yao Wan, Shijie Zhang, Hongyu Zhang, Yulei Sui, Guandong Xu, Dezhong Yao, Hai Jin, Lichao Sun. *You See What I Want You to See: Poisoning Vulnerabilities in Neural Code Search.* ESEC/FSE, 2022 — [DOI](https://doi.org/10.1145/3540250.3549153)
+- **[Downstream harm]** Neil Perry, Megha Srivastava, Deepak Kumar, Dan Boneh. *Do Users Write More Insecure Code with AI Assistants?* ACM CCS, 2023. — [arXiv:2211.03622](https://arxiv.org/abs/2211.03622) — [DOI](https://doi.org/10.1145/3576915.3623157)
+- **[SOTA]** Badhan Chandra Das, M. Hadi Amini, Yanzhao Wu. *Security and Privacy Challenges of Large Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3712001)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
 
 ## 10. Worked Example
 

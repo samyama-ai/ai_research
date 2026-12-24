@@ -4,10 +4,11 @@ title: "Length Generalization in Program Synthesis from Examples"
 topic: 26-code-generation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Length Generalization in Program Synthesis from Examples
@@ -98,6 +99,8 @@ Compute is *not* the binding constraint: the decisive experiments are 100M-param
 - **Neurosymbolic search.** DreamCoder-style library learning (MIT–Ellis) and learned bottom-up search (Google — Shi, Odena) as ways to shorten programs in a growing DSL, converting a length problem into an abstraction problem.
 - **Benchmarks.** ARC-AGI-2 and CLRS-style algorithmic suites are being used as length/compositionality proxies; neither controls program length directly *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the arithmetic length-generalization toolkit transfer to a structured DSL?
@@ -110,19 +113,20 @@ Compute is *not* the binding constraint: the decisive experiments are 100M-param
 
 ## 9. Key References
 
-- **[Foundational]** Sumit Gulwani. *Automating String Processing in Spreadsheets Using Input-Output Examples.* POPL, 2011.
-- **[Foundational]** Wojciech Zaremba, Ilya Sutskever. *Learning to Execute.* 2014. — arXiv:1410.4615
-- **[Foundational]** Jacob Devlin, Jonathan Uesato, Surya Bhupatiraju, Rishabh Singh, Abdel-rahman Mohamed, Pushmeet Kohli. *RobustFill: Neural Program Learning under Noisy I/O.* ICML, 2017. — arXiv:1703.07469
-- **[SOTA]** Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR, 2024. — arXiv:2310.16028
-- **[SOTA]** Sean McLeish, Arpit Bansal, Alex Stein, Neel Jain, John Kirchenbauer, Brian Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Jonas Geiping, Avi Schwarzschild, Tom Goldstein. *Transformers Can Do Arithmetic with the Right Embeddings.* NeurIPS, 2024. — arXiv:2405.17399
-- **[SOTA]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS, 2023. — arXiv:2305.19466
-- Cem Anil, Yuhuai Wu, Anders Andreassen, Aitor Lewkowycz, Vedant Misra, Vinay Ramasesh, Ambrose Slone, Guy Gur-Ari, Ethan Dyer, Behnam Neyshabur. *Exploring Length Generalization in Large Language Models.* NeurIPS, 2022. — arXiv:2207.04901
-- Anian Ruoss, Grégoire Delétang, Tim Genewein, Jordi Grau-Moya, Róbert Csordás, Mehdi Bennani, Shane Legg, Joel Veness. *Randomized Positional Encodings Boost Length Generalization of Transformers.* ACL, 2023. — arXiv:2305.16843
-- Richard Shin, Neel Kant, Kavi Gupta, Christopher Bender, Brandon Trabucco, Rishabh Singh, Dawn Song. *Synthetic Datasets for Neural Program Synthesis.* ICLR, 2019.
-- Nouha Dziri, Ximing Lu, Melanie Sclar, et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — arXiv:2305.18654
-- Kevin Ellis, Catherine Wong, Maxwell Nye, et al. *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning.* PLDI, 2021.
-- William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Survey]** Sumit Gulwani, Oleksandr Polozov, Rishabh Singh. *Program Synthesis.* Foundations and Trends in Programming Languages, 2017.
+- **[Foundational]** Sumit Gulwani. *Automating String Processing in Spreadsheets Using Input-Output Examples.* POPL, 2011 — [DOI](https://doi.org/10.1145/1925844.1926423)
+- **[Foundational]** Wojciech Zaremba, Ilya Sutskever. *Learning to Execute.* 2014. — [arXiv:1410.4615](https://arxiv.org/abs/1410.4615)
+- **[Foundational]** Jacob Devlin, Jonathan Uesato, Surya Bhupatiraju, Rishabh Singh, Abdel-rahman Mohamed, Pushmeet Kohli. *RobustFill: Neural Program Learning under Noisy I/O.* ICML, 2017. — [arXiv:1703.07469](https://arxiv.org/abs/1703.07469)
+- **[SOTA]** Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR, 2024. — [arXiv:2310.16028](https://arxiv.org/abs/2310.16028)
+- **[SOTA]** Sean McLeish, Arpit Bansal, Alex Stein, Neel Jain, John Kirchenbauer, Brian Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Jonas Geiping, Avi Schwarzschild, Tom Goldstein. *Transformers Can Do Arithmetic with the Right Embeddings.* NeurIPS, 2024. — [arXiv:2405.17399](https://arxiv.org/abs/2405.17399) — [DOI](https://doi.org/10.52202/079017-3430)
+- **[SOTA]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS, 2023. — [arXiv:2305.19466](https://arxiv.org/abs/2305.19466) — [DOI](https://doi.org/10.52202/075280-1082)
+- Cem Anil, Yuhuai Wu, Anders Andreassen, Aitor Lewkowycz, Vedant Misra, Vinay Ramasesh, Ambrose Slone, Guy Gur-Ari, Ethan Dyer, Behnam Neyshabur. *Exploring Length Generalization in Large Language Models.* NeurIPS, 2022. — [arXiv:2207.04901](https://arxiv.org/abs/2207.04901)
+- Anian Ruoss, Grégoire Delétang, Tim Genewein, Jordi Grau-Moya, Róbert Csordás, Mehdi Bennani, Shane Legg, Joel Veness. *Randomized Positional Encodings Boost Length Generalization of Transformers.* ACL, 2023. — [arXiv:2305.16843](https://arxiv.org/abs/2305.16843)
+- Richard Shin, Neel Kant, Kavi Gupta, Christopher Bender, Brandon Trabucco, Rishabh Singh, Dawn Song. *Synthetic Datasets for Neural Program Synthesis.* ICLR, 2019 — [arXiv:1912.12345](https://arxiv.org/abs/1912.12345)
+- Nouha Dziri, Ximing Lu, Melanie Sclar, et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- Kevin Ellis, Catherine Wong, Maxwell Nye, et al. *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning.* PLDI, 2021 — [DOI](https://doi.org/10.1145/3453483.3454080)
+- William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Survey]** Sumit Gulwani, Oleksandr Polozov, Rishabh Singh. *Program Synthesis.* Foundations and Trends in Programming Languages, 2017 — [DOI](https://doi.org/10.1561/2500000010)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

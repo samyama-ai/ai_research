@@ -4,10 +4,11 @@ title: "Length Bias in Learned Reward Models"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Length Bias in Learned Reward Models
@@ -93,6 +94,8 @@ Secondary: **the evaluation does not measure what it names.** Length-controlled 
 - Causal / counterfactual probes of RM features, generating minimal-pair edits that change only length. UT Austin (Durrett group), DeepMind. *(frontier — verify)*
 - Process- and rubric-supervised rewards that make the quality signal explicit, reducing the surface for surrogate features. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Lambert et al. (2025) on *Tulu 3: Pushing Frontiers in Open Language Model Post-Training* ([DOI](https://doi.org/10.52202/087201-0007)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does length bias in RMs decrease with scale?
@@ -104,18 +107,20 @@ Secondary: **the evaluation does not measure what it names.** Length-controlled 
 
 ## 9. Key References
 
-- **[Foundational]** Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei, Christiano. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[Foundational]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA / diagnosis]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM, 2024. — arXiv:2310.03716
-- **[SOTA / method]** Chen, Zhu, Soselia, Zhou, Zhu, Goldstein, Huang, Shoeybi, Catanzaro. *ODIN: Disentangled Reward Mitigates Hacking in RLHF.* ICML, 2024. — arXiv:2402.07319
-- **[SOTA / method]** Park, Rafailov, Ermon, Finn. *Disentangling Length from Quality in Direct Preference Optimization.* Findings of ACL, 2024. — arXiv:2403.19159
-- **[SOTA / method]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS, 2024. — arXiv:2405.14734
-- **[SOTA / evaluation]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* COLM, 2024. — arXiv:2404.04475
-- **[Method]** Shen, Zheng, Zhan, Chen, Liang, Zhang, Zhang, Zhou, Gui, Zhang, Huang. *Loose Lips Sink Ships: Mitigating Length Bias in Reinforcement Learning from Human Feedback.* Findings of EMNLP, 2023. — arXiv:2310.05199
-- **[Related]** Eisenstein, Nagpal, Agarwal, Beirami, D'Amour, Dvijotham, Fisch, Heller, Pfohl, Ramachandran, Shaw, Berant. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — arXiv:2312.09244
-- **[Related]** Hosking, Blunsom, Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024. — arXiv:2309.16349
-- **[Survey / benchmark]** Lambert, Pyatkin, Morrison, Miranda, Lin, Chandu, Dziri, Kumar, Zick, Choi, Smith, Hajishirzi. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — arXiv:2403.13787
-- **[Related]** Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez, Stoica. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets and Benchmarks, 2023. — arXiv:2306.05685
+- **[Foundational]** Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei, Christiano. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[Foundational]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA / diagnosis]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM, 2024. — [arXiv:2310.03716](https://arxiv.org/abs/2310.03716)
+- **[SOTA / method]** Chen, Zhu, Soselia, Zhou, Zhu, Goldstein, Huang, Shoeybi, Catanzaro. *ODIN: Disentangled Reward Mitigates Hacking in RLHF.* ICML, 2024. — [arXiv:2402.07319](https://arxiv.org/abs/2402.07319)
+- **[SOTA / method]** Park, Rafailov, Ermon, Finn. *Disentangling Length from Quality in Direct Preference Optimization.* Findings of ACL, 2024. — [arXiv:2403.19159](https://arxiv.org/abs/2403.19159) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.297)
+- **[SOTA / method]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS, 2024. — [arXiv:2405.14734](https://arxiv.org/abs/2405.14734)
+- **[SOTA / evaluation]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* COLM, 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[Method]** Shen, Zheng, Zhan, Chen, Liang, Zhang, Zhang, Zhou, Gui, Zhang, Huang. *Loose Lips Sink Ships: Mitigating Length Bias in Reinforcement Learning from Human Feedback.* Findings of EMNLP, 2023. — [arXiv:2310.05199](https://arxiv.org/abs/2310.05199) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.188)
+- **[Related]** Eisenstein, Nagpal, Agarwal, Beirami, D'Amour, Dvijotham, Fisch, Heller, Pfohl, Ramachandran, Shaw, Berant. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[Related]** Hosking, Blunsom, Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024. — [arXiv:2309.16349](https://arxiv.org/abs/2309.16349)
+- **[Survey / benchmark]** Lambert, Pyatkin, Morrison, Miranda, Lin, Chandu, Dziri, Kumar, Zick, Choi, Smith, Hajishirzi. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
+- **[Related]** Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez, Stoica. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets and Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Nathan O. Lambert, Jacob Morrison, et al.. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2025. — [DOI](https://doi.org/10.52202/087201-0007)
 
 ## 10. Worked Example
 

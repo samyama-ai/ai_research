@@ -4,10 +4,11 @@ title: "Energy and Cost Floor for Million-Token Inference"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Energy and Cost Floor for Million-Token Inference
@@ -123,6 +124,8 @@ Third, benchmarks do not measure what they name. Needle-in-a-haystack scores nea
 - **Energy accounting for inference.** Strubell/Luccioni-adjacent work is extending the FAccT 2024 methodology toward serving systems; no long-context measurement has been published. *(frontier — verify.)*
 - **Lower-bound theory.** Alman and collaborators continue extending fine-grained hardness to subquadratic *alternatives*, not just to attention itself.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **"Joules per correct answer at $10^6$."**
@@ -135,23 +138,24 @@ Third, benchmarks do not measure what they name. Needle-in-a-haystack scores nea
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — arXiv:1706.03762
-- **[Theory]** Keles, Wijewardena & Hegde. *On the Computational Complexity of Self-Attention.* ALT 2023.
-- **[Theory]** Alman & Song. *Fast Attention Requires Bounded Entries.* NeurIPS 2023. — arXiv:2302.13214
-- **[Theory]** Jelassi, Brandfonbrener, Kakade & Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[SOTA/systems]** Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR 2024. — arXiv:2307.08691
-- **[SOTA/systems]** Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — arXiv:2309.06180
-- **[SOTA/systems]** Pope et al. *Efficiently Scaling Transformer Inference.* MLSys 2023. — arXiv:2211.05102
-- **[SOTA/systems]** Agrawal et al. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI 2024. — arXiv:2403.02310
-- **[SOTA/systems]** Zhong et al. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving.* OSDI 2024. — arXiv:2401.09670
-- **[SOTA/context]** Liu, Zaharia & Abbeel. *Ring Attention with Blockwise Transformers for Near-Infinite Context.* 2023. — arXiv:2310.01889
-- **[Compression]** Ainslie et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[Compression]** Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[Compression]** Xiao et al. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Compression]** Jiang et al. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* NeurIPS 2024. — arXiv:2407.02490
-- **[Energy]** Luccioni, Jernite & Strubell. *Power Hungry Processing: Watts Driving the Cost of AI Deployment?* ACM FAccT 2024. — arXiv:2311.16863
-- **[Energy]** Patterson et al. *Carbon Emissions and Large Neural Network Training.* 2021. — arXiv:2104.10350
-- **[Survey/benchmark]** Reddi et al. *MLPerf Inference Benchmark.* ISCA 2020. — arXiv:1911.02549
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Theory]** Keles, Wijewardena & Hegde. *On the Computational Complexity of Self-Attention.* ALT 2023 — [arXiv:2209.04881](https://arxiv.org/abs/2209.04881)
+- **[Theory]** Alman & Song. *Fast Attention Requires Bounded Entries.* NeurIPS 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Theory]** Jelassi, Brandfonbrener, Kakade & Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA/systems]** Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[SOTA/systems]** Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA/systems]** Pope et al. *Efficiently Scaling Transformer Inference.* MLSys 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[SOTA/systems]** Agrawal et al. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[SOTA/systems]** Zhong et al. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving.* OSDI 2024. — [arXiv:2401.09670](https://arxiv.org/abs/2401.09670)
+- **[SOTA/context]** Liu, Zaharia & Abbeel. *Ring Attention with Blockwise Transformers for Near-Infinite Context.* 2023. — [arXiv:2310.01889](https://arxiv.org/abs/2310.01889)
+- **[Compression]** Ainslie et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Compression]** Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Compression]** Xiao et al. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Compression]** Jiang et al. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* NeurIPS 2024. — [arXiv:2407.02490](https://arxiv.org/abs/2407.02490) — [DOI](https://doi.org/10.52202/079017-1663)
+- **[Energy]** Luccioni, Jernite & Strubell. *Power Hungry Processing: Watts Driving the Cost of AI Deployment?* ACM FAccT 2024. — [arXiv:2311.16863](https://arxiv.org/abs/2311.16863) — [DOI](https://doi.org/10.1145/3630106.3658542)
+- **[Energy]** Patterson et al. *Carbon Emissions and Large Neural Network Training.* 2021. — [arXiv:2104.10350](https://arxiv.org/abs/2104.10350)
+- **[Survey/benchmark]** Reddi et al. *MLPerf Inference Benchmark.* ISCA 2020. — [arXiv:1911.02549](https://arxiv.org/abs/1911.02549) — [DOI](https://doi.org/10.4230/oasics.parma-ditam.2021.4)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

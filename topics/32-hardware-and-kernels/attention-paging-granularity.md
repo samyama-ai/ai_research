@@ -4,10 +4,11 @@ title: "Optimal Paging Granularity for Attention Memory Management"
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Paging Granularity for Attention Memory Management
@@ -103,6 +104,8 @@ Second obstruction: **the kernel term is not a function of $B$ alone.** It depen
 - **Disaggregated and tiered caches.** Mooncake (FAST 2025), DistServe (OSDI 2024), LMCache push KV to CPU/SSD/remote memory, where the transfer granularity is a *second*, larger page size — and the two granularities interact.
 - **Prefix-cache-aware routing.** Making $\eta(B)$ a routing objective rather than an allocator side effect.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B (GQA, $c=128$ KiB/token) and DeepSeek-V2-Lite (MLA), single H100-80GB, vLLM or SGLang with the FlashInfer backend so $B$ is a runtime flag. Trace: 30 minutes of ShareGPT arrivals plus a synthetic multi-turn arm with mean shared prefix 1000 tokens, replayed identically per arm.
@@ -117,17 +120,18 @@ Second obstruction: **the kernel term is not a function of $B$ alone.** It depen
 
 ## 9. Key References
 
-- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
+- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
 - **[Foundational]** Yu, Jeong, Kim, Kim, Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[SOTA]** Prabhu, Nayak, Mohan, Ramjee, Panwar. *vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention.* ASPLOS, 2025. — arXiv:2405.04437
-- **[SOTA]** Ye, Chen, Ye, Lin, Xia, Wu, Zhai, Chen, Ceze et al. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving.* MLSys, 2025. — arXiv:2501.01005
-- **[SOTA]** Zheng, Yin, Xie, Sun, Huang, Yu, Cao, Kozyrakis, Stoica, Gonzalez, Barrett, Sheng. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — arXiv:2312.07104
-- **[Related]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
-- **[Related]** Zhong, Liu, Chen, Hu, Zhu, Liu, Jin, Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024.
-- **[Related]** Qin, Cheng, Zhao, Chen, Cheng, Wang, Xu et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* FAST, 2025. — arXiv:2407.00079
-- **[Related]** Gim, Chen, Ko, Yang, Yin, Hu, Ali, Zhong. *Prompt Cache: Modular Attention Reuse for Low-Latency Inference.* MLSys, 2024. — arXiv:2311.04934
-- **[Related]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023.
-- **[Survey]** Miao, Oliaro, Zhang, Cheng, Jin, Chen, Jia. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems.* 2023. — arXiv:2312.15234
+- **[SOTA]** Prabhu, Nayak, Mohan, Ramjee, Panwar. *vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention.* ASPLOS, 2025. — [arXiv:2405.04437](https://arxiv.org/abs/2405.04437) — [DOI](https://doi.org/10.1145/3669940.3707256)
+- **[SOTA]** Ye, Chen, Ye, Lin, Xia, Wu, Zhai, Chen, Ceze et al. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving.* MLSys, 2025. — [arXiv:2501.01005](https://arxiv.org/abs/2501.01005)
+- **[SOTA]** Zheng, Yin, Xie, Sun, Huang, Yu, Cao, Kozyrakis, Stoica, Gonzalez, Barrett, Sheng. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — [arXiv:2312.07104](https://arxiv.org/abs/2312.07104) — [DOI](https://doi.org/10.52202/079017-2000)
+- **[Related]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[Related]** Zhong, Liu, Chen, Hu, Zhu, Liu, Jin, Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024 — [arXiv:2401.09670](https://arxiv.org/abs/2401.09670)
+- **[Related]** Qin, Cheng, Zhao, Chen, Cheng, Wang, Xu et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* FAST, 2025. — [arXiv:2407.00079](https://arxiv.org/abs/2407.00079) — [DOI](https://doi.org/10.1145/3773772)
+- **[Related]** Gim, Chen, Ko, Yang, Yin, Hu, Ali, Zhong. *Prompt Cache: Modular Attention Reuse for Low-Latency Inference.* MLSys, 2024. — [arXiv:2311.04934](https://arxiv.org/abs/2311.04934)
+- **[Related]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Survey]** Miao, Oliaro, Zhang, Cheng, Jin, Chen, Jia. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems.* 2023. — [arXiv:2312.15234](https://arxiv.org/abs/2312.15234) — [DOI](https://doi.org/10.1145/3754448)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

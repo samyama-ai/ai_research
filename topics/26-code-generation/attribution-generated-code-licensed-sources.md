@@ -4,10 +4,11 @@ title: "Attribution of Generated Code to Licensed Training Sources"
 topic: 26-code-generation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attribution of Generated Code to Licensed Training Sources
@@ -94,6 +95,8 @@ Finally, the evaluation does not measure what it names: "attribution precision" 
 - **Legal-side constraints.** *Doe v. GitHub* narrowed the viable claims against code-generation systems (DMCA §1202(b) claims dismissed on identicality grounds), which shifts the technical target from "did it strip the notice" to "is the output substantially similar".
 - **Deduplication-first mitigation.** The dominant industrial answer is to dedup hard and filter at decode time, treating attribution as unsolvable and risk-reduction as the goal.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** do counterfactual and surface attribution agree, and does either recover known provenance?
@@ -108,23 +111,24 @@ Secondary readout: Jaccard overlap between $\hat{A}_{\text{surf}}$ and top-50 in
 
 ## 9. Key References
 
-- **[Foundational]** Carlini, N., Tramèr, F., Wallace, E., et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[Foundational]** Carlini, N., Ippolito, D., Jagielski, M., Lee, K., Tramèr, F., Zhang, C. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Foundational]** Koh, P.W., Liang, P. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — arXiv:1703.04730
-- **[SOTA]** Grosse, R., Bae, J., Anil, C., et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — arXiv:2308.03296
-- **[SOTA]** Park, S.M., Georgiev, K., Ilyas, A., Leclerc, G., Madry, A. *TRAK: Attributing Model Behavior at Scale.* ICML, 2023. — arXiv:2303.14186
-- **[SOTA]** Ilyas, A., Park, S.M., Engstrom, L., Leclerc, G., Madry, A. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — arXiv:2202.00622
-- **[Data]** Kocetkov, D., Li, R., Ben Allal, L., et al. *The Stack: 3 TB of Permissively Licensed Source Code.* TMLR, 2023. — arXiv:2211.15533
-- **[Data]** Lozhkov, A., Li, R., Ben Allal, L., et al. *StarCoder 2 and The Stack v2: The Next Generation.* 2024. — arXiv:2402.19173
-- **[Empirical]** Lee, K., Ippolito, D., Nystrom, A., et al. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — arXiv:2107.06499
-- **[Empirical]** Al-Kaswan, A., Izadi, M., van Deursen, A. *Traces of Memorisation in Large Language Models for Code.* ICSE, 2024. — arXiv:2312.11658
-- **[Empirical]** Yu, Z., Wu, Y., Zhang, N., Wang, C., Vorobeychik, Y., Xiao, C. *CodeIPPrompt: Intellectual Property Infringement Assessment of Code Language Models.* ICML, 2023.
-- **[Empirical]** Duan, M., Suri, A., Mireshghallah, N., et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Method]** Ippolito, D., Tramèr, F., Nasr, M., et al. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — arXiv:2210.17546
-- **[Method]** Meeus, M., Shilov, I., Faysse, M., de Montjoye, Y.-A. *Copyright Traps for Large Language Models.* ICML, 2024. — arXiv:2402.09363
-- **[Survey/Legal]** Lee, K., Cooper, A.F., Grimmelmann, J. *Talkin' 'Bout AI Generation: Copyright and the Generative-AI Supply Chain.* Journal of the Copyright Society, 2024. — arXiv:2309.08133
-- **[Legal]** Sag, M. *Copyright Safety for Generative AI.* Houston Law Review, 2023.
-- **[Context]** Chen, M., Tworek, J., Jun, H., et al. *Evaluating Large Language Models Trained on Code.* 2021. — arXiv:2107.03374
+- **[Foundational]** Carlini, N., Tramèr, F., Wallace, E., et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[Foundational]** Carlini, N., Ippolito, D., Jagielski, M., Lee, K., Tramèr, F., Zhang, C. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Foundational]** Koh, P.W., Liang, P. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[SOTA]** Grosse, R., Bae, J., Anil, C., et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — [arXiv:2308.03296](https://arxiv.org/abs/2308.03296)
+- **[SOTA]** Park, S.M., Georgiev, K., Ilyas, A., Leclerc, G., Madry, A. *TRAK: Attributing Model Behavior at Scale.* ICML, 2023. — [arXiv:2303.14186](https://arxiv.org/abs/2303.14186)
+- **[SOTA]** Ilyas, A., Park, S.M., Engstrom, L., Leclerc, G., Madry, A. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[Data]** Kocetkov, D., Li, R., Ben Allal, L., et al. *The Stack: 3 TB of Permissively Licensed Source Code.* TMLR, 2023. — [arXiv:2211.15533](https://arxiv.org/abs/2211.15533)
+- **[Data]** Lozhkov, A., Li, R., Ben Allal, L., et al. *StarCoder 2 and The Stack v2: The Next Generation.* 2024. — [arXiv:2402.19173](https://arxiv.org/abs/2402.19173)
+- **[Empirical]** Lee, K., Ippolito, D., Nystrom, A., et al. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Empirical]** Al-Kaswan, A., Izadi, M., van Deursen, A. *Traces of Memorisation in Large Language Models for Code.* ICSE, 2024. — [arXiv:2312.11658](https://arxiv.org/abs/2312.11658) — [DOI](https://doi.org/10.1145/3597503.3639133)
+- **[Empirical]** Yu, Z., Wu, Y., Zhang, N., Wang, C., Vorobeychik, Y., Xiao, C. *CodeIPPrompt: Intellectual Property Infringement Assessment of Code Language Models.* ICML, 2023 — [DOI](https://doi.org/10.5281/zenodo.7987148)
+- **[Empirical]** Duan, M., Suri, A., Mireshghallah, N., et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Method]** Ippolito, D., Tramèr, F., Nasr, M., et al. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — [arXiv:2210.17546](https://arxiv.org/abs/2210.17546)
+- **[Method]** Meeus, M., Shilov, I., Faysse, M., de Montjoye, Y.-A. *Copyright Traps for Large Language Models.* ICML, 2024. — [arXiv:2402.09363](https://arxiv.org/abs/2402.09363)
+- **[Survey/Legal]** Lee, K., Cooper, A.F., Grimmelmann, J. *Talkin' 'Bout AI Generation: Copyright and the Generative-AI Supply Chain.* Journal of the Copyright Society, 2024. — [arXiv:2309.08133](https://arxiv.org/abs/2309.08133) — [DOI](https://doi.org/10.1145/3614407.3643696)
+- **[Legal]** Sag, M. *Copyright Safety for Generative AI.* Houston Law Review, 2023 — [DOI](https://doi.org/10.2139/ssrn.4438593)
+- **[Context]** Chen, M., Tworek, J., Jun, H., et al. *Evaluating Large Language Models Trained on Code.* 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Exact Attribution of a Generated Sample to Training Examples"
 topic: 34-diffusion-generative
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Attribution of a Generated Sample to Training Examples
@@ -88,6 +89,8 @@ Seed variance compounds all three: as $n$ grows, per-example effect shrinks as $
 - **Group and Shapley-style attribution** to sidestep duplication non-identifiability. *(frontier — verify.)*
 - **Provenance by construction:** watermarking generations with the retrieved/conditioning shards, sidestepping post-hoc attribution entirely. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does loss-proxy attribution agree with perceptual-origin attribution for generated samples?
@@ -102,19 +105,20 @@ Seed variance compounds all three: as $n$ grows, per-example effect shrinks as $
 
 ## 9. Key References
 
-- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML 2017. — arXiv:1703.04730
-- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Madry. *Datamodels: Predicting Predictions from Training Data.* ICML 2022. — arXiv:2202.00622
-- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Madry. *TRAK: Attributing Model Behavior at Scale.* ICML 2023. — arXiv:2303.14186
-- **[SOTA]** Xiaosen Zheng, Tianyu Pang, Chao Du, Jing Jiang, Min Lin. *Intriguing Properties of Data Attribution on Diffusion Models.* ICLR 2024. — arXiv:2311.00500
-- **[SOTA]** Bruno Mlodozeniec, Runa Eschenhagen, Juhan Bae, Alexander Immer, David Krueger, Richard Turner. *Influence Functions for Scalable Data Attribution in Diffusion Models.* ICLR 2025. — arXiv:2410.13850
-- **[SOTA]** Kristian Georgiev, Joshua Vendrow, Hadi Salman, Sung Min Park, Aleksander Madry. *The Journey, Not the Destination: How Data Guides Diffusion Models.* 2023. — arXiv:2312.06205
-- **[Evaluation]** Sheng-Yu Wang, Alexei A. Efros, Jun-Yan Zhu, Richard Zhang. *Evaluating Data Attribution for Text-to-Image Models.* ICCV 2023.
-- **[Critique]** Samyadeep Basu, Phil Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR 2021.
-- **[Critique]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS 2022.
-- **[Context]** Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramèr, Borja Balle, Daphne Ippolito, Eric Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security 2023. — arXiv:2301.13188
-- **[Context]** Gowthami Somepalli, Vasu Singla, Micah Goldblum, Jonas Geiping, Tom Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR 2023.
-- **[Context]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020.
-- **[Scale]** Roger Grosse et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — arXiv:2308.03296
+- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Madry. *Datamodels: Predicting Predictions from Training Data.* ICML 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Madry. *TRAK: Attributing Model Behavior at Scale.* ICML 2023. — [arXiv:2303.14186](https://arxiv.org/abs/2303.14186)
+- **[SOTA]** Xiaosen Zheng, Tianyu Pang, Chao Du, Jing Jiang, Min Lin. *Intriguing Properties of Data Attribution on Diffusion Models.* ICLR 2024. — [arXiv:2311.00500](https://arxiv.org/abs/2311.00500)
+- **[SOTA]** Bruno Mlodozeniec, Runa Eschenhagen, Juhan Bae, Alexander Immer, David Krueger, Richard Turner. *Influence Functions for Scalable Data Attribution in Diffusion Models.* ICLR 2025. — [arXiv:2410.13850](https://arxiv.org/abs/2410.13850) — [DOI](https://doi.org/10.32388/bojdxm)
+- **[SOTA]** Kristian Georgiev, Joshua Vendrow, Hadi Salman, Sung Min Park, Aleksander Madry. *The Journey, Not the Destination: How Data Guides Diffusion Models.* 2023. — [arXiv:2312.06205](https://arxiv.org/abs/2312.06205)
+- **[Evaluation]** Sheng-Yu Wang, Alexei A. Efros, Jun-Yan Zhu, Richard Zhang. *Evaluating Data Attribution for Text-to-Image Models.* ICCV 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.00661)
+- **[Critique]** Samyadeep Basu, Phil Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR 2021 — [arXiv:2006.14651](https://arxiv.org/abs/2006.14651)
+- **[Critique]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1305)
+- **[Context]** Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramèr, Borja Balle, Daphne Ippolito, Eric Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security 2023. — [arXiv:2301.13188](https://arxiv.org/abs/2301.13188)
+- **[Context]** Gowthami Somepalli, Vasu Singla, Micah Goldblum, Jonas Geiping, Tom Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR 2023 — [DOI](https://doi.org/10.1109/cvpr52729.2023.00586)
+- **[Context]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020 — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[Scale]** Roger Grosse et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — [arXiv:2308.03296](https://arxiv.org/abs/2308.03296)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

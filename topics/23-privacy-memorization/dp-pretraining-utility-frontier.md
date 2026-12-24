@@ -4,10 +4,11 @@ title: "Privacy-Utility Frontier for Pretraining at Scale"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Privacy-Utility Frontier for Pretraining at Scale
@@ -89,6 +90,8 @@ Third: **the evaluation does not measure what it names.** "$\varepsilon=2$" boun
 - **Synthetic data as an intermediary** — DP-generated corpora used to train downstream models, so the DP cost is paid once. Reported gains on classification; unclear for pretraining *(frontier — verify)*.
 - **Unlearning / deduplication as a cheaper substitute** — Kandpal, Wallace & Raffel (ICML 2022) showed deduplication cuts extraction sharply at zero $\varepsilon$ cost. Widely deployed; not a guarantee.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das et al. (2025) on *Security and Privacy Challenges of Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3712001)).
+
 ## 8. Concrete Next Experiment
 
 **The isoFLOP DP frontier at 1B.**
@@ -100,21 +103,22 @@ Third: **the evaluation does not measure what it names.** "$\varepsilon=2$" boun
 
 ## 9. Key References
 
-- **[Foundational]** Abadi, Chu, Goodfellow, McMahan, Mironov, Talwar, Zhang. *Deep Learning with Differential Privacy.* CCS, 2016. — arXiv:1607.00133
-- **[Foundational]** Dwork, Roth. *The Algorithmic Foundations of Differential Privacy.* FnTTCS, 2014.
-- **[Foundational]** Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[SOTA]** McKenna et al. *Scaling Laws for Differentially Private Language Models.* Google Research, 2025. (VaultGemma companion; verify arXiv ID before citing.)
-- **[SOTA]** Anil, Ghazi, Gupta, Kumar, Manurangsi. *Large-Scale Differentially Private BERT.* Findings of EMNLP, 2022. — arXiv:2108.01624
-- **[SOTA]** De, Berrada, Hayes, Smith, Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* 2022. — arXiv:2204.13650
-- **[SOTA]** Li, Tramèr, Liang, Hashimoto. *Large Language Models Can Be Strong Differentially Private Learners.* ICLR, 2022. — arXiv:2110.05679
-- **[SOTA]** Yu et al. *Differentially Private Fine-tuning of Language Models.* ICLR, 2022. — arXiv:2110.06500
-- **[SOTA]** Sander, Stock, Sablayrolles. *TAN Without a Burn: Scaling Laws of DP-SGD.* ICML, 2023. — arXiv:2210.03403
-- **[Auditing]** Steinke, Nasr, Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[Auditing]** Chua, Ghazi, Kamath, Kumar, Manurangsi, Sinha, Zhang. *How Private are DP-SGD Implementations?* ICML, 2024.
-- **[Memorization]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Memorization]** Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
-- **[Position]** Tramèr, Kamath, Carlini. *Considerations for Differentially Private Learning with Large-Scale Public Pretraining.* ICML, 2024.
-- **[Survey]** Ponomareva et al. *How to DP-fy ML: A Practical Guide to Machine Learning with Differential Privacy.* JAIR, 2023. — arXiv:2303.00654
+- **[Foundational]** Abadi, Chu, Goodfellow, McMahan, Mironov, Talwar, Zhang. *Deep Learning with Differential Privacy.* CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[Foundational]** Dwork, Roth. *The Algorithmic Foundations of Differential Privacy.* FnTTCS, 2014 — [DOI](https://doi.org/10.1561/0400000042)
+- **[Foundational]** Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[SOTA]** McKenna et al. *Scaling Laws for Differentially Private Language Models.* Google Research, 2025. (VaultGemma companion; verify arXiv ID before citing.) — [arXiv:2501.18914](https://arxiv.org/abs/2501.18914)
+- **[SOTA]** Anil, Ghazi, Gupta, Kumar, Manurangsi. *Large-Scale Differentially Private BERT.* Findings of EMNLP, 2022. — [arXiv:2108.01624](https://arxiv.org/abs/2108.01624) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.484)
+- **[SOTA]** De, Berrada, Hayes, Smith, Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* 2022. — [arXiv:2204.13650](https://arxiv.org/abs/2204.13650)
+- **[SOTA]** Li, Tramèr, Liang, Hashimoto. *Large Language Models Can Be Strong Differentially Private Learners.* ICLR, 2022. — [arXiv:2110.05679](https://arxiv.org/abs/2110.05679)
+- **[SOTA]** Yu et al. *Differentially Private Fine-tuning of Language Models.* ICLR, 2022. — [arXiv:2110.06500](https://arxiv.org/abs/2110.06500) — [DOI](https://doi.org/10.29012/jpc.880)
+- **[SOTA]** Sander, Stock, Sablayrolles. *TAN Without a Burn: Scaling Laws of DP-SGD.* ICML, 2023. — [arXiv:2210.03403](https://arxiv.org/abs/2210.03403)
+- **[Auditing]** Steinke, Nasr, Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[Auditing]** Chua, Ghazi, Kamath, Kumar, Manurangsi, Sinha, Zhang. *How Private are DP-SGD Implementations?* ICML, 2024 — [arXiv:2403.17673](https://arxiv.org/abs/2403.17673)
+- **[Memorization]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Memorization]** Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[Position]** Tramèr, Kamath, Carlini. *Considerations for Differentially Private Learning with Large-Scale Public Pretraining.* ICML, 2024 — [arXiv:2212.06470](https://arxiv.org/abs/2212.06470)
+- **[Survey]** Ponomareva et al. *How to DP-fy ML: A Practical Guide to Machine Learning with Differential Privacy.* JAIR, 2023. — [arXiv:2303.00654](https://arxiv.org/abs/2303.00654) — [DOI](https://doi.org/10.1613/jair.1.14649)
+- **[SOTA]** Badhan Chandra Das, M. Hadi Amini, Yanzhao Wu. *Security and Privacy Challenges of Large Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3712001)
 
 ## 10. Worked Example
 

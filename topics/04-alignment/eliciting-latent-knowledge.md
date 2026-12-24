@@ -4,10 +4,11 @@ title: "Eliciting Latent Knowledge from a Reporter"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Eliciting Latent Knowledge from a Reporter
@@ -99,6 +100,8 @@ Second obstruction: **the evaluation does not measure what it names.** TruthfulQ
 - **Redwood Research:** measurement tampering, control evaluations, untrusted-model protocols.
 - **Academic probing groups** (MIT/Northeastern/Technion): truth geometry, skill-specific truthfulness, probe transfer.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **Design: a corrupted-label ELK benchmark with a human-simulator control.**
@@ -112,18 +115,20 @@ Second obstruction: **the evaluation does not measure what it names.** TruthfulQ
 ## 9. Key References
 
 - **[Foundational]** Paul Christiano, Ajeya Cotra, Mark Xu. *Eliciting Latent Knowledge: How to tell if your eyes deceive you.* Alignment Research Center technical report, 2021.
-- **[Foundational]** Paul Christiano, Eric Neyman, Mark Xu. *Formalizing the Presumption of Independence.* ARC report, 2022. — arXiv:2211.06738
-- **[SOTA]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR 2023. — arXiv:2212.03827
-- **[SOTA / negative]** Sebastian Farquhar, Vikrant Varma, Zachary Kenton, Johannes Gasteiger, Vladimir Mikulik, Rohin Shah. *Challenges with unsupervised LLM knowledge discovery.* ICLR 2024. — arXiv:2312.10029
-- **[SOTA]** Collin Burns et al. *Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision.* ICML 2024. — arXiv:2312.09390
-- **[SOTA]** Akbir Khan et al. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* ICML 2024. — arXiv:2402.06782
-- **[Empirical]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM Representations of True/False Datasets.* COLM 2024. — arXiv:2310.06824
-- **[Empirical]** Kenneth Li et al. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS 2023. — arXiv:2306.03341
-- **[Empirical]** Hadas Orgad et al. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR 2025. — arXiv:2410.02707
-- **[Empirical]** Fabien Roger, Ryan Greenblatt, Max Nadeau, Buck Shlegeris, Nate Thomas. *Benchmarks for Detecting Measurement Tampering.* 2023. — arXiv:2308.15605
-- **[Empirical]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[Empirical]** Samuel Marks et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — arXiv:2503.10965
-- **[Survey]** Stephen Casper et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
+- **[Foundational]** Paul Christiano, Eric Neyman, Mark Xu. *Formalizing the Presumption of Independence.* ARC report, 2022. — [arXiv:2211.06738](https://arxiv.org/abs/2211.06738)
+- **[SOTA]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR 2023. — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[SOTA / negative]** Sebastian Farquhar, Vikrant Varma, Zachary Kenton, Johannes Gasteiger, Vladimir Mikulik, Rohin Shah. *Challenges with unsupervised LLM knowledge discovery.* ICLR 2024. — [arXiv:2312.10029](https://arxiv.org/abs/2312.10029)
+- **[SOTA]** Collin Burns et al. *Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision.* ICML 2024. — [arXiv:2312.09390](https://arxiv.org/abs/2312.09390)
+- **[SOTA]** Akbir Khan et al. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* ICML 2024. — [arXiv:2402.06782](https://arxiv.org/abs/2402.06782)
+- **[Empirical]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM Representations of True/False Datasets.* COLM 2024. — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
+- **[Empirical]** Kenneth Li et al. *Inference-Time Intervention: Eliciting Truthful Answers from a Language Model.* NeurIPS 2023. — [arXiv:2306.03341](https://arxiv.org/abs/2306.03341) — [DOI](https://doi.org/10.52202/075280-1797)
+- **[Empirical]** Hadas Orgad et al. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR 2025. — [arXiv:2410.02707](https://arxiv.org/abs/2410.02707)
+- **[Empirical]** Fabien Roger, Ryan Greenblatt, Max Nadeau, Buck Shlegeris, Nate Thomas. *Benchmarks for Detecting Measurement Tampering.* 2023. — [arXiv:2308.15605](https://arxiv.org/abs/2308.15605)
+- **[Empirical]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[Empirical]** Samuel Marks et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[Survey]** Stephen Casper et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

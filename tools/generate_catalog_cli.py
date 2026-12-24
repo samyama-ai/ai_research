@@ -53,6 +53,13 @@ class QuotaExhausted(RuntimeError):
     pass
 
 
+# First quota wall seen, kept so every queued call fails fast. The abort used
+# to surface only after asyncio.gather had drained the whole queue, and each
+# queued page still launched its own CLI call into the wall: 11,953 dead
+# sessions on 2026-09-07/09, most of them after the regex already matched.
+_STOP = None
+
+
 # Progress accounting, so the log shows completions rather than only the queue
 # being drained. Every "+ Generating" line is printed at enqueue time, which made
 # 2,081 of them appear in the first seconds of a run that had written no files.
@@ -164,6 +171,7 @@ def normalize_markdown(text, topic_slug, slug, title, status, month=None):
 
 async def call_agy_cli(prompt, is_json=False):
     """Run one prompt through the configured CLI backend and return its text."""
+    global _STOP
     
     # The claude backend takes the role instruction as a real system prompt, which
     # also replaces Claude Code's own harness prompt. Left as a prefix, the default
@@ -206,6 +214,8 @@ async def call_agy_cli(prompt, is_json=False):
     async with AGY_SEMAPHORE:
         response_text = ""
         for attempt in range(3):
+            if _STOP is not None:
+                raise _STOP
             try:
                 response_text = await loop.run_in_executor(None, _run)
                 if response_text:
@@ -217,7 +227,8 @@ async def call_agy_cli(prompt, is_json=False):
                 # showed a reason. Always say it happened.
                 note(f"    {BACKEND} returned an empty response "
                      f"(attempt {attempt + 1}/3)")
-            except QuotaExhausted:
+            except QuotaExhausted as e:
+                _STOP = e
                 raise
             except Exception as e:
                 note(f"    {BACKEND} call failed (attempt {attempt + 1}/3): {e}")

@@ -4,10 +4,11 @@ title: "Neural Synthesis with Formal Correctness Guarantees"
 topic: 26-code-generation
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Neural Synthesis with Formal Correctness Guarantees
@@ -103,6 +104,8 @@ Two secondary obstructions:
 - **Verifier-in-the-loop RL.** Using checker acceptance as a verifiable reward signal for code models; widely pursued, with vacuity/reward-hacking as the reported failure mode *(frontier — verify)*.
 - **Lower-TCB backends.** Producing kernel-checkable Lean or Coq certificates rather than trusting SMT encodings.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hou et al. (2024) on *Large Language Models for Software Engineering: A Systematic Literature Review* ([DOI](https://doi.org/10.1145/3695988)); and Zhang et al. (2026) on *A survey on large language models for software engineering* ([DOI](https://doi.org/10.1007/s11432-025-4670-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** what fraction of checker-accepted neural syntheses are semantically wrong relative to intent?
@@ -121,23 +124,25 @@ Cost estimate: 300 tasks × 3 arms × 20 round-trips × ~2k tokens ≈ $4\times1
 
 ## 9. Key References
 
-- **[Foundational]** H. G. Rice. *Classes of Recursively Enumerable Sets and Their Decision Problems.* Transactions of the AMS, 1953.
+- **[Foundational]** H. G. Rice. *Classes of Recursively Enumerable Sets and Their Decision Problems.* Transactions of the AMS, 1953 — [DOI](https://doi.org/10.1090/s0002-9947-1953-0053041-6)
 - **[Foundational]** Armando Solar-Lezama. *Program Synthesis by Sketching.* PhD thesis, UC Berkeley, 2008.
-- **[Foundational]** Rajeev Alur, Rastislav Bodík, Garvit Juniwal, Milo Martin, Mukund Raghothaman, Sanjit Seshia, Rishabh Singh, Armando Solar-Lezama, Emina Torlak, Abhishek Udupa. *Syntax-Guided Synthesis.* FMCAD, 2013.
+- **[Foundational]** Rajeev Alur, Rastislav Bodík, Garvit Juniwal, Milo Martin, Mukund Raghothaman, Sanjit Seshia, Rishabh Singh, Armando Solar-Lezama, Emina Torlak, Abhishek Udupa. *Syntax-Guided Synthesis.* FMCAD, 2013 — [DOI](https://doi.org/10.1109/fmcad.2013.6679385)
 - **[Foundational]** Xavier Leroy. *Formal Certification of a Compiler Back-End, or: Programming a Compiler with a Proof Assistant.* POPL, 2006.
-- **[Foundational]** Gerwin Klein et al. *seL4: Formal Verification of an OS Kernel.* SOSP, 2009.
-- **[Foundational]** Xuejun Yang, Yang Chen, Eric Eide, John Regehr. *Finding and Understanding Bugs in C Compilers.* PLDI, 2011.
-- **[SOTA]** Emily First, Markus Rabe, Talia Ringer, Yuriy Brun. *Baldur: Whole-Proof Generation and Repair with Large Language Models.* ESEC/FSE, 2023. — arXiv:2303.04910
-- **[SOTA]** Kaiyu Yang et al. *LeanDojo: Theorem Proving with Retrieval-Augmented Language Models.* NeurIPS, 2023. — arXiv:2306.15626
-- **[SOTA]** Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, James Noble. *Towards AI-Assisted Synthesis of Verified Dafny Methods.* FSE, 2024. — arXiv:2402.00247
-- **[SOTA]** Chuyue Sun, Ying Sheng, Oded Padon, Clark Barrett. *Clover: Closed-Loop Verifiable Code Generation.* 2023/2024. — arXiv:2310.17807
-- **[SOTA]** Saikat Chakraborty, Gabriel Ebner, Siddharth Bhat, Sarah Fakhoury, Sakina Fatima, Shuvendu Lahiri, Nikhil Swamy. *Towards Neural Synthesis for SMT-Assisted Proof-Oriented Programming.* ICSE, 2025.
-- **[SOTA]** Pranjal Aggarwal, Bryan Parno, Sean Welleck. *AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement.* 2024.
-- **[SOTA]** Chloe Loughridge et al. *DafnyBench: A Benchmark for Formal Software Verification.* 2024.
-- **[Measurement]** Madeline Endres, Sarah Fakhoury, Saikat Chakraborty, Shuvendu Lahiri. *Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?* FSE, 2024.
-- **[Measurement]** Saikat Chakraborty, Shuvendu Lahiri et al. *Ranking LLM-Generated Loop Invariants for Program Verification.* Findings of EMNLP, 2023.
-- **[Systems]** Andrea Lattuada et al. *Verus: Verifying Rust Programs Using Linear Ghost Types.* OOPSLA, 2023.
-- **[Survey]** Sumit Gulwani, Oleksandr Polozov, Rishabh Singh. *Program Synthesis.* Foundations and Trends in Programming Languages, 2017.
+- **[Foundational]** Gerwin Klein et al. *seL4: Formal Verification of an OS Kernel.* SOSP, 2009 — [DOI](https://doi.org/10.1145/1629575.1629596)
+- **[Foundational]** Xuejun Yang, Yang Chen, Eric Eide, John Regehr. *Finding and Understanding Bugs in C Compilers.* PLDI, 2011 — [DOI](https://doi.org/10.1145/1993498.1993532)
+- **[SOTA]** Emily First, Markus Rabe, Talia Ringer, Yuriy Brun. *Baldur: Whole-Proof Generation and Repair with Large Language Models.* ESEC/FSE, 2023. — [arXiv:2303.04910](https://arxiv.org/abs/2303.04910) — [DOI](https://doi.org/10.1145/3611643.3616243)
+- **[SOTA]** Kaiyu Yang et al. *LeanDojo: Theorem Proving with Retrieval-Augmented Language Models.* NeurIPS, 2023. — [arXiv:2306.15626](https://arxiv.org/abs/2306.15626) — [DOI](https://doi.org/10.52202/075280-0944)
+- **[SOTA]** Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, James Noble. *Towards AI-Assisted Synthesis of Verified Dafny Methods.* FSE, 2024. — [arXiv:2402.00247](https://arxiv.org/abs/2402.00247) — [DOI](https://doi.org/10.1145/3643763)
+- **[SOTA]** Chuyue Sun, Ying Sheng, Oded Padon, Clark Barrett. *Clover: Closed-Loop Verifiable Code Generation.* 2023/2024. — [arXiv:2310.17807](https://arxiv.org/abs/2310.17807) — [DOI](https://doi.org/10.1007/978-3-031-65112-0_7)
+- **[SOTA]** Saikat Chakraborty, Gabriel Ebner, Siddharth Bhat, Sarah Fakhoury, Sakina Fatima, Shuvendu Lahiri, Nikhil Swamy. *Towards Neural Synthesis for SMT-Assisted Proof-Oriented Programming.* ICSE, 2025 — [DOI](https://doi.org/10.1109/icse55347.2025.00002)
+- **[SOTA]** Pranjal Aggarwal, Bryan Parno, Sean Welleck. *AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement.* 2024 — [arXiv:2412.06176](https://arxiv.org/abs/2412.06176)
+- **[SOTA]** Chloe Loughridge et al. *DafnyBench: A Benchmark for Formal Software Verification.* 2024 — [arXiv:2406.08467](https://arxiv.org/abs/2406.08467)
+- **[Measurement]** Madeline Endres, Sarah Fakhoury, Saikat Chakraborty, Shuvendu Lahiri. *Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?* FSE, 2024 — [DOI](https://doi.org/10.1145/3660791)
+- **[Measurement]** Saikat Chakraborty, Shuvendu Lahiri et al. *Ranking LLM-Generated Loop Invariants for Program Verification.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.614)
+- **[Systems]** Andrea Lattuada et al. *Verus: Verifying Rust Programs Using Linear Ghost Types.* OOPSLA, 2023 — [DOI](https://doi.org/10.1145/3586037)
+- **[Survey]** Sumit Gulwani, Oleksandr Polozov, Rishabh Singh. *Program Synthesis.* Foundations and Trends in Programming Languages, 2017 — [DOI](https://doi.org/10.1561/2500000010)
+- **[SOTA]** Xinyi Hou, Yanjie Zhao, et al.. *Large Language Models for Software Engineering: A Systematic Literature Review.* 2024. — [DOI](https://doi.org/10.1145/3695988)
+- **[SOTA]** Quanjun Zhang, Chunrong Fang, et al.. *A survey on large language models for software engineering.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4670-0)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting in Language-Adaptive Continued Pretraining"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting in Language-Adaptive Continued Pretraining
@@ -99,6 +100,8 @@ Compute is secondary: the grid is affordable at 1B–8B. The reason it is unrun 
 - **Model merging as a forgetting fix** — interpolating $\theta_0$ and $\theta_T$ (task arithmetic, Ilharco et al. ICLR 2023; WiSE-FT, Wortsman et al. CVPR 2022) applied post hoc to language-adapted checkpoints. Cheap, and it produces a tunable frontier without rerunning training. *(frontier — verify: no systematic multilingual merging-vs-replay comparison at matched compute is established.)*
 - **Mechanistic accounts** — language-neutral middle layers and language-specific edges (Zhao et al., NeurIPS 2024, *How do Large Language Models Handle Multilingualism?*), motivating layer-selective adaptation that freezes the shared core. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does replay mitigate forgetting the same way when the target language is genuinely low-resource and the base mixture is unknown?
@@ -113,22 +116,24 @@ Compute is secondary: the grid is affordable at 1B–8B. The reason it is unrun 
 
 ## 9. Key References
 
-- **[Foundational]** M. McCloskey, N. Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989.
-- **[Foundational]** J. Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — arXiv:1612.00796
-- **[Foundational]** S. Gururangan et al. *Don't Stop Pretraining: Adapt Language Models to Domains and Tasks.* ACL, 2020. — arXiv:2004.10964
-- **[SOTA]** A. Ibrahim, B. Thérien, K. Gupta, M. L. Richter, Q. Anthony, T. Lesort, E. Belilovsky, I. Rish. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[SOTA]** K. Gupta, B. Thérien, A. Ibrahim, M. L. Richter, Q. Anthony, E. Belilovsky, I. Rish, T. Lesort. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* 2023. — arXiv:2308.04014
-- **[SOTA]** D. Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** S. Kotha, J. M. Springer, A. Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — arXiv:2309.10105
+- **[Foundational]** M. McCloskey, N. Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989 — [DOI](https://doi.org/10.1016/s0079-7421(08)60536-8)
+- **[Foundational]** J. Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — [arXiv:1612.00796](https://arxiv.org/abs/1612.00796) — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** S. Gururangan et al. *Don't Stop Pretraining: Adapt Language Models to Domains and Tasks.* ACL, 2020. — [arXiv:2004.10964](https://arxiv.org/abs/2004.10964) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.740)
+- **[SOTA]** A. Ibrahim, B. Thérien, K. Gupta, M. L. Richter, Q. Anthony, T. Lesort, E. Belilovsky, I. Rish. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[SOTA]** K. Gupta, B. Thérien, A. Ibrahim, M. L. Richter, Q. Anthony, E. Belilovsky, I. Rish, T. Lesort. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* 2023. — [arXiv:2308.04014](https://arxiv.org/abs/2308.04014)
+- **[SOTA]** D. Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** S. Kotha, J. M. Springer, A. Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — [arXiv:2309.10105](https://arxiv.org/abs/2309.10105)
 - **[SOTA]** V. V. Ramasesh, A. Lewkowycz, E. Dyer. *Effect of Scale on Catastrophic Forgetting in Neural Networks.* ICLR, 2022.
-- **[Multilingual adaptation]** J. Pfeiffer, I. Vulić, I. Gurevych, S. Ruder. *MAD-X: An Adapter-Based Framework for Multi-Task Cross-Lingual Transfer.* EMNLP, 2020. — arXiv:2005.00052
-- **[Multilingual adaptation]** A. Ansell, E. M. Ponti, A. Korhonen, I. Vulić. *Composable Sparse Fine-Tuning for Cross-Lingual Transfer.* ACL, 2022.
-- **[Multilingual adaptation]** Z. X. Yong et al. *BLOOM+1: Adding Language Support to BLOOM for Zero-Shot Prompting.* ACL, 2023. — arXiv:2212.09535
-- **[Multilingual adaptation]** J. O. Alabi, D. I. Adelani, M. Mosbach, D. Klakow. *Adapting Pre-trained Language Models to African Languages via Multilingual Adaptive Fine-Tuning.* COLING, 2022.
-- **[Multilingual adaptation]** K. Fujii et al. *Continual Pre-Training for Cross-Lingual LLM Adaptation: Enhancing Japanese Language Capabilities.* COLM, 2024. — arXiv:2404.17790
-- **[Measurement]** T. Blevins, L. Zettlemoyer. *Language Contamination Helps Explains the Cross-lingual Capabilities of English Pretrained Models.* EMNLP, 2022.
-- **[Budget]** N. Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Merging]** G. Ilharco et al. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
+- **[Multilingual adaptation]** J. Pfeiffer, I. Vulić, I. Gurevych, S. Ruder. *MAD-X: An Adapter-Based Framework for Multi-Task Cross-Lingual Transfer.* EMNLP, 2020. — [arXiv:2005.00052](https://arxiv.org/abs/2005.00052) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.617)
+- **[Multilingual adaptation]** A. Ansell, E. M. Ponti, A. Korhonen, I. Vulić. *Composable Sparse Fine-Tuning for Cross-Lingual Transfer.* ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.125)
+- **[Multilingual adaptation]** Z. X. Yong et al. *BLOOM+1: Adding Language Support to BLOOM for Zero-Shot Prompting.* ACL, 2023. — [arXiv:2212.09535](https://arxiv.org/abs/2212.09535)
+- **[Multilingual adaptation]** J. O. Alabi, D. I. Adelani, M. Mosbach, D. Klakow. *Adapting Pre-trained Language Models to African Languages via Multilingual Adaptive Fine-Tuning.* COLING, 2022 — [arXiv:2204.06487](https://arxiv.org/abs/2204.06487)
+- **[Multilingual adaptation]** K. Fujii et al. *Continual Pre-Training for Cross-Lingual LLM Adaptation: Enhancing Japanese Language Capabilities.* COLM, 2024. — [arXiv:2404.17790](https://arxiv.org/abs/2404.17790)
+- **[Measurement]** T. Blevins, L. Zettlemoyer. *Language Contamination Helps Explains the Cross-lingual Capabilities of English Pretrained Models.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.233)
+- **[Budget]** N. Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Merging]** G. Ilharco et al. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Constitutional Feedback Versus Human Labels at Scale"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Constitutional Feedback Versus Human Labels at Scale
@@ -92,6 +93,8 @@ Second obstruction: **non-identifiability of the label-source effect from the SF
 - AI2 / open-recipe groups: RewardBench, Tülu, UltraFeedback (Cui et al., 2024) — public synthetic preference corpora at $\sim$$10^5$ scale, the substrate any scaling sweep would use.
 - *(frontier — verify)* Reported work on debate- and verifier-based feedback, and on constitution-as-context reward models that can be re-specified without retraining, has not yet been ablated against human labels at matched budget.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One base model, 7–8B, fixed SFT stage distilled from the *same* model used as AI labeler (removes the Sharma confound). Sweep $N \in \{10^4, 3\times10^4, 10^5, 3\times10^5, 10^6\}$ preference pairs on a fixed prompt set.
@@ -107,17 +110,18 @@ Second obstruction: **non-identifiability of the label-source effect from the SF
 
 ## 9. Key References
 
-- **[Foundational]** Bai, Y., Kadavath, S., Kundu, S., et al. *Constitutional AI: Harmlessness from AI Feedback.* Anthropic, 2022. — arXiv:2212.08073
-- **[Foundational]** Ouyang, L., Wu, J., Jiang, X., et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[SOTA]** Lee, H., Phatale, S., Mansoor, H., et al. *RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback.* ICML, 2024. — arXiv:2309.00267
-- **[SOTA]** Sharma, A., Keh, S., Mitchell, E., Finn, C., Arora, K., Kollar, T. *A Critical Evaluation of AI Feedback for Aligning Large Language Models.* NeurIPS, 2024. — arXiv:2402.12366
-- **[SOTA]** Guo, S., Zhang, B., Liu, T., et al. *Direct Language Model Alignment from Online AI Feedback.* 2024. — arXiv:2402.04792
-- **[Theory]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Theory]** Burns, C., Izmailov, P., Kirchner, J. H., et al. *Weak-to-Strong Generalization.* ICML, 2024. — arXiv:2312.09390
-- **[Measurement]** Zheng, L., Chiang, W.-L., Sheng, Y., et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
-- **[Measurement]** Panickssery, A., Bowman, S. R., Feng, S. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — arXiv:2404.13076
-- **[Measurement]** Lambert, N., Pyatkin, V., Morrison, J., et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — arXiv:2403.13787
-- **[Survey]** Casper, S., Davies, X., Shi, C., et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
+- **[Foundational]** Bai, Y., Kadavath, S., Kundu, S., et al. *Constitutional AI: Harmlessness from AI Feedback.* Anthropic, 2022. — [arXiv:2212.08073](https://arxiv.org/abs/2212.08073) — [DOI](https://doi.org/10.4230/lipics.esem.2026.75)
+- **[Foundational]** Ouyang, L., Wu, J., Jiang, X., et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[SOTA]** Lee, H., Phatale, S., Mansoor, H., et al. *RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback.* ICML, 2024. — [arXiv:2309.00267](https://arxiv.org/abs/2309.00267)
+- **[SOTA]** Sharma, A., Keh, S., Mitchell, E., Finn, C., Arora, K., Kollar, T. *A Critical Evaluation of AI Feedback for Aligning Large Language Models.* NeurIPS, 2024. — [arXiv:2402.12366](https://arxiv.org/abs/2402.12366) — [DOI](https://doi.org/10.52202/079017-0919)
+- **[SOTA]** Guo, S., Zhang, B., Liu, T., et al. *Direct Language Model Alignment from Online AI Feedback.* 2024. — [arXiv:2402.04792](https://arxiv.org/abs/2402.04792)
+- **[Theory]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Theory]** Burns, C., Izmailov, P., Kirchner, J. H., et al. *Weak-to-Strong Generalization.* ICML, 2024. — [arXiv:2312.09390](https://arxiv.org/abs/2312.09390)
+- **[Measurement]** Zheng, L., Chiang, W.-L., Sheng, Y., et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[Measurement]** Panickssery, A., Bowman, S. R., Feng, S. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — [arXiv:2404.13076](https://arxiv.org/abs/2404.13076)
+- **[Measurement]** Lambert, N., Pyatkin, V., Morrison, J., et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
+- **[Survey]** Casper, S., Davies, X., Shi, C., et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

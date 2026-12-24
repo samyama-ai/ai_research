@@ -4,10 +4,11 @@ title: "Scaling Laws Under Hardware Communication Limits"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws Under Hardware Communication Limits
@@ -91,6 +92,8 @@ Third: **cost, honestly stated.** A credible bandwidth-arm sweep needs ≥6 mode
 - **Hardware-trend modeling.** Work analyzing diminishing returns from adding accelerators to a single job (Fernandez et al., 2024) fits throughput-vs-$k$ curves showing sublinear scaling well below cluster size.
 - **Systems co-design.** FP8/FP6 gradient reduction, in-network aggregation (SHARP), and communication-aware optimizer sharding (ZeRO++). These reduce $V$ by constants; whether constants change exponents is exactly the open question.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **The bandwidth-arm IsoFLOP sweep.**
@@ -107,20 +110,22 @@ Third: **cost, honestly stated.** A credible bandwidth-arm sweep needs ≥6 mode
 
 ## 9. Key References
 
-- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, et al. *An Empirical Model of Large-Batch Training.* 2018. — arXiv:1812.06162
-- **[Systems SOTA]** D. Narayanan, M. Shoeybi, J. Casper, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC 2021. — arXiv:2104.04473
-- **[Systems SOTA]** V. Korthikanti, J. Casper, S. Lym, et al. *Reducing Activation Recomputation in Large Transformer Models.* MLSys 2023. — arXiv:2205.05198
-- **[Systems SOTA]** S. Rajbhandari, J. Rasley, O. Ruwase, Y. He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — arXiv:1910.02054
-- **[Empirical]** A. Chowdhery, S. Narang, J. Devlin, et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 24(240), 2023. — arXiv:2204.02311
-- **[Empirical]** A. Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
-- **[SOTA, low-communication]** A. Douillard, Q. Feng, A. A. Rusu, et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[SOTA, low-communication]** Z. Charles, G. Teston, L. Dery, et al. *Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo.* 2025. — arXiv:2503.09799
-- **[Related]** N. Sardana, J. Portes, S. Doubov, J. Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — arXiv:2401.00448
-- **[Replication]** T. Besiroglu, E. Erdil, M. Barnett, J. You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Theory]** G. Ballard, J. Demmel, O. Holtz, O. Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM J. Matrix Anal. Appl. 32(3), 2011.
-- **[Survey]** T. Ben-Nun, T. Hoefler. *Demystifying Parallel and Distributed Deep Learning: An In-Depth Concurrency Analysis.* ACM Computing Surveys 52(4), 2019. — arXiv:1802.09941
+- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, et al. *An Empirical Model of Large-Batch Training.* 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Systems SOTA]** D. Narayanan, M. Shoeybi, J. Casper, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[Systems SOTA]** V. Korthikanti, J. Casper, S. Lym, et al. *Reducing Activation Recomputation in Large Transformer Models.* MLSys 2023. — [arXiv:2205.05198](https://arxiv.org/abs/2205.05198)
+- **[Systems SOTA]** S. Rajbhandari, J. Rasley, O. Ruwase, Y. He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[Empirical]** A. Chowdhery, S. Narang, J. Devlin, et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 24(240), 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[Empirical]** A. Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[SOTA, low-communication]** A. Douillard, Q. Feng, A. A. Rusu, et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[SOTA, low-communication]** Z. Charles, G. Teston, L. Dery, et al. *Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo.* 2025. — [arXiv:2503.09799](https://arxiv.org/abs/2503.09799) — [DOI](https://doi.org/10.52202/085713-3559)
+- **[Related]** N. Sardana, J. Portes, S. Doubov, J. Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Replication]** T. Besiroglu, E. Erdil, M. Barnett, J. You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Theory]** G. Ballard, J. Demmel, O. Holtz, O. Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM J. Matrix Anal. Appl. 32(3), 2011 — [DOI](https://doi.org/10.1137/090769156)
+- **[Survey]** T. Ben-Nun, T. Hoefler. *Demystifying Parallel and Distributed Deep Learning: An In-Depth Concurrency Analysis.* ACM Computing Surveys 52(4), 2019. — [arXiv:1802.09941](https://arxiv.org/abs/1802.09941)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

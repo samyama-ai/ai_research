@@ -4,10 +4,11 @@ title: "Communication-Efficient Second-Order Methods at Scale"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Communication-Efficient Second-Order Methods at Scale
@@ -106,6 +107,8 @@ This is non-identifiability, not just cost: at the scales where the answer matte
 - **Preconditioner sharding.** Placing factor inverses on distinct devices so root computation parallelizes across layers rather than serializing; overlapping the root computation with the backward pass.
 - **AlgoPerf-style benchmarking at larger scale** — the community's stated need; no fixed-budget suite yet exists above $10^9$ parameters. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shen et al. (2024) on *On Efficient Training of Large-Scale Deep Learning Models* ([DOI](https://doi.org/10.1145/3700439)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the Muon/Shampoo advantage a curvature effect or a tuning artifact, at a scale where communication cost is visible?
@@ -118,17 +121,18 @@ This is non-identifiability, not just cost: at the scales where the answer matte
 
 ## 9. Key References
 
-- **[Foundational]** James Martens, Roger Grosse. *Optimizing Neural Networks with Kronecker-factored Approximate Curvature.* ICML, 2015. — arXiv:1503.05671
+- **[Foundational]** James Martens, Roger Grosse. *Optimizing Neural Networks with Kronecker-factored Approximate Curvature.* ICML, 2015. — [arXiv:1503.05671](https://arxiv.org/abs/1503.05671)
 - **[Foundational]** Jimmy Ba, Roger Grosse, James Martens. *Distributed Second-Order Optimization using Kronecker-Factored Approximations.* ICLR, 2017.
-- **[Foundational]** Vineet Gupta, Tomer Koren, Yoram Singer. *Shampoo: Preconditioned Stochastic Tensor Optimization.* ICML, 2018. — arXiv:1802.09568
-- **[SOTA]** Rohan Anil, Vineet Gupta, Tomer Koren, Kevin Regan, Yoram Singer. *Scalable Second Order Optimization for Deep Learning.* ICLR, 2021 (as "Second Order Optimization Made Practical"). — arXiv:2002.09018
-- **[SOTA]** Hao-Jun Michael Shi, Tsung-Hsien Lee, Shintaro Iwasaki, Jose Gallego-Posada, Zhijing Li, Kaushik Rangadurai, Dheevatsa Mudigere, Michael Rabbat. *A Distributed Data-Parallel PyTorch Implementation of the Distributed Shampoo Optimizer for Training Neural Networks At-Scale.* 2023. — arXiv:2309.06497
-- **[SOTA]** Jingyuan Liu et al. *Muon is Scalable for LLM Training.* 2025. — arXiv:2502.16982
-- **[SOTA]** J. Gregory Pauloski, Qi Huang, Lei Huang, Shivaram Venkataraman, Kyle Chard, Ian Foster, Zhao Zhang. *KAISA: An Adaptive Second-Order Optimizer Framework for Deep Neural Networks.* SC, 2021.
-- **[Method]** Nikhil Vyas, Depen Morwani, Rosie Zhao, Itai Shapira, David Brandfonbrener, Lucas Janson, Sham Kakade. *SOAP: Improving and Stabilizing Shampoo using Adam.* 2024. — arXiv:2409.11321
-- **[Theory]** Jeremy Bernstein, Laker Newhouse. *Old Optimizer, New Norm: An Anthology.* 2024. — arXiv:2409.20325
-- **[Benchmark]** George E. Dahl et al. *Benchmarking Neural Network Training Algorithms.* 2023. — arXiv:2306.07179
-- **[Survey]** Jorge Nocedal, Stephen J. Wright. *Numerical Optimization.* Springer, 2nd ed., 2006. — background on quasi-Newton and inexact-Newton methods.
+- **[Foundational]** Vineet Gupta, Tomer Koren, Yoram Singer. *Shampoo: Preconditioned Stochastic Tensor Optimization.* ICML, 2018. — [arXiv:1802.09568](https://arxiv.org/abs/1802.09568)
+- **[SOTA]** Rohan Anil, Vineet Gupta, Tomer Koren, Kevin Regan, Yoram Singer. *Scalable Second Order Optimization for Deep Learning.* ICLR, 2021 (as "Second Order Optimization Made Practical"). — [arXiv:2002.09018](https://arxiv.org/abs/2002.09018)
+- **[SOTA]** Hao-Jun Michael Shi, Tsung-Hsien Lee, Shintaro Iwasaki, Jose Gallego-Posada, Zhijing Li, Kaushik Rangadurai, Dheevatsa Mudigere, Michael Rabbat. *A Distributed Data-Parallel PyTorch Implementation of the Distributed Shampoo Optimizer for Training Neural Networks At-Scale.* 2023. — [arXiv:2309.06497](https://arxiv.org/abs/2309.06497)
+- **[SOTA]** Jingyuan Liu et al. *Muon is Scalable for LLM Training.* 2025. — [arXiv:2502.16982](https://arxiv.org/abs/2502.16982)
+- **[SOTA]** J. Gregory Pauloski, Qi Huang, Lei Huang, Shivaram Venkataraman, Kyle Chard, Ian Foster, Zhao Zhang. *KAISA: An Adaptive Second-Order Optimizer Framework for Deep Neural Networks.* SC, 2021 — [DOI](https://doi.org/10.1145/3458817.3476152)
+- **[Method]** Nikhil Vyas, Depen Morwani, Rosie Zhao, Itai Shapira, David Brandfonbrener, Lucas Janson, Sham Kakade. *SOAP: Improving and Stabilizing Shampoo using Adam.* 2024. — [arXiv:2409.11321](https://arxiv.org/abs/2409.11321)
+- **[Theory]** Jeremy Bernstein, Laker Newhouse. *Old Optimizer, New Norm: An Anthology.* 2024. — [arXiv:2409.20325](https://arxiv.org/abs/2409.20325)
+- **[Benchmark]** George E. Dahl et al. *Benchmarking Neural Network Training Algorithms.* 2023. — [arXiv:2306.07179](https://arxiv.org/abs/2306.07179)
+- **[Survey]** Jorge Nocedal, Stephen J. Wright. *Numerical Optimization.* Springer, 2nd ed., 2006. — background on quasi-Newton and inexact-Newton methods — [DOI](https://doi.org/10.1007/978-0-387-40065-5)
+- **[SOTA]** Li Shen, Yan Sun, et al.. *On Efficient Training of Large-Scale Deep Learning Models.* 2024. — [DOI](https://doi.org/10.1145/3700439)
 
 ## 10. Worked Example
 

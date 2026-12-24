@@ -4,10 +4,11 @@ title: "Language-Neutral Versus Language-Specific Subspaces"
 topic: 27-multilingual
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Language-Neutral Versus Language-Specific Subspaces
@@ -99,6 +100,8 @@ The consequence: the evaluation does not measure what it names. "Language accura
 - **Erasure at LLM scale.** EleutherAI's LEACE line applied to language labels in decoder models. Mostly unpublished.
 - **Surveys.** Hämmerl, Libovický & Fraser, *Understanding Cross-Lingual Alignment* (Findings of ACL 2024) is the current map.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2025) on *A survey on multilingual large language models: corpora, alignment, and bias* ([DOI](https://doi.org/10.1007/s11704-024-40579-4)).
+
 ## 8. Concrete Next Experiment
 
 **The identifiability stress test.** Purpose: report the spread of $r$ and of $P$ across estimators and seeds — the number nobody has published.
@@ -112,18 +115,19 @@ Secondary readout: $\Delta\text{acc}$ on XNLI after erasing each subspace. A rea
 
 ## 9. Key References
 
-- **[Foundational]** Pires, Schlinger & Garrette. *How Multilingual is Multilingual BERT?* ACL 2019. — arXiv:1906.01502
-- **[Foundational]** Conneau, Wu, Li, Zettlemoyer & Stoyanov. *Emerging Cross-lingual Structure in Pretrained Language Models.* ACL 2020. — arXiv:1911.01464
-- **[Foundational]** Libovický, Rosa & Fraser. *On the Language Neutrality of Pre-trained Multilingual Representations.* Findings of EMNLP 2020.
-- **[Method]** Ravfogel, Elazar, Gonen, Twiton & Goldberg. *Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection.* ACL 2020. — arXiv:2004.07667
-- **[Method]** Belrose, Schneider-Joseph, Ravfogel, Cotterell, Raff & Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS 2023. — arXiv:2306.03819
-- **[Method]** Hewitt & Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP 2019. — arXiv:1909.03368
-- **[SOTA]** Chang, Tu & Bergen. *The Geometry of Multilingual Language Model Representations.* EMNLP 2022. — arXiv:2205.10964
-- **[SOTA]** Wendler, Veselovsky, Monea & West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — arXiv:2402.10588
-- **[SOTA]** Tang, Wang, Li, et al. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024. — arXiv:2402.16438
-- **[SOTA]** Kojima, Okimura, Iwasawa, Yanaka & Matsuo. *On the Multilingual Ability of Decoder-based Pre-trained Language Models: Finding and Controlling Language-Specific Neurons.* NAACL 2024. — arXiv:2404.02431
-- **[Survey]** Hämmerl, Libovický & Fraser. *Understanding Cross-Lingual Alignment — A Survey.* Findings of ACL 2024.
-- **[Survey]** Philippy, Guo & Haddadan. *Towards a Common Understanding of Contributing Factors for Cross-Lingual Transfer in Multilingual Language Models: A Review.* ACL 2023.
+- **[Foundational]** Pires, Schlinger & Garrette. *How Multilingual is Multilingual BERT?* ACL 2019. — [arXiv:1906.01502](https://arxiv.org/abs/1906.01502) — [DOI](https://doi.org/10.18653/v1/p19-1493)
+- **[Foundational]** Conneau, Wu, Li, Zettlemoyer & Stoyanov. *Emerging Cross-lingual Structure in Pretrained Language Models.* ACL 2020. — [arXiv:1911.01464](https://arxiv.org/abs/1911.01464)
+- **[Foundational]** Libovický, Rosa & Fraser. *On the Language Neutrality of Pre-trained Multilingual Representations.* Findings of EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.150)
+- **[Method]** Ravfogel, Elazar, Gonen, Twiton & Goldberg. *Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection.* ACL 2020. — [arXiv:2004.07667](https://arxiv.org/abs/2004.07667) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.647)
+- **[Method]** Belrose, Schneider-Joseph, Ravfogel, Cotterell, Raff & Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS 2023. — [arXiv:2306.03819](https://arxiv.org/abs/2306.03819) — [DOI](https://doi.org/10.52202/075280-2884)
+- **[Method]** Hewitt & Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP 2019. — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[SOTA]** Chang, Tu & Bergen. *The Geometry of Multilingual Language Model Representations.* EMNLP 2022. — [arXiv:2205.10964](https://arxiv.org/abs/2205.10964) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.9)
+- **[SOTA]** Wendler, Veselovsky, Monea & West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[SOTA]** Tang, Wang, Li, et al. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024. — [arXiv:2402.16438](https://arxiv.org/abs/2402.16438)
+- **[SOTA]** Kojima, Okimura, Iwasawa, Yanaka & Matsuo. *On the Multilingual Ability of Decoder-based Pre-trained Language Models: Finding and Controlling Language-Specific Neurons.* NAACL 2024. — [arXiv:2404.02431](https://arxiv.org/abs/2404.02431)
+- **[Survey]** Hämmerl, Libovický & Fraser. *Understanding Cross-Lingual Alignment — A Survey.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.649)
+- **[Survey]** Philippy, Guo & Haddadan. *Towards a Common Understanding of Contributing Factors for Cross-Lingual Transfer in Multilingual Language Models: A Review.* ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-long.323)
+- **[SOTA]** Yuemei Xu, Ling Hu, et al.. *A survey on multilingual large language models: corpora, alignment, and bias.* 2025. — [DOI](https://doi.org/10.1007/s11704-024-40579-4)
 
 ## 10. Worked Example
 

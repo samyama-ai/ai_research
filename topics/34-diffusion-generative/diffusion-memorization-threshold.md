@@ -4,10 +4,11 @@ title: "Memorization Threshold in Diffusion Models as a Function of Dataset Size
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memorization Threshold in Diffusion Models as a Function of Dataset Size
@@ -92,6 +93,8 @@ Three named obstructions.
 - **Inductive-bias theory.** Simoncelli/Mallat (NYU/ENS) on geometry-adaptive harmonic bases; Kamb & Ganguli (Stanford) on locality and equivariance predicting diffusion outputs analytically — both argue $N^*$ is set by architecture, not by $d$ alone *(frontier — verify)*.
 - Differential privacy and de-duplication pipelines as engineering answers that sidestep, rather than measure, $N^*$.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gandikota et al. (2024) on *Unified Concept Editing in Diffusion Models* ([DOI](https://doi.org/10.1109/wacv57701.2024.00503)); and Solaiman et al. (2025) on *Evaluating the Social Impact of Generative AI Systems* ([DOI](https://doi.org/10.1093/oxfordhb/9780198940272.013.0025)).
+
 ## 8. Concrete Next Experiment
 
 **Goal.** Decide whether $\log N^*$ grows linearly in intrinsic dimension $d$ (exponential curse) or is flat (architecture-limited).
@@ -104,17 +107,19 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** N. Carlini, J. Hayes, M. Nasr, M. Jagielski, V. Sehwag, F. Tramèr, B. Balle, D. Ippolito, E. Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security, 2023. — arXiv:2301.13188
-- **[Foundational]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — arXiv:2212.03860
-- **[SOTA]** Z. Kadkhodaie, F. Guth, E. P. Simoncelli, S. Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024. — arXiv:2310.02557
-- **[SOTA]** X. Gu, C. Du, T. Pang, C. Li, M. Lin, Y. Wang. *On Memorization in Diffusion Models.* 2023. — arXiv:2310.02664
-- **[SOTA]** G. Biroli, T. Bonnaire, V. de Bortoli, M. Mézard. *Dynamical Regimes of Diffusion Models.* Nature Communications, 2024. — arXiv:2402.18491
-- **[SOTA]** Y. Wen, Y. Liu, C. Chen, L. Lyu. *Detecting, Explaining, and Mitigating Memorization in Diffusion Models.* ICLR, 2024.
-- **[Related]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Understanding and Mitigating Copying in Diffusion Models.* NeurIPS, 2023. — arXiv:2305.20086
-- **[Related]** J. Pidstrigach. *Score-Based Generative Models Detect Manifolds.* NeurIPS, 2022.
+- **[Foundational]** N. Carlini, J. Hayes, M. Nasr, M. Jagielski, V. Sehwag, F. Tramèr, B. Balle, D. Ippolito, E. Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security, 2023. — [arXiv:2301.13188](https://arxiv.org/abs/2301.13188)
+- **[Foundational]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — [arXiv:2212.03860](https://arxiv.org/abs/2212.03860) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00586)
+- **[SOTA]** Z. Kadkhodaie, F. Guth, E. P. Simoncelli, S. Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024. — [arXiv:2310.02557](https://arxiv.org/abs/2310.02557)
+- **[SOTA]** X. Gu, C. Du, T. Pang, C. Li, M. Lin, Y. Wang. *On Memorization in Diffusion Models.* 2023. — [arXiv:2310.02664](https://arxiv.org/abs/2310.02664)
+- **[SOTA]** G. Biroli, T. Bonnaire, V. de Bortoli, M. Mézard. *Dynamical Regimes of Diffusion Models.* Nature Communications, 2024. — [arXiv:2402.18491](https://arxiv.org/abs/2402.18491) — [DOI](https://doi.org/10.1038/s41467-024-54281-3)
+- **[SOTA]** Y. Wen, Y. Liu, C. Chen, L. Lyu. *Detecting, Explaining, and Mitigating Memorization in Diffusion Models.* ICLR, 2024 — [arXiv:2407.21720](https://arxiv.org/abs/2407.21720)
+- **[Related]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Understanding and Mitigating Copying in Diffusion Models.* NeurIPS, 2023. — [arXiv:2305.20086](https://arxiv.org/abs/2305.20086) — [DOI](https://doi.org/10.52202/075280-2071)
+- **[Related]** J. Pidstrigach. *Score-Based Generative Models Detect Manifolds.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2598)
 - **[Related]** T. Yoon, J. Y. Choi, S. Kwon, E. K. Ryu. *Diffusion Probabilistic Models Generalize when They Fail to Memorize.* ICML 2023 Workshop on Structured Probabilistic Inference and Generative Modeling.
-- **[Related]** V. Feldman, C. Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — arXiv:2008.03703
-- **[Survey]** C. Meehan, K. Chaudhuri, S. Jegelka. *A Non-Parametric Test to Detect Data-Copying in Generative Models.* AISTATS, 2020.
+- **[Related]** V. Feldman, C. Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[Survey]** C. Meehan, K. Chaudhuri, S. Jegelka. *A Non-Parametric Test to Detect Data-Copying in Generative Models.* AISTATS, 2020 — [arXiv:2004.05675](https://arxiv.org/abs/2004.05675)
+- **[SOTA]** Rohit Gandikota, Hadas Orgad, et al.. *Unified Concept Editing in Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/wacv57701.2024.00503)
+- **[SOTA]** Irene Solaiman, Zeerak Talat, et al.. *Evaluating the Social Impact of Generative AI Systems.* 2025. — [DOI](https://doi.org/10.1093/oxfordhb/9780198940272.013.0025)
 
 ## 10. Worked Example
 

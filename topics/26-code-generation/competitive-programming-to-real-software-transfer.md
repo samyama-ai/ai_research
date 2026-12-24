@@ -4,10 +4,11 @@ title: "Transfer from Competitive Programming to Real Software Tasks"
 topic: 26-code-generation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Transfer from Competitive Programming to Real Software Tasks
@@ -97,6 +98,8 @@ The specific obstruction is **confounded measurement compounded by an evaluation
 - **Human-in-the-loop RCTs.** METR is the only group publishing randomized measurement of developer throughput; replication at larger $n$ is the obvious follow-up. *(frontier — verify)*
 - **Long-horizon agent training.** Anthropic, OpenAI, and Google DeepMind all report agentic-coding post-training; none has published the CP-versus-repo compute split. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hou et al. (2024) on *Large Language Models for Software Engineering: A Systematic Literature Review* ([DOI](https://doi.org/10.1145/3695988)).
+
 ## 8. Concrete Next Experiment
 
 **The matched-compute transfer ablation.**
@@ -111,17 +114,18 @@ The specific obstruction is **confounded measurement compounded by an evaluation
 
 ## 9. Key References
 
-- **[Foundational]** Yujia Li et al. *Competition-Level Code Generation with AlphaCode.* Science, 2022. — arXiv:2203.07814
-- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* 2021. — arXiv:2107.03374
-- **[SOTA / benchmark]** Carlos E. Jimenez et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[SOTA]** Ahmed El-Kishky et al. *Competitive Programming with Large Reasoning Models.* OpenAI, 2025. — arXiv:2502.06807
-- **[SOTA / benchmark]** Naman Jain et al. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR, 2025. — arXiv:2403.07974
-- **[Benchmark]** Samuel Miserendino et al. *SWE-Lancer: Can Frontier LLMs Earn \$1 Million from Real-World Freelance Software Engineering?* OpenAI, 2025. — arXiv:2502.12115
-- **[Critique]** Reem Aleithan et al. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. — arXiv:2410.06992
-- **[Critique / RCT]** Joel Becker, Nate Rush, Beth Barnes, David Rein. *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.* METR, 2025.
-- **[Measurement]** Thomas Kwa et al. *Measuring AI Ability to Complete Long Tasks.* METR, 2025. — arXiv:2503.14499
-- **[Transfer evidence]** Viraat Aryabumi et al. *To Code, or Not To Code? Exploring Impact of Code in Pre-training.* 2024. — arXiv:2408.10914
-- **[Training environment]** Jiayi Pan et al. *Training Software Engineering Agents and Verifiers with SWE-Gym.* 2024. — arXiv:2412.21139
+- **[Foundational]** Yujia Li et al. *Competition-Level Code Generation with AlphaCode.* Science, 2022. — [arXiv:2203.07814](https://arxiv.org/abs/2203.07814) — [DOI](https://doi.org/10.1126/science.abq1158)
+- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[SOTA / benchmark]** Carlos E. Jimenez et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[SOTA]** Ahmed El-Kishky et al. *Competitive Programming with Large Reasoning Models.* OpenAI, 2025. — [arXiv:2502.06807](https://arxiv.org/abs/2502.06807)
+- **[SOTA / benchmark]** Naman Jain et al. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR, 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[Benchmark]** Samuel Miserendino et al. *SWE-Lancer: Can Frontier LLMs Earn \$1 Million from Real-World Freelance Software Engineering?* OpenAI, 2025. — [arXiv:2502.12115](https://arxiv.org/abs/2502.12115)
+- **[Critique]** Reem Aleithan et al. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. — [arXiv:2410.06992](https://arxiv.org/abs/2410.06992)
+- **[Critique / RCT]** Joel Becker, Nate Rush, Beth Barnes, David Rein. *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.* METR, 2025 — [arXiv:2507.09089](https://arxiv.org/abs/2507.09089)
+- **[Measurement]** Thomas Kwa et al. *Measuring AI Ability to Complete Long Tasks.* METR, 2025. — [arXiv:2503.14499](https://arxiv.org/abs/2503.14499) — [DOI](https://doi.org/10.52202/085713-3086)
+- **[Transfer evidence]** Viraat Aryabumi et al. *To Code, or Not To Code? Exploring Impact of Code in Pre-training.* 2024. — [arXiv:2408.10914](https://arxiv.org/abs/2408.10914)
+- **[Training environment]** Jiayi Pan et al. *Training Software Engineering Agents and Verifiers with SWE-Gym.* 2024. — [arXiv:2412.21139](https://arxiv.org/abs/2412.21139)
+- **[SOTA]** Xinyi Hou, Yanjie Zhao, et al.. *Large Language Models for Software Engineering: A Systematic Literature Review.* 2024. — [DOI](https://doi.org/10.1145/3695988)
 
 ## 10. Worked Example
 

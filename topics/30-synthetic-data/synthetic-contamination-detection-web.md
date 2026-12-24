@@ -4,10 +4,11 @@ title: "Detecting Synthetic Contamination in Web-Scale Corpora"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Synthetic Contamination in Web-Scale Corpora
@@ -92,6 +93,8 @@ Watermarking (Kirchenbauer et al., ICML 2023; SynthID-Text, Dathathri et al., *N
 - **Model-collapse-aware curation.** Whether contamination needs detecting at all, given the accumulation result (Gerstgrasser et al.) — the open question is whether the accumulation bound holds when the synthetic share of *new* text keeps rising.
 - **Detector robustness benchmarks.** RAID (UPenn/Dugan) and follow-ons, now covering adversarial decoding and multilingual settings. *(frontier — verify current leaderboard)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wu et al. (2025) on *A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future Directions* ([DOI](https://doi.org/10.1162/coli_a_00549)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does filtering by a synthetic-text detector improve pretraining, and is $\hat\alpha$ stable enough to trust?
@@ -107,20 +110,22 @@ Watermarking (Kirchenbauer et al., ICML 2023; SynthID-Text, Dathathri et al., *N
 
 ## 9. Key References
 
-- **[Foundational]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text be Reliably Detected?* TMLR, 2025 (arXiv 2023). — arXiv:2303.11156
-- **[Foundational]** Chakraborty, Bedi, Zhu, An, Manocha, Huang. *On the Possibilities of AI-Generated Text Detection.* ICML, 2024. — arXiv:2304.04736
-- **[SOTA]** Hans, Schwarzschild, Cherepanova, Kazemi, Saha, Goldblum, Geiping, Goldstein. *Spotting LLMs With Binoculars: Zero-Shot Detection of Machine-Generated Text.* ICML, 2024. — arXiv:2401.12070
-- **[SOTA]** Liang, Zhang, Cao, Wang, Ding, Yang, Vodrahalli, He, Smith, Yin, McFarland, Zou. *Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews.* ICML, 2024. — arXiv:2403.07183
-- **[Measurement]** Thompson, Dhaliwal, Frisch, Domhan, Federico. *A Shocking Amount of the Web is Machine Translated: Insights from Multi-Way Parallelism.* Findings of ACL, 2024. — arXiv:2401.05749
-- **[Measurement]** Dodge, Sap, Marasović, Agnew, Ilharco, Groeneveld, Mitchell, Gardner. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021.
-- **[Attack]** Krishna, Song, Karpinska, Wieting, Iyyer. *Paraphrasing Evades Detectors of AI-Generated Text: A Defense by Retrieval.* NeurIPS, 2023. — arXiv:2303.13408
-- **[Bias]** Liang, Yuksekgonul, Mao, Wu, Zou. *GPT Detectors Are Biased Against Non-Native English Writers.* Patterns, 2023. — arXiv:2304.02819
-- **[Consequence]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI Models Collapse When Trained on Recursively Generated Data.* Nature 631, 2024.
-- **[Consequence]** Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024. — arXiv:2404.01413
-- **[Watermarking]** Kirchenbauer, Geiping, Wen, Katz, Miers, Goldstein. *A Watermark for Large Language Models.* ICML, 2023. — arXiv:2301.10226
-- **[Watermarking]** Zhang, Edelman, Francati, Venturi, Ateniese, Barak. *Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models.* ICML, 2024. — arXiv:2311.04378
-- **[Corpus]** Penedo, Kydlíček, Ben allal, Lozhkov, Mitchell, Raffel, Von Werra, Wolf. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.17557
-- **[Survey]** Dugan, Hwang, Trhlík, Ludan, Zhu, Xu, Ippolito, Callison-Burch. *RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors.* ACL, 2024. — arXiv:2405.07940
+- **[Foundational]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text be Reliably Detected?* TMLR, 2025 (arXiv 2023). — [arXiv:2303.11156](https://arxiv.org/abs/2303.11156)
+- **[Foundational]** Chakraborty, Bedi, Zhu, An, Manocha, Huang. *On the Possibilities of AI-Generated Text Detection.* ICML, 2024. — [arXiv:2304.04736](https://arxiv.org/abs/2304.04736)
+- **[SOTA]** Hans, Schwarzschild, Cherepanova, Kazemi, Saha, Goldblum, Geiping, Goldstein. *Spotting LLMs With Binoculars: Zero-Shot Detection of Machine-Generated Text.* ICML, 2024. — [arXiv:2401.12070](https://arxiv.org/abs/2401.12070)
+- **[SOTA]** Liang, Zhang, Cao, Wang, Ding, Yang, Vodrahalli, He, Smith, Yin, McFarland, Zou. *Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews.* ICML, 2024. — [arXiv:2403.07183](https://arxiv.org/abs/2403.07183)
+- **[Measurement]** Thompson, Dhaliwal, Frisch, Domhan, Federico. *A Shocking Amount of the Web is Machine Translated: Insights from Multi-Way Parallelism.* Findings of ACL, 2024. — [arXiv:2401.05749](https://arxiv.org/abs/2401.05749) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.103)
+- **[Measurement]** Dodge, Sap, Marasović, Agnew, Ilharco, Groeneveld, Mitchell, Gardner. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.98)
+- **[Attack]** Krishna, Song, Karpinska, Wieting, Iyyer. *Paraphrasing Evades Detectors of AI-Generated Text: A Defense by Retrieval.* NeurIPS, 2023. — [arXiv:2303.13408](https://arxiv.org/abs/2303.13408) — [DOI](https://doi.org/10.52202/075280-1195)
+- **[Bias]** Liang, Yuksekgonul, Mao, Wu, Zou. *GPT Detectors Are Biased Against Non-Native English Writers.* Patterns, 2023. — [arXiv:2304.02819](https://arxiv.org/abs/2304.02819)
+- **[Consequence]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI Models Collapse When Trained on Recursively Generated Data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Consequence]** Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Watermarking]** Kirchenbauer, Geiping, Wen, Katz, Miers, Goldstein. *A Watermark for Large Language Models.* ICML, 2023. — [arXiv:2301.10226](https://arxiv.org/abs/2301.10226)
+- **[Watermarking]** Zhang, Edelman, Francati, Venturi, Ateniese, Barak. *Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models.* ICML, 2024. — [arXiv:2311.04378](https://arxiv.org/abs/2311.04378)
+- **[Corpus]** Penedo, Kydlíček, Ben allal, Lozhkov, Mitchell, Raffel, Von Werra, Wolf. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[Survey]** Dugan, Hwang, Trhlík, Ludan, Zhu, Xu, Ippolito, Callison-Burch. *RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors.* ACL, 2024. — [arXiv:2405.07940](https://arxiv.org/abs/2405.07940)
+- **[SOTA]** Junchao Wu, Shu Yang, et al.. *A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future Directions.* 2025. — [DOI](https://doi.org/10.1162/coli_a_00549)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

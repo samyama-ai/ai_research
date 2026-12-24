@@ -4,10 +4,11 @@ title: "Faithful Attribution: Do Citations Support the Cited Text"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Faithful Attribution: Do Citations Support the Cited Text
@@ -112,17 +113,17 @@ Secondary readout: recompute $\widehat{\text{Rec}}$ under three decomposers at f
 
 ## 9. Key References
 
-- **[Foundational]** Rashkin, Nikolaev, Lamm, Aroyo, Collins, Das, Petrov, Tomar, Turc, Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023. — arXiv:2112.12870
-- **[Foundational]** Bohnet, Tran, Verga, Aharoni, Andor, Baldini Soares, et al. *Attributed Question Answering: Evaluation and Modeling for Attributed Large Language Models.* 2022. — arXiv:2212.08037
-- **[SOTA / benchmark]** Gao, Yen, Yu, Chen. *Enabling Large Language Models to Generate Text with Citations.* EMNLP, 2023. — arXiv:2305.14627
-- **[SOTA / audit]** Liu, Zhang, Liang. *Evaluating Verifiability in Generative Search Engines.* Findings of EMNLP, 2023. — arXiv:2304.09848
-- **[SOTA / verifier]** Tang, Laban, Durrett. *MiniCheck: Efficient Fact-Checking of LLM Outputs on Grounding Documents.* EMNLP, 2024. — arXiv:2404.10774
-- **[Method]** Gao, Dai, Pasupat, Chen, Chaganty, Fan, Zhao, Lao, Lee, Juan, Guu. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL, 2023. — arXiv:2210.08726
-- **[Evaluation of evaluators]** Yue, Chen, Zhang, Sun, Huang. *Automatic Evaluation of Attribution by Large Language Models.* Findings of EMNLP, 2023. — arXiv:2305.06311
-- **[Decomposition]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Partial support]** Kamoi, Goyal, Diego Rodriguez, Durrett. *WiCE: Real-World Entailment for Claims in Wikipedia.* EMNLP, 2023. — arXiv:2303.01432
-- **[Expert domains]** Malaviya, Lee, Chen, Sieber, Yatskar, Roth. *ExpertQA: Expert-Curated Questions and Attributed Answers.* NAACL, 2024. — arXiv:2309.07852
-- **[Aggregation]** Laban, Schnabel, Bennett, Hearst. *SummaC: Re-Visiting NLI-based Models for Inconsistency Detection in Summarization.* TACL, 2022. — arXiv:2111.09525
+- **[Foundational]** Rashkin, Nikolaev, Lamm, Aroyo, Collins, Das, Petrov, Tomar, Turc, Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023. — [arXiv:2112.12870](https://arxiv.org/abs/2112.12870)
+- **[Foundational]** Bohnet, Tran, Verga, Aharoni, Andor, Baldini Soares, et al. *Attributed Question Answering: Evaluation and Modeling for Attributed Large Language Models.* 2022. — [arXiv:2212.08037](https://arxiv.org/abs/2212.08037)
+- **[SOTA / benchmark]** Gao, Yen, Yu, Chen. *Enabling Large Language Models to Generate Text with Citations.* EMNLP, 2023. — [arXiv:2305.14627](https://arxiv.org/abs/2305.14627) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.398)
+- **[SOTA / audit]** Liu, Zhang, Liang. *Evaluating Verifiability in Generative Search Engines.* Findings of EMNLP, 2023. — [arXiv:2304.09848](https://arxiv.org/abs/2304.09848) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.467)
+- **[SOTA / verifier]** Tang, Laban, Durrett. *MiniCheck: Efficient Fact-Checking of LLM Outputs on Grounding Documents.* EMNLP, 2024. — [arXiv:2404.10774](https://arxiv.org/abs/2404.10774) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.499)
+- **[Method]** Gao, Dai, Pasupat, Chen, Chaganty, Fan, Zhao, Lao, Lee, Juan, Guu. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL, 2023. — [arXiv:2210.08726](https://arxiv.org/abs/2210.08726)
+- **[Evaluation of evaluators]** Yue, Chen, Zhang, Sun, Huang. *Automatic Evaluation of Attribution by Large Language Models.* Findings of EMNLP, 2023. — [arXiv:2305.06311](https://arxiv.org/abs/2305.06311) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.307)
+- **[Decomposition]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Partial support]** Kamoi, Goyal, Diego Rodriguez, Durrett. *WiCE: Real-World Entailment for Claims in Wikipedia.* EMNLP, 2023. — [arXiv:2303.01432](https://arxiv.org/abs/2303.01432) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.470)
+- **[Expert domains]** Malaviya, Lee, Chen, Sieber, Yatskar, Roth. *ExpertQA: Expert-Curated Questions and Attributed Answers.* NAACL, 2024. — [arXiv:2309.07852](https://arxiv.org/abs/2309.07852)
+- **[Aggregation]** Laban, Schnabel, Bennett, Hearst. *SummaC: Re-Visiting NLI-based Models for Inconsistency Detection in Summarization.* TACL, 2022. — [arXiv:2111.09525](https://arxiv.org/abs/2111.09525)
 
 ## 10. Worked Example
 

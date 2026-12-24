@@ -4,10 +4,11 @@ title: "Hierarchical Planning Over Learned Subgoal Spaces"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hierarchical Planning Over Learned Subgoal Spaces
@@ -94,6 +95,8 @@ and the compute ratio $\rho = \text{FLOPs}_{\text{flat plan}} / \text{FLOPs}_{\t
 - **Bilevel planning with invented predicates** (Silver, Chitnis et al., AAAI 2023 and follow-ons at MIT/Brown): learn symbolic operators plus continuous samplers, then plan symbolically. Strongest current answer to identifiability, because the predicates are scored by *planning* utility rather than return.
 - **Diffusion planners** as an alternative to hierarchy: generate whole trajectories, no subgoal space needed. If these keep improving, the case for learned $\mathcal{G}$ weakens rather than strengthens.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Glanois et al. (2024) on *A survey on interpretable reinforcement learning* ([DOI](https://doi.org/10.1007/s10994-024-06543-w)); and Sferrazza et al. (2024) on *HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation* ([DOI](https://doi.org/10.15607/rss.2024.xx.061)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a *learned* subgoal space contribute anything beyond exploration?
@@ -110,21 +113,23 @@ and the compute ratio $\rho = \text{FLOPs}_{\text{flat plan}} / \text{FLOPs}_{\t
 
 ## 9. Key References
 
-- **[Foundational]** R. Sutton, D. Precup, S. Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999.
+- **[Foundational]** R. Sutton, D. Precup, S. Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999 — [DOI](https://doi.org/10.1016/s0004-3702(99)00052-1)
 - **[Foundational]** P. Dayan, G. Hinton. *Feudal Reinforcement Learning.* NIPS, 1992.
 - **[Foundational]** L. Li, T. Walsh, M. Littman. *Towards a Unified Theory of State Abstraction for MDPs.* ISAIM, 2006.
 - **[Foundational]** N. Ferns, P. Panangaden, D. Precup. *Metrics for Finite Markov Decision Processes.* UAI, 2004.
-- **[SOTA]** D. Hafner, K.-H. Lee, I. Fischer, P. Abbeel. *Deep Hierarchical Planning from Pixels.* NeurIPS, 2022. — arXiv:2206.04114
-- **[SOTA]** O. Nachum, S. Gu, H. Lee, S. Levine. *Data-Efficient Hierarchical Reinforcement Learning.* NeurIPS, 2018. — arXiv:1805.08296
-- **[Theory]** O. Nachum, S. Gu, H. Lee, S. Levine. *Near-Optimal Representation Learning for Hierarchical Reinforcement Learning.* ICLR, 2019. — arXiv:1810.01257
-- **[Negative result]** O. Nachum, H. Tang, X. Lu, S. Gu, H. Lee, S. Levine. *Why Does Hierarchy (Sometimes) Work So Well in Reinforcement Learning?* arXiv:1909.10618, 2019.
+- **[SOTA]** D. Hafner, K.-H. Lee, I. Fischer, P. Abbeel. *Deep Hierarchical Planning from Pixels.* NeurIPS, 2022. — [arXiv:2206.04114](https://arxiv.org/abs/2206.04114) — [DOI](https://doi.org/10.52202/068431-1892)
+- **[SOTA]** O. Nachum, S. Gu, H. Lee, S. Levine. *Data-Efficient Hierarchical Reinforcement Learning.* NeurIPS, 2018. — [arXiv:1805.08296](https://arxiv.org/abs/1805.08296)
+- **[Theory]** O. Nachum, S. Gu, H. Lee, S. Levine. *Near-Optimal Representation Learning for Hierarchical Reinforcement Learning.* ICLR, 2019. — [arXiv:1810.01257](https://arxiv.org/abs/1810.01257)
+- **[Negative result]** O. Nachum, H. Tang, X. Lu, S. Gu, H. Lee, S. Levine. *Why Does Hierarchy (Sometimes) Work So Well in Reinforcement Learning?* [arXiv:1909.10618](https://arxiv.org/abs/1909.10618), 2019.
 - **[Theory]** T. Mann, S. Mannor. *Scaling Up Approximate Value Iteration with Options: Better Policies with Fewer Iterations.* ICML, 2014.
-- **[Symbolic]** G. Konidaris, L. Kaelbling, T. Lozano-Pérez. *From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning.* JAIR 61, 2018.
-- **[Related]** A. Levy, G. Konidaris, R. Platt, K. Saenko. *Learning Multi-Level Hierarchies with Hindsight.* ICLR, 2019. — arXiv:1712.00948
-- **[Related]** B. Eysenbach, R. Salakhutdinov, S. Levine. *Search on the Replay Buffer: Bridging Planning and Reinforcement Learning.* NeurIPS, 2019. — arXiv:1906.05253
-- **[Related]** A. Ajay, A. Kumar, P. Agrawal, S. Levine, O. Nachum. *OPAL: Offline Primitive Discovery for Accelerating Offline Reinforcement Learning.* ICLR, 2021. — arXiv:2010.13611
-- **[Control arm]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — arXiv:2310.16828
+- **[Symbolic]** G. Konidaris, L. Kaelbling, T. Lozano-Pérez. *From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning.* JAIR 61, 2018 — [DOI](https://doi.org/10.1613/jair.5575)
+- **[Related]** A. Levy, G. Konidaris, R. Platt, K. Saenko. *Learning Multi-Level Hierarchies with Hindsight.* ICLR, 2019. — [arXiv:1712.00948](https://arxiv.org/abs/1712.00948)
+- **[Related]** B. Eysenbach, R. Salakhutdinov, S. Levine. *Search on the Replay Buffer: Bridging Planning and Reinforcement Learning.* NeurIPS, 2019. — [arXiv:1906.05253](https://arxiv.org/abs/1906.05253)
+- **[Related]** A. Ajay, A. Kumar, P. Agrawal, S. Levine, O. Nachum. *OPAL: Offline Primitive Discovery for Accelerating Offline Reinforcement Learning.* ICLR, 2021. — [arXiv:2010.13611](https://arxiv.org/abs/2010.13611)
+- **[Control arm]** N. Hansen, H. Su, X. Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
 - **[Survey]** S. Pateria, B. Subagdja, A.-H. Tan, C. Quek. *Hierarchical Reinforcement Learning: A Comprehensive Survey.* ACM Computing Surveys 54(5), 2021.
+- **[SOTA]** Claire Glanois, Paul Weng, et al.. *A survey on interpretable reinforcement learning.* 2024. — [DOI](https://doi.org/10.1007/s10994-024-06543-w)
+- **[SOTA]** Carmelo Sferrazza, Dun-Ming Huang, et al.. *HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation.* 2024. — [DOI](https://doi.org/10.15607/rss.2024.xx.061)
 
 ## 10. Worked Example
 

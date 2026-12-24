@@ -4,10 +4,11 @@ title: "Data Mixture Exponents"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Mixture Exponents
@@ -103,6 +104,8 @@ Third, the evaluation does not measure what it names: "loss on the mixture" is $
 - Domain-specific continual-pretraining laws with explicit ratio terms (D-CPT line, Alibaba).
 - Mechanistic exponent theory: quanta/Zipf accounts (Tegmark group, MIT) and multi-power-law / broken-law forms. No published attempt to *derive* $\alpha(r)$ from corpus statistics. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Penedo et al. (2024) on *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale* ([DOI](https://doi.org/10.52202/079017-0970)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $r^\star$ shift with compute by more than fit noise?
@@ -115,20 +118,22 @@ Third, the evaluation does not measure what it names: "loss on the mixture" is $
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[SOTA]** Xie, Pham, Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
-- **[SOTA]** Ye, Liu, Zhang, Yin, Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — arXiv:2403.16952
-- **[SOTA]** Liu, Zheng, Do, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* 2024. — arXiv:2407.01492
-- **[SOTA / negative]** Chen, Hu, Lourie, Cho, Ré. *Aioli: A Unified Optimization Framework for Language Model Data Mixing.* ICLR 2025.
-- **[Foundational]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[Foundational]** Sorscher, Geirhos, Shekhar, Ganguli, Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — arXiv:2206.14486
-- **[Theory]** Michaud, Liu, Niklasson, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023. — arXiv:2303.13506
-- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024.
-- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Related]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR 2024.
-- **[Related]** Que, Liu, Zhang, et al. *D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models.* NeurIPS 2024.
-- **[Survey]** Albalak, Elazar, Xie, et al. *A Survey on Data Selection for Language Models.* TMLR, 2024. — arXiv:2402.16827
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Xie, Pham, Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Ye, Liu, Zhang, Yin, Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[SOTA]** Liu, Zheng, Do, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* 2024. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[SOTA / negative]** Chen, Hu, Lourie, Cho, Ré. *Aioli: A Unified Optimization Framework for Language Model Data Mixing.* ICLR 2025 — [arXiv:2411.05735](https://arxiv.org/abs/2411.05735)
+- **[Foundational]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Foundational]** Sorscher, Geirhos, Shekhar, Ganguli, Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Theory]** Michaud, Liu, Niklasson, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024 — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Related]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[Related]** Que, Liu, Zhang, et al. *D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2867)
+- **[Survey]** Albalak, Elazar, Xie, et al. *A Survey on Data Selection for Language Models.* TMLR, 2024. — [arXiv:2402.16827](https://arxiv.org/abs/2402.16827)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, et al.. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* 2024. — [DOI](https://doi.org/10.52202/079017-0970)
 
 ## 10. Worked Example
 

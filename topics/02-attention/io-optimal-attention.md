@@ -4,10 +4,11 @@ title: "Hardware-Aware Attention Optimality Under IO Bounds"
 topic: 02-attention
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hardware-Aware Attention Optimality Under IO Bounds
@@ -97,6 +98,8 @@ $$Q_{\mathrm{IO}}^{\mathrm{FA}} = \Theta\!\left(\frac{N^2 d^2}{M}\right), \qquad
 - **Decode-side byte reduction.** MLA (DeepSeek), GQA variants, and KV quantization attack the regime where $Q_{\mathrm{IO}}$ genuinely is the bottleneck — this is where I/O theory still bites.
 - **I/O bounds for structured masks and linear/state-space attention** — Saha, Ye, and adjacent theory groups *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Hsieh et al. (2024) on *RULER: What’s the Real Context Size of Your Long-Context Language Models?* ([DOI](https://doi.org/10.52202/087200-0102)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed schedule quality, does reducing HBM bytes reduce attention runtime?
@@ -108,20 +111,22 @@ $$Q_{\mathrm{IO}}^{\mathrm{FA}} = \Theta\!\left(\frac{N^2 d^2}{M}\right), \qquad
 
 ## 9. Key References
 
-- **[Foundational]** Jia-Wei Hong, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981.
-- **[Foundational]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[Foundational]** Maxim Milakov, Natalia Gimelshein. *Online Normalizer Calculation for Softmax.* Technical report, 2018. — arXiv:1805.02867
-- **[Foundational]** Markus N. Rabe, Charles Staats. *Self-attention Does Not Need $O(n^2)$ Memory.* 2021. — arXiv:2112.05682
-- **[SOTA — theory]** Barna Saha, Christopher Ye. *The I/O Complexity of Attention, or How Optimal is FlashAttention?* ICML, 2024. — arXiv:2402.07443
-- **[SOTA — systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[SOTA — systems]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — arXiv:2407.08608
-- **[Related — hardness]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — arXiv:2302.13214
-- **[Related — systems]** Andrei Ivanov, Nikoli Dryden, Tal Ben-Nun, Shigang Li, Torsten Hoefler. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys, 2021. — arXiv:2007.00072
-- **[Related — serving]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Related — distributed]** Hao Liu, Matei Zaharia, Pieter Abbeel. *Ring Attention with Blockwise Transformers for Near-Infinite Context.* ICLR, 2024. — arXiv:2310.01889
-- **[Related — decode]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — arXiv:2305.13245
-- **[Survey]** Samuel Williams, Andrew Waterman, David Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009.
-- **[Survey]** Sehoon Kim, Coleman Hooper, Thanakul Wattanawong, et al. *Full Stack Optimization of Transformer Inference: A Survey.* 2023. — arXiv:2302.14017
+- **[Foundational]** Jia-Wei Hong, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981 — [DOI](https://doi.org/10.1145/800076.802486)
+- **[Foundational]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[Foundational]** Maxim Milakov, Natalia Gimelshein. *Online Normalizer Calculation for Softmax.* Technical report, 2018. — [arXiv:1805.02867](https://arxiv.org/abs/1805.02867)
+- **[Foundational]** Markus N. Rabe, Charles Staats. *Self-attention Does Not Need $O(n^2)$ Memory.* 2021. — [arXiv:2112.05682](https://arxiv.org/abs/2112.05682)
+- **[SOTA — theory]** Barna Saha, Christopher Ye. *The I/O Complexity of Attention, or How Optimal is FlashAttention?* ICML, 2024. — [arXiv:2402.07443](https://arxiv.org/abs/2402.07443)
+- **[SOTA — systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[SOTA — systems]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024. — [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) — [DOI](https://doi.org/10.52202/079017-2193)
+- **[Related — hardness]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Related — systems]** Andrei Ivanov, Nikoli Dryden, Tal Ben-Nun, Shigang Li, Torsten Hoefler. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys, 2021. — [arXiv:2007.00072](https://arxiv.org/abs/2007.00072)
+- **[Related — serving]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Related — distributed]** Hao Liu, Matei Zaharia, Pieter Abbeel. *Ring Attention with Blockwise Transformers for Near-Infinite Context.* ICLR, 2024. — [arXiv:2310.01889](https://arxiv.org/abs/2310.01889)
+- **[Related — decode]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Survey]** Samuel Williams, Andrew Waterman, David Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[Survey]** Sehoon Kim, Coleman Hooper, Thanakul Wattanawong, et al. *Full Stack Optimization of Transformer Inference: A Survey.* 2023. — [arXiv:2302.14017](https://arxiv.org/abs/2302.14017)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, et al.. *RULER: What’s the Real Context Size of Your Long-Context Language Models?.* 2024. — [DOI](https://doi.org/10.52202/087200-0102)
 
 ## 10. Worked Example
 

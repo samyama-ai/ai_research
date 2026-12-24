@@ -4,10 +4,11 @@ title: "Calibration Under Distribution Shift Without Target Labels"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Under Distribution Shift Without Target Labels
@@ -95,6 +96,8 @@ The obstruction is **non-identifiability plus absent ground truth**, in that ord
 - **Calibration of LLM verbalized/token confidences under domain shift**, where no source calibration set is even well defined. *(frontier — verify)*
 - **Proper-scoring-rule decompositions** as bias-controlled replacements for binned ECE (Gruber & Buettner, NeurIPS 2022).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does ID calibration predict OOD calibration the way ID accuracy predicts OOD accuracy?
@@ -106,21 +109,22 @@ The obstruction is **non-identifiability plus absent ground truth**, in that ord
 
 ## 9. Key References
 
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Ovadia, Fertig, Ren, Nado, Sculley, Nowozin, Dillon, Lakshminarayanan, Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Foundational]** Lipton, Wang, Smola. *Detecting and Correcting for Label Shift with Black Box Predictors.* ICML, 2018. — arXiv:1802.03916
-- **[SOTA]** Garg, Balakrishnan, Lipton, Neyshabur, Sedghi. *Leveraging Unlabeled Data to Predict Out-of-Distribution Performance.* ICLR, 2022. — arXiv:2201.04234
-- **[SOTA]** Baek, Jiang, Raghunathan, Kolter. *Agreement-on-the-Line: Predicting the Performance of Neural Networks under Distribution Shift.* NeurIPS, 2022. — arXiv:2206.13089
-- **[SOTA]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[SOTA]** Tibshirani, Barber, Candès, Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — arXiv:1904.06019
-- **[Method]** Park, Bastani, Weimer, Lee. *Calibrated Prediction with Covariate Shift via Unsupervised Domain Adaptation.* AISTATS, 2020.
-- **[Method]** Podkopaev, Ramdas. *Distribution-Free Uncertainty Quantification for Classification Under Label Shift.* UAI, 2021.
-- **[Method]** Wang, Shelhamer, Liu, Olshausen, Darrell. *Tent: Fully Test-Time Adaptation by Entropy Minimization.* ICLR, 2021. — arXiv:2006.10726
-- **[Measurement]** Roelofs, Cain, Shlens, Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS, 2022.
-- **[Measurement]** Gruber, Buettner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022.
-- **[Empirical]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran, Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — arXiv:2106.07998
-- **[Empirical]** Miller, Taori, Raghunathan, Sagawa, Koh, Shankar, Liang, Carmon, Schmidt. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021.
-- **[Survey]** Silva Filho, Song, Perello-Nieto, Santos-Rodriguez, Kull, Flach. *Classifier Calibration: A Survey on How to Assess and Improve Predicted Class Probabilities.* Machine Learning, 2023.
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Ovadia, Fertig, Ren, Nado, Sculley, Nowozin, Dillon, Lakshminarayanan, Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Foundational]** Lipton, Wang, Smola. *Detecting and Correcting for Label Shift with Black Box Predictors.* ICML, 2018. — [arXiv:1802.03916](https://arxiv.org/abs/1802.03916)
+- **[SOTA]** Garg, Balakrishnan, Lipton, Neyshabur, Sedghi. *Leveraging Unlabeled Data to Predict Out-of-Distribution Performance.* ICLR, 2022. — [arXiv:2201.04234](https://arxiv.org/abs/2201.04234)
+- **[SOTA]** Baek, Jiang, Raghunathan, Kolter. *Agreement-on-the-Line: Predicting the Performance of Neural Networks under Distribution Shift.* NeurIPS, 2022. — [arXiv:2206.13089](https://arxiv.org/abs/2206.13089) — [DOI](https://doi.org/10.52202/068431-1401)
+- **[SOTA]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[SOTA]** Tibshirani, Barber, Candès, Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[Method]** Park, Bastani, Weimer, Lee. *Calibrated Prediction with Covariate Shift via Unsupervised Domain Adaptation.* AISTATS, 2020 — [arXiv:2003.00343](https://arxiv.org/abs/2003.00343)
+- **[Method]** Podkopaev, Ramdas. *Distribution-Free Uncertainty Quantification for Classification Under Label Shift.* UAI, 2021 — [arXiv:2103.03323](https://arxiv.org/abs/2103.03323)
+- **[Method]** Wang, Shelhamer, Liu, Olshausen, Darrell. *Tent: Fully Test-Time Adaptation by Entropy Minimization.* ICLR, 2021. — [arXiv:2006.10726](https://arxiv.org/abs/2006.10726)
+- **[Measurement]** Roelofs, Cain, Shlens, Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS, 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Measurement]** Gruber, Buettner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0627)
+- **[Empirical]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran, Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[Empirical]** Miller, Taori, Raghunathan, Sagawa, Koh, Shankar, Liang, Carmon, Schmidt. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021 — [arXiv:2107.04649](https://arxiv.org/abs/2107.04649)
+- **[Survey]** Silva Filho, Song, Perello-Nieto, Santos-Rodriguez, Kull, Flach. *Classifier Calibration: A Survey on How to Assess and Improve Predicted Class Probabilities.* Machine Learning, 2023 — [DOI](https://doi.org/10.1007/s10994-023-06336-7)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

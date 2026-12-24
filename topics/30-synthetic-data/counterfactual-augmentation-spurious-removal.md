@@ -4,10 +4,11 @@ title: "Counterfactual Data Augmentation and Spurious Correlation Removal"
 topic: 30-synthetic-data
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Counterfactual Data Augmentation and Spurious Correlation Removal
@@ -93,6 +94,8 @@ Third: **evaluation that does not measure what it names.** WGA on Waterbirds wit
 - **Group-label-free robustness**, extending DFR/JTT to settings with no group-annotated validation set — the most decision-relevant direction, since it removes the hidden oracle.
 - **Bias-discovery-then-augment loops**: automatically name the shortcut in natural language, then generate targeted counterfactuals against it (successor work to Wiles et al., 2022, on generation-plus-captioning bug discovery). *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lyu et al. (2024) on *Towards Faithful Model Explanation in NLP: A Survey* ([DOI](https://doi.org/10.1162/coli_a_00511)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Do synthetic counterfactuals add anything over compute-matched balancing when no group-labelled validation set is available?
@@ -109,18 +112,19 @@ Third: **evaluation that does not measure what it names.** WGA on Waterbirds wit
 
 ## 9. Key References
 
-- **[Foundational]** Divyansh Kaushik, Eduard Hovy, Zachary C. Lipton. *Learning the Difference that Makes a Difference with Counterfactually-Augmented Data.* ICLR 2020. — arXiv:1909.12434
-- **[Foundational]** Shiori Sagawa, Pang Wei Koh, Tatsunori Hashimoto, Percy Liang. *Distributionally Robust Neural Networks for Group Shifts.* ICLR 2020. — arXiv:1911.08731
-- **[SOTA]** Polina Kirichenko, Pavel Izmailov, Andrew Gordon Wilson. *Last Layer Re-Training is Sufficient for Robustness to Spurious Correlations.* ICLR 2023. — arXiv:2204.02937
-- **[SOTA]** Evan Z. Liu et al. *Just Train Twice: Improving Group Robustness without Training Group Information.* ICML 2021. — arXiv:2107.09044
-- **[Contrary]** Nitish Joshi, He He. *An Investigation of the (In)effectiveness of Counterfactually Augmented Data.* ACL 2022. — arXiv:2107.00753
-- **[Theory]** Victor Veitch, Alexander D'Amour, Steve Yadlowsky, Jacob Eisenstein. *Counterfactual Invariance to Spurious Correlations: Why and How to Pass Stress Tests.* NeurIPS 2021. — arXiv:2106.00545
-- **[Theory]** Shiori Sagawa, Aditi Raghunathan, Pang Wei Koh, Percy Liang. *An Investigation of Why Overparameterization Exacerbates Spurious Correlations.* ICML 2020.
-- **[Method]** Tongshuang Wu, Marco Tulio Ribeiro, Jeffrey Heer, Daniel S. Weld. *Polyjuice: Generating Counterfactuals for Explaining, Evaluating, and Improving Models.* ACL 2021.
+- **[Foundational]** Divyansh Kaushik, Eduard Hovy, Zachary C. Lipton. *Learning the Difference that Makes a Difference with Counterfactually-Augmented Data.* ICLR 2020. — [arXiv:1909.12434](https://arxiv.org/abs/1909.12434)
+- **[Foundational]** Shiori Sagawa, Pang Wei Koh, Tatsunori Hashimoto, Percy Liang. *Distributionally Robust Neural Networks for Group Shifts.* ICLR 2020. — [arXiv:1911.08731](https://arxiv.org/abs/1911.08731)
+- **[SOTA]** Polina Kirichenko, Pavel Izmailov, Andrew Gordon Wilson. *Last Layer Re-Training is Sufficient for Robustness to Spurious Correlations.* ICLR 2023. — [arXiv:2204.02937](https://arxiv.org/abs/2204.02937)
+- **[SOTA]** Evan Z. Liu et al. *Just Train Twice: Improving Group Robustness without Training Group Information.* ICML 2021. — [arXiv:2107.09044](https://arxiv.org/abs/2107.09044)
+- **[Contrary]** Nitish Joshi, He He. *An Investigation of the (In)effectiveness of Counterfactually Augmented Data.* ACL 2022. — [arXiv:2107.00753](https://arxiv.org/abs/2107.00753) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.256)
+- **[Theory]** Victor Veitch, Alexander D'Amour, Steve Yadlowsky, Jacob Eisenstein. *Counterfactual Invariance to Spurious Correlations: Why and How to Pass Stress Tests.* NeurIPS 2021. — [arXiv:2106.00545](https://arxiv.org/abs/2106.00545)
+- **[Theory]** Shiori Sagawa, Aditi Raghunathan, Pang Wei Koh, Percy Liang. *An Investigation of Why Overparameterization Exacerbates Spurious Correlations.* ICML 2020 — [arXiv:2005.04345](https://arxiv.org/abs/2005.04345)
+- **[Method]** Tongshuang Wu, Marco Tulio Ribeiro, Jeffrey Heer, Daniel S. Weld. *Polyjuice: Generating Counterfactuals for Explaining, Evaluating, and Improving Models.* ACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.523)
 - **[Method]** Lisa Dunlap et al. *Diversify Your Vision Datasets with Automatic Diffusion-based Augmentation (ALIA).* NeurIPS 2023.
-- **[Method]** Badr Youbi Idrissi, Martin Arjovsky, Mohammad Pezeshki, David Lopez-Paz. *Simple Data Balancing Achieves Competitive Worst-Group-Accuracy.* CLeaR 2022.
-- **[Survey]** Robert Geirhos et al. *Shortcut Learning in Deep Neural Networks.* Nature Machine Intelligence 2(11), 2020. — arXiv:2004.07780
-- **[Benchmark]** Matt Gardner et al. *Evaluating Models' Local Decision Boundaries via Contrast Sets.* Findings of EMNLP 2020.
+- **[Method]** Badr Youbi Idrissi, Martin Arjovsky, Mohammad Pezeshki, David Lopez-Paz. *Simple Data Balancing Achieves Competitive Worst-Group-Accuracy.* CLeaR 2022 — [arXiv:2110.14503](https://arxiv.org/abs/2110.14503)
+- **[Survey]** Robert Geirhos et al. *Shortcut Learning in Deep Neural Networks.* Nature Machine Intelligence 2(11), 2020. — [arXiv:2004.07780](https://arxiv.org/abs/2004.07780) — [DOI](https://doi.org/10.1038/s42256-020-00257-z)
+- **[Benchmark]** Matt Gardner et al. *Evaluating Models' Local Decision Boundaries via Contrast Sets.* Findings of EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.117)
+- **[SOTA]** Qing Lyu, Marianna Apidianaki, Chris Callison-Burch. *Towards Faithful Model Explanation in NLP: A Survey.* 2024. — [DOI](https://doi.org/10.1162/coli_a_00511)
 
 ## 10. Worked Example
 

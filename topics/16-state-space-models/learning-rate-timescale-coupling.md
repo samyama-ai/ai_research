@@ -4,10 +4,11 @@ title: "Learning Rate and Timescale Coupling in SSM Training"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Rate and Timescale Coupling in SSM Training
@@ -95,6 +96,8 @@ Third: the confound with weight decay. Timescale params are excluded from decay,
 - **Reparameterization-for-optimization.** StableSSM's line (Wang & Li) extended from approximation to trainability bounds.
 - **Length-generalization work** repeatedly rediscovers the $\Delta$-range/length coupling; the connection to LR is stated informally but not tested.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Liu et al. (2024) on *VMamba: Visual State Space Model* ([DOI](https://doi.org/10.52202/079017-3273)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Mamba-2, four widths $d \in \{256, 512, 1024, 2048\}$ (≈15M to ≈700M params), 20B tokens each, $L = 8192$. Plus a diagnostic task with a *known* required horizon: selective copy with delay $k \in \{64, 1024, 8192\}$.
@@ -107,17 +110,19 @@ Third: the confound with weight decay. Timescale params are excluded from decay,
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — arXiv:2111.00396
-- **[Foundational]** Albert Gu, Tri Dao, Stefano Ermon, Atri Rudra, Christopher Ré. *HiPPO: Recurrent Memory with Optimal Polynomial Projections.* NeurIPS, 2020. — arXiv:2008.07669
-- **[SOTA / recipe]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS, 2022. — arXiv:2206.11893
-- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[Parameterization]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML, 2023. — arXiv:2303.06349
-- **[Theory]** Shida Wang, Qianxiao Li. *StableSSM: Alleviating the Curse of Memory in State-Space Models through Stable Reparameterization.* ICML, 2024. — arXiv:2311.14495
-- **[Method]** Jimmy Ba, Greg Yang, Edward J. Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* 2022. — arXiv:2203.03466
-- **[Method]** Mitchell Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Related]** Jimmy T. H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR, 2023. — arXiv:2208.04933
-- **[Related]** Soham De, Samuel L. Smith, Anushan Fernando et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Albert Gu, Tri Dao, Stefano Ermon, Atri Rudra, Christopher Ré. *HiPPO: Recurrent Memory with Optimal Polynomial Projections.* NeurIPS, 2020. — [arXiv:2008.07669](https://arxiv.org/abs/2008.07669)
+- **[SOTA / recipe]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS, 2022. — [arXiv:2206.11893](https://arxiv.org/abs/2206.11893) — [DOI](https://doi.org/10.52202/068431-2607)
+- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Parameterization]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML, 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[Theory]** Shida Wang, Qianxiao Li. *StableSSM: Alleviating the Curse of Memory in State-Space Models through Stable Reparameterization.* ICML, 2024. — [arXiv:2311.14495](https://arxiv.org/abs/2311.14495)
+- **[Method]** Jimmy Ba, Greg Yang, Edward J. Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* 2022. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Method]** Mitchell Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Related]** Jimmy T. H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR, 2023. — [arXiv:2208.04933](https://arxiv.org/abs/2208.04933)
+- **[Related]** Soham De, Samuel L. Smith, Anushan Fernando et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yue Liu, Yunjie Tian, et al.. *VMamba: Visual State Space Model.* 2024. — [DOI](https://doi.org/10.52202/079017-3273)
 
 ## 10. Worked Example
 

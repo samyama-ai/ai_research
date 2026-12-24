@@ -4,10 +4,11 @@ title: "Optimal Prompt Cache Sharing Across Tenants"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Prompt Cache Sharing Across Tenants
@@ -121,17 +122,17 @@ $$
 
 ## 9. Key References
 
-- **[Foundational]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** L. Zheng, L. Yin, Z. Xie, C. Sun, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — arXiv:2312.07104
-- **[SOTA]** R. Qin, Z. Li, W. He, M. Zhang, et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* USENIX FAST, 2025. — arXiv:2407.00079
-- **[SOTA]** I. Gim, G. Chen, S. Lee, N. Sarda, A. Khandelwal, L. Zhong. *Prompt Cache: Modular Attention Reuse for Low-Latency Inference.* MLSys, 2024. — arXiv:2311.04934
-- **[SOTA]** J. Yao, H. Li, Y. Liu, S. Ray, Y. Cheng, Q. Zhang, K. Du, S. Lu, J. Jiang. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion.* EuroSys, 2025. — arXiv:2405.16444
-- **[Foundational]** D. Sleator, R. E. Tarjan. *Amortized Efficiency of List Update and Paging Rules.* Communications of the ACM 28(2), 1985.
-- **[SOTA]** Y. Sheng, S. Cao, D. Li, B. Zhu, Z. Li, D. Zhuo, J. Gonzalez, I. Stoica. *Fairness in Serving Large Language Models.* USENIX OSDI, 2024. — arXiv:2401.00588
-- **[Security]** C. Gu, X. L. Li, R. Kuditipudi, P. Liang, T. Hashimoto. *Auditing Prompt Caching in Language Model APIs.* 2025. — arXiv:2502.07776
-- **[Security]** L. Song et al. *I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving.* NDSS, 2025.
-- **[Security]** X. Zhu et al. *InputSnatch: Stealing Input in LLM Services via Timing Side-Channel Attacks.* 2024. — arXiv:2411.18191
-- **[Related]** J. Juravsky, B. Brown, R. Ehrlich, D. Fu, C. Ré, A. Mirhoseini. *Hydragen: High-Throughput LLM Inference with Shared Prefixes.* 2024. — arXiv:2402.05099
+- **[Foundational]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** L. Zheng, L. Yin, Z. Xie, C. Sun, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — [arXiv:2312.07104](https://arxiv.org/abs/2312.07104) — [DOI](https://doi.org/10.52202/079017-2000)
+- **[SOTA]** R. Qin, Z. Li, W. He, M. Zhang, et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* USENIX FAST, 2025. — [arXiv:2407.00079](https://arxiv.org/abs/2407.00079) — [DOI](https://doi.org/10.1145/3773772)
+- **[SOTA]** I. Gim, G. Chen, S. Lee, N. Sarda, A. Khandelwal, L. Zhong. *Prompt Cache: Modular Attention Reuse for Low-Latency Inference.* MLSys, 2024. — [arXiv:2311.04934](https://arxiv.org/abs/2311.04934)
+- **[SOTA]** J. Yao, H. Li, Y. Liu, S. Ray, Y. Cheng, Q. Zhang, K. Du, S. Lu, J. Jiang. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion.* EuroSys, 2025. — [arXiv:2405.16444](https://arxiv.org/abs/2405.16444)
+- **[Foundational]** D. Sleator, R. E. Tarjan. *Amortized Efficiency of List Update and Paging Rules.* Communications of the ACM 28(2), 1985 — [DOI](https://doi.org/10.1145/2786.2793)
+- **[SOTA]** Y. Sheng, S. Cao, D. Li, B. Zhu, Z. Li, D. Zhuo, J. Gonzalez, I. Stoica. *Fairness in Serving Large Language Models.* USENIX OSDI, 2024. — [arXiv:2401.00588](https://arxiv.org/abs/2401.00588)
+- **[Security]** C. Gu, X. L. Li, R. Kuditipudi, P. Liang, T. Hashimoto. *Auditing Prompt Caching in Language Model APIs.* 2025. — [arXiv:2502.07776](https://arxiv.org/abs/2502.07776)
+- **[Security]** L. Song et al. *I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving.* NDSS, 2025 — [DOI](https://doi.org/10.14722/ndss.2025.241772)
+- **[Security]** X. Zhu et al. *InputSnatch: Stealing Input in LLM Services via Timing Side-Channel Attacks.* 2024. — [arXiv:2411.18191](https://arxiv.org/abs/2411.18191)
+- **[Related]** J. Juravsky, B. Brown, R. Ehrlich, D. Fu, C. Ré, A. Mirhoseini. *Hydragen: High-Throughput LLM Inference with Shared Prefixes.* 2024. — [arXiv:2402.05099](https://arxiv.org/abs/2402.05099)
 
 ## 10. Worked Example
 

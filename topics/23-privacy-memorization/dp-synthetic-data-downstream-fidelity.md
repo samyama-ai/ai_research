@@ -4,10 +4,11 @@ title: "Differentially Private Synthetic Data Downstream Fidelity"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Differentially Private Synthetic Data Downstream Fidelity
@@ -94,6 +95,8 @@ the rank correlation of model selection on synthetic versus real data. $\rho = 1
 - **Fairness-aware synthesis.** Post-processing to restore subgroup frequencies without extra budget (post-processing is free under DP, so this is legitimate) — but restoring marginals does not restore conditional structure. *(frontier — verify)*
 - **Standards.** NIST and national statistical offices continue to evaluate DP synthetic microdata for public release; evaluations are workload-based, not analyst-based.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Drechsler et al. (2024) on *30 Years of Synthetic Data* ([DOI](https://doi.org/10.1214/24-sts927)); and Cummings et al. (2024) on *Advancing Differential Privacy: Where We Are Now and Future Directions for Real-World Deployment* ([DOI](https://doi.org/10.1162/99608f92.d3197524)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does low workload error imply correct model selection?
@@ -109,18 +112,20 @@ the rank correlation of model selection on synthetic versus real data. $\rho = 1
 ## 9. Key References
 
 - **[Foundational]** Avrim Blum, Katrina Ligett, Aaron Roth. *A Learning Theory Approach to Non-Interactive Database Privacy.* STOC 2008; JACM 2013.
-- **[Foundational]** Jonathan Ullman, Salil Vadhan. *PCPs and the Hardness of Generating Private Synthetic Data.* TCC 2011.
-- **[Foundational]** Cynthia Dwork, Moni Naor, Omer Reingold, Guy Rothblum, Salil Vadhan. *On the Complexity of Differentially Private Data Release: Efficient Algorithms and Hardness Results.* STOC 2009.
-- **[Foundational]** Moritz Hardt, Katrina Ligett, Frank McSherry. *A Simple and Practical Algorithm for Differentially Private Data Release.* NIPS 2012. — arXiv:1012.4763
-- **[SOTA]** Ryan McKenna, Brett Mullins, Daniel Sheldon, Gerome Miklau. *AIM: An Adaptive and Iterative Mechanism for Differentially Private Synthetic Data.* PVLDB 2022. — arXiv:2201.12677
-- **[SOTA]** Ryan McKenna, Daniel Sheldon, Gerome Miklau. *Graphical-model based estimation and inference for differential privacy.* ICML 2019.
-- **[SOTA]** Jun Zhang, Graham Cormode, Cecilia M. Procopiuc, Divesh Srivastava, Xiaokui Xiao. *PrivBayes: Private Data Release via Bayesian Networks.* SIGMOD 2014; ACM TODS 2017.
-- **[SOTA]** Xinyu Tang / Zinan Lin, Sivakanth Gopi, Janardhan Kulkarni, Harsha Nori, Sergey Yekhanin. *Differentially Private Synthetic Data via Foundation Model APIs 1: Images.* ICLR 2024.
-- **[SOTA]** Xiang Yue, Huseyin A. Inan, Xuechen Li, Girish Kumar, Julia McAnallen, Hoda Shajari, Huan Sun, David Levitan, Robert Sim. *Synthetic Text Generation with Differential Privacy: A Simple and Practical Recipe.* ACL 2023.
-- **[Benchmark]** Yuchao Tao, Ryan McKenna, Michael Hay, Ashwin Machanavajjhala, Gerome Miklau. *Benchmarking Differentially Private Synthetic Data Generation Algorithms.* 2021. — arXiv:2112.09238
-- **[Critique]** Theresa Stadler, Bristena Oprisanu, Carmela Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security 2022.
-- **[Critique]** Georgi Ganev, Bristena Oprisanu, Emiliano De Cristofaro. *Robin Hood and Matthew Effects: Differential Privacy Has Disparate Impact on Synthetic Data.* ICML 2022.
-- **[Survey]** Yuzheng Hu, Fan Wu, Qinbin Li, Yunhui Long, Gonzalo Munilla Garrido, Chang Ge, Bolin Ding, David Forsyth, Bo Li, Dawn Song. *SoK: Privacy-Preserving Data Synthesis.* IEEE S&P 2024.
+- **[Foundational]** Jonathan Ullman, Salil Vadhan. *PCPs and the Hardness of Generating Private Synthetic Data.* TCC 2011 — [DOI](https://doi.org/10.1007/978-3-642-19571-6_24)
+- **[Foundational]** Cynthia Dwork, Moni Naor, Omer Reingold, Guy Rothblum, Salil Vadhan. *On the Complexity of Differentially Private Data Release: Efficient Algorithms and Hardness Results.* STOC 2009 — [DOI](https://doi.org/10.1145/1536414.1536467)
+- **[Foundational]** Moritz Hardt, Katrina Ligett, Frank McSherry. *A Simple and Practical Algorithm for Differentially Private Data Release.* NIPS 2012. — [arXiv:1012.4763](https://arxiv.org/abs/1012.4763)
+- **[SOTA]** Ryan McKenna, Brett Mullins, Daniel Sheldon, Gerome Miklau. *AIM: An Adaptive and Iterative Mechanism for Differentially Private Synthetic Data.* PVLDB 2022. — [arXiv:2201.12677](https://arxiv.org/abs/2201.12677)
+- **[SOTA]** Ryan McKenna, Daniel Sheldon, Gerome Miklau. *Graphical-model based estimation and inference for differential privacy.* ICML 2019 — [arXiv:1901.09136](https://arxiv.org/abs/1901.09136)
+- **[SOTA]** Jun Zhang, Graham Cormode, Cecilia M. Procopiuc, Divesh Srivastava, Xiaokui Xiao. *PrivBayes: Private Data Release via Bayesian Networks.* SIGMOD 2014; ACM TODS 2017 — [DOI](https://doi.org/10.1145/3134428)
+- **[SOTA]** Xinyu Tang / Zinan Lin, Sivakanth Gopi, Janardhan Kulkarni, Harsha Nori, Sergey Yekhanin. *Differentially Private Synthetic Data via Foundation Model APIs 1: Images.* ICLR 2024 — [arXiv:2305.15560](https://arxiv.org/abs/2305.15560)
+- **[SOTA]** Xiang Yue, Huseyin A. Inan, Xuechen Li, Girish Kumar, Julia McAnallen, Hoda Shajari, Huan Sun, David Levitan, Robert Sim. *Synthetic Text Generation with Differential Privacy: A Simple and Practical Recipe.* ACL 2023 — [arXiv:2210.14348](https://arxiv.org/abs/2210.14348)
+- **[Benchmark]** Yuchao Tao, Ryan McKenna, Michael Hay, Ashwin Machanavajjhala, Gerome Miklau. *Benchmarking Differentially Private Synthetic Data Generation Algorithms.* 2021. — [arXiv:2112.09238](https://arxiv.org/abs/2112.09238)
+- **[Critique]** Theresa Stadler, Bristena Oprisanu, Carmela Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security 2022 — [arXiv:2011.07018](https://arxiv.org/abs/2011.07018)
+- **[Critique]** Georgi Ganev, Bristena Oprisanu, Emiliano De Cristofaro. *Robin Hood and Matthew Effects: Differential Privacy Has Disparate Impact on Synthetic Data.* ICML 2022 — [arXiv:2109.11429](https://arxiv.org/abs/2109.11429)
+- **[Survey]** Yuzheng Hu, Fan Wu, Qinbin Li, Yunhui Long, Gonzalo Munilla Garrido, Chang Ge, Bolin Ding, David Forsyth, Bo Li, Dawn Song. *SoK: Privacy-Preserving Data Synthesis.* IEEE S&P 2024 — [DOI](https://doi.org/10.1109/sp54263.2024.00002)
+- **[SOTA]** Jörg Drechsler, Anna‐Carolina Haensch. *30 Years of Synthetic Data.* 2024. — [DOI](https://doi.org/10.1214/24-sts927)
+- **[SOTA]** Rachel Cummings, Damien Desfontaines, et al.. *Advancing Differential Privacy: Where We Are Now and Future Directions for Real-World Deployment.* 2024. — [DOI](https://doi.org/10.1162/99608f92.d3197524)
 
 ## 10. Worked Example
 

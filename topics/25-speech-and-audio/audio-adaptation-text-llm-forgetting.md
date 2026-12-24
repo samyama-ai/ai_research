@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting When Adding Audio to Text LLMs"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting When Adding Audio to Text LLMs
@@ -98,6 +99,8 @@ Compute is *not* the obstruction below 8B. The decisive ablation costs a few tho
 - **Replay-rate and mixture-scheduling studies** carried over from continual-pretraining work into audio adaptation. *(frontier — verify)*
 - **Retention benchmarks:** proposals to score omni-models on their own text backbone's suite under matched templates. As of 2026 no such protocol is widely adopted. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)); and Wang et al. (2024) on *A Comprehensive Survey of Continual Learning: Theory, Method and Application* ([DOI](https://doi.org/10.1109/tpami.2024.3367329)).
+
 ## 8. Concrete Next Experiment
 
 **The decoupling ablation.**
@@ -114,19 +117,21 @@ Compute is *not* the obstruction below 8B. The decisive ablation costs a few tho
 
 ## 9. Key References
 
-- **[Foundational]** McCloskey, M., Cohen, N. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989.
-- **[Foundational]** Kirkpatrick, J. et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017.
-- **[Foundational]** Hu, E. et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[SOTA]** Tang, C. et al. *SALMONN: Towards Generic Hearing Abilities for Large Language Models.* ICLR, 2024. — arXiv:2310.13289
-- **[SOTA]** Chu, Y. et al. *Qwen2-Audio Technical Report.* 2024. — arXiv:2407.10759
-- **[SOTA]** Défossez, A. et al. *Moshi: a speech-text foundation model for real-time dialogue.* 2024. — arXiv:2410.00037
-- **[Empirical]** Luo, Y. et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023. — arXiv:2308.08747
-- **[Empirical]** Kalajdzievski, D. *Scaling Laws for Forgetting When Fine-Tuning Large Language Models.* 2024.
+- **[Foundational]** McCloskey, M., Cohen, N. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989 — [DOI](https://doi.org/10.1016/s0079-7421(08)60536-8)
+- **[Foundational]** Kirkpatrick, J. et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017 — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** Hu, E. et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** Tang, C. et al. *SALMONN: Towards Generic Hearing Abilities for Large Language Models.* ICLR, 2024. — [arXiv:2310.13289](https://arxiv.org/abs/2310.13289)
+- **[SOTA]** Chu, Y. et al. *Qwen2-Audio Technical Report.* 2024. — [arXiv:2407.10759](https://arxiv.org/abs/2407.10759)
+- **[SOTA]** Défossez, A. et al. *Moshi: a speech-text foundation model for real-time dialogue.* 2024. — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[Empirical]** Luo, Y. et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023. — [arXiv:2308.08747](https://arxiv.org/abs/2308.08747) — [DOI](https://doi.org/10.1109/taslpro.2025.3606231)
+- **[Empirical]** Kalajdzievski, D. *Scaling Laws for Forgetting When Fine-Tuning Large Language Models.* 2024 — [arXiv:2401.05605](https://arxiv.org/abs/2401.05605)
 - **[Empirical]** Ramasesh, V. et al. *Effect of scale on catastrophic forgetting in neural networks.* ICLR, 2022.
-- **[Related]** Radford, A. et al. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — arXiv:2212.04356
-- **[Related]** Gong, Y. et al. *Listen, Think, and Understand.* ICLR, 2024. — arXiv:2305.10790
-- **[Related]** Wu, C. et al. *LLaMA Pro: Progressive LLaMA with Block Expansion.* ACL, 2024.
-- **[Survey]** French, R. *Catastrophic forgetting in connectionist networks.* Trends in Cognitive Sciences, 1999.
+- **[Related]** Radford, A. et al. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[Related]** Gong, Y. et al. *Listen, Think, and Understand.* ICLR, 2024. — [arXiv:2305.10790](https://arxiv.org/abs/2305.10790)
+- **[Related]** Wu, C. et al. *LLaMA Pro: Progressive LLaMA with Block Expansion.* ACL, 2024 — [arXiv:2401.02415](https://arxiv.org/abs/2401.02415)
+- **[Survey]** French, R. *Catastrophic forgetting in connectionist networks.* Trends in Cognitive Sciences, 1999 — [DOI](https://doi.org/10.1016/s1364-6613(99)01294-2)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
+- **[SOTA]** Liyuan Wang, Xingxing Zhang, et al.. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
 
 ## 10. Worked Example
 

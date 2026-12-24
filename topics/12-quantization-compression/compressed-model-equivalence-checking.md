@@ -4,10 +4,11 @@ title: "Verifiable Equivalence Checking for Compressed Models"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Verifiable Equivalence Checking for Compressed Models
@@ -93,6 +94,8 @@ This is not "hard because important". Each of the three is independently suffici
 - **Deterministic inference stacks.** Batch-invariant kernel work (2025, Thinking Machines and others) makes a fixed reference semantics plausible for the first time; this is the prerequisite for the measurement variant. *(frontier — verify)*
 - **Compression-aware safety evals.** Post-quantization re-running of full safety suites rather than assuming transfer.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qu et al. (2025) on *Mobile Edge Intelligence for Large Language Models: A Contemporary Survey* ([DOI](https://doi.org/10.1109/comst.2025.3527641)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does statistical equivalence testing detect a planted quantization-triggered divergence at any feasible sample size?
@@ -105,18 +108,19 @@ This is not "hard because important". Each of the three is independently suffici
 
 ## 9. Key References
 
-- **[Foundational]** Katz, Barrett, Dill, Julian, Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017. — arXiv:1702.01135
-- **[Foundational]** Giacobbe, Henzinger, Lechner. *How Many Bits Does It Take to Quantize Your Neural Network?* TACAS, 2020.
-- **[Theory SOTA]** Henzinger, Lechner, Žikelić. *Scalable Verification of Quantized Neural Networks.* AAAI, 2021. — arXiv:2012.08185
-- **[SOTA]** Paulsen, Xu, Wang. *ReluDiff: Differential Verification of Deep Neural Networks.* ICSE, 2020. — arXiv:2001.03662
-- **[SOTA]** Zhang, Song, Sun, et al. *QEBVerif: Quantization Error Bound Verification of Neural Networks.* CAV, 2023.
+- **[Foundational]** Katz, Barrett, Dill, Julian, Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017. — [arXiv:1702.01135](https://arxiv.org/abs/1702.01135)
+- **[Foundational]** Giacobbe, Henzinger, Lechner. *How Many Bits Does It Take to Quantize Your Neural Network?* TACAS, 2020 — [DOI](https://doi.org/10.1007/978-3-030-45237-7_5)
+- **[Theory SOTA]** Henzinger, Lechner, Žikelić. *Scalable Verification of Quantized Neural Networks.* AAAI, 2021. — [arXiv:2012.08185](https://arxiv.org/abs/2012.08185)
+- **[SOTA]** Paulsen, Xu, Wang. *ReluDiff: Differential Verification of Deep Neural Networks.* ICSE, 2020. — [arXiv:2001.03662](https://arxiv.org/abs/2001.03662) — [DOI](https://doi.org/10.1145/3377811.3380337)
+- **[SOTA]** Zhang, Song, Sun, et al. *QEBVerif: Quantization Error Bound Verification of Neural Networks.* CAV, 2023 — [DOI](https://doi.org/10.1007/978-3-031-37703-7_20)
 - **[SOTA]** Wu, Barrett, Katz, et al. *Marabou 2.0: A Versatile Formal Analyzer of Neural Networks.* CAV, 2024.
-- **[Empirical]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Empirical]** Lin, Tang, Tang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[Refutation]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS, 2024. — arXiv:2405.18137
-- **[Refutation]** Dutta, Krishnan, Kwatra, Ramjee. *Accuracy Is Not All You Need.* 2024. — arXiv:2407.09141
-- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024.
+- **[Empirical]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Empirical]** Lin, Tang, Tang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Refutation]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS, 2024. — [arXiv:2405.18137](https://arxiv.org/abs/2405.18137)
+- **[Refutation]** Dutta, Krishnan, Kwatra, Ramjee. *Accuracy Is Not All You Need.* 2024. — [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — [DOI](https://doi.org/10.52202/079017-3950)
+- **[Foundational]** Hooker, Courville, Clark, Dauphin, Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Guanqiao Qu, Qiyuan Chen, et al.. *Mobile Edge Intelligence for Large Language Models: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1109/comst.2025.3527641)
 
 ## 10. Worked Example
 

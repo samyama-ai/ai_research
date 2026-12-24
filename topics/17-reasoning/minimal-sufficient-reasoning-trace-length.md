@@ -4,10 +4,11 @@ title: "Minimal Sufficient Reasoning Trace Length"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minimal Sufficient Reasoning Trace Length
@@ -121,22 +122,22 @@ These are *family-level* results. None yields a per-instance $L^\star$.
 
 ## 9. Key References
 
-- **[Foundational]** Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., Zhou, D. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Foundational]** Nye, M., et al. *Show Your Work: Scratchpads for Intermediate Computation with Language Models.* 2021. — arXiv:2112.00114
-- **[Theory]** Merrill, W., Sabharwal, A. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory]** Li, Z., Liu, H., Zhou, D., Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Theory]** Feng, G., Zhang, B., Gu, Y., Ye, H., He, D., Wang, L. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS, 2023. — arXiv:2305.15408
-- **[Measurement]** Lanham, T., et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[Measurement]** Turpin, M., Michael, J., Perez, E., Bowman, S. R. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Measurement]** Pfau, J., Merrill, W., Bowman, S. R. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[SOTA]** Muennighoff, N., Yang, Z., Shi, W., Li, X. L., Fei-Fei, L., Hajishirzi, H., Zettlemoyer, L., Liang, P., Candès, E., Hashimoto, T. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[SOTA]** Aggarwal, P., Welleck, S. *L1: Controlling How Long a Reasoning Model Thinks with Reinforcement Learning.* 2025. — arXiv:2503.04697
-- **[SOTA]** Snell, C., Lee, J., Xu, K., Kumar, A. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
-- **[Survey]** Sprague, Z., Yin, F., Rodriguez, J. D., Jiang, D., Wadhwa, M., Singhal, P., Zhao, X., Ye, X., Mahowald, K., Durrett, G. *To CoT or Not to CoT? Chain-of-Thought Helps Mainly on Math and Symbolic Reasoning.* ICLR, 2025. — arXiv:2409.12183
-- **[Survey]** Sui, Y., et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* 2025. — arXiv:2503.16419
-- **[Related]** Chen, X., et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* 2025. — arXiv:2412.21187
-- **[Related]** Goyal, S., Ji, Z., Rawat, A. S., Menon, A. K., Kumar, S., Nagarajan, V. *Think Before You Speak: Training Language Models with Pause Tokens.* ICLR, 2024. — arXiv:2310.02226
+- **[Foundational]** Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., Zhou, D. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Foundational]** Nye, M., et al. *Show Your Work: Scratchpads for Intermediate Computation with Language Models.* 2021. — [arXiv:2112.00114](https://arxiv.org/abs/2112.00114)
+- **[Theory]** Merrill, W., Sabharwal, A. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Li, Z., Liu, H., Zhou, D., Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory]** Feng, G., Zhang, B., Gu, Y., Ye, H., He, D., Wang, L. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS, 2023. — [arXiv:2305.15408](https://arxiv.org/abs/2305.15408) — [DOI](https://doi.org/10.52202/075280-3100)
+- **[Measurement]** Lanham, T., et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Measurement]** Turpin, M., Michael, J., Perez, E., Bowman, S. R. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Measurement]** Pfau, J., Merrill, W., Bowman, S. R. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[SOTA]** Muennighoff, N., Yang, Z., Shi, W., Li, X. L., Fei-Fei, L., Hajishirzi, H., Zettlemoyer, L., Liang, P., Candès, E., Hashimoto, T. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[SOTA]** Aggarwal, P., Welleck, S. *L1: Controlling How Long a Reasoning Model Thinks with Reinforcement Learning.* 2025. — [arXiv:2503.04697](https://arxiv.org/abs/2503.04697)
+- **[SOTA]** Snell, C., Lee, J., Xu, K., Kumar, A. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[Survey]** Sprague, Z., Yin, F., Rodriguez, J. D., Jiang, D., Wadhwa, M., Singhal, P., Zhao, X., Ye, X., Mahowald, K., Durrett, G. *To CoT or Not to CoT? Chain-of-Thought Helps Mainly on Math and Symbolic Reasoning.* ICLR, 2025. — [arXiv:2409.12183](https://arxiv.org/abs/2409.12183)
+- **[Survey]** Sui, Y., et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* 2025. — [arXiv:2503.16419](https://arxiv.org/abs/2503.16419)
+- **[Related]** Chen, X., et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* 2025. — [arXiv:2412.21187](https://arxiv.org/abs/2412.21187)
+- **[Related]** Goyal, S., Ji, Z., Rawat, A. S., Menon, A. K., Kumar, S., Nagarajan, V. *Think Before You Speak: Training Language Models with Pause Tokens.* ICLR, 2024. — [arXiv:2310.02226](https://arxiv.org/abs/2310.02226)
 - **[Related]** Ballon, M., Algaba, A., Ginis, V. *The Relationship Between Reasoning and Performance in Large Language Models — o3-mini Solves It Right.* 2025.
 
 ## 10. Worked Example

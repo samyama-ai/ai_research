@@ -4,10 +4,11 @@ title: "Deduplication's Effect on Memorization Versus Generalization"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deduplication's Effect on Memorization Versus Generalization
@@ -93,6 +94,8 @@ The 4-epoch result and the 0.1%-at-100-repeats result are compatible: uniform re
 - **Approximate/semantic dedup at scale** — SemDeDup descendants, embedding-cluster pruning — expanding into multimodal corpora *(frontier — verify)*.
 - **Repetition-aware scaling laws** extending Muennighoff et al. to non-uniform repetition distributions *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B params, Chinchilla-optimal $\approx$ 28B tokens, 5 arms. ~5,000 A100-hours total. Corpus: a 60B-token CommonCrawl slice with suffix-array duplicate counts precomputed.
@@ -112,17 +115,19 @@ If $L_{\text{arm5}} \le L_{\text{control}}$ ($R$ undefined/negative denominator)
 
 ## 9. Key References
 
-- **[Foundational]** Katherine Lee, Daphne Ippolito, Andrew Nystrom, Chiyuan Zhang, Douglas Eck, Chris Callison-Burch, Nicholas Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — arXiv:2107.06499
-- **[Foundational]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML 2022. — arXiv:2202.06539
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC 2020. — arXiv:1906.05271
-- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — arXiv:2202.07646
-- **[SOTA]** Danny Hernandez, Tom Brown, Tom Conerly, Nova DasSarma, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* Anthropic, 2022. — arXiv:2205.10487
-- **[SOTA]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro von Werra, Thomas Wolf. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2406.17557
-- **[SOTA]** Amro Abbas, Kushal Tirumala, Dániel Simig, Surya Ganguli, Ari S. Morcos. *SemDeDup: Data-efficient learning at web-scale through semantic deduplication.* 2023. — arXiv:2303.09540
-- **[Related]** Stella Biderman, USVSN Sai Prashanth, Lintang Sutawika, et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS 2023. — arXiv:2304.11158
-- **[Related]** Milad Nasr, Nicholas Carlini, Jonathan Hayase, et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
-- **[Survey]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020. — arXiv:2008.03703
+- **[Foundational]** Katherine Lee, Daphne Ippolito, Andrew Nystrom, Chiyuan Zhang, Douglas Eck, Chris Callison-Burch, Nicholas Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Foundational]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Danny Hernandez, Tom Brown, Tom Conerly, Nova DasSarma, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* Anthropic, 2022. — [arXiv:2205.10487](https://arxiv.org/abs/2205.10487)
+- **[SOTA]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro von Werra, Thomas Wolf. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** Amro Abbas, Kushal Tirumala, Dániel Simig, Surya Ganguli, Ari S. Morcos. *SemDeDup: Data-efficient learning at web-scale through semantic deduplication.* 2023. — [arXiv:2303.09540](https://arxiv.org/abs/2303.09540)
+- **[Related]** Stella Biderman, USVSN Sai Prashanth, Lintang Sutawika, et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- **[Related]** Milad Nasr, Nicholas Carlini, Jonathan Hayase, et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[Survey]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Agentic Tool Use: Fabricated Tool Outputs and Observations"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Agentic Tool Use: Fabricated Tool Outputs and Observations
@@ -102,6 +103,8 @@ Secondary obstruction: **confounding with task success**. UGR and SR move togeth
 - **Reliability-under-repetition metrics.** τ-bench's pass^k and its successors, treating unreliability rather than average accuracy as the target *(frontier — verify)*.
 - **Mechanistic training-side accounts.** Kalai, Nachum, Vempala & Zhang (2025) argue binary-scored evaluations reward confident guessing over abstention; the agentic analogue — success-only scoring rewarding fabricated observations — is stated but not measured.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does ungrounded reporting grow with horizon, independent of task difficulty?
@@ -116,19 +119,21 @@ Secondary obstruction: **confounding with task success**. UGR and SR move togeth
 
 ## 9. Key References
 
-- **[Foundational]** Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — arXiv:2210.03629
-- **[Foundational]** Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli, Zettlemoyer, Cancedda, Scialom. *Toolformer: Language Models Can Teach Themselves to Use Tools.* NeurIPS, 2023. — arXiv:2302.04761
-- **[SOTA]** Niu, Wu, Zhu, Xu, Shum, Zhong, Song, Zhang. *RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models.* ACL, 2024. — arXiv:2401.00396
-- **[SOTA]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[SOTA]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.13352
-- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Method]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Evidence]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Evidence]** Zhang, Diao, Lin, Ho, Ye, Wang, Zhang. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — arXiv:2305.13534
-- **[Evidence]** Xie, Zhang, Chen, Lou, Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — arXiv:2305.13300
-- **[Related]** Zhan, Liang, Ying, Kang. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* ACL Findings, 2024. — arXiv:2403.02691
-- **[Related]** Ruan, Dong, Wang, Pitis, Zhou, Ba, Dubois, Maddison, Hashimoto. *Identifying the Risks of LM Agents with an LM-Emulated Sandbox.* ICLR, 2024. — arXiv:2309.15817
-- **[Survey]** Huang, Yu, Ma, Zhong, Feng, Wang, Chen, Peng, Feng, Qin, Liu. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
+- **[Foundational]** Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- **[Foundational]** Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli, Zettlemoyer, Cancedda, Scialom. *Toolformer: Language Models Can Teach Themselves to Use Tools.* NeurIPS, 2023. — [arXiv:2302.04761](https://arxiv.org/abs/2302.04761) — [DOI](https://doi.org/10.52202/075280-2997)
+- **[SOTA]** Niu, Wu, Zhu, Xu, Shum, Zhong, Song, Zhang. *RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models.* ACL, 2024. — [arXiv:2401.00396](https://arxiv.org/abs/2401.00396)
+- **[SOTA]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[SOTA]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.13352](https://arxiv.org/abs/2406.13352)
+- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Method]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Evidence]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Evidence]** Zhang, Diao, Lin, Ho, Ye, Wang, Zhang. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — [arXiv:2305.13534](https://arxiv.org/abs/2305.13534)
+- **[Evidence]** Xie, Zhang, Chen, Lou, Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — [arXiv:2305.13300](https://arxiv.org/abs/2305.13300)
+- **[Related]** Zhan, Liang, Ying, Kang. *InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents.* ACL Findings, 2024. — [arXiv:2403.02691](https://arxiv.org/abs/2403.02691) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)
+- **[Related]** Ruan, Dong, Wang, Pitis, Zhou, Ba, Dubois, Maddison, Hashimoto. *Identifying the Risks of LM Agents with an LM-Emulated Sandbox.* ICLR, 2024. — [arXiv:2309.15817](https://arxiv.org/abs/2309.15817)
+- **[Survey]** Huang, Yu, Ma, Zhong, Feng, Wang, Chen, Peng, Feng, Qin, Liu. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
 
 ## 10. Worked Example
 

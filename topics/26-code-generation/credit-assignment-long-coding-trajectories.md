@@ -4,10 +4,11 @@ title: "Credit Assignment over Long Agentic Coding Trajectories"
 topic: 26-code-generation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Credit Assignment over Long Agentic Coding Trajectories
@@ -95,6 +96,8 @@ Three named obstructions, in order of bite:
 - **Turn-level value functions / hierarchical RL** (ArCHer lineage) applied to coding agents.
 - **Reward-hacking audits** of SWE-bench-style harnesses — an active and under-published direction.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Yu et al. (2025) on *DAPO: An Open-Source LLM Reinforcement Learning System at Scale* ([DOI](https://doi.org/10.52202/085713-3775)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any current per-step credit estimator agree with the counterfactual ground truth?
@@ -106,19 +109,21 @@ Three named obstructions, in order of bite:
 ## 9. Key References
 
 - **[Foundational]** Sutton, R. S. *Temporal Credit Assignment in Reinforcement Learning.* PhD thesis, University of Massachusetts Amherst, 1984.
-- **[Foundational]** Arjona-Medina, J. et al. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS, 2018. — arXiv:1806.07857
-- **[Foundational]** Harutyunyan, A. et al. *Hindsight Credit Assignment.* NeurIPS, 2019. — arXiv:1912.02503
-- **[Foundational]** Schulman, J. et al. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR, 2016. — arXiv:1506.02438
-- **[Benchmark]** Jimenez, C. et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[SOTA]** Wei, Y. et al. *SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution.* 2025. — arXiv:2502.18449
-- **[SOTA]** Pan, J. et al. *Training Software Engineering Agents and Verifiers with SWE-Gym.* 2024. — arXiv:2412.21139
-- **[SOTA]** Lightman, H. et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Wang, P. et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — arXiv:2312.08935
-- **[Method]** Shao, Z. et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[Systems]** Wang, X. et al. *OpenHands: An Open Platform for AI Software Developers as Generalist Agents.* ICLR, 2025. — arXiv:2407.16741
-- **[Method]** Zhou, Y. et al. *ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL.* ICML, 2024. — arXiv:2402.19446
-- **[Method]** Shinn, N. et al. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS, 2023. — arXiv:2303.11366
-- **[Data]** Yang, J. et al. *SWE-smith: Scaling Data for Software Engineering Agents.* 2025. — arXiv:2504.21798
+- **[Foundational]** Arjona-Medina, J. et al. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS, 2018. — [arXiv:1806.07857](https://arxiv.org/abs/1806.07857)
+- **[Foundational]** Harutyunyan, A. et al. *Hindsight Credit Assignment.* NeurIPS, 2019. — [arXiv:1912.02503](https://arxiv.org/abs/1912.02503)
+- **[Foundational]** Schulman, J. et al. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR, 2016. — [arXiv:1506.02438](https://arxiv.org/abs/1506.02438)
+- **[Benchmark]** Jimenez, C. et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[SOTA]** Wei, Y. et al. *SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution.* 2025. — [arXiv:2502.18449](https://arxiv.org/abs/2502.18449) — [DOI](https://doi.org/10.52202/085713-2629)
+- **[SOTA]** Pan, J. et al. *Training Software Engineering Agents and Verifiers with SWE-Gym.* 2024. — [arXiv:2412.21139](https://arxiv.org/abs/2412.21139)
+- **[SOTA]** Lightman, H. et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Wang, P. et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[Method]** Shao, Z. et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[Systems]** Wang, X. et al. *OpenHands: An Open Platform for AI Software Developers as Generalist Agents.* ICLR, 2025. — [arXiv:2407.16741](https://arxiv.org/abs/2407.16741)
+- **[Method]** Zhou, Y. et al. *ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL.* ICML, 2024. — [arXiv:2402.19446](https://arxiv.org/abs/2402.19446)
+- **[Method]** Shinn, N. et al. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS, 2023. — [arXiv:2303.11366](https://arxiv.org/abs/2303.11366) — [DOI](https://doi.org/10.52202/075280-0377)
+- **[Data]** Yang, J. et al. *SWE-smith: Scaling Data for Software Engineering Agents.* 2025. — [arXiv:2504.21798](https://arxiv.org/abs/2504.21798) — [DOI](https://doi.org/10.52202/085713-3239)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Qiying Yu, Zheng Zhang, et al.. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [DOI](https://doi.org/10.52202/085713-3775)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Metric Losses Versus Classification Pretraining for Retrieval"
 topic: 08-loss-and-heads
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Metric Losses Versus Classification Pretraining for Retrieval
@@ -126,18 +127,18 @@ Third: **compute cost of the tuning arm, not the training arm.** A credible answ
 
 ## 9. Key References
 
-- **[Foundational]** Schroff, Kalenichenko, Philbin. *FaceNet: A Unified Embedding for Face Recognition and Clustering.* CVPR, 2015. — arXiv:1503.03832
-- **[Foundational]** Deng, Guo, Xue, Zafeiriou. *ArcFace: Additive Angular Margin Loss for Deep Face Recognition.* CVPR, 2019. — arXiv:1801.07698
-- **[SOTA / protocol]** Musgrave, Belongie, Lim. *A Metric Learning Reality Check.* ECCV, 2020. — arXiv:2003.08505
-- **[SOTA]** Zhai, Wu. *Classification is a Strong Baseline for Deep Metric Learning.* BMVC, 2019. — arXiv:1811.12649
-- **[Theory]** Boudiaf, Rony, Ziko, Granger, Pedersoli, Piantanida, Ben Ayed. *A Unifying Mutual Information View of Metric Learning: Cross-Entropy vs. Pairwise Losses.* ECCV, 2020. — arXiv:2003.08983
-- **[Theory]** Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — arXiv:2005.10242
-- **[Ablation]** Roth, Milbich, Sinha, Gupta, Ommer, Cohen. *Revisiting Training Strategies and Generalization Performance in Deep Metric Learning.* ICML, 2020. — arXiv:2002.08473
-- **[Ablation]** Kornblith, Chen, Lee, Norouzi. *Why Do Better Loss Functions Lead to Less Transferable Features?* NeurIPS, 2021.
-- **[Related]** Khosla, Teterwak, Wang, Sarna, Tian, Isola, Maschinot, Liu, Krishnan. *Supervised Contrastive Learning.* NeurIPS, 2020. — arXiv:2004.11362
-- **[Related]** Kim, Kim, Cho, Kwak. *Proxy Anchor Loss for Deep Metric Learning.* CVPR, 2020. — arXiv:2003.13911
-- **[Related]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
-- **[Survey/benchmark]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
+- **[Foundational]** Schroff, Kalenichenko, Philbin. *FaceNet: A Unified Embedding for Face Recognition and Clustering.* CVPR, 2015. — [arXiv:1503.03832](https://arxiv.org/abs/1503.03832) — [DOI](https://doi.org/10.1109/cvpr.2015.7298682)
+- **[Foundational]** Deng, Guo, Xue, Zafeiriou. *ArcFace: Additive Angular Margin Loss for Deep Face Recognition.* CVPR, 2019. — [arXiv:1801.07698](https://arxiv.org/abs/1801.07698) — [DOI](https://doi.org/10.1109/cvpr.2019.00482)
+- **[SOTA / protocol]** Musgrave, Belongie, Lim. *A Metric Learning Reality Check.* ECCV, 2020. — [arXiv:2003.08505](https://arxiv.org/abs/2003.08505) — [DOI](https://doi.org/10.1007/978-3-030-58595-2_41)
+- **[SOTA]** Zhai, Wu. *Classification is a Strong Baseline for Deep Metric Learning.* BMVC, 2019. — [arXiv:1811.12649](https://arxiv.org/abs/1811.12649)
+- **[Theory]** Boudiaf, Rony, Ziko, Granger, Pedersoli, Piantanida, Ben Ayed. *A Unifying Mutual Information View of Metric Learning: Cross-Entropy vs. Pairwise Losses.* ECCV, 2020. — [arXiv:2003.08983](https://arxiv.org/abs/2003.08983) — [DOI](https://doi.org/10.1007/978-3-030-58539-6_33)
+- **[Theory]** Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Ablation]** Roth, Milbich, Sinha, Gupta, Ommer, Cohen. *Revisiting Training Strategies and Generalization Performance in Deep Metric Learning.* ICML, 2020. — [arXiv:2002.08473](https://arxiv.org/abs/2002.08473)
+- **[Ablation]** Kornblith, Chen, Lee, Norouzi. *Why Do Better Loss Functions Lead to Less Transferable Features?* NeurIPS, 2021 — [arXiv:2010.16402](https://arxiv.org/abs/2010.16402)
+- **[Related]** Khosla, Teterwak, Wang, Sarna, Tian, Isola, Maschinot, Liu, Krishnan. *Supervised Contrastive Learning.* NeurIPS, 2020. — [arXiv:2004.11362](https://arxiv.org/abs/2004.11362)
+- **[Related]** Kim, Kim, Cho, Kwak. *Proxy Anchor Loss for Deep Metric Learning.* CVPR, 2020. — [arXiv:2003.13911](https://arxiv.org/abs/2003.13911) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00330)
+- **[Related]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Survey/benchmark]** Muennighoff, Tazi, Magne, Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
 
 ## 10. Worked Example
 

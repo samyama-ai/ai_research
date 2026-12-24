@@ -4,10 +4,11 @@ title: "Softmax Bottleneck Under Very Large Vocabularies"
 topic: 01-tokenization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Softmax Bottleneck Under Very Large Vocabularies
@@ -85,6 +86,8 @@ Second obstruction: **cost asymmetry**. Lifting rank by $K$ multiplies the singl
 - **Multi-token and factorized heads.** Multi-token prediction heads (Meta, 2024) and low-rank/product-quantized output factorizations raise the effective number of distributions emitted per position; whether this changes the rank argument is unanalyzed. *(frontier — verify.)*
 - **Rank-degeneracy diagnostics for small LMs.** Inria Almanach (Godey et al.) continue the saturation line.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Finlayson et al. (2024) on *Logits of API-Protected LLMs Leak Proprietary Information* ([DOI](https://doi.org/10.52202/087200-0068)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three transformer decoders, $d=2048$, 24 layers, ~1.4B non-embedding parameters, BPE vocabulary $V=131072$, 100B tokens of a fixed public corpus, identical data order, untied output embeddings in all arms.
@@ -100,17 +103,19 @@ Second obstruction: **cost asymmetry**. Lifting rank by $K$ multiplies the singl
 
 ## 9. Key References
 
-- **[Foundational]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR 2018. — arXiv:1711.03953
+- **[Foundational]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR 2018. — [arXiv:1711.03953](https://arxiv.org/abs/1711.03953)
 - **[SOTA/efficiency]** Zhilin Yang, Thang Luong, Ruslan Salakhutdinov, Quoc V. Le. *Mixtape: Breaking the Softmax Bottleneck Efficiently.* NeurIPS 2019.
-- **[Theory]** David Demeter, Gregory Kimmel, Doug Downey. *Stolen Probability: A Structural Weakness of Neural Language Models.* ACL 2020.
-- **[Theory]** Andreas Grivas, Nikolay Bogoychev, Adam Lopez. *Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice.* ACL 2022.
-- **[Method]** Haw-Shiuan Chang, Andrew McCallum. *Softmax Bottleneck Makes Language Models Unable to Represent Multi-mode Word Distributions.* ACL 2022.
-- **[Method]** Sekitoshi Kanai, Yasuhiro Fujiwara, Yuki Yamanaka, Shuichi Adachi. *Sigsoftmax: Reanalysis of the Softmax Bottleneck.* NeurIPS 2018.
-- **[Method]** Octavian-Eugen Ganea, Sylvain Gelly, Gary Bécigneul, Aliaksei Severyn. *Breaking the Softmax Bottleneck via Learnable Monotonic Pointwise Non-linearities.* ICML 2019.
-- **[Empirical]** Nathan Godey, Éric de la Clergerie, Benoît Sagot. *Why do small language models underperform? Studying Language Model Saturation via the Softmax Bottleneck.* 2024.
-- **[Scaling]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024.
-- **[Systems]** Édouard Grave, Armand Joulin, Moustapha Cissé, David Grangier, Hervé Jégou. *Efficient Softmax Approximation for GPUs.* ICML 2017. — arXiv:1609.04309
-- **[Measurement]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO 2007.
+- **[Theory]** David Demeter, Gregory Kimmel, Doug Downey. *Stolen Probability: A Structural Weakness of Neural Language Models.* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.198)
+- **[Theory]** Andreas Grivas, Nikolay Bogoychev, Adam Lopez. *Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.465)
+- **[Method]** Haw-Shiuan Chang, Andrew McCallum. *Softmax Bottleneck Makes Language Models Unable to Represent Multi-mode Word Distributions.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.554)
+- **[Method]** Sekitoshi Kanai, Yasuhiro Fujiwara, Yuki Yamanaka, Shuichi Adachi. *Sigsoftmax: Reanalysis of the Softmax Bottleneck.* NeurIPS 2018 — [arXiv:1805.10829](https://arxiv.org/abs/1805.10829)
+- **[Method]** Octavian-Eugen Ganea, Sylvain Gelly, Gary Bécigneul, Aliaksei Severyn. *Breaking the Softmax Bottleneck via Learnable Monotonic Pointwise Non-linearities.* ICML 2019 — [arXiv:1902.08077](https://arxiv.org/abs/1902.08077)
+- **[Empirical]** Nathan Godey, Éric de la Clergerie, Benoît Sagot. *Why do small language models underperform? Studying Language Model Saturation via the Softmax Bottleneck.* 2024 — [arXiv:2404.07647](https://arxiv.org/abs/2404.07647)
+- **[Scaling]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3626)
+- **[Systems]** Édouard Grave, Armand Joulin, Moustapha Cissé, David Grangier, Hervé Jégou. *Efficient Softmax Approximation for GPUs.* ICML 2017. — [arXiv:1609.04309](https://arxiv.org/abs/1609.04309)
+- **[Measurement]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO 2007 — [DOI](https://doi.org/10.5281/zenodo.40328)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Matthew Finlayson, Xiang Ren, Swabha Swayamdipta. *Logits of API-Protected LLMs Leak Proprietary Information.* 2024. — [DOI](https://doi.org/10.52202/087200-0068)
 
 ## 10. Worked Example
 

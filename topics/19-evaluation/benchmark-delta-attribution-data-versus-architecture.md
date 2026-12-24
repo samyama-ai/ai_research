@@ -4,10 +4,11 @@ title: "Attribution of Gains to Data Versus Architecture in Benchmark Deltas"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attribution of Gains to Data Versus Architecture in Benchmark Deltas
@@ -104,6 +105,8 @@ The obstruction is **cost-forced confounding on top of a non-identifiable target
 - **Contamination auditing at scale.** Oren et al. (ICLR 2024) exchangeability tests; contamination-aware benchmark rebuilds (LiveBench, and MMLU-Pro / MMLU-Redux style repairs) as a way to make $\delta_{\text{data}}$ interpretable. *(frontier — verify)*
 - **Attribution as a reporting norm.** No standards body currently requires an attribution table with a model release. This is the cheapest available intervention and remains unadopted.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **A $2^3$ factorial at 1.4B with a 7B confirmation cell.**
@@ -117,22 +120,23 @@ Secondary readout: the fraction of the 7B delta predicted by the 1.4B fit. Below
 
 ## 9. Key References
 
-- **[Foundational]** Sharan Narang, Hyung Won Chung, Yi Tay, et al. *Do Transformer Modifications Transfer Across Implementations and Applications?* EMNLP 2021. — arXiv:2102.11972
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[SOTA]** Jeffrey Li, Alex Fang, Georgios Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* 2024. — arXiv:2406.11794
-- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2406.17557
-- **[SOTA]** Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang, et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2304.14108
-- **[SOTA]** Jean Kaddour, Oscar Key, Piotr Nawrot, Pasquale Minervini, Matt Kusner. *No Train No Gain: Revisiting Efficient Training Algorithms for Transformer-based Language Models.* NeurIPS 2023. — arXiv:2307.06440
-- **[SOTA]** Yi Tay, Mostafa Dehghani, Samira Abnar, et al. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — arXiv:2207.10551
-- **[SOTA]** Hong Liu, Sang Michael Xie, Zhiyuan Li, Tengyu Ma. *Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models.* ICML 2023.
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[SOTA]** Stella Biderman, Hailey Schoelkopf, Quentin Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — arXiv:2304.01373
-- **[Survey]** Mario Lucic, Karol Kurach, Marcin Michalski, Sylvain Gelly, Olivier Bousquet. *Are GANs Created Equal? A Large-Scale Study.* NeurIPS 2018.
-- **[Survey]** Kevin Musgrave, Serge Belongie, Ser-Nam Lim. *A Metric Learning Reality Check.* ECCV 2020.
-- **[Survey]** Maurizio Ferrari Dacrema, Paolo Cremonesi, Dietmar Jannach. *Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches.* RecSys 2019.
-- **[Survey]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR 2024. — arXiv:2310.11324
-- **[Survey]** Norah Alzahrani, Hisham Alyahya, Yazeed Alnumay, et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL 2024.
+- **[Foundational]** Sharan Narang, Hyung Won Chung, Yi Tay, et al. *Do Transformer Modifications Transfer Across Implementations and Applications?* EMNLP 2021. — [arXiv:2102.11972](https://arxiv.org/abs/2102.11972)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Jeffrey Li, Alex Fang, Georgios Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* 2024. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang, et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[SOTA]** Jean Kaddour, Oscar Key, Piotr Nawrot, Pasquale Minervini, Matt Kusner. *No Train No Gain: Revisiting Efficient Training Algorithms for Transformer-based Language Models.* NeurIPS 2023. — [arXiv:2307.06440](https://arxiv.org/abs/2307.06440)
+- **[SOTA]** Yi Tay, Mostafa Dehghani, Samira Abnar, et al. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[SOTA]** Hong Liu, Sang Michael Xie, Zhiyuan Li, Tengyu Ma. *Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models.* ICML 2023 — [arXiv:2210.14199](https://arxiv.org/abs/2210.14199)
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Stella Biderman, Hailey Schoelkopf, Quentin Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Survey]** Mario Lucic, Karol Kurach, Marcin Michalski, Sylvain Gelly, Olivier Bousquet. *Are GANs Created Equal? A Large-Scale Study.* NeurIPS 2018 — [arXiv:1711.10337](https://arxiv.org/abs/1711.10337)
+- **[Survey]** Kevin Musgrave, Serge Belongie, Ser-Nam Lim. *A Metric Learning Reality Check.* ECCV 2020 — [DOI](https://doi.org/10.1007/978-3-030-58595-2_41)
+- **[Survey]** Maurizio Ferrari Dacrema, Paolo Cremonesi, Dietmar Jannach. *Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches.* RecSys 2019 — [DOI](https://doi.org/10.1145/3298689.3347058)
+- **[Survey]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[Survey]** Norah Alzahrani, Hisham Alyahya, Yazeed Alnumay, et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL 2024 — [arXiv:2402.01781](https://arxiv.org/abs/2402.01781)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

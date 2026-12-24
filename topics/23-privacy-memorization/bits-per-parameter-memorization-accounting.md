@@ -4,10 +4,11 @@ title: "Bits-of-Memorization Accounting per Model Parameter"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bits-of-Memorization Accounting per Model Parameter
@@ -119,18 +120,18 @@ Cost estimate: $\sim$10$^3$ A100-days total, dominated by arms 1 and 2.
 
 ## 9. Key References
 
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Foundational]** Gavin Brown, Mark Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *When is memorization of irrelevant training data necessary for high-accuracy learning?* STOC, 2021. — arXiv:2012.06421
-- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* arXiv preprint, 2024. — arXiv:2404.05405
-- **[SOTA]** John X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar. *How much do language models memorize?* arXiv preprint, 2025. *(identifier omitted — verify before citing)*
-- **[SOTA]** Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* arXiv preprint, 2023. — arXiv:2311.17035
-- **[Method]** Avi Schwarzschild, Zhili Feng, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter. *Rethinking LLM Memorization through the Lens of Adversarial Compression.* NeurIPS, 2024. — arXiv:2404.15146
-- **[Method]** Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — arXiv:2112.12938
-- **[Empirical]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — arXiv:2008.03703
-- **[Survey]** Valentin Hartmann et al. *SoK: Memorization in General-Purpose Large Language Models.* arXiv preprint, 2023. *(identifier omitted — verify)*
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Gavin Brown, Mark Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *When is memorization of irrelevant training data necessary for high-accuracy learning?* STOC, 2021. — [arXiv:2012.06421](https://arxiv.org/abs/2012.06421) — [DOI](https://doi.org/10.1145/3406325.3451131)
+- **[Foundational]** Nicholas Carlini et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* arXiv preprint, 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[SOTA]** John X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar. *How much do language models memorize?* arXiv preprint, 2025. *(identifier omitted — verify before citing)* — [arXiv:2505.24832](https://arxiv.org/abs/2505.24832)
+- **[SOTA]** Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* arXiv preprint, 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[Method]** Avi Schwarzschild, Zhili Feng, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter. *Rethinking LLM Memorization through the Lens of Adversarial Compression.* NeurIPS, 2024. — [arXiv:2404.15146](https://arxiv.org/abs/2404.15146) — [DOI](https://doi.org/10.52202/079017-1790)
+- **[Method]** Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — [arXiv:2112.12938](https://arxiv.org/abs/2112.12938) — [DOI](https://doi.org/10.52202/075280-1708)
+- **[Empirical]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[Survey]** Valentin Hartmann et al. *SoK: Memorization in General-Purpose Large Language Models.* arXiv preprint, 2023. *(identifier omitted — verify)* — [arXiv:2310.18362](https://arxiv.org/abs/2310.18362)
 
 ## 10. Worked Example
 

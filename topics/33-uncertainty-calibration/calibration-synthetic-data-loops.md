@@ -4,10 +4,11 @@ title: "Calibration Under Self-Training and Synthetic Data Loops"
 topic: 33-uncertainty-calibration
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Under Self-Training and Synthetic Data Loops
@@ -87,6 +88,8 @@ Plus a cost floor: an $N$-generation chain at 7B costs $N$ full pretraining or f
 - **Hallucination-as-miscalibration** — Kalai and Vempala's 2025 argument that evaluation scoring which penalizes abstention trains overconfidence. This is the mechanism most likely to compound across generations: if generation $t$'s outputs are filtered by a scorer that rewards guessing, generation $t+1$ inherits the guess-rather-than-abstain prior. *(frontier — verify)*
 - **Provenance and watermarking** as an experimental control — labeling synthetic fraction in real corpora so $\alpha$ becomes observable rather than assumed.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pythia-1.4B or Llama-3.2-1B as $M_0$. Five generations. Task: 4-way multiple choice over a held-out probe of 20k questions (ARC-Challenge + MMLU subsets, decontaminated by 13-gram overlap against every $\mathcal{D}_t$). Each generation: fine-tune on 2B tokens. Total ≈ 4 arms × 5 generations × 1 GPU-week ≈ 20 GPU-weeks on 8×A100.
@@ -103,20 +106,22 @@ All arms matched on token count and optimizer steps. Log per generation: accurac
 
 ## 9. Key References
 
-- **[Foundational]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[SOTA]** Matthias Gerstgrasser, Rylan Schaeffer, Apratim Dey, Rafael Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* 2024. — arXiv:2404.01413
-- **[SOTA]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, François Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — arXiv:2402.07043
-- **[SOTA]** Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, Richard G. Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR, 2024. — arXiv:2307.01850
-- **[SOTA]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[Method]** Quentin Bertrand, Avishek Joey Bose, Alexandre Duplessis, Marco Jiralerspong, Gauthier Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR, 2024.
-- **[Method]** Damien Ferbach, Quentin Bertrand, Avishek Joey Bose, Gauthier Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS, 2024.
-- **[Method]** Eric Zelikman, Yuhuai Wu, Jesse Mu, Noah D. Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS, 2022. — arXiv:2203.14465
-- **[Empirical]** Saurav Kadavath, Tom Conerly, Amanda Askell, et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Empirical]** Katherine Tian, Eric Mitchell, Allan Zhou, Archit Sharma, et al. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023.
-- **[Empirical]** OpenAI. *GPT-4 Technical Report.* 2023. — arXiv:2303.08774 (MMLU ECE 0.007 pre-training vs. 0.074 post-RLHF)
-- **[Survey]** Anastasios N. Angelopoulos, Stephen Bates. *Conformal Prediction: A Gentle Introduction.* Foundations and Trends in Machine Learning, 2023.
-- **[Related]** Yanzhu Guo, Guokan Shang, Michalis Vazirgiannis, Chloé Clavel. *The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text.* Findings of NAACL, 2024.
+- **[Foundational]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[SOTA]** Matthias Gerstgrasser, Rylan Schaeffer, Apratim Dey, Rafael Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, François Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[SOTA]** Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, Richard G. Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR, 2024. — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850)
+- **[SOTA]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Method]** Quentin Bertrand, Avishek Joey Bose, Alexandre Duplessis, Marco Jiralerspong, Gauthier Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR, 2024 — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429)
+- **[Method]** Damien Ferbach, Quentin Bertrand, Avishek Joey Bose, Gauthier Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3256)
+- **[Method]** Eric Zelikman, Yuhuai Wu, Jesse Mu, Noah D. Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS, 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[Empirical]** Saurav Kadavath, Tom Conerly, Amanda Askell, et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Empirical]** Katherine Tian, Eric Mitchell, Allan Zhou, Archit Sharma, et al. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023 — [arXiv:2305.14975](https://arxiv.org/abs/2305.14975)
+- **[Empirical]** OpenAI. *GPT-4 Technical Report.* 2023. — [arXiv:2303.08774](https://arxiv.org/abs/2303.08774) (MMLU ECE 0.007 pre-training vs. 0.074 post-RLHF) — [DOI](https://doi.org/10.4230/lipics.cosit.2024.11)
+- **[Survey]** Anastasios N. Angelopoulos, Stephen Bates. *Conformal Prediction: A Gentle Introduction.* Foundations and Trends in Machine Learning, 2023 — [DOI](https://doi.org/10.1561/2200000101)
+- **[Related]** Yanzhu Guo, Guokan Shang, Michalis Vazirgiannis, Chloé Clavel. *The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text.* Findings of NAACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-naacl.228)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Binding Problem for Attributes and Objects"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Binding Problem for Attributes and Objects
@@ -101,6 +102,8 @@ Scales: all above are $10^2$–$10^4$ evaluation items on public checkpoints (CL
 - **Mechanistic localisation** — attention-head-level circuits for attribute routing in VLM decoders; claims of identified "binding heads" exist but reproduction across model families is thin *(frontier — verify)*.
 - **Generation-side control** — layout-conditioned and attention-regularised diffusion; strong on 2-object prompts, unevaluated as a capacity curve.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tong et al. (2024) on *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00914)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is attribute binding a capacity limit that scales away, or a representational-format failure invariant to scale?
@@ -117,17 +120,18 @@ Scales: all above are $10^2$–$10^4$ evaluation items on public checkpoints (CL
 
 ## 9. Key References
 
-- **[Foundational]** Anne Treisman, Garry Gelade. *A feature-integration theory of attention.* Cognitive Psychology, 1980.
-- **[Foundational]** Klaus Greff, Sjoerd van Steenkiste, Jürgen Schmidhuber. *On the binding problem in artificial neural networks.* 2020. — arXiv:2012.05208
-- **[Foundational]** Tristan Thrush, Ryan Jiang, Max Bartolo, Amanpreet Singh, Adina Williams, Douwe Kiela, Candace Ross. *Winoground: Probing vision and language models for visio-linguistic compositionality.* CVPR, 2022.
-- **[SOTA]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and why vision-language models behave like bags-of-words, and what to do about it?* ICLR, 2023.
-- **[SOTA]** Cheng-Yu Hsieh, Jieyu Zhang, Zixian Ma, Aniruddha Kembhavi, Ranjay Krishna. *SugarCrepe: Fixing hackable benchmarks for vision-language compositionality.* NeurIPS Datasets and Benchmarks, 2023.
-- **[SOTA]** Declan Campbell, Sunayana Rane, Tyler Giallanza, Nicolò De Sabbata, Kia Ghods, Amogh Joshi, Alexander Ku, Steven Frankland, Thomas Griffiths, Jonathan Cohen, Taylor Webb. *Understanding the limits of vision language models through the lens of the binding problem.* NeurIPS, 2024.
-- **[Analysis]** Anuj Diwan, Layne Berry, Eunsol Choi, David Harwath, Kyle Mahowald. *Why is Winoground hard? Investigating failures in visuolinguistic compositionality.* EMNLP, 2022.
-- **[Analysis]** Martha Lewis, Nihal Nayak, Peilin Yu, Qinan Yu, Jack Merullo, Stephen Bach, Ellie Pavlick. *Does CLIP bind concepts? Probing compositionality in large image models.* EACL Findings, 2024.
-- **[Method]** Hila Chefer, Yuval Alaluf, Yael Vinker, Lior Wolf, Daniel Cohen-Or. *Attend-and-Excite: Attention-based semantic guidance for text-to-image diffusion models.* SIGGRAPH / ACM TOG, 2023.
+- **[Foundational]** Anne Treisman, Garry Gelade. *A feature-integration theory of attention.* Cognitive Psychology, 1980 — [DOI](https://doi.org/10.1016/0010-0285(80)90005-5)
+- **[Foundational]** Klaus Greff, Sjoerd van Steenkiste, Jürgen Schmidhuber. *On the binding problem in artificial neural networks.* 2020. — [arXiv:2012.05208](https://arxiv.org/abs/2012.05208)
+- **[Foundational]** Tristan Thrush, Ryan Jiang, Max Bartolo, Amanpreet Singh, Adina Williams, Douwe Kiela, Candace Ross. *Winoground: Probing vision and language models for visio-linguistic compositionality.* CVPR, 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[SOTA]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and why vision-language models behave like bags-of-words, and what to do about it?* ICLR, 2023 — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[SOTA]** Cheng-Yu Hsieh, Jieyu Zhang, Zixian Ma, Aniruddha Kembhavi, Ranjay Krishna. *SugarCrepe: Fixing hackable benchmarks for vision-language compositionality.* NeurIPS Datasets and Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-1355)
+- **[SOTA]** Declan Campbell, Sunayana Rane, Tyler Giallanza, Nicolò De Sabbata, Kia Ghods, Amogh Joshi, Alexander Ku, Steven Frankland, Thomas Griffiths, Jonathan Cohen, Taylor Webb. *Understanding the limits of vision language models through the lens of the binding problem.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3604)
+- **[Analysis]** Anuj Diwan, Layne Berry, Eunsol Choi, David Harwath, Kyle Mahowald. *Why is Winoground hard? Investigating failures in visuolinguistic compositionality.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.143)
+- **[Analysis]** Martha Lewis, Nihal Nayak, Peilin Yu, Qinan Yu, Jack Merullo, Stephen Bach, Ellie Pavlick. *Does CLIP bind concepts? Probing compositionality in large image models.* EACL Findings, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-eacl.101)
+- **[Method]** Hila Chefer, Yuval Alaluf, Yael Vinker, Lior Wolf, Daniel Cohen-Or. *Attend-and-Excite: Attention-based semantic guidance for text-to-image diffusion models.* SIGGRAPH / ACM TOG, 2023 — [DOI](https://doi.org/10.1145/3592116)
 - **[Benchmark]** Kaiyi Huang, Kaiyue Sun, Enze Xie, Zhenguo Li, Xihui Liu. *T2I-CompBench: A comprehensive benchmark for open-world compositional text-to-image generation.* NeurIPS, 2023.
-- **[Architecture]** Francesco Locatello et al. *Object-centric learning with slot attention.* NeurIPS, 2020. — arXiv:2006.15055
+- **[Architecture]** Francesco Locatello et al. *Object-centric learning with slot attention.* NeurIPS, 2020. — [arXiv:2006.15055](https://arxiv.org/abs/2006.15055)
+- **[SOTA]** Shengbang Tong, Zhuang Liu, et al.. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
 
 ## 10. Worked Example
 

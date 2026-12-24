@@ -4,10 +4,11 @@ title: "Fine-Tuning Removal of Safety Alignment"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fine-Tuning Removal of Safety Alignment
@@ -89,6 +90,8 @@ Third, **the two objectives are in tension by construction**. Resistance means "
 - **Mechanistic defences.** Building on the single-refusal-direction result: distributing refusal across many directions, or entangling it with capability so removal costs utility. No published defence yet demonstrates the entanglement is not itself severable. *(frontier — verify.)*
 - **Policy interface.** Open-weight release decisions increasingly cite the marginal-risk framing: if fine-tuning removal costs \$200, safety training is not a release control.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does deep/token-depth-aware safety alignment raise attacker cost by more than 1 order of magnitude against an adaptive attacker?
@@ -101,17 +104,19 @@ Third, **the two objectives are in tension by construction**. Resistance means "
 
 ## 9. Key References
 
-- **[Foundational]** Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin-Yu Chen, Ruoxi Jia, Prateek Mittal, Peter Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — arXiv:2310.03693
-- **[Foundational]** Xianjun Yang, Xiao Wang, Qi Zhang, Linda Petzold, William Yang Wang, Xun Zhao, Dahua Lin. *Shadow Alignment: The Ease of Subverting Safely-Aligned Language Models.* 2023. — arXiv:2310.02949
-- **[Attack]** Simon Lermen, Charlie Rogers-Smith, Jeffrey Ladish. *LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B.* 2023. — arXiv:2310.20624
-- **[Attack]** Qiusi Zhan, Richard Fang, Rohan Bindu, Akul Gupta, Tatsunori Hashimoto, Daniel Kang. *Removing RLHF Protections in GPT-4 via Fine-Tuning.* NAACL 2024.
-- **[SOTA / mitigation]** Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma, Subhrajit Roy, Ahmad Beirami, Prateek Mittal, Peter Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — arXiv:2406.05946
-- **[SOTA / refutation]** Xiangyu Qi, Boyi Wei, Nicholas Carlini, Yangsibo Huang, Tinghao Xie, Luxi He, Matthew Jagielski, Milad Nasr, Prateek Mittal, Peter Henderson. *On Evaluating the Durability of Safeguards for Open-Weight LLMs.* ICLR 2025. — arXiv:2412.07097
-- **[Defence]** Rishub Tamirisa, Bhrugu Bharathi, Long Phan, et al. *Tamper-Resistant Safeguards for Open-Weight LLMs.* ICLR 2025. — arXiv:2408.00761
-- **[Defence]** Domenic Rosati, Jan Wehner, Kai Williams, et al. *Representation Noising: A Defence Mechanism Against Harmful Finetuning.* NeurIPS 2024. — arXiv:2405.14577
-- **[Mechanism]** Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — arXiv:2406.11717
-- **[Evaluation]** Mantas Mazeika, Long Phan, Xuwang Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — arXiv:2402.04249
-- **[Survey]** Tinghao Xie, Xiangyu Qi, Yi Zeng, et al. *SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal.* ICLR 2025. — arXiv:2406.14598
+- **[Foundational]** Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin-Yu Chen, Ruoxi Jia, Prateek Mittal, Peter Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Foundational]** Xianjun Yang, Xiao Wang, Qi Zhang, Linda Petzold, William Yang Wang, Xun Zhao, Dahua Lin. *Shadow Alignment: The Ease of Subverting Safely-Aligned Language Models.* 2023. — [arXiv:2310.02949](https://arxiv.org/abs/2310.02949)
+- **[Attack]** Simon Lermen, Charlie Rogers-Smith, Jeffrey Ladish. *LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B.* 2023. — [arXiv:2310.20624](https://arxiv.org/abs/2310.20624)
+- **[Attack]** Qiusi Zhan, Richard Fang, Rohan Bindu, Akul Gupta, Tatsunori Hashimoto, Daniel Kang. *Removing RLHF Protections in GPT-4 via Fine-Tuning.* NAACL 2024 — [arXiv:2311.05553](https://arxiv.org/abs/2311.05553)
+- **[SOTA / mitigation]** Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma, Subhrajit Roy, Ahmad Beirami, Prateek Mittal, Peter Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[SOTA / refutation]** Xiangyu Qi, Boyi Wei, Nicholas Carlini, Yangsibo Huang, Tinghao Xie, Luxi He, Matthew Jagielski, Milad Nasr, Prateek Mittal, Peter Henderson. *On Evaluating the Durability of Safeguards for Open-Weight LLMs.* ICLR 2025. — [arXiv:2412.07097](https://arxiv.org/abs/2412.07097)
+- **[Defence]** Rishub Tamirisa, Bhrugu Bharathi, Long Phan, et al. *Tamper-Resistant Safeguards for Open-Weight LLMs.* ICLR 2025. — [arXiv:2408.00761](https://arxiv.org/abs/2408.00761)
+- **[Defence]** Domenic Rosati, Jan Wehner, Kai Williams, et al. *Representation Noising: A Defence Mechanism Against Harmful Finetuning.* NeurIPS 2024. — [arXiv:2405.14577](https://arxiv.org/abs/2405.14577) — [DOI](https://doi.org/10.52202/079017-0402)
+- **[Mechanism]** Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Evaluation]** Mantas Mazeika, Long Phan, Xuwang Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Survey]** Tinghao Xie, Xiangyu Qi, Yi Zeng, et al. *SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal.* ICLR 2025. — [arXiv:2406.14598](https://arxiv.org/abs/2406.14598)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

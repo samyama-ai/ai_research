@@ -4,10 +4,11 @@ title: "Optimal Data Ordering and Curriculum"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Data Ordering and Curriculum
@@ -88,6 +89,8 @@ Third: **the proxy-transfer assumption is unverified**. Difficulty scores are ch
 - **Permutation theory** — De Sa's group (Cornell) on GraB and online gradient balancing; Papailiopoulos's group (Wisconsin) on permutation lower bounds.
 - **Continual/sequential pretraining**, where ordering is unavoidable and forgetting is the measured quantity (Ibrahim et al., TMLR 2024).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *DataComp-LM: In search of the next generation of training sets for language models* ([DOI](https://doi.org/10.52202/079017-0455)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does ordering, with the run-level marginal held exactly fixed, beat random reshuffling at 1B scale?
@@ -99,22 +102,23 @@ Third: **the proxy-transfer assumption is unverified**. Difficulty scores are ch
 
 ## 9. Key References
 
-- **[Foundational]** Yoshua Bengio, Jérôme Louradour, Ronan Collobert, Jason Weston. *Curriculum Learning.* ICML, 2009.
-- **[Foundational]** Jeffrey L. Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993.
-- **[SOTA — negative result]** Xiaoxia Wu, Ethan Dyer, Behnam Neyshabur. *When Do Curriculum Learning Algorithms Work?* ICLR, 2021. — arXiv:2012.03107
-- **[Theory]** Mert Gürbüzbalaban, Asuman Ozdaglar, Pablo A. Parrilo. *Why random reshuffling beats stochastic gradient descent.* Mathematical Programming, 2021.
-- **[Theory]** Konstantin Mishchenko, Ahmed Khaled, Peter Richtárik. *Random Reshuffling: Simple Analysis with Vast Improvements.* NeurIPS, 2020. — arXiv:2006.05988
-- **[Theory]** Yucheng Lu, Wentao Guo, Christopher De Sa. *GraB: Finding Provably Better Data Permutations than Random Reshuffling.* NeurIPS, 2022. — arXiv:2205.10733
-- **[Theory]** Shashank Rajput, Kangwook Lee, Dimitris Papailiopoulos. *Permutation-Based SGD: Is Random Optimal?* ICLR, 2022.
-- **[Theory]** Itay Safran, Ohad Shamir. *How Good is SGD with Random Shuffling?* COLT, 2020.
-- **[SOTA — mixture]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, Nan Du, Hanxiao Liu, Yifeng Lu, Percy Liang, Quoc V. Le, Tengyu Ma, Adams Wei Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[SOTA — selection]** Zhenghao Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024. — arXiv:2404.07965
-- **[Empirical]** Mansheej Paul, Surya Ganguli, Gintare Karolina Dziugaite. *Deep Learning on a Data Diet: Finding Important Examples Early in Training.* NeurIPS, 2021. — arXiv:2107.07075
-- **[Empirical]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS, 2022. — arXiv:2206.14486
-- **[Empirical]** Mariya Toneva, Alessandro Sordoni, Remi Tachet des Combes, Adam Trischler, Yoshua Bengio, Geoffrey J. Gordon. *An Empirical Study of Example Forgetting during Deep Neural Network Learning.* ICLR, 2019.
-- **[Empirical]** Cody Blakeney, Mansheej Paul, Brett W. Larsen, Sean Owen, Jonathan Frankle. *Does your data spark joy? Performance gains from domain upsampling at the end of training.* COLM, 2024. — arXiv:2406.03476
-- **[Survey]** Petru Soviany, Radu Tudor Ionescu, Paolo Rota, Nicu Sebe. *Curriculum Learning: A Survey.* International Journal of Computer Vision, 2022. — arXiv:2101.10382
-- **[Survey]** Xin Wang, Yudong Chen, Wenwu Zhu. *A Survey on Curriculum Learning.* IEEE TPAMI, 2021.
+- **[Foundational]** Yoshua Bengio, Jérôme Louradour, Ronan Collobert, Jason Weston. *Curriculum Learning.* ICML, 2009 — [DOI](https://doi.org/10.1145/1553374.1553380)
+- **[Foundational]** Jeffrey L. Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993 — [DOI](https://doi.org/10.1016/0010-0277(93)90058-4)
+- **[SOTA — negative result]** Xiaoxia Wu, Ethan Dyer, Behnam Neyshabur. *When Do Curriculum Learning Algorithms Work?* ICLR, 2021. — [arXiv:2012.03107](https://arxiv.org/abs/2012.03107)
+- **[Theory]** Mert Gürbüzbalaban, Asuman Ozdaglar, Pablo A. Parrilo. *Why random reshuffling beats stochastic gradient descent.* Mathematical Programming, 2021 — [DOI](https://doi.org/10.1007/s10107-019-01440-w)
+- **[Theory]** Konstantin Mishchenko, Ahmed Khaled, Peter Richtárik. *Random Reshuffling: Simple Analysis with Vast Improvements.* NeurIPS, 2020. — [arXiv:2006.05988](https://arxiv.org/abs/2006.05988)
+- **[Theory]** Yucheng Lu, Wentao Guo, Christopher De Sa. *GraB: Finding Provably Better Data Permutations than Random Reshuffling.* NeurIPS, 2022. — [arXiv:2205.10733](https://arxiv.org/abs/2205.10733) — [DOI](https://doi.org/10.52202/068431-0652)
+- **[Theory]** Shashank Rajput, Kangwook Lee, Dimitris Papailiopoulos. *Permutation-Based SGD: Is Random Optimal?* ICLR, 2022 — [arXiv:2102.09718](https://arxiv.org/abs/2102.09718)
+- **[Theory]** Itay Safran, Ohad Shamir. *How Good is SGD with Random Shuffling?* COLT, 2020 — [arXiv:1908.00045](https://arxiv.org/abs/1908.00045)
+- **[SOTA — mixture]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, Nan Du, Hanxiao Liu, Yifeng Lu, Percy Liang, Quoc V. Le, Tengyu Ma, Adams Wei Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA — selection]** Zhenghao Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024. — [arXiv:2404.07965](https://arxiv.org/abs/2404.07965)
+- **[Empirical]** Mansheej Paul, Surya Ganguli, Gintare Karolina Dziugaite. *Deep Learning on a Data Diet: Finding Important Examples Early in Training.* NeurIPS, 2021. — [arXiv:2107.07075](https://arxiv.org/abs/2107.07075)
+- **[Empirical]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS, 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Empirical]** Mariya Toneva, Alessandro Sordoni, Remi Tachet des Combes, Adam Trischler, Yoshua Bengio, Geoffrey J. Gordon. *An Empirical Study of Example Forgetting during Deep Neural Network Learning.* ICLR, 2019 — [arXiv:1812.05159](https://arxiv.org/abs/1812.05159)
+- **[Empirical]** Cody Blakeney, Mansheej Paul, Brett W. Larsen, Sean Owen, Jonathan Frankle. *Does your data spark joy? Performance gains from domain upsampling at the end of training.* COLM, 2024. — [arXiv:2406.03476](https://arxiv.org/abs/2406.03476)
+- **[Survey]** Petru Soviany, Radu Tudor Ionescu, Paolo Rota, Nicu Sebe. *Curriculum Learning: A Survey.* International Journal of Computer Vision, 2022. — [arXiv:2101.10382](https://arxiv.org/abs/2101.10382) — [DOI](https://doi.org/10.1007/s11263-022-01611-x)
+- **[Survey]** Xin Wang, Yudong Chen, Wenwu Zhu. *A Survey on Curriculum Learning.* IEEE TPAMI, 2021 — [DOI](https://doi.org/10.1109/tpami.2021.3069908)
+- **[SOTA]** Jeffrey Ji-Peng Li, Alex Fang, et al.. *DataComp-LM: In search of the next generation of training sets for language models.* 2024. — [DOI](https://doi.org/10.52202/079017-0455)
 
 ## 10. Worked Example
 

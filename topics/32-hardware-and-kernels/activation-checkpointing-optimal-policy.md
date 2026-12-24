@@ -4,10 +4,11 @@ title: "Optimal Recomputation-Versus-Memory Tradeoff in Activation Checkpointing
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Recomputation-Versus-Memory Tradeoff in Activation Checkpointing
@@ -100,6 +101,8 @@ Add compute cost as a secondary obstruction: the ILP has $O(n^2)$ binary variabl
 - **Joint recompute + offload + sharding.** Beaumont et al. and follow-ons on combining rematerialization with CPU/NVMe offloading; with HBM3e capacity rising and NVLink/PCIe bandwidth not keeping pace, the crossover point between "recompute" and "fetch from host" is moving. *(frontier — verify)*
 - **Long-context regimes.** With sequence parallelism and ring/context parallelism, activation memory scales with $S/P$ and communication competes with recompute for the same overlap slots; the correct objective becomes a scheduling problem with a critical path, not a knapsack. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** How much step time do deployed heuristics leave on the table versus the exact optimum, at LLM scale, on the post-fusion graph?
@@ -117,14 +120,15 @@ Add compute cost as a secondary obstruction: the ILP has $O(n^2)$ binary variabl
 ## 9. Key References
 
 - **[Foundational]** Andreas Griewank, Andrea Walther. *Algorithm 799: revolve — an implementation of checkpointing for the reverse or adjoint mode of computational differentiation.* ACM Transactions on Mathematical Software, 26(1), 2000.
-- **[Foundational]** Tianqi Chen, Bing Xu, Chiyuan Zhang, Carlos Guestrin. *Training Deep Nets with Sublinear Memory Cost.* 2016. — arXiv:1604.06174
-- **[SOTA/theory]** Paras Jain, Ajay Jain, Aniruddha Nrusimha, Amir Gholami, Pieter Abbeel, Kurt Keutzer, Ion Stoica, Joseph E. Gonzalez. *Checkmate: Breaking the Memory Wall with Optimal Tensor Rematerialization.* MLSys 2020. — arXiv:1910.02653
-- **[SOTA/theory]** Olivier Beaumont, Lionel Eyraud-Dubois, Julien Herrmann, Alexis Joly, Alena Shilova. *Optimal checkpointing for heterogeneous chains: how to train deep neural networks with limited memory.* NeurIPS 2019.
-- **[SOTA/systems]** Vijay Korthikanti, Jared Casper, Sangkug Lym, Lawrence McAfee, Michael Andersch, Mohammad Shoeybi, Bryan Catanzaro. *Reducing Activation Recomputation in Large Transformer Models.* MLSys 2023. — arXiv:2205.05198
-- **[SOTA/systems]** Marisa Kirisame, Steven Lyubomirsky, Altan Haan, Jennifer Brennan, Mike He, Jared Roesch, Tianqi Chen, Zachary Tatlock. *Dynamic Tensor Rematerialization.* ICLR 2021. — arXiv:2006.09616
-- **[Related]** Aashaka Shah, Chao-Yuan Wu, Jayashree Mohan, Vijay Chidambaram, Philipp Krähenbühl. *MONeT: Memory Optimization for Deep Networks.* ICLR 2021. — arXiv:2010.14501
-- **[Related]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS 2022. — arXiv:2205.14135
-- **[Related]** Mitsuru Kusumoto, Takuya Inoue, Gentaro Watanabe, Takuya Akiba, Masanori Koyama. *A Graph Theoretic Framework of Recomputation Algorithms for Memory-Efficient Backpropagation.* NeurIPS 2019.
+- **[Foundational]** Tianqi Chen, Bing Xu, Chiyuan Zhang, Carlos Guestrin. *Training Deep Nets with Sublinear Memory Cost.* 2016. — [arXiv:1604.06174](https://arxiv.org/abs/1604.06174)
+- **[SOTA/theory]** Paras Jain, Ajay Jain, Aniruddha Nrusimha, Amir Gholami, Pieter Abbeel, Kurt Keutzer, Ion Stoica, Joseph E. Gonzalez. *Checkmate: Breaking the Memory Wall with Optimal Tensor Rematerialization.* MLSys 2020. — [arXiv:1910.02653](https://arxiv.org/abs/1910.02653)
+- **[SOTA/theory]** Olivier Beaumont, Lionel Eyraud-Dubois, Julien Herrmann, Alexis Joly, Alena Shilova. *Optimal checkpointing for heterogeneous chains: how to train deep neural networks with limited memory.* NeurIPS 2019 — [arXiv:1911.13214](https://arxiv.org/abs/1911.13214)
+- **[SOTA/systems]** Vijay Korthikanti, Jared Casper, Sangkug Lym, Lawrence McAfee, Michael Andersch, Mohammad Shoeybi, Bryan Catanzaro. *Reducing Activation Recomputation in Large Transformer Models.* MLSys 2023. — [arXiv:2205.05198](https://arxiv.org/abs/2205.05198)
+- **[SOTA/systems]** Marisa Kirisame, Steven Lyubomirsky, Altan Haan, Jennifer Brennan, Mike He, Jared Roesch, Tianqi Chen, Zachary Tatlock. *Dynamic Tensor Rematerialization.* ICLR 2021. — [arXiv:2006.09616](https://arxiv.org/abs/2006.09616)
+- **[Related]** Aashaka Shah, Chao-Yuan Wu, Jayashree Mohan, Vijay Chidambaram, Philipp Krähenbühl. *MONeT: Memory Optimization for Deep Networks.* ICLR 2021. — [arXiv:2010.14501](https://arxiv.org/abs/2010.14501)
+- **[Related]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[Related]** Mitsuru Kusumoto, Takuya Inoue, Gentaro Watanabe, Takuya Akiba, Masanori Koyama. *A Graph Theoretic Framework of Recomputation Algorithms for Memory-Efficient Backpropagation.* NeurIPS 2019 — [arXiv:1905.11722](https://arxiv.org/abs/1905.11722)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

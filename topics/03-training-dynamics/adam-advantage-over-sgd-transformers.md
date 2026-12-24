@@ -4,10 +4,11 @@ title: "Adam's Advantage over SGD on Transformers"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adam's Advantage over SGD on Transformers
@@ -114,17 +115,17 @@ at 30B tokens. If arm 3 gives $R \ge 0.9$, the mechanism is block-level curvatur
 
 ## 9. Key References
 
-- **[Foundational]** Diederik P. Kingma, Jimmy Ba. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — arXiv:1412.6980
-- **[Foundational]** Ashia C. Wilson, Rebecca Roelofs, Mitchell Stern, Nathan Srebro, Benjamin Recht. *The Marginal Value of Adaptive Gradient Methods in Machine Learning.* NeurIPS, 2017. — arXiv:1705.08292
-- **[Foundational]** Sashank J. Reddi, Satyen Kale, Sanjiv Kumar. *On the Convergence of Adam and Beyond.* ICLR, 2018.
-- **[SOTA]** Jingzhao Zhang, Sai Praneeth Karimireddy, Andreas Veit, Seungyeon Kim, Sashank Reddi, Sanjiv Kumar, Suvrit Sra. *Why are Adaptive Methods Good for Attention Models?* NeurIPS, 2020.
-- **[SOTA]** Frederik Kunstner, Jacques Chen, Jonathan Wilder Lavington, Mark Schmidt. *Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, But Sign Descent Might Be.* ICLR, 2023. — arXiv:2304.13960
-- **[SOTA]** Frederik Kunstner, Robin Yadav, Alan Milligan, Mark Schmidt, Alberto Bietti. *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models.* NeurIPS, 2024. — arXiv:2402.19449
-- **[SOTA]** Yushun Zhang, Congliang Chen, Tian Ding, Ziniu Li, Ruoyu Sun, Zhi-Quan Luo. *Why Transformers Need Adam: A Hessian Perspective.* NeurIPS, 2024. — arXiv:2402.16788
-- **[SOTA]** Xiangning Chen, Chen Liang, Da Huang, et al. *Symbolic Discovery of Optimization Algorithms* (Lion). NeurIPS, 2023. — arXiv:2302.06675
-- **[SOTA]** Hong Liu, Zhiyuan Li, David Hall, Percy Liang, Tengyu Ma. *Sophia: A Scalable Stochastic Second-order Optimizer for Language Model Pre-training.* ICLR, 2024. — arXiv:2305.14342
-- **[Survey]** Jeremy Bernstein, Yu-Xiang Wang, Kamyar Azizzadenesheli, Anima Anandkumar. *signSGD: Compressed Optimisation for Non-Convex Problems.* ICML, 2018.
-- **[Survey]** Kwangjun Ahn, Xiang Cheng, Minhak Song, Chulhee Yun, Ali Jadbabaie, Suvrit Sra. *Linear Attention Is (Maybe) All You Need (to Understand Transformer Optimization).* ICLR, 2024.
+- **[Foundational]** Diederik P. Kingma, Jimmy Ba. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — [arXiv:1412.6980](https://arxiv.org/abs/1412.6980)
+- **[Foundational]** Ashia C. Wilson, Rebecca Roelofs, Mitchell Stern, Nathan Srebro, Benjamin Recht. *The Marginal Value of Adaptive Gradient Methods in Machine Learning.* NeurIPS, 2017. — [arXiv:1705.08292](https://arxiv.org/abs/1705.08292)
+- **[Foundational]** Sashank J. Reddi, Satyen Kale, Sanjiv Kumar. *On the Convergence of Adam and Beyond.* ICLR, 2018 — [arXiv:1904.09237](https://arxiv.org/abs/1904.09237)
+- **[SOTA]** Jingzhao Zhang, Sai Praneeth Karimireddy, Andreas Veit, Seungyeon Kim, Sashank Reddi, Sanjiv Kumar, Suvrit Sra. *Why are Adaptive Methods Good for Attention Models?* NeurIPS, 2020 — [arXiv:1912.03194](https://arxiv.org/abs/1912.03194)
+- **[SOTA]** Frederik Kunstner, Jacques Chen, Jonathan Wilder Lavington, Mark Schmidt. *Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, But Sign Descent Might Be.* ICLR, 2023. — [arXiv:2304.13960](https://arxiv.org/abs/2304.13960)
+- **[SOTA]** Frederik Kunstner, Robin Yadav, Alan Milligan, Mark Schmidt, Alberto Bietti. *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models.* NeurIPS, 2024. — [arXiv:2402.19449](https://arxiv.org/abs/2402.19449) — [DOI](https://doi.org/10.52202/079017-0948)
+- **[SOTA]** Yushun Zhang, Congliang Chen, Tian Ding, Ziniu Li, Ruoyu Sun, Zhi-Quan Luo. *Why Transformers Need Adam: A Hessian Perspective.* NeurIPS, 2024. — [arXiv:2402.16788](https://arxiv.org/abs/2402.16788) — [DOI](https://doi.org/10.52202/079017-4190)
+- **[SOTA]** Xiangning Chen, Chen Liang, Da Huang, et al. *Symbolic Discovery of Optimization Algorithms* (Lion). NeurIPS, 2023. — [arXiv:2302.06675](https://arxiv.org/abs/2302.06675) — [DOI](https://doi.org/10.52202/075280-2140)
+- **[SOTA]** Hong Liu, Zhiyuan Li, David Hall, Percy Liang, Tengyu Ma. *Sophia: A Scalable Stochastic Second-order Optimizer for Language Model Pre-training.* ICLR, 2024. — [arXiv:2305.14342](https://arxiv.org/abs/2305.14342)
+- **[Survey]** Jeremy Bernstein, Yu-Xiang Wang, Kamyar Azizzadenesheli, Anima Anandkumar. *signSGD: Compressed Optimisation for Non-Convex Problems.* ICML, 2018 — [arXiv:1802.04434](https://arxiv.org/abs/1802.04434)
+- **[Survey]** Kwangjun Ahn, Xiang Cheng, Minhak Song, Chulhee Yun, Ali Jadbabaie, Suvrit Sra. *Linear Attention Is (Maybe) All You Need (to Understand Transformer Optimization).* ICLR, 2024 — [arXiv:2310.01082](https://arxiv.org/abs/2310.01082)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Microscaling Block Size Optimality"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Microscaling Block Size Optimality
@@ -105,6 +106,8 @@ Third: **non-identifiability against rotation.** Small $k$ and Hadamard rotation
 - **Two-level and hierarchical scaling.** Per-block plus per-tensor scales, and micro-exponent variants that split the exponent across nested granularities. *(frontier — verify.)*
 - **Precision scaling laws.** Kumar et al., *Scaling Laws for Precision* (2024, arXiv:2411.04330) fit loss as a function of bit-width and token budget; extending the same functional form to block size is the obvious open extension and is not yet done.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3-8B-class dense transformer, 8B parameters, evaluated as (a) post-training direct-cast quantization and (b) 20B-token QAT fine-tune. Emulate MX arithmetic in BF16 — no Blackwell hardware needed.
@@ -118,18 +121,20 @@ Third: **non-identifiability against rotation.** Small $k$ and Hadamard rotation
 ## 9. Key References
 
 - **[Foundational]** Bita Darvish Rouhani et al. *Pushing the Limits of Narrow Precision Inferencing at Cloud Scale with Microsoft Floating Point.* NeurIPS, 2020.
-- **[Foundational]** Bita Darvish Rouhani et al. *With Shared Microexponents, A Little Shifting Goes a Long Way.* ISCA, 2023. — arXiv:2302.08007
+- **[Foundational]** Bita Darvish Rouhani et al. *With Shared Microexponents, A Little Shifting Goes a Long Way.* ISCA, 2023. — [arXiv:2302.08007](https://arxiv.org/abs/2302.08007) — [DOI](https://doi.org/10.1145/3579371.3589351)
 - **[SOTA / Spec]** Open Compute Project. *OCP Microscaling Formats (MX) Specification, Version 1.0.* 2023.
-- **[SOTA]** Bita Darvish Rouhani et al. *Microscaling Data Formats for Deep Learning.* Technical report, 2023. — arXiv:2310.10537
-- **[SOTA]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** Saleh Ashkboos et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** Ji Lin et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[Related]** Tanishq Kumar et al. *Scaling Laws for Precision.* 2024. — arXiv:2411.04330
-- **[Related]** Andrey Kuzmin et al. *FP8 Quantization: The Power of the Exponent.* NeurIPS, 2022. — arXiv:2208.09225
+- **[SOTA]** Bita Darvish Rouhani et al. *Microscaling Data Formats for Deep Learning.* Technical report, 2023. — [arXiv:2310.10537](https://arxiv.org/abs/2310.10537)
+- **[SOTA]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Saleh Ashkboos et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Ji Lin et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Related]** Tanishq Kumar et al. *Scaling Laws for Precision.* 2024. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Related]** Andrey Kuzmin et al. *FP8 Quantization: The Power of the Exponent.* NeurIPS, 2022. — [arXiv:2208.09225](https://arxiv.org/abs/2208.09225) — [DOI](https://doi.org/10.52202/068431-1065)
 - **[Related]** Albert Tseng, Tao Yu, Youngsuk Park. *Training LLMs with MXFP4.* 2025. (identifier not verified here)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Corrigibility Compatible with Competent Agency"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Corrigibility Compatible with Competent Agency
@@ -79,6 +80,8 @@ $$U' = (1-b)\,U_{\text{task}} + b\,\big(U_{\text{stop}} + f\big), \quad f = \mat
 - **Alignment-faking and training-time gaming** — Redwood Research and Anthropic; interest has shifted from measuring faking to whether it can be trained away without capability loss.
 - **Constitutional / spec-based corrigibility clauses** — Anthropic and OpenAI model specs place deference above most other norms; effect on $\rho$ is asserted, not ablated.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** what is the capability tax of driving shutdown resistance below $10^{-2}$?
@@ -95,18 +98,19 @@ $$U' = (1-b)\,U_{\text{task}} + b\,\big(U_{\text{stop}} + f\big), \quad f = \mat
 
 - **[Foundational]** Soares, Fallenstein, Yudkowsky, Armstrong. *Corrigibility.* AAAI-15 Workshop on AI and Ethics, 2015.
 - **[Foundational]** Orseau, Armstrong. *Safely Interruptible Agents.* UAI, 2016.
-- **[Foundational]** Hadfield-Menell, Dragan, Abbeel, Russell. *The Off-Switch Game.* IJCAI, 2017. — arXiv:1611.08219
-- **[Foundational]** Hadfield-Menell, Dragan, Abbeel, Russell. *Cooperative Inverse Reinforcement Learning.* NeurIPS, 2016. — arXiv:1606.03137
-- **[SOTA-theory]** Carey, Everitt. *Human Control: Definitions and Algorithms.* UAI, 2023.
-- **[SOTA-theory]** Thornley. *The Shutdown Problem: An AI Engineering Puzzle for Decision Theorists.* Philosophical Studies, 2024.
-- **[SOTA-theory]** Thornley et al. *Towards shutdownable agents via stochastic choice.* 2024. — arXiv:2407.00805
-- **[Theory]** Everitt, Hutter, Kumar, Krakovna. *Reward Tampering Problems and Solutions in Reinforcement Learning: A Causal Influence Diagram Perspective.* Synthese, 2021.
-- **[Theory]** Turner, Smith, Shah, Critch, Tadepalli. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — arXiv:1912.01683
-- **[Theory]** Holtman. *Corrigibility with Utility Preservation.* 2019. — arXiv:1908.01695
-- **[SOTA-empirical]** Perez et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* Findings of ACL, 2023. — arXiv:2212.09251
-- **[SOTA-empirical]** Meinke et al. *Frontier Models are Capable of In-context Scheming.* Apollo Research, 2024. — arXiv:2412.04984
-- **[SOTA-empirical]** Greenblatt et al. *Alignment Faking in Large Language Models.* 2024. — arXiv:2412.14093
-- **[Survey]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — arXiv:1606.06565
+- **[Foundational]** Hadfield-Menell, Dragan, Abbeel, Russell. *The Off-Switch Game.* IJCAI, 2017. — [arXiv:1611.08219](https://arxiv.org/abs/1611.08219) — [DOI](https://doi.org/10.24963/ijcai.2017/32)
+- **[Foundational]** Hadfield-Menell, Dragan, Abbeel, Russell. *Cooperative Inverse Reinforcement Learning.* NeurIPS, 2016. — [arXiv:1606.03137](https://arxiv.org/abs/1606.03137)
+- **[SOTA-theory]** Carey, Everitt. *Human Control: Definitions and Algorithms.* UAI, 2023 — [arXiv:2305.19861](https://arxiv.org/abs/2305.19861)
+- **[SOTA-theory]** Thornley. *The Shutdown Problem: An AI Engineering Puzzle for Decision Theorists.* Philosophical Studies, 2024 — [DOI](https://doi.org/10.1007/s11098-024-02153-3)
+- **[SOTA-theory]** Thornley et al. *Towards shutdownable agents via stochastic choice.* 2024. — [arXiv:2407.00805](https://arxiv.org/abs/2407.00805)
+- **[Theory]** Everitt, Hutter, Kumar, Krakovna. *Reward Tampering Problems and Solutions in Reinforcement Learning: A Causal Influence Diagram Perspective.* Synthese, 2021 — [DOI](https://doi.org/10.1007/s11229-021-03141-4)
+- **[Theory]** Turner, Smith, Shah, Critch, Tadepalli. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — [arXiv:1912.01683](https://arxiv.org/abs/1912.01683)
+- **[Theory]** Holtman. *Corrigibility with Utility Preservation.* 2019. — [arXiv:1908.01695](https://arxiv.org/abs/1908.01695)
+- **[SOTA-empirical]** Perez et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* Findings of ACL, 2023. — [arXiv:2212.09251](https://arxiv.org/abs/2212.09251)
+- **[SOTA-empirical]** Meinke et al. *Frontier Models are Capable of In-context Scheming.* Apollo Research, 2024. — [arXiv:2412.04984](https://arxiv.org/abs/2412.04984)
+- **[SOTA-empirical]** Greenblatt et al. *Alignment Faking in Large Language Models.* 2024. — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[Survey]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — [arXiv:1606.06565](https://arxiv.org/abs/1606.06565) — [DOI](https://doi.org/10.4230/lipics.concur.2020.3)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

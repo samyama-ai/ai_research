@@ -4,10 +4,11 @@ title: "Approximate Nearest Neighbor Recall Under Adversarial Distributions"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Approximate Nearest Neighbor Recall Under Adversarial Distributions
@@ -94,6 +95,8 @@ Non-identifiability makes it worse: when recall drops on an OOD query set, the c
 - **Filtered and streaming ANN** (Big-ANN'23 tracks) — predicate filtering creates effectively adversarial sub-distributions, since a filter can isolate an arbitrary sparse subset of the graph. Whether recall guarantees survive filtering is actively studied and unresolved. *(frontier — verify)*
 - **Certified retrieval.** Early proposals to attach per-query certificates (e.g. a proof that no unvisited region can contain a closer point). No scalable system yet. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Douze et al. (2025) on *The Faiss Library* ([DOI](https://doi.org/10.1109/tbdata.2025.3618474)); and Pan et al. (2024) on *Survey of vector database management systems* ([DOI](https://doi.org/10.1007/s00778-024-00864-x)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does adversarial query selection reduce HNSW recall@10 by more than distribution shift alone?
@@ -110,21 +113,23 @@ Non-identifiability makes it worse: when recall drops on an OOD query set, the c
 ## 9. Key References
 
 - **[Foundational]** Piotr Indyk, Rajeev Motwani. *Approximate Nearest Neighbors: Towards Removing the Curse of Dimensionality.* STOC, 1998.
-- **[Foundational]** Kevin Beyer, Jonathan Goldstein, Raghu Ramakrishnan, Uri Shaft. *When Is "Nearest Neighbor" Meaningful?* ICDT, 1999.
-- **[Theory SOTA]** Alexandr Andoni, Thijs Laarhoven, Ilya Razenshteyn, Erik Waingarten. *Optimal Hashing-based Time-Space Trade-offs for Approximate Near Neighbors.* SODA, 2017. — arXiv:1608.03580
-- **[Theory SOTA]** Aviad Rubinstein. *Hardness of Approximate Nearest Neighbor Search.* STOC, 2018. — arXiv:1803.00904
-- **[SOTA]** Piotr Indyk, Haike Xu. *Worst-case Performance of Popular Approximate Nearest Neighbor Search Implementations: Guarantees and Limitations.* NeurIPS, 2023. — arXiv:2310.19126
-- **[SOTA]** Yu. A. Malkov, D. A. Yashunin. *Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs.* IEEE TPAMI, 2020. — arXiv:1603.09320
+- **[Foundational]** Kevin Beyer, Jonathan Goldstein, Raghu Ramakrishnan, Uri Shaft. *When Is "Nearest Neighbor" Meaningful?* ICDT, 1999 — [DOI](https://doi.org/10.1007/3-540-49257-7_15)
+- **[Theory SOTA]** Alexandr Andoni, Thijs Laarhoven, Ilya Razenshteyn, Erik Waingarten. *Optimal Hashing-based Time-Space Trade-offs for Approximate Near Neighbors.* SODA, 2017. — [arXiv:1608.03580](https://arxiv.org/abs/1608.03580) — [DOI](https://doi.org/10.1137/1.9781611974782.4)
+- **[Theory SOTA]** Aviad Rubinstein. *Hardness of Approximate Nearest Neighbor Search.* STOC, 2018. — [arXiv:1803.00904](https://arxiv.org/abs/1803.00904) — [DOI](https://doi.org/10.1145/3188745.3188916)
+- **[SOTA]** Piotr Indyk, Haike Xu. *Worst-case Performance of Popular Approximate Nearest Neighbor Search Implementations: Guarantees and Limitations.* NeurIPS, 2023. — [arXiv:2310.19126](https://arxiv.org/abs/2310.19126) — [DOI](https://doi.org/10.52202/075280-2891)
+- **[SOTA]** Yu. A. Malkov, D. A. Yashunin. *Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs.* IEEE TPAMI, 2020. — [arXiv:1603.09320](https://arxiv.org/abs/1603.09320)
 - **[SOTA]** Suhas Jayaram Subramanya, Devvrit, Rohan Kadekodi, Ravishankar Krishnaswamy, Harsha Vardhan Simhadri. *DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node.* NeurIPS, 2019.
-- **[SOTA]** Shikhar Jaiswal, Ravishankar Krishnaswamy, Ankit Garg, Harsha Vardhan Simhadri, Sheshansh Agrawal. *OOD-DiskANN: Efficient and Scalable Graph ANNS for Out-of-Distribution Queries.* 2022. — arXiv:2211.12850
-- **[Benchmark]** Martin Aumüller, Erik Bernhardsson, Alexander Faithfull. *ANN-Benchmarks: A Benchmarking Tool for Approximate Nearest Neighbor Algorithms.* Information Systems, 2020. — arXiv:1807.05614
-- **[Benchmark]** Harsha Vardhan Simhadri et al. *Results of the NeurIPS'21 Challenge on Billion-Scale Approximate Nearest Neighbor Search.* PMLR (NeurIPS Competition Track), 2022. — arXiv:2205.03763
-- **[Benchmark]** Harsha Vardhan Simhadri et al. *Results of the Big ANN: NeurIPS'23 Competition.* 2024. — arXiv:2409.17424
-- **[Analysis]** Martin Aumüller, Matteo Ceccarello. *The Role of Local Dimensionality Measures in Benchmarking Nearest Neighbor Search.* Information Systems, 2021.
-- **[Analysis]** Liudmila Prokhorenkova, Aleksandr Shekhovtsov. *Graph-based Nearest Neighbor Search: From Practice to Theory.* ICML, 2020. — arXiv:1907.00845
-- **[Adversarial]** Zexuan Zhong, Ziqing Huang, Alexander Wettig, Danqi Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023. — arXiv:2310.19156
-- **[Adversarial]** Wei Zou, Runpeng Geng, Binghui Wang, Jinyuan Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025. — arXiv:2402.07867
-- **[Survey]** Alexandr Andoni, Piotr Indyk, Ilya Razenshteyn. *Approximate Nearest Neighbor Search in High Dimensions.* Proceedings of the ICM, 2018. — arXiv:1806.09823
+- **[SOTA]** Shikhar Jaiswal, Ravishankar Krishnaswamy, Ankit Garg, Harsha Vardhan Simhadri, Sheshansh Agrawal. *OOD-DiskANN: Efficient and Scalable Graph ANNS for Out-of-Distribution Queries.* 2022. — [arXiv:2211.12850](https://arxiv.org/abs/2211.12850)
+- **[Benchmark]** Martin Aumüller, Erik Bernhardsson, Alexander Faithfull. *ANN-Benchmarks: A Benchmarking Tool for Approximate Nearest Neighbor Algorithms.* Information Systems, 2020. — [arXiv:1807.05614](https://arxiv.org/abs/1807.05614)
+- **[Benchmark]** Harsha Vardhan Simhadri et al. *Results of the NeurIPS'21 Challenge on Billion-Scale Approximate Nearest Neighbor Search.* PMLR (NeurIPS Competition Track), 2022. — [arXiv:2205.03763](https://arxiv.org/abs/2205.03763)
+- **[Benchmark]** Harsha Vardhan Simhadri et al. *Results of the Big ANN: NeurIPS'23 Competition.* 2024. — [arXiv:2409.17424](https://arxiv.org/abs/2409.17424) — [DOI](https://doi.org/10.52202/085713-2303)
+- **[Analysis]** Martin Aumüller, Matteo Ceccarello. *The Role of Local Dimensionality Measures in Benchmarking Nearest Neighbor Search.* Information Systems, 2021 — [DOI](https://doi.org/10.1016/j.is.2021.101807)
+- **[Analysis]** Liudmila Prokhorenkova, Aleksandr Shekhovtsov. *Graph-based Nearest Neighbor Search: From Practice to Theory.* ICML, 2020. — [arXiv:1907.00845](https://arxiv.org/abs/1907.00845)
+- **[Adversarial]** Zexuan Zhong, Ziqing Huang, Alexander Wettig, Danqi Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023. — [arXiv:2310.19156](https://arxiv.org/abs/2310.19156) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.849)
+- **[Adversarial]** Wei Zou, Runpeng Geng, Binghui Wang, Jinyuan Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025. — [arXiv:2402.07867](https://arxiv.org/abs/2402.07867)
+- **[Survey]** Alexandr Andoni, Piotr Indyk, Ilya Razenshteyn. *Approximate Nearest Neighbor Search in High Dimensions.* Proceedings of the ICM, 2018. — [arXiv:1806.09823](https://arxiv.org/abs/1806.09823) — [DOI](https://doi.org/10.1142/9789813272880_0182)
+- **[SOTA]** Matthijs Douze, Alexandr Guzhva, et al.. *The Faiss Library.* 2025. — [DOI](https://doi.org/10.1109/tbdata.2025.3618474)
+- **[SOTA]** James Jie Pan, Jianguo Wang, Guoliang Li. *Survey of vector database management systems.* 2024. — [DOI](https://doi.org/10.1007/s00778-024-00864-x)
 
 ## 10. Worked Example
 

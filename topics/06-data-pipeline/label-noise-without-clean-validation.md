@@ -4,10 +4,11 @@ title: "Detecting Label Noise Without Clean Validation Data"
 topic: 06-data-pipeline
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Label Noise Without Clean Validation Data
@@ -119,24 +120,24 @@ Cost: order 100 GPU-hours. No new annotation needed — the ground truth already
 
 ## 9. Key References
 
-- **[Foundational]** Angluin, D. & Laird, P. *Learning from Noisy Examples.* Machine Learning 2(4), 1988.
+- **[Foundational]** Angluin, D. & Laird, P. *Learning from Noisy Examples.* Machine Learning 2(4), 1988 — [DOI](https://doi.org/10.1007/bf00116829)
 - **[Foundational]** Natarajan, N., Dhillon, I., Ravikumar, P. & Tewari, A. *Learning with Noisy Labels.* NeurIPS, 2013.
-- **[Foundational]** Blanchard, G., Lee, G. & Scott, C. *Semi-Supervised Novelty Detection.* JMLR 11, 2010.
+- **[Foundational]** Blanchard, G., Lee, G. & Scott, C. *Semi-Supervised Novelty Detection.* JMLR 11, 2010 — [DOI](https://doi.org/10.20347/wias.preprint.1471)
 - **[Theory]** Scott, C., Blanchard, G. & Handy, G. *Classification with Asymmetric Label Noise: Consistency and Maximal Denoising.* COLT, 2013.
-- **[Theory]** Ghosh, A., Kumar, H. & Sastry, P. S. *Robust Loss Functions under Label Noise for Deep Neural Networks.* AAAI, 2017. — arXiv:1712.09482
-- **[Theory]** Liu, Y., Cheng, H. & Zhang, K. *Identifiability of Label Noise Transition Matrix.* ICML, 2023.
-- **[SOTA]** Northcutt, C., Jiang, L. & Chuang, I. *Confident Learning: Estimating Uncertainty in Dataset Labels.* JAIR 70, 2021. — arXiv:1911.00068
-- **[SOTA]** Pleiss, G., Zhang, T., Elenberg, E. & Weinberger, K. Q. *Identifying Mislabeled Data using the Area Under the Margin Ranking.* NeurIPS, 2020. — arXiv:2001.10528
-- **[SOTA]** Zhu, Z., Dong, Z. & Liu, Y. *Detecting Corrupted Labels Without Training a Model to Predict.* ICML, 2022.
-- **[SOTA]** Zhu, Z., Song, Y. & Liu, Y. *Clusterability as an Alternative to Anchor Points When Learning with Noisy Labels.* ICML, 2021.
-- **[Benchmark]** Wei, J., Zhu, Z., Cheng, H., Liu, T., Niu, G. & Liu, Y. *Learning with Noisy Labels Revisited: A Study Using Real-World Human Annotations.* ICLR, 2022. — arXiv:2110.12088
-- **[Benchmark]** Northcutt, C., Athalye, A. & Mueller, J. *Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2103.14749
-- **[Benchmark]** Beyer, L., Hénaff, O., Kolesnikov, A., Zhai, X. & van den Oord, A. *Are We Done with ImageNet?* 2020. — arXiv:2006.07159
-- **[Empirical]** Arpit, D. et al. *A Closer Look at Memorization in Deep Networks.* ICML, 2017. — arXiv:1706.05394
-- **[Empirical]** Liu, S., Niles-Weed, J., Razavian, N. & Fernandez-Granda, C. *Early-Learning Regularization Prevents Memorization of Noisy Labels.* NeurIPS, 2020. — arXiv:2007.00151
-- **[Survey]** Song, H., Kim, M., Park, D., Shin, Y. & Lee, J.-G. *Learning from Noisy Labels with Deep Neural Networks: A Survey.* IEEE TNNLS, 2022.
-- **[Survey]** Frénay, B. & Verleysen, M. *Classification in the Presence of Label Noise: A Survey.* IEEE TNNLS 25(5), 2014.
-- **[Survey]** Klie, J.-C., Webber, B. & Gurevych, I. *Annotation Error Detection: Analyzing the Past and Present for a More Coherent Future.* Computational Linguistics 49(1), 2023.
+- **[Theory]** Ghosh, A., Kumar, H. & Sastry, P. S. *Robust Loss Functions under Label Noise for Deep Neural Networks.* AAAI, 2017. — [arXiv:1712.09482](https://arxiv.org/abs/1712.09482) — [DOI](https://doi.org/10.1609/aaai.v31i1.10894)
+- **[Theory]** Liu, Y., Cheng, H. & Zhang, K. *Identifiability of Label Noise Transition Matrix.* ICML, 2023 — [arXiv:2202.02016](https://arxiv.org/abs/2202.02016)
+- **[SOTA]** Northcutt, C., Jiang, L. & Chuang, I. *Confident Learning: Estimating Uncertainty in Dataset Labels.* JAIR 70, 2021. — [arXiv:1911.00068](https://arxiv.org/abs/1911.00068) — [DOI](https://doi.org/10.1613/jair.1.12125)
+- **[SOTA]** Pleiss, G., Zhang, T., Elenberg, E. & Weinberger, K. Q. *Identifying Mislabeled Data using the Area Under the Margin Ranking.* NeurIPS, 2020. — [arXiv:2001.10528](https://arxiv.org/abs/2001.10528)
+- **[SOTA]** Zhu, Z., Dong, Z. & Liu, Y. *Detecting Corrupted Labels Without Training a Model to Predict.* ICML, 2022 — [arXiv:2110.06283](https://arxiv.org/abs/2110.06283)
+- **[SOTA]** Zhu, Z., Song, Y. & Liu, Y. *Clusterability as an Alternative to Anchor Points When Learning with Noisy Labels.* ICML, 2021 — [arXiv:2102.05291](https://arxiv.org/abs/2102.05291)
+- **[Benchmark]** Wei, J., Zhu, Z., Cheng, H., Liu, T., Niu, G. & Liu, Y. *Learning with Noisy Labels Revisited: A Study Using Real-World Human Annotations.* ICLR, 2022. — [arXiv:2110.12088](https://arxiv.org/abs/2110.12088)
+- **[Benchmark]** Northcutt, C., Athalye, A. & Mueller, J. *Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2103.14749](https://arxiv.org/abs/2103.14749)
+- **[Benchmark]** Beyer, L., Hénaff, O., Kolesnikov, A., Zhai, X. & van den Oord, A. *Are We Done with ImageNet?* 2020. — [arXiv:2006.07159](https://arxiv.org/abs/2006.07159)
+- **[Empirical]** Arpit, D. et al. *A Closer Look at Memorization in Deep Networks.* ICML, 2017. — [arXiv:1706.05394](https://arxiv.org/abs/1706.05394)
+- **[Empirical]** Liu, S., Niles-Weed, J., Razavian, N. & Fernandez-Granda, C. *Early-Learning Regularization Prevents Memorization of Noisy Labels.* NeurIPS, 2020. — [arXiv:2007.00151](https://arxiv.org/abs/2007.00151)
+- **[Survey]** Song, H., Kim, M., Park, D., Shin, Y. & Lee, J.-G. *Learning from Noisy Labels with Deep Neural Networks: A Survey.* IEEE TNNLS, 2022 — [DOI](https://doi.org/10.1109/tnnls.2022.3152527)
+- **[Survey]** Frénay, B. & Verleysen, M. *Classification in the Presence of Label Noise: A Survey.* IEEE TNNLS 25(5), 2014 — [DOI](https://doi.org/10.1109/tnnls.2013.2292894)
+- **[Survey]** Klie, J.-C., Webber, B. & Gurevych, I. *Annotation Error Detection: Analyzing the Past and Present for a More Coherent Future.* Computational Linguistics 49(1), 2023 — [DOI](https://doi.org/10.1162/coli_a_00464)
 
 ## 10. Worked Example
 

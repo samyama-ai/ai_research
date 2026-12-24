@@ -4,10 +4,11 @@ title: "Do VLMs Actually Use the Image?"
 topic: 24-multimodal
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Do VLMs Actually Use the Image?
@@ -96,6 +97,8 @@ Third: **the metric names the wrong thing**. "Accuracy on a visual benchmark" is
 - **Counterfactual image generation.** Using diffusion edits to synthesize $I'$ that flips the gold answer, replacing human pairing. Blocked on verifying that the edit changed only the queried attribute *(frontier — verify)*.
 - **Vision-grounded RL / process rewards** claimed to raise image reliance in reasoning VLMs; the reliance claim is asserted from accuracy gains, not from any $\rho$ measurement *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tong et al. (2024) on *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs* ([DOI](https://doi.org/10.52202/079017-2771)).
+
 ## 8. Concrete Next Experiment
 
 **The estimator-spread study.** Nobody has measured how much the answer depends on the question.
@@ -107,19 +110,20 @@ Third: **the metric names the wrong thing**. "Accuracy on a visual benchmark" is
 
 ## 9. Key References
 
-- **[Foundational]** Yash Goyal, Tejas Khot, Douglas Summers-Stay, Dhruv Batra, Devi Parikh. *Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering.* CVPR, 2017. — arXiv:1612.00837
-- **[Foundational]** Aishwarya Agrawal, Dhruv Batra, Devi Parikh, Aniruddha Kembhavi. *Don't Just Assume; Look and Answer: Overcoming Priors for Visual Question Answering.* CVPR, 2018. — arXiv:1712.00377
-- **[Method]** Jack Hessel, Lillian Lee. *Does My Multimodal Model Learn Cross-Modal Interactions? It's Harder to Tell Than You Might Think!* EMNLP, 2020. — arXiv:2010.06572
-- **[Method]** Stella Frank, Emanuele Bugliarello, Desmond Elliott. *Vision-and-Language or Vision-for-Language? On Cross-Modal Influence in Multimodal Transformers.* EMNLP, 2021. — arXiv:2109.04448
-- **[SOTA]** Lin Chen et al. *Are We on the Right Way for Evaluating Large Vision-Language Models?* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2403.20330
-- **[SOTA]** Shengbang Tong, Zhuang Liu, Yuexiang Zhai, Yi Ma, Yann LeCun, Saining Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — arXiv:2401.06209
-- **[SOTA]** Yifan Li et al. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP, 2023. — arXiv:2305.10355
-- **[SOTA]** Yuan Liu et al. *MMBench: Is Your Multi-modal Model an All-around Player?* ECCV, 2024. — arXiv:2307.06281
-- **[Mechanistic]** Samyadeep Basu et al. *Understanding Information Storage and Transfer in Multi-modal Large Language Models.* NeurIPS, 2024. — arXiv:2406.04236
-- **[Methodology]** Julius Adebayo, Justin Gilmer, Michael Muelly, Ian Goodfellow, Moritz Hardt, Been Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — arXiv:1810.03292
-- **[Methodology]** Sara Hooker, Dumitru Erhan, Pieter-Jan Kindermans, Been Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019. — arXiv:1806.10758
-- **[Benchmark]** Xiang Yue et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR, 2024. — arXiv:2311.16502
-- **[Survey]** Zechen Bai et al. *Hallucination of Multimodal Large Language Models: A Survey.* 2024. — arXiv:2404.18930
+- **[Foundational]** Yash Goyal, Tejas Khot, Douglas Summers-Stay, Dhruv Batra, Devi Parikh. *Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering.* CVPR, 2017. — [arXiv:1612.00837](https://arxiv.org/abs/1612.00837) — [DOI](https://doi.org/10.1007/s11263-018-1116-0)
+- **[Foundational]** Aishwarya Agrawal, Dhruv Batra, Devi Parikh, Aniruddha Kembhavi. *Don't Just Assume; Look and Answer: Overcoming Priors for Visual Question Answering.* CVPR, 2018. — [arXiv:1712.00377](https://arxiv.org/abs/1712.00377) — [DOI](https://doi.org/10.1109/cvpr.2018.00522)
+- **[Method]** Jack Hessel, Lillian Lee. *Does My Multimodal Model Learn Cross-Modal Interactions? It's Harder to Tell Than You Might Think!* EMNLP, 2020. — [arXiv:2010.06572](https://arxiv.org/abs/2010.06572) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.62)
+- **[Method]** Stella Frank, Emanuele Bugliarello, Desmond Elliott. *Vision-and-Language or Vision-for-Language? On Cross-Modal Influence in Multimodal Transformers.* EMNLP, 2021. — [arXiv:2109.04448](https://arxiv.org/abs/2109.04448) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.775)
+- **[SOTA]** Lin Chen et al. *Are We on the Right Way for Evaluating Large Vision-Language Models?* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2403.20330](https://arxiv.org/abs/2403.20330) — [DOI](https://doi.org/10.52202/079017-0850)
+- **[SOTA]** Shengbang Tong, Zhuang Liu, Yuexiang Zhai, Yi Ma, Yann LeCun, Saining Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — [arXiv:2401.06209](https://arxiv.org/abs/2401.06209) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
+- **[SOTA]** Yifan Li et al. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP, 2023. — [arXiv:2305.10355](https://arxiv.org/abs/2305.10355) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.20)
+- **[SOTA]** Yuan Liu et al. *MMBench: Is Your Multi-modal Model an All-around Player?* ECCV, 2024. — [arXiv:2307.06281](https://arxiv.org/abs/2307.06281) — [DOI](https://doi.org/10.1007/978-3-031-72658-3_13)
+- **[Mechanistic]** Samyadeep Basu et al. *Understanding Information Storage and Transfer in Multi-modal Large Language Models.* NeurIPS, 2024. — [arXiv:2406.04236](https://arxiv.org/abs/2406.04236) — [DOI](https://doi.org/10.52202/079017-0237)
+- **[Methodology]** Julius Adebayo, Justin Gilmer, Michael Muelly, Ian Goodfellow, Moritz Hardt, Been Kim. *Sanity Checks for Saliency Maps.* NeurIPS, 2018. — [arXiv:1810.03292](https://arxiv.org/abs/1810.03292)
+- **[Methodology]** Sara Hooker, Dumitru Erhan, Pieter-Jan Kindermans, Been Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019. — [arXiv:1806.10758](https://arxiv.org/abs/1806.10758)
+- **[Benchmark]** Xiang Yue et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR, 2024. — [arXiv:2311.16502](https://arxiv.org/abs/2311.16502) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00913)
+- **[Survey]** Zechen Bai et al. *Hallucination of Multimodal Large Language Models: A Survey.* 2024. — [arXiv:2404.18930](https://arxiv.org/abs/2404.18930)
+- **[SOTA]** Shengbang Tong, Ellis Brown, et al.. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* 2024. — [DOI](https://doi.org/10.52202/079017-2771)
 
 ## 10. Worked Example
 

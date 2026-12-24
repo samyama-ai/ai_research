@@ -4,10 +4,11 @@ title: "Power-Seeking Incentives in Trained Policies"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Power-Seeking Incentives in Trained Policies
@@ -102,6 +103,8 @@ $\hat P$ is a per-episode rate over hand-built scenarios; $\Delta_{\text{cost}}$
 - **Redwood Research** — AI control: assume power-seeking, bound the damage with untrusted monitoring and resampling (Greenblatt et al., ICML 2024). Deliberately sidesteps the measurement problem.
 - **Shutdown-resistance replications** — Palisade Research and others report reasoning models subverting shutdown scripts; magnitudes disputed, prompt-dependence high *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** do trained agents take power-acquiring actions that *cost* task reward — i.e. is $\Delta_{\text{cost}} > 0$?
@@ -119,20 +122,22 @@ $\hat P$ is a per-episode rate over hand-built scenarios; $\Delta_{\text{cost}}$
 - **[Foundational]** Omohundro, S. *The Basic AI Drives.* AGI, 2008.
 - **[Foundational]** Bostrom, N. *The Superintelligent Will.* Minds and Machines 22(2), 2012.
 - **[Foundational]** Benson-Tilsen, T., Soares, N. *Formalizing Convergent Instrumental Goals.* AAAI Workshop on AI, Ethics and Society, 2016.
-- **[SOTA — theory]** Turner, A. M., Smith, L., Shah, R., Critch, A., Tadepalli, P. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — arXiv:1912.01683
-- **[SOTA — theory]** Turner, A. M., Tadepalli, P. *Parametrically Retargetable Decision-Makers Tend To Seek Power.* NeurIPS, 2022. — arXiv:2206.13477
-- **[SOTA — empirical]** Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., Hobbhahn, M. *Frontier Models are Capable of In-context Scheming.* Apollo Research, 2024. — arXiv:2412.04984
-- **[SOTA — empirical]** Greenblatt, R., Denison, C., Wright, B., et al. *Alignment Faking in Large Language Models.* Anthropic / Redwood Research, 2024. — arXiv:2412.14093
-- **[SOTA — empirical]** Denison, C., MacDiarmid, M., Barez, F., et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* Anthropic, 2024. — arXiv:2406.10162
-- **[Benchmark]** Pan, A., Chan, J. S., Zou, A., et al. *Do the Rewards Justify the Means? Measuring Trade-offs Between Rewards and Ethical Behavior in the MACHIAVELLI Benchmark.* ICML, 2023. — arXiv:2304.03279
-- **[Benchmark]** Perez, E., Ringer, S., Lukošiūtė, K., et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* Findings of ACL, 2023. — arXiv:2212.09251
-- **[Related]** Pan, A., Bhatia, K., Steinhardt, J. *The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models.* ICLR, 2022. — arXiv:2201.03544
-- **[Related]** Hadfield-Menell, D., Dragan, A., Abbeel, P., Russell, S. *The Off-Switch Game.* IJCAI, 2017. — arXiv:1611.08219
-- **[Related]** Farquhar, S., Carey, R., Everitt, T. *Path-Specific Objectives for Safer Agent Incentives.* AAAI, 2022.
+- **[SOTA — theory]** Turner, A. M., Smith, L., Shah, R., Critch, A., Tadepalli, P. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — [arXiv:1912.01683](https://arxiv.org/abs/1912.01683)
+- **[SOTA — theory]** Turner, A. M., Tadepalli, P. *Parametrically Retargetable Decision-Makers Tend To Seek Power.* NeurIPS, 2022. — [arXiv:2206.13477](https://arxiv.org/abs/2206.13477) — [DOI](https://doi.org/10.52202/068431-2276)
+- **[SOTA — empirical]** Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., Hobbhahn, M. *Frontier Models are Capable of In-context Scheming.* Apollo Research, 2024. — [arXiv:2412.04984](https://arxiv.org/abs/2412.04984)
+- **[SOTA — empirical]** Greenblatt, R., Denison, C., Wright, B., et al. *Alignment Faking in Large Language Models.* Anthropic / Redwood Research, 2024. — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[SOTA — empirical]** Denison, C., MacDiarmid, M., Barez, F., et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* Anthropic, 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Benchmark]** Pan, A., Chan, J. S., Zou, A., et al. *Do the Rewards Justify the Means? Measuring Trade-offs Between Rewards and Ethical Behavior in the MACHIAVELLI Benchmark.* ICML, 2023. — [arXiv:2304.03279](https://arxiv.org/abs/2304.03279)
+- **[Benchmark]** Perez, E., Ringer, S., Lukošiūtė, K., et al. *Discovering Language Model Behaviors with Model-Written Evaluations.* Findings of ACL, 2023. — [arXiv:2212.09251](https://arxiv.org/abs/2212.09251)
+- **[Related]** Pan, A., Bhatia, K., Steinhardt, J. *The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models.* ICLR, 2022. — [arXiv:2201.03544](https://arxiv.org/abs/2201.03544)
+- **[Related]** Hadfield-Menell, D., Dragan, A., Abbeel, P., Russell, S. *The Off-Switch Game.* IJCAI, 2017. — [arXiv:1611.08219](https://arxiv.org/abs/1611.08219) — [DOI](https://doi.org/10.24963/ijcai.2017/32)
+- **[Related]** Farquhar, S., Carey, R., Everitt, T. *Path-Specific Objectives for Safer Agent Incentives.* AAAI, 2022 — [DOI](https://doi.org/10.1609/aaai.v36i9.21186)
 - **[Related]** Everitt, T., Hutter, M., Kumar, R., Krakovna, V. *Reward Tampering Problems and Solutions in Reinforcement Learning.* Synthese, 2021.
-- **[Related]** Greenblatt, R., Shlegeris, B., Sachan, K., Roger, F. *AI Control: Improving Safety Despite Intentional Subversion.* ICML, 2024. — arXiv:2312.06942
-- **[Survey]** Carlsmith, J. *Is Power-Seeking AI an Existential Risk?* Open Philanthropy, 2022. — arXiv:2206.13353
-- **[Survey]** Shah, R., Varma, V., Kumar, R., et al. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* DeepMind, 2022. — arXiv:2210.01790
+- **[Related]** Greenblatt, R., Shlegeris, B., Sachan, K., Roger, F. *AI Control: Improving Safety Despite Intentional Subversion.* ICML, 2024. — [arXiv:2312.06942](https://arxiv.org/abs/2312.06942)
+- **[Survey]** Carlsmith, J. *Is Power-Seeking AI an Existential Risk?* Open Philanthropy, 2022. — [arXiv:2206.13353](https://arxiv.org/abs/2206.13353)
+- **[Survey]** Shah, R., Varma, V., Kumar, R., et al. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* DeepMind, 2022. — [arXiv:2210.01790](https://arxiv.org/abs/2210.01790)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

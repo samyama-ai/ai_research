@@ -4,10 +4,11 @@ title: "Implicit Bias of Adaptive Optimizers"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Implicit Bias of Adaptive Optimizers
@@ -113,26 +114,26 @@ Every arm is stopped at the *same* training loss $L^\ast = 2.30$ nats/token, not
 
 ## 9. Key References
 
-- **[Foundational]** Kingma, D. P., & Ba, J. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — arXiv:1412.6980
-- **[Foundational]** Soudry, D., Hoffer, E., Nacson, M. S., Gunasekar, S., & Srebro, N. *The Implicit Bias of Gradient Descent on Separable Data.* JMLR 19(70), 2018. — arXiv:1710.10345
-- **[Foundational]** Gunasekar, S., Lee, J., Soudry, D., & Srebro, N. *Characterizing Implicit Bias in Terms of Optimization Geometry.* ICML, 2018. — arXiv:1802.08246
-- **[Theory SOTA]** Qian, Q., & Qian, X. *The Implicit Bias of AdaGrad on Separable Data.* NeurIPS, 2019. — arXiv:1906.03559
-- **[Theory SOTA]** Wang, B., Meng, Q., Chen, W., & Liu, T.-Y. *The Implicit Bias for Adaptive Optimization Algorithms on Homogeneous Neural Networks.* ICML, 2021.
-- **[Theory SOTA]** Cattaneo, M. D., Klusowski, J. M., & Shigida, B. *On the Implicit Bias of Adam.* ICML, 2024.
-- **[Theory]** Lyu, K., & Li, J. *Gradient Descent Maximizes the Margin of Homogeneous Neural Networks.* ICLR, 2020. — arXiv:1906.05890
-- **[Theory]** Malladi, S., Lyu, K., Panigrahi, A., & Arora, S. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — arXiv:2205.10287
-- **[Empirical SOTA]** Kunstner, F., Chen, J., Lavington, J. W., & Schmidt, M. *Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, but Sign Descent Might Be.* ICLR, 2023.
-- **[Empirical SOTA]** Kunstner, F., Yadav, R., Milligan, A., Schmidt, M., & Bietti, A. *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models.* NeurIPS, 2024.
-- **[Empirical]** Cohen, J. M., Kaur, S., Li, Y., Kolter, J. Z., & Talwalkar, A. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — arXiv:2103.00065
-- **[Empirical]** Cohen, J. M., et al. *Adaptive Gradient Methods at the Edge of Stability.* 2022. — arXiv:2207.14484
-- **[Empirical]** Wilson, A. C., Roelofs, R., Stern, M., Srebro, N., & Recht, B. *The Marginal Value of Adaptive Gradient Methods in Machine Learning.* NeurIPS, 2017. — arXiv:1705.08292
-- **[Empirical]** Balles, L., & Hennig, P. *Dissecting Adam: The Sign, Magnitude and Variance of Stochastic Gradients.* ICML, 2018.
-- **[Empirical]** Zhang, J., Karimireddy, S. P., Veit, A., Kim, S., Reddi, S. J., Sra, S., & Kumar, S. *Why Are Adaptive Methods Good for Attention Models?* NeurIPS, 2020.
-- **[Method]** Loshchilov, I., & Hutter, F. *Decoupled Weight Decay Regularization.* ICLR, 2019. — arXiv:1711.05101
-- **[Method]** Chen, X., et al. *Symbolic Discovery of Optimization Algorithms.* NeurIPS, 2023. — arXiv:2302.06675
-- **[Method]** Bernstein, J., & Newhouse, L. *Old Optimizer, New Norm: An Anthology.* 2024. — arXiv:2409.20325
-- **[Survey/Benchmark]** Schmidt, R. M., Schneider, F., & Hennig, P. *Descending through a Crowded Valley — Benchmarking Deep Learning Optimizers.* ICML, 2021. — arXiv:2007.01547
-- **[Survey/Benchmark]** Choi, D., Shallue, C. J., Nado, Z., Lee, J., Maddison, C. J., & Dahl, G. E. *On Empirical Comparisons of Optimizers for Deep Learning.* 2019. — arXiv:1910.05446
+- **[Foundational]** Kingma, D. P., & Ba, J. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — [arXiv:1412.6980](https://arxiv.org/abs/1412.6980)
+- **[Foundational]** Soudry, D., Hoffer, E., Nacson, M. S., Gunasekar, S., & Srebro, N. *The Implicit Bias of Gradient Descent on Separable Data.* JMLR 19(70), 2018. — [arXiv:1710.10345](https://arxiv.org/abs/1710.10345)
+- **[Foundational]** Gunasekar, S., Lee, J., Soudry, D., & Srebro, N. *Characterizing Implicit Bias in Terms of Optimization Geometry.* ICML, 2018. — [arXiv:1802.08246](https://arxiv.org/abs/1802.08246)
+- **[Theory SOTA]** Qian, Q., & Qian, X. *The Implicit Bias of AdaGrad on Separable Data.* NeurIPS, 2019. — [arXiv:1906.03559](https://arxiv.org/abs/1906.03559)
+- **[Theory SOTA]** Wang, B., Meng, Q., Chen, W., & Liu, T.-Y. *The Implicit Bias for Adaptive Optimization Algorithms on Homogeneous Neural Networks.* ICML, 2021 — [arXiv:2012.06244](https://arxiv.org/abs/2012.06244)
+- **[Theory SOTA]** Cattaneo, M. D., Klusowski, J. M., & Shigida, B. *On the Implicit Bias of Adam.* ICML, 2024 — [arXiv:2309.00079](https://arxiv.org/abs/2309.00079)
+- **[Theory]** Lyu, K., & Li, J. *Gradient Descent Maximizes the Margin of Homogeneous Neural Networks.* ICLR, 2020. — [arXiv:1906.05890](https://arxiv.org/abs/1906.05890)
+- **[Theory]** Malladi, S., Lyu, K., Panigrahi, A., & Arora, S. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — [arXiv:2205.10287](https://arxiv.org/abs/2205.10287) — [DOI](https://doi.org/10.52202/068431-0559)
+- **[Empirical SOTA]** Kunstner, F., Chen, J., Lavington, J. W., & Schmidt, M. *Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, but Sign Descent Might Be.* ICLR, 2023 — [arXiv:2304.13960](https://arxiv.org/abs/2304.13960)
+- **[Empirical SOTA]** Kunstner, F., Yadav, R., Milligan, A., Schmidt, M., & Bietti, A. *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0948)
+- **[Empirical]** Cohen, J. M., Kaur, S., Li, Y., Kolter, J. Z., & Talwalkar, A. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — [arXiv:2103.00065](https://arxiv.org/abs/2103.00065)
+- **[Empirical]** Cohen, J. M., et al. *Adaptive Gradient Methods at the Edge of Stability.* 2022. — [arXiv:2207.14484](https://arxiv.org/abs/2207.14484)
+- **[Empirical]** Wilson, A. C., Roelofs, R., Stern, M., Srebro, N., & Recht, B. *The Marginal Value of Adaptive Gradient Methods in Machine Learning.* NeurIPS, 2017. — [arXiv:1705.08292](https://arxiv.org/abs/1705.08292)
+- **[Empirical]** Balles, L., & Hennig, P. *Dissecting Adam: The Sign, Magnitude and Variance of Stochastic Gradients.* ICML, 2018 — [arXiv:1705.07774](https://arxiv.org/abs/1705.07774)
+- **[Empirical]** Zhang, J., Karimireddy, S. P., Veit, A., Kim, S., Reddi, S. J., Sra, S., & Kumar, S. *Why Are Adaptive Methods Good for Attention Models?* NeurIPS, 2020 — [arXiv:1912.03194](https://arxiv.org/abs/1912.03194)
+- **[Method]** Loshchilov, I., & Hutter, F. *Decoupled Weight Decay Regularization.* ICLR, 2019. — [arXiv:1711.05101](https://arxiv.org/abs/1711.05101)
+- **[Method]** Chen, X., et al. *Symbolic Discovery of Optimization Algorithms.* NeurIPS, 2023. — [arXiv:2302.06675](https://arxiv.org/abs/2302.06675) — [DOI](https://doi.org/10.52202/075280-2140)
+- **[Method]** Bernstein, J., & Newhouse, L. *Old Optimizer, New Norm: An Anthology.* 2024. — [arXiv:2409.20325](https://arxiv.org/abs/2409.20325)
+- **[Survey/Benchmark]** Schmidt, R. M., Schneider, F., & Hennig, P. *Descending through a Crowded Valley — Benchmarking Deep Learning Optimizers.* ICML, 2021. — [arXiv:2007.01547](https://arxiv.org/abs/2007.01547)
+- **[Survey/Benchmark]** Choi, D., Shallue, C. J., Nado, Z., Lee, J., Maddison, C. J., & Dahl, G. E. *On Empirical Comparisons of Optimizers for Deep Learning.* 2019. — [arXiv:1910.05446](https://arxiv.org/abs/1910.05446)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Calibration Error Estimation from Finite Samples"
 topic: 33-uncertainty-calibration
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Error Estimation from Finite Samples
@@ -88,6 +89,8 @@ is the Lipschitz functional the others approximate; $\mathrm{dCE} \le \mathrm{EC
 - **Proper-score decompositions.** Gruber & Buettner (NeurIPS 2022) estimate calibration via the calibration term of a proper-score decomposition, inheriting the score's estimability; Bröcker's (2009) decomposition and Ferro–Fricker (2012) bias correction are the classical ancestors.
 - **LLM-specific calibration.** Verbalized-confidence and token-probability calibration for language models, where $Z$ is heavily atomic and equal-width binning is degenerate. Reported ECEs here are the least trustworthy in the literature *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes He et al. (2026) on *A Survey on Uncertainty Quantification Methods for Deep Learning* ([DOI](https://doi.org/10.1145/3786319)); and Maier‐Hein et al. (2024) on *Metrics reloaded: recommendations for image analysis validation* ([DOI](https://doi.org/10.1038/s41592-023-02151-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the published ranking of recalibration methods survive a change of calibration measure?
@@ -102,18 +105,20 @@ is the Lipschitz functional the others approximate; $\mathrm{dCE} \le \mathrm{EC
 
 ## 9. Key References
 
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — arXiv:1706.04599
-- **[Foundational]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating Model Calibration in Classification.* AISTATS 2019. — arXiv:1902.06977
-- **[Foundational]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — arXiv:1909.10155
-- **[SOTA/theory]** Błasiok, Gopalan, Hu, Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023. — arXiv:2211.16886
-- **[SOTA/practice]** Błasiok, Nakkiran. *Smooth ECE: Principled Reliability Diagrams via Kernel Smoothing.* ICLR 2024. — arXiv:2309.12236
-- **[SOTA/testing]** Lee, Huang, Hassani, Dobriban. *T-Cal: An Optimal Test for the Calibration of Predictive Models.* JMLR 2023. — arXiv:2203.01850
-- **[Empirical]** Roelofs, Cain, Shlens, Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022. — arXiv:2012.08668
-- **[Empirical]** Nixon, Dusenberry, Zhang, Jerfel, Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops 2019. — arXiv:1904.01685
-- **[Method]** Widmann, Lindsten, Zachariah. *Calibration Tests in Multi-class Classification: A Unifying Framework.* NeurIPS 2019. — arXiv:1910.11385
-- **[Method]** Gupta, Ramdas. *Distribution-free Calibration Guarantees for Histogram Binning without Sample Splitting.* ICML 2021. — arXiv:2105.04656
-- **[Method]** Popordanoska, Sayer, Blaschko. *A Consistent and Differentiable $L_p$ Canonical Calibration Error Estimator.* NeurIPS 2022. — arXiv:2210.07810
-- **[Survey/decomposition]** Bröcker. *Reliability, Sufficiency, and the Decomposition of Proper Scores.* Quarterly Journal of the Royal Meteorological Society, 2009.
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating Model Calibration in Classification.* AISTATS 2019. — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Foundational]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[SOTA/theory]** Błasiok, Gopalan, Hu, Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA/practice]** Błasiok, Nakkiran. *Smooth ECE: Principled Reliability Diagrams via Kernel Smoothing.* ICLR 2024. — [arXiv:2309.12236](https://arxiv.org/abs/2309.12236) — [DOI](https://doi.org/10.3929/ethz-b-000714260)
+- **[SOTA/testing]** Lee, Huang, Hassani, Dobriban. *T-Cal: An Optimal Test for the Calibration of Predictive Models.* JMLR 2023. — [arXiv:2203.01850](https://arxiv.org/abs/2203.01850)
+- **[Empirical]** Roelofs, Cain, Shlens, Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022. — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Empirical]** Nixon, Dusenberry, Zhang, Jerfel, Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops 2019. — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[Method]** Widmann, Lindsten, Zachariah. *Calibration Tests in Multi-class Classification: A Unifying Framework.* NeurIPS 2019. — [arXiv:1910.11385](https://arxiv.org/abs/1910.11385)
+- **[Method]** Gupta, Ramdas. *Distribution-free Calibration Guarantees for Histogram Binning without Sample Splitting.* ICML 2021. — [arXiv:2105.04656](https://arxiv.org/abs/2105.04656)
+- **[Method]** Popordanoska, Sayer, Blaschko. *A Consistent and Differentiable $L_p$ Canonical Calibration Error Estimator.* NeurIPS 2022. — [arXiv:2210.07810](https://arxiv.org/abs/2210.07810) — [DOI](https://doi.org/10.52202/068431-0576)
+- **[Survey/decomposition]** Bröcker. *Reliability, Sufficiency, and the Decomposition of Proper Scores.* Quarterly Journal of the Royal Meteorological Society, 2009 — [DOI](https://doi.org/10.1002/qj.456)
+- **[SOTA]** Wenchong He, Zhe Jiang, et al.. *A Survey on Uncertainty Quantification Methods for Deep Learning.* 2026. — [DOI](https://doi.org/10.1145/3786319)
+- **[SOTA]** Lena Maier‐Hein, Annika Reinke, et al.. *Metrics reloaded: recommendations for image analysis validation.* 2024. — [DOI](https://doi.org/10.1038/s41592-023-02151-z)
 
 ## 10. Worked Example
 

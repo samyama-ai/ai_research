@@ -4,10 +4,11 @@ title: "KV Cache Memory Layout Optimality for Paged Attention"
 topic: 32-hardware-and-kernels
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KV Cache Memory Layout Optimality for Paged Attention
@@ -100,6 +101,8 @@ Compute cost is not the obstruction. A full $B$ sweep is hours on one GPU.
 - **Layout co-design with attention variants.** MLA and sparse/selective-KV attention (DeepSeek, Moonshot) change $m_{\text{tok}}$ by an order of magnitude and reopen block-size choice *(frontier — verify)*.
 - **Disaggregated prefill/decode serving** (Mooncake, DistServe lineage) gives prefill and decode different KV layouts and requires a transfer format between them — an unstudied third layout.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how much of the paged-vs-contiguous kernel gap is indirection, and what is the optimal $B$?
@@ -113,18 +116,20 @@ Cost: ~200 GPU-hours including kernel development.
 
 ## 9. Key References
 
-- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — arXiv:2309.06180
-- **[Foundational]** Hong, Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC 1981.
-- **[SOTA]** Prabhu, Nayak, Mohan, Ramjee, Panwar. *vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention.* ASPLOS 2025. — arXiv:2405.04437
-- **[SOTA]** Ye, Chen, Zheng, Xia, et al. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving.* MLSys 2025. — arXiv:2501.01005
-- **[SOTA]** Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR 2024. — arXiv:2307.08691
-- **[Related]** Dao, Fu, Ermon, Rudra, Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS 2022. — arXiv:2205.14135
-- **[Related]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[Related]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- **[Related]** Zheng, Yin, Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS 2024. — arXiv:2312.07104
-- **[Related]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI 2024. — arXiv:2403.02310
-- **[Related]** Juravsky, Brown, Ehrlich, Fu, Ré, Mirhoseini. *Hydragen: High-Throughput LLM Inference with Shared Prefixes.* 2024. — arXiv:2402.05099
-- **[Survey]** Miao, Oliaro, Cheng, et al. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithm to System.* 2023. — arXiv:2312.15234
+- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Foundational]** Hong, Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC 1981 — [DOI](https://doi.org/10.1145/800076.802486)
+- **[SOTA]** Prabhu, Nayak, Mohan, Ramjee, Panwar. *vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention.* ASPLOS 2025. — [arXiv:2405.04437](https://arxiv.org/abs/2405.04437) — [DOI](https://doi.org/10.1145/3669940.3707256)
+- **[SOTA]** Ye, Chen, Zheng, Xia, et al. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving.* MLSys 2025. — [arXiv:2501.01005](https://arxiv.org/abs/2501.01005)
+- **[SOTA]** Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[Related]** Dao, Fu, Ermon, Rudra, Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[Related]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Related]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Related]** Zheng, Yin, Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS 2024. — [arXiv:2312.07104](https://arxiv.org/abs/2312.07104) — [DOI](https://doi.org/10.52202/079017-2000)
+- **[Related]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[Related]** Juravsky, Brown, Ehrlich, Fu, Ré, Mirhoseini. *Hydragen: High-Throughput LLM Inference with Shared Prefixes.* 2024. — [arXiv:2402.05099](https://arxiv.org/abs/2402.05099)
+- **[Survey]** Miao, Oliaro, Cheng, et al. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithm to System.* 2023. — [arXiv:2312.15234](https://arxiv.org/abs/2312.15234) — [DOI](https://doi.org/10.1145/3754448)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "muP Transfer Fidelity at Frontier Scale"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # muP Transfer Fidelity at Frontier Scale
@@ -125,17 +126,17 @@ fit over the three targets, reported with $\sigma_{\text{seed}}$ as the noise fl
 
 ## 9. Key References
 
-- **[Foundational]** Greg Yang, Edward J. Hu. *Feature Learning in Infinite-Width Neural Networks* (Tensor Programs IV). ICML, 2021. — arXiv:2011.14522
-- **[Foundational / SOTA]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[Theory]** Greg Yang, Etai Littwin. *Tensor Programs IVb: Adaptive Optimization in the Infinite-Width Limit.* ICLR, 2023. — arXiv:2308.01814
-- **[Theory]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — arXiv:2310.02244
-- **[Theory]** Blake Bordelon, Lorenzo Noci, Mufan Bill Li, Boris Hanin, Cengiz Pehlevan. *Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit.* ICLR, 2024. — arXiv:2309.16620
-- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
-- **[Replication]** Lucas Lingle. *A Large-Scale Exploration of $\mu$-Transfer.* 2024. — arXiv:2404.05728
-- **[SOTA]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-$\mu$P: The Unit-Scaled Maximal Update Parametrization.* 2024. — arXiv:2407.17465
-- **[Empirical]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Application]** Nolan Dey, Gurpreet Gosal, Zhiming Chen, Hemant Khachane, William Marshall, Ribhu Pathria, Marvin Tom, Joel Hestness. *Cerebras-GPT: Open Compute-Optimal Language Models Trained on the Cerebras Wafer-Scale Cluster.* 2023. — arXiv:2304.03208
-- **[Context]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
+- **[Foundational]** Greg Yang, Edward J. Hu. *Feature Learning in Infinite-Width Neural Networks* (Tensor Programs IV). ICML, 2021. — [arXiv:2011.14522](https://arxiv.org/abs/2011.14522)
+- **[Foundational / SOTA]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Theory]** Greg Yang, Etai Littwin. *Tensor Programs IVb: Adaptive Optimization in the Infinite-Width Limit.* ICLR, 2023. — [arXiv:2308.01814](https://arxiv.org/abs/2308.01814)
+- **[Theory]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — [arXiv:2310.02244](https://arxiv.org/abs/2310.02244)
+- **[Theory]** Blake Bordelon, Lorenzo Noci, Mufan Bill Li, Boris Hanin, Cengiz Pehlevan. *Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit.* ICLR, 2024. — [arXiv:2309.16620](https://arxiv.org/abs/2309.16620)
+- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[Replication]** Lucas Lingle. *A Large-Scale Exploration of $\mu$-Transfer.* 2024. — [arXiv:2404.05728](https://arxiv.org/abs/2404.05728)
+- **[SOTA]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-$\mu$P: The Unit-Scaled Maximal Update Parametrization.* 2024. — [arXiv:2407.17465](https://arxiv.org/abs/2407.17465)
+- **[Empirical]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Application]** Nolan Dey, Gurpreet Gosal, Zhiming Chen, Hemant Khachane, William Marshall, Ribhu Pathria, Marvin Tom, Joel Hestness. *Cerebras-GPT: Open Compute-Optimal Language Models Trained on the Cerebras Wafer-Scale Cluster.* 2023. — [arXiv:2304.03208](https://arxiv.org/abs/2304.03208)
+- **[Context]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Parametric versus Retrieved Knowledge Conflict Resolution"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Parametric versus Retrieved Knowledge Conflict Resolution
@@ -89,6 +90,9 @@ The second obstruction is **non-identifiability of the mechanism**. A model that
 - **Provenance-conditioned generation.** Training models to emit source attributions and defer on unattributable claims (FaithEval, RAGTruth-style evaluation lines).
 - **Agentic verification.** Multi-hop re-retrieval to break ties, rather than one-shot arbitration. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+- **Out-of-training boundary for KG retrieval (2026):** Mandarapu and Kunkunuru ([arXiv:2606.22419](https://arxiv.org/abs/2606.22419)) isolate parametric familiarity against structured KG retrieval in clinical QA, showing significant grounding lift concentrates on out-of-training entities while adding distraction risk inside high-familiarity strata.
+
 ## 8. Concrete Next Experiment
 
 **The mixed-$\pi$ arbitration test.**
@@ -99,17 +103,19 @@ The second obstruction is **non-identifiability of the mechanism**. A model that
 
 ## 9. Key References
 
-- **[Foundational]** Longpre, Perisetla, Chen, Ramesh, DuBois, Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP 2021.
-- **[Foundational]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023.
-- **[SOTA]** Xie, Zhang, Chen, Lou, Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR 2024.
-- **[SOTA]** Wu, Wu, Zou. *ClashEval: Quantifying the tug-of-war between an LLM's internal prior and external evidence.* NeurIPS Datasets & Benchmarks, 2024.
-- **[SOTA]** Shi, Han, Lewis, Tsvetkov, Zettlemoyer, Yih. *Trusting Your Evidence: Hallucinate Less with Context-aware Decoding.* NAACL 2024.
-- **[Method]** Li, Wang, Zhu, Cui, Wu, Zhou et al. *Large Language Models with Controllable Working Memory.* ACL Findings 2023.
-- **[Method]** Zhou, Zhang, Poon, Chen. *Context-faithful Prompting for Large Language Models.* EMNLP Findings 2023.
+- **[Foundational]** Longpre, Perisetla, Chen, Ramesh, DuBois, Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.565)
+- **[Foundational]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023 — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[SOTA]** Xie, Zhang, Chen, Lou, Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR 2024 — [arXiv:2305.13300](https://arxiv.org/abs/2305.13300)
+- **[SOTA]** Wu, Wu, Zou. *ClashEval: Quantifying the tug-of-war between an LLM's internal prior and external evidence.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-1053)
+- **[SOTA]** Shi, Han, Lewis, Tsvetkov, Zettlemoyer, Yih. *Trusting Your Evidence: Hallucinate Less with Context-aware Decoding.* NAACL 2024 — [arXiv:2305.14739](https://arxiv.org/abs/2305.14739)
+- **[Method]** Li, Wang, Zhu, Cui, Wu, Zhou et al. *Large Language Models with Controllable Working Memory.* ACL Findings 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.112)
+- **[Method]** Zhou, Zhang, Poon, Chen. *Context-faithful Prompting for Large Language Models.* EMNLP Findings 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.968)
 - **[Mechanistic]** Jin, Zhang, Yuan, Zhang, Guo, Ding, Cheng. *Cutting Off the Head Ends the Conflict: A Mechanism for Interpreting and Mitigating Knowledge Conflicts.* ACL Findings 2024.
 - **[Benchmark]** Su, Tang, Ai, Wu, Liu. *ConflictBank: A Benchmark for Evaluating the Influence of Knowledge Conflicts in LLMs.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Survey]** Xu, Qi, Guo, Wang, Ng, Shen, Wang. *Knowledge Conflicts for LLMs: A Survey.* EMNLP 2024.
-- **[Adjacent]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024.
+- **[Survey]** Xu, Qi, Guo, Wang, Ng, Shen, Wang. *Knowledge Conflicts for LLMs: A Survey.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.486)
+- **[Adjacent]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[Recent]** Mandarapu, M., Kunkunuru, S. *Knowledge-Graph Grounding Helps LLMs Only for Out-of-Training Knowledge: A Controlled Study on Clinical Question Answering.* arXiv, 2026. — [arXiv:2606.22419](https://arxiv.org/abs/2606.22419)
 
 ## 10. Worked Example
 

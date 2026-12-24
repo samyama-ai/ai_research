@@ -4,10 +4,11 @@ title: "Corpus Poisoning Detection at Retrieval Time"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Corpus Poisoning Detection at Retrieval Time
@@ -92,6 +93,8 @@ Secondary, but real: **absent ground truth** — no production index has verifie
 - **Agent memory poisoning.** Post-AgentPoison work on persistent poisoning of agent scratchpads and shared vector memory (UIUC, UChicago). Detection here is harder: the corpus is written by the agent itself, so provenance gives nothing.
 - **Adaptive-attack audits.** A small but growing set of papers re-running published defenses against attackers optimizing through the defense; early results are consistently that non-adaptive ASR reductions shrink substantially. *(frontier — verify magnitudes.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Deng et al. (2025) on *AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways* ([DOI](https://doi.org/10.1145/3716628)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any query-local detector survive an adaptive attacker at a deployment-realistic false-positive rate?
@@ -106,15 +109,16 @@ Cost estimate: one 8×A100-day for indexing plus attack optimization; the genera
 
 ## 9. Key References
 
-- **[Foundational]** Zexuan Zhong, Ziqing Huang, Alexander Wettig, Danqi Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023. — arXiv:2310.19156
-- **[Foundational/SOTA attack]** Wei Zou, Runpeng Geng, Binghui Wang, Jinyuan Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025. — arXiv:2402.07867
-- **[SOTA defense]** Chong Xiang, Tong Wu, Zexuan Zhong, David Wagner, Danqi Chen, Prateek Mittal. *Certifiably Robust RAG against Retrieval Corruption.* 2024. — arXiv:2405.15556
-- **[Attack]** Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, Bo Li. *AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases.* NeurIPS, 2024.
-- **[Attack]** Avital Shafran, Roei Schuster, Vitaly Shmatikov. *Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents.* USENIX Security, 2025.
-- **[Attack]** Harsh Chaudhari, Giorgio Severi, John Abascal, Matthew Jagielski, Christopher A. Choquette-Choo, Milad Nasr, Cristina Nita-Rotaru, Alina Oprea. *Phantom: General Trigger Attacks on Retrieval Augmented Language Generation.* 2024. — arXiv:2405.20485
-- **[Defense baseline]** Neel Jain, Avi Schwarzschild, Yuxin Wen, Gowthami Somepalli, John Kirchenbauer, Ping-yeh Chiang, Micah Goldblum, Aniruddha Saha, Jonas Geiping, Tom Goldstein. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — arXiv:2309.00614
-- **[Defense]** Fei Wang, Xingchen Wan, Ruoxi Sun, Jiefeng Chen, Sercan Ö. Arık. *Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models.* 2024. — arXiv:2410.07176
+- **[Foundational]** Zexuan Zhong, Ziqing Huang, Alexander Wettig, Danqi Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023. — [arXiv:2310.19156](https://arxiv.org/abs/2310.19156) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.849)
+- **[Foundational/SOTA attack]** Wei Zou, Runpeng Geng, Binghui Wang, Jinyuan Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025. — [arXiv:2402.07867](https://arxiv.org/abs/2402.07867)
+- **[SOTA defense]** Chong Xiang, Tong Wu, Zexuan Zhong, David Wagner, Danqi Chen, Prateek Mittal. *Certifiably Robust RAG against Retrieval Corruption.* 2024. — [arXiv:2405.15556](https://arxiv.org/abs/2405.15556) — [DOI](https://doi.org/10.1109/satml68715.2026.00029)
+- **[Attack]** Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, Bo Li. *AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4136)
+- **[Attack]** Avital Shafran, Roei Schuster, Vitaly Shmatikov. *Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents.* USENIX Security, 2025 — [arXiv:2406.05870](https://arxiv.org/abs/2406.05870)
+- **[Attack]** Harsh Chaudhari, Giorgio Severi, John Abascal, Matthew Jagielski, Christopher A. Choquette-Choo, Milad Nasr, Cristina Nita-Rotaru, Alina Oprea. *Phantom: General Trigger Attacks on Retrieval Augmented Language Generation.* 2024. — [arXiv:2405.20485](https://arxiv.org/abs/2405.20485)
+- **[Defense baseline]** Neel Jain, Avi Schwarzschild, Yuxin Wen, Gowthami Somepalli, John Kirchenbauer, Ping-yeh Chiang, Micah Goldblum, Aniruddha Saha, Jonas Geiping, Tom Goldstein. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — [arXiv:2309.00614](https://arxiv.org/abs/2309.00614)
+- **[Defense]** Fei Wang, Xingchen Wan, Ruoxi Sun, Jiefeng Chen, Sercan Ö. Arık. *Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models.* 2024. — [arXiv:2410.07176](https://arxiv.org/abs/2410.07176) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1476)
 - **[Survey]** Bang An et al. *Towards Trustworthy Retrieval-Augmented Generation: A Survey.* 2025. — verify identifier before citing.
+- **[SOTA]** Zehang Deng, Yongjian Guo, et al.. *AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways.* 2025. — [DOI](https://doi.org/10.1145/3716628)
 
 ## 10. Worked Example
 

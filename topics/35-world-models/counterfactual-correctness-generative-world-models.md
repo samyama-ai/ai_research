@@ -4,10 +4,11 @@ title: "Counterfactual Correctness of Generative World Models"
 topic: 35-world-models
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Counterfactual Correctness of Generative World Models
@@ -103,20 +104,20 @@ Cost: single-node, days, not weeks.
 
 ## 9. Key References
 
-- **[Foundational]** Judea Pearl. *Causality: Models, Reasoning, and Inference*, 2nd ed. Cambridge University Press, 2009.
-- **[Foundational]** Elias Bareinboim, Juan D. Correa, Duligur Ibeling, Thomas Icard. *On Pearl's Hierarchy and the Foundations of Causal Inference.* In *Probabilistic and Causal Inference: The Works of Judea Pearl*, ACM, 2022.
-- **[Foundational]** David Ha, Jürgen Schmidhuber. *World Models.* NeurIPS, 2018. — arXiv:1803.10122
-- **[Theory]** Arash Nasr-Esfahany, Mohammad Alizadeh, Devavrat Shah. *Counterfactual Identifiability of Bijective Causal Models.* ICML, 2023.
-- **[Theory]** Arash Nasr-Esfahany, Emre Kıcıman. *Counterfactual (Non-)identifiability of Learned Structural Causal Models.* arXiv, 2023.
-- **[Theory]** Francesco Locatello et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019 (best paper). — arXiv:1811.12359
-- **[Method]** Nick Pawlowski, Daniel C. Castro, Ben Glocker. *Deep Structural Causal Models for Tractable Counterfactual Inference.* NeurIPS, 2020.
-- **[Method]** Miguel Monteiro, Fabio De Sousa Ribeiro, Nick Pawlowski, Daniel C. Castro, Ben Glocker. *Measuring Axiomatic Soundness of Counterfactual Image Models.* ICLR, 2023.
-- **[Benchmark]** Fabien Baradel, Natalia Neverova, Julien Mille, Greg Mori, Christian Wolf. *CoPhy: Counterfactual Learning of Physical Dynamics.* ICLR, 2020.
-- **[Benchmark]** Steeven Janny, Fabien Baradel, Natalia Neverova, Madiha Nadri, Greg Mori, Christian Wolf. *Filtered-CoPhy: Unsupervised Learning of Counterfactual Physics in Pixel Space.* ICLR, 2022.
-- **[SOTA]** Keyon Vafa, Justin Y. Chen, Ashesh Rambachan, Jon Kleinberg, Sendhil Mullainathan. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024.
-- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025.
-- **[SOTA]** Jake Bruce et al. *Genie: Generative Interactive Environments.* ICML, 2024 (best paper).
-- **[Survey/Eval]** Saman Motamed et al. *Do generative video models understand physical principles?* (Physics-IQ), 2025.
+- **[Foundational]** Judea Pearl. *Causality: Models, Reasoning, and Inference*, 2nd ed. Cambridge University Press, 2009 — [DOI](https://doi.org/10.5860/choice.47-3771)
+- **[Foundational]** Elias Bareinboim, Juan D. Correa, Duligur Ibeling, Thomas Icard. *On Pearl's Hierarchy and the Foundations of Causal Inference.* In *Probabilistic and Causal Inference: The Works of Judea Pearl*, ACM, 2022 — [DOI](https://doi.org/10.1145/3501714.3501743)
+- **[Foundational]** David Ha, Jürgen Schmidhuber. *World Models.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
+- **[Theory]** Arash Nasr-Esfahany, Mohammad Alizadeh, Devavrat Shah. *Counterfactual Identifiability of Bijective Causal Models.* ICML, 2023 — [arXiv:2302.02228](https://arxiv.org/abs/2302.02228)
+- **[Theory]** Arash Nasr-Esfahany, Emre Kıcıman. *Counterfactual (Non-)identifiability of Learned Structural Causal Models.* arXiv, 2023 — [arXiv:2301.09031](https://arxiv.org/abs/2301.09031)
+- **[Theory]** Francesco Locatello et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019 (best paper). — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Method]** Nick Pawlowski, Daniel C. Castro, Ben Glocker. *Deep Structural Causal Models for Tractable Counterfactual Inference.* NeurIPS, 2020 — [arXiv:2006.06485](https://arxiv.org/abs/2006.06485)
+- **[Method]** Miguel Monteiro, Fabio De Sousa Ribeiro, Nick Pawlowski, Daniel C. Castro, Ben Glocker. *Measuring Axiomatic Soundness of Counterfactual Image Models.* ICLR, 2023 — [arXiv:2303.01274](https://arxiv.org/abs/2303.01274)
+- **[Benchmark]** Fabien Baradel, Natalia Neverova, Julien Mille, Greg Mori, Christian Wolf. *CoPhy: Counterfactual Learning of Physical Dynamics.* ICLR, 2020 — [arXiv:1909.12000](https://arxiv.org/abs/1909.12000)
+- **[Benchmark]** Steeven Janny, Fabien Baradel, Natalia Neverova, Madiha Nadri, Greg Mori, Christian Wolf. *Filtered-CoPhy: Unsupervised Learning of Counterfactual Physics in Pixel Space.* ICLR, 2022 — [arXiv:2202.00368](https://arxiv.org/abs/2202.00368)
+- **[SOTA]** Keyon Vafa, Justin Y. Chen, Ashesh Rambachan, Jon Kleinberg, Sendhil Mullainathan. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0846)
+- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[SOTA]** Jake Bruce et al. *Genie: Generative Interactive Environments.* ICML, 2024 (best paper) — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
+- **[Survey/Eval]** Saman Motamed et al. *Do generative video models understand physical principles?* (Physics-IQ), 2025 — [DOI](https://doi.org/10.1109/wacv61042.2026.00099)
 
 ## 10. Worked Example
 

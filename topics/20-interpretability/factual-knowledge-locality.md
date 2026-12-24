@@ -4,10 +4,11 @@ title: "Locality of Factual Knowledge in Weights"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Locality of Factual Knowledge in Weights
@@ -105,6 +106,8 @@ Second obstruction: **non-identifiability under superposition**. If $F \gg d_{\t
 - **Editing critiques**: unlearning-vs-editing distinction, ripple effects, sequential-edit collapse (multiple academic groups; Meng/Bau lineage at Northeastern, USC, Tsinghua).
 - **Lifelong/localized editing without tracing** — methods that pick layers by optimization rather than by causal attribution, implicitly conceding the localization step *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Pan et al. (2024) on *Unifying Large Language Models and Knowledge Graphs: A Roadmap* ([DOI](https://doi.org/10.1109/tkde.2024.3352100)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any localization method identify parameters that are both necessary and sufficient for a fact, above a random-site control?
@@ -117,19 +120,21 @@ Second obstruction: **non-identifiability under superposition**. If $F \gg d_{\t
 
 ## 9. Key References
 
-- **[Foundational]** Mor Geva, Roei Schuster, Jonathan Berant, Omer Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP, 2021.
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022.
-- **[SOTA]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023.
-- **[SOTA — negative result]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023.
-- **[Mechanism]** Mor Geva, Jasmijn Bastings, Katja Filippova, Amir Globerson. *Dissecting Recall of Factual Associations in Auto-Regressive Language Models.* EMNLP, 2023.
-- **[Critique]** Damai Dai, Li Dong, Yaru Hao, Zhifang Sui, Baobao Chang, Furu Wei. *Knowledge Neurons in Pretrained Transformers.* ACL, 2022.
-- **[Critique]** Jingcheng Niu, Andrew Liu, Zining Zhu, Gerald Penn. *What does the Knowledge Neuron Thesis Have to do with Knowledge?* ICLR, 2024.
-- **[Critique]** Ting-Yun Chang, Jesse Thomason, Robin Jia. *Do Localization Methods Actually Localize Memorized Data in LLMs? A Tale of Two Benchmarks.* NAACL, 2024.
-- **[Critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024.
-- **[Critique]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL, 2023.
-- **[Context]** Nelson Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022.
-- **[Context]** Wes Gurnee, Neel Nanda, Matthew Pauly, Katherine Harvey, Dmitrii Troitskii, Dimitris Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR, 2023.
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023.
+- **[Foundational]** Mor Geva, Roei Schuster, Jonathan Berant, Omer Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.446)
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022 — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[SOTA]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023 — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA — negative result]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Mechanism]** Mor Geva, Jasmijn Bastings, Katja Filippova, Amir Globerson. *Dissecting Recall of Factual Associations in Auto-Regressive Language Models.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.751)
+- **[Critique]** Damai Dai, Li Dong, Yaru Hao, Zhifang Sui, Baobao Chang, Furu Wei. *Knowledge Neurons in Pretrained Transformers.* ACL, 2022 — [arXiv:2104.08696](https://arxiv.org/abs/2104.08696)
+- **[Critique]** Jingcheng Niu, Andrew Liu, Zining Zhu, Gerald Penn. *What does the Knowledge Neuron Thesis Have to do with Knowledge?* ICLR, 2024 — [arXiv:2405.02421](https://arxiv.org/abs/2405.02421)
+- **[Critique]** Ting-Yun Chang, Jesse Thomason, Robin Jia. *Do Localization Methods Actually Localize Memorized Data in LLMs? A Tale of Two Benchmarks.* NAACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.naacl-long.176)
+- **[Critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Critique]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Context]** Nelson Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[Context]** Wes Gurnee, Neel Nanda, Matthew Pauly, Katherine Harvey, Dmitrii Troitskii, Dimitris Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR, 2023 — [arXiv:2305.01610](https://arxiv.org/abs/2305.01610)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Shirui Pan, Linhao Luo, et al.. *Unifying Large Language Models and Knowledge Graphs: A Roadmap.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3352100)
 
 ## 10. Worked Example
 

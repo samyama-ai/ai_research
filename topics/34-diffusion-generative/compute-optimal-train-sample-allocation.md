@@ -4,10 +4,11 @@ title: "Compute-Optimal Allocation Between Diffusion Training and Sampling Steps
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Allocation Between Diffusion Training and Sampling Steps
@@ -85,6 +86,8 @@ The specific obstruction is **confounded measurement compounded by guidance**. C
 - **Few-step generators.** Distillation (consistency, adversarial, distribution-matching) at Stability, NVIDIA, MIT; the practical effect is to make $T$ nearly free, which if it holds retires the problem's sampling axis and replaces it with a distillation-compute axis.
 - **Metric repair.** FD$_{\text{DINOv2}}$ and human-preference models as replacements for FID; adoption is partial, so cross-paper comparison remains broken. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chi et al. (2024) on *Diffusion policy: Visuomotor policy learning via action diffusion* ([DOI](https://doi.org/10.1177/02783649241273668)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** DiT/SiT on ImageNet $256^2$ latents. Grid: $N \in \{33\text{M}, 130\text{M}, 458\text{M}, 675\text{M}\}$ (S/B/L/XL), $D$ set to hit IsoFLOP training budgets $C_{\text{train}} \in \{3, 10, 30\} \times 10^{19}$ FLOPs, $T \in \{4, 8, 16, 32, 64, 128, 250\}$ with EDM Heun and DPM-Solver++, guidance $w$ re-optimized per cell over $\{1.0, 1.5, 2.0, 3.0\}$. Total $\approx 4{,}000$ A100-days including guidance search — large but not frontier.
@@ -95,21 +98,22 @@ The specific obstruction is **confounded measurement compounded by guidance**. C
 
 ## 9. Key References
 
-- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Karras, Aittala, Aila, Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — arXiv:2206.00364
-- **[SOTA]** Peebles, Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — arXiv:2212.09748
-- **[SOTA]** Mei, Delbracio, Talebi, Tu, Patel, Milanfar. *Bigger is not Always Better: Scaling Properties of Latent Diffusion Models.* TMLR, 2024.
-- **[SOTA]** Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML, 2024. — arXiv:2403.03206
-- **[SOTA]** Ma, Tong, Jia, Xu, Xie et al. *Inference-Time Scaling for Diffusion Models beyond Scaling Denoising Steps.* 2025. — arXiv:2501.09732
-- **[Theory]** Chen, Chewi, Li, Li, Salim, Zhang. *Sampling is as Easy as Learning the Score.* ICLR, 2023. — arXiv:2209.11215
-- **[Theory]** Benton, De Bortoli, Doucet, Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024.
-- **[Method]** Lu, Zhou, Bao, Chen, Li, Zhu. *DPM-Solver.* NeurIPS, 2022. — arXiv:2206.00927
-- **[Method]** Song, Dhariwal, Chen, Sutskever. *Consistency Models.* ICML, 2023. — arXiv:2303.01469
-- **[Method]** Salimans, Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR, 2022. — arXiv:2202.00512
-- **[Measurement]** Kynkäänniemi, Karras, Aittala, Aila, Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023.
-- **[Measurement]** Stein et al. *Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models.* NeurIPS, 2023.
-- **[Analogue]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
+- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Karras, Aittala, Aila, Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[SOTA]** Peebles, Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — [arXiv:2212.09748](https://arxiv.org/abs/2212.09748) — [DOI](https://doi.org/10.1109/iccv51070.2023.00387)
+- **[SOTA]** Mei, Delbracio, Talebi, Tu, Patel, Milanfar. *Bigger is not Always Better: Scaling Properties of Latent Diffusion Models.* TMLR, 2024 — [arXiv:2404.01367](https://arxiv.org/abs/2404.01367)
+- **[SOTA]** Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML, 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
+- **[SOTA]** Ma, Tong, Jia, Xu, Xie et al. *Inference-Time Scaling for Diffusion Models beyond Scaling Denoising Steps.* 2025. — [arXiv:2501.09732](https://arxiv.org/abs/2501.09732)
+- **[Theory]** Chen, Chewi, Li, Li, Salim, Zhang. *Sampling is as Easy as Learning the Score.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[Theory]** Benton, De Bortoli, Doucet, Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024 — [arXiv:2308.03686](https://arxiv.org/abs/2308.03686)
+- **[Method]** Lu, Zhou, Bao, Chen, Li, Zhu. *DPM-Solver.* NeurIPS, 2022. — [arXiv:2206.00927](https://arxiv.org/abs/2206.00927) — [DOI](https://doi.org/10.52202/068431-0418)
+- **[Method]** Song, Dhariwal, Chen, Sutskever. *Consistency Models.* ICML, 2023. — [arXiv:2303.01469](https://arxiv.org/abs/2303.01469)
+- **[Method]** Salimans, Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR, 2022. — [arXiv:2202.00512](https://arxiv.org/abs/2202.00512)
+- **[Measurement]** Kynkäänniemi, Karras, Aittala, Aila, Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023 — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[Measurement]** Stein et al. *Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0165)
+- **[Analogue]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Cheng Chi, Zhenjia Xu, et al.. *Diffusion policy: Visuomotor policy learning via action diffusion.* 2024. — [DOI](https://doi.org/10.1177/02783649241273668)
 
 ## 10. Worked Example
 

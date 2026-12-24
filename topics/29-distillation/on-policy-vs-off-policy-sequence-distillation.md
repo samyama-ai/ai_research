@@ -4,10 +4,11 @@ title: "On-Policy versus Off-Policy Sequence Distillation"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # On-Policy versus Off-Policy Sequence Distillation
@@ -115,15 +116,15 @@ and the honest secondary variable is wall-clock, because generation is memory-ba
 
 ## 9. Key References
 
-- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — arXiv:1606.07947
-- **[Foundational]** Stéphane Ross, Geoffrey J. Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — arXiv:1011.0686
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — arXiv:2306.13649
-- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — arXiv:2306.08543
-- **[SOTA]** Jongwoo Ko, Sungnyun Kim, Tianyi Chen, Se-Young Yun. *DistiLLM: Towards Streamlined Distillation for Large Language Models.* ICML, 2024. — arXiv:2402.03898
-- **[Method]** Alexandre Lin, Jeremy Wohlwend, Howard Chen, Tao Lei. *Autoregressive Knowledge Distillation through Imitation Learning (ImitKD).* EMNLP, 2020. — arXiv:2009.07253
-- **[Analysis]** Yuqiao Wen, Zichao Li, Wenyu Du, Lili Mou. *f-Divergence Minimization for Sequence-Level Knowledge Distillation.* ACL, 2023. — arXiv:2307.15190
-- **[Empirical, off-policy at scale]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
+- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Foundational]** Stéphane Ross, Geoffrey J. Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — [arXiv:1011.0686](https://arxiv.org/abs/1011.0686) — [DOI](https://doi.org/10.1184/r1/6550949)
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[SOTA]** Jongwoo Ko, Sungnyun Kim, Tianyi Chen, Se-Young Yun. *DistiLLM: Towards Streamlined Distillation for Large Language Models.* ICML, 2024. — [arXiv:2402.03898](https://arxiv.org/abs/2402.03898)
+- **[Method]** Alexandre Lin, Jeremy Wohlwend, Howard Chen, Tao Lei. *Autoregressive Knowledge Distillation through Imitation Learning (ImitKD).* EMNLP, 2020. — [arXiv:2009.07253](https://arxiv.org/abs/2009.07253) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.494)
+- **[Analysis]** Yuqiao Wen, Zichao Li, Wenyu Du, Lili Mou. *f-Divergence Minimization for Sequence-Level Knowledge Distillation.* ACL, 2023. — [arXiv:2307.15190](https://arxiv.org/abs/2307.15190)
+- **[Empirical, off-policy at scale]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
 
 ## 10. Worked Example
 

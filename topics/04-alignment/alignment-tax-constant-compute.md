@@ -4,10 +4,11 @@ title: "Alignment Tax Measurement at Constant Compute"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alignment Tax Measurement at Constant Compute
@@ -98,6 +99,8 @@ Second obstruction: **the evaluation does not measure the thing it names**. Base
 - **Inference-compute alignment** — safety and preference behavior obtained through reasoning at test time rather than weight updates, which relocates the tax from parameters to token budget and needs a different accounting entirely. *(frontier — verify)*
 - **Evaluation-format robustness** work (Anthropic, EleutherAI harness maintainers) is the prerequisite for any credible $\tilde\tau$.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three open base models with public pretraining data: ~1B, ~7B, ~14B (e.g. the OLMo or Qwen base families, where the pretraining mixture is available or reproducible).
@@ -115,16 +118,17 @@ Second obstruction: **the evaluation does not measure the thing it names**. Base
 
 ## 9. Key References
 
-- **[Foundational]** Amanda Askell, Yuntao Bai, Anna Chen, et al. *A General Language Assistant as a Laboratory for Alignment.* arXiv preprint, 2021. — arXiv:2112.00861
-- **[Foundational]** Long Ouyang, Jeff Wu, Xu Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Foundational]** Nisan Stiennon, Long Ouyang, Jeff Wu, et al. *Learning to summarize with human feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[SOTA]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Yong Lin, Hangyu Lin, Wei Xiong, et al. *Mitigating the Alignment Tax of RLHF.* EMNLP, 2024. — arXiv:2309.06256
-- **[SOTA]** Mitchell Wortsman, Gabriel Ilharco, Jong Wook Kim, et al. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — arXiv:2109.01903
-- **[Empirical]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — arXiv:2310.06452
-- **[Empirical]** Xiangyu Qi, Yi Zeng, Tinghao Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Background]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Background]** Rafael Rafailov, Archit Sharma, Eric Mitchell, et al. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — arXiv:2305.18290
+- **[Foundational]** Amanda Askell, Yuntao Bai, Anna Chen, et al. *A General Language Assistant as a Laboratory for Alignment.* arXiv preprint, 2021. — [arXiv:2112.00861](https://arxiv.org/abs/2112.00861)
+- **[Foundational]** Long Ouyang, Jeff Wu, Xu Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** Nisan Stiennon, Long Ouyang, Jeff Wu, et al. *Learning to summarize with human feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[SOTA]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Yong Lin, Hangyu Lin, Wei Xiong, et al. *Mitigating the Alignment Tax of RLHF.* EMNLP, 2024. — [arXiv:2309.06256](https://arxiv.org/abs/2309.06256)
+- **[SOTA]** Mitchell Wortsman, Gabriel Ilharco, Jong Wook Kim, et al. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — [arXiv:2109.01903](https://arxiv.org/abs/2109.01903) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00780)
+- **[Empirical]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Empirical]** Xiangyu Qi, Yi Zeng, Tinghao Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Background]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Background]** Rafael Rafailov, Archit Sharma, Eric Mitchell, et al. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

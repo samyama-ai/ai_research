@@ -4,10 +4,11 @@ title: "All-to-All Latency Lower Bounds for Expert Parallelism"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # All-to-All Latency Lower Bounds for Expert Parallelism
@@ -91,6 +92,8 @@ Add non-identifiability: a slower kernel that produces less SM contention can yi
 - **Topology-aware expert placement** — reassigning experts to devices to reduce $\max_m \sum_n C_{mn}$ given observed routing statistics; explored by SmartMoE (USENIX ATC 2023) and Lina (USENIX ATC 2023). Whether periodic re-placement beats static placement at $p>1000$ under drifting routers is unsettled. *(frontier — verify)*
 - **Communication lower-bound theory carried over from linear algebra** — the Ballard–Demmel–Holtz–Schwartz program (SIMAX 2011) and red-blue pebbling give tight bounds for dense kernels; extending them to data-dependent sparse routing is, to our knowledge, unattempted. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 64 nodes × 8 H100 (512 GPUs), 400 Gb/s per-GPU IB, NVLink intra-node. A 30–60B-parameter MoE, $d = 6144$, $E = 128$, $k = 8$, $T = 4096$ tokens/GPU. Dump 1000 real routing traces $R$ from steps spread across a full training run (early, mid, late — routing skew changes).
@@ -106,19 +109,21 @@ If $\rho \le 1.15$, production kernels are already near-optimal for the realized
 
 ## 9. Key References
 
-- **[Foundational]** J. Bruck, C.-T. Ho, S. Kipnis, E. Upfal, D. Weathersby. *Efficient Algorithms for All-to-All Communications in Multiport Message-Passing Systems.* IEEE Transactions on Parallel and Distributed Systems, 1997.
-- **[Foundational]** D. Culler, R. Karp, D. Patterson, A. Sahay, K. Schauser, E. Santos, R. Subramonian, T. von Eicken. *LogP: Towards a Realistic Model of Parallel Computation.* PPoPP, 1993.
-- **[Foundational]** R. Thakur, R. Rabenseifner, W. Gropp. *Optimization of Collective Communication Operations in MPICH.* International Journal of High Performance Computing Applications, 2005.
-- **[Foundational]** G. Ballard, J. Demmel, O. Holtz, O. Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM J. Matrix Anal. Appl., 2011.
-- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, Z. Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[SOTA]** C. Hwang, W. Cui, Y. Xiong, Z. Yang, Z. Liu, H. Hu, Z. Wang, R. Salas, J. Jose, P. Ram, J. Chau, P. Cheng, F. Yang, M. Yang, Y. Xiong. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — arXiv:2206.03382
-- **[SOTA]** J. He, J. Zhai, T. Antunes, H. Wang, F. Luo, S. Shi, Q. Li. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022.
-- **[SOTA]** T. Gale, D. Narayanan, C. Young, M. Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — arXiv:2211.15841
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[SOTA]** S. Rajbhandari, C. Li, Z. Yao, M. Zhang, R. Y. Aminabadi, A. A. Awan, J. Rasley, Y. He. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — arXiv:2201.05596
-- **[Survey]** W. Cai, J. Jiang, F. Wang, J. Tang, S. Kim, J. Huang. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
-- **[Survey]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
+- **[Foundational]** J. Bruck, C.-T. Ho, S. Kipnis, E. Upfal, D. Weathersby. *Efficient Algorithms for All-to-All Communications in Multiport Message-Passing Systems.* IEEE Transactions on Parallel and Distributed Systems, 1997 — [DOI](https://doi.org/10.1109/71.642949)
+- **[Foundational]** D. Culler, R. Karp, D. Patterson, A. Sahay, K. Schauser, E. Santos, R. Subramonian, T. von Eicken. *LogP: Towards a Realistic Model of Parallel Computation.* PPoPP, 1993 — [DOI](https://doi.org/10.1145/155332.155333)
+- **[Foundational]** R. Thakur, R. Rabenseifner, W. Gropp. *Optimization of Collective Communication Operations in MPICH.* International Journal of High Performance Computing Applications, 2005 — [DOI](https://doi.org/10.1177/1094342005051521)
+- **[Foundational]** G. Ballard, J. Demmel, O. Holtz, O. Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM J. Matrix Anal. Appl., 2011 — [DOI](https://doi.org/10.1137/090769156)
+- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, Z. Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[SOTA]** C. Hwang, W. Cui, Y. Xiong, Z. Yang, Z. Liu, H. Hu, Z. Wang, R. Salas, J. Jose, P. Ram, J. Chau, P. Cheng, F. Yang, M. Yang, Y. Xiong. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — [arXiv:2206.03382](https://arxiv.org/abs/2206.03382)
+- **[SOTA]** J. He, J. Zhai, T. Antunes, H. Wang, F. Luo, S. Shi, Q. Li. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022 — [DOI](https://doi.org/10.1145/3503221.3508418)
+- **[SOTA]** T. Gale, D. Narayanan, C. Young, M. Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** S. Rajbhandari, C. Li, Z. Yao, M. Zhang, R. Y. Aminabadi, A. A. Awan, J. Rasley, Y. He. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — [arXiv:2201.05596](https://arxiv.org/abs/2201.05596)
+- **[Survey]** W. Cai, J. Jiang, F. Wang, J. Tang, S. Kim, J. Huang. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[Survey]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

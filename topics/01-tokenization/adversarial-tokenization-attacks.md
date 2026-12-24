@@ -4,10 +4,11 @@ title: "Adversarial Inputs Exploiting Tokenization Boundaries"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adversarial Inputs Exploiting Tokenization Boundaries
@@ -105,18 +106,18 @@ Measured by search, not exhaustion: $\mathcal{S}(x)$ is too large, so $\Delta_{\
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[SOTA]** Nicholas Boucher, Ilia Shumailov, Ross Anderson, Nicolas Papernot. *Bad Characters: Imperceptible NLP Attacks.* IEEE Symposium on Security and Privacy, 2022. — arXiv:2106.09898
-- **[SOTA]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — arXiv:2405.05417
-- **[SOTA]** Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[SOTA]** Renato Lui Geh, Zilei Shao, Guy Van den Broeck. *Adversarial Tokenization.* ACL, 2025.
-- **[Defence]** Neel Jain, Avi Schwarzschild, Yuxin Wen, Gowthami Somepalli, John Kirchenbauer, Ping-yeh Chiang, Micah Goldblum, Aniruddha Saha, Jonas Geiping, Tom Goldstein. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — arXiv:2309.00614
-- **[Related]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL, 2020. — arXiv:1910.13267
-- **[Related]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020. — arXiv:2004.03720
-- **[Related]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Alternative]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — arXiv:2105.13626
-- **[Survey]** Yekun Chai, Yewei Fang, Qiwei Peng, Xuhong Li. *Tokenization Falling Short: On Subword Robustness in Large Language Models.* Findings of EMNLP, 2024. — arXiv:2406.11687
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[SOTA]** Nicholas Boucher, Ilia Shumailov, Ross Anderson, Nicolas Papernot. *Bad Characters: Imperceptible NLP Attacks.* IEEE Symposium on Security and Privacy, 2022. — [arXiv:2106.09898](https://arxiv.org/abs/2106.09898) — [DOI](https://doi.org/10.1109/sp46214.2022.9833641)
+- **[SOTA]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[SOTA]** Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[SOTA]** Renato Lui Geh, Zilei Shao, Guy Van den Broeck. *Adversarial Tokenization.* ACL, 2025 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1012)
+- **[Defence]** Neel Jain, Avi Schwarzschild, Yuxin Wen, Gowthami Somepalli, John Kirchenbauer, Ping-yeh Chiang, Micah Goldblum, Aniruddha Saha, Jonas Geiping, Tom Goldstein. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — [arXiv:2309.00614](https://arxiv.org/abs/2309.00614)
+- **[Related]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL, 2020. — [arXiv:1910.13267](https://arxiv.org/abs/1910.13267) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.170)
+- **[Related]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020. — [arXiv:2004.03720](https://arxiv.org/abs/2004.03720) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[Related]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Alternative]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Survey]** Yekun Chai, Yewei Fang, Qiwei Peng, Xuhong Li. *Tokenization Falling Short: On Subword Robustness in Large Language Models.* Findings of EMNLP, 2024. — [arXiv:2406.11687](https://arxiv.org/abs/2406.11687) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.86)
 
 ## 10. Worked Example
 

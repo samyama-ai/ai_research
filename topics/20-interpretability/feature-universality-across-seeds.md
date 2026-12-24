@@ -4,10 +4,11 @@ title: "Universality of Features Across Random Seeds"
 topic: 20-interpretability
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Universality of Features Across Random Seeds
@@ -93,6 +94,8 @@ Compounding: (a) feature splitting makes $U$ depend on $m$, so $U$ is a property
 - **Seed-robustness of circuits** rather than features: whether IOI-style circuits (Wang et al., ICLR 2023) recur across seeds. *(frontier — verify)*
 - **Permutation-symmetry theory** applied to attention heads and MLP neurons jointly, extending Git Re-Basin to transformer blocks.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain $8$ models, 410M params (Pythia architecture), on the same 20B-token corpus. Four seeds vary init + data order; four vary init only (fixed order). Train $3$ SAEs per model at the layer-12 residual stream, $m = 32{,}768$, TopK $k=32$, each with a distinct SAE seed. Cost: roughly 8 × 400 A100-hours pretraining plus 24 SAE runs — under $5\times10^3$ GPU-hours.
@@ -108,16 +111,17 @@ with $\tau^\star$ fixed by requiring the arm-3 null to give $U^{\text{null}} = 0
 
 ## 9. Key References
 
-- **[Foundational]** Yixuan Li, Jason Yosinski, Jeff Clune, Hod Lipson, John Hopcroft. *Convergent Learning: Do Different Neural Networks Learn the Same Representations?* ICLR, 2016. — arXiv:1511.07543
-- **[Foundational]** Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter. *Zoom In: An Introduction to Circuits.* Distill, 2020.
-- **[SOTA]** Wes Gurnee, Theo Horsley, Zifan Carl Guo, Tara Rezaei Kheirkhah, Qinyi Sun, Will Hathaway, Neel Nanda, Dimitris Bertsimas. *Universal Neurons in GPT2 Language Models.* TMLR, 2024. — arXiv:2401.12181
-- **[SOTA]** Bilal Chughtai, Lawrence Chan, Neel Nanda. *A Toy Model of Universality: Reverse Engineering How Networks Learn Group Operations.* ICML, 2023. — arXiv:2302.03025
+- **[Foundational]** Yixuan Li, Jason Yosinski, Jeff Clune, Hod Lipson, John Hopcroft. *Convergent Learning: Do Different Neural Networks Learn the Same Representations?* ICLR, 2016. — [arXiv:1511.07543](https://arxiv.org/abs/1511.07543)
+- **[Foundational]** Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter. *Zoom In: An Introduction to Circuits.* Distill, 2020 — [DOI](https://doi.org/10.23915/distill.00024.001)
+- **[SOTA]** Wes Gurnee, Theo Horsley, Zifan Carl Guo, Tara Rezaei Kheirkhah, Qinyi Sun, Will Hathaway, Neel Nanda, Dimitris Bertsimas. *Universal Neurons in GPT2 Language Models.* TMLR, 2024. — [arXiv:2401.12181](https://arxiv.org/abs/2401.12181)
+- **[SOTA]** Bilal Chughtai, Lawrence Chan, Neel Nanda. *A Toy Model of Universality: Reverse Engineering How Networks Learn Group Operations.* ICML, 2023. — [arXiv:2302.03025](https://arxiv.org/abs/2302.03025)
 - **[SOTA]** Trenton Bricken et al. *Towards Monosemanticity: Decomposing Language Models With Dictionary Learning.* Transformer Circuits Thread, 2023.
-- **[SOTA]** Gonçalo Paulo, Nora Belrose. *Sparse Autoencoders Trained on the Same Data Learn Different Features.* 2025. — arXiv:2501.16615
-- **[SOTA]** Samuel Ainsworth, Jonathan Hayase, Siddhartha Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — arXiv:2209.04836
-- **[Method]** Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — arXiv:1905.00414
-- **[Critique]** Frances Ding, Jean-Stanislas Denain, Jacob Steinhardt. *Grounding Representation Similarity with Statistical Testing.* NeurIPS, 2021.
-- **[Survey]** Max Klabunde, Tobias Schumacher, Markus Strohmaier, Florian Lemmerich. *Similarity of Neural Network Models: A Survey of Functional and Representational Measures.* 2023. — arXiv:2305.06329
+- **[SOTA]** Gonçalo Paulo, Nora Belrose. *Sparse Autoencoders Trained on the Same Data Learn Different Features.* 2025. — [arXiv:2501.16615](https://arxiv.org/abs/2501.16615)
+- **[SOTA]** Samuel Ainsworth, Jonathan Hayase, Siddhartha Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Method]** Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — [arXiv:1905.00414](https://arxiv.org/abs/1905.00414)
+- **[Critique]** Frances Ding, Jean-Stanislas Denain, Jacob Steinhardt. *Grounding Representation Similarity with Statistical Testing.* NeurIPS, 2021 — [arXiv:2108.01661](https://arxiv.org/abs/2108.01661)
+- **[Survey]** Max Klabunde, Tobias Schumacher, Markus Strohmaier, Florian Lemmerich. *Similarity of Neural Network Models: A Survey of Functional and Representational Measures.* 2023. — [arXiv:2305.06329](https://arxiv.org/abs/2305.06329)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

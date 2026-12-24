@@ -4,10 +4,11 @@ title: "Unsupervised Speech Recognition Without Any Text"
 topic: 25-speech-and-audio
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Unsupervised Speech Recognition Without Any Text
@@ -89,6 +90,8 @@ $d$ = DTW-averaged frame distance. Reported within- and across-speaker.
 - **Grounding as symmetry-breaking.** Visually- and video-grounded speech (MIT, Illinois) for concrete vocabulary; coverage remains the limit.
 - **Benchmark reform.** Work on evaluations that do not presuppose an aligner — bitrate-constrained ABX, unit-based lexicon induction *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cui et al. (2025) on *Recent Advances in Speech Language Models: A Survey* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.682)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Can the label-permutation symmetry be broken by phonotactic self-consistency alone, or does it need text?
@@ -104,19 +107,20 @@ $d$ = DTW-averaged frame distance. Reported within- and across-speaker.
 
 ## 9. Key References
 
-- **[Foundational]** Alexei Baevski, Wei-Ning Hsu, Alexis Conneau, Michael Auli. *Unsupervised Speech Recognition.* NeurIPS, 2021. — arXiv:2105.11084
+- **[Foundational]** Alexei Baevski, Wei-Ning Hsu, Alexis Conneau, Michael Auli. *Unsupervised Speech Recognition.* NeurIPS, 2021. — [arXiv:2105.11084](https://arxiv.org/abs/2105.11084)
 - **[Foundational]** Da-Rong Liu, Kuan-Yu Chen, Hung-yi Lee, Lin-shan Lee. *Completely Unsupervised Phoneme Recognition by Adversarially Learning Mapping Relationships from Speech to Phonemes.* ICASSP, 2018.
-- **[Foundational]** Chih-Kuan Yeh, Jianshu Chen, Chengzhu Yu, Dong Yu. *Unsupervised Speech Recognition via Segmental Empirical Output Distribution Matching.* ICLR, 2019.
-- **[SOTA]** Alexander H. Liu, Wei-Ning Hsu, Michael Auli, Alexei Baevski. *Towards End-to-end Unsupervised Speech Recognition.* IEEE SLT, 2022.
-- **[SOTA]** Liang-Hsuan Tseng, En-Pei Hu, Cheng-Han Chiang, Yuan Tseng, Hung-yi Lee, Lin-shan Lee, Shao-Hua Sun. *REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR.* NeurIPS, 2024.
-- **[SOTA]** Wei-Ning Hsu, Benjamin Bolte, Yao-Hung Hubert Tsai, Kushal Lakhotia, Ruslan Salakhutdinov, Abdelrahman Mohamed. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP, 2021.
-- **[Benchmark]** Ewan Dunbar et al. *The Zero Resource Speech Challenge 2017.* ASRU, 2017.
-- **[Benchmark]** Tu Anh Nguyen et al. *The Zero Resource Speech Benchmark 2021: Metrics and Baselines for Unsupervised Spoken Language Modeling.* Interspeech / NeurIPS SAS workshop, 2021.
-- **[Related]** Kushal Lakhotia et al. *On Generative Spoken Language Modeling from Raw Audio.* TACL, 2021.
+- **[Foundational]** Chih-Kuan Yeh, Jianshu Chen, Chengzhu Yu, Dong Yu. *Unsupervised Speech Recognition via Segmental Empirical Output Distribution Matching.* ICLR, 2019 — [arXiv:1812.09323](https://arxiv.org/abs/1812.09323)
+- **[SOTA]** Alexander H. Liu, Wei-Ning Hsu, Michael Auli, Alexei Baevski. *Towards End-to-end Unsupervised Speech Recognition.* IEEE SLT, 2022 — [DOI](https://doi.org/10.1109/slt54892.2023.10023187)
+- **[SOTA]** Liang-Hsuan Tseng, En-Pei Hu, Cheng-Han Chiang, Yuan Tseng, Hung-yi Lee, Lin-shan Lee, Shao-Hua Sun. *REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4110)
+- **[SOTA]** Wei-Ning Hsu, Benjamin Bolte, Yao-Hung Hubert Tsai, Kushal Lakhotia, Ruslan Salakhutdinov, Abdelrahman Mohamed. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP, 2021 — [DOI](https://doi.org/10.1109/taslp.2021.3122291)
+- **[Benchmark]** Ewan Dunbar et al. *The Zero Resource Speech Challenge 2017.* ASRU, 2017 — [DOI](https://doi.org/10.1109/asru.2017.8268953)
+- **[Benchmark]** Tu Anh Nguyen et al. *The Zero Resource Speech Benchmark 2021: Metrics and Baselines for Unsupervised Spoken Language Modeling.* Interspeech / NeurIPS SAS workshop, 2021 — [arXiv:2011.11588](https://arxiv.org/abs/2011.11588)
+- **[Related]** Kushal Lakhotia et al. *On Generative Spoken Language Modeling from Raw Audio.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00430)
 - **[Related]** David Harwath, Antonio Torralba, James Glass. *Unsupervised Learning of Spoken Language with Visual Context.* NeurIPS, 2016.
-- **[Related]** Ondřej Klejch, Electra Wallington, Peter Bell. *Deciphering Speech: a Zero-Resource Approach to Cross-Lingual Transfer in ASR.* Interspeech, 2022.
-- **[Related]** Anders Søgaard, Sebastian Ruder, Ivan Vulić. *On the Limitations of Unsupervised Bilingual Dictionary Induction.* ACL, 2018.
-- **[Survey]** Herman Kamper. *Word Segmentation on Discovered Phone Units with Dynamic Programming and Self-Supervised Scoring.* IEEE/ACM TASLP, 2023.
+- **[Related]** Ondřej Klejch, Electra Wallington, Peter Bell. *Deciphering Speech: a Zero-Resource Approach to Cross-Lingual Transfer in ASR.* Interspeech, 2022 — [DOI](https://doi.org/10.21437/interspeech.2022-10170)
+- **[Related]** Anders Søgaard, Sebastian Ruder, Ivan Vulić. *On the Limitations of Unsupervised Bilingual Dictionary Induction.* ACL, 2018 — [DOI](https://doi.org/10.18653/v1/p18-1072)
+- **[Survey]** Herman Kamper. *Word Segmentation on Discovered Phone Units with Dynamic Programming and Self-Supervised Scoring.* IEEE/ACM TASLP, 2023 — [DOI](https://doi.org/10.1109/taslp.2022.3229264)
+- **[SOTA]** Wenqian Cui, Dianzhi Yu, et al.. *Recent Advances in Speech Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.682)
 
 ## 10. Worked Example
 

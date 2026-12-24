@@ -4,10 +4,11 @@ title: "Auto-Interpretability Label Validation"
 topic: 20-interpretability
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Auto-Interpretability Label Validation
@@ -98,6 +99,8 @@ Compute is *not* the binding constraint: full-model simulation scoring costs on 
 - **Agenda-setting.** Sharkey et al. (2025), *Open Problems in Mechanistic Interpretability*, names explanation evaluation as a central unsolved problem — evidence the blockage is recognized, not that it is resolved.
 - **Frontier-lab internal use.** Anthropic's feature-labeling at Claude 3 Sonnet scale reports label quality qualitatively; the validation protocol behind production use is not fully published *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does an auto-interp score predict anything a practitioner cares about?
@@ -113,15 +116,17 @@ Compute is *not* the binding constraint: full-model simulation scoring costs on 
 ## 9. Key References
 
 - **[Foundational]** Steven Bills, Nick Cammarata, Dan Mossing, Henk Tillman, Leo Gao, Gabriel Goh, Ilya Sutskever, Jan Leike, Jeff Wu, William Saunders. *Language models can explain neurons in language models.* OpenAI, 2023.
-- **[Foundational]** Tolga Bolukbasi, Adam Pearce, Ann Yuan, Andy Coenen, Emily Reif, Fernanda Viégas, Martin Wattenberg. *An Interpretability Illusion for BERT.* 2021. — arXiv:2104.07143
-- **[SOTA]** Gonçalo Paulo, Alex Mallen, Caden Juang, Nora Belrose. *Automatically Interpreting Millions of Features in Large Language Models.* 2024. — arXiv:2410.13928
-- **[Evaluation]** Jing Huang, Atticus Geiger, Karel D'Oosterlinck, Zhengxuan Wu, Christopher Potts. *Rigorously Assessing Natural Language Explanations of Neurons.* BlackboxNLP @ EMNLP, 2023. — arXiv:2309.10312
-- **[Evaluation]** Aleksandar Makelov, Georg Lange, Neel Nanda. *Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control.* ICLR, 2025. — arXiv:2405.08366
-- **[SOTA]** Adam Karvonen, Can Rager, Johnny Lin, Curt Tigges, Joseph Bloom, David Chanin, Yeu-Tong Lau, Eoin Farrell, Arthur Conmy, Callum McDougall, Kola Ayonrinde, Matthew Wearden, Samuel Marks, Neel Nanda. *SAEBench: A Comprehensive Benchmark for Sparse Autoencoders.* 2025. — arXiv:2503.09532
+- **[Foundational]** Tolga Bolukbasi, Adam Pearce, Ann Yuan, Andy Coenen, Emily Reif, Fernanda Viégas, Martin Wattenberg. *An Interpretability Illusion for BERT.* 2021. — [arXiv:2104.07143](https://arxiv.org/abs/2104.07143)
+- **[SOTA]** Gonçalo Paulo, Alex Mallen, Caden Juang, Nora Belrose. *Automatically Interpreting Millions of Features in Large Language Models.* 2024. — [arXiv:2410.13928](https://arxiv.org/abs/2410.13928)
+- **[Evaluation]** Jing Huang, Atticus Geiger, Karel D'Oosterlinck, Zhengxuan Wu, Christopher Potts. *Rigorously Assessing Natural Language Explanations of Neurons.* BlackboxNLP @ EMNLP, 2023. — [arXiv:2309.10312](https://arxiv.org/abs/2309.10312) — [DOI](https://doi.org/10.18653/v1/2023.blackboxnlp-1.24)
+- **[Evaluation]** Aleksandar Makelov, Georg Lange, Neel Nanda. *Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control.* ICLR, 2025. — [arXiv:2405.08366](https://arxiv.org/abs/2405.08366)
+- **[SOTA]** Adam Karvonen, Can Rager, Johnny Lin, Curt Tigges, Joseph Bloom, David Chanin, Yeu-Tong Lau, Eoin Farrell, Arthur Conmy, Callum McDougall, Kola Ayonrinde, Matthew Wearden, Samuel Marks, Neel Nanda. *SAEBench: A Comprehensive Benchmark for Sparse Autoencoders.* 2025. — [arXiv:2503.09532](https://arxiv.org/abs/2503.09532)
 - **[Foundational]** Trenton Bricken et al. *Towards Monosemanticity: Decomposing Language Models With Dictionary Learning.* Transformer Circuits Thread, Anthropic, 2023.
-- **[Foundational]** Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, Lee Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — arXiv:2309.08600
-- **[Survey]** Lee Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
-- **[Context]** Wes Gurnee, Neel Nanda, Matthew Pauly, Katherine Harvey, Dmitrii Troitskii, Dimitris Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR, 2023. — arXiv:2305.01610
+- **[Foundational]** Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, Lee Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[Survey]** Lee Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[Context]** Wes Gurnee, Neel Nanda, Matthew Pauly, Katherine Harvey, Dmitrii Troitskii, Dimitris Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR, 2023. — [arXiv:2305.01610](https://arxiv.org/abs/2305.01610)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

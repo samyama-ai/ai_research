@@ -4,10 +4,11 @@ title: "Token-Level Ensembling Across Heterogeneous Vocabularies"
 topic: 01-tokenization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Token-Level Ensembling Across Heterogeneous Vocabularies
@@ -122,17 +123,17 @@ This compounds with a confounded measurement: $K$ members means $K$ forward pass
 
 ## 9. Key References
 
-- **[Foundational]** Phan, B., Havasi, M., Muckley, M., Ullrich, K. *Understanding and Mitigating Tokenization Bias in Language Models.* 2024.
-- **[SOTA]** Phan, B., Amos, B., Gat, I., Havasi, M., Muckley, M., Ullrich, K. *Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles.* ICML, 2025.
-- **[SOTA]** Timor, N., et al. *Accelerating LLM Inference with Lossless Speculative Decoding Algorithms for Heterogeneous Vocabularies.* ICML, 2025.
-- **[Method]** Xu, Y., Lu, J., Zhang, J. *Bridging the Gap between Different Vocabularies for LLM Ensemble.* NAACL, 2024.
-- **[Method]** Huang, Y., et al. *Ensemble Learning for Heterogeneous Large Language Models with Deep Parallel Collaboration.* NeurIPS, 2024.
-- **[Method]** Yu, Y., et al. *Breaking the Ceiling of the LLM Community by Treating Token Generation as a Classification for Ensembling.* Findings of EMNLP, 2024.
-- **[Adjacent]** Wan, F., Huang, X., Cai, D., Quan, X., Bi, W., Shi, S. *Knowledge Fusion of Large Language Models.* ICLR, 2024.
-- **[Adjacent]** Minixhofer, B., Ponti, E. M., Vulić, I. *Zero-Shot Tokenizer Transfer.* NeurIPS, 2024.
-- **[Adjacent]** Jiang, D., Ren, X., Lin, B. Y. *LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion.* ACL, 2023.
-- **[Adjacent]** Vieira, T., et al. *From Language Models over Tokens to Language Models over Characters.* 2024.
-- **[Background]** Hinton, G. E. *Training Products of Experts by Minimizing Contrastive Divergence.* Neural Computation, 2002.
+- **[Foundational]** Phan, B., Havasi, M., Muckley, M., Ullrich, K. *Understanding and Mitigating Tokenization Bias in Language Models.* 2024 — [arXiv:2406.16829](https://arxiv.org/abs/2406.16829)
+- **[SOTA]** Phan, B., Amos, B., Gat, I., Havasi, M., Muckley, M., Ullrich, K. *Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles.* ICML, 2025 — [arXiv:2410.09303](https://arxiv.org/abs/2410.09303)
+- **[SOTA]** Timor, N., et al. *Accelerating LLM Inference with Lossless Speculative Decoding Algorithms for Heterogeneous Vocabularies.* ICML, 2025 — [arXiv:2502.05202](https://arxiv.org/abs/2502.05202)
+- **[Method]** Xu, Y., Lu, J., Zhang, J. *Bridging the Gap between Different Vocabularies for LLM Ensemble.* NAACL, 2024 — [arXiv:2404.09492](https://arxiv.org/abs/2404.09492)
+- **[Method]** Huang, Y., et al. *Ensemble Learning for Heterogeneous Large Language Models with Deep Parallel Collaboration.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3808)
+- **[Method]** Yu, Y., et al. *Breaking the Ceiling of the LLM Community by Treating Token Generation as a Classification for Ensembling.* Findings of EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.99)
+- **[Adjacent]** Wan, F., Huang, X., Cai, D., Quan, X., Bi, W., Shi, S. *Knowledge Fusion of Large Language Models.* ICLR, 2024 — [arXiv:2401.10491](https://arxiv.org/abs/2401.10491)
+- **[Adjacent]** Minixhofer, B., Ponti, E. M., Vulić, I. *Zero-Shot Tokenizer Transfer.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1484)
+- **[Adjacent]** Jiang, D., Ren, X., Lin, B. Y. *LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion.* ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-long.792)
+- **[Adjacent]** Vieira, T., et al. *From Language Models over Tokens to Language Models over Characters.* 2024 — [arXiv:2412.03719](https://arxiv.org/abs/2412.03719)
+- **[Background]** Hinton, G. E. *Training Products of Experts by Minimizing Contrastive Divergence.* Neural Computation, 2002 — [DOI](https://doi.org/10.1162/089976602760128018)
 
 ## 10. Worked Example
 

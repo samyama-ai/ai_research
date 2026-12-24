@@ -4,10 +4,11 @@ title: "Quantization Sensitivity of Long-Context Keys and Values"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantization Sensitivity of Long-Context Keys and Values
@@ -92,6 +93,8 @@ Second obstruction: **cost asymmetry**. A 128K-token evaluation is 32× the pref
 - **Quantization interacting with sparse attention/eviction** — SCBench-style evaluation of compression stacks, Microsoft Research and academic groups.
 - **Cache quantization in serving systems** (vLLM, TensorRT-LLM, SGLang) where fp8 KV is now default and int4 optional; deployment data on long-context regressions exists inside providers and is not published.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the quantization gap grow with context length at fixed task difficulty?
@@ -109,18 +112,19 @@ Second obstruction: **cost asymmetry**. A 128K-token evaluation is 32× the pref
 
 ## 9. Key References
 
-- **[Foundational]** Sheng et al. *FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU.* ICML, 2023. — arXiv:2303.06865
-- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[SOTA]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML, 2024. — arXiv:2402.02750
-- **[SOTA]** Hooper, Kim, Mohammadzadeh, Mahoney, Shao, Keutzer, Gholami. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* NeurIPS, 2024. — arXiv:2401.18079
-- **[SOTA]** Ashkboos, Mohtashami, Croci, Li, Jaggi, Alistarh, Hoefler, Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[Mechanism]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
-- **[Evaluation]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Evaluation]** Yuan et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP, 2024.
-- **[Evaluation]** Li et al. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods.* ICLR, 2025.
-- **[Theory]** Kumar, Ankner, Spector, Bordelon, Muennighoff, Paul, Pehlevan, Ré, Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[Theory]** Gao, Pavel. *On the Properties of the Softmax Function with Application in Game Theory and Reinforcement Learning.* 2017. — arXiv:1704.00805
-- **[Eviction baseline]** Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — arXiv:2306.14048
+- **[Foundational]** Sheng et al. *FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU.* ICML, 2023. — [arXiv:2303.06865](https://arxiv.org/abs/2303.06865)
+- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML, 2024. — [arXiv:2402.02750](https://arxiv.org/abs/2402.02750)
+- **[SOTA]** Hooper, Kim, Mohammadzadeh, Mahoney, Shao, Keutzer, Gholami. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* NeurIPS, 2024. — [arXiv:2401.18079](https://arxiv.org/abs/2401.18079) — [DOI](https://doi.org/10.52202/079017-0040)
+- **[SOTA]** Ashkboos, Mohtashami, Croci, Li, Jaggi, Alistarh, Hoefler, Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[Mechanism]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Evaluation]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Yuan et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP, 2024 — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Evaluation]** Li et al. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods.* ICLR, 2025 — [arXiv:2412.10319](https://arxiv.org/abs/2412.10319)
+- **[Theory]** Kumar, Ankner, Spector, Bordelon, Muennighoff, Paul, Pehlevan, Ré, Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Theory]** Gao, Pavel. *On the Properties of the Softmax Function with Application in Game Theory and Reinforcement Learning.* 2017. — [arXiv:1704.00805](https://arxiv.org/abs/1704.00805)
+- **[Eviction baseline]** Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

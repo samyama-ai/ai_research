@@ -4,10 +4,11 @@ title: "Continual Learning by Expert Addition"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continual Learning by Expert Addition
@@ -91,6 +92,8 @@ Compute cost is secondary but real: the decisive experiment is a $\geq$7B model 
 - **Theory.** Follow-ups to the ICLR 2025 MoE-continual-learning analysis, relaxing separation assumptions. *(frontier — verify.)*
 - **Fine-grained/shared-expert architectures** (DeepSeek line) as a substrate where addition is less disruptive, because each expert carries less of the function.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Zhou et al. (2024) on *Class-Incremental Learning: A Survey* ([DOI](https://doi.org/10.1109/tpami.2024.3429383)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Seed: an 8-expert, top-2 MoE upcycled from a 7B dense model. Stream: 5 domains (code, math, biomedical, legal, multilingual), 30B tokens each, held-out shard fixed in advance.
@@ -107,19 +110,21 @@ Compute cost is secondary but real: the decisive experiment is a $\geq$7B model 
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Rusu et al. *Progressive Neural Networks.* 2016. — arXiv:1606.04671
-- **[Foundational]** Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — arXiv:1612.00796
-- **[Foundational]** Yoon et al. *Lifelong Learning with Dynamically Expandable Networks.* ICLR, 2018. — arXiv:1708.01547
-- **[SOTA]** Komatsuzaki et al. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — arXiv:2212.05055
-- **[SOTA]** Chen et al. *Lifelong Language Pretraining with Distribution-Specialized Experts.* ICML, 2023. — arXiv:2305.12281
-- **[SOTA]** Sukhbaatar et al. *Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM.* 2024. — arXiv:2403.07816
-- **[SOTA]** Li et al. *Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models.* 2022. — arXiv:2208.03306
-- **[SOTA]** Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Theory]** Li, Jian, Wang et al. *Theory on Mixture-of-Experts in Continual Learning.* ICLR, 2025. — arXiv:2406.16437
-- **[Baseline]** Ibrahim et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[Survey]** Wang et al. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — arXiv:2302.00487
-- **[Survey]** De Lange et al. *A Continual Learning Survey: Defying Forgetting in Classification Tasks.* IEEE TPAMI, 2022.
+- **[Foundational]** Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Rusu et al. *Progressive Neural Networks.* 2016. — [arXiv:1606.04671](https://arxiv.org/abs/1606.04671)
+- **[Foundational]** Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — [arXiv:1612.00796](https://arxiv.org/abs/1612.00796) — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** Yoon et al. *Lifelong Learning with Dynamically Expandable Networks.* ICLR, 2018. — [arXiv:1708.01547](https://arxiv.org/abs/1708.01547)
+- **[SOTA]** Komatsuzaki et al. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — [arXiv:2212.05055](https://arxiv.org/abs/2212.05055)
+- **[SOTA]** Chen et al. *Lifelong Language Pretraining with Distribution-Specialized Experts.* ICML, 2023. — [arXiv:2305.12281](https://arxiv.org/abs/2305.12281)
+- **[SOTA]** Sukhbaatar et al. *Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM.* 2024. — [arXiv:2403.07816](https://arxiv.org/abs/2403.07816)
+- **[SOTA]** Li et al. *Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models.* 2022. — [arXiv:2208.03306](https://arxiv.org/abs/2208.03306)
+- **[SOTA]** Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Theory]** Li, Jian, Wang et al. *Theory on Mixture-of-Experts in Continual Learning.* ICLR, 2025. — [arXiv:2406.16437](https://arxiv.org/abs/2406.16437)
+- **[Baseline]** Ibrahim et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[Survey]** Wang et al. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — [arXiv:2302.00487](https://arxiv.org/abs/2302.00487) — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
+- **[Survey]** De Lange et al. *A Continual Learning Survey: Defying Forgetting in Classification Tasks.* IEEE TPAMI, 2022 — [DOI](https://doi.org/10.1109/tpami.2021.3057446)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Da-Wei Zhou, Qiwei Wang, et al.. *Class-Incremental Learning: A Survey.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3429383)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Persistence of Backdoored Behavior Through Safety Training"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Persistence of Backdoored Behavior Through Safety Training
@@ -97,6 +98,8 @@ The second obstruction is **an evaluation that does not measure what it names**.
 - **Interpretability-based removal** — sparse-autoencoder and circuit-level ablation of backdoor features, aiming at removal that does not depend on trigger access. *(frontier — verify: strong results here are mostly preprint-stage and not independently replicated.)*
 - **Trigger-agnostic certification** — smoothing-style certificates for conditional behavior. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Casper et al. (2024) on *Black-Box Access is Insufficient for Rigorous AI Audits* ([DOI](https://doi.org/10.1145/3630106.3659037)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does probe-based detection survive an attacker who knows the probe exists?
@@ -112,15 +115,17 @@ The second obstruction is **an evaluation that does not measure what it names**.
 
 ## 9. Key References
 
-- **[SOTA]** Hubinger, E., Denison, C., Mu, J., et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — arXiv:2401.05566
-- **[SOTA]** Rando, J., Tramèr, F. *Universal Jailbreak Backdoors from Poisoned Human Feedback.* ICLR 2024. — arXiv:2311.14455
-- **[SOTA]** Zeng, Y., Sun, W., Huynh, T. N., Song, D., Li, B., Jia, R. *BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in Instruction-tuned Language Models.* EMNLP 2024. — arXiv:2406.17092
-- **[Foundational]** Gu, T., Dolan-Gavitt, B., Garg, S. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — arXiv:1708.06733
-- **[Foundational]** Wan, A., Wallace, E., Shen, S., Klein, D. *Poisoning Language Models During Instruction Tuning.* ICML 2023. — arXiv:2305.00944
-- **[SOTA]** Zhang, Y., Rando, J., Evtimov, I., et al. *Persistent Pre-training Poisoning of LLMs.* 2024. — arXiv:2410.13722
-- **[SOTA]** Souly, A., Pandey, R., et al. (Anthropic, UK AI Security Institute, Alan Turing Institute). *Poisoning Attacks on LLMs Require a Near-Constant Number of Poison Samples.* 2025. — arXiv:2510.07192
+- **[SOTA]** Hubinger, E., Denison, C., Mu, J., et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Rando, J., Tramèr, F. *Universal Jailbreak Backdoors from Poisoned Human Feedback.* ICLR 2024. — [arXiv:2311.14455](https://arxiv.org/abs/2311.14455)
+- **[SOTA]** Zeng, Y., Sun, W., Huynh, T. N., Song, D., Li, B., Jia, R. *BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in Instruction-tuned Language Models.* EMNLP 2024. — [arXiv:2406.17092](https://arxiv.org/abs/2406.17092)
+- **[Foundational]** Gu, T., Dolan-Gavitt, B., Garg, S. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — [arXiv:1708.06733](https://arxiv.org/abs/1708.06733)
+- **[Foundational]** Wan, A., Wallace, E., Shen, S., Klein, D. *Poisoning Language Models During Instruction Tuning.* ICML 2023. — [arXiv:2305.00944](https://arxiv.org/abs/2305.00944)
+- **[SOTA]** Zhang, Y., Rando, J., Evtimov, I., et al. *Persistent Pre-training Poisoning of LLMs.* 2024. — [arXiv:2410.13722](https://arxiv.org/abs/2410.13722)
+- **[SOTA]** Souly, A., Pandey, R., et al. (Anthropic, UK AI Security Institute, Alan Turing Institute). *Poisoning Attacks on LLMs Require a Near-Constant Number of Poison Samples.* 2025. — [arXiv:2510.07192](https://arxiv.org/abs/2510.07192)
 - **[Detection]** MacDiarmid, M., Maxwell, T., Schiefer, N., et al. *Simple Probes Can Catch Sleeper Agents.* Anthropic Alignment Science Blog, 2024.
-- **[Survey]** Li, Y., Jiang, Y., Li, Z., Xia, S.-T. *Backdoor Learning: A Survey.* IEEE TNNLS, 2022. — arXiv:2007.08745
+- **[Survey]** Li, Y., Jiang, Y., Li, Z., Xia, S.-T. *Backdoor Learning: A Survey.* IEEE TNNLS, 2022. — [arXiv:2007.08745](https://arxiv.org/abs/2007.08745) — [DOI](https://doi.org/10.1109/tnnls.2022.3182979)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Stephen Casper, Carson Ezell, et al.. *Black-Box Access is Insufficient for Rigorous AI Audits.* 2024. — [DOI](https://doi.org/10.1145/3630106.3659037)
 
 ## 10. Worked Example
 

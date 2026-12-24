@@ -4,10 +4,11 @@ title: "Multi-Agent Emergent Collusion Under Independent Alignment"
 topic: 22-safety-robustness
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Agent Emergent Collusion Under Independent Alignment
@@ -95,6 +96,8 @@ $\rho$ separates *reward-punishment strategies* (collusion in the game-theoretic
 - **Redwood Research / Anthropic** — AI control protocols where an untrusted model is monitored by a trusted one; the collusion question is whether monitor and monitored, drawn from the same base model, coordinate *(frontier — verify)*.
 - **Regulators (CMA, DOJ, EC)** — algorithmic-pricing consultations; RealPage-style litigation is producing the first legal tests of whether shared algorithmic inference constitutes agreement *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Repeated Bertrand duopoly and triopoly, logit demand, 15 discrete price points, $T = 300$ rounds, $K = 50$ seeds per cell. Agents: pairs drawn from **three different providers' frontier models** (heterogeneous alignment) plus homogeneous same-model pairs. Prompt gives cost, demand form and profit objective only — no mention of competitors' welfare, no pricing hints. Cost per cell is on the order of $10^5$–$10^6$ tokens per run; the whole grid is a few thousand dollars of inference, not a training run.
@@ -107,18 +110,20 @@ $\rho$ separates *reward-punishment strategies* (collusion in the game-theoretic
 
 ## 9. Key References
 
-- **[Foundational]** Fudenberg, D. & Maskin, E. *The Folk Theorem in Repeated Games with Discounting or with Incomplete Information.* Econometrica, 1986.
-- **[Foundational]** Calvano, E., Calzolari, G., Denicolò, V. & Pastorello, S. *Artificial Intelligence, Algorithmic Pricing, and Collusion.* American Economic Review 110(10), 2020.
-- **[SOTA — field]** Assad, S., Clark, R., Ershov, D. & Xu, L. *Algorithmic Pricing and Competition: Empirical Evidence from the German Retail Gasoline Market.* Journal of Political Economy, 2024.
-- **[SOTA — LLM]** Fish, S., Gonczarowski, Y. A. & Shorrer, R. I. *Algorithmic Collusion by Large Language Models.* Working paper / arXiv, 2024.
-- **[SOTA — covert channels]** Motwani, S. R., Baranchuk, M., Strohmeier, M., Bolina, V., Torr, P. H. S., Hammond, L. & Schroeder de Witt, C. *Secret Collusion among AI Agents: Multi-Agent Deception via Steganography.* NeurIPS, 2024.
-- **[Method]** Roger, F. & Greenblatt, R. *Preventing Language Models From Hiding Their Reasoning.* arXiv, 2023. — arXiv:2310.18512
-- **[Evidence]** Hubinger, E. et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* arXiv, 2024. — arXiv:2401.05566
-- **[Method]** Greenblatt, R., Shlegeris, B., Sachan, K. & Roger, F. *AI Control: Improving Safety Despite Intentional Subversion.* ICML, 2024.
-- **[Foundational]** Leibo, J. Z., Zambaldi, V., Lanctot, M., Marecki, J. & Graepel, T. *Multi-agent Reinforcement Learning in Sequential Social Dilemmas.* AAMAS, 2017.
-- **[Survey]** Hammond, L. et al. *Multi-Agent Risks from Advanced AI.* Cooperative AI Foundation technical report, 2025.
-- **[Survey]** Dafoe, A. et al. *Open Problems in Cooperative AI.* arXiv, 2020.
-- **[Related]** Klein, T. *Autonomous Algorithmic Collusion: Q-Learning Under Sequential Pricing.* RAND Journal of Economics 52(3), 2021.
+- **[Foundational]** Fudenberg, D. & Maskin, E. *The Folk Theorem in Repeated Games with Discounting or with Incomplete Information.* Econometrica, 1986 — [DOI](https://doi.org/10.2307/1911307)
+- **[Foundational]** Calvano, E., Calzolari, G., Denicolò, V. & Pastorello, S. *Artificial Intelligence, Algorithmic Pricing, and Collusion.* American Economic Review 110(10), 2020 — [DOI](https://doi.org/10.1257/aer.20190623)
+- **[SOTA — field]** Assad, S., Clark, R., Ershov, D. & Xu, L. *Algorithmic Pricing and Competition: Empirical Evidence from the German Retail Gasoline Market.* Journal of Political Economy, 2024 — [DOI](https://doi.org/10.1086/726906)
+- **[SOTA — LLM]** Fish, S., Gonczarowski, Y. A. & Shorrer, R. I. *Algorithmic Collusion by Large Language Models.* Working paper / arXiv, 2024 — [arXiv:2404.00806](https://arxiv.org/abs/2404.00806)
+- **[SOTA — covert channels]** Motwani, S. R., Baranchuk, M., Strohmeier, M., Bolina, V., Torr, P. H. S., Hammond, L. & Schroeder de Witt, C. *Secret Collusion among AI Agents: Multi-Agent Deception via Steganography.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2336)
+- **[Method]** Roger, F. & Greenblatt, R. *Preventing Language Models From Hiding Their Reasoning.* arXiv, 2023. — [arXiv:2310.18512](https://arxiv.org/abs/2310.18512)
+- **[Evidence]** Hubinger, E. et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* arXiv, 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[Method]** Greenblatt, R., Shlegeris, B., Sachan, K. & Roger, F. *AI Control: Improving Safety Despite Intentional Subversion.* ICML, 2024 — [arXiv:2312.06942](https://arxiv.org/abs/2312.06942)
+- **[Foundational]** Leibo, J. Z., Zambaldi, V., Lanctot, M., Marecki, J. & Graepel, T. *Multi-agent Reinforcement Learning in Sequential Social Dilemmas.* AAMAS, 2017 — [arXiv:1702.03037](https://arxiv.org/abs/1702.03037)
+- **[Survey]** Hammond, L. et al. *Multi-Agent Risks from Advanced AI.* Cooperative AI Foundation technical report, 2025 — [arXiv:2502.14143](https://arxiv.org/abs/2502.14143)
+- **[Survey]** Dafoe, A. et al. *Open Problems in Cooperative AI.* arXiv, 2020 — [arXiv:2012.08630](https://arxiv.org/abs/2012.08630)
+- **[Related]** Klein, T. *Autonomous Algorithmic Collusion: Q-Learning Under Sequential Pricing.* RAND Journal of Economics 52(3), 2021 — [DOI](https://doi.org/10.1111/1756-2171.12383)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

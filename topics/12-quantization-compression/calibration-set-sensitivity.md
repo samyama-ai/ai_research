@@ -4,10 +4,11 @@ title: "Calibration Set Size and Distribution Sensitivity"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Set Size and Distribution Sensitivity
@@ -91,6 +92,8 @@ Secondary: **absent ground truth**. There is no defined deployment distribution 
 - **Standardized PTQ benchmarking.** LLMC / LLM-QBench (Gong et al., 2024) provides one harness across many PTQ methods, which is the infrastructure the missing variance study needs.
 - **Long-context and multimodal calibration.** Calibrating with 2048-token sequences for a 128K-context model is an obvious distribution mismatch; the sensitivity has not been quantified. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zhu et al. (2024) on *A Survey on Model Compression for Large Language Models* ([DOI](https://doi.org/10.1162/tacl_a_00704)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B, one method family (GPTQ W4A16 and GPTQ W2A16 — the second to place the effect above the noise floor).
@@ -108,17 +111,19 @@ on a fixed 5-task suite (MMLU, GSM8K, HumanEval, ARC-C, HellaSwag), reported per
 ## 9. Key References
 
 - **[Foundational]** Hassibi, B., Stork, D. *Second Order Derivatives for Network Pruning: Optimal Brain Surgeon.* NIPS, 1992.
-- **[Foundational]** Nagel, M., Amjad, R. A., van Baalen, M., Louizos, C., Blankevoort, T. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML, 2020. — arXiv:2004.10568
-- **[Foundational]** Li, Y., Gong, R., Tan, X., Yang, Y., Hu, P., Zhang, Q., Yu, F., Wang, W., Gu, S. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction.* ICLR, 2021. — arXiv:2102.05426
-- **[SOTA]** Frantar, E., Ashkboos, S., Hoefler, T., Alistarh, D. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** Lin, J., Tang, J., Tang, H., Yang, S., Dang, X., Han, S. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** Xiao, G., Lin, J., Seznec, M., Wu, H., Demouth, J., Han, S. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — arXiv:2211.10438
-- **[SOTA]** Sun, M., Liu, Z., Bansal, A., Kolter, J. Z. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR, 2024. — arXiv:2306.11695
-- **[SOTA]** Ashkboos, S., Mohtashami, A., Croci, M. L., Li, B., Jaggi, M., Alistarh, D., Hoefler, T., Hensman, J. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[Direct]** Williams, M., Aletras, N. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL, 2024. — arXiv:2311.09755
-- **[Direct]** Jaiswal, A., Gan, Z., Du, X., Zhang, B., Wang, Z., Yang, Y. *Compressing LLMs: The Truth Is Rarely Pure and Never Simple.* ICLR, 2024. — arXiv:2310.01382
-- **[Survey]** Nagel, M., Fournarakis, M., Amjad, R. A., Bondarenko, Y., van Baalen, M., Blankevoort, T. *A White Paper on Neural Network Quantization.* Qualcomm AI Research, 2021. — arXiv:2106.08295
-- **[Benchmark]** Kurtic, E., Marques, A., Pandit, S., Kurtz, M., Alistarh, D. *"Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization.* 2025. — arXiv:2411.02355
+- **[Foundational]** Nagel, M., Amjad, R. A., van Baalen, M., Louizos, C., Blankevoort, T. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML, 2020. — [arXiv:2004.10568](https://arxiv.org/abs/2004.10568)
+- **[Foundational]** Li, Y., Gong, R., Tan, X., Yang, Y., Hu, P., Zhang, Q., Yu, F., Wang, W., Gu, S. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction.* ICLR, 2021. — [arXiv:2102.05426](https://arxiv.org/abs/2102.05426)
+- **[SOTA]** Frantar, E., Ashkboos, S., Hoefler, T., Alistarh, D. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Lin, J., Tang, J., Tang, H., Yang, S., Dang, X., Han, S. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Xiao, G., Lin, J., Seznec, M., Wu, H., Demouth, J., Han, S. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — [arXiv:2211.10438](https://arxiv.org/abs/2211.10438)
+- **[SOTA]** Sun, M., Liu, Z., Bansal, A., Kolter, J. Z. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR, 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[SOTA]** Ashkboos, S., Mohtashami, A., Croci, M. L., Li, B., Jaggi, M., Alistarh, D., Hoefler, T., Hensman, J. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[Direct]** Williams, M., Aletras, N. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL, 2024. — [arXiv:2311.09755](https://arxiv.org/abs/2311.09755) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.544)
+- **[Direct]** Jaiswal, A., Gan, Z., Du, X., Zhang, B., Wang, Z., Yang, Y. *Compressing LLMs: The Truth Is Rarely Pure and Never Simple.* ICLR, 2024. — [arXiv:2310.01382](https://arxiv.org/abs/2310.01382)
+- **[Survey]** Nagel, M., Fournarakis, M., Amjad, R. A., Bondarenko, Y., van Baalen, M., Blankevoort, T. *A White Paper on Neural Network Quantization.* Qualcomm AI Research, 2021. — [arXiv:2106.08295](https://arxiv.org/abs/2106.08295)
+- **[Benchmark]** Kurtic, E., Marques, A., Pandit, S., Kurtz, M., Alistarh, D. *"Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization.* 2025. — [arXiv:2411.02355](https://arxiv.org/abs/2411.02355) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1304)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Xunyu Zhu, Jian Li, et al.. *A Survey on Model Compression for Large Language Models.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00704)
 
 ## 10. Worked Example
 

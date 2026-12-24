@@ -4,10 +4,11 @@ title: "Attention Temperature and Logit Scaling for Long Context"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Temperature and Logit Scaling for Long Context
@@ -91,6 +92,8 @@ Secondary: **non-identifiability.** $\tau$ is absorbable into $\|q\|\|k\|$, so a
 - QK-norm as standard practice in open frontier models, which changes the problem: with normalized $q,k$, logits are bounded by construction and the $\log n$ term becomes explicit and tunable.
 - Hybrid attention/SSM stacks, where only a few full-attention layers exist and per-layer $\tau$ is cheap to fit *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 7B RoPE model with QK-norm (so logit scale is identifiable), continued-pretrained to 128k once. Frozen thereafter. Inference-only sweep.
@@ -108,19 +111,21 @@ Secondary: **non-identifiability.** $\tau$ is absorbable into $\|q\|\|k\|$, so a
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — arXiv:1706.03762
-- **[Foundational]** Hahn. *Theoretical Limitations of Self-Attention in Neural Sequence Models.* TACL 2020. — arXiv:1906.06755
-- **[Foundational]** Chiang, Cholak. *Overcoming a Theoretical Limitation of Self-Attention.* ACL 2022. — arXiv:2202.12172
-- **[SOTA]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — arXiv:2309.00071
-- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[SOTA]** Veličković, Perivolaropoulos, Barbero, Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — arXiv:2410.01104
-- **[Related]** Chen, Wong, Chen, Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — arXiv:2306.15595
-- **[Related]** Su et al. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024. — arXiv:2104.09864
-- **[Related]** Press, Smith, Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR 2022. — arXiv:2108.12409
-- **[Related]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — arXiv:2303.06296
-- **[Related]** Ding et al. *LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens.* ICML 2024. — arXiv:2402.13753
-- **[Related]** Henry, Dachapally, Pawar, Chen. *Query-Key Normalization for Transformers.* Findings of EMNLP 2020.
-- **[Frontier]** Nakanishi. *Scalable-Softmax Is Superior for Attention.* 2025. — arXiv:2501.19399
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Hahn. *Theoretical Limitations of Self-Attention in Neural Sequence Models.* TACL 2020. — [arXiv:1906.06755](https://arxiv.org/abs/1906.06755) — [DOI](https://doi.org/10.1162/tacl_a_00306)
+- **[Foundational]** Chiang, Cholak. *Overcoming a Theoretical Limitation of Self-Attention.* ACL 2022. — [arXiv:2202.12172](https://arxiv.org/abs/2202.12172) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.527)
+- **[SOTA]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Veličković, Perivolaropoulos, Barbero, Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — [arXiv:2410.01104](https://arxiv.org/abs/2410.01104)
+- **[Related]** Chen, Wong, Chen, Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — [arXiv:2306.15595](https://arxiv.org/abs/2306.15595)
+- **[Related]** Su et al. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024. — [arXiv:2104.09864](https://arxiv.org/abs/2104.09864) — [DOI](https://doi.org/10.1016/j.neucom.2023.127063)
+- **[Related]** Press, Smith, Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR 2022. — [arXiv:2108.12409](https://arxiv.org/abs/2108.12409)
+- **[Related]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Related]** Ding et al. *LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens.* ICML 2024. — [arXiv:2402.13753](https://arxiv.org/abs/2402.13753)
+- **[Related]** Henry, Dachapally, Pawar, Chen. *Query-Key Normalization for Transformers.* Findings of EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.379)
+- **[Frontier]** Nakanishi. *Scalable-Softmax Is Superior for Attention.* 2025. — [arXiv:2501.19399](https://arxiv.org/abs/2501.19399)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

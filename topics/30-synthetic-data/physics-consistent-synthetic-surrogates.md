@@ -4,10 +4,11 @@ title: "Physically Consistent Synthetic Data for Scientific Surrogates"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Physically Consistent Synthetic Data for Scientific Surrogates
@@ -92,6 +93,8 @@ Secondary: **absent ground truth.** $p^\star$ is defined by the solver, so a syn
 - **Diffusion emulators for weather ensembles**, GenCast (Price et al., *Nature*, 2025), where calibration against reanalysis is the physics check rather than a residual. Best current template for what a consistency metric should look like.
 - **Data-curation-for-science** groups (Polymathic AI, The Well) building the corpora on which the fixed-compute experiment could be run. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meng et al. (2025) on *When physics meets machine learning: a survey of physics-informed machine learning* ([DOI](https://doi.org/10.1007/s44379-025-00016-0)); and Azizzadenesheli et al. (2024) on *Neural operators for accelerating scientific simulations and design* ([DOI](https://doi.org/10.1038/s42254-024-00712-5)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed total GPU-hours, does synthetic augmentation beat more solver runs?
@@ -109,19 +112,21 @@ Secondary: **absent ground truth.** $p^\star$ is defined by the solver, so a syn
 ## 9. Key References
 
 - **[Foundational]** Raissi, Perdikaris & Karniadakis. *Physics-Informed Neural Networks.* Journal of Computational Physics, 2019.
-- **[Foundational]** Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya, Stuart & Anandkumar. *Fourier Neural Operator for Parametric Partial Differential Equations.* ICLR, 2021. — arXiv:2010.08895
-- **[SOTA]** Brandstetter, Welling & Worrall. *Lie Point Symmetry Data Augmentation for Neural PDE Solvers.* ICML, 2022. — arXiv:2202.07643
-- **[SOTA]** Lippe, Veeling, Perdikaris, Turner & Brandstetter. *PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers.* NeurIPS, 2023. — arXiv:2308.05732
-- **[SOTA]** Herde, Raonić, Rohner, Käppeli, Molinaro, de Bézenac & Mishra. *Poseidon: Efficient Foundation Models for PDEs.* NeurIPS, 2024. — arXiv:2405.19101
-- **[SOTA]** Price, Sanchez-Gonzalez, Alet, Andersson, El-Kadi, Masters, Ewalds, Stott, Mohamed, Battaglia, Lam & Willson. *Probabilistic weather forecasting with machine learning.* Nature, 2025.
-- **[Critical]** Krishnapriyan, Gholami, Zhe, Kirby & Mahoney. *Characterizing Possible Failure Modes in Physics-Informed Neural Networks.* NeurIPS, 2021. — arXiv:2109.01050
-- **[Critical]** McGreivy & Hakim. *Weak baselines and reporting biases lead to overoptimism in machine learning for fluid-related partial differential equations.* Nature Machine Intelligence, 2024. — arXiv:2407.07218
-- **[Critical]** Shumailov, Shumaylov, Zhao, Papernot, Anderson & Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024.
-- **[Method]** Um, Brand, Fei, Holl & Thuerey. *Solver-in-the-Loop: Learning from Differentiable Physics to Interact with Iterative PDE-Solvers.* NeurIPS, 2020. — arXiv:2007.00016
-- **[Method]** Hansen, Maddix, Alizadeh, Gupta & Mahoney. *Learning Physical Models that Can Respect Conservation Laws.* ICML, 2023. — arXiv:2302.11002
-- **[Benchmark]** Takamoto, Praditia, Leiteritz, MacKinlay, Alesiani, Pflüger & Niepert. *PDEBench: An Extensive Benchmark for Scientific Machine Learning.* NeurIPS Datasets & Benchmarks, 2022. — arXiv:2210.07182
-- **[Benchmark]** Ohana et al. *The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2412.00568
-- **[Survey]** Karniadakis, Kevrekidis, Lu, Perdikaris, Wang & Yang. *Physics-informed machine learning.* Nature Reviews Physics, 2021.
+- **[Foundational]** Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya, Stuart & Anandkumar. *Fourier Neural Operator for Parametric Partial Differential Equations.* ICLR, 2021. — [arXiv:2010.08895](https://arxiv.org/abs/2010.08895)
+- **[SOTA]** Brandstetter, Welling & Worrall. *Lie Point Symmetry Data Augmentation for Neural PDE Solvers.* ICML, 2022. — [arXiv:2202.07643](https://arxiv.org/abs/2202.07643)
+- **[SOTA]** Lippe, Veeling, Perdikaris, Turner & Brandstetter. *PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers.* NeurIPS, 2023. — [arXiv:2308.05732](https://arxiv.org/abs/2308.05732) — [DOI](https://doi.org/10.52202/075280-2946)
+- **[SOTA]** Herde, Raonić, Rohner, Käppeli, Molinaro, de Bézenac & Mishra. *Poseidon: Efficient Foundation Models for PDEs.* NeurIPS, 2024. — [arXiv:2405.19101](https://arxiv.org/abs/2405.19101) — [DOI](https://doi.org/10.52202/079017-2311)
+- **[SOTA]** Price, Sanchez-Gonzalez, Alet, Andersson, El-Kadi, Masters, Ewalds, Stott, Mohamed, Battaglia, Lam & Willson. *Probabilistic weather forecasting with machine learning.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-024-08252-9)
+- **[Critical]** Krishnapriyan, Gholami, Zhe, Kirby & Mahoney. *Characterizing Possible Failure Modes in Physics-Informed Neural Networks.* NeurIPS, 2021. — [arXiv:2109.01050](https://arxiv.org/abs/2109.01050)
+- **[Critical]** McGreivy & Hakim. *Weak baselines and reporting biases lead to overoptimism in machine learning for fluid-related partial differential equations.* Nature Machine Intelligence, 2024. — [arXiv:2407.07218](https://arxiv.org/abs/2407.07218) — [DOI](https://doi.org/10.1038/s42256-024-00897-5)
+- **[Critical]** Shumailov, Shumaylov, Zhao, Papernot, Anderson & Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Method]** Um, Brand, Fei, Holl & Thuerey. *Solver-in-the-Loop: Learning from Differentiable Physics to Interact with Iterative PDE-Solvers.* NeurIPS, 2020. — [arXiv:2007.00016](https://arxiv.org/abs/2007.00016)
+- **[Method]** Hansen, Maddix, Alizadeh, Gupta & Mahoney. *Learning Physical Models that Can Respect Conservation Laws.* ICML, 2023. — [arXiv:2302.11002](https://arxiv.org/abs/2302.11002) — [DOI](https://doi.org/10.1016/j.physd.2023.133952)
+- **[Benchmark]** Takamoto, Praditia, Leiteritz, MacKinlay, Alesiani, Pflüger & Niepert. *PDEBench: An Extensive Benchmark for Scientific Machine Learning.* NeurIPS Datasets & Benchmarks, 2022. — [arXiv:2210.07182](https://arxiv.org/abs/2210.07182) — [DOI](https://doi.org/10.52202/068431-0117)
+- **[Benchmark]** Ohana et al. *The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2412.00568](https://arxiv.org/abs/2412.00568)
+- **[Survey]** Karniadakis, Kevrekidis, Lu, Perdikaris, Wang & Yang. *Physics-informed machine learning.* Nature Reviews Physics, 2021 — [DOI](https://doi.org/10.1038/s42254-021-00314-5)
+- **[SOTA]** Chuizheng Meng, Sam Griesemer, et al.. *When physics meets machine learning: a survey of physics-informed machine learning.* 2025. — [DOI](https://doi.org/10.1007/s44379-025-00016-0)
+- **[SOTA]** Kamyar Azizzadenesheli, Nikola Kovachki, et al.. *Neural operators for accelerating scientific simulations and design.* 2024. — [DOI](https://doi.org/10.1038/s42254-024-00712-5)
 
 ## 10. Worked Example
 

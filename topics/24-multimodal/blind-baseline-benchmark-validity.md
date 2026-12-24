@@ -4,10 +4,11 @@ title: "Blind Baselines Beating Multimodal Benchmarks"
 topic: 24-multimodal
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Blind Baselines Beating Multimodal Benchmarks
@@ -104,20 +105,20 @@ The obstruction is **non-identifiability of the blind ceiling under a confounded
 
 ## 9. Key References
 
-- **[Foundational]** S. Antol, A. Agrawal, J. Lu, M. Mitchell, D. Batra, C. L. Zitnick, D. Parikh. *VQA: Visual Question Answering.* ICCV, 2015. — arXiv:1505.00468
-- **[Foundational]** Y. Goyal, T. Khot, D. Summers-Stay, D. Batra, D. Parikh. *Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering.* CVPR, 2017. — arXiv:1612.00837
-- **[Foundational]** P. Zhang, Y. Goyal, D. Summers-Stay, D. Batra, D. Parikh. *Yin and Yang: Balancing and Answering Binary Visual Questions.* CVPR, 2016. — arXiv:1511.05099
-- **[Foundational]** A. Agrawal, D. Batra, D. Parikh. *Analyzing the Behavior of Visual Question Answering Models.* EMNLP, 2016. — arXiv:1606.07356
-- **[Method]** A. Anand, E. Belilovsky, K. Kastner, H. Larochelle, A. Courville. *Blindfold Baselines for Embodied QA.* ViGIL Workshop, NeurIPS, 2018. — arXiv:1811.05013
-- **[Method]** J. Thomason, D. Gordon, Y. Bisk. *Shifting the Baseline: Single Modality Performance on Visual Navigation & QA.* NAACL, 2019.
-- **[Method]** A. Poliak, J. Naradowsky, A. Haldar, R. Rudinger, B. Van Durme. *Hypothesis Only Baselines in Natural Language Inference.* \*SEM, 2018.
-- **[Method]** S. Gururangan, S. Swayamdipta, O. Levy, R. Schwartz, S. R. Bowman, N. A. Smith. *Annotation Artifacts in Natural Language Inference Data.* NAACL, 2018.
-- **[Measurement]** J. Hessel, L. Lee. *Does my multimodal model learn cross-modal interactions? It's harder to tell than you might think!* EMNLP, 2020. — arXiv:2010.06572
-- **[SOTA]** L. Chen, J. Li, X. Dong, P. Zhang, Y. Zang, Z. Chen, H. Duan, J. Wang, Y. Qiao, D. Lin, F. Zhao. *Are We on the Right Way for Evaluating Large Vision-Language Models?* (MMStar). NeurIPS Datasets & Benchmarks, 2024. — arXiv:2403.20330
-- **[SOTA]** X. Yue, Y. Ni, K. Zhang, T. Zheng, R. Liu, G. Zhang, S. Stevens, et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR, 2024. — arXiv:2311.16502
-- **[SOTA]** X. Yue, T. Zheng, Y. Ni, et al. *MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark.* 2024. — arXiv:2409.02813
-- **[Related]** S. Tong, Z. Liu, Y. Zhai, Y. Ma, Y. LeCun, S. Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — arXiv:2401.06209
-- **[Survey]** A. Torralba, A. A. Efros. *Unbiased Look at Dataset Bias.* CVPR, 2011.
+- **[Foundational]** S. Antol, A. Agrawal, J. Lu, M. Mitchell, D. Batra, C. L. Zitnick, D. Parikh. *VQA: Visual Question Answering.* ICCV, 2015. — [arXiv:1505.00468](https://arxiv.org/abs/1505.00468)
+- **[Foundational]** Y. Goyal, T. Khot, D. Summers-Stay, D. Batra, D. Parikh. *Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering.* CVPR, 2017. — [arXiv:1612.00837](https://arxiv.org/abs/1612.00837) — [DOI](https://doi.org/10.1007/s11263-018-1116-0)
+- **[Foundational]** P. Zhang, Y. Goyal, D. Summers-Stay, D. Batra, D. Parikh. *Yin and Yang: Balancing and Answering Binary Visual Questions.* CVPR, 2016. — [arXiv:1511.05099](https://arxiv.org/abs/1511.05099) — [DOI](https://doi.org/10.1109/cvpr.2016.542)
+- **[Foundational]** A. Agrawal, D. Batra, D. Parikh. *Analyzing the Behavior of Visual Question Answering Models.* EMNLP, 2016. — [arXiv:1606.07356](https://arxiv.org/abs/1606.07356) — [DOI](https://doi.org/10.18653/v1/d16-1203)
+- **[Method]** A. Anand, E. Belilovsky, K. Kastner, H. Larochelle, A. Courville. *Blindfold Baselines for Embodied QA.* ViGIL Workshop, NeurIPS, 2018. — [arXiv:1811.05013](https://arxiv.org/abs/1811.05013)
+- **[Method]** J. Thomason, D. Gordon, Y. Bisk. *Shifting the Baseline: Single Modality Performance on Visual Navigation & QA.* NAACL, 2019 — [DOI](https://doi.org/10.18653/v1/n19-1197)
+- **[Method]** A. Poliak, J. Naradowsky, A. Haldar, R. Rudinger, B. Van Durme. *Hypothesis Only Baselines in Natural Language Inference.* \*SEM, 2018 — [DOI](https://doi.org/10.18653/v1/s18-2023)
+- **[Method]** S. Gururangan, S. Swayamdipta, O. Levy, R. Schwartz, S. R. Bowman, N. A. Smith. *Annotation Artifacts in Natural Language Inference Data.* NAACL, 2018 — [DOI](https://doi.org/10.18653/v1/n18-2017)
+- **[Measurement]** J. Hessel, L. Lee. *Does my multimodal model learn cross-modal interactions? It's harder to tell than you might think!* EMNLP, 2020. — [arXiv:2010.06572](https://arxiv.org/abs/2010.06572) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.62)
+- **[SOTA]** L. Chen, J. Li, X. Dong, P. Zhang, Y. Zang, Z. Chen, H. Duan, J. Wang, Y. Qiao, D. Lin, F. Zhao. *Are We on the Right Way for Evaluating Large Vision-Language Models?* (MMStar). NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2403.20330](https://arxiv.org/abs/2403.20330) — [DOI](https://doi.org/10.52202/079017-0850)
+- **[SOTA]** X. Yue, Y. Ni, K. Zhang, T. Zheng, R. Liu, G. Zhang, S. Stevens, et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR, 2024. — [arXiv:2311.16502](https://arxiv.org/abs/2311.16502) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00913)
+- **[SOTA]** X. Yue, T. Zheng, Y. Ni, et al. *MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark.* 2024. — [arXiv:2409.02813](https://arxiv.org/abs/2409.02813)
+- **[Related]** S. Tong, Z. Liu, Y. Zhai, Y. Ma, Y. LeCun, S. Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — [arXiv:2401.06209](https://arxiv.org/abs/2401.06209) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
+- **[Survey]** A. Torralba, A. A. Efros. *Unbiased Look at Dataset Bias.* CVPR, 2011 — [DOI](https://doi.org/10.1109/cvpr.2011.5995347)
 
 ## 10. Worked Example
 

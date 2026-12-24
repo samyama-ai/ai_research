@@ -4,10 +4,11 @@ title: "Active Data Selection Under Streaming Constraints"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Active Data Selection Under Streaming Constraints
@@ -99,6 +100,8 @@ Second obstruction: **non-identifiability of the gain**. A selector that improve
 - **Streaming submodular under non-monotone and matroid constraints** — theory groups at ETH/EPFL/Google Research continue on approximation ratios; the gap to the ML setting (non-stationary $f$) remains unbridged.
 - *(frontier — verify)* Charging selector FLOPs explicitly is beginning to appear in ablation tables; it is not yet standard, and its absence is the main reason cross-paper comparison fails.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *DataComp-LM: In search of the next generation of training sets for language models* ([DOI](https://doi.org/10.52202/079017-0455)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any streaming selector beat uniform reservoir sampling at *matched total FLOPs*?
@@ -110,19 +113,21 @@ Second obstruction: **non-identifiability of the gain**. A selector that improve
 
 ## 9. Key References
 
-- **[Foundational]** Ashwinkumar Badanidiyuru, Baharan Mirzasoleiman, Amin Karbasi, Andreas Krause. *Streaming Submodular Maximization: Massive Data Summarization on the Fly.* KDD, 2014.
-- **[Foundational]** Jeffrey S. Vitter. *Random Sampling with a Reservoir.* ACM Transactions on Mathematical Software, 1985.
-- **[Theory SOTA]** Moran Feldman, Ashkan Norouzi-Fard, Ola Svensson, Rico Zenklusen. *The One-Way Communication Complexity of Submodular Maximization with Applications to Streaming and Robustness.* ICML/STOC, 2020.
-- **[SOTA]** Sören Mindermann et al. *Prioritized Training on Points that are Learnable, Worth Learning, and Not Yet Learnt.* ICML, 2022. — arXiv:2206.07137
-- **[SOTA]** Talfan Evans et al. *Data Curation via Joint Example Selection Further Accelerates Multimodal Learning.* ICML/NeurIPS-track, 2024. — arXiv:2406.17711
-- **[SOTA]** Zhenghao Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024. — arXiv:2404.07965
-- **[SOTA]** Sang Michael Xie, Shibani Santurkar, Tengyu Ma, Percy Liang. *Data Selection for Language Models via Importance Resampling.* NeurIPS, 2023. — arXiv:2302.03169
-- **[SOTA]** Sang Michael Xie et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023.
-- **[Established]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022.
-- **[Established]** Cody Coleman et al. *Selection via Proxy: Efficient Data Selection for Deep Learning.* ICLR, 2020.
-- **[Established]** Angelos Katharopoulos, François Fleuret. *Not All Samples Are Created Equal: Deep Learning with Importance Sampling.* ICML, 2018.
-- **[Related]** Kushal Tirumala, Daniel Simig, Armen Aghajanyan, Ari Morcos. *D4: Improving LLM Pretraining via Document De-Duplication and Diversification.* NeurIPS Datasets & Benchmarks, 2023.
-- **[Survey]** Alon Albalak et al. *A Survey on Data Selection for Language Models.* TMLR, 2024.
+- **[Foundational]** Ashwinkumar Badanidiyuru, Baharan Mirzasoleiman, Amin Karbasi, Andreas Krause. *Streaming Submodular Maximization: Massive Data Summarization on the Fly.* KDD, 2014 — [DOI](https://doi.org/10.1145/2623330.2623637)
+- **[Foundational]** Jeffrey S. Vitter. *Random Sampling with a Reservoir.* ACM Transactions on Mathematical Software, 1985 — [DOI](https://doi.org/10.1145/3147.3165)
+- **[Theory SOTA]** Moran Feldman, Ashkan Norouzi-Fard, Ola Svensson, Rico Zenklusen. *The One-Way Communication Complexity of Submodular Maximization with Applications to Streaming and Robustness.* ICML/STOC, 2020 — [DOI](https://doi.org/10.1145/3357713.3384286)
+- **[SOTA]** Sören Mindermann et al. *Prioritized Training on Points that are Learnable, Worth Learning, and Not Yet Learnt.* ICML, 2022. — [arXiv:2206.07137](https://arxiv.org/abs/2206.07137)
+- **[SOTA]** Talfan Evans et al. *Data Curation via Joint Example Selection Further Accelerates Multimodal Learning.* ICML/NeurIPS-track, 2024. — [arXiv:2406.17711](https://arxiv.org/abs/2406.17711) — [DOI](https://doi.org/10.52202/079017-4485)
+- **[SOTA]** Zhenghao Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024. — [arXiv:2404.07965](https://arxiv.org/abs/2404.07965)
+- **[SOTA]** Sang Michael Xie, Shibani Santurkar, Tengyu Ma, Percy Liang. *Data Selection for Language Models via Importance Resampling.* NeurIPS, 2023. — [arXiv:2302.03169](https://arxiv.org/abs/2302.03169) — [DOI](https://doi.org/10.52202/075280-1482)
+- **[SOTA]** Sang Michael Xie et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3059)
+- **[Established]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Established]** Cody Coleman et al. *Selection via Proxy: Efficient Data Selection for Deep Learning.* ICLR, 2020 — [arXiv:1906.11829](https://arxiv.org/abs/1906.11829)
+- **[Established]** Angelos Katharopoulos, François Fleuret. *Not All Samples Are Created Equal: Deep Learning with Importance Sampling.* ICML, 2018 — [arXiv:1803.00942](https://arxiv.org/abs/1803.00942)
+- **[Related]** Kushal Tirumala, Daniel Simig, Armen Aghajanyan, Ari Morcos. *D4: Improving LLM Pretraining via Document De-Duplication and Diversification.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-2348)
+- **[Survey]** Alon Albalak et al. *A Survey on Data Selection for Language Models.* TMLR, 2024 — [arXiv:2402.16827](https://arxiv.org/abs/2402.16827)
+- **[SOTA]** Jeffrey Ji-Peng Li, Alex Fang, et al.. *DataComp-LM: In search of the next generation of training sets for language models.* 2024. — [DOI](https://doi.org/10.52202/079017-0455)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

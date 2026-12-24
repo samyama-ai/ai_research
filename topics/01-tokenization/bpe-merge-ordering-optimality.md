@@ -4,10 +4,11 @@ title: "Optimality Gap of BPE Merge Ordering"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimality Gap of BPE Merge Ordering
@@ -108,18 +109,18 @@ The specific obstruction is **confounded measurement plus absent ground truth**,
 ## 9. Key References
 
 - **[Foundational]** Philip Gage. *A New Algorithm for Data Compression.* The C Users Journal, 1994.
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Theory SOTA]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Tim Vieira, Mrinmaya Sachan, Ryan Cotterell. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL 2023. — arXiv:2306.16837
-- **[Theory SOTA]** László Kozma, Johannes Voderholzer. *Theoretical Analysis of Byte-Pair Encoding.* 2024. — arXiv:2411.08671
-- **[Theory SOTA]** Philip Whittington, Gregor Bachmann, Tiago Pimentel. *Tokenisation is NP-Complete.* ACL 2025. — arXiv:2412.15210
-- **[Empirical SOTA]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — arXiv:2402.18376
-- **[Empirical]** Matthias Gallé. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019.
-- **[Empirical]** Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the Most Out of Your Tokenizer for Pre-training and Domain Adaptation.* ICML 2024. — arXiv:2402.01035
-- **[Empirical]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024.
-- **[Method]** Pavel Chizhov, Catherine Arnett, Elizaveta Korotkova, Ivan P. Yamshchikov. *BPE Gets Picky: Efficient Vocabulary Refinement During Tokenizer Training.* EMNLP 2024.
-- **[Method]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL 2020. — arXiv:1910.13267
-- **[Theory]** Nived Rajaraman, Jiantao Jiao, Kannan Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — arXiv:2404.08335
-- **[Survey]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023. — arXiv:2306.16842
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Theory SOTA]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Tim Vieira, Mrinmaya Sachan, Ryan Cotterell. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL 2023. — [arXiv:2306.16837](https://arxiv.org/abs/2306.16837) — [DOI](https://doi.org/10.3929/ethz-b-000643303)
+- **[Theory SOTA]** László Kozma, Johannes Voderholzer. *Theoretical Analysis of Byte-Pair Encoding.* 2024. — [arXiv:2411.08671](https://arxiv.org/abs/2411.08671) — [DOI](https://doi.org/10.4230/lipics.esa.2026.80)
+- **[Theory SOTA]** Philip Whittington, Gregor Bachmann, Tiago Pimentel. *Tokenisation is NP-Complete.* ACL 2025. — [arXiv:2412.15210](https://arxiv.org/abs/2412.15210)
+- **[Empirical SOTA]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[Empirical]** Matthias Gallé. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1141)
+- **[Empirical]** Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the Most Out of Your Tokenizer for Pre-training and Domain Adaptation.* ICML 2024. — [arXiv:2402.01035](https://arxiv.org/abs/2402.01035)
+- **[Empirical]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-short.73)
+- **[Method]** Pavel Chizhov, Catherine Arnett, Elizaveta Korotkova, Ivan P. Yamshchikov. *BPE Gets Picky: Efficient Vocabulary Refinement During Tokenizer Training.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.925)
+- **[Method]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL 2020. — [arXiv:1910.13267](https://arxiv.org/abs/1910.13267) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.170)
+- **[Theory]** Nived Rajaraman, Jiantao Jiao, Kannan Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — [arXiv:2404.08335](https://arxiv.org/abs/2404.08335)
+- **[Survey]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023. — [arXiv:2306.16842](https://arxiv.org/abs/2306.16842) — [DOI](https://doi.org/10.3929/ethz-b-000643307)
 
 ## 10. Worked Example
 

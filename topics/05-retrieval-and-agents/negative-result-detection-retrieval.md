@@ -4,10 +4,11 @@ title: "Negative Result Detection in Retrieval"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Negative Result Detection in Retrieval
@@ -98,6 +99,8 @@ A third, weaker: **the evaluation does not measure what it names.** End-task acc
 - **Conformal and selective-prediction wrappers for RAG** — distribution-free coverage under exchangeability; the open question is corpus-shift-robust variants. *(frontier — verify)*
 - **Corpus-certified negatives via exhaustive LLM verification** on small corpora ($N \le 10^5$) to build a gold-negative set. *(frontier — verify; I am not aware of a released dataset doing this.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Build the first corpus-certified negative set, then re-rank the detectors on it.**
@@ -108,20 +111,22 @@ A third, weaker: **the evaluation does not measure what it names.** End-task acc
 
 ## 9. Key References
 
-- **[Foundational]** Steve Cronen-Townsend, Yun Zhou, W. Bruce Croft. *Predicting Query Performance.* SIGIR, 2002.
-- **[Foundational]** Anna Shtok, Oren Kurland, David Carmel, Fiana Raiber, Gad Markovits. *Predicting Query Performance by Query-Drift Estimation.* ACM TOIS, 2012.
-- **[Foundational]** Pranav Rajpurkar, Robin Jia, Percy Liang. *Know What You Don't Know: Unanswerable Questions for SQuAD.* ACL, 2018. — arXiv:1806.03822
-- **[Foundational]** Tom Kwiatkowski et al. *Natural Questions: A Benchmark for Question Answering Research.* TACL, 2019.
-- **[SOTA]** Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024. — arXiv:2310.11511
-- **[SOTA]** Shi-Qi Yan, Jia-Chen Gu, Yun Zhu, Zhen-Hua Ling. *Corrective Retrieval Augmented Generation.* 2024. — arXiv:2401.15884
+- **[Foundational]** Steve Cronen-Townsend, Yun Zhou, W. Bruce Croft. *Predicting Query Performance.* SIGIR, 2002 — [DOI](https://doi.org/10.1145/564376.564429)
+- **[Foundational]** Anna Shtok, Oren Kurland, David Carmel, Fiana Raiber, Gad Markovits. *Predicting Query Performance by Query-Drift Estimation.* ACM TOIS, 2012 — [DOI](https://doi.org/10.1145/2180868.2180873)
+- **[Foundational]** Pranav Rajpurkar, Robin Jia, Percy Liang. *Know What You Don't Know: Unanswerable Questions for SQuAD.* ACL, 2018. — [arXiv:1806.03822](https://arxiv.org/abs/1806.03822) — [DOI](https://doi.org/10.18653/v1/p18-2124)
+- **[Foundational]** Tom Kwiatkowski et al. *Natural Questions: A Benchmark for Question Answering Research.* TACL, 2019 — [DOI](https://doi.org/10.1162/tacl_a_00276)
+- **[SOTA]** Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024. — [arXiv:2310.11511](https://arxiv.org/abs/2310.11511) — [DOI](https://doi.org/10.4230/lipics.esem.2026.1)
+- **[SOTA]** Shi-Qi Yan, Jia-Chen Gu, Yun Zhu, Zhen-Hua Ling. *Corrective Retrieval Augmented Generation.* 2024. — [arXiv:2401.15884](https://arxiv.org/abs/2401.15884) — [DOI](https://doi.org/10.18653/2026.findings-aacl.151)
 - **[SOTA]** Nandan Thakur, Luiz Bonifacio, Xinyu Zhang, Odunayo Ogundepo, Ehsan Kamalloo, David Alfonso-Hermelo, Xiaoguang Li, Qun Liu, Boxing Chen, Mehdi Rezagholizadeh, Jimmy Lin. *NoMIRACL: Knowing When You Don't Know for Robust Multilingual Retrieval-Augmented Generation.* EMNLP Findings, 2024.
-- **[SOTA]** Dara Bahri, Yi Tay, Che Zheng, Donald Metzler, Andrew Tomkins. *Choppy: Cut Transformer for Ranked List Truncation.* SIGIR, 2020.
-- **[Empirical]** Alex Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, Hannaneh Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — arXiv:2212.10511
-- **[Empirical]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Benchmark]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets and Benchmarks, 2021. — arXiv:2104.08663
-- **[Method]** Shuo Li, Sangdon Park, Insup Lee, Osbert Bastani. *TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction.* NAACL, 2024.
-- **[Survey]** Guglielmo Faggioli, Thibault Formal, Stefano Marchesin, Stéphane Clinchant, Nicola Ferro, Benjamin Piwowarski. *Query Performance Prediction for Neural IR: Are We There Yet?* ECIR, 2023.
-- **[Survey]** David Carmel, Elad Yom-Tov. *Estimating the Query Difficulty for Information Retrieval.* Synthesis Lectures on Information Concepts, Retrieval, and Services, Morgan & Claypool, 2010.
+- **[SOTA]** Dara Bahri, Yi Tay, Che Zheng, Donald Metzler, Andrew Tomkins. *Choppy: Cut Transformer for Ranked List Truncation.* SIGIR, 2020 — [DOI](https://doi.org/10.1145/3397271.3401188)
+- **[Empirical]** Alex Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, Hannaneh Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[Empirical]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Benchmark]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets and Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Method]** Shuo Li, Sangdon Park, Insup Lee, Osbert Bastani. *TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction.* NAACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.naacl-long.210)
+- **[Survey]** Guglielmo Faggioli, Thibault Formal, Stefano Marchesin, Stéphane Clinchant, Nicola Ferro, Benjamin Piwowarski. *Query Performance Prediction for Neural IR: Are We There Yet?* ECIR, 2023 — [DOI](https://doi.org/10.1007/978-3-031-28244-7_15)
+- **[Survey]** David Carmel, Elad Yom-Tov. *Estimating the Query Difficulty for Information Retrieval.* Synthesis Lectures on Information Concepts, Retrieval, and Services, Morgan & Claypool, 2010 — [DOI](https://doi.org/10.2200/s00235ed1v01y201004icr015)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

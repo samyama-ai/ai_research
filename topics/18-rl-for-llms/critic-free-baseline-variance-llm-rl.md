@@ -4,10 +4,11 @@ title: "Baseline Variance Reduction Without a Learned Critic"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Baseline Variance Reduction Without a Learned Critic
@@ -93,6 +94,8 @@ Secondary: the optimal baseline $b^\star$ requires $\mathbb{E}[\|g\|^2 R]$, need
 - **Cheap-critic revival.** Value heads on frozen trunks, or single-scalar-per-token critics distilled from Monte-Carlo returns, as a middle path between GRPO and PPO. *(frontier — verify)*
 - **Process-reward baselines.** Using step-level verifiers to build a per-prefix baseline without a parametric critic, in the VinePPO tradition (Mila).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chen et al. (2025) on *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* ([DOI](https://doi.org/10.52202/085713-1933)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Qwen2.5-7B base (or Llama-3.1-8B), math RL on ~10k verifiable problems, 300 optimizer steps, matched *generation* budget of 4096 completions per step across all arms.
@@ -105,17 +108,19 @@ Secondary: the optimal baseline $b^\star$ requires $\mathbb{E}[\|g\|^2 R]$, need
 
 ## 9. Key References
 
-- **[Foundational]** Ronald J. Williams. *Simple statistical gradient-following algorithms for connectionist reinforcement learning.* Machine Learning, 1992.
+- **[Foundational]** Ronald J. Williams. *Simple statistical gradient-following algorithms for connectionist reinforcement learning.* Machine Learning, 1992 — [DOI](https://doi.org/10.1007/bf00992696)
 - **[Foundational]** Lex Weaver, Nigel Tao. *The optimal reward baseline for gradient-based reinforcement learning.* UAI, 2001.
-- **[Foundational]** Evan Greensmith, Peter L. Bartlett, Jonathan Baxter. *Variance reduction techniques for gradient estimates in reinforcement learning.* JMLR 5:1471–1530, 2004.
+- **[Foundational]** Evan Greensmith, Peter L. Bartlett, Jonathan Baxter. *Variance reduction techniques for gradient estimates in reinforcement learning.* JMLR 5:1471–1530, 2004 — [DOI](https://doi.org/10.5555/1005332.1044710)
 - **[Foundational]** Wouter Kool, Herke van Hoof, Max Welling. *Buy 4 REINFORCE samples, get a baseline for free!* Deep RL Meets Structured Prediction workshop, ICLR 2019.
-- **[Cautionary]** George Tucker, Surya Bhupatiraju, Shixiang Gu, Richard E. Turner, Zoubin Ghahramani, Sergey Levine. *The Mirage of Action-Dependent Baselines in Reinforcement Learning.* ICML, 2018. — arXiv:1802.10031
-- **[SOTA]** Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y. K. Li, Y. Wu, Daya Guo. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[SOTA]** Arash Ahmadian, Chris Cremer, Matthias Gallé, Marzieh Fadaee, Julia Kreutzer, Olivier Pietquin, Ahmet Üstün, Sara Hooker. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — arXiv:2402.14740
-- **[SOTA]** Zichen Liu, Changyu Chen, Wenjun Li, Penghui Qi, Tianyu Pang, Chao Du, Wee Sun Lee, Min Lin. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783
-- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[Analysis]** Amirhossein Kazemnejad, Milad Aghajohari, Eva Portelance, Alessandro Sordoni, Siva Reddy, Aaron Courville, Nicolas Le Roux. *VinePPO: Unlocking RL Potential For LLM Reasoning Through Refined Credit Assignment.* 2024. — arXiv:2410.01679
-- **[Survey]** John Schulman, Philipp Moritz, Sergey Levine, Michael Jordan, Pieter Abbeel. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR, 2016. — arXiv:1506.02438
+- **[Cautionary]** George Tucker, Surya Bhupatiraju, Shixiang Gu, Richard E. Turner, Zoubin Ghahramani, Sergey Levine. *The Mirage of Action-Dependent Baselines in Reinforcement Learning.* ICML, 2018. — [arXiv:1802.10031](https://arxiv.org/abs/1802.10031)
+- **[SOTA]** Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y. K. Li, Y. Wu, Daya Guo. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[SOTA]** Arash Ahmadian, Chris Cremer, Matthias Gallé, Marzieh Fadaee, Julia Kreutzer, Olivier Pietquin, Ahmet Üstün, Sara Hooker. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740)
+- **[SOTA]** Zichen Liu, Changyu Chen, Wenjun Li, Penghui Qi, Tianyu Pang, Chao Du, Wee Sun Lee, Min Lin. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783)
+- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[Analysis]** Amirhossein Kazemnejad, Milad Aghajohari, Eva Portelance, Alessandro Sordoni, Siva Reddy, Aaron Courville, Nicolas Le Roux. *VinePPO: Unlocking RL Potential For LLM Reasoning Through Refined Credit Assignment.* 2024. — [arXiv:2410.01679](https://arxiv.org/abs/2410.01679)
+- **[Survey]** John Schulman, Philipp Moritz, Sergey Levine, Michael Jordan, Pieter Abbeel. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR, 2016. — [arXiv:1506.02438](https://arxiv.org/abs/1506.02438)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiqi Chen, Rui Lu, et al.. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?.* 2025. — [DOI](https://doi.org/10.52202/085713-1933)
 
 ## 10. Worked Example
 

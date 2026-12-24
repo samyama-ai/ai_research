@@ -4,10 +4,11 @@ title: "Scaling Laws for Continual Pretraining"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws for Continual Pretraining
@@ -106,6 +107,8 @@ Secondary: the quantity practitioners care about (downstream capability retentio
 - **Mid-training / annealing as a distinct phase.** Late high-quality upweighting is now standard (OLMo 2, AI2, 2025); its scaling behavior is reported as recipes and benchmark deltas, not laws.
 - **Continual multilingual and temporal-refresh CPT** — extending a base model to a new language or a newer crawl; mostly single-scale reports. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does CEG obey a power law in $(N, T_1)$ with schedule held fixed, and does a fit at $\leq$1B predict 7B?
@@ -118,18 +121,19 @@ Secondary: the quantity practitioners care about (downstream capability retentio
 
 ## 9. Key References
 
-- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** D. Hernandez, J. Kaplan, T. Henighan, S. McCandlish. *Scaling Laws for Transfer.* 2021. — arXiv:2102.01293
-- **[SOTA]** A. Ibrahim, B. Thérien, K. Gupta, et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[SOTA]** K. Gupta, B. Thérien, A. Ibrahim, et al. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* 2023. — arXiv:2308.04014
-- **[SOTA]** H. Que, J. Liu, G. Zhang, et al. *D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models.* NeurIPS, 2024.
-- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[SOTA]** A. Hägele, E. Bakouch, A. Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — arXiv:2405.18392
-- **[SOTA]** B. Parmar, S. Satheesh, M. Patwary, M. Shoeybi, B. Catanzaro. *Reuse, Don't Retrain: A Recipe for Continued Pretraining of Language Models.* 2024. — arXiv:2407.07263
-- **[Related]** B. Isik, N. Ponomareva, H. Hazimeh, et al. *Scaling Laws for Downstream Task Performance in Machine Translation.* ICLR, 2025. — arXiv:2402.04177
-- **[Related]** S. Hu, Y. Tu, X. Han, et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024. — arXiv:2404.06395
-- **[Survey]** L. Wang, X. Zhang, H. Su, J. Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024.
+- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** D. Hernandez, J. Kaplan, T. Henighan, S. McCandlish. *Scaling Laws for Transfer.* 2021. — [arXiv:2102.01293](https://arxiv.org/abs/2102.01293)
+- **[SOTA]** A. Ibrahim, B. Thérien, K. Gupta, et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[SOTA]** K. Gupta, B. Thérien, A. Ibrahim, et al. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* 2023. — [arXiv:2308.04014](https://arxiv.org/abs/2308.04014)
+- **[SOTA]** H. Que, J. Liu, G. Zhang, et al. *D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2867)
+- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** A. Hägele, E. Bakouch, A. Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[SOTA]** B. Parmar, S. Satheesh, M. Patwary, M. Shoeybi, B. Catanzaro. *Reuse, Don't Retrain: A Recipe for Continued Pretraining of Language Models.* 2024. — [arXiv:2407.07263](https://arxiv.org/abs/2407.07263)
+- **[Related]** B. Isik, N. Ponomareva, H. Hazimeh, et al. *Scaling Laws for Downstream Task Performance in Machine Translation.* ICLR, 2025. — [arXiv:2402.04177](https://arxiv.org/abs/2402.04177)
+- **[Related]** S. Hu, Y. Tu, X. Han, et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024. — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395)
+- **[Survey]** L. Wang, X. Zhang, H. Su, J. Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024 — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

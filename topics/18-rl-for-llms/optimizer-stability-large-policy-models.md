@@ -4,10 +4,11 @@ title: "Optimizer Stability for Very Large Policy Models"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimizer Stability for Very Large Policy Models
@@ -89,6 +90,8 @@ The specific obstruction is **confounded measurement compounded by a factorial c
 - **Optimizer-side control.** Muon/MuonClip and second-moment-free updates in the RL loop rather than pretraining only. *(frontier — verify.)*
 - **Asynchronous/off-policy RL.** Staleness-tolerant pipelines (AReaL, asynchronous RLHF) trade $\Delta_t$ for throughput, making the mismatch question central rather than incidental.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chen et al. (2025) on *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* ([DOI](https://doi.org/10.52202/085713-1933)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Do stabilizer settings transfer across scale, and does any telemetry channel predict collapse with usable lead time?
@@ -103,16 +106,18 @@ The specific obstruction is **confounded measurement compounded by a factorial c
 
 ## 9. Key References
 
-- **[Foundational]** Shao, Z., Wang, P., Zhu, Q., et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[Foundational]** Molybog, I., Albert, P., Chen, M., et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — arXiv:2304.09871
-- **[Foundational]** Wortsman, M., Liu, P. J., Xiao, L., et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Foundational]** Yang, G., Hu, E. J., Babuschkin, I., et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA]** Yu, Q., Zhang, Z., Zhu, R., et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[SOTA]** Liu, Z., Chen, C., Li, W., et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783
-- **[SOTA]** Zheng, C., Liu, S., Li, M., et al. *Group Sequence Policy Optimization.* Qwen Team, Alibaba, 2025. — arXiv:2507.18071
-- **[SOTA]** Khatri, D., et al. *The Art of Scaling Reinforcement Learning Compute for LLMs.* Meta / collaborators, 2025. (arXiv preprint; identifier omitted — verify before citing.)
+- **[Foundational]** Shao, Z., Wang, P., Zhu, Q., et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[Foundational]** Molybog, I., Albert, P., Chen, M., et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- **[Foundational]** Wortsman, M., Liu, P. J., Xiao, L., et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Foundational]** Yang, G., Hu, E. J., Babuschkin, I., et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Yu, Q., Zhang, Z., Zhu, R., et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Liu, Z., Chen, C., Li, W., et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783)
+- **[SOTA]** Zheng, C., Liu, S., Li, M., et al. *Group Sequence Policy Optimization.* Qwen Team, Alibaba, 2025. — [arXiv:2507.18071](https://arxiv.org/abs/2507.18071)
+- **[SOTA]** Khatri, D., et al. *The Art of Scaling Reinforcement Learning Compute for LLMs.* Meta / collaborators, 2025. (arXiv preprint; identifier omitted — verify before citing.) — [arXiv:2510.13786](https://arxiv.org/abs/2510.13786)
 - **[SOTA]** Moonshot AI. *Kimi K2: Open Agentic Intelligence.* Technical report, 2025. (MuonClip / qk-clip; identifier omitted.)
 - **[Survey]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiqi Chen, Rui Lu, et al.. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?.* 2025. — [DOI](https://doi.org/10.52202/085713-1933)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Calibrated Uncertainty From Generative Samplers"
 topic: 34-diffusion-generative
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibrated Uncertainty From Generative Samplers
@@ -85,6 +86,8 @@ The specific obstruction is **the evaluation does not measure the thing it names
 - **Ensemble weather as the honest testbed.** GenCast, and follow-on work on spatially-coherent verification, because meteorology already has 40 years of proper-scoring practice and $n\approx 10^4$ independent forecast cases per year. Groups: Google DeepMind; ECMWF (AIFS-ENS); NVIDIA (StormCast/CorrDiff). *(frontier — verify for 2026 releases)*
 - **Calibration of LLM sample sets** via semantic-equivalence clustering (Kuhn, Gal, Farquhar, ICLR 2023) — the same measurement problem in a discrete space, with the same marginal-vs-joint failure.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Linear inverse problem with an *analytically known* posterior: pretrained EDM/DDPM on CIFAR-10 or a 2-component GMM prior in $d=64$; Gaussian likelihood $y = Ax+\eta$, $A$ a random $32\times d$ projection, $\eta\sim\mathcal{N}(0,\sigma^2 I)$ with $\sigma\in\{0.05,0.2\}$. $n=2000$ conditions, $m=64$ samples each. Single A100-day.
@@ -95,25 +98,26 @@ The specific obstruction is **the evaluation does not measure the thing it names
 
 ## 9. Key References
 
-- **[Foundational]** A. P. Dawid. *The Well-Calibrated Bayesian.* Journal of the American Statistical Association, 1982.
-- **[Foundational]** T. Gneiting, F. Balabdaoui, A. Raftery. *Probabilistic Forecasts, Calibration and Sharpness.* JRSS-B, 2007.
-- **[Foundational]** T. Gneiting, A. Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA, 2007.
-- **[Foundational]** V. Vovk, A. Gammerman, G. Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[Foundational]** L. Theis, A. van den Oord, M. Bethge. *A Note on the Evaluation of Generative Models.* ICLR, 2016. — arXiv:1511.01844
-- **[SOTA]** I. Price, A. Sanchez-Gonzalez, F. Alet, T. Ewalds, et al. *Probabilistic Weather Forecasting with Machine Learning.* Nature 637, 2025.
-- **[SOTA]** S. Chen, S. Chewi, J. Li, Y. Li, A. Salim, A. R. Zhang. *Sampling Is as Easy as Learning the Score.* ICLR, 2023. — arXiv:2209.11215
-- **[SOTA]** L. Wu, B. Trippe, C. Naesseth, D. Blei, J. Cunningham. *Practical and Asymptotically Exact Conditional Sampling in Diffusion Models.* NeurIPS, 2023.
-- **[SOTA]** G. Cardoso, Y. J. El Idrissi, S. Le Corff, E. Moulines. *Monte Carlo Guided Diffusion for Bayesian Linear Inverse Problems.* ICLR, 2024.
-- **[SOTA]** H. Chung, J. Kim, M. McCann, M. Klasky, J. C. Ye. *Diffusion Posterior Sampling for General Noisy Inverse Problems.* ICLR, 2023. — arXiv:2209.14687
-- **[SOTA]** A. Angelopoulos, A. Bates, A. Fisch, L. Lei, T. Schuster. *Image-to-Image Regression with Distribution-Free Uncertainty Quantification.* ICML, 2022. — arXiv:2202.05265
-- **[Method]** V. Kuleshov, N. Fenner, S. Ermon. *Accurate Uncertainties for Deep Learning Using Calibrated Regression.* ICML, 2018. — arXiv:1807.00263
-- **[Method]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019.
-- **[Method]** J. Vaicenavicius, D. Widmann, C. Andersson, F. Lindsten, J. Roll, T. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019.
-- **[Empirical]** C. Guo, G. Pleiss, Y. Sun, K. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
+- **[Foundational]** A. P. Dawid. *The Well-Calibrated Bayesian.* Journal of the American Statistical Association, 1982 — [DOI](https://doi.org/10.1080/01621459.1982.10477856)
+- **[Foundational]** T. Gneiting, F. Balabdaoui, A. Raftery. *Probabilistic Forecasts, Calibration and Sharpness.* JRSS-B, 2007 — [DOI](https://doi.org/10.1111/j.1467-9868.2007.00587.x)
+- **[Foundational]** T. Gneiting, A. Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA, 2007 — [DOI](https://doi.org/10.1198/016214506000001437)
+- **[Foundational]** V. Vovk, A. Gammerman, G. Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[Foundational]** L. Theis, A. van den Oord, M. Bethge. *A Note on the Evaluation of Generative Models.* ICLR, 2016. — [arXiv:1511.01844](https://arxiv.org/abs/1511.01844)
+- **[SOTA]** I. Price, A. Sanchez-Gonzalez, F. Alet, T. Ewalds, et al. *Probabilistic Weather Forecasting with Machine Learning.* Nature 637, 2025 — [DOI](https://doi.org/10.1038/s41586-024-08252-9)
+- **[SOTA]** S. Chen, S. Chewi, J. Li, Y. Li, A. Salim, A. R. Zhang. *Sampling Is as Easy as Learning the Score.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[SOTA]** L. Wu, B. Trippe, C. Naesseth, D. Blei, J. Cunningham. *Practical and Asymptotically Exact Conditional Sampling in Diffusion Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1363)
+- **[SOTA]** G. Cardoso, Y. J. El Idrissi, S. Le Corff, E. Moulines. *Monte Carlo Guided Diffusion for Bayesian Linear Inverse Problems.* ICLR, 2024 — [arXiv:2308.07983](https://arxiv.org/abs/2308.07983)
+- **[SOTA]** H. Chung, J. Kim, M. McCann, M. Klasky, J. C. Ye. *Diffusion Posterior Sampling for General Noisy Inverse Problems.* ICLR, 2023. — [arXiv:2209.14687](https://arxiv.org/abs/2209.14687)
+- **[SOTA]** A. Angelopoulos, A. Bates, A. Fisch, L. Lei, T. Schuster. *Image-to-Image Regression with Distribution-Free Uncertainty Quantification.* ICML, 2022. — [arXiv:2202.05265](https://arxiv.org/abs/2202.05265)
+- **[Method]** V. Kuleshov, N. Fenner, S. Ermon. *Accurate Uncertainties for Deep Learning Using Calibrated Regression.* ICML, 2018. — [arXiv:1807.00263](https://arxiv.org/abs/1807.00263)
+- **[Method]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019 — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Method]** J. Vaicenavicius, D. Widmann, C. Andersson, F. Lindsten, J. Roll, T. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Empirical]** C. Guo, G. Pleiss, Y. Sun, K. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
 - **[Empirical]** Y. Ovadia, E. Fertig, J. Ren, Z. Nado, et al. *Can You Trust Your Model's Uncertainty?* NeurIPS, 2019.
-- **[Empirical]** S. Aithal, P. Maini, Z. Lipton, J. Z. Kolter. *Understanding Hallucinations in Diffusion Models through Mode Interpolation.* NeurIPS, 2024.
-- **[Empirical]** Z. Kadkhodaie, F. Guth, E. Simoncelli, S. Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024.
-- **[Survey]** A. Angelopoulos, S. Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — arXiv:2107.07511
+- **[Empirical]** S. Aithal, P. Maini, Z. Lipton, J. Z. Kolter. *Understanding Hallucinations in Diffusion Models through Mode Interpolation.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4278)
+- **[Empirical]** Z. Kadkhodaie, F. Guth, E. Simoncelli, S. Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024 — [arXiv:2310.02557](https://arxiv.org/abs/2310.02557)
+- **[Survey]** A. Angelopoulos, S. Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

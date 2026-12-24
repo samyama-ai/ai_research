@@ -4,10 +4,11 @@ title: "Expert Offloading Latency Under Sparse Activation"
 topic: 11-inference-and-serving
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expert Offloading Latency Under Sparse Activation
@@ -93,6 +94,8 @@ The second obstruction is a **dependency, not a cost**: the router at layer $\el
 - **Architectural co-design.** Shared-expert designs (DeepSeek-V2/V3) pin a dense expert on device and route only the residual, structurally raising the hit rate. Whether this was motivated by offloading or by training stability is not stated in the technical reports.
 - **Caching with learned advice, applied.** *(frontier — verify)* Bringing Lykouris–Vassilvitskii-style consistency/robustness guarantees to expert caching is an obvious and, as far as we can establish, unclaimed target.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The hit-rate/batch-size sweep on a large-$E$ model.**
@@ -105,22 +108,23 @@ The second obstruction is a **dependency, not a cost**: the router at layer $\el
 
 ## 9. Key References
 
-- **[Foundational]** Sleator, D. & Tarjan, R. *Amortized Efficiency of List Update and Paging Rules.* Communications of the ACM, 1985.
-- **[Foundational]** Belady, L. A. *A Study of Replacement Algorithms for a Virtual-Storage Computer.* IBM Systems Journal, 1966.
-- **[Foundational]** Fedus, W., Zoph, B. & Shazeer, N. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[Foundational]** Lepikhin, D. et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Theory]** Lykouris, T. & Vassilvitskii, S. *Competitive Caching with Machine Learned Advice.* ICML, 2018. — arXiv:1802.05399
-- **[Theory]** Rohatgi, D. *Near-Optimal Bounds for Online Caching with Machine Learned Advice.* SODA, 2020.
-- **[SOTA]** Eliseev, A. & Mazur, D. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* Preprint, 2023. — arXiv:2312.17238
-- **[SOTA]** Kamahori, K., Gu, Y., Zhu, K. & Kasikci, B. *Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models.* ICLR, 2025. — arXiv:2402.07033
-- **[SOTA]** Hwang, R. et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA, 2024. — arXiv:2308.12066
-- **[SOTA]** Xue, L. et al. *MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache.* Preprint, 2024. — arXiv:2401.14361
-- **[SOTA]** Cao, S. et al. *MoE-Lightning: High-Throughput MoE Inference on Memory-Constrained GPUs.* ASPLOS, 2025. — arXiv:2411.11217
-- **[Systems]** Rajbhandari, S. et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — arXiv:2201.05596
-- **[Systems]** Sheng, Y. et al. *FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU.* ICML, 2023. — arXiv:2303.06865
-- **[Model]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Model]** Jiang, A. Q. et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Survey]** Cai, W. et al. *A Survey on Mixture of Experts in Large Language Models.* 2024. — arXiv:2407.06204
+- **[Foundational]** Sleator, D. & Tarjan, R. *Amortized Efficiency of List Update and Paging Rules.* Communications of the ACM, 1985 — [DOI](https://doi.org/10.1145/2786.2793)
+- **[Foundational]** Belady, L. A. *A Study of Replacement Algorithms for a Virtual-Storage Computer.* IBM Systems Journal, 1966 — [DOI](https://doi.org/10.1147/sj.52.0078)
+- **[Foundational]** Fedus, W., Zoph, B. & Shazeer, N. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Foundational]** Lepikhin, D. et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Theory]** Lykouris, T. & Vassilvitskii, S. *Competitive Caching with Machine Learned Advice.* ICML, 2018. — [arXiv:1802.05399](https://arxiv.org/abs/1802.05399) — [DOI](https://doi.org/10.1145/3447579)
+- **[Theory]** Rohatgi, D. *Near-Optimal Bounds for Online Caching with Machine Learned Advice.* SODA, 2020 — [DOI](https://doi.org/10.1137/1.9781611975994.112)
+- **[SOTA]** Eliseev, A. & Mazur, D. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* Preprint, 2023. — [arXiv:2312.17238](https://arxiv.org/abs/2312.17238)
+- **[SOTA]** Kamahori, K., Gu, Y., Zhu, K. & Kasikci, B. *Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models.* ICLR, 2025. — [arXiv:2402.07033](https://arxiv.org/abs/2402.07033)
+- **[SOTA]** Hwang, R. et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA, 2024. — [arXiv:2308.12066](https://arxiv.org/abs/2308.12066)
+- **[SOTA]** Xue, L. et al. *MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache.* Preprint, 2024. — [arXiv:2401.14361](https://arxiv.org/abs/2401.14361)
+- **[SOTA]** Cao, S. et al. *MoE-Lightning: High-Throughput MoE Inference on Memory-Constrained GPUs.* ASPLOS, 2025. — [arXiv:2411.11217](https://arxiv.org/abs/2411.11217)
+- **[Systems]** Rajbhandari, S. et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — [arXiv:2201.05596](https://arxiv.org/abs/2201.05596)
+- **[Systems]** Sheng, Y. et al. *FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU.* ICML, 2023. — [arXiv:2303.06865](https://arxiv.org/abs/2303.06865)
+- **[Model]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Model]** Jiang, A. Q. et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Survey]** Cai, W. et al. *A Survey on Mixture of Experts in Large Language Models.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

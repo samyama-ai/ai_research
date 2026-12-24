@@ -4,10 +4,11 @@ title: "Flow Matching Versus Score Matching Objective Equivalence"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Flow Matching Versus Score Matching Objective Equivalence
@@ -87,6 +88,8 @@ Second obstruction: **non-identifiability of the residual**. Because the populat
 - **Genuinely non-equivalent extensions.** Discrete/Markov-jump flow matching, Riemannian flow matching, and OT-coupled flows are where the correspondence provably breaks; work here is about building score analogues at all *(frontier — verify)*.
 - **Distillation.** Whether few-step distillation is easier from a velocity head than a score head is actively claimed by several groups and, as far as we know, untested with matched weighting *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cao et al. (2024) on *A Survey on Generative Diffusion Models* ([DOI](https://doi.org/10.1109/tkde.2024.3361474)); and Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** after equalizing weighting, timestep density and sampler, does any FID gap between velocity-head and $\epsilon$-head training survive?
@@ -99,19 +102,21 @@ Second obstruction: **non-identifiability of the residual**. Because the populat
 
 ## 9. Key References
 
-- **[Foundational]** Pascal Vincent. *A Connection Between Score Matching and Denoising Autoencoders.* Neural Computation 23(7), 2011.
+- **[Foundational]** Pascal Vincent. *A Connection Between Score Matching and Denoising Autoencoders.* Neural Computation 23(7), 2011 — [DOI](https://doi.org/10.1162/neco_a_00142)
 - **[Foundational]** Aapo Hyvärinen. *Estimation of Non-Normalized Statistical Models by Score Matching.* JMLR 6, 2005.
-- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — arXiv:2011.13456
-- **[Foundational]** Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le. *Flow Matching for Generative Modeling.* ICLR 2023. — arXiv:2210.02747
-- **[Foundational]** Xingchao Liu, Chengyue Gong, Qiang Liu. *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow.* ICLR 2023. — arXiv:2209.03003
-- **[Foundational]** Michael S. Albergo, Eric Vanden-Eijnden. *Building Normalizing Flows with Stochastic Interpolants.* ICLR 2023. — arXiv:2209.15571
-- **[SOTA — theory]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023. — arXiv:2303.00848
-- **[SOTA — empirical]** Nanye Ma, Mark Goldstein, Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden, Saining Xie. *SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers.* ECCV 2024. — arXiv:2401.08740
-- **[SOTA — systems]** Patrick Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML 2024. — arXiv:2403.03206
-- **[SOTA — design space]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — arXiv:2206.00364
-- **[Related]** Alexander Tong et al. *Improving and Generalizing Flow-Based Generative Models with Minibatch Optimal Transport.* TMLR 2024. — arXiv:2302.00482
-- **[Survey]** Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky T. Q. Chen, David Lopez-Paz, Heli Ben-Hamu, Itai Gat. *Flow Matching Guide and Code.* 2024. — arXiv:2412.06264
+- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[Foundational]** Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le. *Flow Matching for Generative Modeling.* ICLR 2023. — [arXiv:2210.02747](https://arxiv.org/abs/2210.02747)
+- **[Foundational]** Xingchao Liu, Chengyue Gong, Qiang Liu. *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow.* ICLR 2023. — [arXiv:2209.03003](https://arxiv.org/abs/2209.03003)
+- **[Foundational]** Michael S. Albergo, Eric Vanden-Eijnden. *Building Normalizing Flows with Stochastic Interpolants.* ICLR 2023. — [arXiv:2209.15571](https://arxiv.org/abs/2209.15571)
+- **[SOTA — theory]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023. — [arXiv:2303.00848](https://arxiv.org/abs/2303.00848) — [DOI](https://doi.org/10.52202/075280-2858)
+- **[SOTA — empirical]** Nanye Ma, Mark Goldstein, Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden, Saining Xie. *SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers.* ECCV 2024. — [arXiv:2401.08740](https://arxiv.org/abs/2401.08740) — [DOI](https://doi.org/10.1007/978-3-031-72980-5_2)
+- **[SOTA — systems]** Patrick Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
+- **[SOTA — design space]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[Related]** Alexander Tong et al. *Improving and Generalizing Flow-Based Generative Models with Minibatch Optimal Transport.* TMLR 2024. — [arXiv:2302.00482](https://arxiv.org/abs/2302.00482)
+- **[Survey]** Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky T. Q. Chen, David Lopez-Paz, Heli Ben-Hamu, Itai Gat. *Flow Matching Guide and Code.* 2024. — [arXiv:2412.06264](https://arxiv.org/abs/2412.06264)
 - **[Survey]** Ruiqi Gao, Emiel Hoogeboom, Jonathan Heek, Valentin De Bortoli, Kevin P. Murphy, Tim Salimans. *Diffusion Meets Flow Matching: Two Sides of the Same Coin.* Technical exposition, Google DeepMind, 2024.
+- **[SOTA]** Hanqun Cao, Cheng Tan, et al.. *A Survey on Generative Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3361474)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
 
 ## 10. Worked Example
 

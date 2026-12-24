@@ -4,10 +4,11 @@ title: "Faithfulness of Chain-of-Thought to Internal Computation"
 topic: 17-reasoning
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Faithfulness of Chain-of-Thought to Internal Computation
@@ -110,19 +111,19 @@ Secondary number: on-distribution minus off-distribution flip rate. If $>10$ poi
 
 ## 9. Key References
 
-- **[Foundational]** Jacovi, A. & Goldberg, Y. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL 2020.
-- **[Foundational]** Wei, J. et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS 2022. — arXiv:2201.11903
-- **[SOTA]** Turpin, M., Michael, J., Perez, E. & Bowman, S. R. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS 2023. — arXiv:2305.04388
-- **[SOTA]** Lanham, T. et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[SOTA]** Chen, Y. et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025.
-- **[SOTA]** Pfau, J., Merrill, W. & Bowman, S. R. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM 2024. — arXiv:2404.15758
-- **[Theory]** Merrill, W. & Sabharwal, A. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024. — arXiv:2310.07923
-- **[Theory]** Li, Z., Liu, H., Zhou, D. & Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — arXiv:2402.12875
-- **[Empirical]** Atanasova, P. et al. *Faithfulness Tests for Natural Language Explanations.* ACL 2023.
-- **[Empirical]** Bentham, O., Stringham, N. & Marasović, A. *Chain-of-Thought Unfaithfulness as Disguised Accuracy.* TMLR 2024.
-- **[Empirical]** Arcuschin, I. et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025.
+- **[Foundational]** Jacovi, A. & Goldberg, Y. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Foundational]** Wei, J. et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[SOTA]** Turpin, M., Michael, J., Perez, E. & Bowman, S. R. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[SOTA]** Lanham, T. et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[SOTA]** Chen, Y. et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025 — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[SOTA]** Pfau, J., Merrill, W. & Bowman, S. R. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Theory]** Merrill, W. & Sabharwal, A. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Li, Z., Liu, H., Zhou, D. & Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Empirical]** Atanasova, P. et al. *Faithfulness Tests for Natural Language Explanations.* ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-short.25)
+- **[Empirical]** Bentham, O., Stringham, N. & Marasović, A. *Chain-of-Thought Unfaithfulness as Disguised Accuracy.* TMLR 2024 — [arXiv:2402.14897](https://arxiv.org/abs/2402.14897)
+- **[Empirical]** Arcuschin, I. et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025 — [arXiv:2503.08679](https://arxiv.org/abs/2503.08679)
 - **[Safety]** Baker, B. et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025.
-- **[Survey/Position]** Korbak, T. et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025.
+- **[Survey/Position]** Korbak, T. et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025 — [arXiv:2507.11473](https://arxiv.org/abs/2507.11473)
 - **[Mechanistic]** Lindsey, J. et al. *On the Biology of a Large Language Model.* Transformer Circuits, Anthropic, 2025.
 
 ## 10. Worked Example

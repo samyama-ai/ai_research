@@ -4,10 +4,11 @@ title: "Binning-Free ECE Estimators with Provable Rates"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Binning-Free ECE Estimators with Provable Rates
@@ -91,6 +92,8 @@ The obstruction is **absent ground truth compounded by non-identifiability of th
 - **Testing over estimation** (Dobriban group and others): report a calibration *p*-value with optimal detection rate rather than a point estimate.
 - **LLM-specific**: token-level and free-form-answer calibration, where $Z$ has heavy atoms at $1$ and the smoothness assumptions fail hardest. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Maier‐Hein et al. (2024) on *Metrics reloaded: recommendations for image analysis validation* ([DOI](https://doi.org/10.1038/s41592-023-02151-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any bin-free estimator beat a debiased 15-bin plugin when the truth is known?
@@ -103,18 +106,19 @@ The obstruction is **absent ground truth compounded by non-identifiability of th
 
 ## 9. Key References
 
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[SOTA]** Błasiok, Gopalan, Hu, Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023.
-- **[SOTA]** Błasiok, Nakkiran. *Smooth ECE: Principled Reliability Diagrams via Kernel Smoothing.* ICLR, 2024.
-- **[SOTA]** Lee, Huang, Hassani, Dobriban. *T-Cal: An Optimal Test for the Calibration of Predictive Models.* JMLR, 2023.
-- **[Theory]** Gupta, Podkopaev, Ramdas. *Distribution-free binary classification: prediction sets, confidence intervals and calibration.* NeurIPS, 2020.
-- **[Method]** Widmann, Lindsten, Zachariah. *Calibration tests in multi-class classification: a unifying framework.* NeurIPS, 2019.
-- **[Method]** Zhang, Kailkhura, Han. *Mix-n-Match: Ensemble and Compositional Methods for Uncertainty Calibration in Deep Learning.* ICML, 2020.
-- **[Method]** Gupta, Rahimi, Ajanthan, Mensink, Sminchisescu, Hartley. *Calibration of Neural Networks using Splines.* ICLR, 2021.
-- **[Empirical]** Roelofs, Cain, Shlens, Mozer. *Mitigating bias in calibration error estimation.* AISTATS, 2022.
-- **[Empirical]** Nixon, Dusenberry, Zhang, Jerfel, Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019.
-- **[Survey]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating model calibration in classification.* AISTATS, 2019.
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Kumar, Liang, Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[SOTA]** Błasiok, Gopalan, Hu, Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023 — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA]** Błasiok, Nakkiran. *Smooth ECE: Principled Reliability Diagrams via Kernel Smoothing.* ICLR, 2024 — [DOI](https://doi.org/10.3929/ethz-b-000714260)
+- **[SOTA]** Lee, Huang, Hassani, Dobriban. *T-Cal: An Optimal Test for the Calibration of Predictive Models.* JMLR, 2023 — [arXiv:2203.01850](https://arxiv.org/abs/2203.01850)
+- **[Theory]** Gupta, Podkopaev, Ramdas. *Distribution-free binary classification: prediction sets, confidence intervals and calibration.* NeurIPS, 2020 — [arXiv:2006.10564](https://arxiv.org/abs/2006.10564)
+- **[Method]** Widmann, Lindsten, Zachariah. *Calibration tests in multi-class classification: a unifying framework.* NeurIPS, 2019 — [arXiv:1910.11385](https://arxiv.org/abs/1910.11385)
+- **[Method]** Zhang, Kailkhura, Han. *Mix-n-Match: Ensemble and Compositional Methods for Uncertainty Calibration in Deep Learning.* ICML, 2020 — [DOI](https://doi.org/10.13140/rg.2.2.11390.13125)
+- **[Method]** Gupta, Rahimi, Ajanthan, Mensink, Sminchisescu, Hartley. *Calibration of Neural Networks using Splines.* ICLR, 2021 — [arXiv:2006.12800](https://arxiv.org/abs/2006.12800)
+- **[Empirical]** Roelofs, Cain, Shlens, Mozer. *Mitigating bias in calibration error estimation.* AISTATS, 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Empirical]** Nixon, Dusenberry, Zhang, Jerfel, Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019 — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[Survey]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating model calibration in classification.* AISTATS, 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[SOTA]** Lena Maier‐Hein, Annika Reinke, et al.. *Metrics reloaded: recommendations for image analysis validation.* 2024. — [DOI](https://doi.org/10.1038/s41592-023-02151-z)
 
 ## 10. Worked Example
 

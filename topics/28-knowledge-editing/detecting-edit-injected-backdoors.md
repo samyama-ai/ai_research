@@ -4,10 +4,11 @@ title: "Detecting Malicious Backdoors Injected as Edits"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Malicious Backdoors Injected as Edits
@@ -88,6 +89,8 @@ Two aggravating factors. (i) **Search-space size:** trigger reconstruction over 
 - Persistence of trained-in backdoors through safety training (Hubinger et al., 2024, "Sleeper Agents") motivates the deployment threat model but studies fine-tuned, not edited, backdoors.
 - Competition infrastructure: the NeurIPS Trojan Detection Challenge (2022, 2023) established the format; an edit-specific track does not exist.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any weight- or activation-space detector separate edit-backdoored from benign-edited models *without* a reference checkpoint?
@@ -105,18 +108,19 @@ Half of arms 1–3 additionally receive 500 steps of clean instruction fine-tuni
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[SOTA — attack]** Yanzhou Li, Tianlin Li, Kangjie Chen, Jian Zhang, Shangqing Liu, Wenhan Wang, Tianwei Zhang, Yang Liu. *BadEdit: Backdooring Large Language Models by Lightweight Knowledge Editing.* ICLR, 2024. — arXiv:2403.13355
-- **[SOTA — attack]** Keltin Grimes, Marco Christiani, David Shriver, Marissa Connor. *Concept-ROT: Poisoning Concepts in Large Language Models with Model Editing.* ICLR, 2025.
-- **[Evidence for detectability]** Vaidehi Patil, Peter Hase, Mohit Bansal. *Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks.* ICLR, 2024. — arXiv:2309.17410
-- **[Localisation]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Defence baseline]** Bolun Wang, Yuanshun Yao, Shawn Shan, Huiying Li, Bimal Viswanath, Haitao Zheng, Ben Y. Zhao. *Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks.* IEEE S&P, 2019.
-- **[Defence baseline]** Fanchao Qi, Yangyi Chen, Mukai Li, Yuan Yao, Zhiyuan Liu, Maosong Sun. *ONION: A Simple and Effective Defense Against Textual Backdoor Attacks.* EMNLP, 2021. — arXiv:2011.10369
-- **[Defence baseline]** Xiaojun Xu, Qi Wang, Huichen Li, Nikita Borisov, Carl A. Gunter, Bo Li. *Detecting AI Trojans Using Meta Neural Analysis.* IEEE S&P, 2021.
-- **[Persistence]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — arXiv:2305.13172
-- **[Collateral]** Wanli Yang et al. *The Butterfly Effect of Model Editing: Few Edits Can Trigger Large Language Model Collapse.* Findings of ACL, 2024. — arXiv:2402.09656
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA — attack]** Yanzhou Li, Tianlin Li, Kangjie Chen, Jian Zhang, Shangqing Liu, Wenhan Wang, Tianwei Zhang, Yang Liu. *BadEdit: Backdooring Large Language Models by Lightweight Knowledge Editing.* ICLR, 2024. — [arXiv:2403.13355](https://arxiv.org/abs/2403.13355)
+- **[SOTA — attack]** Keltin Grimes, Marco Christiani, David Shriver, Marissa Connor. *Concept-ROT: Poisoning Concepts in Large Language Models with Model Editing.* ICLR, 2025 — [arXiv:2412.13341](https://arxiv.org/abs/2412.13341)
+- **[Evidence for detectability]** Vaidehi Patil, Peter Hase, Mohit Bansal. *Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks.* ICLR, 2024. — [arXiv:2309.17410](https://arxiv.org/abs/2309.17410)
+- **[Localisation]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Defence baseline]** Bolun Wang, Yuanshun Yao, Shawn Shan, Huiying Li, Bimal Viswanath, Haitao Zheng, Ben Y. Zhao. *Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks.* IEEE S&P, 2019 — [DOI](https://doi.org/10.1109/sp.2019.00031)
+- **[Defence baseline]** Fanchao Qi, Yangyi Chen, Mukai Li, Yuan Yao, Zhiyuan Liu, Maosong Sun. *ONION: A Simple and Effective Defense Against Textual Backdoor Attacks.* EMNLP, 2021. — [arXiv:2011.10369](https://arxiv.org/abs/2011.10369) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.752)
+- **[Defence baseline]** Xiaojun Xu, Qi Wang, Huichen Li, Nikita Borisov, Carl A. Gunter, Bo Li. *Detecting AI Trojans Using Meta Neural Analysis.* IEEE S&P, 2021 — [DOI](https://doi.org/10.1109/sp40001.2021.00034)
+- **[Persistence]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[Collateral]** Wanli Yang et al. *The Butterfly Effect of Model Editing: Few Edits Can Trigger Large Language Model Collapse.* Findings of ACL, 2024. — [arXiv:2402.09656](https://arxiv.org/abs/2402.09656) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.322)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Why Adam Beats SGD on Transformers"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Why Adam Beats SGD on Transformers
@@ -110,18 +111,18 @@ Measure block Hessian $\lambda_{\max}^{(b)}$ by SLQ at 10%, 50%, 100% of trainin
 
 ## 9. Key References
 
-- **[Foundational]** Diederik P. Kingma, Jimmy Ba. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — arXiv:1412.6980
-- **[Foundational]** Lukas Balles, Philipp Hennig. *Dissecting Adam: The Sign, Magnitude and Variance of Stochastic Gradients.* ICML, 2018.
-- **[Foundational]** Jeremy Bernstein, Yu-Xiang Wang, Kamyar Azizzadenesheli, Anima Anandkumar. *signSGD: Compressed Optimisation for Non-Convex Problems.* ICML, 2018.
-- **[SOTA]** Frederik Kunstner, Jacques Chen, Jonathan Wilder Lavington, Mark Schmidt. *Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, but Sign Descent Might Be.* ICLR, 2023.
-- **[SOTA]** Frederik Kunstner, Robin Yadav, Alan Milligan, Mark Schmidt, Alberto Bietti. *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models.* NeurIPS, 2024.
-- **[SOTA]** Yushun Zhang, Congliang Chen, Tian Ding, Ziniu Li, Ruoyu Sun, Zhi-Quan Luo. *Why Transformers Need Adam: A Hessian Perspective.* NeurIPS, 2024.
-- **[Related]** Jingzhao Zhang, Sai Praneeth Karimireddy, Andreas Veit, Seungyeon Kim, Sashank Reddi, Sanjiv Kumar, Suvrit Sra. *Why Are Adaptive Methods Good for Attention Models?* NeurIPS, 2020.
-- **[Related]** Yan Pan, Yuanzhi Li. *Toward Understanding Why Adam Converges Faster Than SGD for Transformers.* OPT workshop, NeurIPS, 2022/2023.
+- **[Foundational]** Diederik P. Kingma, Jimmy Ba. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — [arXiv:1412.6980](https://arxiv.org/abs/1412.6980)
+- **[Foundational]** Lukas Balles, Philipp Hennig. *Dissecting Adam: The Sign, Magnitude and Variance of Stochastic Gradients.* ICML, 2018 — [arXiv:1705.07774](https://arxiv.org/abs/1705.07774)
+- **[Foundational]** Jeremy Bernstein, Yu-Xiang Wang, Kamyar Azizzadenesheli, Anima Anandkumar. *signSGD: Compressed Optimisation for Non-Convex Problems.* ICML, 2018 — [arXiv:1802.04434](https://arxiv.org/abs/1802.04434)
+- **[SOTA]** Frederik Kunstner, Jacques Chen, Jonathan Wilder Lavington, Mark Schmidt. *Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, but Sign Descent Might Be.* ICLR, 2023 — [arXiv:2304.13960](https://arxiv.org/abs/2304.13960)
+- **[SOTA]** Frederik Kunstner, Robin Yadav, Alan Milligan, Mark Schmidt, Alberto Bietti. *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0948)
+- **[SOTA]** Yushun Zhang, Congliang Chen, Tian Ding, Ziniu Li, Ruoyu Sun, Zhi-Quan Luo. *Why Transformers Need Adam: A Hessian Perspective.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4190)
+- **[Related]** Jingzhao Zhang, Sai Praneeth Karimireddy, Andreas Veit, Seungyeon Kim, Sashank Reddi, Sanjiv Kumar, Suvrit Sra. *Why Are Adaptive Methods Good for Attention Models?* NeurIPS, 2020 — [arXiv:1912.03194](https://arxiv.org/abs/1912.03194)
+- **[Related]** Yan Pan, Yuanzhi Li. *Toward Understanding Why Adam Converges Faster Than SGD for Transformers.* OPT workshop, NeurIPS, 2022/2023 — [arXiv:2306.00204](https://arxiv.org/abs/2306.00204)
 - **[Related]** Shuo Xie, Zhiyuan Li. *Implicit Bias of AdamW: $\ell_\infty$-Norm Constrained Optimization.* ICML, 2024.
-- **[Related]** Kwangjun Ahn, Zhiyuan Zhang, Yunbum Kook, Yan Dai. *Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise.* ICML, 2024.
-- **[Benchmark]** George E. Dahl et al. *Benchmarking Neural Network Training Algorithms.* 2023.
-- **[Benchmark]** Rosie Zhao, Depen Morwani, David Brandfonbrener, Nikhil Vyas, Sham Kakade. *Deconstructing What Makes a Good Optimizer for Language Models.* 2024.
+- **[Related]** Kwangjun Ahn, Zhiyuan Zhang, Yunbum Kook, Yan Dai. *Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise.* ICML, 2024 — [arXiv:2402.01567](https://arxiv.org/abs/2402.01567)
+- **[Benchmark]** George E. Dahl et al. *Benchmarking Neural Network Training Algorithms.* 2023 — [arXiv:2306.07179](https://arxiv.org/abs/2306.07179)
+- **[Benchmark]** Rosie Zhao, Depen Morwani, David Brandfonbrener, Nikhil Vyas, Sham Kakade. *Deconstructing What Makes a Good Optimizer for Language Models.* 2024 — [arXiv:2407.07972](https://arxiv.org/abs/2407.07972)
 
 ## 10. Worked Example
 

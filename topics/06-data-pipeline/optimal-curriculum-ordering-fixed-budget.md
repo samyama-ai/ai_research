@@ -4,10 +4,11 @@ title: "Optimal Curriculum Ordering for Fixed Token Budgets"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Curriculum Ordering for Fixed Token Budgets
@@ -106,6 +107,8 @@ Compounding obstructions:
 - **Optimal-control formulations.** PDS (Gu et al., ICLR 2025) casts data selection as Pontryagin-style optimal control over the training trajectory — the closest thing to a principled treatment of *when*, still validated below 2B.
 - **Continual-pretraining crossover.** Ibrahim et al. (TMLR 2024) show replay plus LR re-warming closes most of the forgetting gap in sequential-domain training — evidence that order effects are largely recoverable, which argues the ordering gap is small.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Warner et al. (2025) on *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.127)).
+
 ## 8. Concrete Next Experiment
 
 **The $2\times2$ that separates order from schedule.**
@@ -122,23 +125,25 @@ Compounding obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** Y. Bengio, J. Louradour, R. Collobert, J. Weston. *Curriculum Learning.* ICML, 2009.
-- **[Foundational]** J. Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993.
-- **[SOTA — negative result]** X. Wu, E. Dyer, B. Neyshabur. *When Do Curriculum Learning Algorithms Work?* ICLR, 2021. — arXiv:2012.03107
-- **[Theory]** E. Cornacchia, E. Mossel. *A Mathematical Model for Curriculum Learning.* ICML, 2023. — arXiv:2301.13833
-- **[Theory]** L. Saglietti, S. Sarao Mannelli, A. Saxe. *An Analytical Theory of Curriculum Learning in Teacher-Student Networks.* NeurIPS, 2022. — arXiv:2106.08068
-- **[Theory]** E. Abbe, E. Cornacchia, A. Lotfi. *Provable Advantage of Curriculum Learning on Parity Targets with Mixed Inputs.* NeurIPS, 2023.
-- **[SOTA — anneal]** S. Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM, 2024. — arXiv:2404.06395
-- **[SOTA — anneal]** C. Blakeney et al. *Does your data spark joy? Performance gains from domain upsampling at the end of training.* COLM, 2024. — arXiv:2406.03476
-- **[SOTA — token-level]** Z. Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024. — arXiv:2404.07965
-- **[Enabling]** A. Hägele et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — arXiv:2405.18392
-- **[Mixture baseline]** S. M. Xie et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[Mixture baseline]** J. Ye et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — arXiv:2403.16952
-- **[Systems]** OLMo Team (Allen Institute for AI). *2 OLMo 2 Furious.* 2025. — arXiv:2501.00656
-- **[Systems]** A. Grattafiori et al. *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
-- **[Data]** G. Penedo et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.17557
-- **[Related]** M. Ibrahim et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[Related]** S. Mindermann et al. *Prioritized Training on Points that are Learnable, Worth Learning, and Not Yet Learnt.* ICML, 2022. — arXiv:2206.07137
+- **[Foundational]** Y. Bengio, J. Louradour, R. Collobert, J. Weston. *Curriculum Learning.* ICML, 2009 — [DOI](https://doi.org/10.1145/1553374.1553380)
+- **[Foundational]** J. Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993 — [DOI](https://doi.org/10.1016/0010-0277(93)90058-4)
+- **[SOTA — negative result]** X. Wu, E. Dyer, B. Neyshabur. *When Do Curriculum Learning Algorithms Work?* ICLR, 2021. — [arXiv:2012.03107](https://arxiv.org/abs/2012.03107)
+- **[Theory]** E. Cornacchia, E. Mossel. *A Mathematical Model for Curriculum Learning.* ICML, 2023. — [arXiv:2301.13833](https://arxiv.org/abs/2301.13833)
+- **[Theory]** L. Saglietti, S. Sarao Mannelli, A. Saxe. *An Analytical Theory of Curriculum Learning in Teacher-Student Networks.* NeurIPS, 2022. — [arXiv:2106.08068](https://arxiv.org/abs/2106.08068) — [DOI](https://doi.org/10.1088/1742-5468/ac9b3c)
+- **[Theory]** E. Abbe, E. Cornacchia, A. Lotfi. *Provable Advantage of Curriculum Learning on Parity Targets with Mixed Inputs.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1056)
+- **[SOTA — anneal]** S. Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM, 2024. — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395)
+- **[SOTA — anneal]** C. Blakeney et al. *Does your data spark joy? Performance gains from domain upsampling at the end of training.* COLM, 2024. — [arXiv:2406.03476](https://arxiv.org/abs/2406.03476)
+- **[SOTA — token-level]** Z. Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024. — [arXiv:2404.07965](https://arxiv.org/abs/2404.07965)
+- **[Enabling]** A. Hägele et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[Mixture baseline]** S. M. Xie et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[Mixture baseline]** J. Ye et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[Systems]** OLMo Team (Allen Institute for AI). *2 OLMo 2 Furious.* 2025. — [arXiv:2501.00656](https://arxiv.org/abs/2501.00656)
+- **[Systems]** A. Grattafiori et al. *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Data]** G. Penedo et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[Related]** M. Ibrahim et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[Related]** S. Mindermann et al. *Prioritized Training on Points that are Learnable, Worth Learning, and Not Yet Learnt.* ICML, 2022. — [arXiv:2206.07137](https://arxiv.org/abs/2206.07137)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Benjamin C. Warner, Antoine Chaffin, et al.. *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.127)
 
 ## 10. Worked Example
 

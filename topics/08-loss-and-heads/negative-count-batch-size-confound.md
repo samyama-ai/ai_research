@@ -4,10 +4,11 @@ title: "Negative Sample Count Versus Batch Size Confound"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Negative Sample Count Versus Batch Size Confound
@@ -92,6 +93,8 @@ Third: the downstream metric is a probe, not the objective. A change that moves 
 - **Negative-free methods.** BYOL/SimSiam/VICReg/DINO lines continue to close the gap without any $N$, which bounds how large the true $N$-effect can be.
 - **Theory.** Follow-ups to Awasthi et al. on when collision is benign, and spectral/kernel analyses of InfoNCE. No separable optimization-plus-statistics bound yet.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2024) on *A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT* ([DOI](https://doi.org/10.1007/s13042-024-02443-6)); and Tong et al. (2024) on *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00914)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** LAION-400M subset of 100M image–text pairs, ViT-B/16 + text transformer, 1 epoch, AdamW, $\tau$ learned, GradCache so memory is decoupled from $B$. Cost per arm $\approx$ a few hundred A100-days; 6 arms + 3 seeds on the decisive pair.
@@ -117,21 +120,23 @@ Arms A–D isolate $N$ with everything else nailed down. E reproduces the classi
 
 ## 9. Key References
 
-- **[Foundational]** van den Oord, Li, Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — arXiv:1807.03748
-- **[Foundational]** Arora, Khandeparkar, Khodak, Plevrakis, Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML 2019. — arXiv:1902.09229
-- **[SOTA]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — arXiv:2002.05709
-- **[SOTA]** He, Fan, Wu, Xie, Girshick. *Momentum Contrast for Unsupervised Visual Representation Learning.* CVPR 2020. — arXiv:1911.05722
-- **[SOTA]** Zhai, Mustafa, Kolesnikov, Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV 2023. — arXiv:2303.15343
-- Grill et al. *Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning.* NeurIPS 2020. — arXiv:2006.07733
-- Chen, Xie, He. *An Empirical Study of Training Self-Supervised Vision Transformers.* ICCV 2021. — arXiv:2104.02057
-- Yeh, Hong, Hsu, Liu, Chen, LeCun. *Decoupled Contrastive Learning.* ECCV 2022. — arXiv:2110.06848
-- Ash, Goel, Krishnamurthy, Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS 2022. — arXiv:2106.09943
-- Awasthi, Dikkala, Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML 2022. — arXiv:2205.01789
-- Nozawa, Sato. *Understanding Negative Samples in Instance Discriminative Self-supervised Representation Learning.* NeurIPS 2021. — arXiv:2102.06866
-- Gao, Zhang, Han, Callan. *Scaling Deep Contrastive Learning Batch Size under Memory Limited Setup.* RepL4NLP @ ACL 2021. — arXiv:2101.06983
-- Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020. — arXiv:2005.10242
-- **[Survey]** McCandlish, Kaplan, Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — arXiv:1812.06162
-- **[Survey]** Shallue, Lee, Antognini, Sohl-Dickstein, Frostig, Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
+- **[Foundational]** van den Oord, Li, Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — [arXiv:1807.03748](https://arxiv.org/abs/1807.03748)
+- **[Foundational]** Arora, Khandeparkar, Khodak, Plevrakis, Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML 2019. — [arXiv:1902.09229](https://arxiv.org/abs/1902.09229)
+- **[SOTA]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — [arXiv:2002.05709](https://arxiv.org/abs/2002.05709)
+- **[SOTA]** He, Fan, Wu, Xie, Girshick. *Momentum Contrast for Unsupervised Visual Representation Learning.* CVPR 2020. — [arXiv:1911.05722](https://arxiv.org/abs/1911.05722) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00975)
+- **[SOTA]** Zhai, Mustafa, Kolesnikov, Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV 2023. — [arXiv:2303.15343](https://arxiv.org/abs/2303.15343) — [DOI](https://doi.org/10.1109/iccv51070.2023.01100)
+- Grill et al. *Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning.* NeurIPS 2020. — [arXiv:2006.07733](https://arxiv.org/abs/2006.07733)
+- Chen, Xie, He. *An Empirical Study of Training Self-Supervised Vision Transformers.* ICCV 2021. — [arXiv:2104.02057](https://arxiv.org/abs/2104.02057) — [DOI](https://doi.org/10.1109/iccv48922.2021.00950)
+- Yeh, Hong, Hsu, Liu, Chen, LeCun. *Decoupled Contrastive Learning.* ECCV 2022. — [arXiv:2110.06848](https://arxiv.org/abs/2110.06848) — [DOI](https://doi.org/10.1007/978-3-031-19809-0_38)
+- Ash, Goel, Krishnamurthy, Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS 2022. — [arXiv:2106.09943](https://arxiv.org/abs/2106.09943)
+- Awasthi, Dikkala, Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML 2022. — [arXiv:2205.01789](https://arxiv.org/abs/2205.01789)
+- Nozawa, Sato. *Understanding Negative Samples in Instance Discriminative Self-supervised Representation Learning.* NeurIPS 2021. — [arXiv:2102.06866](https://arxiv.org/abs/2102.06866)
+- Gao, Zhang, Han, Callan. *Scaling Deep Contrastive Learning Batch Size under Memory Limited Setup.* RepL4NLP @ ACL 2021. — [arXiv:2101.06983](https://arxiv.org/abs/2101.06983) — [DOI](https://doi.org/10.18653/v1/2021.repl4nlp-1.31)
+- Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Survey]** McCandlish, Kaplan, Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Survey]** Shallue, Lee, Antognini, Sohl-Dickstein, Frostig, Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[SOTA]** Ce Zhou, Qian Li, et al.. *A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT.* 2024. — [DOI](https://doi.org/10.1007/s13042-024-02443-6)
+- **[SOTA]** Shengbang Tong, Zhuang Liu, et al.. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
 
 ## 10. Worked Example
 

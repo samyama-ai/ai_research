@@ -4,10 +4,11 @@ title: "Elicitation Gap in Dangerous-Capability Evaluations"
 topic: 22-safety-robustness
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Elicitation Gap in Dangerous-Capability Evaluations
@@ -96,6 +97,8 @@ Secondary, real: cost asymmetry. An eval team gets weeks; a state actor gets yea
 - **Anti-sandbagging via internals** — probing and activation-steering methods that ask whether the model "knows" the answer it did not produce; promising as a lower-bound sharpener, not yet a bound *(frontier — verify)*.
 - **Policy encoding** — Frontier Safety Framework (Google DeepMind), Preparedness Framework (OpenAI), RSP (Anthropic) all now name elicitation adequacy as an explicit commitment; none specify a measurable budget.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Chao et al. (2024) on *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models* ([DOI](https://doi.org/10.52202/079017-1745)).
+
 ## 8. Concrete Next Experiment
 
 **Elicitation dose-response curve on a hazard-proxy suite.**
@@ -106,17 +109,19 @@ Secondary, real: cost asymmetry. An eval team gets weeks; a state actor gets yea
 
 ## 9. Key References
 
-- **[Foundational]** Greenblatt, Roger, Krasheninnikov, Krueger. *Stress-Testing Capability Elicitation With Password-Locked Models.* NeurIPS 2024. — arXiv:2405.19550
-- **[Foundational]** Phuong et al. *Evaluating Frontier Models for Dangerous Capabilities.* Google DeepMind, 2024. — arXiv:2403.13793
-- **[SOTA]** Hughes et al. *Best-of-N Jailbreaking.* 2024. — arXiv:2412.03556
-- **[SOTA]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — arXiv:2310.03693
-- **[Benchmark]** Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML 2024. — arXiv:2403.03218
-- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — arXiv:2404.09932
-- **[Framework]** Clymer, Gabrieli, Krueger, Larsen. *Safety Cases: How to Justify the Safety of Advanced AI Systems.* 2024. — arXiv:2403.10462
-- **[Context]** Davidson, Denain, Villalobos, Bas. *AI Capabilities Can Be Significantly Improved Without Expensive Retraining.* 2023. — arXiv:2312.07413
-- **[Context]** Wei, Haghtalab, Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS 2023. — arXiv:2307.02483
+- **[Foundational]** Greenblatt, Roger, Krasheninnikov, Krueger. *Stress-Testing Capability Elicitation With Password-Locked Models.* NeurIPS 2024. — [arXiv:2405.19550](https://arxiv.org/abs/2405.19550) — [DOI](https://doi.org/10.52202/079017-2209)
+- **[Foundational]** Phuong et al. *Evaluating Frontier Models for Dangerous Capabilities.* Google DeepMind, 2024. — [arXiv:2403.13793](https://arxiv.org/abs/2403.13793)
+- **[SOTA]** Hughes et al. *Best-of-N Jailbreaking.* 2024. — [arXiv:2412.03556](https://arxiv.org/abs/2412.03556) — [DOI](https://doi.org/10.52202/085713-2453)
+- **[SOTA]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Benchmark]** Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML 2024. — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[Framework]** Clymer, Gabrieli, Krueger, Larsen. *Safety Cases: How to Justify the Safety of Advanced AI Systems.* 2024. — [arXiv:2403.10462](https://arxiv.org/abs/2403.10462)
+- **[Context]** Davidson, Denain, Villalobos, Bas. *AI Capabilities Can Be Significantly Improved Without Expensive Retraining.* 2023. — [arXiv:2312.07413](https://arxiv.org/abs/2312.07413)
+- **[Context]** Wei, Haghtalab, Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS 2023. — [arXiv:2307.02483](https://arxiv.org/abs/2307.02483) — [DOI](https://doi.org/10.52202/075280-3508)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Patrick Chao, Edoardo Debenedetti, et al.. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1745)
 
 ## 10. Worked Example
 

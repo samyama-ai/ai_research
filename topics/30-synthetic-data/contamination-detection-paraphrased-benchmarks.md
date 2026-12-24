@@ -4,10 +4,11 @@ title: "Contamination Detection for Synthetically Paraphrased Benchmarks"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contamination Detection for Synthetically Paraphrased Benchmarks
@@ -98,6 +99,8 @@ Compute is *not* the primary obstruction: the decisive injection experiment is a
 - **Adversarial paraphrase benchmarks.** Several groups are constructing injection testbeds with graded paraphrase distance; no standard has emerged *(frontier — verify)*.
 - **Surveys.** Xu et al., *Benchmark Data Contamination of Large Language Models: A Survey* (2024), catalogs ~50 detection methods and notes that almost none report FPR.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Li et al. (2024) on *DataComp-LM: In search of the next generation of training sets for language models* ([DOI](https://doi.org/10.52202/079017-0455)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At what paraphrase distance does the best available detector fall to chance, and does dataset-level aggregation extend that range?
@@ -112,18 +115,20 @@ Compute is *not* the primary obstruction: the decisive injection experiment is a
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Foundational]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023. — arXiv:2310.18018
-- **[SOTA]** Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph E. Gonzalez, Ion Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori B. Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — arXiv:2310.16789
-- **[SOTA]** Jingyang Zhang, Jingwei Sun, Eric Yeats, Yang Ouyang, Martin Kuo, Jianyi Zhang, Hao Frank Yang, Hai Li. *Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models.* ICLR, 2025. — arXiv:2404.02936
-- **[SOTA]** Jasper Dekoninck, Mark Niklas Müller, Martin Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS, 2024. — arXiv:2405.16281
-- **[Negative result]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Empirical]** Hugh Zhang, Jeff Da, Dean Lee, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — arXiv:2405.00332
-- **[Method]** Justus Mattern, Fatemehsadat Mireshghallah, Zhijing Jin, Bernhard Schölkopf, Mrinmaya Sachan, Taylor Berg-Kirkpatrick. *Membership Inference Attacks against Language Models via Neighbourhood Comparison.* Findings of ACL, 2023. — arXiv:2305.18462
-- **[Mitigation]** Alon Jacovi, Avi Caciularu, Omer Goldman, Yoav Goldberg. *Stop Uploading Test Data in Plain Text: Practical Strategies for Mitigating Data Contamination by Evaluation Benchmarks.* EMNLP, 2023. — arXiv:2305.10160
-- **[Survey]** Cheng Xu, Shuhao Guan, Derek Greene, M-Tahar Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
+- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Foundational]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023. — [arXiv:2310.18018](https://arxiv.org/abs/2310.18018) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[SOTA]** Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph E. Gonzalez, Ion Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori B. Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[SOTA]** Jingyang Zhang, Jingwei Sun, Eric Yeats, Yang Ouyang, Martin Kuo, Jianyi Zhang, Hao Frank Yang, Hai Li. *Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models.* ICLR, 2025. — [arXiv:2404.02936](https://arxiv.org/abs/2404.02936) — [DOI](https://doi.org/10.13140/rg.2.2.16234.12485)
+- **[SOTA]** Jasper Dekoninck, Mark Niklas Müller, Martin Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS, 2024. — [arXiv:2405.16281](https://arxiv.org/abs/2405.16281)
+- **[Negative result]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Empirical]** Hugh Zhang, Jeff Da, Dean Lee, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[Method]** Justus Mattern, Fatemehsadat Mireshghallah, Zhijing Jin, Bernhard Schölkopf, Mrinmaya Sachan, Taylor Berg-Kirkpatrick. *Membership Inference Attacks against Language Models via Neighbourhood Comparison.* Findings of ACL, 2023. — [arXiv:2305.18462](https://arxiv.org/abs/2305.18462) — [DOI](https://doi.org/10.3929/ethz-b-000653508)
+- **[Mitigation]** Alon Jacovi, Avi Caciularu, Omer Goldman, Yoav Goldberg. *Stop Uploading Test Data in Plain Text: Practical Strategies for Mitigating Data Contamination by Evaluation Benchmarks.* EMNLP, 2023. — [arXiv:2305.10160](https://arxiv.org/abs/2305.10160) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.308)
+- **[Survey]** Cheng Xu, Shuhao Guan, Derek Greene, M-Tahar Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Jeffrey Ji-Peng Li, Alex Fang, et al.. *DataComp-LM: In search of the next generation of training sets for language models.* 2024. — [DOI](https://doi.org/10.52202/079017-0455)
 
 ## 10. Worked Example
 

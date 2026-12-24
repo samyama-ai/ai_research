@@ -4,10 +4,11 @@ title: "Label Smoothing Versus Knowledge Distillation Interference"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Label Smoothing Versus Knowledge Distillation Interference
@@ -102,18 +103,18 @@ Third: the effect size ($0.3$–$1.0$ top-1) sits close to seed noise on CIFAR-1
 
 ## 9. Key References
 
-- **[Foundational]** C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, Z. Wojna. *Rethinking the Inception Architecture for Computer Vision.* CVPR, 2016. — arXiv:1512.00567
-- **[Foundational]** G. Hinton, O. Vinyals, J. Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[SOTA]** R. Müller, S. Kornblith, G. Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — arXiv:1906.02629
-- **[SOTA]** Z. Shen, Z. Liu, D. Xu, Z. Chen, K.-T. Cheng, M. Savvides. *Is Label Smoothing Truly Incompatible with Knowledge Distillation: An Empirical Study.* ICLR, 2021. — arXiv:2104.00676
-- **[SOTA]** K. Chandrasegaran, N.-T. Tran, Y. Zhao, N.-M. Cheung. *Revisiting Label Smoothing and Knowledge Distillation Compatibility: What was Missing?* ICML, 2022.
-- **[SOTA]** L. Yuan, F. E. H. Tay, G. Li, T. Wang, J. Feng. *Revisiting Knowledge Distillation via Label Smoothing Regularization.* CVPR, 2020. — arXiv:1909.11723
-- **[SOTA]** L. Beyer, X. Zhai, A. Royer, L. Markeeva, R. Anil, A. Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[Analysis]** S. Stanton, P. Izmailov, P. Kirichenko, A. A. Alemi, A. G. Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
+- **[Foundational]** C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, Z. Wojna. *Rethinking the Inception Architecture for Computer Vision.* CVPR, 2016. — [arXiv:1512.00567](https://arxiv.org/abs/1512.00567)
+- **[Foundational]** G. Hinton, O. Vinyals, J. Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[SOTA]** R. Müller, S. Kornblith, G. Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — [arXiv:1906.02629](https://arxiv.org/abs/1906.02629)
+- **[SOTA]** Z. Shen, Z. Liu, D. Xu, Z. Chen, K.-T. Cheng, M. Savvides. *Is Label Smoothing Truly Incompatible with Knowledge Distillation: An Empirical Study.* ICLR, 2021. — [arXiv:2104.00676](https://arxiv.org/abs/2104.00676)
+- **[SOTA]** K. Chandrasegaran, N.-T. Tran, Y. Zhao, N.-M. Cheung. *Revisiting Label Smoothing and Knowledge Distillation Compatibility: What was Missing?* ICML, 2022 — [arXiv:2206.14532](https://arxiv.org/abs/2206.14532)
+- **[SOTA]** L. Yuan, F. E. H. Tay, G. Li, T. Wang, J. Feng. *Revisiting Knowledge Distillation via Label Smoothing Regularization.* CVPR, 2020. — [arXiv:1909.11723](https://arxiv.org/abs/1909.11723) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00396)
+- **[SOTA]** L. Beyer, X. Zhai, A. Royer, L. Markeeva, R. Anil, A. Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[Analysis]** S. Stanton, P. Izmailov, P. Kirichenko, A. A. Alemi, A. G. Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
 - **[Analysis]** A. K. Menon, A. S. Rawat, S. Reddi, S. Kim, S. Kumar. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Analysis]** S. Kornblith, T. Chen, H. Lee, M. Norouzi. *Why Do Better Loss Functions Lead to Less Transferable Features?* NeurIPS, 2021. — arXiv:2010.16402
-- **[Survey]** J. Gou, B. Yu, S. J. Maybank, D. Tao. *Knowledge Distillation: A Survey.* IJCV, 2021. — arXiv:2006.05525
-- **[Context]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
+- **[Analysis]** S. Kornblith, T. Chen, H. Lee, M. Norouzi. *Why Do Better Loss Functions Lead to Less Transferable Features?* NeurIPS, 2021. — [arXiv:2010.16402](https://arxiv.org/abs/2010.16402)
+- **[Survey]** J. Gou, B. Yu, S. J. Maybank, D. Tao. *Knowledge Distillation: A Survey.* IJCV, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
+- **[Context]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
 
 ## 10. Worked Example
 

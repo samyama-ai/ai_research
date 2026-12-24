@@ -4,10 +4,11 @@ title: "Where to Place Adapters in the Network"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Where to Place Adapters in the Network
@@ -98,6 +99,8 @@ The specific obstruction is **confounded measurement compounded by combinatorial
 - **Placement for forgetting, not accuracy** — following the observation that low-rank updates leave "intruder dimensions" in the spectrum (Shuttleworth et al., 2024, on LoRA vs. full fine-tuning), placement is being re-scored by how little pretrained behaviour it disturbs.
 - **Groups:** Cambridge LTL (AutoPEFT line), MSR (LoRA/AdaLoRA line), CMU LTI (unified-view line), Databricks/Columbia (LoRA scaling ablations), THUNLP (delta-tuning structure search).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does *any* placement beat the uniform default by more than noise at 7B, once LR is tuned per arm?
@@ -110,17 +113,19 @@ The specific obstruction is **confounded measurement compounded by combinatorial
 
 ## 9. Key References
 
-- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019 — arXiv:1902.00751
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022 — arXiv:2106.09685
-- **[SOTA]** He, Zhou, Ma, Berg-Kirkpatrick, Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR 2022 — arXiv:2110.04366
-- **[SOTA]** Zhang, Chen, Bukharin, He, Cheng, Chen, Zhao. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR 2023 — arXiv:2303.10512
-- **[SOTA]** Lee, Chen, Tajwar, Kumar, Yao, Liang, Finn. *Surgical Fine-Tuning Improves Adaptation to Distribution Shifts.* ICLR 2023 — arXiv:2210.11466
-- **[SOTA]** Zhou, Vulić, Korhonen, Gašić. *AutoPEFT: Automatic Configuration Search for Parameter-Efficient Fine-Tuning.* TACL, 2024.
-- Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021 — arXiv:2005.00247
-- Rücklé, Geigle, Glockner, Beck, Pfeiffer, Reimers, Gurevych. *AdapterDrop: On the Efficiency of Adapters in Transformers.* EMNLP 2021 — arXiv:2010.11918
-- Ben Zaken, Goldberg, Ravfogel. *BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models.* ACL 2022 — arXiv:2106.10199
-- Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024 — arXiv:2405.09673
-- **[Survey]** Lialin, Deshpande, Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023 — arXiv:2303.15647
+- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019 — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022 — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** He, Zhou, Ma, Berg-Kirkpatrick, Neubig. *Towards a Unified View of Parameter-Efficient Transfer Learning.* ICLR 2022 — [arXiv:2110.04366](https://arxiv.org/abs/2110.04366)
+- **[SOTA]** Zhang, Chen, Bukharin, He, Cheng, Chen, Zhao. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR 2023 — [arXiv:2303.10512](https://arxiv.org/abs/2303.10512)
+- **[SOTA]** Lee, Chen, Tajwar, Kumar, Yao, Liang, Finn. *Surgical Fine-Tuning Improves Adaptation to Distribution Shifts.* ICLR 2023 — [arXiv:2210.11466](https://arxiv.org/abs/2210.11466)
+- **[SOTA]** Zhou, Vulić, Korhonen, Gašić. *AutoPEFT: Automatic Configuration Search for Parameter-Efficient Fine-Tuning.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00662)
+- Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021 — [arXiv:2005.00247](https://arxiv.org/abs/2005.00247) — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.39)
+- Rücklé, Geigle, Glockner, Beck, Pfeiffer, Reimers, Gurevych. *AdapterDrop: On the Efficiency of Adapters in Transformers.* EMNLP 2021 — [arXiv:2010.11918](https://arxiv.org/abs/2010.11918) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.626)
+- Ben Zaken, Goldberg, Ravfogel. *BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models.* ACL 2022 — [arXiv:2106.10199](https://arxiv.org/abs/2106.10199)
+- Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024 — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Survey]** Lialin, Deshpande, Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023 — [arXiv:2303.15647](https://arxiv.org/abs/2303.15647)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

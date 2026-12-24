@@ -4,10 +4,11 @@ title: "Verifiable Filtering of Multimodal Caption Noise"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Verifiable Filtering of Multimodal Caption Noise
@@ -116,18 +117,18 @@ Nothing here needs a new method. It needs the seed replicates nobody pays for.
 
 ## 9. Key References
 
-- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020
-- **[Foundational]** Schuhmann et al. *LAION-5B: An open large-scale dataset for training next generation image-text models.* NeurIPS Datasets & Benchmarks 2022. — arXiv:2210.08402
-- **[SOTA]** Gadre et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS Datasets & Benchmarks 2023. — arXiv:2304.14108
-- **[SOTA]** Fang et al. *Data Filtering Networks.* ICLR 2024. — arXiv:2309.17425
-- **[SOTA]** Xu et al. *Demystifying CLIP Data.* ICLR 2024. — arXiv:2309.16671
-- **[SOTA]** Maini et al. *T-MARS: Improving Visual Representations by Circumventing Text Feature Learning.* NeurIPS 2023. — arXiv:2307.03132
-- Nguyen et al. *Improving Multimodal Datasets with Image Captioning.* NeurIPS Datasets & Benchmarks 2023. — arXiv:2307.10350
-- Mahmoud et al. *Sieve: Multimodal Dataset Pruning Using Image Captioning Models.* CVPR 2024.
-- Abbas et al. *SemDeDup: Data-efficient learning at web-scale through semantic deduplication.* 2023. — arXiv:2303.09540
-- Engstrom, Feldmann, Madry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024. — arXiv:2401.12926
+- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Foundational]** Schuhmann et al. *LAION-5B: An open large-scale dataset for training next generation image-text models.* NeurIPS Datasets & Benchmarks 2022. — [arXiv:2210.08402](https://arxiv.org/abs/2210.08402)
+- **[SOTA]** Gadre et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS Datasets & Benchmarks 2023. — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[SOTA]** Fang et al. *Data Filtering Networks.* ICLR 2024. — [arXiv:2309.17425](https://arxiv.org/abs/2309.17425)
+- **[SOTA]** Xu et al. *Demystifying CLIP Data.* ICLR 2024. — [arXiv:2309.16671](https://arxiv.org/abs/2309.16671)
+- **[SOTA]** Maini et al. *T-MARS: Improving Visual Representations by Circumventing Text Feature Learning.* NeurIPS 2023. — [arXiv:2307.03132](https://arxiv.org/abs/2307.03132)
+- Nguyen et al. *Improving Multimodal Datasets with Image Captioning.* NeurIPS Datasets & Benchmarks 2023. — [arXiv:2307.10350](https://arxiv.org/abs/2307.10350) — [DOI](https://doi.org/10.52202/075280-0967)
+- Mahmoud et al. *Sieve: Multimodal Dataset Pruning Using Image Captioning Models.* CVPR 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.02116)
+- Abbas et al. *SemDeDup: Data-efficient learning at web-scale through semantic deduplication.* 2023. — [arXiv:2303.09540](https://arxiv.org/abs/2303.09540)
+- Engstrom, Feldmann, Madry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024. — [arXiv:2401.12926](https://arxiv.org/abs/2401.12926)
 - **[Theory]** Natarajan, Dhillon, Ravikumar, Tewari. *Learning with Noisy Labels.* NeurIPS 2013.
-- **[Survey]** Frénay, Verleysen. *Classification in the Presence of Label Noise: A Survey.* IEEE TNNLS, 2014.
+- **[Survey]** Frénay, Verleysen. *Classification in the Presence of Label Noise: A Survey.* IEEE TNNLS, 2014 — [DOI](https://doi.org/10.1109/tnnls.2013.2292894)
 
 ## 10. Worked Example
 

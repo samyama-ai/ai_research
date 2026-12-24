@@ -4,10 +4,11 @@ title: "MoE Sample Complexity Under Mixture Data"
 topic: 15-mixture-of-experts
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MoE Sample Complexity Under Mixture Data
@@ -91,6 +92,8 @@ Compounding it: **the evaluation does not measure what it names.** "MoE sample e
 - **Router-free and expert-choice routing** (Zhou et al., NeurIPS 2022, *Mixture-of-Experts with Expert Choice Routing*) inverts the assignment to guarantee balance; its statistical rate is unanalysed.
 - **Upcycling** (dense → MoE conversion) is empirically active and theoretically untouched: it starts from a maximally over-specified, perfectly-tied initialization, the worst case for identifiability.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $n^\star$ scale as $k^\beta$ with $\beta \approx 1$ (constant tokens-per-cluster) or worse?
@@ -103,18 +106,20 @@ Compounding it: **the evaluation does not measure what it names.** "MoE sample e
 
 ## 9. Key References
 
-- **[Foundational]** Jacobs, Jordan, Nowlan, Hinton. *Adaptive Mixtures of Local Experts.* Neural Computation, 1991.
-- **[Foundational]** Jordan, Jacobs. *Hierarchical Mixtures of Experts and the EM Algorithm.* Neural Computation, 1994.
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
+- **[Foundational]** Jacobs, Jordan, Nowlan, Hinton. *Adaptive Mixtures of Local Experts.* Neural Computation, 1991 — [DOI](https://doi.org/10.1162/neco.1991.3.1.79)
+- **[Foundational]** Jordan, Jacobs. *Hierarchical Mixtures of Experts and the EM Algorithm.* Neural Computation, 1994 — [DOI](https://doi.org/10.1162/neco.1994.6.2.181)
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
 - **[SOTA-theory]** Ho, Yang, Jordan. *Convergence Rates for Gaussian Mixtures of Experts.* Journal of Machine Learning Research, 2022.
-- **[SOTA-theory]** Nguyen, Nguyen, Ho. *Demystifying Softmax Gating Function in Gaussian Mixture of Experts.* NeurIPS, 2023.
+- **[SOTA-theory]** Nguyen, Nguyen, Ho. *Demystifying Softmax Gating Function in Gaussian Mixture of Experts.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0206)
 - **[SOTA-theory]** Nguyen, Akbarian, Ho. *A Statistical Perspective of Top-K Sparse Softmax Gating Mixture of Experts.* ICLR, 2024.
-- **[SOTA-theory]** Chen, Deng, Li, Gu. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022.
-- **[Algorithm]** Makkuva, Viswanath, Kannan, Oh. *Breaking the Gridlock in Mixture-of-Experts: Consistent and Efficient Algorithms.* ICML, 2019.
-- **[SOTA-empirical]** Clark, de las Casas, Guy, Mensch, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022.
-- **[SOTA-empirical]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022.
-- **[SOTA-empirical]** Zhou, Lei, Liu, Du, et al. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022.
-- **[Survey]** Yuksel, Wilson, Gader. *Twenty Years of Mixture of Experts.* IEEE Transactions on Neural Networks and Learning Systems, 2012.
+- **[SOTA-theory]** Chen, Deng, Li, Gu. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Algorithm]** Makkuva, Viswanath, Kannan, Oh. *Breaking the Gridlock in Mixture-of-Experts: Consistent and Efficient Algorithms.* ICML, 2019 — [arXiv:1802.07417](https://arxiv.org/abs/1802.07417)
+- **[SOTA-empirical]** Clark, de las Casas, Guy, Mensch, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022 — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[SOTA-empirical]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022 — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA-empirical]** Zhou, Lei, Liu, Du, et al. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0515)
+- **[Survey]** Yuksel, Wilson, Gader. *Twenty Years of Mixture of Experts.* IEEE Transactions on Neural Networks and Learning Systems, 2012 — [DOI](https://doi.org/10.1109/tnnls.2012.2200299)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

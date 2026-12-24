@@ -4,10 +4,11 @@ title: "Kernel Autotuning Search Cost Versus Achieved Speedup"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kernel Autotuning Search Cost Versus Achieved Speedup
@@ -98,6 +99,8 @@ The specific obstruction is **confounded measurement compounded by an undefined 
 - **Compiler-side reduction of the space** — Triton and Mojo-style languages shrink $\mathcal{S}$ so a small grid search suffices; the trade is expressiveness for tractability.
 - **Vendor heuristic search** — cuBLASLt/oneDNN ship online heuristic selection with sub-second budgets, which is the deployed answer to the amortization question at the cheap end. Not published as an anytime-curve study.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ansel et al. (2024) on *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation* ([DOI](https://doi.org/10.1145/3620665.3640366)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a marginal-return stopping rule reach the same speedup as fixed-budget tuning at materially lower device-second cost?
@@ -117,20 +120,21 @@ The specific obstruction is **confounded measurement compounded by an undefined 
 
 ## 9. Key References
 
-- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — arXiv:1802.04799
-- **[Foundational]** Tianqi Chen et al. *Learning to Optimize Tensor Programs.* NeurIPS, 2018. — arXiv:1805.08166
-- **[SOTA]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — arXiv:2006.06762
-- **[SOTA]** Junru Shao et al. *Tensor Program Optimization with Probabilistic Programs.* NeurIPS, 2022. — arXiv:2205.13603
-- **[SOTA]** Andrew Adams et al. *Learning to Optimize Halide with Tree Search and Random Programs.* ACM Transactions on Graphics (SIGGRAPH), 2019.
+- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — [arXiv:1802.04799](https://arxiv.org/abs/1802.04799)
+- **[Foundational]** Tianqi Chen et al. *Learning to Optimize Tensor Programs.* NeurIPS, 2018. — [arXiv:1805.08166](https://arxiv.org/abs/1805.08166)
+- **[SOTA]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — [arXiv:2006.06762](https://arxiv.org/abs/2006.06762)
+- **[SOTA]** Junru Shao et al. *Tensor Program Optimization with Probabilistic Programs.* NeurIPS, 2022. — [arXiv:2205.13603](https://arxiv.org/abs/2205.13603) — [DOI](https://doi.org/10.52202/068431-2593)
+- **[SOTA]** Andrew Adams et al. *Learning to Optimize Halide with Tree Search and Random Programs.* ACM Transactions on Graphics (SIGGRAPH), 2019 — [DOI](https://doi.org/10.1145/3306346.3322967)
 - **[Dataset]** Lianmin Zheng et al. *TenSet: A Large-scale Program Performance Dataset for Learned Tensor Compilers.* NeurIPS Datasets and Benchmarks, 2021.
-- **[Method]** Jason Ansel et al. *OpenTuner: An Extensible Framework for Program Autotuning.* PACT, 2014.
+- **[Method]** Jason Ansel et al. *OpenTuner: An Extensible Framework for Program Autotuning.* PACT, 2014 — [DOI](https://doi.org/10.1145/2628071.2628092)
 - **[Method]** Benoit Steiner, Chris Cummins, Horace He, Hugh Leather. *Value Learning for Throughput Optimization of Deep Learning Workloads.* MLSys, 2021.
 - **[Theory]** Zohar Karnin, Tomer Koren, Oren Somekh. *Almost Optimal Exploration in Multi-Armed Bandits.* ICML, 2013.
-- **[Theory]** Lisha Li et al. *Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization.* JMLR 18(185), 2018. — arXiv:1603.06560
-- **[Baseline]** Tri Dao et al. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[Benchmark]** Anne Ouyang et al. *KernelBench: Can LLMs Write Efficient GPU Kernels?* 2025. — arXiv:2502.10517
-- **[Language]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL, 2019.
-- **[Model]** Samuel Williams, Andrew Waterman, David Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009.
+- **[Theory]** Lisha Li et al. *Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization.* JMLR 18(185), 2018. — [arXiv:1603.06560](https://arxiv.org/abs/1603.06560)
+- **[Baseline]** Tri Dao et al. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[Benchmark]** Anne Ouyang et al. *KernelBench: Can LLMs Write Efficient GPU Kernels?* 2025. — [arXiv:2502.10517](https://arxiv.org/abs/2502.10517)
+- **[Language]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL, 2019 — [DOI](https://doi.org/10.1145/3315508.3329973)
+- **[Model]** Samuel Williams, Andrew Waterman, David Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[SOTA]** Jason Ansel, Edward Z. Yang, et al.. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* 2024. — [DOI](https://doi.org/10.1145/3620665.3640366)
 
 ## 10. Worked Example
 

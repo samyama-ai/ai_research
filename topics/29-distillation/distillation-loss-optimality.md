@@ -4,10 +4,11 @@ title: "Distillation Loss Function Optimality"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation Loss Function Optimality
@@ -105,19 +106,19 @@ Second obstruction: **absent ground truth.** There is no reference "correct" stu
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — arXiv:1606.07947
-- **[Theory]** Mary Phuong, Christoph Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019.
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Theory]** Mary Phuong, Christoph Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019 — [arXiv:2105.13093](https://arxiv.org/abs/2105.13093)
 - **[Theory]** Aditya Krishna Menon, Ankit Singh Rawat, Sashank Reddi, Seungyeon Kim, Sanjiv Kumar. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Empirical]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Empirical]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — arXiv:1910.01348
-- **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — arXiv:2306.13649
-- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — arXiv:2306.08543
-- **[SOTA]** Jongwoo Ko, Sungnyun Kim, Tianyi Chen, Se-Young Yun. *DistiLLM: Towards Streamlined Distillation for Large Language Models.* ICML, 2024. — arXiv:2402.03898
-- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* 2025. — arXiv:2502.08606
-- **[Empirical]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[Comparison]** Yuqiao Wen, Zichao Li, Wenyu Du, Lili Mou. *f-Divergence Minimization for Sequence-Level Knowledge Distillation.* ACL, 2023. — arXiv:2307.15190
-- **[Comparison]** Taehyeon Kim, Jaehoon Oh, NakYil Kim, Sangwook Cho, Se-Young Yun. *Comparing Kullback-Leibler Divergence and Mean Squared Error Loss in Knowledge Distillation.* IJCAI, 2021. — arXiv:2105.08919
+- **[Empirical]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Empirical]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — [arXiv:1910.01348](https://arxiv.org/abs/1910.01348) — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[SOTA]** Jongwoo Ko, Sungnyun Kim, Tianyi Chen, Se-Young Yun. *DistiLLM: Towards Streamlined Distillation for Large Language Models.* ICML, 2024. — [arXiv:2402.03898](https://arxiv.org/abs/2402.03898)
+- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[Empirical]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[Comparison]** Yuqiao Wen, Zichao Li, Wenyu Du, Lili Mou. *f-Divergence Minimization for Sequence-Level Knowledge Distillation.* ACL, 2023. — [arXiv:2307.15190](https://arxiv.org/abs/2307.15190)
+- **[Comparison]** Taehyeon Kim, Jaehoon Oh, NakYil Kim, Sangwook Cho, Se-Young Yun. *Comparing Kullback-Leibler Divergence and Mean Squared Error Loss in Knowledge Distillation.* IJCAI, 2021. — [arXiv:2105.08919](https://arxiv.org/abs/2105.08919) — [DOI](https://doi.org/10.24963/ijcai.2021/362)
 - **[Schedule]** Makoto Shing et al. *TAID: Temporally Adaptive Interpolated Distillation for Efficient Language Model Knowledge Distillation.* ICLR, 2025.
 
 ## 10. Worked Example

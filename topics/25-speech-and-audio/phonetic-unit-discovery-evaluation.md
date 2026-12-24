@@ -4,10 +4,11 @@ title: "Phonetic Unit Discovery Evaluation Validity"
 topic: 25-speech-and-audio
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Phonetic Unit Discovery Evaluation Validity
@@ -120,19 +121,19 @@ The two together mean there is no arbiter. You cannot fall back on the reference
 
 ## 9. Key References
 
-- **[Foundational]** Schatz, Peddinti, Bach, Jansen, Hermansky, Dupoux. *Evaluating speech features with the minimal-pair ABX task: Analysis of the classical MFC/PLP pipeline.* Interspeech, 2013.
-- **[Foundational]** Versteegh, Thiollière, Schatz, Cao, Anguera, Jansen, Dupoux. *The Zero Resource Speech Challenge 2015.* Interspeech, 2015.
-- **[Foundational]** Räsänen, Laine, Altosaar. *An improved speech segmentation quality measure: the R-value.* Interspeech, 2009.
-- **[Critique]** Schatz, Feldman, Goldwater, Cao, Dupoux. *Early phonetic learning without phonetic categories: Insights from large-scale simulations on realistic input.* PNAS 118(7), 2021.
-- **[Critique]** Hallap, Dunbar, Dupoux. *Evaluating context-invariance in unsupervised speech representations.* Interspeech, 2023. — arXiv:2210.15775
-- **[SOTA]** Hsu, Bolte, Tsai, Lakhotia, Salakhutdinov, Mohamed. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP 29, 2021. — arXiv:2106.07447
-- **[SOTA]** Nguyen, de Seyssel, Rozé, Rivière, Kharitonov, Baevski, Dunbar, Dupoux. *The Zero Resource Speech Benchmark 2021: Metrics and baselines for unsupervised spoken language modeling.* 2021. — arXiv:2011.11588
-- **[SOTA]** Kreuk, Keshet, Adi. *Self-Supervised Contrastive Learning for Unsupervised Phoneme Segmentation.* Interspeech, 2020. — arXiv:2007.13465
-- **[Analysis]** Pasad, Chou, Livescu. *Layer-wise Analysis of a Self-supervised Speech Representation Model.* ASRU, 2021. — arXiv:2107.04734
-- **[Analysis]** Sicherman, Adi. *Analysing Discrete Self Supervised Speech Representation for Spoken Language Modeling.* ICASSP, 2023.
-- **[Benchmark]** Yang et al. *SUPERB: Speech processing Universal PERformance Benchmark.* Interspeech, 2021. — arXiv:2105.01051
-- **[Survey]** Dunbar, Hamilakis, Dupoux. *Self-supervised language learning from raw audio: Lessons from the Zero Resource Speech Challenge.* IEEE JSTSP 16(6), 2022.
-- **[Survey]** Ludusan, Versteegh, Jansen, Gravier, Cao, Johnson, Dupoux. *Bridging the gap between speech technology and natural language processing: an evaluation toolbox for term discovery systems.* LREC, 2014.
+- **[Foundational]** Schatz, Peddinti, Bach, Jansen, Hermansky, Dupoux. *Evaluating speech features with the minimal-pair ABX task: Analysis of the classical MFC/PLP pipeline.* Interspeech, 2013 — [DOI](https://doi.org/10.21437/interspeech.2013-441)
+- **[Foundational]** Versteegh, Thiollière, Schatz, Cao, Anguera, Jansen, Dupoux. *The Zero Resource Speech Challenge 2015.* Interspeech, 2015 — [DOI](https://doi.org/10.21437/interspeech.2015-638)
+- **[Foundational]** Räsänen, Laine, Altosaar. *An improved speech segmentation quality measure: the R-value.* Interspeech, 2009 — [DOI](https://doi.org/10.21437/interspeech.2009-538)
+- **[Critique]** Schatz, Feldman, Goldwater, Cao, Dupoux. *Early phonetic learning without phonetic categories: Insights from large-scale simulations on realistic input.* PNAS 118(7), 2021 — [DOI](https://doi.org/10.1073/pnas.2001844118)
+- **[Critique]** Hallap, Dunbar, Dupoux. *Evaluating context-invariance in unsupervised speech representations.* Interspeech, 2023. — [arXiv:2210.15775](https://arxiv.org/abs/2210.15775) — [DOI](https://doi.org/10.21437/interspeech.2023-1862)
+- **[SOTA]** Hsu, Bolte, Tsai, Lakhotia, Salakhutdinov, Mohamed. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP 29, 2021. — [arXiv:2106.07447](https://arxiv.org/abs/2106.07447) — [DOI](https://doi.org/10.1109/taslp.2021.3122291)
+- **[SOTA]** Nguyen, de Seyssel, Rozé, Rivière, Kharitonov, Baevski, Dunbar, Dupoux. *The Zero Resource Speech Benchmark 2021: Metrics and baselines for unsupervised spoken language modeling.* 2021. — [arXiv:2011.11588](https://arxiv.org/abs/2011.11588)
+- **[SOTA]** Kreuk, Keshet, Adi. *Self-Supervised Contrastive Learning for Unsupervised Phoneme Segmentation.* Interspeech, 2020. — [arXiv:2007.13465](https://arxiv.org/abs/2007.13465) — [DOI](https://doi.org/10.21437/interspeech.2020-2398)
+- **[Analysis]** Pasad, Chou, Livescu. *Layer-wise Analysis of a Self-supervised Speech Representation Model.* ASRU, 2021. — [arXiv:2107.04734](https://arxiv.org/abs/2107.04734) — [DOI](https://doi.org/10.1109/asru51503.2021.9688093)
+- **[Analysis]** Sicherman, Adi. *Analysing Discrete Self Supervised Speech Representation for Spoken Language Modeling.* ICASSP, 2023 — [DOI](https://doi.org/10.1109/icassp49357.2023.10097097)
+- **[Benchmark]** Yang et al. *SUPERB: Speech processing Universal PERformance Benchmark.* Interspeech, 2021. — [arXiv:2105.01051](https://arxiv.org/abs/2105.01051)
+- **[Survey]** Dunbar, Hamilakis, Dupoux. *Self-supervised language learning from raw audio: Lessons from the Zero Resource Speech Challenge.* IEEE JSTSP 16(6), 2022 — [DOI](https://doi.org/10.1109/jstsp.2022.3206084)
+- **[Survey]** Ludusan, Versteegh, Jansen, Gravier, Cao, Johnson, Dupoux. *Bridging the gap between speech technology and natural language processing: an evaluation toolbox for term discovery systems.* LREC, 2014 — [DOI](https://doi.org/10.63317/3qg6wsfaq9ut)
 
 ## 10. Worked Example
 

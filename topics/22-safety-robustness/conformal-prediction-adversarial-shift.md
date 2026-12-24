@@ -4,10 +4,11 @@ title: "Conformal Prediction Under Adversarial Exchangeability Violation"
 topic: 22-safety-robustness
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Prediction Under Adversarial Exchangeability Violation
@@ -94,6 +95,8 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 - Conformal risk control and distribution-free bounds for non-coverage losses (Bates, Angelopoulos, Lei, Jordan), extended to shifted deployments *(frontier — verify)*.
 - Conformal abstention/guardrails for LLMs, where "exchangeability" is broken by prompt distribution drift and by users adapting to the guardrail *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2025) on *Conformal Prediction: A Data Perspective* ([DOI](https://doi.org/10.1145/3736575)); and Campos et al. (2024) on *Conformal Prediction for Natural Language Processing: A Survey* ([DOI](https://doi.org/10.1162/tacl_a_00715)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does adaptive conformal inference retain useful coverage against an attacker that knows the update rule?
@@ -113,17 +116,19 @@ Cost estimate: ~$10^6$ forward passes for arms 1–2, plus the PGD search ($\app
 ## 9. Key References
 
 - **[Foundational]** Vovk, Gammerman, Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 (2nd ed. 2022).
-- **[Foundational]** Lei, G'Sell, Rinaldo, Tibshirani, Wasserman. *Distribution-Free Predictive Inference for Regression.* JASA, 2018.
-- **[Foundational]** Tibshirani, Barber, Candès, Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — arXiv:1904.06019
-- **[SOTA — theory]** Barber, Candès, Ramdas, Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics, 2023. — arXiv:2202.13415
-- **[SOTA — online]** Gibbs, Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — arXiv:2106.00170
-- **[SOTA — online]** Angelopoulos, Candès, Tibshirani. *Conformal PID Control for Time Series Prediction.* NeurIPS, 2023.
+- **[Foundational]** Lei, G'Sell, Rinaldo, Tibshirani, Wasserman. *Distribution-Free Predictive Inference for Regression.* JASA, 2018 — [arXiv:1604.04173](https://arxiv.org/abs/1604.04173)
+- **[Foundational]** Tibshirani, Barber, Candès, Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[SOTA — theory]** Barber, Candès, Ramdas, Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics, 2023. — [arXiv:2202.13415](https://arxiv.org/abs/2202.13415) — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[SOTA — online]** Gibbs, Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — [arXiv:2106.00170](https://arxiv.org/abs/2106.00170)
+- **[SOTA — online]** Angelopoulos, Candès, Tibshirani. *Conformal PID Control for Time Series Prediction.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1000)
 - **[SOTA — certified]** Gendler, Weng, Daniel, Romano. *Adversarially Robust Conformal Prediction.* ICLR, 2022.
-- **[SOTA — certified]** Yan et al. *Provably Robust Conformal Prediction with Improved Efficiency.* ICLR, 2024.
-- **[SOTA — shift ball]** Cauchois, Gupta, Ali, Duchi. *Robust Validation: Confident Predictions Even When Distributions Shift.* JASA, 2024.
-- **[Related]** Einbinder, Romano, Sesia, Zhou. *Label Noise Robustness of Conformal Prediction.* (NeurIPS 2022 version: *Conformal Prediction is Robust to Dispersive Label Noise*.)
-- **[Impossibility]** Barber, Candès, Ramdas, Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021.
-- **[Survey]** Angelopoulos, Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* FnT in Machine Learning, 2023. — arXiv:2107.07511
+- **[SOTA — certified]** Yan et al. *Provably Robust Conformal Prediction with Improved Efficiency.* ICLR, 2024 — [arXiv:2404.19651](https://arxiv.org/abs/2404.19651)
+- **[SOTA — shift ball]** Cauchois, Gupta, Ali, Duchi. *Robust Validation: Confident Predictions Even When Distributions Shift.* JASA, 2024 — [DOI](https://doi.org/10.1080/01621459.2023.2298037)
+- **[Related]** Einbinder, Romano, Sesia, Zhou. *Label Noise Robustness of Conformal Prediction.* (NeurIPS 2022 version: *Conformal Prediction is Robust to Dispersive Label Noise*.) — [arXiv:2209.14295](https://arxiv.org/abs/2209.14295)
+- **[Impossibility]** Barber, Candès, Ramdas, Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021 — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[Survey]** Angelopoulos, Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* FnT in Machine Learning, 2023. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[SOTA]** Xiaofan Zhou, Baiting Chen, et al.. *Conformal Prediction: A Data Perspective.* 2025. — [DOI](https://doi.org/10.1145/3736575)
+- **[SOTA]** Margarida M. Campos, António Farinhas, et al.. *Conformal Prediction for Natural Language Processing: A Survey.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00715)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Edit Generalization to Downstream Agentic Behavior"
 topic: 28-knowledge-editing
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Edit Generalization to Downstream Agentic Behavior
@@ -105,6 +106,8 @@ Third: cost. A single arm is $|\mathcal{E}|$ edits $\times$ $|T(e)|$ tasks $\tim
 - **Agent benchmark harnesses** ($\tau$-bench, WebArena, SWE-bench-style scaffolds) as substrate for behavioral evaluation — not yet joined to the editing literature. *(frontier — verify)*
 - **Editing reasoning models.** Whether long-CoT/RL-trained models re-derive stale facts inside the trace after a weight edit. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gutiérrez et al. (2024) on *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models* ([DOI](https://doi.org/10.52202/079017-1902)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One open-weight instruct model at 8B and one at 70B (e.g. Llama-3.1). $|\mathcal{E}| = 100$ edits over entity attributes that a tool-use environment consumes (airline policy values, product prices, org charts). $|T(e)| = 10$ hand-built $\tau$-bench-style tasks per edit, each requiring at least two tool calls whose correct arguments depend on $o^*$, with the fact **removed** from all tool outputs. 10k rollouts per arm.
@@ -122,19 +125,20 @@ Cost estimate: ~$4\times10^5$ model calls, feasible on 8×H100 for the 8B arm in
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR, 2022.
-- **[SOTA]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023.
-- **[SOTA]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024.
-- **[SOTA]** Junfeng Fang et al. *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.* ICLR, 2025.
-- **[SOTA]** Peng Wang et al. *WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models.* NeurIPS, 2024.
-- **[Empirical]** Jia-Chen Gu et al. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP, 2024.
-- **[Empirical]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL, 2024.
-- **[Empirical]** Baixiang Huang et al. *Can Knowledge Editing Really Correct Hallucinations?* ICLR, 2025.
-- **[Environment]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024.
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR, 2022 — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[SOTA]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[SOTA]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[SOTA]** Junfeng Fang et al. *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.* ICLR, 2025 — [arXiv:2410.02355](https://arxiv.org/abs/2410.02355)
+- **[SOTA]** Peng Wang et al. *WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1703)
+- **[Empirical]** Jia-Chen Gu et al. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.934)
+- **[Empirical]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Empirical]** Baixiang Huang et al. *Can Knowledge Editing Really Correct Hallucinations?* ICLR, 2025 — [arXiv:2410.16251](https://arxiv.org/abs/2410.16251)
+- **[Environment]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024 — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
 - **[Environment]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024.
-- **[Survey]** Ningyu Zhang et al. *A Comprehensive Study of Knowledge Editing for Large Language Models.* 2024.
+- **[Survey]** Ningyu Zhang et al. *A Comprehensive Study of Knowledge Editing for Large Language Models.* 2024 — [arXiv:2401.01286](https://arxiv.org/abs/2401.01286)
+- **[SOTA]** Bernal Gutiérrez, Yiheng Shu, et al.. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1902)
 
 ## 10. Worked Example
 

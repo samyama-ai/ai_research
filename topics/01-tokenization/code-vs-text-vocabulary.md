@@ -4,10 +4,11 @@ title: "Optimal Vocabulary for Code versus Natural Language"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Vocabulary for Code versus Natural Language
@@ -103,6 +104,8 @@ Third, **absent ground truth for the objective**. There is no accepted target fu
 - **Tokenizer transplant / retrofit.** Continued-pretraining methods to change a frozen vocabulary post hoc, active in the open-weights community; makes the ablation cheaper if validated.
 - **Industrial practice.** Frontier code models ship 100k–200k vocabularies (cl100k, o200k lineages), a de facto answer without a published ablation.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed compute, how much code BPB is lost by sharing one vocabulary between code and text, as a function of $V$?
@@ -123,18 +126,20 @@ Third, **absent ground truth for the objective**. There is no accepted target fu
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo, John Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP (demo), 2018. — arXiv:1808.06226
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018.
-- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — arXiv:2107.03374 (whitespace tokens; ~30% code token reduction)
-- **[SOTA]** Chaofan Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024.
-- **[SOTA]** Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the most out of your tokenizer for pre-training and domain adaptation.* ICML, 2024.
-- **[SOTA]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024.
-- **[SOTA]** Artidoro Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[Theory]** Vilém Zouhar et al. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL, 2023.
-- **[Empirical]** Raymond Li et al. *StarCoder: may the source be with you!* TMLR, 2023. — arXiv:2305.06161 (49,152-token code vocabulary)
-- **[Empirical]** Baptiste Rozière et al. *Code Llama: Open Foundation Models for Code.* 2023. — arXiv:2308.12950
-- **[Survey]** Tomasz Limisiewicz et al. *Tokenization Impacts Multilingual Language Modeling: Assessing Vocabulary Allocation and Overlap Across Languages.* Findings of ACL, 2023.
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo, John Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP (demo), 2018. — [arXiv:1808.06226](https://arxiv.org/abs/1808.06226) — [DOI](https://doi.org/10.18653/v1/d18-2012)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018 — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) (whitespace tokens; ~30% code token reduction) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[SOTA]** Chaofan Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3626)
+- **[SOTA]** Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the most out of your tokenizer for pre-training and domain adaptation.* ICML, 2024 — [arXiv:2402.01035](https://arxiv.org/abs/2402.01035)
+- **[SOTA]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024 — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[SOTA]** Artidoro Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Theory]** Vilém Zouhar et al. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL, 2023 — [DOI](https://doi.org/10.3929/ethz-b-000643303)
+- **[Empirical]** Raymond Li et al. *StarCoder: may the source be with you!* TMLR, 2023. — [arXiv:2305.06161](https://arxiv.org/abs/2305.06161) (49,152-token code vocabulary)
+- **[Empirical]** Baptiste Rozière et al. *Code Llama: Open Foundation Models for Code.* 2023. — [arXiv:2308.12950](https://arxiv.org/abs/2308.12950)
+- **[Survey]** Tomasz Limisiewicz et al. *Tokenization Impacts Multilingual Language Modeling: Assessing Vocabulary Allocation and Overlap Across Languages.* Findings of ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.350)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

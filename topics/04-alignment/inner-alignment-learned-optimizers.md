@@ -4,10 +4,11 @@ title: "Inner Alignment of Learned Optimizers"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inner Alignment of Learned Optimizers
@@ -95,6 +96,8 @@ Third: **absent ground truth**. Every validated audit to date used a *planted* o
 - **Mechanistic interpretability groups** (Nanda's team, EleutherAI, academic labs) — sparse autoencoders and circuit analysis as the substrate for a non-vacuous optimizer predicate.
 - **Learned-optimizer community** (Metz et al. lineage) — still measures speed, not objective; the two literatures have not merged.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **Blind mesa-objective recovery with a held-out planting family.**
@@ -106,19 +109,21 @@ Third: **absent ground truth**. Every validated audit to date used a *planted* o
 
 ## 9. Key References
 
-- **[Foundational]** Evan Hubinger, Chris van Merwijk, Vladimir Mikulik, Joar Skalse, Scott Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — arXiv:1906.01820
-- **[Foundational]** Marcin Andrychowicz et al. *Learning to learn by gradient descent by gradient descent.* NIPS, 2016. — arXiv:1606.04474
-- **[SOTA]** Lauro Langosco, Jack Koch, Lee Sharkey, Jacob Pfau, David Krueger. *Goal Misgeneralization in Deep Reinforcement Learning.* ICML, 2022. — arXiv:2105.14111
-- **[SOTA]** Rohin Shah et al. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* 2022. — arXiv:2210.01790
-- **[SOTA]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA]** Johannes von Oswald et al. *Transformers Learn In-Context by Gradient Descent.* ICML, 2023. — arXiv:2212.07677
-- **[SOTA]** Ekin Akyürek, Dale Schuurmans, Jacob Andreas, Tengyu Ma, Denny Zhou. *What learning algorithm is in-context learning? Investigations with linear models.* ICLR, 2023. — arXiv:2211.15661
-- **[SOTA]** Carson Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — arXiv:2406.10162
-- **[SOTA]** Samuel Marks et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — arXiv:2503.10965
-- **[SOTA]** Ryan Greenblatt et al. *Alignment Faking in Large Language Models.* 2024. — arXiv:2412.14093
-- **[Related]** Alexander Matt Turner, Logan Smith, Rohin Shah, Andrew Critch, Prasad Tadepalli. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — arXiv:1912.01683
-- **[Related]** Luke Metz et al. *VeLO: Training Versatile Learned Optimizers by Scaling Up.* 2022. — arXiv:2211.09760
-- **[Survey]** Richard Ngo, Lawrence Chan, Sören Mindermann. *The Alignment Problem from a Deep Learning Perspective.* ICLR, 2024. — arXiv:2209.00626
+- **[Foundational]** Evan Hubinger, Chris van Merwijk, Vladimir Mikulik, Joar Skalse, Scott Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — [arXiv:1906.01820](https://arxiv.org/abs/1906.01820)
+- **[Foundational]** Marcin Andrychowicz et al. *Learning to learn by gradient descent by gradient descent.* NIPS, 2016. — [arXiv:1606.04474](https://arxiv.org/abs/1606.04474)
+- **[SOTA]** Lauro Langosco, Jack Koch, Lee Sharkey, Jacob Pfau, David Krueger. *Goal Misgeneralization in Deep Reinforcement Learning.* ICML, 2022. — [arXiv:2105.14111](https://arxiv.org/abs/2105.14111)
+- **[SOTA]** Rohin Shah et al. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* 2022. — [arXiv:2210.01790](https://arxiv.org/abs/2210.01790)
+- **[SOTA]** Evan Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Johannes von Oswald et al. *Transformers Learn In-Context by Gradient Descent.* ICML, 2023. — [arXiv:2212.07677](https://arxiv.org/abs/2212.07677)
+- **[SOTA]** Ekin Akyürek, Dale Schuurmans, Jacob Andreas, Tengyu Ma, Denny Zhou. *What learning algorithm is in-context learning? Investigations with linear models.* ICLR, 2023. — [arXiv:2211.15661](https://arxiv.org/abs/2211.15661)
+- **[SOTA]** Carson Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[SOTA]** Samuel Marks et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[SOTA]** Ryan Greenblatt et al. *Alignment Faking in Large Language Models.* 2024. — [arXiv:2412.14093](https://arxiv.org/abs/2412.14093)
+- **[Related]** Alexander Matt Turner, Logan Smith, Rohin Shah, Andrew Critch, Prasad Tadepalli. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — [arXiv:1912.01683](https://arxiv.org/abs/1912.01683)
+- **[Related]** Luke Metz et al. *VeLO: Training Versatile Learned Optimizers by Scaling Up.* 2022. — [arXiv:2211.09760](https://arxiv.org/abs/2211.09760)
+- **[Survey]** Richard Ngo, Lawrence Chan, Sören Mindermann. *The Alignment Problem from a Deep Learning Perspective.* ICLR, 2024. — [arXiv:2209.00626](https://arxiv.org/abs/2209.00626)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

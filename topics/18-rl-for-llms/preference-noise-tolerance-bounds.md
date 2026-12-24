@@ -4,10 +4,11 @@ title: "Preference Data Noise Tolerance Bounds"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Preference Data Noise Tolerance Bounds
@@ -95,6 +96,8 @@ Secondary obstructions: absent ground truth for $r^\star$ (the gold RM shares th
 - LLM-judge miscalibration measurement: whether judge-generated preference corpora have a *lower* effective $\epsilon$ than human ones on verifiable subsets, and whether that transfers off-distribution. *(frontier — verify)*
 - RLVR (verifiable rewards) as an end-run: on tasks with a checkable answer, $\epsilon$ is near zero, which is why the open problem now concentrates on non-verifiable domains.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.2-3B and Qwen2.5-7B base + SFT. 60k UltraFeedback-style prompt/pair records. Gold reward: an 8B RM trained on a disjoint 40k split, held fixed.
@@ -107,22 +110,24 @@ Secondary obstructions: absent ground truth for $r^\star$ (the gold RM shares th
 
 ## 9. Key References
 
-- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952.
+- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952 — [DOI](https://doi.org/10.2307/2334029)
 - **[Foundational]** N. Natarajan, I. Dhillon, P. Ravikumar, A. Tewari. *Learning with Noisy Labels.* NeurIPS, 2013.
-- **[Foundational]** P. Christiano et al. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — arXiv:1706.03741
-- **[Foundational]** N. Stiennon et al. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[Foundational]** L. Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Foundational]** Y. Bai et al. *Training a Helpful and Harmless Assistant with RLHF.* 2022. — arXiv:2204.05862
-- **[SOTA, theory]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023. — arXiv:2301.11270
-- **[SOTA, theory]** S. R. Chowdhury, A. Kulkarni, M. Mahdavi. *Provably Robust DPO: Aligning Language Models with Noisy Feedback.* ICML, 2024. — arXiv:2403.00409
-- **[SOTA, theory]** M. G. Azar et al. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — arXiv:2310.12036
-- **[SOTA, empirical]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA, empirical]** R. Rafailov et al. *Direct Preference Optimization: Your Language Model Is Secretly a Reward Model.* NeurIPS, 2023. — arXiv:2305.18290
-- **[SOTA, empirical]** T. Coste, U. Anwar, R. Kirk, D. Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024.
-- **[SOTA, empirical]** A. Ramé et al. *WARM: On the Benefits of Weight Averaged Reward Models.* ICML, 2024.
-- **[Robustness]** A. Bukharin et al. *Robust Reinforcement Learning from Corrupted Human Feedback.* NeurIPS, 2024.
-- **[Survey/benchmark]** N. Lambert et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024.
+- **[Foundational]** P. Christiano et al. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
+- **[Foundational]** N. Stiennon et al. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[Foundational]** L. Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** Y. Bai et al. *Training a Helpful and Harmless Assistant with RLHF.* 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[SOTA, theory]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023. — [arXiv:2301.11270](https://arxiv.org/abs/2301.11270)
+- **[SOTA, theory]** S. R. Chowdhury, A. Kulkarni, M. Mahdavi. *Provably Robust DPO: Aligning Language Models with Noisy Feedback.* ICML, 2024. — [arXiv:2403.00409](https://arxiv.org/abs/2403.00409)
+- **[SOTA, theory]** M. G. Azar et al. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[SOTA, empirical]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA, empirical]** R. Rafailov et al. *Direct Preference Optimization: Your Language Model Is Secretly a Reward Model.* NeurIPS, 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[SOTA, empirical]** T. Coste, U. Anwar, R. Kirk, D. Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024 — [arXiv:2310.02743](https://arxiv.org/abs/2310.02743)
+- **[SOTA, empirical]** A. Ramé et al. *WARM: On the Benefits of Weight Averaged Reward Models.* ICML, 2024 — [arXiv:2401.12187](https://arxiv.org/abs/2401.12187)
+- **[Robustness]** A. Bukharin et al. *Robust Reinforcement Learning from Corrupted Human Feedback.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3942)
+- **[Survey/benchmark]** N. Lambert et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024 — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
 - **[Note]** E. Mitchell. *A Note on DPO with Noisy Preferences and Relationship to IPO* (cDPO), 2023.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

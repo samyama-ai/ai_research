@@ -4,10 +4,11 @@ title: "Speech-to-Speech Translation Voice and Prosody Preservation"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Speech-to-Speech Translation Voice and Prosody Preservation
@@ -118,19 +119,19 @@ The same design run per-pair also gives the first measurement of whether reorder
 
 ## 9. Key References
 
-- **[Foundational]** Ye Jia, Ron J. Weiss, Fadi Biadsy, Wolfgang Macherey, Melvin Johnson, Zhifeng Chen, Yonghui Wu. *Direct speech-to-speech translation with a sequence-to-sequence model.* Interspeech, 2019. — arXiv:1904.06037
-- **[Foundational]** Ye Jia, Michelle Tadmor Ramanovich, Tal Remez, Roi Pomerantz. *Translatotron 2: High-quality direct speech-to-speech translation with voice preservation.* ICML, 2022. — arXiv:2107.08661
-- **[SOTA]** Seamless Communication team (Meta AI). *Seamless: Multilingual Expressive and Streaming Speech Translation.* 2023. — arXiv:2312.05187
-- **[SOTA]** Seamless Communication team (Meta AI). *SeamlessM4T: Massively Multilingual & Multimodal Machine Translation.* 2023. — arXiv:2308.11596
-- **[SOTA]** Ann Lee, Peng-Jen Chen, Changhan Wang, Jiatao Gu, et al. *Direct speech-to-speech translation with discrete units.* ACL, 2022. — arXiv:2107.05604
-- **[SOTA]** Ziqiang Zhang, Long Zhou, Chengyi Wang, Sanyuan Chen, et al. *Speak Foreign Languages with Your Own Voice: Cross-Lingual Neural Codec Language Modeling* (VALL-E X). 2023. — arXiv:2303.03926
-- **[SOTA]** Paul K. Rubenstein, Chulayuth Asawaroengchai, Duc Dung Nguyen, et al. *AudioPaLM: A Large Language Model That Can Speak and Listen.* 2023. — arXiv:2306.12925
-- **[Dataset]** Tu Anh Nguyen, Wei-Ning Hsu, Antony D'Avirro, Bowen Shi, et al. *EXPRESSO: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis.* Interspeech, 2023. — arXiv:2308.05725
-- **[Dataset]** Ye Jia, Michelle Tadmor Ramanovich, Quan Wang, Heiga Zen. *CVSS Corpus and Massively Multilingual Speech-to-Speech Translation.* LREC, 2022. — arXiv:2201.03713
-- **[Metric]** Mingda Chen, Paul-Ambroise Duquenne, Pierre Andrews, Justine Kao, et al. *BLASER: A Text-Free Speech-to-Speech Translation Evaluation Metric.* ACL, 2023.
+- **[Foundational]** Ye Jia, Ron J. Weiss, Fadi Biadsy, Wolfgang Macherey, Melvin Johnson, Zhifeng Chen, Yonghui Wu. *Direct speech-to-speech translation with a sequence-to-sequence model.* Interspeech, 2019. — [arXiv:1904.06037](https://arxiv.org/abs/1904.06037) — [DOI](https://doi.org/10.21437/interspeech.2019-1951)
+- **[Foundational]** Ye Jia, Michelle Tadmor Ramanovich, Tal Remez, Roi Pomerantz. *Translatotron 2: High-quality direct speech-to-speech translation with voice preservation.* ICML, 2022. — [arXiv:2107.08661](https://arxiv.org/abs/2107.08661)
+- **[SOTA]** Seamless Communication team (Meta AI). *Seamless: Multilingual Expressive and Streaming Speech Translation.* 2023. — [arXiv:2312.05187](https://arxiv.org/abs/2312.05187)
+- **[SOTA]** Seamless Communication team (Meta AI). *SeamlessM4T: Massively Multilingual & Multimodal Machine Translation.* 2023. — [arXiv:2308.11596](https://arxiv.org/abs/2308.11596)
+- **[SOTA]** Ann Lee, Peng-Jen Chen, Changhan Wang, Jiatao Gu, et al. *Direct speech-to-speech translation with discrete units.* ACL, 2022. — [arXiv:2107.05604](https://arxiv.org/abs/2107.05604)
+- **[SOTA]** Ziqiang Zhang, Long Zhou, Chengyi Wang, Sanyuan Chen, et al. *Speak Foreign Languages with Your Own Voice: Cross-Lingual Neural Codec Language Modeling* (VALL-E X). 2023. — [arXiv:2303.03926](https://arxiv.org/abs/2303.03926)
+- **[SOTA]** Paul K. Rubenstein, Chulayuth Asawaroengchai, Duc Dung Nguyen, et al. *AudioPaLM: A Large Language Model That Can Speak and Listen.* 2023. — [arXiv:2306.12925](https://arxiv.org/abs/2306.12925)
+- **[Dataset]** Tu Anh Nguyen, Wei-Ning Hsu, Antony D'Avirro, Bowen Shi, et al. *EXPRESSO: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis.* Interspeech, 2023. — [arXiv:2308.05725](https://arxiv.org/abs/2308.05725) — [DOI](https://doi.org/10.21437/interspeech.2023-1905)
+- **[Dataset]** Ye Jia, Michelle Tadmor Ramanovich, Quan Wang, Heiga Zen. *CVSS Corpus and Massively Multilingual Speech-to-Speech Translation.* LREC, 2022. — [arXiv:2201.03713](https://arxiv.org/abs/2201.03713) — [DOI](https://doi.org/10.63317/38skf3jhvobn)
+- **[Metric]** Mingda Chen, Paul-Ambroise Duquenne, Pierre Andrews, Justine Kao, et al. *BLASER: A Text-Free Speech-to-Speech Translation Evaluation Metric.* ACL, 2023 — [arXiv:2212.08486](https://arxiv.org/abs/2212.08486)
 - **[Related]** Surafel M. Lakew, Yogesh Virkar, Prashant Mathur, Marcello Federico. *Isometric MT / Isochrony-Aware Neural Machine Translation for Automatic Dubbing.* Interspeech, 2022.
-- **[Related]** Robert Bain? — omitted; see instead Derek Tam, Surafel M. Lakew, Yogesh Virkar, Prashant Mathur, Marcello Federico. *Jointly Optimizing Translations and Speech Timing to Improve Isochrony in Automatic Dubbing.* 2023.
-- **[Related]** Robin San Roman, Pierre Fernandez, Alexandre Défossez, Teddy Furon, Tuan Tran, Hady Elsahar. *Proactive Detection of Voice Cloning with Localized Watermarking* (AudioSeal). ICML, 2024.
+- **[Related]** Robert Bain? — omitted; see instead Derek Tam, Surafel M. Lakew, Yogesh Virkar, Prashant Mathur, Marcello Federico. *Jointly Optimizing Translations and Speech Timing to Improve Isochrony in Automatic Dubbing.* 2023 — [arXiv:2302.12979](https://arxiv.org/abs/2302.12979)
+- **[Related]** Robin San Roman, Pierre Fernandez, Alexandre Défossez, Teddy Furon, Tuan Tran, Hady Elsahar. *Proactive Detection of Voice Cloning with Localized Watermarking* (AudioSeal). ICML, 2024 — [arXiv:2401.17264](https://arxiv.org/abs/2401.17264)
 
 ## 10. Worked Example
 

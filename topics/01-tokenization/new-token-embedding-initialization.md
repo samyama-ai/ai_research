@@ -4,10 +4,11 @@ title: "Embedding Initialization for New Tokens"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Embedding Initialization for New Tokens
@@ -97,6 +98,8 @@ The non-identifiability: the two desiderata are in direct tension. You want $e_t
 - **Domain vocabulary compression** — adding multi-word units to shorten domain text (Gee et al., EMNLP industry 2022; later AdaptiVocab-style work). Here $n^{+}$ is small and init is nearly the whole method.
 - **Under-trained-token repair** as the same problem in reverse: re-initialising bad existing rows using the tools built for new ones.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qin et al. (2025) on *A survey of multilingual large language models* ([DOI](https://doi.org/10.1016/j.patter.2024.101118)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the ranking of initializers survive scale, and is the effect larger than seed noise?
@@ -112,17 +115,18 @@ The non-identifiability: the two desiderata are in direct tension. You want $e_t
 ## 9. Key References
 
 - **[Foundational]** John Hewitt. *Initializing New Word Embeddings for Pretrained Language Models.* Technical note, Stanford, 2021.
-- **[Foundational]** Mikel Artetxe, Sebastian Ruder, Dani Yogatama. *On the Cross-lingual Transferability of Monolingual Representations.* ACL 2020. — arXiv:1910.11856
-- **[SOTA]** Benjamin Minixhofer, Fabian Paischer, Navid Rekabsaz. *WECHSEL: Effective Initialization of Subword Embeddings for Cross-lingual Transfer of Monolingual Language Models.* NAACL 2022. — arXiv:2112.06598
-- **[SOTA]** Konstantin Dobler, Gerard de Melo. *FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models.* EMNLP 2023. — arXiv:2305.14481
-- **[SOTA]** Benjamin Minixhofer, Edoardo Maria Ponti, Ivan Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS 2024. — arXiv:2405.07883
-- **[SOTA]** Yihong Liu et al. *OFA: A Framework of Initializing Unseen Subword Embeddings for Efficient Large-scale Multilingual Continued Pretraining.* Findings of NAACL 2024. — arXiv:2311.08849
-- **[Empirical]** Atsuki Yamaguchi, Aline Villavicencio, Nikolaos Aletras. *An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference.* Findings of EMNLP 2024. — arXiv:2402.10712
-- **[Empirical]** C. M. Downey et al. *Embedding Structure Matters: Comparing Methods to Adapt Multilingual Vocabularies to New Languages.* MRL Workshop, 2023. — arXiv:2309.04679
-- **[Empirical]** Seungduk Kim, Seungtaek Choi, Myeongho Jeong. *Efficient and Effective Vocabulary Expansion Towards Multilingual Large Language Models.* 2024. — arXiv:2402.14714
-- **[Diagnostic]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — arXiv:2405.05417
-- **[Applied]** Yiming Cui, Ziqing Yang, Xin Yao. *Efficient and Effective Text Encoding for Chinese LLaMA and Alpaca.* 2023. — arXiv:2304.08177
-- **[Related]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP 2019. — arXiv:1909.00512
+- **[Foundational]** Mikel Artetxe, Sebastian Ruder, Dani Yogatama. *On the Cross-lingual Transferability of Monolingual Representations.* ACL 2020. — [arXiv:1910.11856](https://arxiv.org/abs/1910.11856) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.421)
+- **[SOTA]** Benjamin Minixhofer, Fabian Paischer, Navid Rekabsaz. *WECHSEL: Effective Initialization of Subword Embeddings for Cross-lingual Transfer of Monolingual Language Models.* NAACL 2022. — [arXiv:2112.06598](https://arxiv.org/abs/2112.06598) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.293)
+- **[SOTA]** Konstantin Dobler, Gerard de Melo. *FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models.* EMNLP 2023. — [arXiv:2305.14481](https://arxiv.org/abs/2305.14481) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.829)
+- **[SOTA]** Benjamin Minixhofer, Edoardo Maria Ponti, Ivan Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS 2024. — [arXiv:2405.07883](https://arxiv.org/abs/2405.07883) — [DOI](https://doi.org/10.52202/079017-1484)
+- **[SOTA]** Yihong Liu et al. *OFA: A Framework of Initializing Unseen Subword Embeddings for Efficient Large-scale Multilingual Continued Pretraining.* Findings of NAACL 2024. — [arXiv:2311.08849](https://arxiv.org/abs/2311.08849) — [DOI](https://doi.org/10.18653/v1/2024.findings-naacl.68)
+- **[Empirical]** Atsuki Yamaguchi, Aline Villavicencio, Nikolaos Aletras. *An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference.* Findings of EMNLP 2024. — [arXiv:2402.10712](https://arxiv.org/abs/2402.10712) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.396)
+- **[Empirical]** C. M. Downey et al. *Embedding Structure Matters: Comparing Methods to Adapt Multilingual Vocabularies to New Languages.* MRL Workshop, 2023. — [arXiv:2309.04679](https://arxiv.org/abs/2309.04679) — [DOI](https://doi.org/10.18653/v1/2023.mrl-1.20)
+- **[Empirical]** Seungduk Kim, Seungtaek Choi, Myeongho Jeong. *Efficient and Effective Vocabulary Expansion Towards Multilingual Large Language Models.* 2024. — [arXiv:2402.14714](https://arxiv.org/abs/2402.14714)
+- **[Diagnostic]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Applied]** Yiming Cui, Ziqing Yang, Xin Yao. *Efficient and Effective Text Encoding for Chinese LLaMA and Alpaca.* 2023. — [arXiv:2304.08177](https://arxiv.org/abs/2304.08177)
+- **[Related]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP 2019. — [arXiv:1909.00512](https://arxiv.org/abs/1909.00512) — [DOI](https://doi.org/10.18653/v1/d19-1006)
+- **[SOTA]** Libo Qin, Qiguang Chen, et al.. *A survey of multilingual large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2024.101118)
 
 ## 10. Worked Example
 

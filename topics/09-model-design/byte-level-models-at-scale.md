@@ -4,10 +4,11 @@ title: "Tokenizer-Free Byte-Level Models at Frontier Scale"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Tokenizer-Free Byte-Level Models at Frontier Scale
@@ -112,21 +113,21 @@ Second obstruction: **confounded measurement.** Byte models change the loss unit
 
 ## 9. Key References
 
-- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Xue, Barua, Constant, Al-Rfou, Narang, Kale, Roberts, Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL 2022. — arXiv:2105.13626
-- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 2022. — arXiv:2103.06874
-- **[Foundational]** Tay, Tran, Ruder, Gupta, Chung, Bahri, Qin, Baumgartner, Yu, Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR 2022. — arXiv:2106.12672
-- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. — arXiv:2412.09871
-- **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[SOTA]** Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — arXiv:2305.07185
-- **[SOTA]** Wang, Gu, Zhu, Wang, Rush et al. *MambaByte: Token-free Selective State Space Model.* COLM 2024. — arXiv:2401.13660
-- **[SOTA]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS 2024. — arXiv:2404.14408
-- **[Evidence]** Land, Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — arXiv:2405.05417
-- **[Evidence]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — arXiv:2305.15425
-- **[Evidence]** Singh, Strouse. *Tokenization Counts: The Impact of Tokenization on Arithmetic in Frontier LLMs.* 2024. — arXiv:2402.14903
-- **[Framing]** Delétang, Ruoss, Duquenne, Catt, Genewein, Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, Veness. *Language Modeling Is Compression.* ICLR 2024. — arXiv:2309.10668
-- **[Framing]** Neitemeier, Deiseroth, Eichenberg, Balles. *Hierarchical Autoregressive Transformers: Combining Byte- and Word-Level Processing for Robust, Adaptable Language Models.* ICLR 2025.
-- **[Survey]** Mielke, Alyafeai, Salesky, Raffel, Dey, Gallé, Raja, Si, Lee, Sagot, Tan. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021. — arXiv:2112.10508
+- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Xue, Barua, Constant, Al-Rfou, Narang, Kale, Roberts, Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Foundational]** Clark, Garrette, Turc, Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[Foundational]** Tay, Tran, Ruder, Gupta, Chung, Bahri, Qin, Baumgartner, Yu, Metzler. *Charformer: Fast Character Transformers via Gradient-based Subword Tokenization.* ICLR 2022. — [arXiv:2106.12672](https://arxiv.org/abs/2106.12672)
+- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[SOTA]** Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA]** Wang, Gu, Zhu, Wang, Rush et al. *MambaByte: Token-free Selective State Space Model.* COLM 2024. — [arXiv:2401.13660](https://arxiv.org/abs/2401.13660)
+- **[SOTA]** Slagle. *SpaceByte: Towards Deleting Tokenization from Large Language Modeling.* NeurIPS 2024. — [arXiv:2404.14408](https://arxiv.org/abs/2404.14408) — [DOI](https://doi.org/10.52202/079017-3967)
+- **[Evidence]** Land, Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Evidence]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Evidence]** Singh, Strouse. *Tokenization Counts: The Impact of Tokenization on Arithmetic in Frontier LLMs.* 2024. — [arXiv:2402.14903](https://arxiv.org/abs/2402.14903)
+- **[Framing]** Delétang, Ruoss, Duquenne, Catt, Genewein, Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, Veness. *Language Modeling Is Compression.* ICLR 2024. — [arXiv:2309.10668](https://arxiv.org/abs/2309.10668)
+- **[Framing]** Neitemeier, Deiseroth, Eichenberg, Balles. *Hierarchical Autoregressive Transformers: Combining Byte- and Word-Level Processing for Robust, Adaptable Language Models.* ICLR 2025 — [arXiv:2501.10322](https://arxiv.org/abs/2501.10322)
+- **[Survey]** Mielke, Alyafeai, Salesky, Raffel, Dey, Gallé, Raja, Si, Lee, Sagot, Tan. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021. — [arXiv:2112.10508](https://arxiv.org/abs/2112.10508)
 
 ## 10. Worked Example
 

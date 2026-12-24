@@ -4,10 +4,11 @@ title: "Contrastive Negative Sampling Optimality"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contrastive Negative Sampling Optimality
@@ -88,6 +89,8 @@ Second: **absent ground truth for $\rho$.** Hardness and false-negative rate mov
 - **Distillation replacing sampling.** Margin-MSE / cross-encoder distillation (Hofstätter et al.) sidesteps the sampler question by supplying soft targets for whatever negatives are drawn *(frontier — verify)*.
 - **Theory of $K$.** Follow-ups to Ash et al. and Awasthi et al. on when more negatives hurt, mostly in the latent-class model.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)); and Zhou et al. (2024) on *A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT* ([DOI](https://doi.org/10.1007/s13042-024-02443-6)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed negative-scoring compute, does any hard-negative sampler beat uniform in-batch once $\tau$ is re-tuned per arm?
@@ -101,22 +104,24 @@ Second: **absent ground truth for $\rho$.** Hardness and false-negative rate mov
 ## 9. Key References
 
 - **[Foundational]** M. Gutmann, A. Hyvärinen. *Noise-contrastive estimation: A new estimation principle for unnormalized statistical models.* AISTATS, 2010.
-- **[Foundational]** A. van den Oord, Y. Li, O. Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — arXiv:1807.03748
-- **[Foundational]** C.-Y. Wu, R. Manmatha, A. Smola, P. Krähenbühl. *Sampling Matters in Deep Embedding Learning.* ICCV, 2017. — arXiv:1706.07567
-- **[Theory]** N. Saunshi, O. Plevrakis, S. Arora, M. Khodak, H. Khandeparkar. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019.
-- **[Theory]** J. Ash, S. Goel, A. Krishnamurthy, D. Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS, 2022.
-- **[Theory]** P. Awasthi, N. Dikkala, P. Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML, 2022.
-- **[Theory]** D. McAllester, K. Stratos. *Formal Limitations on the Measurement of Mutual Information.* AISTATS, 2020.
-- **[SOTA]** L. Xiong et al. *Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval.* ICLR, 2021. — arXiv:2007.00808
-- **[SOTA]** Y. Qu et al. *RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering.* NAACL, 2021.
-- **[SOTA]** J. Robinson, C.-Y. Chuang, S. Sra, S. Jegelka. *Contrastive Learning with Hard Negative Samples.* ICLR, 2021. — arXiv:2010.04592
-- **[SOTA]** C.-Y. Chuang, J. Robinson, L. Yen-Chen, A. Torralba, S. Jegelka. *Debiased Contrastive Learning.* NeurIPS, 2020.
-- **[Analysis]** T. Wang, P. Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020.
-- **[Analysis]** F. Wang, H. Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR, 2021.
-- **[Analysis]** M. Tschannen, J. Djolonga, P. K. Rubenstein, S. Gelly, M. Lucic. *On Mutual Information Maximization for Representation Learning.* ICLR, 2020.
-- **[Empirical]** T. Chen, S. Kornblith, M. Norouzi, G. Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML, 2020.
-- **[Empirical]** K. He, H. Fan, Y. Wu, S. Xie, R. Girshick. *Momentum Contrast for Unsupervised Visual Representation Learning.* CVPR, 2020.
-- **[Method]** K. Zhou et al. *SimANS: Simple Ambiguous Negatives Sampling for Dense Text Retrieval.* EMNLP (Industry Track), 2022.
+- **[Foundational]** A. van den Oord, Y. Li, O. Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — [arXiv:1807.03748](https://arxiv.org/abs/1807.03748)
+- **[Foundational]** C.-Y. Wu, R. Manmatha, A. Smola, P. Krähenbühl. *Sampling Matters in Deep Embedding Learning.* ICCV, 2017. — [arXiv:1706.07567](https://arxiv.org/abs/1706.07567)
+- **[Theory]** N. Saunshi, O. Plevrakis, S. Arora, M. Khodak, H. Khandeparkar. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019 — [arXiv:1902.09229](https://arxiv.org/abs/1902.09229)
+- **[Theory]** J. Ash, S. Goel, A. Krishnamurthy, D. Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS, 2022 — [arXiv:2106.09943](https://arxiv.org/abs/2106.09943)
+- **[Theory]** P. Awasthi, N. Dikkala, P. Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML, 2022 — [arXiv:2205.01789](https://arxiv.org/abs/2205.01789)
+- **[Theory]** D. McAllester, K. Stratos. *Formal Limitations on the Measurement of Mutual Information.* AISTATS, 2020 — [arXiv:1811.04251](https://arxiv.org/abs/1811.04251)
+- **[SOTA]** L. Xiong et al. *Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval.* ICLR, 2021. — [arXiv:2007.00808](https://arxiv.org/abs/2007.00808)
+- **[SOTA]** Y. Qu et al. *RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering.* NAACL, 2021 — [arXiv:2010.08191](https://arxiv.org/abs/2010.08191)
+- **[SOTA]** J. Robinson, C.-Y. Chuang, S. Sra, S. Jegelka. *Contrastive Learning with Hard Negative Samples.* ICLR, 2021. — [arXiv:2010.04592](https://arxiv.org/abs/2010.04592)
+- **[SOTA]** C.-Y. Chuang, J. Robinson, L. Yen-Chen, A. Torralba, S. Jegelka. *Debiased Contrastive Learning.* NeurIPS, 2020 — [arXiv:2007.00224](https://arxiv.org/abs/2007.00224)
+- **[Analysis]** T. Wang, P. Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020 — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Analysis]** F. Wang, H. Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR, 2021 — [arXiv:2012.09740](https://arxiv.org/abs/2012.09740)
+- **[Analysis]** M. Tschannen, J. Djolonga, P. K. Rubenstein, S. Gelly, M. Lucic. *On Mutual Information Maximization for Representation Learning.* ICLR, 2020 — [arXiv:1907.13625](https://arxiv.org/abs/1907.13625)
+- **[Empirical]** T. Chen, S. Kornblith, M. Norouzi, G. Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML, 2020 — [arXiv:2002.05709](https://arxiv.org/abs/2002.05709)
+- **[Empirical]** K. He, H. Fan, Y. Wu, S. Xie, R. Girshick. *Momentum Contrast for Unsupervised Visual Representation Learning.* CVPR, 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.00975)
+- **[Method]** K. Zhou et al. *SimANS: Simple Ambiguous Negatives Sampling for Dense Text Retrieval.* EMNLP (Industry Track), 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-industry.56)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
+- **[SOTA]** Ce Zhou, Qian Li, et al.. *A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT.* 2024. — [DOI](https://doi.org/10.1007/s13042-024-02443-6)
 
 ## 10. Worked Example
 

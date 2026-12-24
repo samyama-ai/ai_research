@@ -4,10 +4,11 @@ title: "Self-Correction Without External Feedback"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Self-Correction Without External Feedback
@@ -92,6 +93,8 @@ Third: **absent ground truth for the open-ended case**, which converts the main 
 - **Latent-state probes**: linear probes on residual streams that predict answer correctness better than the model's own verbalized judgment (Azaria & Mitchell, EMNLP Findings 2023, and successors). If probes beat $v_\theta$, intrinsic correction has headroom the prompted interface cannot reach.
 - **Test-time compute allocation**: Snell et al. (2024) compare sequential revision against parallel sampling and find the optimum depends on question difficulty — the most direct engagement with $\Delta^{\dagger}$ so far.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question**: does intrinsic self-correction beat compute-matched sampling on open-ended factuality?
@@ -107,20 +110,22 @@ Third: **absent ground truth for the open-ended case**, which converts the main 
 
 ## 9. Key References
 
-- **[Foundational]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — arXiv:2310.01798
-- **[Foundational]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Survey]** Kamoi, Zhang, Zhang, Han, Zhang. *When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs.* TACL, 2024. — arXiv:2406.01297
-- **[SOTA]** Kumar, Zhuang, Agarwal, Su, Co-Reyes, Singh, et al. *Training Language Models to Self-Correct via Reinforcement Learning.* ICLR 2025. — arXiv:2409.12917
-- **[SOTA]** Qu, Zhang, Starr, Bengio, Kumar. *Recursive Introspection: Teaching Language Model Agents How to Self-Improve.* NeurIPS 2024. — arXiv:2407.18219
-- Madaan et al. *Self-Refine: Iterative Refinement with Self-Feedback.* NeurIPS 2023. — arXiv:2303.17651
-- Shinn, Cassano, Berman, Gopinath, Narasimhan, Yao. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS 2023. — arXiv:2303.11366
-- Dhuliawala, Komeili, Xu, Raileanu, Li, Celikyilmaz, Weston. *Chain-of-Verification Reduces Hallucination in Large Language Models.* ACL Findings 2024. — arXiv:2309.11495
-- Tyen, Mansoor, Cărbune, Chen, Mak. *LLMs Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location.* ACL Findings 2024. — arXiv:2311.08516
-- Manakul, Liusie, Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative LLMs.* EMNLP 2023. — arXiv:2303.08896
-- Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — arXiv:2305.14251
-- Lightman et al. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- Stechly, Marquez, Kambhampati. *GPT-4 Doesn't Know It's Wrong: An Analysis of Iterative Prompting for Reasoning Problems.* 2023. — arXiv:2310.12397
-- Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
+- **[Foundational]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Foundational]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Survey]** Kamoi, Zhang, Zhang, Han, Zhang. *When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs.* TACL, 2024. — [arXiv:2406.01297](https://arxiv.org/abs/2406.01297)
+- **[SOTA]** Kumar, Zhuang, Agarwal, Su, Co-Reyes, Singh, et al. *Training Language Models to Self-Correct via Reinforcement Learning.* ICLR 2025. — [arXiv:2409.12917](https://arxiv.org/abs/2409.12917)
+- **[SOTA]** Qu, Zhang, Starr, Bengio, Kumar. *Recursive Introspection: Teaching Language Model Agents How to Self-Improve.* NeurIPS 2024. — [arXiv:2407.18219](https://arxiv.org/abs/2407.18219) — [DOI](https://doi.org/10.52202/079017-1754)
+- Madaan et al. *Self-Refine: Iterative Refinement with Self-Feedback.* NeurIPS 2023. — [arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — [DOI](https://doi.org/10.52202/075280-2019)
+- Shinn, Cassano, Berman, Gopinath, Narasimhan, Yao. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS 2023. — [arXiv:2303.11366](https://arxiv.org/abs/2303.11366) — [DOI](https://doi.org/10.52202/075280-0377)
+- Dhuliawala, Komeili, Xu, Raileanu, Li, Celikyilmaz, Weston. *Chain-of-Verification Reduces Hallucination in Large Language Models.* ACL Findings 2024. — [arXiv:2309.11495](https://arxiv.org/abs/2309.11495) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.212)
+- Tyen, Mansoor, Cărbune, Chen, Mak. *LLMs Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location.* ACL Findings 2024. — [arXiv:2311.08516](https://arxiv.org/abs/2311.08516) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.826)
+- Manakul, Liusie, Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative LLMs.* EMNLP 2023. — [arXiv:2303.08896](https://arxiv.org/abs/2303.08896)
+- Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- Lightman et al. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- Stechly, Marquez, Kambhampati. *GPT-4 Doesn't Know It's Wrong: An Analysis of Iterative Prompting for Reasoning Problems.* 2023. — [arXiv:2310.12397](https://arxiv.org/abs/2310.12397)
+- Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

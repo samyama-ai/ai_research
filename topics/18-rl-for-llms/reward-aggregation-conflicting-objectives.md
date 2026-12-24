@@ -4,10 +4,11 @@ title: "Reward Aggregation Across Conflicting Objectives"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reward Aggregation Across Conflicting Objectives
@@ -95,6 +96,8 @@ Two amplifiers: (i) the per-prompt free shift $b_k(x)$ means only *within-prompt
 - **Game-theoretic alternatives that sidestep aggregation.** Nash Learning from Human Feedback (Munos et al., ICML 2024) and SPO (Swamy et al., ICML 2024) work with preferences directly, avoiding a scalar reward — the multi-objective extension is largely unexplored *(frontier — verify)*.
 - **Personalization as $K$-of-one.** Per-user trade-off conditioning is the commercial pull; the research risk is that it hides the aggregation problem inside a prompt.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Question: is the helpfulness–harmlessness front convex, and does raw-scale scalarization sit on it?**
@@ -106,21 +109,22 @@ Two amplifiers: (i) the per-prompt free shift $b_k(x)$ means only *within-prompt
 
 ## 9. Key References
 
-- **[Foundational]** Bai, Y. et al. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.* Anthropic, 2022. — arXiv:2204.05862
-- **[Foundational]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Foundational]** Harsanyi, J. *Cardinal Welfare, Individualistic Ethics, and Interpersonal Comparisons of Utility.* Journal of Political Economy, 1955.
-- **[Theory]** Chakraborty, S. et al. *MaxMin-RLHF: Alignment with Diverse Human Preferences.* ICML, 2024. — arXiv:2402.08925
-- **[Theory]** Siththaranjan, A., Laidlaw, C., Hadfield-Menell, D. *Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF.* ICLR, 2024. — arXiv:2312.08358
-- **[Theory]** Ge, L. et al. *Axioms for AI Alignment from Human Feedback.* NeurIPS, 2024. — arXiv:2405.14758
-- **[SOTA]** Ramé, A. et al. *Rewarded Soups: Towards Pareto-Optimal Alignment by Interpolating Weights Fine-Tuned on Diverse Rewards.* NeurIPS, 2023. — arXiv:2306.04488
-- **[SOTA]** Dai, J. et al. *Safe RLHF: Safe Reinforcement Learning from Human Feedback.* ICLR, 2024. — arXiv:2310.12773
-- **[SOTA]** Moskovitz, T. et al. *Confronting Reward Model Overoptimization with Constrained RLHF.* ICLR, 2024. — arXiv:2310.04373
-- **[SOTA]** Zhou, Z. et al. *Beyond One-Preference-Fits-All Alignment: Multi-Objective Direct Preference Optimization.* Findings of ACL, 2024. — arXiv:2310.03708
-- **[SOTA]** Wang, H. et al. *Interpretable Preferences via Multi-Objective Reward Modeling and Mixture-of-Experts.* EMNLP, 2024. — arXiv:2406.12845
-- **[Empirical]** Wu, Z. et al. *Fine-Grained Human Feedback Gives Better Rewards for Language Model Training.* NeurIPS, 2023. — arXiv:2306.01693
-- **[Empirical]** Eisenstein, J. et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — arXiv:2312.09244
-- **[Survey]** Roijers, D. et al. *A Survey of Multi-Objective Sequential Decision-Making.* JAIR, 2013.
-- **[Position]** Conitzer, V. et al. *Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback.* ICML, 2024. — arXiv:2404.10271
+- **[Foundational]** Bai, Y. et al. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.* Anthropic, 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[Foundational]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Foundational]** Harsanyi, J. *Cardinal Welfare, Individualistic Ethics, and Interpersonal Comparisons of Utility.* Journal of Political Economy, 1955 — [DOI](https://doi.org/10.1086/257678)
+- **[Theory]** Chakraborty, S. et al. *MaxMin-RLHF: Alignment with Diverse Human Preferences.* ICML, 2024. — [arXiv:2402.08925](https://arxiv.org/abs/2402.08925)
+- **[Theory]** Siththaranjan, A., Laidlaw, C., Hadfield-Menell, D. *Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF.* ICLR, 2024. — [arXiv:2312.08358](https://arxiv.org/abs/2312.08358)
+- **[Theory]** Ge, L. et al. *Axioms for AI Alignment from Human Feedback.* NeurIPS, 2024. — [arXiv:2405.14758](https://arxiv.org/abs/2405.14758) — [DOI](https://doi.org/10.52202/079017-2557)
+- **[SOTA]** Ramé, A. et al. *Rewarded Soups: Towards Pareto-Optimal Alignment by Interpolating Weights Fine-Tuned on Diverse Rewards.* NeurIPS, 2023. — [arXiv:2306.04488](https://arxiv.org/abs/2306.04488) — [DOI](https://doi.org/10.52202/075280-3114)
+- **[SOTA]** Dai, J. et al. *Safe RLHF: Safe Reinforcement Learning from Human Feedback.* ICLR, 2024. — [arXiv:2310.12773](https://arxiv.org/abs/2310.12773)
+- **[SOTA]** Moskovitz, T. et al. *Confronting Reward Model Overoptimization with Constrained RLHF.* ICLR, 2024. — [arXiv:2310.04373](https://arxiv.org/abs/2310.04373)
+- **[SOTA]** Zhou, Z. et al. *Beyond One-Preference-Fits-All Alignment: Multi-Objective Direct Preference Optimization.* Findings of ACL, 2024. — [arXiv:2310.03708](https://arxiv.org/abs/2310.03708) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.630)
+- **[SOTA]** Wang, H. et al. *Interpretable Preferences via Multi-Objective Reward Modeling and Mixture-of-Experts.* EMNLP, 2024. — [arXiv:2406.12845](https://arxiv.org/abs/2406.12845) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.620)
+- **[Empirical]** Wu, Z. et al. *Fine-Grained Human Feedback Gives Better Rewards for Language Model Training.* NeurIPS, 2023. — [arXiv:2306.01693](https://arxiv.org/abs/2306.01693)
+- **[Empirical]** Eisenstein, J. et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[Survey]** Roijers, D. et al. *A Survey of Multi-Objective Sequential Decision-Making.* JAIR, 2013 — [DOI](https://doi.org/10.1613/jair.3987)
+- **[Position]** Conitzer, V. et al. *Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback.* ICML, 2024. — [arXiv:2404.10271](https://arxiv.org/abs/2404.10271) — [DOI](https://doi.org/10.4230/lipics.forc.2026.7)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

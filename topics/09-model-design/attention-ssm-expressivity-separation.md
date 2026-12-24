@@ -4,10 +4,11 @@ title: "Expressivity Separation Between Attention and State-Space Models"
 topic: 09-model-design
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expressivity Separation Between Attention and State-Space Models
@@ -95,6 +96,8 @@ Secondary obstructions: (a) cost — a matched 8B/3.5T triple is roughly $10^{23
 - **Delta-rule and state-expansion variants** (DeltaNet, Gated DeltaNet lines) aiming to raise effective $\eta$ without linear cache growth. *(frontier — verify.)*
 - **State-bit-matched comparisons** against compressed KV caches. Rare; the natural control arm and the one most missing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)); and Yang et al. (2024) on *Parallelizing Linear Transformers with the Delta Rule over Sequence Length* ([DOI](https://doi.org/10.52202/079017-3668)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the transformer–SSM retrieval gap capacity or optimization?
@@ -113,17 +116,19 @@ Secondary obstructions: (a) cost — a matched 8B/3.5T triple is roughly $10^{23
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[SOTA — theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[SOTA — theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[SOTA — theory]** Satwik Bhattamishra, Michael Hahn, Phil Blunsom, Varun Kanade. *Separations in the Representational Capabilities of Transformers and Recurrent Architectures.* NeurIPS 2024.
-- **[SOTA — theory]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024.
-- **[SOTA — unification]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA — empirical]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
-- **[SOTA — empirical]** Simran Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024. — arXiv:2402.18668
-- **[Foundational]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023.
-- **[Survey]** Soham De et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA — theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA — theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA — theory]** Satwik Bhattamishra, Michael Hahn, Phil Blunsom, Varun Kanade. *Separations in the Representational Capabilities of Transformers and Recurrent Architectures.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1135)
+- **[SOTA — theory]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1304)
+- **[SOTA — unification]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA — empirical]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA — empirical]** Simran Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Foundational]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Survey]** Soham De et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
+- **[SOTA]** Songlin Yang, Bailin Wang, et al.. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* 2024. — [DOI](https://doi.org/10.52202/079017-3668)
 
 ## 10. Worked Example
 

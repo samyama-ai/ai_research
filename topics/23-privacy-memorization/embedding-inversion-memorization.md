@@ -4,10 +4,11 @@ title: "Memorization in Embeddings and Vector Databases"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memorization in Embeddings and Vector Databases
@@ -93,6 +94,8 @@ Secondary: attacks are per-encoder and cost tens of GPU-days, so defence evaluat
 - DP representation learning groups — metric-DP and noisy embeddings, largely disconnected from the inversion-attack literature; the two use incompatible metrics. *(frontier — verify)*
 - Index-level leakage — attacks that use HNSW graph structure or query-access patterns rather than the vectors themselves, at the boundary with encrypted-search literature. Early and thin. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Deng et al. (2025) on *AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways* ([DOI](https://doi.org/10.1145/3716628)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does contrastive training memorize specific records, over and above generic short-text invertibility?
@@ -109,14 +112,15 @@ at duplication count 1. If $\Delta \le 2$ points with a 95% CI excluding 5 point
 
 ## 9. Key References
 
-- **[Foundational]** Congzheng Song, Ananth Raghunathan. *Information Leakage in Embedding Models.* ACM CCS, 2020.
-- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — arXiv:2310.06816
-- **[SOTA — defence]** Shengyao Zhuang, Bevan Koopman, Xiaoran Chu, Guido Zuccon. *Understanding and Mitigating the Threat of Vec2Text to Dense Retrieval Systems.* SIGIR, 2024.
-- **[Attack]** Haoran Li, Mingshi Xu, Yangqiu Song. *Sentence Embedding Leaks More Information than You Expect: Generative Embedding Inversion Attack to Recover the Whole Sentence.* Findings of ACL, 2023.
-- **[Related]** John X. Morris, Wenting Zhao, Justin T. Chiu, Vitaly Shmatikov, Alexander M. Rush. *Language Model Inversion.* ICLR, 2024.
-- **[Context]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023.
-- **[Defence]** Oluwaseyi Feyisetan, Borja Balle, Thomas Drake, Tom Diethe. *Privacy- and Utility-Preserving Textual Analysis via Calibrated Multivariate Perturbations.* WSDM, 2020.
-- **[Multilingual]** Yiyi Chen et al. *Text Embedding Inversion Security for Multilingual Language Models.* ACL, 2024.
+- **[Foundational]** Congzheng Song, Ananth Raghunathan. *Information Leakage in Embedding Models.* ACM CCS, 2020 — [DOI](https://doi.org/10.1145/3372297.3417270)
+- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — [arXiv:2310.06816](https://arxiv.org/abs/2310.06816) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.765)
+- **[SOTA — defence]** Shengyao Zhuang, Bevan Koopman, Xiaoran Chu, Guido Zuccon. *Understanding and Mitigating the Threat of Vec2Text to Dense Retrieval Systems.* SIGIR, 2024 — [DOI](https://doi.org/10.1145/3673791.3698414)
+- **[Attack]** Haoran Li, Mingshi Xu, Yangqiu Song. *Sentence Embedding Leaks More Information than You Expect: Generative Embedding Inversion Attack to Recover the Whole Sentence.* Findings of ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.881)
+- **[Related]** John X. Morris, Wenting Zhao, Justin T. Chiu, Vitaly Shmatikov, Alexander M. Rush. *Language Model Inversion.* ICLR, 2024 — [arXiv:2311.13647](https://arxiv.org/abs/2311.13647)
+- **[Context]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023 — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Defence]** Oluwaseyi Feyisetan, Borja Balle, Thomas Drake, Tom Diethe. *Privacy- and Utility-Preserving Textual Analysis via Calibrated Multivariate Perturbations.* WSDM, 2020 — [DOI](https://doi.org/10.1145/3336191.3371856)
+- **[Multilingual]** Yiyi Chen et al. *Text Embedding Inversion Security for Multilingual Language Models.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.422)
+- **[SOTA]** Zehang Deng, Yongjian Guo, et al.. *AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways.* 2025. — [DOI](https://doi.org/10.1145/3716628)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Continual Adapter Accumulation Without Growth"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continual Adapter Accumulation Without Growth
@@ -98,6 +99,8 @@ Compute is *not* the obstruction: the deciding experiment is affordable.
 - Task-ID-free routing via learned keys, and the question of whether retrieval error or capacity dominates at large $T$.
 - Groups active in the area include the CL-for-LLM lines at Tsinghua/Fudan (O-LoRA lineage), Nanjing (InfLoRA lineage), and the model-merging line at UW/AI2 and UNC *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed storage $B$, how does $\epsilon(T)$ scale with $T$, and where does it cross 2 points?
@@ -109,18 +112,19 @@ Compute is *not* the obstruction: the deciding experiment is affordable.
 
 ## 9. Key References
 
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017.
-- **[Theory]** Knoblauch, Husain, Diethe. *Optimal Continual Learning has Perfect Memory and is NP-hard.* ICML 2020.
-- **[Theory]** Saha, Garg, Roy. *Gradient Projection Memory for Continual Learning.* ICLR 2021. — arXiv:2103.09762
-- **[SOTA]** Wang, Chen, Jiang, Song, Gu, Xu, Wang, et al. *Orthogonal Subspace Learning for Language Model Continual Learning.* Findings of EMNLP 2023. — arXiv:2310.14152
-- **[SOTA]** Liang, Li. *InfLoRA: Interference-Free Low-Rank Adaptation for Continual Learning.* CVPR 2024. — arXiv:2404.00228
-- **[SOTA]** Razdaibiedina, Mao, Hou, Khabsa, Lewis, Almahairi. *Progressive Prompts: Continual Learning for Language Models.* ICLR 2023. — arXiv:2301.12314
-- **[SOTA]** Yadav, Tam, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — arXiv:2306.01708
-- **[Related]** Ilharco, Ribeiro, Wortsman, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- **[Related]** Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021. — arXiv:2005.00247
-- **[Related]** Wang, Zhang, Lee, Zhang, Sun, Ren, Su, Perot, Dy, Pfister. *Learning to Prompt for Continual Learning.* CVPR 2022. — arXiv:2112.08654
-- **[Survey]** Wang, Zhang, Su, Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — arXiv:2302.00487
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017 — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Theory]** Knoblauch, Husain, Diethe. *Optimal Continual Learning has Perfect Memory and is NP-hard.* ICML 2020 — [arXiv:2006.05188](https://arxiv.org/abs/2006.05188)
+- **[Theory]** Saha, Garg, Roy. *Gradient Projection Memory for Continual Learning.* ICLR 2021. — [arXiv:2103.09762](https://arxiv.org/abs/2103.09762)
+- **[SOTA]** Wang, Chen, Jiang, Song, Gu, Xu, Wang, et al. *Orthogonal Subspace Learning for Language Model Continual Learning.* Findings of EMNLP 2023. — [arXiv:2310.14152](https://arxiv.org/abs/2310.14152) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.715)
+- **[SOTA]** Liang, Li. *InfLoRA: Interference-Free Low-Rank Adaptation for Continual Learning.* CVPR 2024. — [arXiv:2404.00228](https://arxiv.org/abs/2404.00228) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02231)
+- **[SOTA]** Razdaibiedina, Mao, Hou, Khabsa, Lewis, Almahairi. *Progressive Prompts: Continual Learning for Language Models.* ICLR 2023. — [arXiv:2301.12314](https://arxiv.org/abs/2301.12314)
+- **[SOTA]** Yadav, Tam, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[Related]** Ilharco, Ribeiro, Wortsman, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[Related]** Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL 2021. — [arXiv:2005.00247](https://arxiv.org/abs/2005.00247) — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.39)
+- **[Related]** Wang, Zhang, Lee, Zhang, Sun, Ren, Su, Perot, Dy, Pfister. *Learning to Prompt for Continual Learning.* CVPR 2022. — [arXiv:2112.08654](https://arxiv.org/abs/2112.08654) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00024)
+- **[Survey]** Wang, Zhang, Su, Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — [arXiv:2302.00487](https://arxiv.org/abs/2302.00487) — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

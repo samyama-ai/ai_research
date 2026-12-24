@@ -4,10 +4,11 @@ title: "Abstention Without Accuracy Loss"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Abstention Without Accuracy Loss
@@ -97,6 +98,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Retrieval-conditioned abstention** — abstain when retrieval support is insufficient rather than when the model feels unsure; sidesteps parametric self-knowledge but changes the system, not the model.
 - **Survey anchor:** Wen et al., *Know Your Limits: A Survey of Abstention in Large Language Models*, TACL 2025.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalai et al. (2026) on *Evaluating large language models for accuracy incentivizes hallucinations* ([DOI](https://doi.org/10.1038/s41586-026-10549-w)).
+
 ## 8. Concrete Next Experiment
 
 **The Retention-Constrained Abstention Benchmark.**
@@ -108,20 +111,21 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 
 ## 9. Key References
 
-- **[Foundational]** C. K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970.
+- **[Foundational]** C. K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970 — [DOI](https://doi.org/10.1109/tit.1970.1054406)
 - **[Foundational]** Ran El-Yaniv, Yair Wiener. *On the Foundations of Noise-free Selective Classification.* JMLR, 2010.
-- **[Foundational]** Corinna Cortes, Giulia DeSalvo, Mehryar Mohri. *Learning with Rejection.* ALT, 2016.
-- **[Foundational]** Yonatan Geifman, Ran El-Yaniv. *Selective Classification for Deep Neural Networks.* NeurIPS, 2017. — arXiv:1705.08500
-- **[SOTA]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024.
-- **[SOTA]** Lorenz Kuhn, Yarin Gal, Sebastian Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — arXiv:2302.09664
-- **[SOTA]** Zhen Lin, Shubhendu Trivedi, Jimeng Sun. *Generating with Confidence: Uncertainty Quantification for Black-box Large Language Models.* TMLR, 2024. — arXiv:2305.19187
-- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — arXiv:2207.05221
-- **[Empirical]** Amita Kamath, Robin Jia, Percy Liang. *Selective Question Answering under Domain Shift.* ACL, 2020.
-- **[Empirical]** Katherine Tian et al. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023.
-- **[Empirical]** Hanning Zhang et al. *R-Tuning: Instructing Large Language Models to Say 'I Don't Know'.* NAACL, 2024.
-- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
+- **[Foundational]** Corinna Cortes, Giulia DeSalvo, Mehryar Mohri. *Learning with Rejection.* ALT, 2016 — [DOI](https://doi.org/10.1007/978-3-319-46379-7_5)
+- **[Foundational]** Yonatan Geifman, Ran El-Yaniv. *Selective Classification for Deep Neural Networks.* NeurIPS, 2017. — [arXiv:1705.08500](https://arxiv.org/abs/1705.08500)
+- **[SOTA]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[SOTA]** Lorenz Kuhn, Yarin Gal, Sebastian Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — [arXiv:2302.09664](https://arxiv.org/abs/2302.09664)
+- **[SOTA]** Zhen Lin, Shubhendu Trivedi, Jimeng Sun. *Generating with Confidence: Uncertainty Quantification for Black-box Large Language Models.* TMLR, 2024. — [arXiv:2305.19187](https://arxiv.org/abs/2305.19187)
+- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Empirical]** Amita Kamath, Robin Jia, Percy Liang. *Selective Question Answering under Domain Shift.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.503)
+- **[Empirical]** Katherine Tian et al. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023 — [arXiv:2305.14975](https://arxiv.org/abs/2305.14975)
+- **[Empirical]** Hanning Zhang et al. *R-Tuning: Instructing Large Language Models to Say 'I Don't Know'.* NAACL, 2024 — [arXiv:2311.09677](https://arxiv.org/abs/2311.09677)
+- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
 - **[Benchmark]** Jason Wei et al. *Measuring Short-form Factuality in Large Language Models (SimpleQA).* OpenAI, 2024.
-- **[Survey]** Bingbing Wen et al. *Know Your Limits: A Survey of Abstention in Large Language Models.* TACL, 2025. — arXiv:2407.18418
+- **[Survey]** Bingbing Wen et al. *Know Your Limits: A Survey of Abstention in Large Language Models.* TACL, 2025. — [arXiv:2407.18418](https://arxiv.org/abs/2407.18418) — [DOI](https://doi.org/10.1162/tacl_a_00754)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, et al.. *Evaluating large language models for accuracy incentivizes hallucinations.* 2026. — [DOI](https://doi.org/10.1038/s41586-026-10549-w)
 
 ## 10. Worked Example
 

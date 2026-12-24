@@ -4,10 +4,11 @@ title: "Benchmark Difficulty Calibration via Item Response Theory at Scale"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benchmark Difficulty Calibration via Item Response Theory at Scale
@@ -103,6 +104,8 @@ Compute is *not* the obstruction. The response matrices are already public.
 - **Contamination-aware calibration.** Joint models with a per-(model, item) memorisation indicator alongside $\theta$ *(frontier — verify)*.
 - **Multidimensional IRT for capability profiles.** Replacing scalar $\theta$ with a low-rank factor structure over skills *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Polo et al. (2024) on *Efficient multi-prompt evaluation of LLMs* ([DOI](https://doi.org/10.52202/079017-0707)); and Zhou et al. (2026) on *Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory* ([DOI](https://doi.org/10.1609/aaai.v40i41.40814)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Are item difficulties transferable across model generations?
@@ -122,18 +125,20 @@ A secondary number worth reporting: the fraction of items whose $\hat b$ moves b
 
 ## 9. Key References
 
-- **[Foundational]** Georg Rasch. *Probabilistic Models for Some Intelligence and Attainment Tests.* Danmarks Pædagogiske Institut, 1960.
-- **[Foundational]** Allan Birnbaum. "Some latent trait models and their use in inferring an examinee's ability." In F. M. Lord & M. R. Novick, *Statistical Theories of Mental Test Scores*, Addison-Wesley, 1968.
-- **[Foundational]** John P. Lalor, Hao Wu, Hong Yu. *Building an Evaluation Scale using Item Response Theory.* EMNLP, 2016.
-- **[Foundational]** John P. Lalor, Hao Wu, Hong Yu. *Learning Latent Parameters without Human Response Patterns: Item Response Theory with Artificial Crowds.* EMNLP, 2019.
-- **[Foundational]** Fernando Martínez-Plumed, Ricardo B. C. Prudêncio, Adolfo Martínez-Usó, José Hernández-Orallo. *Item response theory in AI: Analysing machine learning classifiers at the instance level.* Artificial Intelligence, 2019.
-- **[SOTA]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL, 2021.
-- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: evaluating LLMs with fewer examples.* ICML, 2024.
+- **[Foundational]** Georg Rasch. *Probabilistic Models for Some Intelligence and Attainment Tests.* Danmarks Pædagogiske Institut, 1960 — [DOI](https://doi.org/10.1016/s0019-9958(61)80061-2)
+- **[Foundational]** Allan Birnbaum. "Some latent trait models and their use in inferring an examinee's ability." In F. M. Lord & M. R. Novick, *Statistical Theories of Mental Test Scores*, Addison-Wesley, 1968 — [DOI](https://doi.org/10.2307/1162101)
+- **[Foundational]** John P. Lalor, Hao Wu, Hong Yu. *Building an Evaluation Scale using Item Response Theory.* EMNLP, 2016 — [DOI](https://doi.org/10.18653/v1/d16-1062)
+- **[Foundational]** John P. Lalor, Hao Wu, Hong Yu. *Learning Latent Parameters without Human Response Patterns: Item Response Theory with Artificial Crowds.* EMNLP, 2019 — [DOI](https://doi.org/10.18653/v1/d19-1434)
+- **[Foundational]** Fernando Martínez-Plumed, Ricardo B. C. Prudêncio, Adolfo Martínez-Usó, José Hernández-Orallo. *Item response theory in AI: Analysing machine learning classifiers at the instance level.* Artificial Intelligence, 2019 — [DOI](https://doi.org/10.1016/j.artint.2018.09.004)
+- **[SOTA]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.346)
+- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: evaluating LLMs with fewer examples.* ICML, 2024 — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
 - **[SOTA]** Alex Kipnis, Konstantinos Voudouris, Luca M. Schulze Buschoff, Eric Schulz. *metabench — A Sparse Benchmark to Measure General Ability in Large Language Models.* ICLR, 2025.
-- **[SOTA]** Rajan Vivek, Kawin Ethayarajh, Diyi Yang, Douwe Kiela. *Anchor Points: Benchmarking Models with Much Fewer Examples.* EACL, 2024.
-- **[SOTA]** Valentin Hofmann et al. *Fluid Language Model Benchmarking.* Allen Institute for AI, 2025. (Preprint; identifier omitted.)
-- **[Survey]** Clara Vania, Phu Mon Htut, William Huang, Dhara Mungra, Richard Yuanzhe Pang, Jason Phang, Haokun Liu, Kyunghyun Cho, Samuel R. Bowman. *Comparing Test Sets with Item Response Theory.* ACL, 2021.
+- **[SOTA]** Rajan Vivek, Kawin Ethayarajh, Diyi Yang, Douwe Kiela. *Anchor Points: Benchmarking Models with Much Fewer Examples.* EACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.eacl-long.95)
+- **[SOTA]** Valentin Hofmann et al. *Fluid Language Model Benchmarking.* Allen Institute for AI, 2025. (Preprint; identifier omitted.) — [arXiv:2509.11106](https://arxiv.org/abs/2509.11106)
+- **[Survey]** Clara Vania, Phu Mon Htut, William Huang, Dhara Mungra, Richard Yuanzhe Pang, Jason Phang, Haokun Liu, Kyunghyun Cho, Samuel R. Bowman. *Comparing Test Sets with Item Response Theory.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.92)
 - **[Survey]** Percy Liang et al. *Holistic Evaluation of Language Models (HELM).* TMLR, 2023.
+- **[SOTA]** Felipe Maia Polo, Ronald Xu, et al.. *Efficient multi-prompt evaluation of LLMs.* 2024. — [DOI](https://doi.org/10.52202/079017-0707)
+- **[SOTA]** Hongli Zhou, Hui Huang, et al.. *Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory.* 2026. — [DOI](https://doi.org/10.1609/aaai.v40i41.40814)
 
 ## 10. Worked Example
 

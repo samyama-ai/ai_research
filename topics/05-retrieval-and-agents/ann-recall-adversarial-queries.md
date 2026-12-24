@@ -4,10 +4,11 @@ title: "Provable Approximate Nearest Neighbor Recall Under Adversarial Queries"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Approximate Nearest Neighbor Recall Under Adversarial Queries
@@ -85,6 +86,8 @@ Non-identifiability adds a third: when retrieval fails in a RAG system, embeddin
 - **RAG-security** — corpus poisoning and prompt-injection lines (Cornell, Duke, Illinois). Nearly all work attacks the *embedding*; the index-level attack surface is comparatively unstudied.
 - **Adversarially robust data structures** — Yogev, Stemmer, Woodruff; differential-privacy-based robustness transfers for sketches. Applying it to LSH to bound seed leakage is an open, tractable direction *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Douze et al. (2025) on *The Faiss Library* ([DOI](https://doi.org/10.1109/tbdata.2025.3618474)); and Pan et al. (2024) on *Survey of vector database management systems* ([DOI](https://doi.org/10.1007/s00778-024-00864-x)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how far below $\bar R$ does $R^{\mathrm{adv}}$ fall for a standard graph index under a white-box, seed-known attack?
@@ -97,20 +100,22 @@ Non-identifiability adds a third: when retrieval fails in a RAG system, embeddin
 ## 9. Key References
 
 - **[Foundational]** P. Indyk, R. Motwani. *Approximate Nearest Neighbors: Towards Removing the Curse of Dimensionality.* STOC, 1998.
-- **[Foundational]** A. Andoni, P. Indyk. *Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions.* FOCS, 2006.
-- **[Theory]** A. Andoni, I. Razenshteyn. *Optimal Data-Dependent Hashing for Approximate Near Neighbors.* STOC, 2015.
-- **[Lower bound]** A. Rubinstein. *Hardness of Approximate Nearest Neighbor Search.* STOC, 2018.
-- **[SOTA — theory of deployed indexes]** P. Indyk, H. Xu. *Worst-case Performance of Popular Approximate Nearest Neighbor Search Implementations: Guarantees and Limitations.* NeurIPS, 2023.
-- **[SOTA — systems]** Y. Malkov, D. Yashunin. *Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs.* IEEE TPAMI, 2020.
+- **[Foundational]** A. Andoni, P. Indyk. *Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions.* FOCS, 2006 — [DOI](https://doi.org/10.1109/focs.2006.49)
+- **[Theory]** A. Andoni, I. Razenshteyn. *Optimal Data-Dependent Hashing for Approximate Near Neighbors.* STOC, 2015 — [DOI](https://doi.org/10.1145/2746539.2746553)
+- **[Lower bound]** A. Rubinstein. *Hardness of Approximate Nearest Neighbor Search.* STOC, 2018 — [DOI](https://doi.org/10.1145/3188745.3188916)
+- **[SOTA — theory of deployed indexes]** P. Indyk, H. Xu. *Worst-case Performance of Popular Approximate Nearest Neighbor Search Implementations: Guarantees and Limitations.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2891)
+- **[SOTA — systems]** Y. Malkov, D. Yashunin. *Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs.* IEEE TPAMI, 2020 — [DOI](https://doi.org/10.1109/tpami.2018.2889473)
 - **[SOTA — systems]** S. Jayaram Subramanya, F. Devvrit, R. Kadekodi, R. Krishnaswamy, H. Simhadri. *DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node.* NeurIPS, 2019.
-- **[SOTA — quantization]** R. Guo, P. Sun, E. Lindgren, Q. Geng, D. Simcha, F. Chern, S. Kumar. *Accelerating Large-Scale Inference with Anisotropic Vector Quantization.* ICML, 2020.
-- **[Benchmark]** M. Aumüller, E. Bernhardsson, A. Faithfull. *ANN-Benchmarks: A Benchmarking Tool for Approximate Nearest Neighbor Algorithms.* Information Systems, 2020.
-- **[Benchmark]** H. Simhadri et al. *Results of the NeurIPS'21 Challenge on Billion-Scale Approximate Nearest Neighbor Search.* PMLR (NeurIPS Competition Track), 2022.
-- **[Adversarial]** Z. Zhong, Z. Huang, A. Wettig, D. Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023.
-- **[Adversarial]** W. Zou, R. Geng, B. Wang, J. Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025.
-- **[Adaptivity]** O. Ben-Eliezer, R. Jayaram, D. Woodruff, E. Yogev. *A Framework for Adversarially Robust Streaming Algorithms.* PODS, 2020.
-- **[Fragility]** L. Amsaleg, J. Bailey, D. Barbe, S. Erfani, M. Houle, V. Nguyen, M. Radovanović. *The Vulnerability of Learning to Adversarial Perturbation Increases with Intrinsic Dimensionality.* IEEE WIFS, 2017.
-- **[Survey]** S. Har-Peled, P. Indyk, R. Motwani. *Approximate Nearest Neighbor: Towards Removing the Curse of Dimensionality.* Theory of Computing, 2012.
+- **[SOTA — quantization]** R. Guo, P. Sun, E. Lindgren, Q. Geng, D. Simcha, F. Chern, S. Kumar. *Accelerating Large-Scale Inference with Anisotropic Vector Quantization.* ICML, 2020 — [DOI](https://doi.org/10.4230/lipics.esa.2022.54)
+- **[Benchmark]** M. Aumüller, E. Bernhardsson, A. Faithfull. *ANN-Benchmarks: A Benchmarking Tool for Approximate Nearest Neighbor Algorithms.* Information Systems, 2020 — [DOI](https://doi.org/10.1016/j.is.2019.02.006)
+- **[Benchmark]** H. Simhadri et al. *Results of the NeurIPS'21 Challenge on Billion-Scale Approximate Nearest Neighbor Search.* PMLR (NeurIPS Competition Track), 2022 — [arXiv:2205.03763](https://arxiv.org/abs/2205.03763)
+- **[Adversarial]** Z. Zhong, Z. Huang, A. Wettig, D. Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.849)
+- **[Adversarial]** W. Zou, R. Geng, B. Wang, J. Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025 — [arXiv:2402.07867](https://arxiv.org/abs/2402.07867)
+- **[Adaptivity]** O. Ben-Eliezer, R. Jayaram, D. Woodruff, E. Yogev. *A Framework for Adversarially Robust Streaming Algorithms.* PODS, 2020 — [DOI](https://doi.org/10.1145/3375395.3387658)
+- **[Fragility]** L. Amsaleg, J. Bailey, D. Barbe, S. Erfani, M. Houle, V. Nguyen, M. Radovanović. *The Vulnerability of Learning to Adversarial Perturbation Increases with Intrinsic Dimensionality.* IEEE WIFS, 2017 — [DOI](https://doi.org/10.1109/wifs.2017.8267651)
+- **[Survey]** S. Har-Peled, P. Indyk, R. Motwani. *Approximate Nearest Neighbor: Towards Removing the Curse of Dimensionality.* Theory of Computing, 2012 — [DOI](https://doi.org/10.4086/toc.2012.v008a014)
+- **[SOTA]** Matthijs Douze, Alexandr Guzhva, et al.. *The Faiss Library.* 2025. — [DOI](https://doi.org/10.1109/tbdata.2025.3618474)
+- **[SOTA]** James Jie Pan, Jianguo Wang, Guoliang Li. *Survey of vector database management systems.* 2024. — [DOI](https://doi.org/10.1007/s00778-024-00864-x)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Memorization versus Generalization in Retrieval Embedding Spaces"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memorization versus Generalization in Retrieval Embedding Spaces
@@ -104,6 +105,8 @@ Cost is secondary but real: $M = 1000$ retrainings of a 110M-parameter encoder o
 - **Influence estimation at scale** for LLMs (gradient-similarity approximations) being ported to retrieval encoders. *(frontier — verify)*
 - **Membership inference as a memorization proxy** for embedding models, following Song & Raghunathan; complicated by Duan et al. (COLM 2024) showing MIA on LLMs is near-chance under proper controls.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Xiao et al. (2024) on *C-Pack: Packed Resources For General Chinese Embeddings* ([DOI](https://doi.org/10.1145/3626772.3657878)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** what fraction of a dense retriever's benchmark recall is caused by specific training pairs?
@@ -120,21 +123,23 @@ Cost is secondary but real: $M = 1000$ retrainings of a 110M-parameter encoder o
 
 ## 9. Key References
 
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — arXiv:2008.03703
-- **[Foundational]** Vladimir Karpukhin et al. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP, 2020. — arXiv:2004.04906
-- **[SOTA / diagnostic]** Patrick Lewis, Pontus Stenetorp, Sebastian Riedel. *Question and Answer Test-Train Overlap in Open-Domain Question Answering Datasets.* EACL, 2021. — arXiv:2008.02637
-- **[SOTA / diagnostic]** Christopher Sciavolino, Zexuan Zhong, Jinhyuk Lee, Danqi Chen. *Simple Entity-Centric Questions Challenge Dense Retrievers.* EMNLP, 2021. — arXiv:2109.08535
-- **[SOTA / theory]** Orion Weller et al. *On the Theoretical Limitations of Embedding-Based Retrieval.* Preprint, 2025. — arXiv:2508.21038
-- **[SOTA]** Jianmo Ni et al. *Large Dual Encoders Are Generalizable Retrievers.* EMNLP, 2022. — arXiv:2112.07899
-- **[Benchmark]** Nandan Thakur et al. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Benchmark]** Niklas Muennighoff et al. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
-- **[Memorization]** Nicholas Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Memorization]** Kushal Tirumala et al. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — arXiv:2205.10770
-- **[Leakage]** Congzheng Song, Ananth Raghunathan. *Information Leakage in Embedding Models.* ACM CCS, 2020. — arXiv:2004.00053
-- **[Leakage]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — arXiv:2310.06816
-- **[Capacity]** Nils Reimers, Iryna Gurevych. *The Curse of Dense Low-Dimensional Information Retrieval for Large Index Sizes.* ACL, 2021.
-- **[Caution]** Michael Duan et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024.
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS, 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[Foundational]** Vladimir Karpukhin et al. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP, 2020. — [arXiv:2004.04906](https://arxiv.org/abs/2004.04906) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.550)
+- **[SOTA / diagnostic]** Patrick Lewis, Pontus Stenetorp, Sebastian Riedel. *Question and Answer Test-Train Overlap in Open-Domain Question Answering Datasets.* EACL, 2021. — [arXiv:2008.02637](https://arxiv.org/abs/2008.02637) — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.86)
+- **[SOTA / diagnostic]** Christopher Sciavolino, Zexuan Zhong, Jinhyuk Lee, Danqi Chen. *Simple Entity-Centric Questions Challenge Dense Retrievers.* EMNLP, 2021. — [arXiv:2109.08535](https://arxiv.org/abs/2109.08535) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.496)
+- **[SOTA / theory]** Orion Weller et al. *On the Theoretical Limitations of Embedding-Based Retrieval.* Preprint, 2025. — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[SOTA]** Jianmo Ni et al. *Large Dual Encoders Are Generalizable Retrievers.* EMNLP, 2022. — [arXiv:2112.07899](https://arxiv.org/abs/2112.07899)
+- **[Benchmark]** Nandan Thakur et al. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Benchmark]** Niklas Muennighoff et al. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[Memorization]** Nicholas Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Memorization]** Kushal Tirumala et al. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — [arXiv:2205.10770](https://arxiv.org/abs/2205.10770) — [DOI](https://doi.org/10.52202/068431-2773)
+- **[Leakage]** Congzheng Song, Ananth Raghunathan. *Information Leakage in Embedding Models.* ACM CCS, 2020. — [arXiv:2004.00053](https://arxiv.org/abs/2004.00053) — [DOI](https://doi.org/10.1145/3372297.3417270)
+- **[Leakage]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — [arXiv:2310.06816](https://arxiv.org/abs/2310.06816) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.765)
+- **[Capacity]** Nils Reimers, Iryna Gurevych. *The Curse of Dense Low-Dimensional Information Retrieval for Large Index Sizes.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-short.77)
+- **[Caution]** Michael Duan et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024 — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Shitao Xiao, Zheng Liu, et al.. *C-Pack: Packed Resources For General Chinese Embeddings.* 2024. — [DOI](https://doi.org/10.1145/3626772.3657878)
 
 ## 10. Worked Example
 

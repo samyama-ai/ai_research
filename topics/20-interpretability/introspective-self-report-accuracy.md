@@ -4,10 +4,11 @@ title: "Introspective Self-Report Accuracy"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Introspective Self-Report Accuracy
@@ -100,6 +101,8 @@ Third, RLHF actively optimizes the output channel for plausible explanation, so 
 - **Philosophy-of-mind critiques** — Comșa & Shanahan (2025) argue the term "introspection" imports assumptions the evidence does not license, and propose narrower operational substitutes. *(frontier — verify the exact venue.)*
 - **Emerging, unsettled:** training models on probe-verified self-reports to bootstrap accuracy; using self-reports as an alignment-audit channel. *(frontier — verify; no strong published generalization result.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is concept-injection self-report genuine introspection, or self-simulation from context?
@@ -112,16 +115,18 @@ Third, RLHF actively optimizes the output channel for plausible explanation, so 
 
 ## 9. Key References
 
-- **[Foundational]** Richard E. Nisbett, Timothy D. Wilson. *Telling More Than We Can Know: Verbal Reports on Mental Processes.* Psychological Review 84(3), 1977.
-- **[Foundational]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020. — arXiv:2004.03685
-- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[SOTA]** Felix J. Binder, James Chua, Tomek Korbak, Henry Sleight, John Hughes, Robert Long, Ethan Perez, Miles Turpin, Owain Evans. *Looking Inward: Language Models Can Learn About Themselves by Introspection.* 2024. — arXiv:2410.13787
-- **[SOTA]** Jack Lindsey. *Emergent Introspective Awareness in Large Language Models.* Anthropic / Transformer Circuits, 2025.
-- **[SOTA]** Yanda Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[Supporting]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — arXiv:2307.13702
-- **[Supporting]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Supporting]** Jan Betley, Xuchan Bao, Martín Soto, Anna Sztyber-Betley, James Chua, Owain Evans. *Tell Me About Yourself: LLMs Are Aware of Their Learned Behaviors.* ICLR, 2025. — arXiv:2501.11120
-- **[Survey/critique]** Iulia Comșa, Murray Shanahan. *Does It Make Sense to Speak of Introspection in Large Language Models?* 2025.
+- **[Foundational]** Richard E. Nisbett, Timothy D. Wilson. *Telling More Than We Can Know: Verbal Reports on Mental Processes.* Psychological Review 84(3), 1977 — [DOI](https://doi.org/10.1037/0033-295x.84.3.231)
+- **[Foundational]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020. — [arXiv:2004.03685](https://arxiv.org/abs/2004.03685) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[SOTA]** Felix J. Binder, James Chua, Tomek Korbak, Henry Sleight, John Hughes, Robert Long, Ethan Perez, Miles Turpin, Owain Evans. *Looking Inward: Language Models Can Learn About Themselves by Introspection.* 2024. — [arXiv:2410.13787](https://arxiv.org/abs/2410.13787)
+- **[SOTA]** Jack Lindsey. *Emergent Introspective Awareness in Large Language Models.* Anthropic / Transformer Circuits, 2025 — [arXiv:2601.01828](https://arxiv.org/abs/2601.01828)
+- **[SOTA]** Yanda Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[Supporting]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Supporting]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Supporting]** Jan Betley, Xuchan Bao, Martín Soto, Anna Sztyber-Betley, James Chua, Owain Evans. *Tell Me About Yourself: LLMs Are Aware of Their Learned Behaviors.* ICLR, 2025. — [arXiv:2501.11120](https://arxiv.org/abs/2501.11120)
+- **[Survey/critique]** Iulia Comșa, Murray Shanahan. *Does It Make Sense to Speak of Introspection in Large Language Models?* 2025 — [arXiv:2506.05068](https://arxiv.org/abs/2506.05068)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

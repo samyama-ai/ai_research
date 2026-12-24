@@ -4,10 +4,11 @@ title: "Agentic Workload Scheduling With Tool-Call Stalls"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Agentic Workload Scheduling With Tool-Call Stalls
@@ -94,6 +95,8 @@ Second obstruction: **non-identifiability of the objective**. Retaining a stalle
 - **Stall-duration prediction from partial output** — extending length-prediction work to predict tool latency from the emitted call itself (a `sleep 30` and a cache-hit key lookup are trivially distinguishable from the argument text). Little published.
 - **Speculative continuation across stalls** — decode the likely post-tool continuation while waiting, discard on mismatch. Attractive on paper; correctness under tool side effects is unresolved.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a stall-aware eviction policy beat an oblivious one at fixed hardware and fixed task success?
@@ -111,17 +114,18 @@ Second obstruction: **non-identifiability of the objective**. Retaining a stalle
 ## 9. Key References
 
 - **[Foundational]** Gyeong-In Yu, Joo Seong Jeong, Geon-Woo Kim, Soojeong Kim, Byung-Gon Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Foundational]** Rajeev Motwani, Steven Phillips, Eric Torng. *Nonclairvoyant Scheduling.* Theoretical Computer Science, 1994.
-- **[SOTA]** Reyna Abhyankar, Zijian He, Vikranth Srivatsa, Hao Zhang, Yiying Zhang. *InferCept: Efficient Intercept Support for Augmented Large Language Model Inference.* ICML, 2024.
-- **[SOTA]** Chaofan Lin, Zhenhua Han, Chengruidong Zhang, Yuqing Yang, Fan Yang, Chen Chen, Lili Qiu. *Parrot: Efficient Serving of LLM-based Applications with Semantic Variable.* OSDI, 2024.
-- **[SOTA]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024.
-- **[SOTA]** Yinmin Zhong, Shengyu Liu, Junda Chen, Jianbo Hu, Yibo Zhu, Xuanzhe Liu, Xin Jin, Hao Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024.
-- **[SOTA]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024.
-- **[Theory]** Ziv Scully, Mor Harchol-Balter, Alan Scheller-Wolf. *SOAP: One Clean Analysis of All Age-Based Scheduling Policies.* ACM SIGMETRICS, 2018.
-- **[Related]** Zangwei Zheng, Xiaozhe Ren, Fuzhao Xue, Yang Luo, Xin Jiang, Yang You. *Response Length Perception and Sequence Scheduling: An LLM-Empowered LLM Inference Pipeline.* NeurIPS, 2023.
-- **[Benchmark]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024.
-- **[Systems]** Ruoyu Qin, Zheming Li, Weiran He, et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* USENIX FAST, 2025.
+- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Foundational]** Rajeev Motwani, Steven Phillips, Eric Torng. *Nonclairvoyant Scheduling.* Theoretical Computer Science, 1994 — [DOI](https://doi.org/10.1016/0304-3975(94)90151-1)
+- **[SOTA]** Reyna Abhyankar, Zijian He, Vikranth Srivatsa, Hao Zhang, Yiying Zhang. *InferCept: Efficient Intercept Support for Augmented Large Language Model Inference.* ICML, 2024 — [arXiv:2402.01869](https://arxiv.org/abs/2402.01869)
+- **[SOTA]** Chaofan Lin, Zhenhua Han, Chengruidong Zhang, Yuqing Yang, Fan Yang, Chen Chen, Lili Qiu. *Parrot: Efficient Serving of LLM-based Applications with Semantic Variable.* OSDI, 2024 — [arXiv:2405.19888](https://arxiv.org/abs/2405.19888)
+- **[SOTA]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024 — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[SOTA]** Yinmin Zhong, Shengyu Liu, Junda Chen, Jianbo Hu, Yibo Zhu, Xuanzhe Liu, Xin Jin, Hao Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024 — [arXiv:2401.09670](https://arxiv.org/abs/2401.09670)
+- **[SOTA]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2000)
+- **[Theory]** Ziv Scully, Mor Harchol-Balter, Alan Scheller-Wolf. *SOAP: One Clean Analysis of All Age-Based Scheduling Policies.* ACM SIGMETRICS, 2018 — [arXiv:1712.00790](https://arxiv.org/abs/1712.00790)
+- **[Related]** Zangwei Zheng, Xiaozhe Ren, Fuzhao Xue, Yang Luo, Xin Jiang, Yang You. *Response Length Perception and Sequence Scheduling: An LLM-Empowered LLM Inference Pipeline.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2859)
+- **[Benchmark]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024 — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Systems]** Ruoyu Qin, Zheming Li, Weiran He, et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* USENIX FAST, 2025 — [DOI](https://doi.org/10.1145/3773772)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

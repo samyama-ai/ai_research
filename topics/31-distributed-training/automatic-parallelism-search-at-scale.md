@@ -4,10 +4,11 @@ title: "Automatic Parallelism Search That Beats Hand Tuning at Scale"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automatic Parallelism Search That Beats Hand Tuning at Scale
@@ -100,6 +101,8 @@ Search problem: $\pi^\star = \arg\max_{\pi \in \Pi(G,C)} \hat{\Theta}(\pi)$ s.t.
 - **Learned cost models** replacing analytic $\alpha$–$\beta$ terms, trained on collective and kernel sweeps per cluster. *(frontier — verify)*
 - **Long-context plans**: sequence/context parallelism (Ring/Ulysses-style) adds an axis that hand tuning covers poorly, which is where auto-search is most likely to win first.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1024 H100s (128 nodes), a 70B-parameter dense transformer at 32k sequence length — a shape outside every published auto-search evaluation set.
@@ -113,17 +116,19 @@ Search problem: $\pi^\star = \arg\max_{\pi \in \Pi(G,C)} \hat{\Theta}(\pi)$ s.t.
 
 ## 9. Key References
 
-- **[Foundational]** Zhihao Jia, Matei Zaharia, Alex Aiken. *Beyond Data and Model Parallelism for Deep Neural Networks.* MLSys, 2019. — arXiv:1807.05358
-- **[Foundational]** Mohammad Shoeybi et al. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* 2019. — arXiv:1909.08053
-- **[SOTA]** Lianmin Zheng et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — arXiv:2201.12023
+- **[Foundational]** Zhihao Jia, Matei Zaharia, Alex Aiken. *Beyond Data and Model Parallelism for Deep Neural Networks.* MLSys, 2019. — [arXiv:1807.05358](https://arxiv.org/abs/1807.05358)
+- **[Foundational]** Mohammad Shoeybi et al. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* 2019. — [arXiv:1909.08053](https://arxiv.org/abs/1909.08053)
+- **[SOTA]** Lianmin Zheng et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
 - **[SOTA]** Colin Unger et al. *Unity: Accelerating DNN Training Through Joint Optimization of Algebraic Transformations and Parallelization.* OSDI, 2022.
 - **[SOTA]** Zhiqi Lin et al. *nnScaler: Constraint-Guided Parallelization Plan Generation for Deep Learning Training.* OSDI, 2024.
-- **[Established baseline]** Deepak Narayanan et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — arXiv:2104.04473
+- **[Established baseline]** Deepak Narayanan et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
 - **[Theory]** Jakub Tarnawski, Deepak Narayanan, Amar Phanishayee. *Piper: Multidimensional Planner for DNN Parallelization.* NeurIPS, 2021.
-- **[Systems]** Yuanzhong Xu et al. *GSPMD: General and Scalable Parallelization for ML Computation Graphs.* 2021. — arXiv:2105.04663
-- **[Systems]** Samyam Rajbhandari et al. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — arXiv:1910.02054
-- **[Systems]** Deepak Narayanan et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019.
-- **[Systems]** Xupeng Miao et al. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023. — arXiv:2211.13878
+- **[Systems]** Yuanzhong Xu et al. *GSPMD: General and Scalable Parallelization for ML Computation Graphs.* 2021. — [arXiv:2105.04663](https://arxiv.org/abs/2105.04663)
+- **[Systems]** Samyam Rajbhandari et al. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[Systems]** Deepak Narayanan et al. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359646)
+- **[Systems]** Xupeng Miao et al. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023. — [arXiv:2211.13878](https://arxiv.org/abs/2211.13878) — [DOI](https://doi.org/10.14778/3570690.3570697)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

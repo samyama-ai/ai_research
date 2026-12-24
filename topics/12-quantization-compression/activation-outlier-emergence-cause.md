@@ -4,10 +4,11 @@ title: "Outlier Emergence Cause in Transformer Activations"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Outlier Emergence Cause in Transformer Activations
@@ -92,6 +93,8 @@ Second obstruction: **the evaluation does not measure the thing it names.** Pape
 - **Optimizer geometry** — Muon and other non-diagonal preconditioners are being adopted for large runs; their effect on activation kurtosis is an available free measurement that few reports include. *(frontier — verify)*
 - **Outlier-aware training for FP4/FP8** — NVIDIA, Microsoft, and academic groups studying whether microscaling block formats make prevention moot.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hooper et al. (2024) on *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization* ([DOI](https://doi.org/10.52202/079017-0040)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the massive-activation/sink phenomenon caused by softmax normalization, by Adam's per-coordinate normalization, or by the fixed prefix token?
@@ -111,20 +114,22 @@ Any arm that reaches $R\le 8$ at parity loss falsifies the necessity claim for i
 
 ## 9. Key References
 
-- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Foundational]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Understanding and Overcoming the Challenges of Efficient Transformer Quantization.* EMNLP, 2021. — arXiv:2109.12948
-- **[SOTA / mechanism]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — arXiv:2306.12929
-- **[SOTA / measurement]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
-- **[SOTA / mitigation]** Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, Song Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — arXiv:2211.10438
-- **[SOTA / mitigation]** Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, Bo Li, Martin Jaggi, Dan Alistarh, Torsten Hoefler, James Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[Mechanism]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Mechanism]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025. — arXiv:2410.10781
-- **[Cross-modal]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR, 2024. — arXiv:2309.16588
-- **[Earlier evidence]** Olga Kovaleva, Saurabh Kulshreshtha, Anna Rogers, Anna Rumshisky. *BERT Busters: Outlier Dimensions that Disrupt Transformers.* Findings of ACL, 2021.
-- **[Earlier evidence]** William Timkey, Marten van Schijndel. *All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality.* EMNLP, 2021.
-- **[Data account]** Giovanni Puccetti, Anna Rogers, Aleksandr Drozd, Felice Dell'Orletta. *Outlier Dimensions that Disrupt Transformers Are Driven by Frequency.* Findings of EMNLP, 2022.
-- **[Mitigation]** Xiuying Wei et al. *Outlier Suppression: Pushing the Limit of Low-bit Transformer Language Models.* NeurIPS, 2022. — arXiv:2209.13325
+- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Understanding and Overcoming the Challenges of Efficient Transformer Quantization.* EMNLP, 2021. — [arXiv:2109.12948](https://arxiv.org/abs/2109.12948) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.627)
+- **[SOTA / mechanism]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[SOTA / measurement]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[SOTA / mitigation]** Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, Song Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — [arXiv:2211.10438](https://arxiv.org/abs/2211.10438)
+- **[SOTA / mitigation]** Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, Bo Li, Martin Jaggi, Dan Alistarh, Torsten Hoefler, James Hensman. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[Mechanism]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Mechanism]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[Cross-modal]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR, 2024. — [arXiv:2309.16588](https://arxiv.org/abs/2309.16588)
+- **[Earlier evidence]** Olga Kovaleva, Saurabh Kulshreshtha, Anna Rogers, Anna Rumshisky. *BERT Busters: Outlier Dimensions that Disrupt Transformers.* Findings of ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.findings-acl.300)
+- **[Earlier evidence]** William Timkey, Marten van Schijndel. *All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.372)
+- **[Data account]** Giovanni Puccetti, Anna Rogers, Aleksandr Drozd, Felice Dell'Orletta. *Outlier Dimensions that Disrupt Transformers Are Driven by Frequency.* Findings of EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.93)
+- **[Mitigation]** Xiuying Wei et al. *Outlier Suppression: Pushing the Limit of Low-bit Transformer Language Models.* NeurIPS, 2022. — [arXiv:2209.13325](https://arxiv.org/abs/2209.13325) — [DOI](https://doi.org/10.52202/068431-1265)
 - **[Note]** Nelson Elhage et al. *Privileged Bases in the Transformer Residual Stream.* Anthropic Transformer Circuits Thread, 2023.
+- **[SOTA]** Coleman Richard Charles Hooper, Sehoon Kim, et al.. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* 2024. — [DOI](https://doi.org/10.52202/079017-0040)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

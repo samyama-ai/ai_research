@@ -4,10 +4,11 @@ title: "When Multi-Agent Beats Single-Agent at Equal Compute"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # When Multi-Agent Beats Single-Agent at Equal Compute
@@ -101,6 +102,8 @@ Third: **the serialisation argument makes a clean theory statement hard.** A sin
 - **Verifier quality as the limiting factor.** Work following Stroebl et al. on imperfect-verifier resampling; process reward models as the multi-agent selection mechanism.
 - **Industrial multi-agent research systems.** Anthropic, OpenAI and Google deep-research products; public reporting is engineering-blog grade, not ablated *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Wang et al. (2024) on *A survey on large language model based autonomous agents* ([DOI](https://doi.org/10.1007/s11704-024-40231-1)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 300 tasks: 100 GAIA level-2/3 (Mialon et al., ICLR 2024), 100 SWE-bench Verified, 100 wide-fanout retrieval queries (each needing $\geq 15$ independent source lookups). One base model family, one model, fixed decoding temperature. Budget sweep at $C_{\text{tok}} \in \{0.5, 1, 2, 4, 8, 16\} \times 10^5$ tokens per task — a 32× range. Estimated cost at 2026 frontier prices: ~$30–60k including reruns.
@@ -111,20 +114,22 @@ Third: **the serialisation argument makes a clean theory statement hard.** A sin
 
 ## 9. Key References
 
-- **[Foundational]** Wang, X., Wei, J., Schuurmans, D., Le, Q., Chi, E., Narang, S., Chowdhery, A., Zhou, D. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2024. — arXiv:2203.11171
-- **[Foundational]** Du, Y., Li, S., Torralba, A., Tenenbaum, J. B., Mordatch, I. *Improving Factuality and Reasoning in Language Models through Multiagent Debate.* ICML 2024. — arXiv:2305.14325
-- **[SOTA — theory]** Chen, L., Zaharia, M., Zou, J. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS 2024. — arXiv:2403.02419
-- **[SOTA — control arm]** Brown, B., Juravsky, J., Ehrlich, R., Clark, R., Le, Q. V., Ré, C., Mirhoseini, A. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA — allocation]** Snell, C., Lee, J., Xu, K., Kumar, A. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[Methodology]** Kapoor, S., Stroebl, B., Siegel, Z. S., Nadgir, N., Narayanan, A. *AI Agents That Matter.* 2024. — arXiv:2407.01502
-- **[Methodology]** Stroebl, B., Kapoor, S., Narayanan, A. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Failure analysis]** Cemri, M., Pan, M. Z., Yang, S., Agrawal, L. A., Chopra, B., Tiwari, R., Keutzer, K., Parameswaran, A., Klein, D., Ramchandran, K., Zaharia, M., Gonzalez, J. E., Stoica, I. *Why Do Multi-Agent LLM Systems Fail?* 2025. — arXiv:2503.13657
-- **[Negative result]** Wang, Q., Wang, Z., Su, Y., Tong, H., Song, Y. *Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?* ACL 2024. — arXiv:2402.18272
-- **[Negative result]** Huang, J., Chen, X., Mishra, S., Zheng, H. S., Yu, A. W., Song, X., Zhou, D. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — arXiv:2310.01798
-- **[Systems]** Wu, Q., Bansal, G., Zhang, J., Wu, Y., Li, B., Zhu, E., Jiang, L., Zhang, X., Zhang, S., Awadallah, A., White, R. W., Burger, D., Wang, C. *AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation.* 2023. — arXiv:2308.08155
-- **[Systems]** Hong, S., Zhuge, M., Chen, J., et al. *MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework.* ICLR 2024. — arXiv:2308.00352
-- **[Benchmark]** Mialon, G., Fourrier, C., Swift, C., Wolf, T., LeCun, Y., Scialom, T. *GAIA: A Benchmark for General AI Assistants.* ICLR 2024. — arXiv:2311.12983
-- **[Mechanism]** Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., Liang, P. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — arXiv:2307.03172
+- **[Foundational]** Wang, X., Wei, J., Schuurmans, D., Le, Q., Chi, E., Narang, S., Chowdhery, A., Zhou, D. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2024. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Foundational]** Du, Y., Li, S., Torralba, A., Tenenbaum, J. B., Mordatch, I. *Improving Factuality and Reasoning in Language Models through Multiagent Debate.* ICML 2024. — [arXiv:2305.14325](https://arxiv.org/abs/2305.14325)
+- **[SOTA — theory]** Chen, L., Zaharia, M., Zou, J. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS 2024. — [arXiv:2403.02419](https://arxiv.org/abs/2403.02419)
+- **[SOTA — control arm]** Brown, B., Juravsky, J., Ehrlich, R., Clark, R., Le, Q. V., Ré, C., Mirhoseini, A. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA — allocation]** Snell, C., Lee, J., Xu, K., Kumar, A. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Methodology]** Kapoor, S., Stroebl, B., Siegel, Z. S., Nadgir, N., Narayanan, A. *AI Agents That Matter.* 2024. — [arXiv:2407.01502](https://arxiv.org/abs/2407.01502)
+- **[Methodology]** Stroebl, B., Kapoor, S., Narayanan, A. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Failure analysis]** Cemri, M., Pan, M. Z., Yang, S., Agrawal, L. A., Chopra, B., Tiwari, R., Keutzer, K., Parameswaran, A., Klein, D., Ramchandran, K., Zaharia, M., Gonzalez, J. E., Stoica, I. *Why Do Multi-Agent LLM Systems Fail?* 2025. — [arXiv:2503.13657](https://arxiv.org/abs/2503.13657) — [DOI](https://doi.org/10.52202/085713-4082)
+- **[Negative result]** Wang, Q., Wang, Z., Su, Y., Tong, H., Song, Y. *Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?* ACL 2024. — [arXiv:2402.18272](https://arxiv.org/abs/2402.18272) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.331)
+- **[Negative result]** Huang, J., Chen, X., Mishra, S., Zheng, H. S., Yu, A. W., Song, X., Zhou, D. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Systems]** Wu, Q., Bansal, G., Zhang, J., Wu, Y., Li, B., Zhu, E., Jiang, L., Zhang, X., Zhang, S., Awadallah, A., White, R. W., Burger, D., Wang, C. *AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation.* 2023. — [arXiv:2308.08155](https://arxiv.org/abs/2308.08155)
+- **[Systems]** Hong, S., Zhuge, M., Chen, J., et al. *MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework.* ICLR 2024. — [arXiv:2308.00352](https://arxiv.org/abs/2308.00352)
+- **[Benchmark]** Mialon, G., Fourrier, C., Swift, C., Wolf, T., LeCun, Y., Scialom, T. *GAIA: A Benchmark for General AI Assistants.* ICLR 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[Mechanism]** Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., Liang, P. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Wang, Chen Ma, et al.. *A survey on large language model based autonomous agents.* 2024. — [DOI](https://doi.org/10.1007/s11704-024-40231-1)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Architectural Causes of Loss Spikes"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Architectural Causes of Loss Spikes
@@ -91,6 +92,8 @@ The specific obstruction is **non-identifiability under nondeterminism**. The ca
 - **Open-log projects.** OLMo 2, LLM360, and similar open-training efforts publish step-level loss and checkpoints — the only public substrate on which the attribution experiment below is currently runnable.
 - **Deterministic-training infrastructure.** Bitwise-reproducible collectives and attention kernels are the enabling technology for the counterfactual; adoption is partial *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** What fraction of loss spikes are architecture-caused rather than data-caused?
@@ -108,17 +111,19 @@ The specific obstruction is **non-identifiability under nondeterminism**. The ca
 
 ## 9. Key References
 
-- **[Foundational]** Xiong, Yang, He, et al. *On Layer Normalization in the Transformer Architecture.* ICML, 2020. — arXiv:2002.04745
-- **[Foundational]** Chowdhery, Narang, Devlin, et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — arXiv:2204.02311
-- **[SOTA]** Wortsman, Liu, Xiao, et al. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[SOTA]** Dehghani, Mustafa, Djolonga, et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — arXiv:2302.05442
-- **[SOTA]** Zhai, Likhomanenko, Littwin, et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — arXiv:2303.06296
-- **[Mechanism]** Molybog, Albert, Chen, et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* Preprint, 2023. — arXiv:2304.09871
-- **[Mechanism]** Takase, Kiyono, Kobayashi, Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* Preprint, 2023. — arXiv:2312.16903
-- **[Mechanism]** He, Martens, Zhang, et al. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS, 2024.
-- **[Systems]** Zhang, Roller, Goyal, et al. *OPT: Open Pre-trained Transformer Language Models* (and the accompanying training logbook). Preprint, 2022. — arXiv:2205.01068
-- **[Systems]** Zeng, Liu, Du, et al. *GLM-130B: An Open Bilingual Pre-trained Model.* ICLR, 2023. — arXiv:2210.02414
-- **[Theory-adjacent]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
+- **[Foundational]** Xiong, Yang, He, et al. *On Layer Normalization in the Transformer Architecture.* ICML, 2020. — [arXiv:2002.04745](https://arxiv.org/abs/2002.04745)
+- **[Foundational]** Chowdhery, Narang, Devlin, et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[SOTA]** Wortsman, Liu, Xiao, et al. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Dehghani, Mustafa, Djolonga, et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — [arXiv:2302.05442](https://arxiv.org/abs/2302.05442)
+- **[SOTA]** Zhai, Likhomanenko, Littwin, et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Mechanism]** Molybog, Albert, Chen, et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* Preprint, 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- **[Mechanism]** Takase, Kiyono, Kobayashi, Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* Preprint, 2023. — [arXiv:2312.16903](https://arxiv.org/abs/2312.16903)
+- **[Mechanism]** He, Martens, Zhang, et al. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2664)
+- **[Systems]** Zhang, Roller, Goyal, et al. *OPT: Open Pre-trained Transformer Language Models* (and the accompanying training logbook). Preprint, 2022. — [arXiv:2205.01068](https://arxiv.org/abs/2205.01068) — [DOI](https://doi.org/10.4230/oasics.slate.2022.19)
+- **[Systems]** Zeng, Liu, Du, et al. *GLM-130B: An Open Bilingual Pre-trained Model.* ICLR, 2023. — [arXiv:2210.02414](https://arxiv.org/abs/2210.02414)
+- **[Theory-adjacent]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
 
 ## 10. Worked Example
 

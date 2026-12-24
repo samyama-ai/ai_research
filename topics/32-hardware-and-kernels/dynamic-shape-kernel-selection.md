@@ -4,10 +4,11 @@ title: "Kernel Selection Under Dynamic Shapes Without Recompilation"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kernel Selection Under Dynamic Shapes Without Recompilation
@@ -107,6 +108,8 @@ Two obstructions, both specific.
 - **Autotuning inside Triton/`torch.compile`** — persistent autotune caches keyed by shape bucket; cache-miss behaviour is the open weak point.
 - **MoE grouped GEMM** — expert token counts are data-dependent and unbounded, giving a shape distribution with no useful bucketing; a live pressure point. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *SGLang: Efficient Execution of Structured Language Model Programs* ([DOI](https://doi.org/10.52202/079017-2000)).
+
 ## 8. Concrete Next Experiment
 
 **Publish the regret-vs-library-size frontier for one operator, one device, one real trace.**
@@ -117,17 +120,19 @@ Two obstructions, both specific.
 
 ## 9. Key References
 
-- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — arXiv:1802.04799
-- **[Foundational]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — arXiv:2006.06762
+- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — [arXiv:1802.04799](https://arxiv.org/abs/1802.04799)
+- **[Foundational]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — [arXiv:2006.06762](https://arxiv.org/abs/2006.06762)
 - **[SOTA]** Bojian Zheng, Ziheng Jiang, Cody Hao Yu, Haichen Shen, Joshua Fromm, Yizhi Liu, Yida Wang, Luis Ceze, Tianqi Chen, Gennady Pekhimenko. *DietCode: Automatic Optimization for Dynamic Tensor Programs.* MLSys, 2022.
 - **[SOTA]** Hongyu Zhu, Ruofan Wu, Yijia Diao, Shanbin Ke, Haoyu Li, Chen Zhang, Jilong Xue, Lingxiao Ma, Yuqing Xia, Wei Cui, Fan Yang, Mao Yang, Lidong Zhou, Asaf Cidon, Gennady Pekhimenko. *ROLLER: Fast and Efficient Tensor Compilation for Deep Learning.* OSDI, 2022.
 - **[SOTA]** Feng Yu et al. *Optimizing Dynamic-Shape Neural Networks on Accelerators via Online Micro-Kernel Polymerization (MikPoly).* ASPLOS, 2024.
-- **[Systems]** Haichen Shen, Jared Roesch, Zhi Chen, Wei Chen, Yong Wu, Mu Li, Vin Sharma, Zachary Tatlock, Yida Wang. *Nimble: Efficiently Compiling Dynamic Neural Networks for Model Inference.* MLSys, 2021. — arXiv:2006.03031
-- **[Systems]** Jason Ansel et al. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* ASPLOS, 2024.
-- **[Systems]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Systems]** Yaoyao Ding, Cody Hao Yu, Bojian Zheng, Yizhi Liu, Yida Wang, Gennady Pekhimenko. *Hidet: Task-Mapping Programming Paradigm for Deep Learning Tensor Programs.* ASPLOS, 2023. — arXiv:2210.09603
-- **[Foundational]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL, 2019.
-- **[Related]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
+- **[Systems]** Haichen Shen, Jared Roesch, Zhi Chen, Wei Chen, Yong Wu, Mu Li, Vin Sharma, Zachary Tatlock, Yida Wang. *Nimble: Efficiently Compiling Dynamic Neural Networks for Model Inference.* MLSys, 2021. — [arXiv:2006.03031](https://arxiv.org/abs/2006.03031)
+- **[Systems]** Jason Ansel et al. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* ASPLOS, 2024 — [DOI](https://doi.org/10.1145/3620665.3640366)
+- **[Systems]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Systems]** Yaoyao Ding, Cody Hao Yu, Bojian Zheng, Yizhi Liu, Yida Wang, Gennady Pekhimenko. *Hidet: Task-Mapping Programming Paradigm for Deep Learning Tensor Programs.* ASPLOS, 2023. — [arXiv:2210.09603](https://arxiv.org/abs/2210.09603) — [DOI](https://doi.org/10.1145/3575693.3575702)
+- **[Foundational]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL, 2019 — [DOI](https://doi.org/10.1145/3315508.3329973)
+- **[Related]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lianmin Zheng, Liangsheng Yin, et al.. *SGLang: Efficient Execution of Structured Language Model Programs.* 2024. — [DOI](https://doi.org/10.52202/079017-2000)
 
 ## 10. Worked Example
 

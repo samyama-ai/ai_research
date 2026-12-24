@@ -4,10 +4,11 @@ title: "KV Cache Eviction Policy Optimality"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KV Cache Eviction Policy Optimality
@@ -100,6 +101,8 @@ Third: **absent ground truth for OPT.** Computing the true offline optimum requi
 - **Reproducible benchmarking.** NVIDIA's KVPress and SCBench are consolidating the field's numbers; expect several published gains to shrink under uniform byte accounting. *(frontier — verify)*
 - **Hybrid quantize-then-evict.** KIVI/KVQuant-style 2-bit caches compose with eviction; the joint frontier is under-explored.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yuan et al. (2025) on *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.1126)); and Jiang et al. (2024) on *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention* ([DOI](https://doi.org/10.52202/079017-1663)).
+
 ## 8. Concrete Next Experiment
 
 **Measure the online–oracle gap.**
@@ -113,18 +116,20 @@ Third: **absent ground truth for OPT.** Computing the true offline optimum requi
 
 ## 9. Key References
 
-- **[Foundational]** L. A. Belady. *A study of replacement algorithms for a virtual-storage computer.* IBM Systems Journal, 1966.
-- **[Foundational]** D. Sleator, R. Tarjan. *Amortized efficiency of list update and paging rules.* Communications of the ACM, 1985.
-- **[Foundational]** Z. Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — arXiv:2306.14048
-- **[Foundational]** G. Xiao, Y. Tian, B. Chen, S. Han, M. Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[SOTA]** Y. Li et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS, 2024. — arXiv:2404.14469
-- **[SOTA]** Z. Cai et al. *PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling.* 2024. — arXiv:2406.02069
-- **[SOTA]** J. Tang et al. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML, 2024. — arXiv:2406.10774
-- **[SOTA]** G. Xiao et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR, 2025. — arXiv:2410.10819
-- **[Evaluation]** C.-P. Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Evaluation]** J. Yuan et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP, 2024. — arXiv:2407.01527
-- **[Related]** S. Jelassi et al. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Related]** A. Devoto et al. *A Simple and Effective $L_2$ Norm-Based Strategy for KV Cache Compression.* EMNLP, 2024. — arXiv:2406.11430
+- **[Foundational]** L. A. Belady. *A study of replacement algorithms for a virtual-storage computer.* IBM Systems Journal, 1966 — [DOI](https://doi.org/10.1147/sj.52.0078)
+- **[Foundational]** D. Sleator, R. Tarjan. *Amortized efficiency of list update and paging rules.* Communications of the ACM, 1985 — [DOI](https://doi.org/10.1145/2786.2793)
+- **[Foundational]** Z. Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Foundational]** G. Xiao, Y. Tian, B. Chen, S. Han, M. Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Y. Li et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS, 2024. — [arXiv:2404.14469](https://arxiv.org/abs/2404.14469) — [DOI](https://doi.org/10.52202/079017-0722)
+- **[SOTA]** Z. Cai et al. *PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling.* 2024. — [arXiv:2406.02069](https://arxiv.org/abs/2406.02069)
+- **[SOTA]** J. Tang et al. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML, 2024. — [arXiv:2406.10774](https://arxiv.org/abs/2406.10774)
+- **[SOTA]** G. Xiao et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR, 2025. — [arXiv:2410.10819](https://arxiv.org/abs/2410.10819)
+- **[Evaluation]** C.-P. Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** J. Yuan et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP, 2024. — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Related]** S. Jelassi et al. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Related]** A. Devoto et al. *A Simple and Effective $L_2$ Norm-Based Strategy for KV Cache Compression.* EMNLP, 2024. — [arXiv:2406.11430](https://arxiv.org/abs/2406.11430) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1027)
+- **[SOTA]** Jingyang Yuan, Huazuo Gao, et al.. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1126)
+- **[SOTA]** Huiqiang Jiang, Yucheng Li, et al.. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* 2024. — [DOI](https://doi.org/10.52202/079017-1663)
 
 ## 10. Worked Example
 

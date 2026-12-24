@@ -4,10 +4,11 @@ title: "Reproducibility of Served Model Outputs Across Hardware"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reproducibility of Served Model Outputs Across Hardware
@@ -90,6 +91,8 @@ The specific obstruction is **confounded measurement compounded by absent ground
 - Compliance pressure. EU AI Act model-documentation duties and financial/medical audit requirements push toward "same input, same output, re-runnable years later", which cross-hardware drift breaks *(frontier — verify)*.
 - Numerical-analysis side: reproducible BLAS (ReproBLAS lineage) has not been ported to transformer-shaped GEMMs at production throughput.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Antunes et al. (2024) on *Reproducibility, Replicability and Repeatability: A survey of reproducible research with a focus on high performance computing* ([DOI](https://doi.org/10.1016/j.cosrev.2024.100655)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** How much of cross-hardware divergence is reduction order versus everything else?
@@ -109,16 +112,17 @@ The specific obstruction is **confounded measurement compounded by absent ground
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. — summation error bounds $\gamma_n$, reduction-order sensitivity.
-- **[Foundational]** David Goldberg. *What Every Computer Scientist Should Know About Floating-Point Arithmetic.* ACM Computing Surveys, 1991.
-- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, 2025. — batch-invariant kernels; Qwen3-235B temperature-0 experiment.
-- **[SOTA]** James Demmel and Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013.
-- **[SOTA]** Sylvain Collange, David Defour, Stef Graillat, Roman Iakymchuk. *Numerical reproducibility for the parallel reduction on multi- and many-core architectures.* Parallel Computing, 2015.
-- **[Empirical]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022.
-- **[Empirical]** Hung Viet Pham et al. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE, 2020.
-- **[Empirical]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
+- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. — summation error bounds $\gamma_n$, reduction-order sensitivity — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[Foundational]** David Goldberg. *What Every Computer Scientist Should Know About Floating-Point Arithmetic.* ACM Computing Surveys, 1991 — [DOI](https://doi.org/10.1145/103162.103163)
+- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, 2025. — batch-invariant kernels; Qwen3-235B temperature-0 experiment — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[SOTA]** James Demmel and Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013 — [DOI](https://doi.org/10.1109/arith.2013.9)
+- **[SOTA]** Sylvain Collange, David Defour, Stef Graillat, Roman Iakymchuk. *Numerical reproducibility for the parallel reduction on multi- and many-core architectures.* Parallel Computing, 2015 — [DOI](https://doi.org/10.1016/j.parco.2015.09.001)
+- **[Empirical]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022 — [arXiv:2106.11872](https://arxiv.org/abs/2106.11872)
+- **[Empirical]** Hung Viet Pham et al. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE, 2020 — [DOI](https://doi.org/10.1145/3324884.3416545)
+- **[Empirical]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
 - **[Context]** Nathan Whitehead and Alex Fit-Florea. *Precision & Performance: Floating Point and IEEE 754 Compliance for NVIDIA GPUs.* NVIDIA technical whitepaper, 2011.
-- **[Survey]** Odd Erik Gundersen and Sigbjørn Kjensmo. *State of the Art: Reproducibility in Artificial Intelligence.* AAAI, 2018.
+- **[Survey]** Odd Erik Gundersen and Sigbjørn Kjensmo. *State of the Art: Reproducibility in Artificial Intelligence.* AAAI, 2018 — [DOI](https://doi.org/10.1609/aaai.v32i1.11503)
+- **[SOTA]** Benjamin A. Antunes, David R.C. Hill. *Reproducibility, Replicability and Repeatability: A survey of reproducible research with a focus on high performance computing.* 2024. — [DOI](https://doi.org/10.1016/j.cosrev.2024.100655)
 
 ## 10. Worked Example
 

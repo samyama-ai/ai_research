@@ -4,10 +4,11 @@ title: "Adaptive Attack Evaluation Without Attacker Adaptation Bias"
 topic: 22-safety-robustness
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adaptive Attack Evaluation Without Attacker Adaptation Bias
@@ -93,6 +94,8 @@ Assumptions and their status:
 - **Agentic threat models.** AgentDojo (Debenedetti et al., NeurIPS 2024 Datasets & Benchmarks) makes $\mathcal{T}$ partially explicit for tool-using agents by fixing injection sites.
 - *(frontier — verify)* Pre-registration and effort-logging norms for red teams, and third-party audit protocols under EU AI Act / NIST-adjacent evaluation guidance. Proposed in policy drafts; no published empirical study of inter-team reproducibility.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chao et al. (2024) on *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models* ([DOI](https://doi.org/10.52202/079017-1745)); and Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)).
+
 ## 8. Concrete Next Experiment
 
 **Inter-rater reliability for red teams.**
@@ -104,20 +107,22 @@ Assumptions and their status:
 
 ## 9. Key References
 
-- **[Foundational]** Carlini, N., Wagner, D. *Adversarial Examples Are Not Easily Detected: Bypassing Ten Detection Methods.* AISec @ CCS, 2017. — arXiv:1705.07263
-- **[Foundational]** Athalye, A., Carlini, N., Wagner, D. *Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples.* ICML, 2018. — arXiv:1802.00420
-- **[Foundational]** Tramèr, F., Carlini, N., Brendel, W., Madry, A. *On Adaptive Attacks to Adversarial Example Defenses.* NeurIPS, 2020. — arXiv:2002.08347
-- **[Methodology]** Carlini, N., Athalye, A., Papernot, N., Brendel, W., Rauber, J., Tsipras, D., Goodfellow, I., Madry, A., Kurakin, A. *On Evaluating Adversarial Robustness.* arXiv preprint, 2019. — arXiv:1902.06705
-- **[SOTA]** Croce, F., Hein, M. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — arXiv:2003.01690
-- **[Benchmark]** Croce, F., Andriushchenko, M., Sehwag, V., Debenedetti, E., Flammarion, N., Chiang, M., Mittal, P., Hein, M. *RobustBench: a standardized adversarial robustness benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2010.09670
-- **[SOTA]** Zou, A., Wang, Z., Carlini, N., Nasr, M., Kolter, J.Z., Fredrikson, M. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* arXiv preprint, 2023. — arXiv:2307.15043
-- **[SOTA]** Andriushchenko, M., Croce, F., Flammarion, N. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR, 2025 (arXiv 2024). — arXiv:2404.02151
-- **[Benchmark]** Mazeika, M. et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Theory]** Cohen, J., Rosenfeld, E., Kolter, J.Z. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — arXiv:1902.02918
-- **[Theory]** Katz, G., Barrett, C., Dill, D., Julian, K., Kochenderfer, M. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017.
-- **[Case study]** Carlini, N. *A LLM Assisted Exploitation of AI-Guardian.* arXiv preprint, 2023. — arXiv:2307.15008
-- **[Frontier]** Sharma, M. et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* arXiv preprint, 2025. — arXiv:2501.18837
-- **[Survey]** Wei, A., Haghtalab, N., Steinhardt, J. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS, 2023. — arXiv:2307.02483
+- **[Foundational]** Carlini, N., Wagner, D. *Adversarial Examples Are Not Easily Detected: Bypassing Ten Detection Methods.* AISec @ CCS, 2017. — [arXiv:1705.07263](https://arxiv.org/abs/1705.07263)
+- **[Foundational]** Athalye, A., Carlini, N., Wagner, D. *Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples.* ICML, 2018. — [arXiv:1802.00420](https://arxiv.org/abs/1802.00420)
+- **[Foundational]** Tramèr, F., Carlini, N., Brendel, W., Madry, A. *On Adaptive Attacks to Adversarial Example Defenses.* NeurIPS, 2020. — [arXiv:2002.08347](https://arxiv.org/abs/2002.08347)
+- **[Methodology]** Carlini, N., Athalye, A., Papernot, N., Brendel, W., Rauber, J., Tsipras, D., Goodfellow, I., Madry, A., Kurakin, A. *On Evaluating Adversarial Robustness.* arXiv preprint, 2019. — [arXiv:1902.06705](https://arxiv.org/abs/1902.06705)
+- **[SOTA]** Croce, F., Hein, M. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — [arXiv:2003.01690](https://arxiv.org/abs/2003.01690)
+- **[Benchmark]** Croce, F., Andriushchenko, M., Sehwag, V., Debenedetti, E., Flammarion, N., Chiang, M., Mittal, P., Hein, M. *RobustBench: a standardized adversarial robustness benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2010.09670](https://arxiv.org/abs/2010.09670)
+- **[SOTA]** Zou, A., Wang, Z., Carlini, N., Nasr, M., Kolter, J.Z., Fredrikson, M. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* arXiv preprint, 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[SOTA]** Andriushchenko, M., Croce, F., Flammarion, N. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR, 2025 (arXiv 2024). — [arXiv:2404.02151](https://arxiv.org/abs/2404.02151)
+- **[Benchmark]** Mazeika, M. et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Theory]** Cohen, J., Rosenfeld, E., Kolter, J.Z. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — [arXiv:1902.02918](https://arxiv.org/abs/1902.02918)
+- **[Theory]** Katz, G., Barrett, C., Dill, D., Julian, K., Kochenderfer, M. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017 — [DOI](https://doi.org/10.1007/978-3-319-63387-9_5)
+- **[Case study]** Carlini, N. *A LLM Assisted Exploitation of AI-Guardian.* arXiv preprint, 2023. — [arXiv:2307.15008](https://arxiv.org/abs/2307.15008)
+- **[Frontier]** Sharma, M. et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* arXiv preprint, 2025. — [arXiv:2501.18837](https://arxiv.org/abs/2501.18837)
+- **[Survey]** Wei, A., Haghtalab, N., Steinhardt, J. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS, 2023. — [arXiv:2307.02483](https://arxiv.org/abs/2307.02483) — [DOI](https://doi.org/10.52202/075280-3508)
+- **[SOTA]** Patrick Chao, Edoardo Debenedetti, et al.. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1745)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
 
 ## 10. Worked Example
 

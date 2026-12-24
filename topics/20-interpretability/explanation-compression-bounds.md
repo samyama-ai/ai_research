@@ -4,10 +4,11 @@ title: "Compression Bounds on Human-Understandable Explanations"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compression Bounds on Human-Understandable Explanations
@@ -107,6 +108,8 @@ Compute is not the obstruction. Human subjects and definitions are.
 - **Mechanistic-interpretability agenda papers** (Sharkey et al., *Open Problems in Mechanistic Interpretability*, 2025) name explanation size and human bandwidth as an open axis without formalising it *(frontier — verify)*.
 - **Predictive $\mathcal{V}$-information / MDL evaluation** applied to explanation quality rather than probe quality — early, scattered *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lyu et al. (2024) on *Towards Faithful Model Explanation in NLP: A Survey* ([DOI](https://doi.org/10.1162/coli_a_00511)).
+
 ## 8. Concrete Next Experiment
 
 **Trace one human rate–distortion curve.**
@@ -119,19 +122,20 @@ Compute is not the obstruction. Human subjects and definitions are.
 ## 9. Key References
 
 - **[Foundational]** George A. Miller. *The Magical Number Seven, Plus or Minus Two.* Psychological Review, 1956.
-- **[Foundational]** Nelson Cowan. *The Magical Number 4 in Short-Term Memory: A Reconsideration of Mental Storage Capacity.* Behavioral and Brain Sciences, 2001.
-- **[Foundational]** Peter Grünwald. *The Minimum Description Length Principle.* MIT Press, 2007.
-- **[Theory SOTA]** Stephan Wäldchen, Jan Macdonald, Sascha Hauch, Gitta Kutyniok. *The Computational Complexity of Understanding Binary Classifier Decisions.* JAIR, 2021.
-- **[Theory SOTA]** Pablo Barceló, Mikaël Monet, Jorge Pérez, Bernardo Subercaseaux. *Model Interpretability through the Lens of Computational Complexity.* NeurIPS, 2020.
-- **[SOTA]** Stefan Kolek, Duc Anh Nguyen, Ron Levie, Joan Bruna, Gitta Kutyniok. *A Rate-Distortion Framework for Explaining Black-box Model Decisions.* 2022.
-- **[Measurement]** Elena Voita, Ivan Titov. *Information-Theoretic Probing with Minimum Description Length.* EMNLP, 2020.
-- **[Measurement]** Yilun Xu, Shengjia Zhao, Jiaming Song, Russell Stefanek, Stefano Ermon. *A Theory of Usable Information Under Computational Constraints.* ICLR, 2020.
-- **[Empirical]** Forough Poursabzi-Sangdeh, Daniel G. Goldstein, Jake M. Hofman, Jennifer Wortman Vaughan, Hanna Wallach. *Manipulating and Measuring Model Interpretability.* CHI, 2021.
-- **[Empirical]** Isaac Lage, Emily Chen, Jeffrey He, Menaka Narayanan, Been Kim, Sam Gershman, Finale Doshi-Velez. *Human Evaluation of Models Built for Interpretability.* HCOMP, 2019.
-- **[Empirical]** Peter Hase, Mohit Bansal. *Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?* ACL, 2020.
-- **[Empirical]** Grégoire Delétang et al. *Language Modeling Is Compression.* ICLR, 2024.
-- **[Position]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020.
-- **[Survey]** Lee Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025.
+- **[Foundational]** Nelson Cowan. *The Magical Number 4 in Short-Term Memory: A Reconsideration of Mental Storage Capacity.* Behavioral and Brain Sciences, 2001 — [DOI](https://doi.org/10.1017/s0140525x01003922)
+- **[Foundational]** Peter Grünwald. *The Minimum Description Length Principle.* MIT Press, 2007 — [DOI](https://doi.org/10.7551/mitpress/4643.001.0001)
+- **[Theory SOTA]** Stephan Wäldchen, Jan Macdonald, Sascha Hauch, Gitta Kutyniok. *The Computational Complexity of Understanding Binary Classifier Decisions.* JAIR, 2021 — [DOI](https://doi.org/10.1613/jair.1.12359)
+- **[Theory SOTA]** Pablo Barceló, Mikaël Monet, Jorge Pérez, Bernardo Subercaseaux. *Model Interpretability through the Lens of Computational Complexity.* NeurIPS, 2020 — [arXiv:2010.12265](https://arxiv.org/abs/2010.12265)
+- **[SOTA]** Stefan Kolek, Duc Anh Nguyen, Ron Levie, Joan Bruna, Gitta Kutyniok. *A Rate-Distortion Framework for Explaining Black-box Model Decisions.* 2022 — [DOI](https://doi.org/10.1007/978-3-031-04083-2_6)
+- **[Measurement]** Elena Voita, Ivan Titov. *Information-Theoretic Probing with Minimum Description Length.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.14)
+- **[Measurement]** Yilun Xu, Shengjia Zhao, Jiaming Song, Russell Stefanek, Stefano Ermon. *A Theory of Usable Information Under Computational Constraints.* ICLR, 2020 — [arXiv:2002.10689](https://arxiv.org/abs/2002.10689)
+- **[Empirical]** Forough Poursabzi-Sangdeh, Daniel G. Goldstein, Jake M. Hofman, Jennifer Wortman Vaughan, Hanna Wallach. *Manipulating and Measuring Model Interpretability.* CHI, 2021 — [DOI](https://doi.org/10.1145/3411764.3445315)
+- **[Empirical]** Isaac Lage, Emily Chen, Jeffrey He, Menaka Narayanan, Been Kim, Sam Gershman, Finale Doshi-Velez. *Human Evaluation of Models Built for Interpretability.* HCOMP, 2019 — [DOI](https://doi.org/10.1609/hcomp.v7i1.5280)
+- **[Empirical]** Peter Hase, Mohit Bansal. *Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.491)
+- **[Empirical]** Grégoire Delétang et al. *Language Modeling Is Compression.* ICLR, 2024 — [arXiv:2309.10668](https://arxiv.org/abs/2309.10668)
+- **[Position]** Alon Jacovi, Yoav Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Survey]** Lee Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025 — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[SOTA]** Qing Lyu, Marianna Apidianaki, Chris Callison-Burch. *Towards Faithful Model Explanation in NLP: A Survey.* 2024. — [DOI](https://doi.org/10.1162/coli_a_00511)
 
 ## 10. Worked Example
 

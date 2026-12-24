@@ -4,10 +4,11 @@ title: "Emergent Capability Onset Prediction From Internals"
 topic: 20-interpretability
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Emergent Capability Onset Prediction From Internals
@@ -111,6 +112,8 @@ Three named obstructions.
 - **Predictive-evaluation methods.** Berkeley (Snell et al.) on emergence laws; Stanford (Hashimoto group) on observational scaling; Tsinghua/ModelBest on PassUntil-style high-resolution scoring.
 - **Developmental interpretability.** Timaeus and collaborators use the local learning coefficient (a singular-learning-theory estimate of effective parameter count) to detect developmental stages; Hoogland et al. report stagewise structure in small transformers. Whether it *forecasts* rather than *labels* stages is unresolved *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Blind onset forecast on Pythia, one dex forward.**
@@ -123,19 +126,20 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Wei, J. et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — arXiv:2206.07682
-- **[Foundational]** Olsson, C. et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[SOTA]** Schaeffer, R., Miranda, B., Koyejo, S. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[SOTA]** Hu, S. et al. *Predicting Emergent Abilities with Infinite Resolution.* ICLR, 2024. — arXiv:2310.03262
-- **[SOTA]** Snell, C., Kostrikov, I., Su, Y., Yang, M., Levine, S. *Predicting Emergent Capabilities by Finetuning.* 2024. — arXiv:2411.16035
-- **[SOTA]** Ruan, Y., Maddison, C. J., Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* ICML, 2024. — arXiv:2405.10938
-- **[Theory]** Barak, B., Edelman, B. L., Goel, S., Kakade, S., Malach, E., Zhang, C. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS, 2022. — arXiv:2207.08799
-- **[Theory]** Nanda, N., Chan, L., Lieberum, T., Smith, J., Steinhardt, J. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR, 2023. — arXiv:2301.05217
-- **[Theory]** Arora, S., Goyal, A. *A Theory for Emergence of Complex Skills in Language Models.* 2023. — arXiv:2307.15936
-- **[Substrate]** Biderman, S. et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — arXiv:2304.01373
-- **[Methods]** Templeton, A. et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, Anthropic, 2024.
-- **[Survey/Contra]** Lu, S., Bigoulaeva, I., Sachdeva, R., Tayyar Madabushi, H., Gurevych, I. *Are Emergent Abilities in Large Language Models just In-Context Learning?* ACL, 2024. — arXiv:2309.01809
-- **[Scaling]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
+- **[Foundational]** Wei, J. et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — [arXiv:2206.07682](https://arxiv.org/abs/2206.07682)
+- **[Foundational]** Olsson, C. et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[SOTA]** Schaeffer, R., Miranda, B., Koyejo, S. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[SOTA]** Hu, S. et al. *Predicting Emergent Abilities with Infinite Resolution.* ICLR, 2024. — [arXiv:2310.03262](https://arxiv.org/abs/2310.03262)
+- **[SOTA]** Snell, C., Kostrikov, I., Su, Y., Yang, M., Levine, S. *Predicting Emergent Capabilities by Finetuning.* 2024. — [arXiv:2411.16035](https://arxiv.org/abs/2411.16035)
+- **[SOTA]** Ruan, Y., Maddison, C. J., Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* ICML, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[Theory]** Barak, B., Edelman, B. L., Goel, S., Kakade, S., Malach, E., Zhang, C. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS, 2022. — [arXiv:2207.08799](https://arxiv.org/abs/2207.08799) — [DOI](https://doi.org/10.52202/068431-1581)
+- **[Theory]** Nanda, N., Chan, L., Lieberum, T., Smith, J., Steinhardt, J. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR, 2023. — [arXiv:2301.05217](https://arxiv.org/abs/2301.05217)
+- **[Theory]** Arora, S., Goyal, A. *A Theory for Emergence of Complex Skills in Language Models.* 2023. — [arXiv:2307.15936](https://arxiv.org/abs/2307.15936)
+- **[Substrate]** Biderman, S. et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Methods]** Templeton, A. et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, Anthropic, 2024 — [arXiv:2605.29358](https://arxiv.org/abs/2605.29358)
+- **[Survey/Contra]** Lu, S., Bigoulaeva, I., Sachdeva, R., Tayyar Madabushi, H., Gurevych, I. *Are Emergent Abilities in Large Language Models just In-Context Learning?* ACL, 2024. — [arXiv:2309.01809](https://arxiv.org/abs/2309.01809)
+- **[Scaling]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

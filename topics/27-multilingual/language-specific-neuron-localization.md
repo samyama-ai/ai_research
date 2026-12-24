@@ -4,10 +4,11 @@ title: "Language Neuron Localization and Ablation"
 topic: 27-multilingual
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Language Neuron Localization and Ablation
@@ -102,6 +103,8 @@ Compute is *not* the obstruction: the whole protocol is forward passes.
 - **Causal-mediation framing.** The mediator-choice survey (Mueller et al., 2024) is pushing the field toward path patching over correlational selection.
 - **Safety transfer.** Whether safety behavior is mediated by English-specific units, explaining cross-lingual jailbreaks. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does language-neuron localization survive a matched control and a script confound?
@@ -118,17 +121,18 @@ Compute is *not* the obstruction: the whole protocol is forward passes.
 
 ## 9. Key References
 
-- **[Foundational]** Bau, Belinkov, Sajjad, Durrani, Dalvi, Glass. *Identifying and Controlling Important Neurons in Neural Machine Translation.* ICLR 2019. — arXiv:1811.01157
-- **[Foundational]** Dai, Dong, Hao, Sui, Chang, Wei. *Knowledge Neurons in Pretrained Transformers.* ACL 2022. — arXiv:2104.08696
-- **[Method]** Gurnee, Nanda, Pauly, Harvey, Troitskii, Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR 2023. — arXiv:2305.01610
-- **[SOTA]** Tang, Wang, Guo, Yang, Wang, Xu, Huang, Zhu, Chen. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024.
-- **[SOTA]** Kojima, Okanohara, Iwasawa, Matsuo, et al. *On the Multilingual Ability of Decoder-based Pre-trained Language Models: Finding and Controlling Language-Specific Neurons.* NAACL 2024.
-- **[SOTA]** Zhang, Li, Wang, Zhou, et al. *Unveiling Linguistic Regions in Large Language Models.* ACL 2024.
-- **[Context]** Wendler, Veselovsky, Monea, West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024.
-- **[Context]** Brinkmann, Wendler, Bartelt, Beckh, et al. *Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages.* NAACL 2025.
-- **[Caution]** Antverg, Belinkov. *On the Pitfalls of Analyzing Individual Neurons in Language Models.* ICLR 2022. — arXiv:2110.07483
-- **[Caution]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022.
-- **[Survey]** Mueller, Brinkmann, Li, Marks, et al. *The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpretability.* 2024. — arXiv:2408.01416
+- **[Foundational]** Bau, Belinkov, Sajjad, Durrani, Dalvi, Glass. *Identifying and Controlling Important Neurons in Neural Machine Translation.* ICLR 2019. — [arXiv:1811.01157](https://arxiv.org/abs/1811.01157)
+- **[Foundational]** Dai, Dong, Hao, Sui, Chang, Wei. *Knowledge Neurons in Pretrained Transformers.* ACL 2022. — [arXiv:2104.08696](https://arxiv.org/abs/2104.08696)
+- **[Method]** Gurnee, Nanda, Pauly, Harvey, Troitskii, Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR 2023. — [arXiv:2305.01610](https://arxiv.org/abs/2305.01610)
+- **[SOTA]** Tang, Wang, Guo, Yang, Wang, Xu, Huang, Zhu, Chen. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024 — [arXiv:2402.16438](https://arxiv.org/abs/2402.16438)
+- **[SOTA]** Kojima, Okanohara, Iwasawa, Matsuo, et al. *On the Multilingual Ability of Decoder-based Pre-trained Language Models: Finding and Controlling Language-Specific Neurons.* NAACL 2024 — [arXiv:2404.02431](https://arxiv.org/abs/2404.02431)
+- **[SOTA]** Zhang, Li, Wang, Zhou, et al. *Unveiling Linguistic Regions in Large Language Models.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.338)
+- **[Context]** Wendler, Veselovsky, Monea, West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Context]** Brinkmann, Wendler, Bartelt, Beckh, et al. *Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages.* NAACL 2025 — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.312)
+- **[Caution]** Antverg, Belinkov. *On the Pitfalls of Analyzing Individual Neurons in Language Models.* ICLR 2022. — [arXiv:2110.07483](https://arxiv.org/abs/2110.07483)
+- **[Caution]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[Survey]** Mueller, Brinkmann, Li, Marks, et al. *The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpretability.* 2024. — [arXiv:2408.01416](https://arxiv.org/abs/2408.01416)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

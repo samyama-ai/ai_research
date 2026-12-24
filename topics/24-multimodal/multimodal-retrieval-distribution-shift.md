@@ -4,10 +4,11 @@ title: "Robustness of Multimodal Retrieval to Distribution Shift"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Robustness of Multimodal Retrieval to Distribution Shift
@@ -113,19 +114,19 @@ Second-order: the ID/OOD split is not clean. Web-scale pretraining corpora overl
 
 ## 9. Key References
 
-- **[Foundational]** Alec Radford, Jong Wook Kim, Chris Hallacy, et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
-- **[Foundational]** Rohan Taori, Achal Dave, Vaishaal Shankar, Nicholas Carlini, Benjamin Recht, Ludwig Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — arXiv:2007.00644
-- **[Foundational]** John Miller, Rohan Taori, Aditi Raghunathan, et al. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — arXiv:2107.04649
-- **[SOTA]** Alex Fang, Gabriel Ilharco, Mitchell Wortsman, Yuhao Wan, Vaishaal Shankar, Achal Dave, Ludwig Schmidt. *Data Determines Distributional Robustness in Contrastive Language Image Pre-training (CLIP).* ICML, 2022. — arXiv:2205.01397
-- **[SOTA]** Thao Nguyen, Gabriel Ilharco, Mitchell Wortsman, Sewoong Oh, Ludwig Schmidt. *Quality Not Quantity: On the Interaction between Dataset Design and Robustness of CLIP.* NeurIPS, 2022. — arXiv:2208.05516
-- **[SOTA]** Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang, et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2304.14108
-- **[SOTA]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV, 2023. — arXiv:2303.15343
-- **[Benchmark]** Jielin Qiu, Yi Zhu, Xingjian Shi, et al. *Benchmarking Robustness of Multimodal Image-Text Models under Distribution Shift.* Journal of Data-centric Machine Learning Research, 2023.
-- **[Benchmark]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Benchmark]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023.
-- **[Correction]** Cheng-Yu Hsieh, Jieyu Zhang, Zixian Ma, Aniruddha Kembhavi, Ranjay Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS Datasets & Benchmarks, 2023.
-- **[Analysis]** Prasanna Mayilvahanan, Thaddäus Wiedemer, Evgenia Rusak, Matthias Bethge, Wieland Brendel. *Does CLIP's Generalization Performance Mainly Stem from High Train-Test Similarity?* ICLR, 2024.
-- **[Survey/Systems]** Cong Wei, Yang Chen, Haonan Chen, Hexiang Hu, Ge Zhang, Jie Fu, Alan Ritter, Wenhu Chen. *UniIR: Training and Benchmarking Universal Multimodal Information Retrievers.* ECCV, 2024.
+- **[Foundational]** Alec Radford, Jong Wook Kim, Chris Hallacy, et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Foundational]** Rohan Taori, Achal Dave, Vaishaal Shankar, Nicholas Carlini, Benjamin Recht, Ludwig Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — [arXiv:2007.00644](https://arxiv.org/abs/2007.00644)
+- **[Foundational]** John Miller, Rohan Taori, Aditi Raghunathan, et al. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — [arXiv:2107.04649](https://arxiv.org/abs/2107.04649)
+- **[SOTA]** Alex Fang, Gabriel Ilharco, Mitchell Wortsman, Yuhao Wan, Vaishaal Shankar, Achal Dave, Ludwig Schmidt. *Data Determines Distributional Robustness in Contrastive Language Image Pre-training (CLIP).* ICML, 2022. — [arXiv:2205.01397](https://arxiv.org/abs/2205.01397)
+- **[SOTA]** Thao Nguyen, Gabriel Ilharco, Mitchell Wortsman, Sewoong Oh, Ludwig Schmidt. *Quality Not Quantity: On the Interaction between Dataset Design and Robustness of CLIP.* NeurIPS, 2022. — [arXiv:2208.05516](https://arxiv.org/abs/2208.05516) — [DOI](https://doi.org/10.52202/068431-1559)
+- **[SOTA]** Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang, et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[SOTA]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV, 2023. — [arXiv:2303.15343](https://arxiv.org/abs/2303.15343) — [DOI](https://doi.org/10.1109/iccv51070.2023.01100)
+- **[Benchmark]** Jielin Qiu, Yi Zhu, Xingjian Shi, et al. *Benchmarking Robustness of Multimodal Image-Text Models under Distribution Shift.* Journal of Data-centric Machine Learning Research, 2023 — [arXiv:2212.08044](https://arxiv.org/abs/2212.08044)
+- **[Benchmark]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Benchmark]** Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri, Dan Jurafsky, James Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023 — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[Correction]** Cheng-Yu Hsieh, Jieyu Zhang, Zixian Ma, Aniruddha Kembhavi, Ranjay Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-1355)
+- **[Analysis]** Prasanna Mayilvahanan, Thaddäus Wiedemer, Evgenia Rusak, Matthias Bethge, Wieland Brendel. *Does CLIP's Generalization Performance Mainly Stem from High Train-Test Similarity?* ICLR, 2024 — [arXiv:2310.09562](https://arxiv.org/abs/2310.09562)
+- **[Survey/Systems]** Cong Wei, Yang Chen, Haonan Chen, Hexiang Hu, Ge Zhang, Jie Fu, Alan Ritter, Wenhu Chen. *UniIR: Training and Benchmarking Universal Multimodal Information Retrievers.* ECCV, 2024 — [DOI](https://doi.org/10.1007/978-3-031-73021-4_23)
 
 ## 10. Worked Example
 

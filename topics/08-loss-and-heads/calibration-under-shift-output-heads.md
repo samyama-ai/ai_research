@@ -4,10 +4,11 @@ title: "Calibration Under Distribution Shift for Deep Heads"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Under Distribution Shift for Deep Heads
@@ -119,21 +120,21 @@ Compute is not the binding constraint here — a full ImageNet-C sweep is a few 
 
 ## 9. Key References
 
-- **[Foundational]** Guo, Pleiss, Sun & Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Ovadia, Fertig, Ren, Nado, Sculley, Nowozin, Dillon, Lakshminarayanan & Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Foundational]** Ben-David, Blitzer, Crammer, Kulesza, Pereira & Vaughan. *A Theory of Learning from Different Domains.* Machine Learning, 79(1–2), 2010.
-- **[SOTA/Theory]** Barber, Candès, Ramdas & Tibshirani. *Conformal Prediction Beyond Exchangeability.* Annals of Statistics, 2023.
-- **[SOTA/Theory]** Tibshirani, Foygel Barber, Candès & Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019.
-- **[Theory]** Gupta & Ramdas. *Distribution-free Binary Classification: Prediction Sets, Confidence Intervals and Calibration.* NeurIPS, 2020.
-- **[Theory]** Kumar, Liang & Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019.
-- **[Measurement]** Nixon, Dusenberry, Zhang, Jerfel & Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019.
-- **[Measurement]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll & Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019.
-- **[SOTA/Empirical]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran & Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021.
-- **[Method]** Mukhoti, Kulharia, Sanyal, Golodetz, Torr & Dokania. *Calibrating Deep Neural Networks using Focal Loss.* NeurIPS, 2020.
-- **[Method]** Yu, Bates, Ma & Jordan. *Robust Calibration with Multi-domain Temperature Scaling.* NeurIPS, 2022.
-- **[Method]** Lipton, Wang & Smola. *Detecting and Correcting for Label Shift with Black Box Predictors.* ICML, 2018.
-- **[LLM]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Survey]** Gawlikowski et al. *A Survey of Uncertainty in Deep Neural Networks.* Artificial Intelligence Review, 2023.
+- **[Foundational]** Guo, Pleiss, Sun & Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Ovadia, Fertig, Ren, Nado, Sculley, Nowozin, Dillon, Lakshminarayanan & Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Foundational]** Ben-David, Blitzer, Crammer, Kulesza, Pereira & Vaughan. *A Theory of Learning from Different Domains.* Machine Learning, 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
+- **[SOTA/Theory]** Barber, Candès, Ramdas & Tibshirani. *Conformal Prediction Beyond Exchangeability.* Annals of Statistics, 2023 — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[SOTA/Theory]** Tibshirani, Foygel Barber, Candès & Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019 — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[Theory]** Gupta & Ramdas. *Distribution-free Binary Classification: Prediction Sets, Confidence Intervals and Calibration.* NeurIPS, 2020 — [arXiv:2006.10564](https://arxiv.org/abs/2006.10564)
+- **[Theory]** Kumar, Liang & Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019 — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Measurement]** Nixon, Dusenberry, Zhang, Jerfel & Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019 — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[Measurement]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll & Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[SOTA/Empirical]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran & Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021 — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[Method]** Mukhoti, Kulharia, Sanyal, Golodetz, Torr & Dokania. *Calibrating Deep Neural Networks using Focal Loss.* NeurIPS, 2020 — [arXiv:2002.09437](https://arxiv.org/abs/2002.09437)
+- **[Method]** Yu, Bates, Ma & Jordan. *Robust Calibration with Multi-domain Temperature Scaling.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1995)
+- **[Method]** Lipton, Wang & Smola. *Detecting and Correcting for Label Shift with Black Box Predictors.* ICML, 2018 — [arXiv:1802.03916](https://arxiv.org/abs/1802.03916)
+- **[LLM]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Survey]** Gawlikowski et al. *A Survey of Uncertainty in Deep Neural Networks.* Artificial Intelligence Review, 2023 — [DOI](https://doi.org/10.1007/s10462-023-10562-9)
 
 ## 10. Worked Example
 

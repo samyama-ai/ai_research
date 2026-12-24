@@ -4,10 +4,11 @@ title: "Provable Byzantine Robustness for Large-Scale Nonconvex Training"
 topic: 31-distributed-training
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Byzantine Robustness for Large-Scale Nonconvex Training
@@ -89,6 +90,8 @@ A second obstruction is **confounded measurement**: the quantity that decides wh
 - **Verified/attested execution** as an alternative to statistical robustness: TEEs on accelerators shift the threat model from "arbitrary vector" to "crash fault", which linear all-reduce already tolerates *(frontier — verify)*.
 - **Silent-data-corruption studies** from hyperscalers (Meta, Google) motivating the intermittent-fault model rather than the static-adversary model.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *Federated Learning for Generalization, Robustness, Fairness: A Survey and Benchmark* ([DOI](https://doi.org/10.1109/tpami.2024.3418862)); and Liu et al. (2024) on *Recent advances on federated learning: A systematic survey* ([DOI](https://doi.org/10.1016/j.neucom.2024.128019)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain a 1.4B-parameter decoder-only transformer, 30B tokens, $n = 64$ data-parallel workers, domain-sharded data (not IID). Roughly 3,000 A100-hours per arm; five arms is affordable at a university cluster.
@@ -107,20 +110,22 @@ A second obstruction is **confounded measurement**: the quantity that decides wh
 ## 9. Key References
 
 - **[Foundational]** P. Blanchard, E. M. El Mhamdi, R. Guerraoui, J. Stainer. *Machine Learning with Adversaries: Byzantine Tolerant Gradient Descent.* NeurIPS, 2017.
-- **[Foundational]** D. Yin, Y. Chen, K. Ramchandran, P. Bartlett. *Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates.* ICML, 2018. — arXiv:1803.01498
-- **[Foundational]** Y. Chen, L. Su, J. Xu. *Distributed Statistical Machine Learning in Adversarial Settings: Byzantine Gradient Descent.* POMACS, 2017.
+- **[Foundational]** D. Yin, Y. Chen, K. Ramchandran, P. Bartlett. *Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates.* ICML, 2018. — [arXiv:1803.01498](https://arxiv.org/abs/1803.01498)
+- **[Foundational]** Y. Chen, L. Su, J. Xu. *Distributed Statistical Machine Learning in Adversarial Settings: Byzantine Gradient Descent.* POMACS, 2017 — [arXiv:1705.05491](https://arxiv.org/abs/1705.05491)
 - **[Attack]** G. Baruch, M. Baruch, Y. Goldberg. *A Little Is Enough: Circumventing Defenses For Distributed Learning.* NeurIPS, 2019.
-- **[Attack]** C. Xie, O. Koyejo, I. Gupta. *Fall of Empires: Breaking Byzantine-tolerant SGD by Inner Product Manipulation.* UAI, 2019.
-- **[Attack/Defense]** E. M. El Mhamdi, R. Guerraoui, S. Rouault. *The Hidden Vulnerability of Distributed Learning in Byzantium.* ICML, 2018.
-- **[SOTA]** S. P. Karimireddy, L. He, M. Jaggi. *Learning from History for Byzantine Robust Optimization.* ICML, 2021.
-- **[SOTA]** S. P. Karimireddy, L. He, M. Jaggi. *Byzantine-Robust Learning on Heterogeneous Datasets via Bucketing.* ICLR, 2022.
-- **[SOTA]** Z. Allen-Zhu, F. Ebrahimian, J. Li, D. Alistarh. *Byzantine-Resilient Non-Convex Stochastic Gradient Descent.* ICLR, 2021.
-- **[SOTA]** S. Farhadkhani, R. Guerraoui, N. Gupta, R. Pinot, J. Stephan. *Byzantine Machine Learning Made Easy by Resilient Averaging of Momentums.* ICML, 2022.
-- **[SOTA]** E. Gorbunov, S. Horváth, P. Richtárik, G. Gidel. *Variance Reduction Is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top.* ICLR, 2023.
-- **[Systems]** L. Chen, H. Wang, Z. Charles, D. Papailiopoulos. *DRACO: Byzantine-resilient Distributed Training via Redundant Gradients.* ICML, 2018.
-- **[Systems]** S. Rajput, H. Wang, Z. Charles, D. Papailiopoulos. *DETOX: A Redundancy-based Framework for Faster and More Robust Gradient Aggregation.* NeurIPS, 2019.
-- **[Systems]** K. Bonawitz et al. *Practical Secure Aggregation for Privacy-Preserving Machine Learning.* ACM CCS, 2017.
-- **[Survey]** P. Kairouz, H. B. McMahan et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in Machine Learning, 2021. — arXiv:1912.04977
+- **[Attack]** C. Xie, O. Koyejo, I. Gupta. *Fall of Empires: Breaking Byzantine-tolerant SGD by Inner Product Manipulation.* UAI, 2019 — [arXiv:1903.03936](https://arxiv.org/abs/1903.03936)
+- **[Attack/Defense]** E. M. El Mhamdi, R. Guerraoui, S. Rouault. *The Hidden Vulnerability of Distributed Learning in Byzantium.* ICML, 2018 — [arXiv:1802.07927](https://arxiv.org/abs/1802.07927)
+- **[SOTA]** S. P. Karimireddy, L. He, M. Jaggi. *Learning from History for Byzantine Robust Optimization.* ICML, 2021 — [arXiv:2012.10333](https://arxiv.org/abs/2012.10333)
+- **[SOTA]** S. P. Karimireddy, L. He, M. Jaggi. *Byzantine-Robust Learning on Heterogeneous Datasets via Bucketing.* ICLR, 2022 — [arXiv:2006.09365](https://arxiv.org/abs/2006.09365)
+- **[SOTA]** Z. Allen-Zhu, F. Ebrahimian, J. Li, D. Alistarh. *Byzantine-Resilient Non-Convex Stochastic Gradient Descent.* ICLR, 2021 — [arXiv:2012.14368](https://arxiv.org/abs/2012.14368)
+- **[SOTA]** S. Farhadkhani, R. Guerraoui, N. Gupta, R. Pinot, J. Stephan. *Byzantine Machine Learning Made Easy by Resilient Averaging of Momentums.* ICML, 2022 — [arXiv:2205.12173](https://arxiv.org/abs/2205.12173)
+- **[SOTA]** E. Gorbunov, S. Horváth, P. Richtárik, G. Gidel. *Variance Reduction Is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top.* ICLR, 2023 — [arXiv:2206.00529](https://arxiv.org/abs/2206.00529)
+- **[Systems]** L. Chen, H. Wang, Z. Charles, D. Papailiopoulos. *DRACO: Byzantine-resilient Distributed Training via Redundant Gradients.* ICML, 2018 — [arXiv:1803.09877](https://arxiv.org/abs/1803.09877)
+- **[Systems]** S. Rajput, H. Wang, Z. Charles, D. Papailiopoulos. *DETOX: A Redundancy-based Framework for Faster and More Robust Gradient Aggregation.* NeurIPS, 2019 — [arXiv:1907.12205](https://arxiv.org/abs/1907.12205)
+- **[Systems]** K. Bonawitz et al. *Practical Secure Aggregation for Privacy-Preserving Machine Learning.* ACM CCS, 2017 — [DOI](https://doi.org/10.1145/3133956.3133982)
+- **[Survey]** P. Kairouz, H. B. McMahan et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in Machine Learning, 2021. — [arXiv:1912.04977](https://arxiv.org/abs/1912.04977) — [DOI](https://doi.org/10.1561/2200000083)
+- **[SOTA]** Wenke Huang, Mang Ye, et al.. *Federated Learning for Generalization, Robustness, Fairness: A Survey and Benchmark.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3418862)
+- **[SOTA]** Bingyan Liu, Nuoyan Lv, et al.. *Recent advances on federated learning: A systematic survey.* 2024. — [DOI](https://doi.org/10.1016/j.neucom.2024.128019)
 
 ## 10. Worked Example
 

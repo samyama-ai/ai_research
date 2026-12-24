@@ -4,10 +4,11 @@ title: "CTC Conditional Independence Cost"
 topic: 25-speech-and-audio
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # CTC Conditional Independence Cost
@@ -107,18 +108,18 @@ Secondary readout: does arm 2 recover $\ge 80\%$ of $\delta$? If yes, in-encoder
 
 ## 9. Key References
 
-- **[Foundational]** Graves, Fernández, Gomez, Schmidhuber. *Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks.* ICML, 2006.
-- **[Foundational]** Graves. *Sequence Transduction with Recurrent Neural Networks.* ICML Workshop on Representation Learning, 2012. — arXiv:1211.3711
-- **[Theory]** Xiang, Ou. *CRF-based Single-stage Acoustic Modeling with CTC Topology.* ICASSP, 2019.
-- **[Theory]** Zeyer, Schlüter, Ney. *Why does CTC result in peaky behavior?* 2021. — arXiv:2105.14849
-- **[SOTA]** Nozaki, Komatsu. *Relaxing the Conditional Independence Assumption of CTC-based ASR by Conditioning on Intermediate Predictions.* Interspeech, 2021. — arXiv:2104.02724
-- **[SOTA]** Lee, Watanabe. *Intermediate Loss Regularization for CTC-based Speech Recognition.* ICASSP, 2021. — arXiv:2102.03216
-- **[SOTA]** Higuchi, Watanabe, Chen, Ogawa, Kobayashi. *Mask CTC: Non-Autoregressive End-to-End ASR with CTC and Mask Predict.* Interspeech, 2020. — arXiv:2005.08700
-- **[SOTA]** Chan, Saharia, Hinton, Norouzi, Jaitly. *Imputer: Sequence Modelling via Imputation and Dynamic Programming.* ICML, 2020. — arXiv:2002.08926
-- **[SOTA]** Baevski, Zhou, Mohamed, Auli. *wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations.* NeurIPS, 2020. — arXiv:2006.11477
-- **[Related]** Variani, Rybach, Allauzen, Riley. *Hybrid Autoregressive Transducer (HAT).* ICASSP, 2020. — arXiv:2003.07705
-- **[Survey]** Higuchi, Chen, Fujita, Inaguma, Komatsu, Lee, Nozaki, Wang, Watanabe. *A Comparative Study on Non-Autoregressive Modelings for Speech-to-Text Generation.* ASRU, 2021. — arXiv:2110.05249
-- **[Tutorial]** Hannun. *Sequence Modeling with CTC.* Distill, 2017.
+- **[Foundational]** Graves, Fernández, Gomez, Schmidhuber. *Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks.* ICML, 2006 — [DOI](https://doi.org/10.1145/1143844.1143891)
+- **[Foundational]** Graves. *Sequence Transduction with Recurrent Neural Networks.* ICML Workshop on Representation Learning, 2012. — [arXiv:1211.3711](https://arxiv.org/abs/1211.3711)
+- **[Theory]** Xiang, Ou. *CRF-based Single-stage Acoustic Modeling with CTC Topology.* ICASSP, 2019 — [DOI](https://doi.org/10.1109/icassp.2019.8682256)
+- **[Theory]** Zeyer, Schlüter, Ney. *Why does CTC result in peaky behavior?* 2021. — [arXiv:2105.14849](https://arxiv.org/abs/2105.14849)
+- **[SOTA]** Nozaki, Komatsu. *Relaxing the Conditional Independence Assumption of CTC-based ASR by Conditioning on Intermediate Predictions.* Interspeech, 2021. — [arXiv:2104.02724](https://arxiv.org/abs/2104.02724) — [DOI](https://doi.org/10.21437/interspeech.2021-911)
+- **[SOTA]** Lee, Watanabe. *Intermediate Loss Regularization for CTC-based Speech Recognition.* ICASSP, 2021. — [arXiv:2102.03216](https://arxiv.org/abs/2102.03216)
+- **[SOTA]** Higuchi, Watanabe, Chen, Ogawa, Kobayashi. *Mask CTC: Non-Autoregressive End-to-End ASR with CTC and Mask Predict.* Interspeech, 2020. — [arXiv:2005.08700](https://arxiv.org/abs/2005.08700) — [DOI](https://doi.org/10.21437/interspeech.2020-2404)
+- **[SOTA]** Chan, Saharia, Hinton, Norouzi, Jaitly. *Imputer: Sequence Modelling via Imputation and Dynamic Programming.* ICML, 2020. — [arXiv:2002.08926](https://arxiv.org/abs/2002.08926)
+- **[SOTA]** Baevski, Zhou, Mohamed, Auli. *wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations.* NeurIPS, 2020. — [arXiv:2006.11477](https://arxiv.org/abs/2006.11477) — [DOI](https://doi.org/10.4230/oasics.nines.2026.13)
+- **[Related]** Variani, Rybach, Allauzen, Riley. *Hybrid Autoregressive Transducer (HAT).* ICASSP, 2020. — [arXiv:2003.07705](https://arxiv.org/abs/2003.07705) — [DOI](https://doi.org/10.1109/icassp40776.2020.9053600)
+- **[Survey]** Higuchi, Chen, Fujita, Inaguma, Komatsu, Lee, Nozaki, Wang, Watanabe. *A Comparative Study on Non-Autoregressive Modelings for Speech-to-Text Generation.* ASRU, 2021. — [arXiv:2110.05249](https://arxiv.org/abs/2110.05249) — [DOI](https://doi.org/10.1109/asru51503.2021.9688157)
+- **[Tutorial]** Hannun. *Sequence Modeling with CTC.* Distill, 2017 — [DOI](https://doi.org/10.23915/distill.00008)
 
 ## 10. Worked Example
 

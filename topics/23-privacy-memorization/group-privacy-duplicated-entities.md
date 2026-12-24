@@ -4,10 +4,11 @@ title: "Group Privacy Degradation for Duplicated Entities"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Group Privacy Degradation for Duplicated Entities
@@ -113,21 +114,21 @@ Secondary number: $\alpha_{\text{para}}^{\text{DP}}$ from arm 3. If it is statis
 
 ## 9. Key References
 
-- **[Foundational]** Cynthia Dwork, Frank McSherry, Kobbi Nissim, Adam Smith. *Calibrating Noise to Sensitivity in Private Data Analysis.* TCC, 2006. — group privacy conversion.
-- **[Foundational]** Cynthia Dwork, Aaron Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014. — Theorem 2.2.
-- **[Foundational]** Daniel Kifer, Ashwin Machanavajjhala. *No Free Lunch in Data Privacy.* SIGMOD, 2011.
-- **[Foundational]** Mark Bun, Thomas Steinke. *Concentrated Differential Privacy: Simplifications, Extensions, and Lower Bounds.* TCC, 2016. — $k^2\rho$ group bound.
-- **[Foundational]** Shiva Kasiviswanathan, Adam Smith. *On the 'Semantics' of Differential Privacy: A Bayesian Formulation.* Journal of Privacy and Confidentiality, 2014.
-- **[SOTA]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022.
-- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023.
-- **[SOTA]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023.
-- **[SOTA]** Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023.
-- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022.
-- **[SOTA]** H. Brendan McMahan, Daniel Ramage, Kunal Talwar, Li Zhang. *Learning Differentially Private Recurrent Language Models.* ICLR, 2018.
-- **[Position]** Hannah Brown, Katherine Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *What Does it Mean for a Language Model to Preserve Privacy?* FAccT, 2022.
-- **[Negative result]** Daphne Ippolito, Florian Tramèr, Milad Nasr, Chiyuan Zhang, Matthew Jagielski, Katherine Lee, Christopher Choquette-Choo, Nicholas Carlini. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023.
-- **[Negative result]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024.
-- **[Survey]** Natalia Ponomareva, Hussein Hazimeh, Alex Kurakin, Zheng Xu, Carson Denison, H. Brendan McMahan, Sergei Vassilvitskii, Steve Chien, Abhradeep Guha Thakurta. *How to DP-fy ML: A Practical Guide to Machine Learning with Differential Privacy.* JAIR, 2023.
+- **[Foundational]** Cynthia Dwork, Frank McSherry, Kobbi Nissim, Adam Smith. *Calibrating Noise to Sensitivity in Private Data Analysis.* TCC, 2006. — group privacy conversion — [DOI](https://doi.org/10.1007/11681878_14)
+- **[Foundational]** Cynthia Dwork, Aaron Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014. — Theorem 2.2 — [DOI](https://doi.org/10.1561/0400000042)
+- **[Foundational]** Daniel Kifer, Ashwin Machanavajjhala. *No Free Lunch in Data Privacy.* SIGMOD, 2011 — [DOI](https://doi.org/10.1145/1989323.1989345)
+- **[Foundational]** Mark Bun, Thomas Steinke. *Concentrated Differential Privacy: Simplifications, Extensions, and Lower Bounds.* TCC, 2016. — $k^2\rho$ group bound — [DOI](https://doi.org/10.1007/978-3-662-53641-4_24)
+- **[Foundational]** Shiva Kasiviswanathan, Adam Smith. *On the 'Semantics' of Differential Privacy: A Bayesian Formulation.* Journal of Privacy and Confidentiality, 2014 — [DOI](https://doi.org/10.29012/jpc.v6i1.634)
+- **[SOTA]** Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022 — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023 — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1219)
+- **[SOTA]** Chiyuan Zhang, Daphne Ippolito, Katherine Lee, Matthew Jagielski, Florian Tramèr, Nicholas Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1708)
+- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022 — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA]** H. Brendan McMahan, Daniel Ramage, Kunal Talwar, Li Zhang. *Learning Differentially Private Recurrent Language Models.* ICLR, 2018 — [arXiv:1710.06963](https://arxiv.org/abs/1710.06963)
+- **[Position]** Hannah Brown, Katherine Bun, Vitaly Feldman, Adam Smith, Kunal Talwar. *What Does it Mean for a Language Model to Preserve Privacy?* FAccT, 2022 — [DOI](https://doi.org/10.1145/3531146.3534642)
+- **[Negative result]** Daphne Ippolito, Florian Tramèr, Milad Nasr, Chiyuan Zhang, Matthew Jagielski, Katherine Lee, Christopher Choquette-Choo, Nicholas Carlini. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023 — [arXiv:2210.17546](https://arxiv.org/abs/2210.17546)
+- **[Negative result]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024 — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Survey]** Natalia Ponomareva, Hussein Hazimeh, Alex Kurakin, Zheng Xu, Carson Denison, H. Brendan McMahan, Sergei Vassilvitskii, Steve Chien, Abhradeep Guha Thakurta. *How to DP-fy ML: A Practical Guide to Machine Learning with Differential Privacy.* JAIR, 2023 — [DOI](https://doi.org/10.1613/jair.1.14649)
 
 ## 10. Worked Example
 

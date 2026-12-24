@@ -4,10 +4,11 @@ title: "Multi-Hop Composition Failure Versus Missing Facts"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Hop Composition Failure Versus Missing Facts
@@ -98,6 +99,8 @@ $\Delta_{\text{bridge}} \gg 0$ with $p_1 = 1$ is evidence the bridge is computed
 - Knowledge-editing propagation: whether editing $r_1(e_1)$ updates two-hop consequents (MQuAKE-style ripple evaluation). Consistently poor propagation is the strongest indirect evidence that composition is a separate capability from storage.
 - Reasoning-trained models (RL on verifiable tasks) reportedly narrow the *elicited* gap sharply while leaving the *latent* gap open *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jin et al. (2025) on *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning* ([DOI](https://doi.org/10.52202/087201-0039)); and Gutiérrez et al. (2024) on *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models* ([DOI](https://doi.org/10.52202/079017-1902)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does latent two-hop composition emerge from atomic facts alone, or only from co-occurrence?
@@ -116,15 +119,17 @@ $\Delta_{\text{bridge}} \gg 0$ with $p_1 = 1$ is evidence the bridge is computed
 
 ## 9. Key References
 
-- **[Foundational]** Press, Zhang, Min, Schmidt, Smith, Lewis. *Measuring and Narrowing the Compositionality Gap in Language Models.* Findings of EMNLP, 2023. — arXiv:2210.03350
-- **[SOTA]** Yang, Gribovskaya, Kassner, Geva, Riedel. *Do Large Language Models Latently Perform Multi-Hop Reasoning?* ACL, 2024. — arXiv:2402.16837
-- **[SOTA]** Biran, Gottesman, Yang, Geva, Globerson. *Hopping Too Late: Exploring the Limitations of Large Language Models on Multi-Hop Queries.* EMNLP, 2024.
-- **[SOTA]** Wang, Yue, Su, Sun. *Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization.* NeurIPS, 2024. — arXiv:2405.15071
-- **[Foundational]** Allen-Zhu, Li. *Physics of Language Models: Part 3.2, Knowledge Manipulation.* 2023/ICLR 2025. — arXiv:2309.14402
-- **[Foundational]** Geva, Bastings, Filippova, Globerson. *Dissecting Recall of Factual Associations in Auto-Regressive Language Models.* EMNLP, 2023. — arXiv:2304.14767
-- **[Benchmark]** Trivedi, Balasubramanian, Khot, Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL, 2022. — arXiv:2108.00573
-- **[Benchmark]** Ho, Nguyen, Sugawara, Aizawa. *Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps.* COLING, 2020. — arXiv:2011.01060
+- **[Foundational]** Press, Zhang, Min, Schmidt, Smith, Lewis. *Measuring and Narrowing the Compositionality Gap in Language Models.* Findings of EMNLP, 2023. — [arXiv:2210.03350](https://arxiv.org/abs/2210.03350) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.378)
+- **[SOTA]** Yang, Gribovskaya, Kassner, Geva, Riedel. *Do Large Language Models Latently Perform Multi-Hop Reasoning?* ACL, 2024. — [arXiv:2402.16837](https://arxiv.org/abs/2402.16837)
+- **[SOTA]** Biran, Gottesman, Yang, Geva, Globerson. *Hopping Too Late: Exploring the Limitations of Large Language Models on Multi-Hop Queries.* EMNLP, 2024 — [arXiv:2406.12775](https://arxiv.org/abs/2406.12775)
+- **[SOTA]** Wang, Yue, Su, Sun. *Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization.* NeurIPS, 2024. — [arXiv:2405.15071](https://arxiv.org/abs/2405.15071)
+- **[Foundational]** Allen-Zhu, Li. *Physics of Language Models: Part 3.2, Knowledge Manipulation.* 2023/ICLR 2025. — [arXiv:2309.14402](https://arxiv.org/abs/2309.14402) — [DOI](https://doi.org/10.2139/ssrn.5250621)
+- **[Foundational]** Geva, Bastings, Filippova, Globerson. *Dissecting Recall of Factual Associations in Auto-Regressive Language Models.* EMNLP, 2023. — [arXiv:2304.14767](https://arxiv.org/abs/2304.14767) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.751)
+- **[Benchmark]** Trivedi, Balasubramanian, Khot, Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL, 2022. — [arXiv:2108.00573](https://arxiv.org/abs/2108.00573) — [DOI](https://doi.org/10.1162/tacl_a_00475)
+- **[Benchmark]** Ho, Nguyen, Sugawara, Aizawa. *Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps.* COLING, 2020. — [arXiv:2011.01060](https://arxiv.org/abs/2011.01060) — [DOI](https://doi.org/10.18653/v1/2020.coling-main.580)
 - **[Related]** Balesni, Korbak, Evans et al. *The Two-Hop Curse: LLMs trained on A→B, B→C fail to learn A→C.* 2024/2025 preprint.
+- **[SOTA]** Bowen Jin, Hansi Zeng, et al.. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning.* 2025. — [DOI](https://doi.org/10.52202/087201-0039)
+- **[SOTA]** Bernal Gutiérrez, Yiheng Shu, et al.. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1902)
 
 ## 10. Worked Example
 

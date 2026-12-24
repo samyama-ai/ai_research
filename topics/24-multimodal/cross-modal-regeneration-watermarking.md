@@ -4,10 +4,11 @@ title: "Multimodal Watermarking Robust to Cross-Modal Regeneration"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multimodal Watermarking Robust to Cross-Modal Regeneration
@@ -108,20 +109,20 @@ i.e. carrier-level information surviving the bottleneck *beyond* the semantic co
 
 ## 9. Key References
 
-- **[Foundational]** Zhu, Kaplan, Johnson, Fei-Fei. *HiDDeN: Hiding Data with Deep Networks.* ECCV, 2018.
-- **[Foundational]** Kirchenbauer, Geiping, Wen, Katz, Miers, Goldstein. *A Watermark for Large Language Models.* ICML, 2023.
-- **[SOTA]** Fernandez, Couairon, Jégou, Douze, Furon. *The Stable Signature: Rooting Watermarks in Latent Diffusion Models.* ICCV, 2023.
-- **[SOTA]** Wen, Kirchenbauer, Geiping, Goldstein. *Tree-Rings Watermarks: Invisible Fingerprints for Diffusion Images.* NeurIPS, 2023.
-- **[SOTA]** Dathathri et al. *Scalable watermarking for identifying large language model outputs.* Nature, 2024.
+- **[Foundational]** Zhu, Kaplan, Johnson, Fei-Fei. *HiDDeN: Hiding Data with Deep Networks.* ECCV, 2018 — [DOI](https://doi.org/10.1007/978-3-030-01267-0_40)
+- **[Foundational]** Kirchenbauer, Geiping, Wen, Katz, Miers, Goldstein. *A Watermark for Large Language Models.* ICML, 2023 — [arXiv:2301.10226](https://arxiv.org/abs/2301.10226)
+- **[SOTA]** Fernandez, Couairon, Jégou, Douze, Furon. *The Stable Signature: Rooting Watermarks in Latent Diffusion Models.* ICCV, 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.02053)
+- **[SOTA]** Wen, Kirchenbauer, Geiping, Goldstein. *Tree-Rings Watermarks: Invisible Fingerprints for Diffusion Images.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2529)
+- **[SOTA]** Dathathri et al. *Scalable watermarking for identifying large language model outputs.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-08025-4)
 - **[SOTA]** San Roman, Fernandez, Défossez, Furon, Tran, Elsahar. *Proactive Detection of Voice Cloning with Localized Watermarking (AudioSeal).* ICML, 2024.
-- **[SOTA]** Gunn, Zhao, Song. *An Undetectable Watermark for Generative Image Models.* ICLR, 2025.
-- **[Theory]** Christ, Gunn, Zamir. *Undetectable Watermarks for Language Models.* COLT, 2024.
+- **[SOTA]** Gunn, Zhao, Song. *An Undetectable Watermark for Generative Image Models.* ICLR, 2025 — [arXiv:2410.07369](https://arxiv.org/abs/2410.07369)
+- **[Theory]** Christ, Gunn, Zamir. *Undetectable Watermarks for Language Models.* COLT, 2024 — [arXiv:2306.09194](https://arxiv.org/abs/2306.09194)
 - **[Theory/Negative]** Zhang, Edelman, Francati, Venturi, Ateniese, Barak. *Watermarks in the Sand: Impossibility of Strong Watermarking for Language Models.* ICML, 2024.
-- **[Negative]** Zhao, Zhang, Wang, Wang, Sun, Yang, Chang. *Invisible Image Watermarks Are Provably Removable Using Generative AI.* NeurIPS, 2024.
+- **[Negative]** Zhao, Zhang, Wang, Wang, Sun, Yang, Chang. *Invisible Image Watermarks Are Provably Removable Using Generative AI.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0276)
 - **[Negative]** Liu et al. *Image Watermarks Are Removable Using Controllable Regeneration from Clean Noise (CtrlRegen).* ICLR, 2025.
-- **[Negative]** Müller et al. *Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models.* CVPR, 2025.
-- **[Benchmark]** An, Yang, Zhu, Deng, Kong, Chen, Huang, Goldstein et al. *WAVES: Benchmarking the Robustness of Image Watermarks.* ICML, 2024.
-- **[Survey]** Kirchenbauer, Geiping, Wen, Shu, Saifullah, Kong, Fernando, Saha, Goldblum, Goldstein. *On the Reliability of Watermarks for Large Language Models.* ICLR/TMLR, 2024.
+- **[Negative]** Müller et al. *Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models.* CVPR, 2025 — [DOI](https://doi.org/10.1109/cvpr52734.2025.01950)
+- **[Benchmark]** An, Yang, Zhu, Deng, Kong, Chen, Huang, Goldstein et al. *WAVES: Benchmarking the Robustness of Image Watermarks.* ICML, 2024 — [arXiv:2401.08573](https://arxiv.org/abs/2401.08573)
+- **[Survey]** Kirchenbauer, Geiping, Wen, Shu, Saifullah, Kong, Fernando, Saha, Goldblum, Goldstein. *On the Reliability of Watermarks for Large Language Models.* ICLR/TMLR, 2024 — [arXiv:2306.04634](https://arxiv.org/abs/2306.04634)
 
 ## 10. Worked Example
 

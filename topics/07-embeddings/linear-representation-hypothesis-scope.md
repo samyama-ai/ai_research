@@ -4,10 +4,11 @@ title: "The Linear Representation Hypothesis Beyond Toy Settings"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Linear Representation Hypothesis Beyond Toy Settings
@@ -91,6 +92,8 @@ with a **side-effect** term: $\mathrm{KL}\!\left(f(h+\alpha v_c) \,\|\, f(h)\rig
 - **SAE validation, not scaling.** The field's centre of gravity has shifted from bigger dictionaries to whether latents survive causal tests — random-init controls, feature absorption, downstream-task ablations. *(frontier — verify)* Anthropic and DeepMind interpretability teams both report attribution/transcoder-based circuit work displacing pure SAE feature counts.
 - **Causal abstraction.** Geiger, Potts and colleagues (Stanford) on distributed alignment search: search over rotations for a subspace that supports an intervention, which turns linearity into an explicit optimisation with an explicit failure mode (overfitting the rotation).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **A linearity census with matched controls.**
@@ -103,17 +106,19 @@ with a **side-effect** term: $\mathrm{KL}\!\left(f(h+\alpha v_c) \,\|\, f(h)\rig
 ## 9. Key References
 
 - **[Foundational]** T. Mikolov, W. Yih, G. Zweig. *Linguistic Regularities in Continuous Space Word Representations.* NAACL-HLT, 2013.
-- **[Foundational]** S. Arora, Y. Li, Y. Liang, T. Ma, A. Risteski. *A Latent Variable Model Approach to PMI-based Word Embeddings.* TACL, 2016. — arXiv:1502.03520
-- **[Foundational]** N. Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022.
-- **[SOTA]** K. Park, Y. J. Choe, V. Veitch. *The Linear Representation Hypothesis and the Geometry of Large Language Models.* ICML, 2024. — arXiv:2311.03658
-- **[SOTA]** K. Park, Y. J. Choe, Y. Jiang, V. Veitch. *The Geometry of Categorical and Hierarchical Concepts in Large Language Models.* ICLR, 2025. — arXiv:2406.01506
-- **[SOTA]** J. Engels, E. J. Michaud, I. Liao, W. Gurnee, M. Tegmark. *Not All Language Model Features Are Linear.* ICML, 2025. — arXiv:2405.14860
-- **[SOTA]** A. Arditi, O. Obeso, A. Syed, D. Paleka, N. Panickssery, W. Gurnee, N. Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[Method]** J. Hewitt, P. Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019.
-- **[Method]** H. Cunningham, A. Ewart, L. Riggs, R. Huben, L. Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — arXiv:2309.08600
-- **[Evidence against]** S. Kantamneni, J. Engels, S. Rajamanoharan, M. Tegmark, N. Nanda. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* ICML, 2025. — arXiv:2502.16681
-- **[Critique]** M. Nissim, R. van Noord, R. van der Goot. *Fair Is Better than Sensational: Man Is to Doctor as Woman Is to Doctor.* Computational Linguistics, 2020.
-- **[Survey]** Y. Belinkov. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics, 2022.
+- **[Foundational]** S. Arora, Y. Li, Y. Liang, T. Ma, A. Risteski. *A Latent Variable Model Approach to PMI-based Word Embeddings.* TACL, 2016. — [arXiv:1502.03520](https://arxiv.org/abs/1502.03520)
+- **[Foundational]** N. Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[SOTA]** K. Park, Y. J. Choe, V. Veitch. *The Linear Representation Hypothesis and the Geometry of Large Language Models.* ICML, 2024. — [arXiv:2311.03658](https://arxiv.org/abs/2311.03658)
+- **[SOTA]** K. Park, Y. J. Choe, Y. Jiang, V. Veitch. *The Geometry of Categorical and Hierarchical Concepts in Large Language Models.* ICLR, 2025. — [arXiv:2406.01506](https://arxiv.org/abs/2406.01506)
+- **[SOTA]** J. Engels, E. J. Michaud, I. Liao, W. Gurnee, M. Tegmark. *Not All Language Model Features Are Linear.* ICML, 2025. — [arXiv:2405.14860](https://arxiv.org/abs/2405.14860)
+- **[SOTA]** A. Arditi, O. Obeso, A. Syed, D. Paleka, N. Panickssery, W. Gurnee, N. Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Method]** J. Hewitt, P. Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019 — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[Method]** H. Cunningham, A. Ewart, L. Riggs, R. Huben, L. Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[Evidence against]** S. Kantamneni, J. Engels, S. Rajamanoharan, M. Tegmark, N. Nanda. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* ICML, 2025. — [arXiv:2502.16681](https://arxiv.org/abs/2502.16681)
+- **[Critique]** M. Nissim, R. van Noord, R. van der Goot. *Fair Is Better than Sensational: Man Is to Doctor as Woman Is to Doctor.* Computational Linguistics, 2020 — [DOI](https://doi.org/10.1162/coli_a_00379)
+- **[Survey]** Y. Belinkov. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics, 2022 — [DOI](https://doi.org/10.1162/coli_a_00422)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

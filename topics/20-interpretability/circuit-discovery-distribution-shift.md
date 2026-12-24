@@ -4,10 +4,11 @@ title: "Circuit Discovery Under Distribution Shift"
 topic: 20-interpretability
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Circuit Discovery Under Distribution Shift
@@ -89,6 +90,8 @@ Two secondary obstructions compound it. **Non-identifiability**: at a fixed edge
 - **Feature-level circuits.** Sparse feature circuits and transcoder-based circuit tracing (Anthropic, Google DeepMind, EleutherAI) shift the node type from components to latents. Whether this improves transfer is untested *(frontier — verify)*.
 - **Circuit reuse and universality.** Merullo/Pavlick (Brown) on cross-task reuse; universality work on whether the same circuits recur across seeds and scales.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does in-distribution circuit faithfulness predict out-of-distribution faithfulness?
@@ -103,19 +106,20 @@ Two secondary obstructions compound it. **Non-identifiability**: at a fixed edge
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — arXiv:2211.00593
-- **[Foundational]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — arXiv:2304.14997
-- **[SOTA]** Hanna, Pezzelle, Belinkov. *Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms.* COLM 2024. — arXiv:2403.17806
-- **[SOTA]** Syed, Rager, Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — arXiv:2310.10348
-- **[SOTA]** Marks, Rager, Michaud, Belinkov, Bau, Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* ICLR 2025. — arXiv:2403.19647
-- **[Critique]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024. — arXiv:2407.08734
-- **[Critique]** Friedman, Lampinen, Dixon, Chen, Ghandeharioun. *Interpretability Illusions in the Generalization of Simplified Models.* ICML 2024.
-- **[Critique]** uit de Bos, Garriga-Alonso. *Adversarial Circuit Evaluation.* 2024.
-- **[Related]** Merullo, Eickhoff, Pavlick. *Circuit Component Reuse Across Tasks in Transformer Language Models.* ICLR 2024. — arXiv:2310.08744
-- **[Related]** Hanna, Liu, Variengien. *How Does GPT-2 Compute Greater-Than? Interpreting Mathematical Abilities in a Pre-trained Language Model.* NeurIPS 2023. — arXiv:2305.00586
-- **[Related]** McGrath, Rahtz, Kramár, Mikulik, Legg. *The Hydra Effect: Emergent Self-Repair in Language Model Computations.* 2023. — arXiv:2307.15771
-- **[Related]** Bolukbasi, Pearce, Yuan, Coenen, Reif, Viégas, Wattenberg. *An Interpretability Illusion for BERT.* 2021. — arXiv:2104.07143
-- **[Benchmark]** Mueller et al. *MIB: A Mechanistic Interpretability Benchmark.* ICML 2025.
+- **[Foundational]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[Foundational]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Hanna, Pezzelle, Belinkov. *Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms.* COLM 2024. — [arXiv:2403.17806](https://arxiv.org/abs/2403.17806)
+- **[SOTA]** Syed, Rager, Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[SOTA]** Marks, Rager, Michaud, Belinkov, Bau, Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* ICLR 2025. — [arXiv:2403.19647](https://arxiv.org/abs/2403.19647)
+- **[Critique]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024. — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Critique]** Friedman, Lampinen, Dixon, Chen, Ghandeharioun. *Interpretability Illusions in the Generalization of Simplified Models.* ICML 2024 — [arXiv:2312.03656](https://arxiv.org/abs/2312.03656)
+- **[Critique]** uit de Bos, Garriga-Alonso. *Adversarial Circuit Evaluation.* 2024 — [arXiv:2407.15166](https://arxiv.org/abs/2407.15166)
+- **[Related]** Merullo, Eickhoff, Pavlick. *Circuit Component Reuse Across Tasks in Transformer Language Models.* ICLR 2024. — [arXiv:2310.08744](https://arxiv.org/abs/2310.08744)
+- **[Related]** Hanna, Liu, Variengien. *How Does GPT-2 Compute Greater-Than? Interpreting Mathematical Abilities in a Pre-trained Language Model.* NeurIPS 2023. — [arXiv:2305.00586](https://arxiv.org/abs/2305.00586) — [DOI](https://doi.org/10.52202/075280-3322)
+- **[Related]** McGrath, Rahtz, Kramár, Mikulik, Legg. *The Hydra Effect: Emergent Self-Repair in Language Model Computations.* 2023. — [arXiv:2307.15771](https://arxiv.org/abs/2307.15771)
+- **[Related]** Bolukbasi, Pearce, Yuan, Coenen, Reif, Viégas, Wattenberg. *An Interpretability Illusion for BERT.* 2021. — [arXiv:2104.07143](https://arxiv.org/abs/2104.07143)
+- **[Benchmark]** Mueller et al. *MIB: A Mechanistic Interpretability Benchmark.* ICML 2025 — [arXiv:2504.13151](https://arxiv.org/abs/2504.13151)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

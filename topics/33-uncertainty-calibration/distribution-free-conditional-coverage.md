@@ -4,10 +4,11 @@ title: "Distribution-Free Conditional Coverage Impossibility"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distribution-Free Conditional Coverage Impossibility
@@ -84,6 +85,8 @@ The second obstruction is non-identifiability of the cause: a large WSC gap is c
 - **Beyond exchangeability.** Barber, Candès, Ramdas & Tibshirani (Annals of Statistics 2023) — coverage bounds degrading in a total-variation drift term; conditional versions of this bound are being pursued *(frontier — verify)*.
 - **LLM applications.** Conformal set prediction for generation and abstention, where the conditional gap is most acute (coverage on easy prompts near 1, on hard prompts far below target) and the least well measured *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2025) on *Conformal Prediction: A Data Perspective* ([DOI](https://doi.org/10.1145/3736575)); and Angelopoulos et al. (2025) on *Learn then test: Calibrating predictive algorithms to achieve risk control* ([DOI](https://doi.org/10.1214/24-aoas1998)).
+
 ## 8. Concrete Next Experiment
 
 **The question:** does any adaptive conformal method reduce the conditional-coverage gap at matched interval length, beyond what estimator bias explains?
@@ -96,21 +99,23 @@ The second obstruction is non-identifiability of the cause: a large WSC gap is c
 
 ## 9. Key References
 
-- **[Foundational]** Vovk. *Conditional validity of inductive conformal predictors.* ACML (PMLR 25), 2012. — arXiv:1209.2673
-- **[Foundational]** Lei & Wasserman. *Distribution-free prediction bands for non-parametric regression.* JRSS-B 76(1), 2014.
-- **[Foundational]** Barber, Candès, Ramdas & Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference 10(2), 2021. — arXiv:1903.04684
-- **[Foundational]** Vovk, Gammerman & Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[SOTA]** Gibbs, Cherian & Candès. *Conformal prediction with conditional guarantees.* 2023. — arXiv:2305.12616
-- **[SOTA]** Jung, Noarov, Ramalingam & Roth. *Batch multivalid conformal prediction.* ICLR, 2023. — arXiv:2209.15145
-- **[SOTA]** Bastani, Gupta, Jung, Noarov, Ramalingam & Roth. *Practical adversarial multivalid conformal prediction.* NeurIPS, 2022. — arXiv:2206.01067
-- **[Method]** Romano, Patterson & Candès. *Conformalized quantile regression.* NeurIPS, 2019. — arXiv:1905.03222
-- **[Method]** Romano, Sesia & Candès. *Classification with valid and adaptive coverage.* NeurIPS, 2020. — arXiv:2006.02544
-- **[Measurement]** Cauchois, Gupta & Duchi. *Knowing what you know: valid and validated confidence sets in multiclass and multilabel prediction.* JMLR 22, 2021. — arXiv:2004.10181
-- **[Measurement]** Romano, Barber, Sabatti & Candès. *With malice toward none: assessing uncertainty via equalized coverage.* Harvard Data Science Review, 2020.
-- **[Related]** Gupta, Podkopaev & Ramdas. *Distribution-free binary classification: prediction sets, confidence intervals and calibration.* NeurIPS, 2020. — arXiv:2006.10564
-- **[Related]** Tibshirani, Foygel Barber, Candès & Ramdas. *Conformal prediction under covariate shift.* NeurIPS, 2019. — arXiv:1904.06019
-- **[Related]** Guan. *Localized conformal prediction: a generalized inference framework for conformal prediction.* Biometrika 110(1), 2023.
-- **[Survey]** Angelopoulos & Bates. *A gentle introduction to conformal prediction and distribution-free uncertainty quantification.* 2021. — arXiv:2107.07511
+- **[Foundational]** Vovk. *Conditional validity of inductive conformal predictors.* ACML (PMLR 25), 2012. — [arXiv:1209.2673](https://arxiv.org/abs/1209.2673)
+- **[Foundational]** Lei & Wasserman. *Distribution-free prediction bands for non-parametric regression.* JRSS-B 76(1), 2014 — [DOI](https://doi.org/10.1111/rssb.12021)
+- **[Foundational]** Barber, Candès, Ramdas & Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference 10(2), 2021. — [arXiv:1903.04684](https://arxiv.org/abs/1903.04684) — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[Foundational]** Vovk, Gammerman & Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[SOTA]** Gibbs, Cherian & Candès. *Conformal prediction with conditional guarantees.* 2023. — [arXiv:2305.12616](https://arxiv.org/abs/2305.12616) — [DOI](https://doi.org/10.1093/jrsssb/qkaf008)
+- **[SOTA]** Jung, Noarov, Ramalingam & Roth. *Batch multivalid conformal prediction.* ICLR, 2023. — [arXiv:2209.15145](https://arxiv.org/abs/2209.15145)
+- **[SOTA]** Bastani, Gupta, Jung, Noarov, Ramalingam & Roth. *Practical adversarial multivalid conformal prediction.* NeurIPS, 2022. — [arXiv:2206.01067](https://arxiv.org/abs/2206.01067) — [DOI](https://doi.org/10.52202/068431-2129)
+- **[Method]** Romano, Patterson & Candès. *Conformalized quantile regression.* NeurIPS, 2019. — [arXiv:1905.03222](https://arxiv.org/abs/1905.03222)
+- **[Method]** Romano, Sesia & Candès. *Classification with valid and adaptive coverage.* NeurIPS, 2020. — [arXiv:2006.02544](https://arxiv.org/abs/2006.02544)
+- **[Measurement]** Cauchois, Gupta & Duchi. *Knowing what you know: valid and validated confidence sets in multiclass and multilabel prediction.* JMLR 22, 2021. — [arXiv:2004.10181](https://arxiv.org/abs/2004.10181)
+- **[Measurement]** Romano, Barber, Sabatti & Candès. *With malice toward none: assessing uncertainty via equalized coverage.* Harvard Data Science Review, 2020 — [DOI](https://doi.org/10.1162/99608f92.03f00592)
+- **[Related]** Gupta, Podkopaev & Ramdas. *Distribution-free binary classification: prediction sets, confidence intervals and calibration.* NeurIPS, 2020. — [arXiv:2006.10564](https://arxiv.org/abs/2006.10564)
+- **[Related]** Tibshirani, Foygel Barber, Candès & Ramdas. *Conformal prediction under covariate shift.* NeurIPS, 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[Related]** Guan. *Localized conformal prediction: a generalized inference framework for conformal prediction.* Biometrika 110(1), 2023 — [DOI](https://doi.org/10.1093/biomet/asac040)
+- **[Survey]** Angelopoulos & Bates. *A gentle introduction to conformal prediction and distribution-free uncertainty quantification.* 2021. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[SOTA]** Xiaofan Zhou, Baiting Chen, et al.. *Conformal Prediction: A Data Perspective.* 2025. — [DOI](https://doi.org/10.1145/3736575)
+- **[SOTA]** Anastasios Nikolas Angelopoulos, Stephen Bates, et al.. *Learn then test: Calibrating predictive algorithms to achieve risk control.* 2025. — [DOI](https://doi.org/10.1214/24-aoas1998)
 
 ## 10. Worked Example
 

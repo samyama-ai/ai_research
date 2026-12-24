@@ -4,10 +4,11 @@ title: "Provable Abstention Guarantees with Bounded Utility Loss"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Abstention Guarantees with Bounded Utility Loss
@@ -106,6 +107,8 @@ Third, minor but real: **sample cost in the tail**. At $\alpha = 10^{-3}$, per-t
 - **Abstention as an alignment objective** — training the refusal decision rather than bolting on a gate; whether a trained refusal head can be conformalized post hoc without breaking exchangeability is unresolved. *(frontier — verify)*
 - **Hallucination-as-incentive** — Kalai, Nachum, Vempala, Zhang (2025) argue benchmark scoring rules that award nothing for "I don't know" make abstention strictly dominated, which predicts that gates trained on such benchmarks under-abstain. The reform proposal — explicit confidence targets in benchmark instructions — is stated but not yet ablated at scale.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalai et al. (2026) on *Evaluating large language models for accuracy incentivizes hallucinations* ([DOI](https://doi.org/10.1038/s41586-026-10549-w)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a learned gate hold a certified factuality rate under realistic shift without collapsing utility?
@@ -121,21 +124,22 @@ Third, minor but real: **sample cost in the tail**. At $\alpha = 10^{-3}$, per-t
 
 ## 9. Key References
 
-- **[Foundational]** C. K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970.
+- **[Foundational]** C. K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970 — [DOI](https://doi.org/10.1109/tit.1970.1054406)
 - **[Foundational]** Ran El-Yaniv, Yair Wiener. *On the Foundations of Noise-free Selective Classification.* JMLR, 2010.
-- **[Foundational]** Yonatan Geifman, Ran El-Yaniv. *Selective Classification for Deep Neural Networks.* NeurIPS, 2017. — arXiv:1705.08500
-- **[Foundational]** Vladimir Vovk, Alexander Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[SOTA]** Anastasios N. Angelopoulos, Stephen Bates, Emmanuel J. Candès, Michael I. Jordan, Lihua Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — arXiv:2110.01052
-- **[SOTA]** Anastasios N. Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster. *Conformal Risk Control.* ICLR, 2024.
-- **[SOTA]** Christopher Mohri, Tatsunori Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024.
-- **[SOTA]** Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi Jaakkola, Regina Barzilay. *Conformal Language Modeling.* ICLR, 2024.
-- **[SOTA]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024.
-- **[Empirical]** Amita Kamath, Robin Jia, Percy Liang. *Selective Question Answering under Domain Shift.* ACL, 2020.
-- **[Empirical]** Lorenz Kuhn, Yarin Gal, Sebastian Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023.
-- **[Empirical]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature, 2024.
-- **[Empirical]** Potsawee Manakul, Adian Liusie, Mark Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP, 2023.
-- **[Empirical]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023.
-- **[Survey]** Lei Huang et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025.
+- **[Foundational]** Yonatan Geifman, Ran El-Yaniv. *Selective Classification for Deep Neural Networks.* NeurIPS, 2017. — [arXiv:1705.08500](https://arxiv.org/abs/1705.08500)
+- **[Foundational]** Vladimir Vovk, Alexander Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[SOTA]** Anastasios N. Angelopoulos, Stephen Bates, Emmanuel J. Candès, Michael I. Jordan, Lihua Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — [arXiv:2110.01052](https://arxiv.org/abs/2110.01052) — [DOI](https://doi.org/10.1214/24-aoas1998)
+- **[SOTA]** Anastasios N. Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster. *Conformal Risk Control.* ICLR, 2024 — [arXiv:2208.02814](https://arxiv.org/abs/2208.02814)
+- **[SOTA]** Christopher Mohri, Tatsunori Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024 — [arXiv:2402.10978](https://arxiv.org/abs/2402.10978)
+- **[SOTA]** Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi Jaakkola, Regina Barzilay. *Conformal Language Modeling.* ICLR, 2024 — [arXiv:2306.10193](https://arxiv.org/abs/2306.10193)
+- **[SOTA]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024 — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Empirical]** Amita Kamath, Robin Jia, Percy Liang. *Selective Question Answering under Domain Shift.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.503)
+- **[Empirical]** Lorenz Kuhn, Yarin Gal, Sebastian Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023 — [arXiv:2302.09664](https://arxiv.org/abs/2302.09664)
+- **[Empirical]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Empirical]** Potsawee Manakul, Adian Liusie, Mark Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP, 2023 — [arXiv:2303.08896](https://arxiv.org/abs/2303.08896)
+- **[Empirical]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023 — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Survey]** Lei Huang et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025 — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, et al.. *Evaluating large language models for accuracy incentivizes hallucinations.* 2026. — [DOI](https://doi.org/10.1038/s41586-026-10549-w)
 
 ## 10. Worked Example
 

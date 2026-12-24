@@ -4,10 +4,11 @@ title: "Quantization-Aware Kernel Design for Non-Uniform Formats"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantization-Aware Kernel Design for Non-Uniform Formats
@@ -90,6 +91,8 @@ Third: **tensor cores do not accept codebook indices.** Every non-uniform format
 - **LUT-first compilers** — Microsoft T-MAC on CPU; tensor-transformation compilers such as Ladder (OSDI 2024) that lower arbitrary low-precision types to supported ones.
 - *(frontier — verify)* Codebook learning with an explicit instruction-count penalty in the objective — discussed, no strong published result.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At what batch size does the 2-bit non-uniform accuracy advantage stop paying for itself in throughput?
@@ -102,19 +105,21 @@ Third: **tensor cores do not accept codebook indices.** Every non-uniform format
 
 ## 9. Key References
 
-- **[Foundational]** Dettmers, Pagnoni, Holtzman, Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. — arXiv:2305.14314
-- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[SOTA, accuracy]** Tseng, Chee, Sun, Kuleshov, De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — arXiv:2402.04396
-- **[SOTA, accuracy]** Tseng, Sun, Hou, De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS 2024. — arXiv:2406.11235
-- **[SOTA, accuracy]** Egiazarian, Panferov, Kuznedelev, Frantar, Babenko, Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML 2024. — arXiv:2401.06118
-- **[SOTA, kernels]** Frantar, Castro, Chen, Hoefler, Alistarh. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models.* PPoPP 2025. — arXiv:2408.11743
-- **[SOTA, kernels]** Guo, Brandon, Cholakov, Ragan-Kelley, Xing, Kim. *Fast Matrix Multiplications for Lookup Table-Quantized LLMs (FLUTE).* Findings of EMNLP 2024. — arXiv:2407.10960
-- **[Kernels]** Park, Park, Kwon, Kim, Lee, Lee. *LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models.* ICLR 2024. — arXiv:2206.09557
-- **[Kernels]** Kim, Hooper, Gholami, Dong, Li, Shen, Mahoney, Keutzer. *SqueezeLLM: Dense-and-Sparse Quantization.* ICML 2024. — arXiv:2306.07629
-- **[Kernels, CPU]** Wei et al. *T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge.* EuroSys 2025. — arXiv:2407.00088
-- **[Formats]** Rouhani et al. *Microscaling Data Formats for Deep Learning.* Technical report / OCP MX specification, 2023. — arXiv:2310.10537
+- **[Foundational]** Dettmers, Pagnoni, Holtzman, Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA, accuracy]** Tseng, Chee, Sun, Kuleshov, De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[SOTA, accuracy]** Tseng, Sun, Hou, De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS 2024. — [arXiv:2406.11235](https://arxiv.org/abs/2406.11235) — [DOI](https://doi.org/10.52202/079017-1904)
+- **[SOTA, accuracy]** Egiazarian, Panferov, Kuznedelev, Frantar, Babenko, Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML 2024. — [arXiv:2401.06118](https://arxiv.org/abs/2401.06118)
+- **[SOTA, kernels]** Frantar, Castro, Chen, Hoefler, Alistarh. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models.* PPoPP 2025. — [arXiv:2408.11743](https://arxiv.org/abs/2408.11743)
+- **[SOTA, kernels]** Guo, Brandon, Cholakov, Ragan-Kelley, Xing, Kim. *Fast Matrix Multiplications for Lookup Table-Quantized LLMs (FLUTE).* Findings of EMNLP 2024. — [arXiv:2407.10960](https://arxiv.org/abs/2407.10960) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.724)
+- **[Kernels]** Park, Park, Kwon, Kim, Lee, Lee. *LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models.* ICLR 2024. — [arXiv:2206.09557](https://arxiv.org/abs/2206.09557)
+- **[Kernels]** Kim, Hooper, Gholami, Dong, Li, Shen, Mahoney, Keutzer. *SqueezeLLM: Dense-and-Sparse Quantization.* ICML 2024. — [arXiv:2306.07629](https://arxiv.org/abs/2306.07629)
+- **[Kernels, CPU]** Wei et al. *T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge.* EuroSys 2025. — [arXiv:2407.00088](https://arxiv.org/abs/2407.00088) — [DOI](https://doi.org/10.1145/3689031.3696099)
+- **[Formats]** Rouhani et al. *Microscaling Data Formats for Deep Learning.* Technical report / OCP MX specification, 2023. — [arXiv:2310.10537](https://arxiv.org/abs/2310.10537)
 - **[Compiler]** Wang et al. *Ladder: Enabling Efficient Low-Precision Deep Learning Computing through Hardware-aware Tensor Transformation.* OSDI 2024.
-- **[Survey]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024 (Best Paper). — arXiv:2306.00978
+- **[Survey]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024 (Best Paper). — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

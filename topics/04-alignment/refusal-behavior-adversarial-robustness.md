@@ -4,10 +4,11 @@ title: "Adversarial Robustness of Refusal Behavior"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adversarial Robustness of Refusal Behavior
@@ -107,6 +108,8 @@ The obstruction is **non-identifiability of the maximum over a discrete, unbound
 - **Tamper-resistant open weights**: making fine-tuning-based removal expensive (TAR and successors) — early results show attacks with more fine-tuning steps still recover the capability *(frontier — verify)*.
 - **Adaptive-attack standardization**: pushing red teams and bug bounties toward a mandatory adaptive arm before any robustness claim.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Chao et al. (2025) on *Jailbreaking Black Box Large Language Models in Twenty Queries* ([DOI](https://doi.org/10.1109/satml64287.2025.00010)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a leading representation-level defense reduce *worst-case* ASR, or only shift the attacker-compute constant?
@@ -121,22 +124,24 @@ The obstruction is **non-identifiability of the maximum over a discrete, unbound
 
 ## 9. Key References
 
-- **[Foundational]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Foundational]** Wei, Haghtalab, Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS 2023. — arXiv:2307.02483
-- **[Foundational]** Carlini, Nasr, Choquette-Choo, Jagielski, Gao, Awadalla, Koh, Ippolito, Lee, Tramèr, Schmidt. *Are Aligned Neural Networks Adversarially Aligned?* NeurIPS 2023. — arXiv:2306.15447
-- **[SOTA — attack]** Andriushchenko, Croce, Flammarion. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR 2025. — arXiv:2404.02151
-- **[SOTA — attack]** Anil et al. *Many-shot Jailbreaking.* NeurIPS 2024.
-- **[SOTA — attack]** Hughes et al. *Best-of-N Jailbreaking.* 2024. — arXiv:2412.03556
-- **[SOTA — defense]** Zou, Phan, Wang, Duenas, Lin, Andriushchenko, Wang, Kolter, Fredrikson, Hendrycks. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS 2024. — arXiv:2406.04313
-- **[SOTA — defense]** Sheshadri et al. *Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs.* 2024. — arXiv:2407.15549
-- **[SOTA — defense]** Sharma et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* Anthropic, 2025. — arXiv:2501.18837
-- **[Mechanism]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — arXiv:2406.11717
-- **[Mechanism]** Qi, Panda, Wang, Chen, Xie, Ma, Mittal, Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — arXiv:2406.05946
-- **[Benchmark]** Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — arXiv:2402.04249
-- **[Benchmark]** Chao, Debenedetti, Robey, Andriushchenko, Croce, Sehwag, Dobriban, Flammarion, Pappas, Tramèr, Hassani, Wong. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2404.01318
-- **[Measurement critique]** Souly et al. *A StrongREJECT for Empty Jailbreaks.* NeurIPS 2024. — arXiv:2402.10260
-- **[Threat model]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — arXiv:2310.03693
-- **[Certification]** Kumar, Agarwal, Srinivas, Feizi. *Certifying LLM Safety against Adversarial Prompting.* 2023. — arXiv:2309.02705
+- **[Foundational]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Foundational]** Wei, Haghtalab, Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS 2023. — [arXiv:2307.02483](https://arxiv.org/abs/2307.02483) — [DOI](https://doi.org/10.52202/075280-3508)
+- **[Foundational]** Carlini, Nasr, Choquette-Choo, Jagielski, Gao, Awadalla, Koh, Ippolito, Lee, Tramèr, Schmidt. *Are Aligned Neural Networks Adversarially Aligned?* NeurIPS 2023. — [arXiv:2306.15447](https://arxiv.org/abs/2306.15447) — [DOI](https://doi.org/10.52202/075280-2687)
+- **[SOTA — attack]** Andriushchenko, Croce, Flammarion. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR 2025. — [arXiv:2404.02151](https://arxiv.org/abs/2404.02151)
+- **[SOTA — attack]** Anil et al. *Many-shot Jailbreaking.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-4121)
+- **[SOTA — attack]** Hughes et al. *Best-of-N Jailbreaking.* 2024. — [arXiv:2412.03556](https://arxiv.org/abs/2412.03556) — [DOI](https://doi.org/10.52202/085713-2453)
+- **[SOTA — defense]** Zou, Phan, Wang, Duenas, Lin, Andriushchenko, Wang, Kolter, Fredrikson, Hendrycks. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS 2024. — [arXiv:2406.04313](https://arxiv.org/abs/2406.04313) — [DOI](https://doi.org/10.52202/079017-2651)
+- **[SOTA — defense]** Sheshadri et al. *Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs.* 2024. — [arXiv:2407.15549](https://arxiv.org/abs/2407.15549)
+- **[SOTA — defense]** Sharma et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* Anthropic, 2025. — [arXiv:2501.18837](https://arxiv.org/abs/2501.18837)
+- **[Mechanism]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Mechanism]** Qi, Panda, Wang, Chen, Xie, Ma, Mittal, Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[Benchmark]** Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Benchmark]** Chao, Debenedetti, Robey, Andriushchenko, Croce, Sehwag, Dobriban, Flammarion, Pappas, Tramèr, Hassani, Wong. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2404.01318](https://arxiv.org/abs/2404.01318) — [DOI](https://doi.org/10.52202/079017-1745)
+- **[Measurement critique]** Souly et al. *A StrongREJECT for Empty Jailbreaks.* NeurIPS 2024. — [arXiv:2402.10260](https://arxiv.org/abs/2402.10260) — [DOI](https://doi.org/10.52202/079017-3984)
+- **[Threat model]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Certification]** Kumar, Agarwal, Srinivas, Feizi. *Certifying LLM Safety against Adversarial Prompting.* 2023. — [arXiv:2309.02705](https://arxiv.org/abs/2309.02705)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Patrick Chao, Alexander Robey, et al.. *Jailbreaking Black Box Large Language Models in Twenty Queries.* 2025. — [DOI](https://doi.org/10.1109/satml64287.2025.00010)
 
 ## 10. Worked Example
 

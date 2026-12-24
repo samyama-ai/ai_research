@@ -4,10 +4,11 @@ title: "Minimum Precision for Gradient Communication Without Convergence Loss"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minimum Precision for Gradient Communication Without Convergence Loss
@@ -98,6 +99,8 @@ The obstruction is **confounded measurement compounded by cost**.
 - **FP8/FP6 collectives in hardware.** Blackwell-class NVLink/NCCL support for narrow-dtype reductions moves the floor from "what converges" to "what the hardware reduces natively"; in-network reduction (SHARP) constrains which operators are even expressible.
 - **Theory.** Continued EF21 family work (Richtárik and collaborators) on biased compressors, and momentum-EF variants aimed at closing the adaptive-optimizer gap.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Di et al. (2025) on *A Survey on Error-Bounded Lossy Compression for Scientific Datasets* ([DOI](https://doi.org/10.1145/3733104)); and Mishchenko et al. (2024) on *Distributed learning with compressed gradient differences* ([DOI](https://doi.org/10.1080/10556788.2024.2358790)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is $b^\star \le 2$ at 1.4B parameters?
@@ -111,21 +114,23 @@ The obstruction is **confounded measurement compounded by cost**.
 
 ## 9. Key References
 
-- **[Foundational]** F. Seide, H. Fu, J. Droppo, G. Li, D. Yu. *1-Bit Stochastic Gradient Descent and its Application to Data-Parallel Distributed Training of Speech DNNs.* Interspeech, 2014.
-- **[Foundational]** D. Alistarh, D. Grubic, J. Li, R. Tomioka, M. Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — arXiv:1610.02132
-- **[Foundational]** A. T. Suresh, F. X. Yu, S. Kumar, H. B. McMahan. *Distributed Mean Estimation with Limited Communication.* ICML, 2017. — arXiv:1611.00429
-- **[Foundational]** Y. Lin, S. Han, H. Mao, Y. Wang, W. J. Dally. *Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training.* ICLR, 2018. — arXiv:1712.01887
-- **[Theory SOTA]** S. P. Karimireddy, Q. Rebjock, S. U. Stich, M. Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — arXiv:1901.09847
-- **[Theory SOTA]** P. Richtárik, I. Sokolov, I. Fatkhullin. *EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback.* NeurIPS, 2021. — arXiv:2106.05203
-- **[Theory SOTA]** P. Mayekar, H. Tyagi. *RATQ: A Universal Fixed-Length Quantizer for Stochastic Optimization.* AISTATS 2020 / IEEE Transactions on Information Theory, 2021.
-- **[SOTA]** T. Vogels, S. P. Karimireddy, M. Jaggi. *PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization.* NeurIPS, 2019. — arXiv:1905.13727
-- **[SOTA]** J. Bernstein, Y.-X. Wang, K. Azizzadenesheli, A. Anandkumar. *signSGD: Compressed Optimisation for Non-Convex Problems.* ICML, 2018. — arXiv:1802.04434
-- **[SOTA]** H. Tang et al. *1-bit Adam: Communication Efficient Large-Scale Training with Adam's Convergence Speed.* ICML, 2021. — arXiv:2102.02888
-- **[SOTA]** G. Wang et al. *ZeRO++: Extremely Efficient Collective Communication for Giant Model Training.* Microsoft DeepSpeed, 2023. — arXiv:2306.10209
-- **[SOTA]** J. Jia et al. *SDP4Bit: Toward 4-bit Communication Quantization in Sharded Data Parallelism for LLM Training.* NeurIPS, 2024.
-- **[SOTA]** H. Peng et al. *FP8-LM: Training FP8 Large Language Models.* 2023. — arXiv:2310.18313
-- **[Critical / Survey]** S. Agarwal, H. Wang, S. Venkataraman, D. Papailiopoulos. *On the Utility of Gradient Compression in Distributed Training Systems.* MLSys, 2022. — arXiv:2103.00543
-- **[Survey]** H. Xu et al. *GRACE: A Compressed Communication Framework for Distributed Machine Learning.* ICDCS, 2021.
+- **[Foundational]** F. Seide, H. Fu, J. Droppo, G. Li, D. Yu. *1-Bit Stochastic Gradient Descent and its Application to Data-Parallel Distributed Training of Speech DNNs.* Interspeech, 2014 — [DOI](https://doi.org/10.21437/interspeech.2014-274)
+- **[Foundational]** D. Alistarh, D. Grubic, J. Li, R. Tomioka, M. Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — [arXiv:1610.02132](https://arxiv.org/abs/1610.02132)
+- **[Foundational]** A. T. Suresh, F. X. Yu, S. Kumar, H. B. McMahan. *Distributed Mean Estimation with Limited Communication.* ICML, 2017. — [arXiv:1611.00429](https://arxiv.org/abs/1611.00429)
+- **[Foundational]** Y. Lin, S. Han, H. Mao, Y. Wang, W. J. Dally. *Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training.* ICLR, 2018. — [arXiv:1712.01887](https://arxiv.org/abs/1712.01887)
+- **[Theory SOTA]** S. P. Karimireddy, Q. Rebjock, S. U. Stich, M. Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — [arXiv:1901.09847](https://arxiv.org/abs/1901.09847)
+- **[Theory SOTA]** P. Richtárik, I. Sokolov, I. Fatkhullin. *EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback.* NeurIPS, 2021. — [arXiv:2106.05203](https://arxiv.org/abs/2106.05203)
+- **[Theory SOTA]** P. Mayekar, H. Tyagi. *RATQ: A Universal Fixed-Length Quantizer for Stochastic Optimization.* AISTATS 2020 / IEEE Transactions on Information Theory, 2021 — [DOI](https://doi.org/10.1109/tit.2021.3058663)
+- **[SOTA]** T. Vogels, S. P. Karimireddy, M. Jaggi. *PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization.* NeurIPS, 2019. — [arXiv:1905.13727](https://arxiv.org/abs/1905.13727)
+- **[SOTA]** J. Bernstein, Y.-X. Wang, K. Azizzadenesheli, A. Anandkumar. *signSGD: Compressed Optimisation for Non-Convex Problems.* ICML, 2018. — [arXiv:1802.04434](https://arxiv.org/abs/1802.04434)
+- **[SOTA]** H. Tang et al. *1-bit Adam: Communication Efficient Large-Scale Training with Adam's Convergence Speed.* ICML, 2021. — [arXiv:2102.02888](https://arxiv.org/abs/2102.02888)
+- **[SOTA]** G. Wang et al. *ZeRO++: Extremely Efficient Collective Communication for Giant Model Training.* Microsoft DeepSpeed, 2023. — [arXiv:2306.10209](https://arxiv.org/abs/2306.10209)
+- **[SOTA]** J. Jia et al. *SDP4Bit: Toward 4-bit Communication Quantization in Sharded Data Parallelism for LLM Training.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0279)
+- **[SOTA]** H. Peng et al. *FP8-LM: Training FP8 Large Language Models.* 2023. — [arXiv:2310.18313](https://arxiv.org/abs/2310.18313)
+- **[Critical / Survey]** S. Agarwal, H. Wang, S. Venkataraman, D. Papailiopoulos. *On the Utility of Gradient Compression in Distributed Training Systems.* MLSys, 2022. — [arXiv:2103.00543](https://arxiv.org/abs/2103.00543)
+- **[Survey]** H. Xu et al. *GRACE: A Compressed Communication Framework for Distributed Machine Learning.* ICDCS, 2021 — [DOI](https://doi.org/10.1109/icdcs51616.2021.00060)
+- **[SOTA]** Sheng Di, Jinyang Liu, et al.. *A Survey on Error-Bounded Lossy Compression for Scientific Datasets.* 2025. — [DOI](https://doi.org/10.1145/3733104)
+- **[SOTA]** Konstantin Mishchenko, Eduard Gorbunov, et al.. *Distributed learning with compressed gradient differences.* 2024. — [DOI](https://doi.org/10.1080/10556788.2024.2358790)
 
 ## 10. Worked Example
 

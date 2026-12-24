@@ -4,10 +4,11 @@ title: "Offloaded Optimizer States Without Step-Time Penalty"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Offloaded Optimizer States Without Step-Time Penalty
@@ -97,6 +98,8 @@ Secondary: the loss-gap half needs matched-token runs at $\ge 1$B to have any po
 - **Near-storage and near-memory update** (Smart-Infinity line, HPCA/ISCA communities). Prototype hardware.
 - **Staleness-tolerant schedules.** Interest in $\tau > 1$ DPU with LR compensation; no published pretraining-scale ablation. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.3B decoder-only, 64 H100s, ZeRO-3, sequence 4096, micro-batch 4 seqs/GPU, $k=1$ (global batch ~1.05M tokens — at or under critical batch for this scale), 100B tokens, 3 seeds per arm.
@@ -113,20 +116,22 @@ Secondary: the loss-gap half needs matched-token runs at $\ge 1$B to have any po
 
 ## 9. Key References
 
-- **[Foundational]** S. Rajbhandari, J. Rasley, O. Ruwase, Y. He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — arXiv:1910.02054
-- **[Foundational]** J. Ren, S. Rajbhandari, R. Y. Aminabadi, O. Ruwase, S. Yang, M. Zhang, D. Li, Y. He. *ZeRO-Offload: Democratizing Billion-Scale Model Training.* USENIX ATC 2021. — arXiv:2101.06840
-- **[SOTA]** S. Rajbhandari, O. Ruwase, J. Rasley, S. Smith, Y. He. *ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning.* SC 2021. — arXiv:2104.07857
-- **[SOTA]** J. Fang, Z. Zhu, S. Li, H. Su, Y. Yu, J. Zhou, Y. You. *PatrickStar: Parallel Training of Pre-trained Models via Chunk-based Dynamic Memory Management.* IEEE TPDS, 2023. — arXiv:2108.05818
-- **[SOTA]** X. Sun et al. *STRONGHOLD: Fast and Affordable Billion-Scale Deep Learning Model Training.* SC 2022.
-- **[SOTA]** T. Dettmers, M. Lewis, S. Shleifer, L. Zettlemoyer. *8-bit Optimizers via Block-wise Quantization.* ICLR 2022. — arXiv:2110.02861
-- **[SOTA]** J. Zhao, Z. Zhang, B. Chen, Z. Wang, A. Anandkumar, Y. Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — arXiv:2403.03507
-- **[SOTA]** Y. Zhang et al. *Adam-mini: Use Fewer Learning Rates To Gain More.* ICLR 2025. — arXiv:2406.16793
-- **[Empirical]** C. Liao et al. *Adding NVMe SSDs to Enable and Accelerate 100B Model Fine-tuning on a Single GPU.* 2024. — arXiv:2403.06504
-- **[Empirical]** H. Jang et al. *Smart-Infinity: Fast Large Language Model Training using Near-Storage Processing on a Real System.* HPCA 2024.
-- **[Theory]** A. Agarwal, J. C. Duchi. *Distributed Delayed Stochastic Optimization.* NeurIPS 2011.
+- **[Foundational]** S. Rajbhandari, J. Rasley, O. Ruwase, Y. He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[Foundational]** J. Ren, S. Rajbhandari, R. Y. Aminabadi, O. Ruwase, S. Yang, M. Zhang, D. Li, Y. He. *ZeRO-Offload: Democratizing Billion-Scale Model Training.* USENIX ATC 2021. — [arXiv:2101.06840](https://arxiv.org/abs/2101.06840)
+- **[SOTA]** S. Rajbhandari, O. Ruwase, J. Rasley, S. Smith, Y. He. *ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning.* SC 2021. — [arXiv:2104.07857](https://arxiv.org/abs/2104.07857)
+- **[SOTA]** J. Fang, Z. Zhu, S. Li, H. Su, Y. Yu, J. Zhou, Y. You. *PatrickStar: Parallel Training of Pre-trained Models via Chunk-based Dynamic Memory Management.* IEEE TPDS, 2023. — [arXiv:2108.05818](https://arxiv.org/abs/2108.05818) — [DOI](https://doi.org/10.1109/tpds.2022.3219819)
+- **[SOTA]** X. Sun et al. *STRONGHOLD: Fast and Affordable Billion-Scale Deep Learning Model Training.* SC 2022 — [DOI](https://doi.org/10.1109/sc41404.2022.00076)
+- **[SOTA]** T. Dettmers, M. Lewis, S. Shleifer, L. Zettlemoyer. *8-bit Optimizers via Block-wise Quantization.* ICLR 2022. — [arXiv:2110.02861](https://arxiv.org/abs/2110.02861)
+- **[SOTA]** J. Zhao, Z. Zhang, B. Chen, Z. Wang, A. Anandkumar, Y. Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — [arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- **[SOTA]** Y. Zhang et al. *Adam-mini: Use Fewer Learning Rates To Gain More.* ICLR 2025. — [arXiv:2406.16793](https://arxiv.org/abs/2406.16793)
+- **[Empirical]** C. Liao et al. *Adding NVMe SSDs to Enable and Accelerate 100B Model Fine-tuning on a Single GPU.* 2024. — [arXiv:2403.06504](https://arxiv.org/abs/2403.06504)
+- **[Empirical]** H. Jang et al. *Smart-Infinity: Fast Large Language Model Training using Near-Storage Processing on a Real System.* HPCA 2024 — [DOI](https://doi.org/10.1109/hpca57654.2024.00034)
+- **[Theory]** A. Agarwal, J. C. Duchi. *Distributed Delayed Stochastic Optimization.* NeurIPS 2011 — [DOI](https://doi.org/10.1109/cdc.2012.6426626)
 - **[Theory]** S. U. Stich, S. P. Karimireddy. *The Error-Feedback Framework: Better Rates for SGD with Delayed Gradients and Compressed Updates.* JMLR, 2020.
-- **[Context]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — arXiv:1812.06162
-- **[Survey]** J. Duan et al. *Efficient Training of Large Language Models on Distributed Infrastructures: A Survey.* 2024. — arXiv:2407.20018
+- **[Context]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Survey]** J. Duan et al. *Efficient Training of Large Language Models on Distributed Infrastructures: A Survey.* 2024. — [arXiv:2407.20018](https://arxiv.org/abs/2407.20018) — [DOI](https://doi.org/10.1007/s44336-026-00038-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

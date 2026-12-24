@@ -4,10 +4,11 @@ title: "Jailbreak Robustness Versus Capability Tradeoff"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jailbreak Robustness Versus Capability Tradeoff
@@ -100,6 +101,8 @@ The core obstruction is **confounded measurement compounded by a non-identifiabl
 - **Over-refusal as a first-class metric.** OR-Bench and XSTest are now routinely reported alongside ASR — a methodological improvement that makes the tradeoff measurable for the first time. *(frontier — verify)* Several 2026 frontier model cards report paired ASR/over-refusal frontiers rather than single points.
 - **Theory.** Sparse. Anwar et al. (TMLR 2024) catalogs the gap without closing it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)); and Mehrotra et al. (2024) on *Tree of Attacks: Jailbreaking Black-Box LLMs Automatically* ([DOI](https://doi.org/10.52202/079017-1952)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the strongest open defense cost capability *after* removing over-refusal as an explanation?
@@ -112,21 +115,23 @@ The core obstruction is **confounded measurement compounded by a non-identifiabl
 
 ## 9. Key References
 
-- **[Foundational]** Tsipras, Santurkar, Engstrom, Turner, Madry. *Robustness May Be at Odds with Accuracy.* ICLR, 2019. — arXiv:1805.12152
-- **[Foundational]** Yang, Rashtchian, Zhang, Salakhutdinov, Chaudhuri. *A Closer Look at Accuracy vs. Robustness.* NeurIPS, 2020. — arXiv:2003.02460
-- **[Foundational]** Wei, Haghtalab, Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS, 2023. — arXiv:2307.02483
-- **[Foundational]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[SOTA]** Zou et al. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS, 2024. — arXiv:2406.04313
-- **[SOTA]** Sharma et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* Anthropic, 2025. — arXiv:2501.18837
-- **[SOTA]** Andriushchenko, Croce, Flammarion. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR, 2025. — arXiv:2404.02151
-- **[Benchmark]** Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Benchmark]** Chao et al. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2404.01318
-- **[Benchmark]** Röttger et al. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models.* NAACL, 2024. — arXiv:2308.01263
-- **[Benchmark]** Cui et al. *OR-Bench: An Over-Refusal Benchmark for Large Language Models.* 2024. — arXiv:2405.20947
-- **[Evidence]** Qi et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Evidence]** Qi et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — arXiv:2406.05946
-- **[Evidence]** Bianchi et al. *Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions.* ICLR, 2024. — arXiv:2309.07875
-- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — arXiv:2404.09932
+- **[Foundational]** Tsipras, Santurkar, Engstrom, Turner, Madry. *Robustness May Be at Odds with Accuracy.* ICLR, 2019. — [arXiv:1805.12152](https://arxiv.org/abs/1805.12152)
+- **[Foundational]** Yang, Rashtchian, Zhang, Salakhutdinov, Chaudhuri. *A Closer Look at Accuracy vs. Robustness.* NeurIPS, 2020. — [arXiv:2003.02460](https://arxiv.org/abs/2003.02460)
+- **[Foundational]** Wei, Haghtalab, Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS, 2023. — [arXiv:2307.02483](https://arxiv.org/abs/2307.02483) — [DOI](https://doi.org/10.52202/075280-3508)
+- **[Foundational]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[SOTA]** Zou et al. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS, 2024. — [arXiv:2406.04313](https://arxiv.org/abs/2406.04313) — [DOI](https://doi.org/10.52202/079017-2651)
+- **[SOTA]** Sharma et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* Anthropic, 2025. — [arXiv:2501.18837](https://arxiv.org/abs/2501.18837)
+- **[SOTA]** Andriushchenko, Croce, Flammarion. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR, 2025. — [arXiv:2404.02151](https://arxiv.org/abs/2404.02151)
+- **[Benchmark]** Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Benchmark]** Chao et al. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2404.01318](https://arxiv.org/abs/2404.01318) — [DOI](https://doi.org/10.52202/079017-1745)
+- **[Benchmark]** Röttger et al. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models.* NAACL, 2024. — [arXiv:2308.01263](https://arxiv.org/abs/2308.01263)
+- **[Benchmark]** Cui et al. *OR-Bench: An Over-Refusal Benchmark for Large Language Models.* 2024. — [arXiv:2405.20947](https://arxiv.org/abs/2405.20947)
+- **[Evidence]** Qi et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Evidence]** Qi et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[Evidence]** Bianchi et al. *Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions.* ICLR, 2024. — [arXiv:2309.07875](https://arxiv.org/abs/2309.07875)
+- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
+- **[SOTA]** Anay Mehrotra, Manolis Zampetakis, et al.. *Tree of Attacks: Jailbreaking Black-Box LLMs Automatically.* 2024. — [DOI](https://doi.org/10.52202/079017-1952)
 
 ## 10. Worked Example
 

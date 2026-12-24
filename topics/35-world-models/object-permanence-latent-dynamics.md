@@ -4,10 +4,11 @@ title: "Object Permanence in Learned Latent Dynamics"
 topic: 35-world-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Object Permanence in Learned Latent Dynamics
@@ -92,6 +93,8 @@ Three specific obstructions, in order of bite:
 - **Developmental-psychology-derived benchmark suites** — GRASP (Jassim et al., IJCAI 2024) and InfLevel extend VoE probing to language-conditioned models. All inherit obstruction 1.
 - **Object-centric world models for control** — DeepMind and academic groups continue slot-based dynamics; the reported gains are in sample efficiency, with permanence an untested side effect.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Motamed et al. (2026) on *Do generative video models understand physical principles?* ([DOI](https://doi.org/10.1109/wacv61042.2026.00099)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does occlusion half-life $T_{1/2}$ scale with data, or saturate at the training distribution's longest occlusion?
@@ -104,17 +107,18 @@ Three specific obstructions, in order of bite:
 
 ## 9. Key References
 
-- **[Foundational]** Renée Baillargeon, Julie DeVos. *Object permanence in young infants: Further evidence.* Child Development, 1991.
-- **[Foundational]** Ronan Riochet, Mario Ynocente Castro, Mathieu Bernard, Adam Lerer, Rob Fergus, Véronique Izard, Emmanuel Dupoux. *IntPhys 2019: A Benchmark for Visual Intuitive Physics Understanding.* IEEE TPAMI, 2021.
+- **[Foundational]** Renée Baillargeon, Julie DeVos. *Object permanence in young infants: Further evidence.* Child Development, 1991 — [DOI](https://doi.org/10.1111/j.1467-8624.1991.tb01602.x)
+- **[Foundational]** Ronan Riochet, Mario Ynocente Castro, Mathieu Bernard, Adam Lerer, Rob Fergus, Véronique Izard, Emmanuel Dupoux. *IntPhys 2019: A Benchmark for Visual Intuitive Physics Understanding.* IEEE TPAMI, 2021 — [DOI](https://doi.org/10.1109/tpami.2021.3083839)
 - **[Foundational]** Kevin Smith, Lingjie Mei, Shunyu Yao, Jiajun Wu, Elizabeth Spelke, Joshua Tenenbaum, Tomer Ullman. *Modeling Expectation Violation in Intuitive Physics with Coarse Probabilistic Object Representations.* NeurIPS, 2019.
-- **[SOTA]** Luis Piloto, Ari Weinstein, Peter Battaglia, Matthew Botvinick. *Intuitive physics learning in a deep-learning model inspired by developmental psychology.* Nature Human Behaviour, 2022.
-- **[SOTA]** Quentin Garrido, Nicolas Ballas, Mahmoud Assran, Adrien Bardes, Laurent Najman, Michael Rabbat, Emmanuel Dupoux, Yann LeCun. *Intuitive physics understanding emerges from self-supervised pretraining on natural videos.* 2025.
-- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025.
-- **[SOTA]** Thomas Kipf, Gamaleldin Elsayed, Aravindh Mahendran, Austin Stone, Sara Sabour, Georg Heigold, Rico Jonschkowski, Alexey Dosovitskiy, Klaus Greff. *Conditional Object-Centric Learning from Video.* ICLR, 2022.
+- **[SOTA]** Luis Piloto, Ari Weinstein, Peter Battaglia, Matthew Botvinick. *Intuitive physics learning in a deep-learning model inspired by developmental psychology.* Nature Human Behaviour, 2022 — [DOI](https://doi.org/10.1038/s41562-022-01394-8)
+- **[SOTA]** Quentin Garrido, Nicolas Ballas, Mahmoud Assran, Adrien Bardes, Laurent Najman, Michael Rabbat, Emmanuel Dupoux, Yann LeCun. *Intuitive physics understanding emerges from self-supervised pretraining on natural videos.* 2025 — [arXiv:2502.11831](https://arxiv.org/abs/2502.11831)
+- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[SOTA]** Thomas Kipf, Gamaleldin Elsayed, Aravindh Mahendran, Austin Stone, Sara Sabour, Georg Heigold, Rico Jonschkowski, Alexey Dosovitskiy, Klaus Greff. *Conditional Object-Centric Learning from Video.* ICLR, 2022 — [arXiv:2111.12594](https://arxiv.org/abs/2111.12594)
 - **[Survey/Benchmark]** Luca Weihs, Amanda Rose Yuile, Renée Baillargeon, Cynthia Fisher, Gary Marcus, Roozbeh Mottaghi, Aniruddha Kembhavi. *Benchmarking Progress to Infant-Level Physical Reasoning in AI.* TMLR, 2022.
-- **[Benchmark]** Daniel Bear et al. *Physion: Evaluating Physical Prediction from Vision in Humans and Machines.* NeurIPS Datasets & Benchmarks, 2021.
-- **[Theory]** Francesco Locatello, Stefan Bauer, Mario Lucic, Gunnar Rätsch, Sylvain Gelly, Bernhard Schölkopf, Olivier Bachem. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019 (Best Paper).
-- **[Theory]** Ilyes Khemakhem, Diederik Kingma, Ricardo Monti, Aapo Hyvärinen. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020.
+- **[Benchmark]** Daniel Bear et al. *Physion: Evaluating Physical Prediction from Vision in Humans and Machines.* NeurIPS Datasets & Benchmarks, 2021 — [arXiv:2106.08261](https://arxiv.org/abs/2106.08261)
+- **[Theory]** Francesco Locatello, Stefan Bauer, Mario Lucic, Gunnar Rätsch, Sylvain Gelly, Bernhard Schölkopf, Olivier Bachem. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019 (Best Paper) — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Theory]** Ilyes Khemakhem, Diederik Kingma, Ricardo Monti, Aapo Hyvärinen. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020 — [arXiv:1907.04809](https://arxiv.org/abs/1907.04809)
+- **[SOTA]** Saman Motamed, Laura Culp, et al.. *Do generative video models understand physical principles?.* 2026. — [DOI](https://doi.org/10.1109/wacv61042.2026.00099)
 
 ## 10. Worked Example
 

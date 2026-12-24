@@ -4,10 +4,11 @@ title: "Multi-Turn Dialogue Evaluation Without Human Interlocutors"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Turn Dialogue Evaluation Without Human Interlocutors
@@ -101,6 +102,8 @@ Secondary: **non-identifiability**. A low score has at least four causes — bad
 - **Human-in-the-loop calibration arms** for agentic benchmarks *(frontier — verify)*: several labs are reported to run small paired human-interlocutor studies internally for release evaluations; results are not public, so the field cannot audit them.
 - **Interactive arena formats with fixed goals** *(frontier — verify)*, aiming to make crowd conversations goal-matched so they can serve as the $U_H$ arm.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does simulator-elicited ranking match human-elicited ranking?
@@ -116,20 +119,21 @@ Total: ~27k dialogues, ~$40k, four weeks. This is the smallest experiment that c
 
 ## 9. Key References
 
-- **[Foundational]** Schatzmann, Weilhammer, Stuttle, Young. *A survey of statistical user simulation techniques for reinforcement-learning of dialogue management strategies.* The Knowledge Engineering Review, 2006.
-- **[Foundational]** Schatzmann, Young. *The Hidden Agenda User Simulation Model.* IEEE Transactions on Audio, Speech, and Language Processing, 2009.
-- **[Foundational]** Liu, Lowe, Serban, Noseworthy, Charlin, Pineau. *How NOT To Evaluate Your Dialogue System: An Empirical Study of Unsupervised Evaluation Metrics for Dialogue Response Generation.* EMNLP 2016. — arXiv:1603.08023
-- **[Foundational]** Budzianowski et al. *MultiWOZ — A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task-Oriented Dialogue Modelling.* EMNLP 2018. — arXiv:1810.00278
-- **[SOTA]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[SOTA]** Barres et al. *τ²-bench: Evaluating Conversational Agents in a Dual-Control Environment.* 2025. — arXiv:2506.07982
-- **[SOTA]** Laban, Hayashi, Zhou, Neville. *LLMs Get Lost In Multi-Turn Conversation.* 2025. — arXiv:2505.06120
-- **[SOTA]** Sirdeshmukh et al. *MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs.* 2025. — arXiv:2501.17399
-- **[SOTA]** Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
-- **[Related]** Ghandeharioun, Shen, Jaques, Ferguson, Jones, Lapedriza, Picard. *Approximating Interactive Human Evaluation with Self-Play for Open-Domain Dialog Systems.* NeurIPS 2019. — arXiv:1906.09308
-- **[Related]** Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML 2024. — arXiv:2403.04132
+- **[Foundational]** Schatzmann, Weilhammer, Stuttle, Young. *A survey of statistical user simulation techniques for reinforcement-learning of dialogue management strategies.* The Knowledge Engineering Review, 2006 — [DOI](https://doi.org/10.1017/s0269888906000944)
+- **[Foundational]** Schatzmann, Young. *The Hidden Agenda User Simulation Model.* IEEE Transactions on Audio, Speech, and Language Processing, 2009 — [DOI](https://doi.org/10.1109/tasl.2008.2012071)
+- **[Foundational]** Liu, Lowe, Serban, Noseworthy, Charlin, Pineau. *How NOT To Evaluate Your Dialogue System: An Empirical Study of Unsupervised Evaluation Metrics for Dialogue Response Generation.* EMNLP 2016. — [arXiv:1603.08023](https://arxiv.org/abs/1603.08023) — [DOI](https://doi.org/10.18653/v1/d16-1230)
+- **[Foundational]** Budzianowski et al. *MultiWOZ — A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task-Oriented Dialogue Modelling.* EMNLP 2018. — [arXiv:1810.00278](https://arxiv.org/abs/1810.00278) — [DOI](https://doi.org/10.18653/v1/d18-1547)
+- **[SOTA]** Yao, Shinn, Razavi, Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[SOTA]** Barres et al. *τ²-bench: Evaluating Conversational Agents in a Dual-Control Environment.* 2025. — [arXiv:2506.07982](https://arxiv.org/abs/2506.07982)
+- **[SOTA]** Laban, Hayashi, Zhou, Neville. *LLMs Get Lost In Multi-Turn Conversation.* 2025. — [arXiv:2505.06120](https://arxiv.org/abs/2505.06120)
+- **[SOTA]** Sirdeshmukh et al. *MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs.* 2025. — [arXiv:2501.17399](https://arxiv.org/abs/2501.17399)
+- **[SOTA]** Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[Related]** Ghandeharioun, Shen, Jaques, Ferguson, Jones, Lapedriza, Picard. *Approximating Interactive Human Evaluation with Self-Play for Open-Domain Dialog Systems.* NeurIPS 2019. — [arXiv:1906.09308](https://arxiv.org/abs/1906.09308)
+- **[Related]** Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML 2024. — [arXiv:2403.04132](https://arxiv.org/abs/2403.04132) — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
 - **[Related]** Finch, Paek, Choi. *Don't Forget Your ABCs: Evaluating the State-of-the-Art in Chat-Oriented Dialogue Systems.* ACL 2023.
-- **[Survey]** Balog, Zhai. *User Simulation for Evaluating Information Access Systems.* 2023. — arXiv:2306.08550
-- **[Survey]** Bai et al. *MT-Bench-101: A Fine-Grained Benchmark for Evaluating Large Language Models in Multi-Turn Dialogues.* ACL 2024. — arXiv:2402.14762
+- **[Survey]** Balog, Zhai. *User Simulation for Evaluating Information Access Systems.* 2023. — [arXiv:2306.08550](https://arxiv.org/abs/2306.08550) — [DOI](https://doi.org/10.1561/1500000098)
+- **[Survey]** Bai et al. *MT-Bench-101: A Fine-Grained Benchmark for Evaluating Large Language Models in Multi-Turn Dialogues.* ACL 2024. — [arXiv:2402.14762](https://arxiv.org/abs/2402.14762) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.401)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

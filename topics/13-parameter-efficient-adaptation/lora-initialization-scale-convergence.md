@@ -4,10 +4,11 @@ title: "Initialization Scale for LoRA Convergence"
 topic: 13-parameter-efficient-adaptation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Initialization Scale for LoRA Convergence
@@ -79,6 +80,8 @@ Quantities as measured:
 - **$\mu$P for adapters.** Extending Tensor Programs V (Yang & Hu) to the two-factor low-rank case. Groups: Hayou/Yu (Singapore/Berkeley line), and industrial labs training adapter fleets where per-scale retuning is the actual cost driver.
 - **Magnitude/direction decomposition.** DoRA (Liu et al., ICML 2024) separates the update into norm and direction, which changes the init question's shape rather than answering it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **The $\rho$-matched init ablation.**
@@ -90,17 +93,18 @@ Quantities as measured:
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[SOTA — theory]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *The Impact of Initialization on LoRA Finetuning Dynamics.* NeurIPS, 2024. — arXiv:2406.08447
-- **[SOTA — theory]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — arXiv:2402.12354
-- **[SOTA — scaling]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — arXiv:2312.03732
-- **[SOTA — empirical]** Fanxu Meng, Zhaohui Wang, Muhan Zhang. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models.* NeurIPS, 2024. — arXiv:2404.02948
-- **[SOTA — empirical]** Shaowen Wang, Linxi Yu, Jian Li. *LoRA-GA: Low-Rank Adaptation with Gradient Approximation.* NeurIPS, 2024. — arXiv:2407.05000
-- **[Related]** Shih-Yang Liu, Chien-Yi Wang, Hongxu Yin, Pavlo Molchanov, Yu-Chiang Frank Wang, Kwang-Ting Cheng, Min-Hung Chen. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — arXiv:2402.09353
-- **[Related]** Fangzhao Zhang, Mert Pilanci. *Riemannian Preconditioned LoRA for Fine-Tuning Foundation Models.* ICML, 2024.
-- **[Evidence]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[Evidence]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Foundational — transfer]** Greg Yang, Edward J. Hu, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA — theory]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *The Impact of Initialization on LoRA Finetuning Dynamics.* NeurIPS, 2024. — [arXiv:2406.08447](https://arxiv.org/abs/2406.08447) — [DOI](https://doi.org/10.52202/079017-3715)
+- **[SOTA — theory]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — [arXiv:2402.12354](https://arxiv.org/abs/2402.12354)
+- **[SOTA — scaling]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — [arXiv:2312.03732](https://arxiv.org/abs/2312.03732)
+- **[SOTA — empirical]** Fanxu Meng, Zhaohui Wang, Muhan Zhang. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models.* NeurIPS, 2024. — [arXiv:2404.02948](https://arxiv.org/abs/2404.02948)
+- **[SOTA — empirical]** Shaowen Wang, Linxi Yu, Jian Li. *LoRA-GA: Low-Rank Adaptation with Gradient Approximation.* NeurIPS, 2024. — [arXiv:2407.05000](https://arxiv.org/abs/2407.05000) — [DOI](https://doi.org/10.52202/079017-1741)
+- **[Related]** Shih-Yang Liu, Chien-Yi Wang, Hongxu Yin, Pavlo Molchanov, Yu-Chiang Frank Wang, Kwang-Ting Cheng, Min-Hung Chen. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — [arXiv:2402.09353](https://arxiv.org/abs/2402.09353)
+- **[Related]** Fangzhao Zhang, Mert Pilanci. *Riemannian Preconditioned LoRA for Fine-Tuning Foundation Models.* ICML, 2024 — [arXiv:2402.02347](https://arxiv.org/abs/2402.02347)
+- **[Evidence]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Evidence]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Foundational — transfer]** Greg Yang, Edward J. Hu, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

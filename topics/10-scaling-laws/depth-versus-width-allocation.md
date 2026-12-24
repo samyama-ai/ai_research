@@ -4,10 +4,11 @@ title: "Depth Versus Width Allocation Law"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Depth Versus Width Allocation Law
@@ -98,6 +99,8 @@ Correcting all three costs $\ge 5\times$ the compute of a naive sweep at every s
 - **Layer-sharing and recurrent-depth models** (e.g. weight-tied "looped" transformers) decouple $L$ from $N$ and turn the shape question into a compute-per-token question.
 - **Mechanistic depth studies** measuring per-layer marginal contribution via layer pruning, which consistently find deep-middle layers highly redundant — evidence that the effective depth is well below $L$.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is $\alpha$ in $L^\star \propto N^{\alpha}$ distinguishable from $1/3$ (constant aspect ratio) and from $0$ (log depth)?
@@ -110,16 +113,17 @@ Correcting all three costs $\ge 5\times$ the compute of a naive sweep at every s
 
 ## 9. Key References
 
-- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
+- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
 - **[Foundational]** Yoav Levine, Noam Wies, Or Sharir, Hofit Bata, Amnon Shashua. *Limits to Depth Efficiencies of Self-Attention.* NeurIPS, 2020.
-- **[SOTA]** Ibrahim Alabdulmohsin, Xiaohua Zhai, Alexander Kolesnikov, Lucas Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023. — arXiv:2305.13035
-- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — arXiv:2310.02244
-- **[Empirical]** Yi Tay, Mostafa Dehghani, Jinfeng Rao, et al. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR, 2022. — arXiv:2109.10686
-- **[Empirical]** Zechun Liu, Changsheng Zhao, Forrest Iandola, et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML, 2024. — arXiv:2402.14905
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023.
-- **[Theory]** Matus Telgarsky. *Benefits of Depth in Neural Networks.* COLT, 2016. — arXiv:1602.04485
-- **[Empirical]** Jackson Petty, Sjoerd van Steenkiste, Ishita Dasgupta, Fei Sha, Dan Garrette, Tal Linzen. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL, 2024.
-- **[Related]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024.
+- **[SOTA]** Ibrahim Alabdulmohsin, Xiaohua Zhai, Alexander Kolesnikov, Lucas Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023. — [arXiv:2305.13035](https://arxiv.org/abs/2305.13035) — [DOI](https://doi.org/10.52202/075280-0722)
+- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — [arXiv:2310.02244](https://arxiv.org/abs/2310.02244)
+- **[Empirical]** Yi Tay, Mostafa Dehghani, Jinfeng Rao, et al. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR, 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
+- **[Empirical]** Zechun Liu, Changsheng Zhao, Forrest Iandola, et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML, 2024. — [arXiv:2402.14905](https://arxiv.org/abs/2402.14905)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory]** Matus Telgarsky. *Benefits of Depth in Neural Networks.* COLT, 2016. — [arXiv:1602.04485](https://arxiv.org/abs/1602.04485)
+- **[Empirical]** Jackson Petty, Sjoerd van Steenkiste, Ishita Dasgupta, Fei Sha, Dan Garrette, Tal Linzen. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL, 2024 — [arXiv:2310.19956](https://arxiv.org/abs/2310.19956)
+- **[Related]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024 — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

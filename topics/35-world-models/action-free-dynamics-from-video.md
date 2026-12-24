@@ -4,10 +4,11 @@ title: "Learning Dynamics From Passive Video Without Action Labels"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Dynamics From Passive Video Without Action Labels
@@ -101,6 +102,8 @@ Secondary: dataset filtering is a hidden variable. Genie's 244k$\to$30k-hour fil
 - **Causal representation learning** (Amsterdam/Mila: Lippe, Lachapelle) — identifiability theory for interaction variables; currently on synthetic and simulated data only.
 - **Driving world models** (Wayve GAIA line, others) — action-conditioned at deployment but pretrained on unlabeled dashcam video; the closest thing to a natural large-scale testbed with real actions available for a held-out slice.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bi et al. (2026) on *Motus: A Unified Latent Action World Model* ([DOI](https://doi.org/10.1109/cvpr54509.2026.03274)); and Zare et al. (2024) on *A Survey of Imitation Learning: Algorithms, Recent Developments, and Challenges* ([DOI](https://doi.org/10.1109/tcyb.2024.3395626)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the latent-action bottleneck buy anything beyond video pretraining, once the label budget is matched?
@@ -116,16 +119,18 @@ Secondary: dataset filtering is a hidden variable. Genie's 244k$\to$30k-hour fil
 
 ## 9. Key References
 
-- **[Foundational]** Ashley Edwards, Himanshu Sahni, Yannick Schroecker, Charles Isbell. *Imitating Latent Policies from Observation.* ICML, 2019.
-- **[Foundational]** Oleh Rybkin, Karl Pertsch, Konstantinos G. Derpanis, Kostas Daniilidis, Andrew Jaegle. *Learning What You Can Do Before Doing Anything.* ICLR, 2019.
-- **[SOTA]** Bowen Baker, Ilge Akkaya, Peter Zhokhov, Joost Huizinga, Jie Tang, Adrien Ecoffet, Brandon Houghton, Raul Sampedro, Jeff Clune. *Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos.* NeurIPS, 2022. — arXiv:2206.11795
-- **[SOTA]** Dominik Schmidt, Minqi Jiang. *Learning to Act without Actions.* ICLR, 2024. — arXiv:2312.10812
-- **[SOTA]** Jake Bruce et al. *Genie: Generative Interactive Environments.* ICML, 2024. — arXiv:2402.15391
-- **[SOTA]** Seonghyeon Ye et al. *Latent Action Pretraining from Videos (LAPA).* ICLR, 2025. — arXiv:2410.11758
-- **[Theory]** Phillip Lippe, Sara Magliacane, Sindy Löwe, Yuki M. Asano, Taco Cohen, Efstratios Gavves. *BISCUIT: Causal Representation Learning from Binary Interactions.* UAI, 2023.
-- **[Related]** Po-Chen Ko, Jiayuan Mao, Yilun Du, Shao-Hua Sun, Joshua B. Tenenbaum. *Learning to Act from Actionless Videos through Dense Correspondences.* ICLR, 2024.
-- **[Related]** Chuan Wen, Xingyu Lin, John So, Kai Chen, Qi Dou, Yang Gao, Pieter Abbeel. *Any-point Trajectory Modeling for Policy Learning.* RSS, 2024.
-- **[Related]** Pim de Haan, Dinesh Jayaraman, Sergey Levine. *Causal Confusion in Imitation Learning.* NeurIPS, 2019.
+- **[Foundational]** Ashley Edwards, Himanshu Sahni, Yannick Schroecker, Charles Isbell. *Imitating Latent Policies from Observation.* ICML, 2019 — [arXiv:1805.07914](https://arxiv.org/abs/1805.07914)
+- **[Foundational]** Oleh Rybkin, Karl Pertsch, Konstantinos G. Derpanis, Kostas Daniilidis, Andrew Jaegle. *Learning What You Can Do Before Doing Anything.* ICLR, 2019 — [arXiv:1806.09655](https://arxiv.org/abs/1806.09655)
+- **[SOTA]** Bowen Baker, Ilge Akkaya, Peter Zhokhov, Joost Huizinga, Jie Tang, Adrien Ecoffet, Brandon Houghton, Raul Sampedro, Jeff Clune. *Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos.* NeurIPS, 2022. — [arXiv:2206.11795](https://arxiv.org/abs/2206.11795) — [DOI](https://doi.org/10.52202/068431-1789)
+- **[SOTA]** Dominik Schmidt, Minqi Jiang. *Learning to Act without Actions.* ICLR, 2024. — [arXiv:2312.10812](https://arxiv.org/abs/2312.10812)
+- **[SOTA]** Jake Bruce et al. *Genie: Generative Interactive Environments.* ICML, 2024. — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
+- **[SOTA]** Seonghyeon Ye et al. *Latent Action Pretraining from Videos (LAPA).* ICLR, 2025. — [arXiv:2410.11758](https://arxiv.org/abs/2410.11758)
+- **[Theory]** Phillip Lippe, Sara Magliacane, Sindy Löwe, Yuki M. Asano, Taco Cohen, Efstratios Gavves. *BISCUIT: Causal Representation Learning from Binary Interactions.* UAI, 2023 — [DOI](https://doi.org/10.5281/zenodo.8027137)
+- **[Related]** Po-Chen Ko, Jiayuan Mao, Yilun Du, Shao-Hua Sun, Joshua B. Tenenbaum. *Learning to Act from Actionless Videos through Dense Correspondences.* ICLR, 2024 — [arXiv:2310.08576](https://arxiv.org/abs/2310.08576)
+- **[Related]** Chuan Wen, Xingyu Lin, John So, Kai Chen, Qi Dou, Yang Gao, Pieter Abbeel. *Any-point Trajectory Modeling for Policy Learning.* RSS, 2024 — [DOI](https://doi.org/10.15607/rss.2024.xx.092)
+- **[Related]** Pim de Haan, Dinesh Jayaraman, Sergey Levine. *Causal Confusion in Imitation Learning.* NeurIPS, 2019 — [arXiv:1905.11979](https://arxiv.org/abs/1905.11979)
+- **[SOTA]** Hongzhe Bi, Hengkai Tan, et al.. *Motus: A Unified Latent Action World Model.* 2026. — [DOI](https://doi.org/10.1109/cvpr54509.2026.03274)
+- **[SOTA]** Maryam Zare, Parham Mohsenzadeh Kebria, et al.. *A Survey of Imitation Learning: Algorithms, Recent Developments, and Challenges.* 2024. — [DOI](https://doi.org/10.1109/tcyb.2024.3395626)
 
 ## 10. Worked Example
 

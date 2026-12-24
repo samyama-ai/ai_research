@@ -4,10 +4,11 @@ title: "Hessian Approximation Fidelity in One-Shot Pruning"
 topic: 12-quantization-compression
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hessian Approximation Fidelity in One-Shot Pruning
@@ -98,6 +99,8 @@ Cheaper estimators sit on a fidelity ladder:
 - **Cross-layer curvature** — K-FAC-style block coupling and global saliency budgets replacing uniform per-layer sparsity *(frontier — verify)*.
 - **Curvature-free structured pruning** — SliceGPT (Ashkboos et al., ICLR 2024) removes the question by rotating into a PCA basis, sidestepping rather than solving it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cheng et al. (2024) on *A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations* ([DOI](https://doi.org/10.1109/tpami.2024.3447085)); and Zhu et al. (2024) on *A Survey on Model Compression for Large Language Models* ([DOI](https://doi.org/10.1162/tacl_a_00704)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed calibration budget, does off-diagonal curvature information change end-task loss beyond seed noise?
@@ -115,19 +118,21 @@ Cheaper estimators sit on a fidelity ladder:
 
 - **[Foundational]** Y. LeCun, J. Denker, S. Solla. *Optimal Brain Damage.* NeurIPS 1989.
 - **[Foundational]** B. Hassibi, D. Stork. *Second Order Derivatives for Network Pruning: Optimal Brain Surgeon.* NeurIPS 1992.
-- **[SOTA]** E. Frantar, D. Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML 2023. — arXiv:2301.00774
-- **[SOTA]** M. Sun, Z. Liu, A. Bair, J. Z. Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR 2024. — arXiv:2306.11695
-- **[SOTA]** X. Meng, K. Behdin, H. Wang, R. Mazumder. *ALPS: Improved Optimization for Highly Sparse One-Shot Pruning for Large Language Models.* NeurIPS 2024. — arXiv:2406.07831
-- E. Frantar, D. Alistarh. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning.* NeurIPS 2022. — arXiv:2208.11580
-- S. P. Singh, D. Alistarh. *WoodFisher: Efficient Second-Order Approximation for Neural Network Compression.* NeurIPS 2020. — arXiv:2004.14340
-- E. Kurtic et al. *The Optimal BERT Surgeon: Scalable and Accurate Second-Order Pruning for Large Language Models.* EMNLP 2022. — arXiv:2203.07259
-- R. Benbaki et al. *Fast as CHITA: Neural Network Pruning with Combinatorial Optimization.* ICML 2023. — arXiv:2302.14623
-- **[Theory]** F. Kunstner, L. Balles, P. Hennig. *Limitations of the Empirical Fisher Approximation for Natural Gradient Descent.* NeurIPS 2019. — arXiv:1905.12558
-- J. Martens, R. Grosse. *Optimizing Neural Networks with Kronecker-factored Approximate Curvature.* ICML 2015. — arXiv:1503.05671
-- L. Sagun, U. Evci, V. U. Güney, Y. Dauphin, L. Bottou. *Empirical Analysis of the Hessian of Over-Parametrized Neural Networks.* ICLR 2018 Workshop. — arXiv:1706.04454
-- B. Ghorbani, S. Krishnan, Y. Xiao. *An Investigation into Neural Net Optimization via Hessian Eigenvalue Density.* ICML 2019. — arXiv:1901.10159
-- M. Williams, N. Aletras. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL 2024. — arXiv:2311.09755
-- **[Survey]** D. Blalock, J. J. Gonzalez Ortiz, J. Frankle, J. Guttag. *What is the State of Neural Network Pruning?* MLSys 2020. — arXiv:2003.03033
+- **[SOTA]** E. Frantar, D. Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[SOTA]** M. Sun, Z. Liu, A. Bair, J. Z. Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[SOTA]** X. Meng, K. Behdin, H. Wang, R. Mazumder. *ALPS: Improved Optimization for Highly Sparse One-Shot Pruning for Large Language Models.* NeurIPS 2024. — [arXiv:2406.07831](https://arxiv.org/abs/2406.07831)
+- E. Frantar, D. Alistarh. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning.* NeurIPS 2022. — [arXiv:2208.11580](https://arxiv.org/abs/2208.11580) — [DOI](https://doi.org/10.52202/068431-0323)
+- S. P. Singh, D. Alistarh. *WoodFisher: Efficient Second-Order Approximation for Neural Network Compression.* NeurIPS 2020. — [arXiv:2004.14340](https://arxiv.org/abs/2004.14340)
+- E. Kurtic et al. *The Optimal BERT Surgeon: Scalable and Accurate Second-Order Pruning for Large Language Models.* EMNLP 2022. — [arXiv:2203.07259](https://arxiv.org/abs/2203.07259) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.279)
+- R. Benbaki et al. *Fast as CHITA: Neural Network Pruning with Combinatorial Optimization.* ICML 2023. — [arXiv:2302.14623](https://arxiv.org/abs/2302.14623)
+- **[Theory]** F. Kunstner, L. Balles, P. Hennig. *Limitations of the Empirical Fisher Approximation for Natural Gradient Descent.* NeurIPS 2019. — [arXiv:1905.12558](https://arxiv.org/abs/1905.12558)
+- J. Martens, R. Grosse. *Optimizing Neural Networks with Kronecker-factored Approximate Curvature.* ICML 2015. — [arXiv:1503.05671](https://arxiv.org/abs/1503.05671)
+- L. Sagun, U. Evci, V. U. Güney, Y. Dauphin, L. Bottou. *Empirical Analysis of the Hessian of Over-Parametrized Neural Networks.* ICLR 2018 Workshop. — [arXiv:1706.04454](https://arxiv.org/abs/1706.04454)
+- B. Ghorbani, S. Krishnan, Y. Xiao. *An Investigation into Neural Net Optimization via Hessian Eigenvalue Density.* ICML 2019. — [arXiv:1901.10159](https://arxiv.org/abs/1901.10159)
+- M. Williams, N. Aletras. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL 2024. — [arXiv:2311.09755](https://arxiv.org/abs/2311.09755) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.544)
+- **[Survey]** D. Blalock, J. J. Gonzalez Ortiz, J. Frankle, J. Guttag. *What is the State of Neural Network Pruning?* MLSys 2020. — [arXiv:2003.03033](https://arxiv.org/abs/2003.03033)
+- **[SOTA]** Hongrong Cheng, Miao Zhang, Qinfeng Shi. *A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3447085)
+- **[SOTA]** Xunyu Zhu, Jian Li, et al.. *A Survey on Model Compression for Large Language Models.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00704)
 
 ## 10. Worked Example
 

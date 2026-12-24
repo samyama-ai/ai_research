@@ -4,10 +4,11 @@ title: "Calibration Transfer Across Prompt Formats"
 topic: 33-uncertainty-calibration
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Transfer Across Prompt Formats
@@ -104,6 +105,8 @@ Second obstruction: the format space is combinatorially large and has no natural
 - **Conformal prediction under prompt variation.** Split conformal gives marginal coverage under exchangeability; format change breaks exchangeability, and format-conditional coverage work is active *(frontier — verify)*.
 - **Trained probes / linear readouts of internal state** as format-invariant confidence, on the hypothesis that residual-stream correctness features are more stable than output distributions. Claimed in several 2024–2025 preprints; cross-format ablation is the missing piece *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)).
+
 ## 8. Concrete Next Experiment
 
 **Transfer matrix, one model, one task, honest error bars.**
@@ -118,18 +121,19 @@ Report alongside it the competence/confidence decomposition, so a small $\Delta^
 
 ## 9. Key References
 
-- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[Foundational]** Shrey Desai, Greg Durrett. *Calibration of Pre-trained Transformers.* EMNLP, 2020. — arXiv:2003.07892
-- **[SOTA]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design, or: How I Learned to Start Worrying about Prompt Formatting.* ICLR, 2024. — arXiv:2310.11324
-- **[SOTA]** Zihao Zhao, Eric Wallace, Shi Feng, Dan Klein, Sameer Singh. *Calibrate Before Use: Improving Few-Shot Performance of Language Models.* ICML, 2021. — arXiv:2102.09690
-- **[SOTA]** Han Zhou, Xingchen Wan, Lev Proleev, Diana Mincu, Jilin Chen, Katherine Heller, Subhrajit Roy. *Batch Calibration: Rethinking Calibration for In-Context Learning and Prompt Engineering.* ICLR, 2024. — arXiv:2309.17249
-- **[SOTA]** Katherine Tian, Eric Mitchell, Allan Zhou, Archit Sharma, Rafael Rafailov, Huaxiu Yao, Chelsea Finn, Christopher D. Manning. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023. — arXiv:2305.14975
-- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — arXiv:2207.05221
-- **[Empirical]** Ari Holtzman, Peter West, Vered Shwartz, Yejin Choi, Luke Zettlemoyer. *Surface Form Competition: Why the Highest Probability Answer Isn't Always Right.* EMNLP, 2021. — arXiv:2104.08315
-- **[Survey/position]** Moran Mizrahi, Guy Kaplan, Dan Malkin, Rotem Dror, Dafna Shahaf, Gabriel Stanovsky. *State of What Art? A Call for Multi-Prompt LLM Evaluation.* TACL, 2024. — arXiv:2401.00595
-- **[Survey/position]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — arXiv:2402.01781
-- **[Related]** Miao Xiong, Zhiyuan Hu, Xinyang Lu, Yifei Li, Jie Fu, Junxian He, Bryan Hooi. *Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs.* ICLR, 2024. — arXiv:2306.13063
+- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Foundational]** Shrey Desai, Greg Durrett. *Calibration of Pre-trained Transformers.* EMNLP, 2020. — [arXiv:2003.07892](https://arxiv.org/abs/2003.07892) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.21)
+- **[SOTA]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design, or: How I Learned to Start Worrying about Prompt Formatting.* ICLR, 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[SOTA]** Zihao Zhao, Eric Wallace, Shi Feng, Dan Klein, Sameer Singh. *Calibrate Before Use: Improving Few-Shot Performance of Language Models.* ICML, 2021. — [arXiv:2102.09690](https://arxiv.org/abs/2102.09690)
+- **[SOTA]** Han Zhou, Xingchen Wan, Lev Proleev, Diana Mincu, Jilin Chen, Katherine Heller, Subhrajit Roy. *Batch Calibration: Rethinking Calibration for In-Context Learning and Prompt Engineering.* ICLR, 2024. — [arXiv:2309.17249](https://arxiv.org/abs/2309.17249)
+- **[SOTA]** Katherine Tian, Eric Mitchell, Allan Zhou, Archit Sharma, Rafael Rafailov, Huaxiu Yao, Chelsea Finn, Christopher D. Manning. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023. — [arXiv:2305.14975](https://arxiv.org/abs/2305.14975)
+- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Empirical]** Ari Holtzman, Peter West, Vered Shwartz, Yejin Choi, Luke Zettlemoyer. *Surface Form Competition: Why the Highest Probability Answer Isn't Always Right.* EMNLP, 2021. — [arXiv:2104.08315](https://arxiv.org/abs/2104.08315) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.564)
+- **[Survey/position]** Moran Mizrahi, Guy Kaplan, Dan Malkin, Rotem Dror, Dafna Shahaf, Gabriel Stanovsky. *State of What Art? A Call for Multi-Prompt LLM Evaluation.* TACL, 2024. — [arXiv:2401.00595](https://arxiv.org/abs/2401.00595) — [DOI](https://doi.org/10.1162/tacl_a_00681)
+- **[Survey/position]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — [arXiv:2402.01781](https://arxiv.org/abs/2402.01781)
+- **[Related]** Miao Xiong, Zhiyuan Hu, Xinyang Lu, Yifei Li, Jie Fu, Junxian He, Bryan Hooi. *Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs.* ICLR, 2024. — [arXiv:2306.13063](https://arxiv.org/abs/2306.13063)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
 
 ## 10. Worked Example
 

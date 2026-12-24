@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting Bound in Sequential Transfer"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting Bound in Sequential Transfer
@@ -92,6 +93,8 @@ Second obstruction: **cost**. A single point on the forgetting-vs-scale curve at
 - **Re-elicitation-aware evaluation.** Measuring forgetting as "steps to recover" rather than "accuracy after" is proposed but not standardised. *(frontier — verify)*
 - **Distillation-based retention.** Self-distillation from the pre-transfer checkpoint on stage-2 inputs (an LwF descendant, Li & Hoiem, TPAMI 2017) is being re-applied at LLM scale as a replay substitute when the original data is unavailable.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shi et al. (2025) on *Continual Learning of Large Language Models: A Comprehensive Survey* ([DOI](https://doi.org/10.1145/3735633)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is there a single measurable quantity that predicts forgetting across scale, or is the sign of the scale trend recipe-dependent?
@@ -106,21 +109,23 @@ Cost estimate: ~15 transfer runs × 2B tokens; feasible on a single 64-GPU node-
 
 ## 9. Key References
 
-- **[Foundational]** M. McCloskey, N. Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989.
-- **[Foundational]** R. French. *Catastrophic forgetting in connectionist networks.* Trends in Cognitive Sciences, 1999.
-- **[Foundational]** J. Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — arXiv:1612.00796
-- **[Theory]** J. Knoblauch, H. Husain, T. Diethe. *Optimal Continual Learning has Perfect Memory and is NP-hard.* ICML, 2020.
-- **[Theory/SOTA]** I. Evron, E. Moroshko, R. Ward, N. Srebro, D. Soudry. *How catastrophic can catastrophic forgetting be in linear regression?* COLT, 2022.
-- **[Theory]** T. Doan, M. A. Bennani, B. Mazoure, G. Rabusseau, P. Alquier. *A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix.* AISTATS, 2021.
-- **[Theory]** S. Lin, P. Ju, Y. Liang, N. Shroff. *Theory on Forgetting and Generalization of Continual Learning.* ICML, 2023.
+- **[Foundational]** M. McCloskey, N. Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989 — [DOI](https://doi.org/10.1016/s0079-7421(08)60536-8)
+- **[Foundational]** R. French. *Catastrophic forgetting in connectionist networks.* Trends in Cognitive Sciences, 1999 — [DOI](https://doi.org/10.1016/s1364-6613(99)01294-2)
+- **[Foundational]** J. Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — [arXiv:1612.00796](https://arxiv.org/abs/1612.00796) — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Theory]** J. Knoblauch, H. Husain, T. Diethe. *Optimal Continual Learning has Perfect Memory and is NP-hard.* ICML, 2020 — [arXiv:2006.05188](https://arxiv.org/abs/2006.05188)
+- **[Theory/SOTA]** I. Evron, E. Moroshko, R. Ward, N. Srebro, D. Soudry. *How catastrophic can catastrophic forgetting be in linear regression?* COLT, 2022 — [arXiv:2205.09588](https://arxiv.org/abs/2205.09588)
+- **[Theory]** T. Doan, M. A. Bennani, B. Mazoure, G. Rabusseau, P. Alquier. *A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix.* AISTATS, 2021 — [arXiv:2010.04003](https://arxiv.org/abs/2010.04003)
+- **[Theory]** S. Lin, P. Ju, Y. Liang, N. Shroff. *Theory on Forgetting and Generalization of Continual Learning.* ICML, 2023 — [arXiv:2302.05836](https://arxiv.org/abs/2302.05836)
 - **[Empirical]** V. Ramasesh, A. Lewkowycz, E. Dyer. *Effect of scale on catastrophic forgetting in neural networks.* ICLR, 2022.
 - **[Empirical]** V. Ramasesh, E. Dyer, M. Raghu. *Anatomy of Catastrophic Forgetting: Hidden Representations and Task Semantics.* ICLR, 2021.
-- **[Empirical]** S. Mirzadeh, A. Chaudhry, D. Yin, T. Nguyen, R. Pascanu, D. Gorur, M. Farajtabar. *Wide Neural Networks Forget Less Catastrophically.* ICML, 2022.
-- **[SOTA]** A. Ibrahim, B. Thérien, K. Gupta, M. L. Richter, Q. Anthony, T. Lesort, E. Belilovsky, I. Rish. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[Empirical]** Y. Luo et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* arXiv, 2023. — arXiv:2308.08747
-- **[Distillation]** Z. Li, D. Hoiem. *Learning without Forgetting.* IEEE TPAMI, 2017. — arXiv:1606.09282
-- **[Survey]** L. Wang, X. Zhang, H. Su, J. Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024.
-- **[Survey]** M. De Lange et al. *A continual learning survey: Defying forgetting in classification tasks.* IEEE TPAMI, 2021.
+- **[Empirical]** S. Mirzadeh, A. Chaudhry, D. Yin, T. Nguyen, R. Pascanu, D. Gorur, M. Farajtabar. *Wide Neural Networks Forget Less Catastrophically.* ICML, 2022 — [arXiv:2110.11526](https://arxiv.org/abs/2110.11526)
+- **[SOTA]** A. Ibrahim, B. Thérien, K. Gupta, M. L. Richter, Q. Anthony, T. Lesort, E. Belilovsky, I. Rish. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[Empirical]** Y. Luo et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* arXiv, 2023. — [arXiv:2308.08747](https://arxiv.org/abs/2308.08747) — [DOI](https://doi.org/10.1109/taslpro.2025.3606231)
+- **[Distillation]** Z. Li, D. Hoiem. *Learning without Forgetting.* IEEE TPAMI, 2017. — [arXiv:1606.09282](https://arxiv.org/abs/1606.09282)
+- **[Survey]** L. Wang, X. Zhang, H. Su, J. Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024 — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
+- **[Survey]** M. De Lange et al. *A continual learning survey: Defying forgetting in classification tasks.* IEEE TPAMI, 2021 — [DOI](https://doi.org/10.1109/tpami.2021.3057446)
+- **[SOTA]** Haizhou Shi, Zihao Xu, et al.. *Continual Learning of Large Language Models: A Comprehensive Survey.* 2025. — [DOI](https://doi.org/10.1145/3735633)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Optimal Beam Reranking Objective for Reasoning"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Beam Reranking Objective for Reasoning
@@ -88,6 +89,8 @@ Compounding it: step segmentation is a free parameter that changes $\min$/$\prod
 - **Search-free RL as a substitute** — DeepSeek-R1-style outcome-RL training folds search into the policy, weakening the case for elaborate test-time reranking on math; whether this holds for agentic/long-horizon tasks is unresolved. *(frontier — verify)*
 - **Open tooling** — HuggingFace `search-and-learn` and Qwen PRM releases make the missing ablation cheap to run. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Generators: Llama-3.2-1B-Instruct, Llama-3.1-8B-Instruct, Qwen2.5-32B-Instruct. Verifier: one fixed open PRM (e.g. Qwen2.5-Math-PRM-7B) for all arms. Benchmarks: MATH-500, AIME-2024/2025 pooled, GPQA-Diamond. Budget: token-matched at $N \in \{16, 64, 256\}$ equivalent full solutions, 5 seeds. Fix segmentation to a single rule ("\n\n") for every arm.
@@ -102,18 +105,20 @@ Compounding it: step segmentation is a free parameter that changes $\min$/$\prod
 
 ## 9. Key References
 
-- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Setlur, Nagpal, Fisch, Geng, Eisenstein, Agarwal, Agarwal, Berant, Kumar. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — arXiv:2410.08146
-- **[SOTA]** Wang, Li, Shao, Xu, Dai, Li, Chen, Wu, Sui. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL 2024. — arXiv:2312.08935
-- **[SOTA]** Zhang, Hosseini, Bansal, Kazemi, Kumar, Agarwal. *Generative Verifiers: Reward Modeling as Next-Token Prediction.* ICLR 2025. — arXiv:2408.15240
-- **[Method]** Xie, Kawaguchi, Zhao, Zhao, Kan, He, Xie. *Self-Evaluation Guided Beam Search for Reasoning.* NeurIPS 2023. — arXiv:2305.00633
-- **[Limits]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[Limits]** Stroebl, Kapoor, Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Limits]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[Survey]** Yao, Yu, Zhao, Shafran, Griffiths, Cao, Narasimhan. *Tree of Thoughts: Deliberate Problem Solving with Large Language Models.* NeurIPS 2023. — arXiv:2305.10601
+- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Setlur, Nagpal, Fisch, Geng, Eisenstein, Agarwal, Agarwal, Berant, Kumar. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[SOTA]** Wang, Li, Shao, Xu, Dai, Li, Chen, Wu, Sui. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[SOTA]** Zhang, Hosseini, Bansal, Kazemi, Kumar, Agarwal. *Generative Verifiers: Reward Modeling as Next-Token Prediction.* ICLR 2025. — [arXiv:2408.15240](https://arxiv.org/abs/2408.15240)
+- **[Method]** Xie, Kawaguchi, Zhao, Zhao, Kan, He, Xie. *Self-Evaluation Guided Beam Search for Reasoning.* NeurIPS 2023. — [arXiv:2305.00633](https://arxiv.org/abs/2305.00633) — [DOI](https://doi.org/10.52202/075280-1802)
+- **[Limits]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[Limits]** Stroebl, Kapoor, Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Limits]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Survey]** Yao, Yu, Zhao, Shafran, Griffiths, Cao, Narasimhan. *Tree of Thoughts: Deliberate Problem Solving with Large Language Models.* NeurIPS 2023. — [arXiv:2305.10601](https://arxiv.org/abs/2305.10601) — [DOI](https://doi.org/10.52202/075280-0517)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

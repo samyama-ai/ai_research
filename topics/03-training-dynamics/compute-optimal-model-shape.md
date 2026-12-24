@@ -4,10 +4,11 @@ title: "Compute-Optimal Model Shape Beyond Parameter Count"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Model Shape Beyond Parameter Count
@@ -90,6 +91,8 @@ The inner $\min_\mathcal{H}$ is what makes the problem expensive and what most p
 - **Depth-μP and infinite-depth limits.** Hayou, Yang, Bordelon, Pehlevan — making the inner $\min_\mathcal{H}$ cheap enough that a clean shape sweep becomes affordable. This is the enabling technology for the experiment in §8.
 - **Inference-aware shape.** Fitting $\mathrm{shape}^*$ against a serving-cost objective rather than training FLOPs. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fix $N = 1.0\times10^9$ non-embedding parameters, $D = 20N = 2\times10^{10}$ tokens, $s = 4096$, $V = 32{,}768$ held constant. That is $C \approx 1.3\times10^{20}$ FLOPs per arm — under 400 H100-hours each.
@@ -102,18 +105,20 @@ The inner $\min_\mathcal{H}$ is what makes the problem expensive and what most p
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* Preprint, 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023.
-- **[SOTA]** Tay, Dehghani, Rao, et al. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR, 2022. — arXiv:2109.10686
-- **[SOTA]** Ludziejewski, Krajewski, Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024.
-- **[Method]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* Preprint, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0722)
+- **[SOTA]** Tay, Dehghani, Rao, et al. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR, 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
+- **[SOTA]** Ludziejewski, Krajewski, Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024 — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Method]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
 - **[Method]** Bordelon, Noci, Li, Hanin, Pehlevan. *Depthwise Hyperparameter Transfer in Residual Networks.* ICLR, 2024.
 - **[Theory]** Levine, Wies, Sharir, Bata, Shashua. *Limits to Depth Efficiencies of Self-Attention.* NeurIPS, 2020.
-- **[Diagnostic]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS, 2024.
-- **[Related]** Tao, Liu, Kocetkov, et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024.
-- **[Related]** Liu, Chang, Wu, et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML, 2024. — arXiv:2402.14905
-- **[Survey]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
+- **[Diagnostic]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3189)
+- **[Related]** Tao, Liu, Kocetkov, et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3626)
+- **[Related]** Liu, Chang, Wu, et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML, 2024. — [arXiv:2402.14905](https://arxiv.org/abs/2402.14905)
+- **[Survey]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Low-Precision Collective Reductions and Convergence"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Precision Collective Reductions and Convergence
@@ -114,22 +115,22 @@ Secondary output: the regression of $\Delta L$ on $\langle \kappa \rangle$ acros
 
 ## 9. Key References
 
-- **[Foundational]** N. J. Higham, T. Mary. *A New Approach to Probabilistic Rounding Error Analysis.* SIAM J. Sci. Comput., 2019.
-- **[Foundational]** M. Connolly, N. J. Higham, T. Mary. *Stochastic Rounding and Its Probabilistic Backward Error Analysis.* SIAM J. Sci. Comput., 2021.
-- **[Foundational]** S. Gupta, A. Agrawal, K. Gopalakrishnan, P. Narayanan. *Deep Learning with Limited Numerical Precision.* ICML, 2015. — arXiv:1502.02551
-- **[Foundational]** F. Seide, H. Fu, J. Droppo, G. Li, D. Yu. *1-Bit Stochastic Gradient Descent and Its Application to Data-Parallel Distributed Training of Speech DNNs.* INTERSPEECH, 2014.
-- **[Foundational]** P. Micikevicius et al. *Mixed Precision Training.* ICLR, 2018. — arXiv:1710.03740
-- **[Theory]** D. Alistarh, D. Grubic, J. Li, R. Tomioka, M. Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — arXiv:1610.02132
-- **[Theory]** S. P. Karimireddy, Q. Rebjock, S. Stich, M. Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — arXiv:1901.09847
-- **[Theory]** I. Markov, A. Vladu, Q. Guo, D. Alistarh. *Quantized Distributed Training of Large Models with Convergence Guarantees.* ICML, 2023. — arXiv:2302.02390
-- **[SOTA]** N. Wang, J. Choi, D. Brand, C.-Y. Chen, K. Gopalakrishnan. *Training Deep Neural Networks with 8-bit Floating Point Numbers.* NeurIPS, 2018.
-- **[SOTA]** H. Peng et al. *FP8-LM: Training FP8 Large Language Models.* Microsoft Research, 2023. — arXiv:2310.18313
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[SOTA]** A. Sapio et al. *Scaling Distributed Machine Learning with In-Network Aggregation.* NSDI, 2021.
-- **[SOTA]** M. Li et al. *THC: Accelerating Distributed Deep Learning Using Tensor Homomorphic Compression.* NSDI, 2024.
-- **[Negative result]** S. Agarwal, H. Wang, S. Venkataraman, D. Papailiopoulos. *On the Utility of Gradient Compression in Distributed Training Systems.* MLSys, 2022.
-- **[Survey]** Z. Tang, S. Shi, W. Wang, B. Li, X. Chu. *Communication-Efficient Distributed Deep Learning: A Comprehensive Survey.* 2020. — arXiv:2003.06307
-- **[Related]** T. Kumar et al. *Scaling Laws for Precision.* 2024. — arXiv:2411.04330
+- **[Foundational]** N. J. Higham, T. Mary. *A New Approach to Probabilistic Rounding Error Analysis.* SIAM J. Sci. Comput., 2019 — [DOI](https://doi.org/10.1137/18m1226312)
+- **[Foundational]** M. Connolly, N. J. Higham, T. Mary. *Stochastic Rounding and Its Probabilistic Backward Error Analysis.* SIAM J. Sci. Comput., 2021 — [DOI](https://doi.org/10.1137/20m1334796)
+- **[Foundational]** S. Gupta, A. Agrawal, K. Gopalakrishnan, P. Narayanan. *Deep Learning with Limited Numerical Precision.* ICML, 2015. — [arXiv:1502.02551](https://arxiv.org/abs/1502.02551)
+- **[Foundational]** F. Seide, H. Fu, J. Droppo, G. Li, D. Yu. *1-Bit Stochastic Gradient Descent and Its Application to Data-Parallel Distributed Training of Speech DNNs.* INTERSPEECH, 2014 — [DOI](https://doi.org/10.21437/interspeech.2014-274)
+- **[Foundational]** P. Micikevicius et al. *Mixed Precision Training.* ICLR, 2018. — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740)
+- **[Theory]** D. Alistarh, D. Grubic, J. Li, R. Tomioka, M. Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — [arXiv:1610.02132](https://arxiv.org/abs/1610.02132)
+- **[Theory]** S. P. Karimireddy, Q. Rebjock, S. Stich, M. Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — [arXiv:1901.09847](https://arxiv.org/abs/1901.09847)
+- **[Theory]** I. Markov, A. Vladu, Q. Guo, D. Alistarh. *Quantized Distributed Training of Large Models with Convergence Guarantees.* ICML, 2023. — [arXiv:2302.02390](https://arxiv.org/abs/2302.02390)
+- **[SOTA]** N. Wang, J. Choi, D. Brand, C.-Y. Chen, K. Gopalakrishnan. *Training Deep Neural Networks with 8-bit Floating Point Numbers.* NeurIPS, 2018 — [arXiv:1812.08011](https://arxiv.org/abs/1812.08011)
+- **[SOTA]** H. Peng et al. *FP8-LM: Training FP8 Large Language Models.* Microsoft Research, 2023. — [arXiv:2310.18313](https://arxiv.org/abs/2310.18313)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** A. Sapio et al. *Scaling Distributed Machine Learning with In-Network Aggregation.* NSDI, 2021 — [arXiv:1903.06701](https://arxiv.org/abs/1903.06701)
+- **[SOTA]** M. Li et al. *THC: Accelerating Distributed Deep Learning Using Tensor Homomorphic Compression.* NSDI, 2024 — [arXiv:2302.08545](https://arxiv.org/abs/2302.08545)
+- **[Negative result]** S. Agarwal, H. Wang, S. Venkataraman, D. Papailiopoulos. *On the Utility of Gradient Compression in Distributed Training Systems.* MLSys, 2022 — [arXiv:2103.00543](https://arxiv.org/abs/2103.00543)
+- **[Survey]** Z. Tang, S. Shi, W. Wang, B. Li, X. Chu. *Communication-Efficient Distributed Deep Learning: A Comprehensive Survey.* 2020. — [arXiv:2003.06307](https://arxiv.org/abs/2003.06307)
+- **[Related]** T. Kumar et al. *Scaling Laws for Precision.* 2024. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
 
 ## 10. Worked Example
 

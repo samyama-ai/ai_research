@@ -4,10 +4,11 @@ title: "Edge of Stability Convergence Theory"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Edge of Stability Convergence Theory
@@ -98,6 +99,8 @@ Third, the scalar picture is wrong where it matters. At convergence the Hessian 
 - **Sharpness-aware training** — SAM (Foret et al., ICLR 2021) and successors, read as explicit versions of the implicit sharpness reduction EoS provides.
 - **Warmup and instability at LLM scale** — loss-spike diagnosis via curvature. Public evidence is largely anecdotal from training reports rather than controlled sweeps.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalra et al. (2024) on *Why Warmup the Learning Rate? Underlying Mechanisms and Improvements* ([DOI](https://doi.org/10.52202/079017-3549)); and Li et al. (2024) on *Surge Phenomenon in Optimal Learning Rate and Batch Size Scaling* ([DOI](https://doi.org/10.52202/079017-4219)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the EoS oscillation itself contribute to generalization, or only the larger effective step?
@@ -115,18 +118,20 @@ Third, the scalar picture is wrong where it matters. At convergence the Hessian 
 
 ## 9. Key References
 
-- **[Foundational]** Jeremy M. Cohen, Simran Kaur, Yuanzhi Li, J. Zico Kolter, Ameet Talwalkar. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — arXiv:2103.00065
-- **[Foundational]** Aitor Lewkowycz, Yasaman Bahri, Ethan Dyer, Jascha Sohl-Dickstein, Guy Gur-Ari. *The large learning rate phase of deep learning: the catapult mechanism.* 2020. — arXiv:2003.02218
-- **[SOTA — theory]** Alex Damian, Eshaan Nichani, Jason D. Lee. *Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability.* ICLR, 2023. — arXiv:2209.15594
-- **[SOTA — theory]** Sanjeev Arora, Zhiyuan Li, Abhishek Panigrahi. *Understanding Gradient Descent on the Edge of Stability in Deep Learning.* ICML, 2022. — arXiv:2205.09745
-- **[SOTA — predictive model]** Jeremy M. Cohen, Alex Damian, Ameet Talwalkar, J. Zico Kolter, Jason D. Lee. *Understanding Optimization in Deep Learning with Central Flows.* ICLR, 2025. — arXiv:2410.24206
-- **[Theory]** Kwangjun Ahn, Jingzhao Zhang, Suvrit Sra. *Understanding the unstable convergence of gradient descent.* ICML, 2022.
-- **[Adaptive optimizers]** Jeremy M. Cohen, Behrooz Ghorbani, Shankar Krishnan, Naman Agarwal, Sourabh Medapati, Michal Badura, Daniel Suo, David Cardoze, Zachary Nado, George E. Dahl, Justin Gilmer. *Adaptive Gradient Methods at the Edge of Stability.* 2022. — arXiv:2207.14484
-- **[Empirical]** Justin Gilmer, Behrooz Ghorbani, Ankush Garg, Sneha Kudugunta, Behnam Neyshabur, David Cardoze, George E. Dahl, Zachary Nado, Orhan Firat. *A Loss Curvature Perspective on Training Instability in Deep Learning.* ICLR, 2022. — arXiv:2110.04369
-- **[Toy-model analysis]** Xingyu Zhu, Zixuan Wang, Xiang Wang, Mo Zhou, Rong Ge. *Understanding Edge-of-Stability Training Dynamics with a Minimalist Example.* ICLR, 2023.
-- **[Toy-model analysis]** Minhak Song, Chulhee Yun. *Trajectory Alignment: Understanding the Edge of Stability Phenomenon via Bifurcation Theory.* NeurIPS, 2023.
+- **[Foundational]** Jeremy M. Cohen, Simran Kaur, Yuanzhi Li, J. Zico Kolter, Ameet Talwalkar. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — [arXiv:2103.00065](https://arxiv.org/abs/2103.00065)
+- **[Foundational]** Aitor Lewkowycz, Yasaman Bahri, Ethan Dyer, Jascha Sohl-Dickstein, Guy Gur-Ari. *The large learning rate phase of deep learning: the catapult mechanism.* 2020. — [arXiv:2003.02218](https://arxiv.org/abs/2003.02218)
+- **[SOTA — theory]** Alex Damian, Eshaan Nichani, Jason D. Lee. *Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability.* ICLR, 2023. — [arXiv:2209.15594](https://arxiv.org/abs/2209.15594)
+- **[SOTA — theory]** Sanjeev Arora, Zhiyuan Li, Abhishek Panigrahi. *Understanding Gradient Descent on the Edge of Stability in Deep Learning.* ICML, 2022. — [arXiv:2205.09745](https://arxiv.org/abs/2205.09745)
+- **[SOTA — predictive model]** Jeremy M. Cohen, Alex Damian, Ameet Talwalkar, J. Zico Kolter, Jason D. Lee. *Understanding Optimization in Deep Learning with Central Flows.* ICLR, 2025. — [arXiv:2410.24206](https://arxiv.org/abs/2410.24206)
+- **[Theory]** Kwangjun Ahn, Jingzhao Zhang, Suvrit Sra. *Understanding the unstable convergence of gradient descent.* ICML, 2022 — [arXiv:2204.01050](https://arxiv.org/abs/2204.01050)
+- **[Adaptive optimizers]** Jeremy M. Cohen, Behrooz Ghorbani, Shankar Krishnan, Naman Agarwal, Sourabh Medapati, Michal Badura, Daniel Suo, David Cardoze, Zachary Nado, George E. Dahl, Justin Gilmer. *Adaptive Gradient Methods at the Edge of Stability.* 2022. — [arXiv:2207.14484](https://arxiv.org/abs/2207.14484)
+- **[Empirical]** Justin Gilmer, Behrooz Ghorbani, Ankush Garg, Sneha Kudugunta, Behnam Neyshabur, David Cardoze, George E. Dahl, Zachary Nado, Orhan Firat. *A Loss Curvature Perspective on Training Instability in Deep Learning.* ICLR, 2022. — [arXiv:2110.04369](https://arxiv.org/abs/2110.04369)
+- **[Toy-model analysis]** Xingyu Zhu, Zixuan Wang, Xiang Wang, Mo Zhou, Rong Ge. *Understanding Edge-of-Stability Training Dynamics with a Minimalist Example.* ICLR, 2023 — [arXiv:2210.03294](https://arxiv.org/abs/2210.03294)
+- **[Toy-model analysis]** Minhak Song, Chulhee Yun. *Trajectory Alignment: Understanding the Edge of Stability Phenomenon via Bifurcation Theory.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3137)
 - **[Stability of minima]** Rotem Mulayoff, Tomer Michaeli, Daniel Soudry. *The Implicit Bias of Minima Stability: A View from Function Space.* NeurIPS, 2021.
-- **[Phenomenology]** Dayal Singh Kalra, Maissam Barkeshli. *Universal Sharpness Dynamics in Neural Network Training: Fixed Point Analysis, Edge of Stability, and Route to Chaos.* NeurIPS workshop / ICLR, 2023–2024.
+- **[Phenomenology]** Dayal Singh Kalra, Maissam Barkeshli. *Universal Sharpness Dynamics in Neural Network Training: Fixed Point Analysis, Edge of Stability, and Route to Chaos.* NeurIPS workshop / ICLR, 2023–2024 — [arXiv:2311.02076](https://arxiv.org/abs/2311.02076)
+- **[SOTA]** Dayal Singh Kalra, Maissam Barkeshli. *Why Warmup the Learning Rate? Underlying Mechanisms and Improvements.* 2024. — [DOI](https://doi.org/10.52202/079017-3549)
+- **[SOTA]** Shuaipeng Li, Penghao Zhao, et al.. *Surge Phenomenon in Optimal Learning Rate and Batch Size Scaling.* 2024. — [DOI](https://doi.org/10.52202/079017-4219)
 
 ## 10. Worked Example
 

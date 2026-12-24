@@ -4,10 +4,11 @@ title: "Hallucination Rate Scaling Law with Model and Data Size"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hallucination Rate Scaling Law with Model and Data Size
@@ -105,6 +106,8 @@ Compute is *not* the primary obstruction: a ladder of 70M–7B models on a fixed
 - **Frequency-annotated evaluation.** Follow-ups to Kandpal et al. and Head-to-Tail (Sun et al., NAACL 2024) build QA sets stratified by entity popularity — the necessary substrate for a per-stratum scaling law.
 - **Abstention and calibration training.** Work on teaching models to say "I don't know" is active at the major labs; from a scaling-law perspective it changes the measured $H$ without changing the underlying knowledge, and so is a confound to control, not a solution.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train a ladder of dense decoder models at $N \in \{70\text{M}, 160\text{M}, 410\text{M}, 1\text{B}, 2.8\text{B}, 6.9\text{B}\}$ on a *single fixed corpus* (e.g. a deduplicated open web+wiki mix), at $D \in \{20N, 100N\}$ tokens. Reuse an existing open ladder (Pythia-style) if the corpus index is available. Cost: on the order of $10^{22}$ FLOPs total — days on a modest cluster.
@@ -117,18 +120,20 @@ Compute is *not* the primary obstruction: a ladder of 70M–7B models on a fixed
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Lin, Hilton, Evans. *TruthfulQA: Measuring How Models Mimic Human Falsehoods.* ACL, 2022. — arXiv:2109.07958
-- **[SOTA]** Kandpal, Deng, Roberts, Wallace, Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML, 2023. — arXiv:2211.08411
-- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Theory]** Kalai, Nachum, Vempala, Zhang. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[Measurement]** Min, Krishna, Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Measurement]** Wei, Karina, Chung, et al. *Measuring Short-Form Factuality in Large Language Models (SimpleQA).* 2024. — arXiv:2411.04368
-- **[Empirical]** Gekhman, Yona, Aharoni, et al. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP, 2024. — arXiv:2405.05904
-- **[Empirical]** McKenzie, Lyzhov, Pieler, et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023. — arXiv:2306.09479
-- **[Survey]** Huang, Yu, Ma, et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Lin, Hilton, Evans. *TruthfulQA: Measuring How Models Mimic Human Falsehoods.* ACL, 2022. — [arXiv:2109.07958](https://arxiv.org/abs/2109.07958) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.229)
+- **[SOTA]** Kandpal, Deng, Roberts, Wallace, Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML, 2023. — [arXiv:2211.08411](https://arxiv.org/abs/2211.08411)
+- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Theory]** Kalai, Nachum, Vempala, Zhang. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[Measurement]** Min, Krishna, Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Measurement]** Wei, Karina, Chung, et al. *Measuring Short-Form Factuality in Large Language Models (SimpleQA).* 2024. — [arXiv:2411.04368](https://arxiv.org/abs/2411.04368)
+- **[Empirical]** Gekhman, Yona, Aharoni, et al. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP, 2024. — [arXiv:2405.05904](https://arxiv.org/abs/2405.05904) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.444)
+- **[Empirical]** McKenzie, Lyzhov, Pieler, et al. *Inverse Scaling: When Bigger Isn't Better.* TMLR, 2023. — [arXiv:2306.09479](https://arxiv.org/abs/2306.09479)
+- **[Survey]** Huang, Yu, Ma, et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

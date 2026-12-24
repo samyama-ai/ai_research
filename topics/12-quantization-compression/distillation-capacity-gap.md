@@ -4,10 +4,11 @@ title: "Knowledge Distillation Capacity Gap"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Knowledge Distillation Capacity Gap
@@ -97,6 +98,8 @@ The obstruction is **confounded measurement plus a quadratic sweep cost**.
 - **Supervision-complexity theory** (Google Research; Harutyunyan, Menon, Kumar and collaborators) — extending kernel-regime bounds and designing teacher-side regularizers that make labels learnable rather than accurate.
 - **Distillation interacting with quantization/pruning** — whether QAT-plus-distillation shifts $c^\star(S)$, since a quantized student has lower effective capacity than its parameter count implies. Largely unmeasured.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Depth Anything V2* ([DOI](https://doi.org/10.52202/079017-0688)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the capacity gap representational or optimizational, at a scale where the answer matters?
@@ -118,19 +121,20 @@ The obstruction is **confounded measurement plus a quadratic sweep cost**.
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Jimmy Ba, Rich Caruana. *Do Deep Nets Really Need to be Deep?* NeurIPS, 2014. — arXiv:1312.6184
-- **[Foundational]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — arXiv:1910.01348
-- **[Foundational]** Seyed-Iman Mirzadeh, Mehrdad Farajtabar, Ang Li, Nir Levine, Akihiro Matsukawa, Hassan Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — arXiv:1902.03393
-- **[SOTA]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[SOTA]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge distillation: A good teacher is patient and consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* 2025. — arXiv:2502.08606
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Jimmy Ba, Rich Caruana. *Do Deep Nets Really Need to be Deep?* NeurIPS, 2014. — [arXiv:1312.6184](https://arxiv.org/abs/1312.6184)
+- **[Foundational]** Jang Hyun Cho, Bharath Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — [arXiv:1910.01348](https://arxiv.org/abs/1910.01348) — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[Foundational]** Seyed-Iman Mirzadeh, Mehrdad Farajtabar, Ang Li, Nir Levine, Akihiro Matsukawa, Hassan Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — [arXiv:1902.03393](https://arxiv.org/abs/1902.03393) — [DOI](https://doi.org/10.1609/aaai.v34i04.5963)
+- **[SOTA]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[SOTA]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge distillation: A good teacher is patient and consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
 - **[Theory]** Aditya Krishna Menon, Ankit Singh Rawat, Sashank Reddi, Seungyeon Kim, Sanjiv Kumar. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Theory]** Hrayr Harutyunyan, Ankit Singh Rawat, Aditya Krishna Menon, Seungyeon Kim, Sanjiv Kumar. *Supervision Complexity and its Role in Knowledge Distillation.* ICLR, 2023. — arXiv:2301.12245
-- **[Theory]** David Lopez-Paz, Léon Bottou, Bernhard Schölkopf, Vladimir Vapnik. *Unifying distillation and privileged information.* ICLR, 2016. — arXiv:1511.03643
-- **[Applied]** Victor Sanh, Lysandre Debut, Julien Chaumond, Thomas Wolf. *DistilBERT, a distilled version of BERT.* NeurIPS EMC^2 Workshop, 2019. — arXiv:1910.01108
-- **[Applied]** Iulia Turc, Ming-Wei Chang, Kenton Lee, Kristina Toutanova. *Well-Read Students Learn Better: On the Importance of Pre-training Compact Models.* 2019. — arXiv:1908.08962
-- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — arXiv:2006.05525
+- **[Theory]** Hrayr Harutyunyan, Ankit Singh Rawat, Aditya Krishna Menon, Seungyeon Kim, Sanjiv Kumar. *Supervision Complexity and its Role in Knowledge Distillation.* ICLR, 2023. — [arXiv:2301.12245](https://arxiv.org/abs/2301.12245)
+- **[Theory]** David Lopez-Paz, Léon Bottou, Bernhard Schölkopf, Vladimir Vapnik. *Unifying distillation and privileged information.* ICLR, 2016. — [arXiv:1511.03643](https://arxiv.org/abs/1511.03643)
+- **[Applied]** Victor Sanh, Lysandre Debut, Julien Chaumond, Thomas Wolf. *DistilBERT, a distilled version of BERT.* NeurIPS EMC^2 Workshop, 2019. — [arXiv:1910.01108](https://arxiv.org/abs/1910.01108) — [DOI](https://doi.org/10.4230/tgdk.3.3.5)
+- **[Applied]** Iulia Turc, Ming-Wei Chang, Kenton Lee, Kristina Toutanova. *Well-Read Students Learn Better: On the Importance of Pre-training Compact Models.* 2019. — [arXiv:1908.08962](https://arxiv.org/abs/1908.08962)
+- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
+- **[SOTA]** Lihe Yang, Bingyi Kang, et al.. *Depth Anything V2.* 2024. — [DOI](https://doi.org/10.52202/079017-0688)
 
 ## 10. Worked Example
 

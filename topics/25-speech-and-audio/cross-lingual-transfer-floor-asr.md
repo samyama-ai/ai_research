@@ -4,10 +4,11 @@ title: "Cross-Lingual Transfer Floor for Low-Resource ASR"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Transfer Floor for Low-Resource ASR
@@ -112,15 +113,15 @@ Non-identifiability compounds these: transfer gain, domain match, and orthograph
 
 ## 9. Key References
 
-- **[Foundational]** Alexis Conneau, Alexei Baevski, Ronan Collobert, Abdelrahman Mohamed, Michael Auli. *Unsupervised Cross-lingual Representation Learning for Speech Recognition.* Interspeech, 2021. — arXiv:2006.13979
-- **[Foundational]** Alexei Baevski, Yuhao Zhou, Abdelrahman Mohamed, Michael Auli. *wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations.* NeurIPS, 2020. — arXiv:2006.11477
-- **[SOTA]** Vineel Pratap, Andros Tjandra, Bowen Shi, et al. *Scaling Speech Technology to 1,000+ Languages.* Journal of Machine Learning Research, 2024. — arXiv:2305.13516
-- **[SOTA]** Arun Babu, Changhan Wang, Andros Tjandra, et al. *XLS-R: Self-supervised Cross-lingual Speech Representation Learning at Scale.* Interspeech, 2022. — arXiv:2111.09296
-- **[SOTA]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — arXiv:2212.04356
-- **[Benchmark]** Jiatong Shi, Dan Berrebbi, William Chen, et al. *ML-SUPERB: Multilingual Speech Universal PERformance Benchmark.* Interspeech, 2023. — arXiv:2305.10615
-- **[Benchmark]** Alexis Conneau, Min Ma, Simran Khanuja, et al. *FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech.* IEEE SLT, 2023. — arXiv:2205.12446
-- **[Theory]** Shai Ben-David, John Blitzer, Koby Crammer, Alex Kulesza, Fernando Pereira, Jennifer Wortman Vaughan. *A theory of learning from different domains.* Machine Learning 79(1–2), 2010.
-- **[Method]** Qiantong Xu, Alexei Baevski, Tatiana Likhomanenko, et al. *Self-training and Pre-training are Complementary for Speech Recognition.* ICASSP, 2021. — arXiv:2010.11430
+- **[Foundational]** Alexis Conneau, Alexei Baevski, Ronan Collobert, Abdelrahman Mohamed, Michael Auli. *Unsupervised Cross-lingual Representation Learning for Speech Recognition.* Interspeech, 2021. — [arXiv:2006.13979](https://arxiv.org/abs/2006.13979) — [DOI](https://doi.org/10.21437/interspeech.2021-329)
+- **[Foundational]** Alexei Baevski, Yuhao Zhou, Abdelrahman Mohamed, Michael Auli. *wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations.* NeurIPS, 2020. — [arXiv:2006.11477](https://arxiv.org/abs/2006.11477) — [DOI](https://doi.org/10.4230/oasics.nines.2026.13)
+- **[SOTA]** Vineel Pratap, Andros Tjandra, Bowen Shi, et al. *Scaling Speech Technology to 1,000+ Languages.* Journal of Machine Learning Research, 2024. — [arXiv:2305.13516](https://arxiv.org/abs/2305.13516)
+- **[SOTA]** Arun Babu, Changhan Wang, Andros Tjandra, et al. *XLS-R: Self-supervised Cross-lingual Speech Representation Learning at Scale.* Interspeech, 2022. — [arXiv:2111.09296](https://arxiv.org/abs/2111.09296) — [DOI](https://doi.org/10.21437/interspeech.2022-143)
+- **[SOTA]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[Benchmark]** Jiatong Shi, Dan Berrebbi, William Chen, et al. *ML-SUPERB: Multilingual Speech Universal PERformance Benchmark.* Interspeech, 2023. — [arXiv:2305.10615](https://arxiv.org/abs/2305.10615) — [DOI](https://doi.org/10.21437/interspeech.2023-1316)
+- **[Benchmark]** Alexis Conneau, Min Ma, Simran Khanuja, et al. *FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech.* IEEE SLT, 2023. — [arXiv:2205.12446](https://arxiv.org/abs/2205.12446) — [DOI](https://doi.org/10.1109/slt54892.2023.10023141)
+- **[Theory]** Shai Ben-David, John Blitzer, Koby Crammer, Alex Kulesza, Fernando Pereira, Jennifer Wortman Vaughan. *A theory of learning from different domains.* Machine Learning 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
+- **[Method]** Qiantong Xu, Alexei Baevski, Tatiana Likhomanenko, et al. *Self-training and Pre-training are Complementary for Speech Recognition.* ICASSP, 2021. — [arXiv:2010.11430](https://arxiv.org/abs/2010.11430)
 - **[Resource]** Steven Moran, Daniel McCloy (eds.). *PHOIBLE 2.0.* Max Planck Institute for the Science of Human History, 2019.
 
 ## 10. Worked Example

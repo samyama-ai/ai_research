@@ -4,10 +4,11 @@ title: "All-to-All Communication Lower Bounds for MoE Training"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # All-to-All Communication Lower Bounds for MoE Training
@@ -82,6 +83,8 @@ Second, the measurement is confounded by overlap. Modern systems hide all-to-all
 - **Topology-aware collectives.** NVSHMEM/DeepEP-style device-initiated all-to-all removing the CPU from the critical path *(frontier — verify)*.
 - **Theory side.** The relevant tools — massively-parallel-computation round/communication bounds (Beame, Koutris & Suciu, PODS 2013) and memory-independent bounds (Ballard et al., SPAA 2012) — have not been brought to bear on MoE. This is the clearest unexploited opening in the problem.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Establish the empirical denominator before attempting the theorem.**
@@ -92,22 +95,24 @@ Second, the measurement is confounded by overlap. Modern systems hide all-to-all
 
 ## 9. Key References
 
-- **[Foundational]** Hong, J.-W., Kung, H. T. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981.
-- **[Foundational]** Irony, D., Toledo, S., Tiskin, A. *Communication Lower Bounds for Distributed-Memory Matrix Multiplication.* Journal of Parallel and Distributed Computing, 2004.
-- **[Foundational]** Ballard, G., Demmel, J., Holtz, O., Schwartz, O. *Minimizing Communication in Numerical Linear Algebra.* SIAM Journal on Matrix Analysis and Applications, 2011.
+- **[Foundational]** Hong, J.-W., Kung, H. T. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981 — [DOI](https://doi.org/10.1145/800076.802486)
+- **[Foundational]** Irony, D., Toledo, S., Tiskin, A. *Communication Lower Bounds for Distributed-Memory Matrix Multiplication.* Journal of Parallel and Distributed Computing, 2004 — [DOI](https://doi.org/10.1016/j.jpdc.2004.03.021)
+- **[Foundational]** Ballard, G., Demmel, J., Holtz, O., Schwartz, O. *Minimizing Communication in Numerical Linear Algebra.* SIAM Journal on Matrix Analysis and Applications, 2011 — [DOI](https://doi.org/10.1137/090769156)
 - **[Foundational]** Solomonik, E., Demmel, J. *Communication-Optimal Parallel 2.5D Matrix Multiplication and LU Factorization Algorithms.* Euro-Par, 2011.
-- **[Foundational]** Shazeer, N. et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Lepikhin, D. et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[SOTA]** Fedus, W., Zoph, B., Shazeer, N. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Rajbhandari, S. et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — arXiv:2201.05596
-- **[SOTA]** Hwang, C. et al. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — arXiv:2206.03382
-- **[SOTA]** He, J. et al. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022.
-- **[SOTA]** Gale, T., Narayanan, D., Young, C., Zaharia, M. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — arXiv:2211.15841
-- **[SOTA]** Li, J. et al. *Accelerating Distributed MoE Training and Inference with Lina.* USENIX ATC, 2023.
-- **[SOTA]** Jiang, J. et al. *Janus: A Unified Distributed Training Framework for Sparse Mixture-of-Experts Models.* ACM SIGCOMM, 2023.
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Survey]** Chan, E., Heimlich, M., Purkayastha, A., van de Geijn, R. *Collective Communication: Theory, Practice, and Experience.* Concurrency and Computation: Practice and Experience, 2007.
-- **[Survey]** Ivanov, A. et al. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys, 2021. — arXiv:2007.00072
+- **[Foundational]** Shazeer, N. et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Lepikhin, D. et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[SOTA]** Fedus, W., Zoph, B., Shazeer, N. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Rajbhandari, S. et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — [arXiv:2201.05596](https://arxiv.org/abs/2201.05596)
+- **[SOTA]** Hwang, C. et al. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — [arXiv:2206.03382](https://arxiv.org/abs/2206.03382)
+- **[SOTA]** He, J. et al. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022 — [DOI](https://doi.org/10.1145/3503221.3508418)
+- **[SOTA]** Gale, T., Narayanan, D., Young, C., Zaharia, M. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[SOTA]** Li, J. et al. *Accelerating Distributed MoE Training and Inference with Lina.* USENIX ATC, 2023 — [arXiv:2210.17223](https://arxiv.org/abs/2210.17223)
+- **[SOTA]** Jiang, J. et al. *Janus: A Unified Distributed Training Framework for Sparse Mixture-of-Experts Models.* ACM SIGCOMM, 2023 — [DOI](https://doi.org/10.1145/3603269.3604869)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Survey]** Chan, E., Heimlich, M., Purkayastha, A., van de Geijn, R. *Collective Communication: Theory, Practice, and Experience.* Concurrency and Computation: Practice and Experience, 2007 — [DOI](https://doi.org/10.1002/cpe.1206)
+- **[Survey]** Ivanov, A. et al. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys, 2021. — [arXiv:2007.00072](https://arxiv.org/abs/2007.00072)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Induction Head Necessity for In-Context Learning"
 topic: 20-interpretability
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Induction Head Necessity for In-Context Learning
@@ -103,6 +104,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Formation-versus-function.** Checkpoint-wise ablation on open training runs (Pythia, OLMo) to test the scaffold hypothesis. *(frontier — verify)*
 - **Better circuit discovery.** Attribution patching, sparse autoencoder features, and edge-level attribution to replace threshold-on-$\mathrm{PM}$ head selection with a discovered subgraph.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does removing induction heads damage few-shot ICL more than an equally severe, matched intervention?
@@ -123,16 +126,18 @@ Pre-register $\tau$, the matching covariates, and the CI procedure. The result i
 ## 9. Key References
 
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, Anthropic, 2021.
-- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[SOTA]** Yin & Steinhardt. *Which Attention Heads Matter for In-Context Learning?* 2025. — arXiv:2502.14010
-- **[SOTA]** Crosbie & Shutova. *Induction Heads as an Essential Mechanism for Pattern Matching in In-context Learning.* 2024. — arXiv:2407.07011
-- **[SOTA]** Singh, Moskovitz, Hill, Chan, Saxe. *What needs to go right for an induction head? A mechanistic study of in-context learning circuits and their formation.* ICML, 2024.
-- **[Theory]** Nichani, Damian, Lee. *How Transformers Learn Causal Structure with Gradient Descent.* ICML, 2024.
-- **[Theory]** Bietti, Cabannes, Bouchacourt, Jégou, Bottou. *Birth of a Transformer: A Memory Viewpoint.* NeurIPS, 2023.
-- **[Data]** Chan, Santoro, Lampinen, et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS, 2022.
-- **[Data]** Singh, Chan, Moskovitz, et al. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS, 2023.
-- **[Alternative mechanism]** Todd, Li, Sharma, Mueller, Wallace, Bau. *Function Vectors in Large Language Models.* ICLR, 2024.
-- **[Survey]** Zheng, Wang, Chen, et al. *Attention Heads of Large Language Models: A Survey.* 2024. — arXiv:2409.03752
+- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[SOTA]** Yin & Steinhardt. *Which Attention Heads Matter for In-Context Learning?* 2025. — [arXiv:2502.14010](https://arxiv.org/abs/2502.14010)
+- **[SOTA]** Crosbie & Shutova. *Induction Heads as an Essential Mechanism for Pattern Matching in In-context Learning.* 2024. — [arXiv:2407.07011](https://arxiv.org/abs/2407.07011) — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.283)
+- **[SOTA]** Singh, Moskovitz, Hill, Chan, Saxe. *What needs to go right for an induction head? A mechanistic study of in-context learning circuits and their formation.* ICML, 2024 — [arXiv:2404.07129](https://arxiv.org/abs/2404.07129)
+- **[Theory]** Nichani, Damian, Lee. *How Transformers Learn Causal Structure with Gradient Descent.* ICML, 2024 — [arXiv:2402.14735](https://arxiv.org/abs/2402.14735)
+- **[Theory]** Bietti, Cabannes, Bouchacourt, Jégou, Bottou. *Birth of a Transformer: A Memory Viewpoint.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0077)
+- **[Data]** Chan, Santoro, Lampinen, et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1371)
+- **[Data]** Singh, Chan, Moskovitz, et al. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1208)
+- **[Alternative mechanism]** Todd, Li, Sharma, Mueller, Wallace, Bau. *Function Vectors in Large Language Models.* ICLR, 2024 — [arXiv:2310.15213](https://arxiv.org/abs/2310.15213)
+- **[Survey]** Zheng, Wang, Chen, et al. *Attention Heads of Large Language Models: A Survey.* 2024. — [arXiv:2409.03752](https://arxiv.org/abs/2409.03752)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
 
 ## 10. Worked Example
 

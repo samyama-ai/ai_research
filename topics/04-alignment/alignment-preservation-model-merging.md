@@ -4,10 +4,11 @@ title: "Alignment Property Preservation Under Model Merging"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alignment Property Preservation Under Model Merging
@@ -92,6 +93,8 @@ The specific obstruction is **confounded measurement compounded by dimensional m
 - **Tamper-resistant alignment** — methods intended to survive weight perturbation by construction (representation noising, circuit breakers); merging is a natural stress test they are rarely evaluated against.
 - **Policy interest.** Open-weight release decisions increasingly ask "can safety be removed by merging?", which is this problem stated as a risk assessment *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Labrak et al. (2024) on *BioMistral: A Collection of Open-Source Pretrained Large Language Models for Medical Domains* ([DOI](https://doi.org/10.18653/v1/2024.findings-acl.348)); and Kim et al. (2024) on *Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.248)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does merging destroy the refusal *mechanism*, or only shift the refusal *threshold*?
@@ -113,22 +116,24 @@ The specific obstruction is **confounded measurement compounded by dimensional m
 
 ## 9. Key References
 
-- **[Foundational]** Wortsman, Ilharco, Gadre, et al. *Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time.* ICML, 2022. — arXiv:2203.05482
-- **[Foundational]** Ilharco, Ribeiro, Wortsman, et al. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
-- **[Foundational]** Matena & Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS, 2022. — arXiv:2111.09832
-- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS, 2023. — arXiv:2306.01708
-- **[SOTA]** Yu, Yu, Yu, Huang, Li. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch.* ICML, 2024. — arXiv:2311.03099
-- **[SOTA]** Hammoud, Michieli, Pizzati, et al. *Model Merging and Safety Alignment: One Bad Model Spoils the Bunch.* Findings of EMNLP, 2024. — arXiv:2406.14563
-- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS, 2023. — arXiv:2305.12827
-- **[Mechanism]** Arditi, Obeso, Syed, et al. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[Mechanism]** Wei, Wang, Wang, Chen. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML, 2024. — arXiv:2402.05162
-- **[Fragility]** Qi, Zeng, Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Mitigation]** Hsu, Tsai, Lin, et al. *Safe LoRA: The Silver Lining of Reducing Safety Risks when Finetuning Large Language Models.* NeurIPS, 2024. — arXiv:2405.16833
-- **[Mitigation]** Bhardwaj, Anh, Poria. *Language Models are Homer Simpson! Safety Re-Alignment of Fine-tuned Language Models through Task Arithmetic.* ACL, 2024. — arXiv:2402.11746
-- **[Evaluation]** Mazeika, Phan, Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Tooling]** Goddard, Siriwardhana, Ehghaghi, et al. *Arcee's MergeKit: A Toolkit for Merging Large Language Models.* EMNLP (industry track), 2024. — arXiv:2403.13257
-- **[Survey]** Yang, Shen, Wang, et al. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities.* 2024. — arXiv:2408.07666
-- **[Survey]** Anwar, Saparov, Rando, et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — arXiv:2404.09932
+- **[Foundational]** Wortsman, Ilharco, Gadre, et al. *Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time.* ICML, 2022. — [arXiv:2203.05482](https://arxiv.org/abs/2203.05482)
+- **[Foundational]** Ilharco, Ribeiro, Wortsman, et al. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[Foundational]** Matena & Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS, 2022. — [arXiv:2111.09832](https://arxiv.org/abs/2111.09832) — [DOI](https://doi.org/10.52202/068431-1287)
+- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS, 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[SOTA]** Yu, Yu, Yu, Huang, Li. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch.* ICML, 2024. — [arXiv:2311.03099](https://arxiv.org/abs/2311.03099)
+- **[SOTA]** Hammoud, Michieli, Pizzati, et al. *Model Merging and Safety Alignment: One Bad Model Spoils the Bunch.* Findings of EMNLP, 2024. — [arXiv:2406.14563](https://arxiv.org/abs/2406.14563)
+- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS, 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- **[Mechanism]** Arditi, Obeso, Syed, et al. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Mechanism]** Wei, Wang, Wang, Chen. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML, 2024. — [arXiv:2402.05162](https://arxiv.org/abs/2402.05162)
+- **[Fragility]** Qi, Zeng, Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Mitigation]** Hsu, Tsai, Lin, et al. *Safe LoRA: The Silver Lining of Reducing Safety Risks when Finetuning Large Language Models.* NeurIPS, 2024. — [arXiv:2405.16833](https://arxiv.org/abs/2405.16833) — [DOI](https://doi.org/10.52202/079017-2078)
+- **[Mitigation]** Bhardwaj, Anh, Poria. *Language Models are Homer Simpson! Safety Re-Alignment of Fine-tuned Language Models through Task Arithmetic.* ACL, 2024. — [arXiv:2402.11746](https://arxiv.org/abs/2402.11746) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.762)
+- **[Evaluation]** Mazeika, Phan, Yin, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Tooling]** Goddard, Siriwardhana, Ehghaghi, et al. *Arcee's MergeKit: A Toolkit for Merging Large Language Models.* EMNLP (industry track), 2024. — [arXiv:2403.13257](https://arxiv.org/abs/2403.13257)
+- **[Survey]** Yang, Shen, Wang, et al. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities.* 2024. — [arXiv:2408.07666](https://arxiv.org/abs/2408.07666)
+- **[Survey]** Anwar, Saparov, Rando, et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Yanis Labrak, Adrien Bazoge, et al.. *BioMistral: A Collection of Open-Source Pretrained Large Language Models for Medical Domains.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.348)
+- **[SOTA]** Seungone Kim, Juyoung Suk, et al.. *Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.248)
 
 ## 10. Worked Example
 

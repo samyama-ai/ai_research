@@ -4,10 +4,11 @@ title: "Sample Efficiency of Multilingual Instruction Tuning"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample Efficiency of Multilingual Instruction Tuning
@@ -113,19 +114,19 @@ Secondary decider: the gap between native-prompt and translated-prompt $n^*_\ell
 
 ## 9. Key References
 
-- **[Foundational]** Niklas Muennighoff, Thomas Wang, Lintang Sutawika, et al. *Crosslingual Generalization through Multitask Finetuning.* ACL 2023. — arXiv:2211.01786
-- **[Foundational]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[SOTA]** Uri Shaham, Jonathan Herzig, Roee Aharoni, Idan Szpektor, Reut Tsarfaty, Matan Eyal. *Multilingual Instruction Tuning With Just a Pinch of Multilinguality.* Findings of ACL 2024. — arXiv:2401.01854
-- **[SOTA]** Tannon Kew, Florian Schottmann, Rico Sennrich. *Turning English-centric LLMs Into Polyglots: How Much Multilinguality Is Needed?* Findings of EMNLP 2024. — arXiv:2312.12683
-- **[SOTA]** Ahmet Üstün, Viraat Aryabumi, Zheng-Xin Yong, et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024. — arXiv:2402.07827
-- **[SOTA]** Pinzhen Chen, Shaoxiong Ji, Nikolay Bogoychev, Andrey Kutuzov, Barry Haddow, Kenneth Heafield. *Monolingual or Multilingual Instruction Tuning: Which Makes a Better Alpaca.* Findings of EACL 2024. — arXiv:2309.08958
-- **[SOTA]** John Dang, Arash Ahmadian, Kelly Marchisio, Julia Kreutzer, Ahmet Üstün, Sara Hooker. *RLHF Can Speak Many Languages: Unlocking Multilingual Preference Optimization for LLMs.* EMNLP 2024. — arXiv:2407.02552
-- **[Analysis]** Tyler A. Chang, Catherine Arnett, Zhuowen Tu, Benjamin K. Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* EMNLP 2024.
-- **[Analysis]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — arXiv:2402.10588
-- **[Analysis]** Nadezhda Chirkova, Vassilina Nikoulina. *Zero-shot cross-lingual transfer in instruction tuning of large language models.* INLG 2024.
+- **[Foundational]** Niklas Muennighoff, Thomas Wang, Lintang Sutawika, et al. *Crosslingual Generalization through Multitask Finetuning.* ACL 2023. — [arXiv:2211.01786](https://arxiv.org/abs/2211.01786)
+- **[Foundational]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[SOTA]** Uri Shaham, Jonathan Herzig, Roee Aharoni, Idan Szpektor, Reut Tsarfaty, Matan Eyal. *Multilingual Instruction Tuning With Just a Pinch of Multilinguality.* Findings of ACL 2024. — [arXiv:2401.01854](https://arxiv.org/abs/2401.01854) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.136)
+- **[SOTA]** Tannon Kew, Florian Schottmann, Rico Sennrich. *Turning English-centric LLMs Into Polyglots: How Much Multilinguality Is Needed?* Findings of EMNLP 2024. — [arXiv:2312.12683](https://arxiv.org/abs/2312.12683) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.766)
+- **[SOTA]** Ahmet Üstün, Viraat Aryabumi, Zheng-Xin Yong, et al. *Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model.* ACL 2024. — [arXiv:2402.07827](https://arxiv.org/abs/2402.07827)
+- **[SOTA]** Pinzhen Chen, Shaoxiong Ji, Nikolay Bogoychev, Andrey Kutuzov, Barry Haddow, Kenneth Heafield. *Monolingual or Multilingual Instruction Tuning: Which Makes a Better Alpaca.* Findings of EACL 2024. — [arXiv:2309.08958](https://arxiv.org/abs/2309.08958) — [DOI](https://doi.org/10.18653/v1/2024.findings-eacl.90)
+- **[SOTA]** John Dang, Arash Ahmadian, Kelly Marchisio, Julia Kreutzer, Ahmet Üstün, Sara Hooker. *RLHF Can Speak Many Languages: Unlocking Multilingual Preference Optimization for LLMs.* EMNLP 2024. — [arXiv:2407.02552](https://arxiv.org/abs/2407.02552) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.729)
+- **[Analysis]** Tyler A. Chang, Catherine Arnett, Zhuowen Tu, Benjamin K. Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.236)
+- **[Analysis]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Analysis]** Nadezhda Chirkova, Vassilina Nikoulina. *Zero-shot cross-lingual transfer in instruction tuning of large language models.* INLG 2024 — [DOI](https://doi.org/10.18653/v1/2024.inlg-main.53)
 - **[Analysis]** Anton Schäfer, Shauli Ravfogel, Thomas Hofmann, Tiago Pimentel, Imanol Schlag. *Language Imbalance Can Boost Cross-lingual Generalisation.* 2024.
-- **[Evaluation]** Shivalika Singh, Angelika Romanou, Clémentine Fourrier, et al. *Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation.* 2024.
-- **[Survey/Resource]** Shivalika Singh, Freddie Vargus, Daniel D'souza, et al. *Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning.* ACL 2024. — arXiv:2402.06619
+- **[Evaluation]** Shivalika Singh, Angelika Romanou, Clémentine Fourrier, et al. *Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation.* 2024 — [arXiv:2412.03304](https://arxiv.org/abs/2412.03304)
+- **[Survey/Resource]** Shivalika Singh, Freddie Vargus, Daniel D'souza, et al. *Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning.* ACL 2024. — [arXiv:2402.06619](https://arxiv.org/abs/2402.06619)
 
 ## 10. Worked Example
 

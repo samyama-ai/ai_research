@@ -4,10 +4,11 @@ title: "Transfer of Data-Mixture Weights Across Model Scales"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Transfer of Data-Mixture Weights Across Model Scales
@@ -88,6 +89,8 @@ Two secondary obstructions compound it: (a) **flat optima** — if $\nabla_\alph
 - **Online/adaptive mixing** that sidesteps transfer by re-weighting during the target run (Albalak et al., Online Data Mixing; Skill-It, Chen et al., NeurIPS 2023). *(frontier — verify: whether any frontier lab now runs adaptive mixing in production rather than a fixed proxy-tuned vector.)*
 - **$\mu$P-style parameterization for data** — searching for a reparameterization of $\alpha$ that is scale-invariant by construction. *(frontier — verify; no published theorem.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Penedo et al. (2024) on *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale* ([DOI](https://doi.org/10.52202/079017-0970)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fix one corpus (SlimPajama, $k=7$ domains) and one tokenizer. Run mixture searches at three scales: 70M/1.4B tokens, 400M/8B tokens, 1.4B/28B tokens (all Chinchilla-optimal, $D \approx 20N$). At each scale, evaluate 32 mixtures drawn from a fixed Dirichlet design (identical design at all three scales), fit a quadratic surrogate, and take its minimizer as $\hat\alpha^\star$.
@@ -102,16 +105,18 @@ $\rho < 2$: proxy tuning at 20× is sound, and the field's default practice is v
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA]** Xie, Pham, Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[SOTA]** Ye, Liu, Zhang, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICML, 2024. — arXiv:2403.16952
-- **[SOTA]** Liu, Zeng, He, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICML, 2025. — arXiv:2407.01492
-- **[Negative control]** Chen, Chen, Ré, et al. *Aioli: A Unified Optimization Framework for Language Model Data Mixing.* ICLR, 2025.
-- **[Related]** Goyal, Souri, Kirchhof, et al. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR, 2024.
-- **[Related]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Related]** Kang, Sun, Wang, et al. *AutoScale: Scale-Aware Data Mixing for Pre-Training LLMs.* 2024/2025 preprint.
-- **[Survey]** Albalak, Elazar, Xie, et al. *A Survey on Data Selection for Language Models.* TMLR, 2024. — arXiv:2402.16827
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Xie, Pham, Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Ye, Liu, Zhang, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICML, 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[SOTA]** Liu, Zeng, He, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICML, 2025. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[Negative control]** Chen, Chen, Ré, et al. *Aioli: A Unified Optimization Framework for Language Model Data Mixing.* ICLR, 2025 — [arXiv:2411.05735](https://arxiv.org/abs/2411.05735)
+- **[Related]** Goyal, Souri, Kirchhof, et al. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[Related]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Related]** Kang, Sun, Wang, et al. *AutoScale: Scale-Aware Data Mixing for Pre-Training LLMs.* 2024/2025 preprint — [arXiv:2407.20177](https://arxiv.org/abs/2407.20177)
+- **[Survey]** Albalak, Elazar, Xie, et al. *A Survey on Data Selection for Language Models.* TMLR, 2024. — [arXiv:2402.16827](https://arxiv.org/abs/2402.16827)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, et al.. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* 2024. — [DOI](https://doi.org/10.52202/079017-0970)
 
 ## 10. Worked Example
 

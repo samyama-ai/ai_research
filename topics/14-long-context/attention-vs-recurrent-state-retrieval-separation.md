@@ -4,10 +4,11 @@ title: "Provable Separation Between Softmax Attention and Recurrent State for Lo
 topic: 14-long-context
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Separation Between Softmax Attention and Recurrent State for Long-Range Retrieval
@@ -86,6 +87,8 @@ The specific obstruction is **confounded measurement plus a missing control arm*
 - Communication-complexity lower bounds for streaming attention variants (Columbia/Sanford, Stanford/Hazy Research adjacent). *(frontier — verify.)*
 - Test-time-training and memory-module recurrences (Titans-style) claiming learned, larger effective state. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Fit $\alpha$ for both families on a matched-state grid.**
@@ -99,16 +102,17 @@ Cost estimate: ~32 pretraining runs at 1.3B/50B ≈ $4\times10^{20}$ FLOPs total
 
 ## 9. Key References
 
-- **[Foundational]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023.
-- **[SOTA — theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024.
-- **[SOTA — theory]** Wen, Dang, Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024.
-- **[SOTA — empirical]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024.
-- **[SOTA — empirical]** Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zinsley, Zou, Rudra, Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024.
-- **[Negative result]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024.
-- **[Foundational]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023.
-- **[Architecture]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024.
-- **[Architecture]** Yang, Wang, Zhang, Kim, Shen, et al. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024.
-- **[Benchmark]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024.
+- **[Foundational]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1596)
+- **[SOTA — theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024 — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA — theory]** Wen, Dang, Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024 — [arXiv:2402.18510](https://arxiv.org/abs/2402.18510)
+- **[SOTA — empirical]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024 — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA — empirical]** Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zinsley, Zou, Rudra, Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024 — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Negative result]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024 — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Foundational]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Architecture]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024 — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Architecture]** Yang, Wang, Zhang, Kim, Shen, et al. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3668)
+- **[Benchmark]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024 — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Near-Memory Compute Benefit for Attention Versus Feedforward"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Near-Memory Compute Benefit for Attention Versus Feedforward
@@ -123,15 +124,15 @@ with $\rho_\text{attn} = T_\text{A0}/T_\text{A1}$ and $\rho_\text{ffn} = T_\text
 ## 9. Key References
 
 - **[Foundational]** Kwon, Y.-C. et al. *A 20nm 6GB Function-In-Memory DRAM, Based on HBM2 with a 1.2TFLOPS Programmable Computing Unit Using Bank-Level Parallelism, for Machine Learning Applications.* ISSCC, 2021.
-- **[Foundational]** Lee, S. et al. *Hardware Architecture and Software Stack for PIM Based on Commercial DRAM Technology.* ISCA, 2021.
+- **[Foundational]** Lee, S. et al. *Hardware Architecture and Software Stack for PIM Based on Commercial DRAM Technology.* ISCA, 2021 — [DOI](https://doi.org/10.1109/isca52012.2021.00013)
 - **[Foundational]** Lee, S. et al. *A 1ynm 1.25V 8Gb, 16Gb/s/pin GDDR6-based Accelerator-in-Memory Supporting 1TFLOPS MAC Operation and Various Activation Functions for Deep-Learning Applications.* ISSCC, 2022.
-- **[SOTA]** Park, J. et al. *AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference.* ASPLOS, 2024.
-- **[SOTA]** Heo, G. et al. *NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing.* ASPLOS, 2024.
-- **[SOTA]** Yun, S. et al. *Duplex: A Device for Large Language Models with Mixture of Experts, Grouped Query Attention, and Continuous Batching.* MICRO, 2024.
-- **[SOTA]** Gu, Y. et al. *PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference.* ASPLOS, 2025.
-- **[Empirical baseline]** Gómez-Luna, J. et al. *Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System.* IEEE Access, 2022.
-- **[Related]** Ainslie, J. et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023.
-- **[Survey]** Mutlu, O., Ghose, S., Gómez-Luna, J., Ausavarungnirun, R. *A Modern Primer on Processing in Memory.* In *Emerging Computing: From Devices to Systems*, Springer, 2022.
+- **[SOTA]** Park, J. et al. *AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference.* ASPLOS, 2024 — [DOI](https://doi.org/10.1145/3620665.3640422)
+- **[SOTA]** Heo, G. et al. *NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing.* ASPLOS, 2024 — [DOI](https://doi.org/10.1145/3620666.3651380)
+- **[SOTA]** Yun, S. et al. *Duplex: A Device for Large Language Models with Mixture of Experts, Grouped Query Attention, and Continuous Batching.* MICRO, 2024 — [DOI](https://doi.org/10.1109/micro61859.2024.00105)
+- **[SOTA]** Gu, Y. et al. *PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference.* ASPLOS, 2025 — [DOI](https://doi.org/10.1145/3676641.3716267)
+- **[Empirical baseline]** Gómez-Luna, J. et al. *Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System.* IEEE Access, 2022 — [DOI](https://doi.org/10.1109/access.2022.3174101)
+- **[Related]** Ainslie, J. et al. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Survey]** Mutlu, O., Ghose, S., Gómez-Luna, J., Ausavarungnirun, R. *A Modern Primer on Processing in Memory.* In *Emerging Computing: From Devices to Systems*, Springer, 2022 — [DOI](https://doi.org/10.1007/978-981-16-7487-7_7)
 
 ## 10. Worked Example
 

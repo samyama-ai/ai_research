@@ -4,10 +4,11 @@ title: "Morphological Alignment versus Downstream Performance"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Morphological Alignment versus Downstream Performance
@@ -112,18 +113,18 @@ Decision rule: if arm 3 minus arm 4 differs by $\geq 0.010$ BPB, or $\geq 3$ poi
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[SOTA]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020. — arXiv:2004.03720
-- **[SOTA]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omar Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP, 2024.
-- **[SOTA]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL, 2024.
-- Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024.
-- Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021.
-- Valentin Hofmann, Janet B. Pierrehumbert, Hinrich Schütze. *Superbizarre Is Not Superb: Derivational Morphology Improves BERT's Interpretation of Complex Words.* ACL, 2021.
-- Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL, 2024.
-- Lisa Beinborn, Yuval Pinter. *Analyzing Cognitive Plausibility of Subword Tokenization.* EMNLP, 2023.
-- Catherine Arnett, Benjamin K. Bergen. *Why do language models perform worse for morphologically complex languages?* COLING, 2025.
-- **[Survey]** Khuyagbaatar Batsuren et al. *The SIGMORPHON 2022 Shared Task on Morpheme Segmentation.* SIGMORPHON Workshop, 2022.
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[SOTA]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020. — [arXiv:2004.03720](https://arxiv.org/abs/2004.03720) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[SOTA]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omar Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[SOTA]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024 — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- Valentin Hofmann, Janet B. Pierrehumbert, Hinrich Schütze. *Superbizarre Is Not Superb: Derivational Morphology Improves BERT's Interpretation of Complex Words.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.279)
+- Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-short.73)
+- Lisa Beinborn, Yuval Pinter. *Analyzing Cognitive Plausibility of Subword Tokenization.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.272)
+- Catherine Arnett, Benjamin K. Bergen. *Why do language models perform worse for morphologically complex languages?* COLING, 2025 — [arXiv:2411.14198](https://arxiv.org/abs/2411.14198)
+- **[Survey]** Khuyagbaatar Batsuren et al. *The SIGMORPHON 2022 Shared Task on Morpheme Segmentation.* SIGMORPHON Workshop, 2022 — [DOI](https://doi.org/10.18653/v1/2022.sigmorphon-1.11)
 
 ## 10. Worked Example
 

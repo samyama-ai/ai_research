@@ -4,10 +4,11 @@ title: "Process Reward Model Label Efficiency"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Process Reward Model Label Efficiency
@@ -116,16 +117,16 @@ Cost estimate: ~4k H100-hours for labeling, ~2k for training and RL. Within a si
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Uesato, Nate Kushman, Ramana Kumar, et al. *Solving math word problems with process- and outcome-based feedback.* 2022. — arXiv:2211.14275
-- **[Foundational]** Hunter Lightman, Vineet Kosaraju, Yura Burda, et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Peiyi Wang, Lei Li, Zhihong Shao, et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — arXiv:2312.08935
-- **[SOTA]** Liangchen Luo, Yinxiao Liu, Rosanne Liu, et al. *Improve Mathematical Reasoning in Language Models by Automated Process Supervision.* 2024. — arXiv:2406.06592
-- **[SOTA]** Amrith Setlur, Chirag Nagpal, Adam Fisch, et al. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR, 2025. — arXiv:2410.08146
-- **[SOTA]** Lifan Yuan, Wendi Li, Huayu Chen, et al. *Free Process Rewards without Process Labels.* ICML, 2025. — arXiv:2412.01981
-- **[SOTA]** Zhenru Zhang, Chujie Zheng, Yangzhen Wu, et al. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — arXiv:2501.07301
-- **[Benchmark]** Chujie Zheng, Zhenru Zhang, Beichen Zhang, et al. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* 2024. — arXiv:2412.06559
-- **[Method]** Muhammad Khalifa, Rishabh Agarwal, Lajanugen Logeswaran, et al. *Process Reward Models That Think.* 2025. — arXiv:2504.16828
-- **[Context]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
+- **[Foundational]** Jonathan Uesato, Nate Kushman, Ramana Kumar, et al. *Solving math word problems with process- and outcome-based feedback.* 2022. — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[Foundational]** Hunter Lightman, Vineet Kosaraju, Yura Burda, et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Peiyi Wang, Lei Li, Zhihong Shao, et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[SOTA]** Liangchen Luo, Yinxiao Liu, Rosanne Liu, et al. *Improve Mathematical Reasoning in Language Models by Automated Process Supervision.* 2024. — [arXiv:2406.06592](https://arxiv.org/abs/2406.06592)
+- **[SOTA]** Amrith Setlur, Chirag Nagpal, Adam Fisch, et al. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR, 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[SOTA]** Lifan Yuan, Wendi Li, Huayu Chen, et al. *Free Process Rewards without Process Labels.* ICML, 2025. — [arXiv:2412.01981](https://arxiv.org/abs/2412.01981)
+- **[SOTA]** Zhenru Zhang, Chujie Zheng, Yangzhen Wu, et al. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — [arXiv:2501.07301](https://arxiv.org/abs/2501.07301) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.547)
+- **[Benchmark]** Chujie Zheng, Zhenru Zhang, Beichen Zhang, et al. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* 2024. — [arXiv:2412.06559](https://arxiv.org/abs/2412.06559)
+- **[Method]** Muhammad Khalifa, Rishabh Agarwal, Lajanugen Logeswaran, et al. *Process Reward Models That Think.* 2025. — [arXiv:2504.16828](https://arxiv.org/abs/2504.16828)
+- **[Context]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
 
 ## 10. Worked Example
 

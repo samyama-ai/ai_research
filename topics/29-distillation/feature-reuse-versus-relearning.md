@@ -4,10 +4,11 @@ title: "Feature Reuse versus Relearning in Fine-Tuning"
 topic: 29-distillation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Feature Reuse versus Relearning in Fine-Tuning
@@ -103,6 +104,8 @@ The core obstruction is **non-identifiability of the counterfactual**, compounde
 - **Surgical / parameter-efficient tuning as a reuse probe** (Stanford, CMU): using *where* tuning must happen as an indirect readout of what could not be reused.
 - **Data-attribution routes.** Influence-function and pretraining-data-attribution methods used to ask which pretraining documents support a downstream behaviour after fine-tuning *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **The four-arm estimator-agreement study.** Purpose: test whether any two candidate $\rho$ estimators agree.
@@ -114,22 +117,23 @@ The core obstruction is **non-identifiability of the counterfactual**, compounde
 
 ## 9. Key References
 
-- **[Foundational]** Behnam Neyshabur, Hanie Sedghi, Chiyuan Zhang. *What is being transferred in transfer learning?* NeurIPS, 2020. — arXiv:2008.11687
-- **[Foundational]** Maithra Raghu, Chiyuan Zhang, Jon Kleinberg, Samy Bengio. *Transfusion: Understanding Transfer Learning for Medical Imaging.* NeurIPS, 2019. — arXiv:1902.07208
-- **[Foundational]** Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — arXiv:1905.00414
-- **[SOTA]** Ananya Kumar, Aditi Raghunathan, Robbie Jones, Tengyu Ma, Percy Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — arXiv:2202.10054
-- **[SOTA]** Nikhil Prakash, Tamar Rott Shaham, Tal Haklay, Yonatan Belinkov, David Bau. *Fine-Tuning Enhances Existing Mechanisms: A Case Study on Entity Tracking.* ICLR, 2024. — arXiv:2402.14811
-- **[SOTA]** Samyadeep Jain et al. (Samyak Jain, Robert Kirk, Ekdeep Singh Lubana, Robert P. Dick, Hidenori Tanaka, Edward Grefenstette, Tim Rocktäschel, David Krueger). *Mechanistically Analyzing the Effects of Fine-Tuning on Procedurally Defined Tasks.* ICLR, 2024. — arXiv:2311.12786
-- **[SOTA]** Abhishek Panigrahi, Nikunj Saunshi, Haoyu Zhao, Sanjeev Arora. *Task-Specific Skill Localization in Fine-tuned Language Models.* ICML, 2023. — arXiv:2302.06600
-- **[Method]** Yoonho Lee, Annie S. Chen, Fahim Tajwar, Ananya Kumar, Huaxiu Yao, Percy Liang, Chelsea Finn. *Surgical Fine-Tuning Improves Adaptation to Distribution Shifts.* ICLR, 2023. — arXiv:2210.11466
-- **[Method]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Method]** Armen Aghajanyan, Sonal Gupta, Luke Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[Measurement]** Frances Ding, Jean-Stanislas Denain, Jacob Steinhardt. *Grounding Representation Similarity with Statistical Testing.* NeurIPS, 2021. — arXiv:2108.01661
-- **[Measurement]** MohammadReza Davari, Stefan Horoi, Amine Natik, Guillaume Lajoie, Guy Wolf, Eugene Belilovsky. *Reliability of CKA as a Similarity Measure in Deep Learning.* ICLR, 2023. — arXiv:2210.16156
-- **[Measurement]** Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — arXiv:2209.04836
-- **[Theory]** Nilesh Tripuraneni, Chi Jin, Michael I. Jordan. *Provable Meta-Learning of Linear Representations.* ICML, 2021. — arXiv:2002.11684
-- **[Related]** Suhas Kotha, Jacob Mitchell Springer, Aditi Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — arXiv:2309.10105
-- **[Related]** Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, Ali Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
+- **[Foundational]** Behnam Neyshabur, Hanie Sedghi, Chiyuan Zhang. *What is being transferred in transfer learning?* NeurIPS, 2020. — [arXiv:2008.11687](https://arxiv.org/abs/2008.11687)
+- **[Foundational]** Maithra Raghu, Chiyuan Zhang, Jon Kleinberg, Samy Bengio. *Transfusion: Understanding Transfer Learning for Medical Imaging.* NeurIPS, 2019. — [arXiv:1902.07208](https://arxiv.org/abs/1902.07208)
+- **[Foundational]** Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — [arXiv:1905.00414](https://arxiv.org/abs/1905.00414)
+- **[SOTA]** Ananya Kumar, Aditi Raghunathan, Robbie Jones, Tengyu Ma, Percy Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — [arXiv:2202.10054](https://arxiv.org/abs/2202.10054)
+- **[SOTA]** Nikhil Prakash, Tamar Rott Shaham, Tal Haklay, Yonatan Belinkov, David Bau. *Fine-Tuning Enhances Existing Mechanisms: A Case Study on Entity Tracking.* ICLR, 2024. — [arXiv:2402.14811](https://arxiv.org/abs/2402.14811)
+- **[SOTA]** Samyadeep Jain et al. (Samyak Jain, Robert Kirk, Ekdeep Singh Lubana, Robert P. Dick, Hidenori Tanaka, Edward Grefenstette, Tim Rocktäschel, David Krueger). *Mechanistically Analyzing the Effects of Fine-Tuning on Procedurally Defined Tasks.* ICLR, 2024. — [arXiv:2311.12786](https://arxiv.org/abs/2311.12786)
+- **[SOTA]** Abhishek Panigrahi, Nikunj Saunshi, Haoyu Zhao, Sanjeev Arora. *Task-Specific Skill Localization in Fine-tuned Language Models.* ICML, 2023. — [arXiv:2302.06600](https://arxiv.org/abs/2302.06600)
+- **[Method]** Yoonho Lee, Annie S. Chen, Fahim Tajwar, Ananya Kumar, Huaxiu Yao, Percy Liang, Chelsea Finn. *Surgical Fine-Tuning Improves Adaptation to Distribution Shifts.* ICLR, 2023. — [arXiv:2210.11466](https://arxiv.org/abs/2210.11466)
+- **[Method]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Method]** Armen Aghajanyan, Sonal Gupta, Luke Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Measurement]** Frances Ding, Jean-Stanislas Denain, Jacob Steinhardt. *Grounding Representation Similarity with Statistical Testing.* NeurIPS, 2021. — [arXiv:2108.01661](https://arxiv.org/abs/2108.01661)
+- **[Measurement]** MohammadReza Davari, Stefan Horoi, Amine Natik, Guillaume Lajoie, Guy Wolf, Eugene Belilovsky. *Reliability of CKA as a Similarity Measure in Deep Learning.* ICLR, 2023. — [arXiv:2210.16156](https://arxiv.org/abs/2210.16156)
+- **[Measurement]** Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Theory]** Nilesh Tripuraneni, Chi Jin, Michael I. Jordan. *Provable Meta-Learning of Linear Representations.* ICML, 2021. — [arXiv:2002.11684](https://arxiv.org/abs/2002.11684)
+- **[Related]** Suhas Kotha, Jacob Mitchell Springer, Aditi Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — [arXiv:2309.10105](https://arxiv.org/abs/2309.10105)
+- **[Related]** Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, Ali Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Linear Mode Connectivity Across Transfer Tasks"
 topic: 29-distillation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Linear Mode Connectivity Across Transfer Tasks
@@ -87,6 +88,8 @@ Define the **fine-tuning radius** $\rho_T = \|\theta_T - \theta_0\|_2 / \|\theta
 - **Mechanistic connectivity** — Lubana et al. (ICML 2023) argue barrier-free paths imply shared mechanisms, giving a use for LMC as a diagnostic rather than a merging tool. Active at Michigan/Mila/Cambridge-adjacent groups.
 - **Linearized fine-tuning** — tangent-space task arithmetic (EPFL) as both an explanation and a method; the open question is whether the accuracy cost of linearizing is worth the disentanglement gain at LLM scale. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2026) on *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities* ([DOI](https://doi.org/10.1145/3787849)); and Goddard et al. (2024) on *Arcee’s MergeKit: A Toolkit for Merging Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.36)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the cross-task barrier depend on the landscape, or only on fine-tuning radius $\rho$?
@@ -97,19 +100,21 @@ Define the **fine-tuning radius** $\rho_T = \|\theta_T - \theta_0\|_2 / \|\theta
 
 ## 9. Key References
 
-- **[Foundational]** Garipov, Izmailov, Podoprikhin, Vetrov, Wilson. *Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs.* NeurIPS 2018. — arXiv:1802.10026
-- **[Foundational]** Frankle, Dziugaite, Roy, Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML 2020. — arXiv:1912.05671
-- **[Foundational]** Neyshabur, Sedghi, Zhang. *What is being transferred in transfer learning?* NeurIPS 2020. — arXiv:2008.11687
-- **[SOTA]** Entezari, Sedghi, Saukh, Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR 2022. — arXiv:2110.06296
-- **[SOTA]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — arXiv:2209.04836
-- **[SOTA]** Wortsman et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy without Increasing Inference Time.* ICML 2022. — arXiv:2203.05482
-- **[SOTA]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — arXiv:2305.12827
-- Mirzadeh, Farajtabar, Görür, Pascanu, Ghasemzadeh. *Linear Mode Connectivity in Multitask and Continual Learning.* ICLR 2021. — arXiv:2010.04495
-- Juneja, Bansal, Cho, Sedoc, Saphra. *Linear Connectivity Reveals Generalization Strategies.* ICLR 2023. — arXiv:2205.12411
-- Lubana, Bigelow, Dick, Krueger, Tanaka. *Mechanistic Mode Connectivity.* ICML 2023. — arXiv:2211.08422
-- Zhou et al. *Going Beyond Linear Mode Connectivity: The Layerwise Linear Feature Connectivity.* NeurIPS 2023. — arXiv:2307.08286
-- **[Survey]** Yang et al. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities.* 2024. — arXiv:2408.07666
+- **[Foundational]** Garipov, Izmailov, Podoprikhin, Vetrov, Wilson. *Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs.* NeurIPS 2018. — [arXiv:1802.10026](https://arxiv.org/abs/1802.10026)
+- **[Foundational]** Frankle, Dziugaite, Roy, Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML 2020. — [arXiv:1912.05671](https://arxiv.org/abs/1912.05671)
+- **[Foundational]** Neyshabur, Sedghi, Zhang. *What is being transferred in transfer learning?* NeurIPS 2020. — [arXiv:2008.11687](https://arxiv.org/abs/2008.11687)
+- **[SOTA]** Entezari, Sedghi, Saukh, Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR 2022. — [arXiv:2110.06296](https://arxiv.org/abs/2110.06296)
+- **[SOTA]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[SOTA]** Wortsman et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy without Increasing Inference Time.* ICML 2022. — [arXiv:2203.05482](https://arxiv.org/abs/2203.05482)
+- **[SOTA]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- Mirzadeh, Farajtabar, Görür, Pascanu, Ghasemzadeh. *Linear Mode Connectivity in Multitask and Continual Learning.* ICLR 2021. — [arXiv:2010.04495](https://arxiv.org/abs/2010.04495)
+- Juneja, Bansal, Cho, Sedoc, Saphra. *Linear Connectivity Reveals Generalization Strategies.* ICLR 2023. — [arXiv:2205.12411](https://arxiv.org/abs/2205.12411)
+- Lubana, Bigelow, Dick, Krueger, Tanaka. *Mechanistic Mode Connectivity.* ICML 2023. — [arXiv:2211.08422](https://arxiv.org/abs/2211.08422)
+- Zhou et al. *Going Beyond Linear Mode Connectivity: The Layerwise Linear Feature Connectivity.* NeurIPS 2023. — [arXiv:2307.08286](https://arxiv.org/abs/2307.08286) — [DOI](https://doi.org/10.52202/075280-2659)
+- **[Survey]** Yang et al. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities.* 2024. — [arXiv:2408.07666](https://arxiv.org/abs/2408.07666)
+- **[SOTA]** Enneng Yang, Li Shen, et al.. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities.* 2026. — [DOI](https://doi.org/10.1145/3787849)
+- **[SOTA]** Charles Goddard, Shamane Siriwardhana, et al.. *Arcee’s MergeKit: A Toolkit for Merging Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.36)
 
 ## 10. Worked Example
 

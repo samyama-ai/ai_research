@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting Bounds Under PEFT"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting Bounds Under PEFT
@@ -89,6 +90,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Rehearsal-free retention via gradient projection onto a Fisher-estimated null space** — descendants of EWC and Orthogonal Gradient Descent (Farajtabar et al., AISTATS 2020) applied inside the LoRA subspace *(frontier — verify)*.
 - **Model-merging as an implicit forgetting control** — treating $\theta_0$ interpolation (e.g. weight averaging with the base model) as a post-hoc knob; widely used industrially, thinly characterized theoretically.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at matched target-task loss, does rank $r$ predict forgetting at all, once update norm is controlled?
@@ -103,20 +106,21 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 
 ## 9. Key References
 
-- **[Foundational]** McCloskey & Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989.
-- **[Foundational]** Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — arXiv:1612.00796
-- **[Foundational]** Hu et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[SOTA]** Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** Shuttleworth et al. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Theory]** Evron et al. *How catastrophic can catastrophic forgetting be in linear regression?* COLT, 2022. — arXiv:2205.09588
-- **[Theory]** Doan et al. *A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix.* AISTATS, 2021. — arXiv:2010.04003
-- **[Theory]** Lin, Ju, Liang & Shroff. *Theory on Forgetting and Generalization of Continual Learning.* ICML, 2023. — arXiv:2302.05836
-- **[Theory]** Zeng & Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — arXiv:2310.17513
-- **[Measurement]** Kotha, Springer & Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — arXiv:2309.10105
+- **[Foundational]** McCloskey & Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989 — [DOI](https://doi.org/10.1016/s0079-7421(08)60536-8)
+- **[Foundational]** Kirkpatrick et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017. — [arXiv:1612.00796](https://arxiv.org/abs/1612.00796) — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** Hu et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Shuttleworth et al. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Theory]** Evron et al. *How catastrophic can catastrophic forgetting be in linear regression?* COLT, 2022. — [arXiv:2205.09588](https://arxiv.org/abs/2205.09588)
+- **[Theory]** Doan et al. *A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix.* AISTATS, 2021. — [arXiv:2010.04003](https://arxiv.org/abs/2010.04003)
+- **[Theory]** Lin, Ju, Liang & Shroff. *Theory on Forgetting and Generalization of Continual Learning.* ICML, 2023. — [arXiv:2302.05836](https://arxiv.org/abs/2302.05836)
+- **[Theory]** Zeng & Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[Measurement]** Kotha, Springer & Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024. — [arXiv:2309.10105](https://arxiv.org/abs/2309.10105)
 - **[Measurement]** Ramasesh, Lewkowycz & Dyer. *Effect of scale on catastrophic forgetting in neural networks.* ICLR, 2022.
-- **[Measurement]** Panigrahi et al. *Task-Specific Skill Localization in Fine-tuned Language Models.* ICML, 2023. — arXiv:2302.06600
-- **[Survey]** Wang et al. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — arXiv:2302.00487
-- **[Survey]** Han et al. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
+- **[Measurement]** Panigrahi et al. *Task-Specific Skill Localization in Fine-tuned Language Models.* ICML, 2023. — [arXiv:2302.06600](https://arxiv.org/abs/2302.06600)
+- **[Survey]** Wang et al. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024. — [arXiv:2302.00487](https://arxiv.org/abs/2302.00487) — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
+- **[Survey]** Han et al. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

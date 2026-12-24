@@ -4,10 +4,11 @@ title: "Needle Difficulty Calibration"
 topic: 14-long-context
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Needle Difficulty Calibration
@@ -120,20 +121,20 @@ $$\rho = \operatorname{corr}\big(\hat b_i^{(4\mathrm{K})},\ \hat b_i^{(1\mathrm{
 
 ## 9. Key References
 
-- **[Foundational]** Frederic M. Lord. *Applications of Item Response Theory to Practical Testing Problems.* Lawrence Erlbaum, 1980.
+- **[Foundational]** Frederic M. Lord. *Applications of Item Response Theory to Practical Testing Problems.* Lawrence Erlbaum, 1980 — [DOI](https://doi.org/10.4324/9780203056615)
 - **[Foundational]** Greg Kamradt. *Needle In A Haystack — Pressure Testing LLMs.* Open-source evaluation harness, 2023. (Code release, no peer-reviewed paper.)
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Yang Zhang, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — arXiv:2502.05167
-- **[SOTA]** Yuri Kuratov, Aydar Bulatov, Petr Anokhin, Ivan Rodkin, Dmitry Sorokin, Artyom Sorokin, Mikhail Burtsev. *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.10149
-- **[SOTA]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — arXiv:2406.16264
-- **[Method]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — arXiv:2410.02694
-- **[Method]** Kiran Vodrahalli, Santiago Ontañón, Nilesh Tripuraneni, et al. *Michelangelo: Long Context Evaluations Beyond Haystacks via Latent Structure Queries.* 2024. — arXiv:2409.12640
-- **[Method]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples are not Equally Informative: How should that change NLP Leaderboards?* ACL, 2021.
-- **[Method]** Clara Vania, Phu Mon Htut, William Huang, Dhara Mungra, Richard Yuanzhe Pang, Jason Phang, Haokun Liu, Kyunghyun Cho, Samuel R. Bowman. *Comparing Test Sets with Item Response Theory.* ACL, 2021.
-- **[Method]** Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal Shnarch, Noam Slonim, Michal Shmueli-Scheuer, Leshem Choshen. *Efficient Benchmarking (of Language Models).* NAACL, 2024.
-- **[Survey]** Xinyu Liu, Runsong Zhao, Pengcheng Huang, Chunyang Xiao, Bei Li, Jingang Wang, Tong Xiao, Jingbo Zhu. *A Comprehensive Survey on Long Context Language Modeling.* 2025. — arXiv:2503.17407
-- **[Context]** Yushi Bai, Xin Lv, Jiajie Zhang, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — arXiv:2308.14508
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Yang Zhang, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — [arXiv:2502.05167](https://arxiv.org/abs/2502.05167)
+- **[SOTA]** Yuri Kuratov, Aydar Bulatov, Petr Anokhin, Ivan Rodkin, Dmitry Sorokin, Artyom Sorokin, Mikhail Burtsev. *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.10149](https://arxiv.org/abs/2406.10149) — [DOI](https://doi.org/10.52202/079017-3381)
+- **[SOTA]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — [arXiv:2406.16264](https://arxiv.org/abs/2406.16264) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Method]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
+- **[Method]** Kiran Vodrahalli, Santiago Ontañón, Nilesh Tripuraneni, et al. *Michelangelo: Long Context Evaluations Beyond Haystacks via Latent Structure Queries.* 2024. — [arXiv:2409.12640](https://arxiv.org/abs/2409.12640)
+- **[Method]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples are not Equally Informative: How should that change NLP Leaderboards?* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.346)
+- **[Method]** Clara Vania, Phu Mon Htut, William Huang, Dhara Mungra, Richard Yuanzhe Pang, Jason Phang, Haokun Liu, Kyunghyun Cho, Samuel R. Bowman. *Comparing Test Sets with Item Response Theory.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.92)
+- **[Method]** Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal Shnarch, Noam Slonim, Michal Shmueli-Scheuer, Leshem Choshen. *Efficient Benchmarking (of Language Models).* NAACL, 2024 — [arXiv:2308.11696](https://arxiv.org/abs/2308.11696)
+- **[Survey]** Xinyu Liu, Runsong Zhao, Pengcheng Huang, Chunyang Xiao, Bei Li, Jingang Wang, Tong Xiao, Jingbo Zhu. *A Comprehensive Survey on Long Context Language Modeling.* 2025. — [arXiv:2503.17407](https://arxiv.org/abs/2503.17407)
+- **[Context]** Yushi Bai, Xin Lv, Jiajie Zhang, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — [arXiv:2308.14508](https://arxiv.org/abs/2308.14508)
 
 ## 10. Worked Example
 

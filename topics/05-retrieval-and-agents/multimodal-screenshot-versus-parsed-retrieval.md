@@ -4,10 +4,11 @@ title: "Multimodal Document Retrieval over Screenshots versus Parsed Text"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multimodal Document Retrieval over Screenshots versus Parsed Text
@@ -125,16 +126,16 @@ Cost estimate: ~24 GPU-days on 8×A100 for training, ~6 for indexing. Two months
 
 ## 9. Key References
 
-- **[SOTA]** Manuel Faysse, Hugues Sibille, Tony Wu, Bilel Omrani, Gautier Viaud, Céline Hudelot, Pierre Colombo. *ColPali: Efficient Document Retrieval with Vision Language Models.* ICLR 2025. — arXiv:2407.01449
-- **[SOTA]** Xueguang Ma, Sheng-Chieh Lin, Minghan Li, Wenhu Chen, Jimmy Lin. *Unifying Multimodal Retrieval via Document Screenshot Embedding.* EMNLP 2024.
-- **[Foundational]** Omar Khattab, Matei Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR 2020. — arXiv:2004.12832
-- **[Foundational]** Minesh Mathew, Dimosthenis Karatzas, C. V. Jawahar. *DocVQA: A Dataset for VQA on Document Images.* WACV 2021. — arXiv:2007.00398
-- **[Foundational]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS 2021 Datasets & Benchmarks. — arXiv:2104.08663
-- **[Foundational]** Lukas Blecher, Guillem Cucurull, Thomas Scialom, Robert Stojnic. *Nougat: Neural Optical Understanding for Academic Documents.* 2023. — arXiv:2308.13418
-- **[SOTA]** Junjie Zhou, Zheng Liu, et al. *OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation* (OHRBench). 2024.
-- **[SOTA]** Shi Yu, Chaoyue Tang, Bokai Xu, et al. *VisRAG: Vision-based Retrieval-augmented Generation on Multi-modality Documents.* ICLR 2025.
-- **[Survey]** Jaemin Cho, Debanjan Mahata, Ozan Irsoy, Yujie He, Mohit Bansal. *M3DocRAG: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding.* 2024.
-- **[Survey]** Yubo Ma, Yuhang Zang, Liangyu Chen, et al. *MMLongBench-Doc: Benchmarking Long-context Document Understanding with Visualizations.* NeurIPS 2024 Datasets & Benchmarks.
+- **[SOTA]** Manuel Faysse, Hugues Sibille, Tony Wu, Bilel Omrani, Gautier Viaud, Céline Hudelot, Pierre Colombo. *ColPali: Efficient Document Retrieval with Vision Language Models.* ICLR 2025. — [arXiv:2407.01449](https://arxiv.org/abs/2407.01449)
+- **[SOTA]** Xueguang Ma, Sheng-Chieh Lin, Minghan Li, Wenhu Chen, Jimmy Lin. *Unifying Multimodal Retrieval via Document Screenshot Embedding.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.373)
+- **[Foundational]** Omar Khattab, Matei Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR 2020. — [arXiv:2004.12832](https://arxiv.org/abs/2004.12832)
+- **[Foundational]** Minesh Mathew, Dimosthenis Karatzas, C. V. Jawahar. *DocVQA: A Dataset for VQA on Document Images.* WACV 2021. — [arXiv:2007.00398](https://arxiv.org/abs/2007.00398) — [DOI](https://doi.org/10.1109/wacv48630.2021.00225)
+- **[Foundational]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS 2021 Datasets & Benchmarks. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Foundational]** Lukas Blecher, Guillem Cucurull, Thomas Scialom, Robert Stojnic. *Nougat: Neural Optical Understanding for Academic Documents.* 2023. — [arXiv:2308.13418](https://arxiv.org/abs/2308.13418)
+- **[SOTA]** Junjie Zhou, Zheng Liu, et al. *OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation* (OHRBench). 2024 — [DOI](https://doi.org/10.1109/iccv51701.2025.01620)
+- **[SOTA]** Shi Yu, Chaoyue Tang, Bokai Xu, et al. *VisRAG: Vision-based Retrieval-augmented Generation on Multi-modality Documents.* ICLR 2025 — [arXiv:2410.10594](https://arxiv.org/abs/2410.10594)
+- **[Survey]** Jaemin Cho, Debanjan Mahata, Ozan Irsoy, Yujie He, Mohit Bansal. *M3DocRAG: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding.* 2024 — [arXiv:2411.04952](https://arxiv.org/abs/2411.04952)
+- **[Survey]** Yubo Ma, Yuhang Zang, Liangyu Chen, et al. *MMLongBench-Doc: Benchmarking Long-context Document Understanding with Visualizations.* NeurIPS 2024 Datasets & Benchmarks — [DOI](https://doi.org/10.52202/079017-3041)
 
 ## 10. Worked Example
 

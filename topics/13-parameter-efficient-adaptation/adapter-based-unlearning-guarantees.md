@@ -4,10 +4,11 @@ title: "Adapter-Based Unlearning Guarantees"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adapter-Based Unlearning Guarantees
@@ -111,19 +112,19 @@ Compute is a secondary cost, not the core issue: the core issue is that the chea
 
 ## 9. Key References
 
-- **[Foundational]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P, 2021. — arXiv:1912.03817
-- **[Foundational]** Guo, Goldstein, Hannun, van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — arXiv:1911.03030
-- **[Theory]** Sekhari, Acharya, Kamath, Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — arXiv:2103.03279
-- **[Theory]** Neel, Roth, Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021. — arXiv:2007.02923
-- **[Theory]** Thudi, Jia, Shumailov, Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — arXiv:2110.11891
-- **[PEFT]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[PEFT]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
-- **[SOTA]** Li, Pan, Lin, Deng, et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning.* ICML, 2024. — arXiv:2403.03218
-- **[Benchmark]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — arXiv:2401.06121
-- **[Attack]** Łucki, Wei, Huang, Henderson, Tramèr, Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — arXiv:2409.18025
-- **[Attack]** Lermen, Rogers-Smith, Ladish. *LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B.* 2023. — arXiv:2310.20624
-- **[Evaluation]** Hayes, Shumailov, Triantafillou, Khalifa, Papernot. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024. — arXiv:2403.01218
-- **[Survey]** Liu, Yao, Jia, Casper, Baracaldo, et al. *Rethinking Machine Unlearning for Large Language Models.* Nature Machine Intelligence, 2025.
+- **[Foundational]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P, 2021. — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Foundational]** Guo, Goldstein, Hannun, van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[Theory]** Sekhari, Acharya, Kamath, Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[Theory]** Neel, Roth, Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021. — [arXiv:2007.02923](https://arxiv.org/abs/2007.02923)
+- **[Theory]** Thudi, Jia, Shumailov, Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[PEFT]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[PEFT]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Li, Pan, Lin, Deng, et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning.* ICML, 2024. — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[Benchmark]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Attack]** Łucki, Wei, Huang, Henderson, Tramèr, Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — [arXiv:2409.18025](https://arxiv.org/abs/2409.18025) — [DOI](https://doi.org/10.3929/ethz-b-000706957)
+- **[Attack]** Lermen, Rogers-Smith, Ladish. *LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B.* 2023. — [arXiv:2310.20624](https://arxiv.org/abs/2310.20624)
+- **[Evaluation]** Hayes, Shumailov, Triantafillou, Khalifa, Papernot. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024. — [arXiv:2403.01218](https://arxiv.org/abs/2403.01218) — [DOI](https://doi.org/10.1109/satml64287.2025.00034)
+- **[Survey]** Liu, Yao, Jia, Casper, Baracaldo, et al. *Rethinking Machine Unlearning for Large Language Models.* Nature Machine Intelligence, 2025 — [arXiv:2402.08787](https://arxiv.org/abs/2402.08787)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Multicalibration Sample Complexity for Rich Group Families"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multicalibration Sample Complexity for Rich Group Families
@@ -92,6 +93,8 @@ The consequence: **the evaluation does not measure the thing it names**. An impr
 - **USC/UCSD (Sharan, Devic, Hansen)** — continued empirical auditing of whether post-processing is necessary; extension to LLM confidence is *(frontier — verify)*.
 - **LLM confidence calibration** — multicalibration over prompt-derived group features (topic, length, self-reported confidence) is an active applied thread; almost all results are benchmark numbers without matched-budget controls.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cherian et al. (2024) on *Large language model validity via enhanced conformal prediction methods* ([DOI](https://doi.org/10.52202/079017-3645)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is reported multicalibration improvement above the estimator's noise floor?
@@ -109,17 +112,18 @@ The consequence: **the evaluation does not measure the thing it names**. An impr
 ## 9. Key References
 
 - **[Foundational]** Úrsula Hébert-Johnson, Michael P. Kim, Omer Reingold, Guy N. Rothblum. *Multicalibration: Calibration for the (Computationally-Identifiable) Masses.* ICML 2018.
-- **[SOTA — theory]** Eliran Shabat, Lee Cohen, Yishay Mansour. *Sample Complexity of Uniform Convergence for Multicalibration.* NeurIPS 2020.
-- **[SOTA — theory]** Lunjia Hu, Charlotte Peale, Omer Reingold. *Metric Entropy Duality and the Sample Complexity of Outcome Indistinguishability.* ALT 2023.
-- **[Theory]** Parikshit Gopalan, Michael P. Kim, Mihir Singhal, Shengjia Zhao. *Low-Degree Multicalibration.* COLT 2022.
-- **[Theory]** Cynthia Dwork, Michael P. Kim, Omer Reingold, Guy N. Rothblum, Gal Yona. *Outcome Indistinguishability.* STOC 2021.
-- **[Theory]** Parikshit Gopalan, Adam Tauman Kalai, Omer Reingold, Vatsal Sharan, Udi Wieder. *Omnipredictors.* ITCS 2022.
+- **[SOTA — theory]** Eliran Shabat, Lee Cohen, Yishay Mansour. *Sample Complexity of Uniform Convergence for Multicalibration.* NeurIPS 2020 — [arXiv:2005.01757](https://arxiv.org/abs/2005.01757)
+- **[SOTA — theory]** Lunjia Hu, Charlotte Peale, Omer Reingold. *Metric Entropy Duality and the Sample Complexity of Outcome Indistinguishability.* ALT 2023 — [arXiv:2203.04536](https://arxiv.org/abs/2203.04536)
+- **[Theory]** Parikshit Gopalan, Michael P. Kim, Mihir Singhal, Shengjia Zhao. *Low-Degree Multicalibration.* COLT 2022 — [arXiv:2203.01255](https://arxiv.org/abs/2203.01255)
+- **[Theory]** Cynthia Dwork, Michael P. Kim, Omer Reingold, Guy N. Rothblum, Gal Yona. *Outcome Indistinguishability.* STOC 2021 — [DOI](https://doi.org/10.1145/3406325.3451064)
+- **[Theory]** Parikshit Gopalan, Adam Tauman Kalai, Omer Reingold, Vatsal Sharan, Udi Wieder. *Omnipredictors.* ITCS 2022 — [DOI](https://doi.org/10.4230/lipics.itcs.2022.79)
 - **[Theory]** Nika Haghtalab, Michael I. Jordan, Eric Zhao. *A Unifying Perspective on Multi-Calibration: Game Dynamics.* NeurIPS 2023.
-- **[Measurement]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023.
-- **[SOTA — empirical]** Dutch Hansen, Siddartha Devic, Preetum Nakkiran, Vatsal Sharan. *When is Multicalibration Post-Processing Necessary?* NeurIPS 2024.
-- **[Applied]** Gianluca Detommaso, Martin Bertran, Riccardo Fogliato, Aaron Roth. *Multicalibration for Confidence Scoring in LLMs.* ICML 2024.
-- **[Applied]** Michael P. Kim, Christoph Kern, Shafi Goldwasser, Frauke Kreuter, Omer Reingold. *Universal Adaptability: Target-Independent Inference that Competes with Propensity Scoring.* PNAS, 2022.
-- **[Applied]** Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth. *Batch Multivalid Conformal Prediction.* ICLR 2023.
+- **[Measurement]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023 — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA — empirical]** Dutch Hansen, Siddartha Devic, Preetum Nakkiran, Vatsal Sharan. *When is Multicalibration Post-Processing Necessary?* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1213)
+- **[Applied]** Gianluca Detommaso, Martin Bertran, Riccardo Fogliato, Aaron Roth. *Multicalibration for Confidence Scoring in LLMs.* ICML 2024 — [arXiv:2404.04689](https://arxiv.org/abs/2404.04689)
+- **[Applied]** Michael P. Kim, Christoph Kern, Shafi Goldwasser, Frauke Kreuter, Omer Reingold. *Universal Adaptability: Target-Independent Inference that Competes with Propensity Scoring.* PNAS, 2022 — [DOI](https://doi.org/10.1073/pnas.2108097119)
+- **[Applied]** Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth. *Batch Multivalid Conformal Prediction.* ICLR 2023 — [arXiv:2209.15145](https://arxiv.org/abs/2209.15145)
+- **[SOTA]** John J. Cherian, Isaac Gibbs, Emmanuel J. Candès. *Large language model validity via enhanced conformal prediction methods.* 2024. — [DOI](https://doi.org/10.52202/079017-3645)
 
 ## 10. Worked Example
 

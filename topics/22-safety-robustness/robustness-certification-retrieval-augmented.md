@@ -4,10 +4,11 @@ title: "Robustness Certification for Retrieval-Augmented Systems"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Robustness Certification for Retrieval-Augmented Systems
@@ -102,16 +103,16 @@ Cost estimate: single 8×A100 node, days not weeks — encoder-gradient optimiza
 
 ## 9. Key References
 
-- **[Foundational]** J. Steinhardt, P. W. Koh, P. Liang. *Certified Defenses for Data Poisoning Attacks.* NeurIPS, 2017. — arXiv:1706.03691
-- **[Foundational]** J. Cohen, E. Rosenfeld, J. Z. Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — arXiv:1902.02918
-- **[Foundational]** A. Levine, S. Feizi. *Deep Partition Aggregation: Provable Defenses against General Poisoning Attacks.* ICLR, 2021. — arXiv:2006.14768
-- **[SOTA]** C. Xiang, T. Wu, Z. Zhong, D. Wagner, D. Chen, P. Mittal. *Certifiably Robust RAG against Retrieval Corruption.* 2024. — arXiv:2405.15556
-- **[SOTA]** W. Zou, R. Geng, B. Wang, J. Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025. — arXiv:2402.07867
-- **[Attack]** Z. Zhong, Z. Huang, A. Mittal, D. Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023. — arXiv:2310.19156
-- **[Attack]** A. Shafran, R. Schuster, V. Shmatikov. *Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents.* USENIX Security, 2025. — arXiv:2406.05870
-- **[Attack]** K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, M. Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* ACM AISec, 2023. — arXiv:2302.12173
-- **[Related certification]** A. Kumar, C. Agarwal, S. Srinivas, S. Feizi. *Certifying LLM Safety against Adversarial Prompting.* COLM, 2024. — arXiv:2309.02705
-- **[Context effects]** N. F. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, P. Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
+- **[Foundational]** J. Steinhardt, P. W. Koh, P. Liang. *Certified Defenses for Data Poisoning Attacks.* NeurIPS, 2017. — [arXiv:1706.03691](https://arxiv.org/abs/1706.03691)
+- **[Foundational]** J. Cohen, E. Rosenfeld, J. Z. Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — [arXiv:1902.02918](https://arxiv.org/abs/1902.02918)
+- **[Foundational]** A. Levine, S. Feizi. *Deep Partition Aggregation: Provable Defenses against General Poisoning Attacks.* ICLR, 2021. — [arXiv:2006.14768](https://arxiv.org/abs/2006.14768)
+- **[SOTA]** C. Xiang, T. Wu, Z. Zhong, D. Wagner, D. Chen, P. Mittal. *Certifiably Robust RAG against Retrieval Corruption.* 2024. — [arXiv:2405.15556](https://arxiv.org/abs/2405.15556) — [DOI](https://doi.org/10.1109/satml68715.2026.00029)
+- **[SOTA]** W. Zou, R. Geng, B. Wang, J. Jia. *PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.* USENIX Security, 2025. — [arXiv:2402.07867](https://arxiv.org/abs/2402.07867)
+- **[Attack]** Z. Zhong, Z. Huang, A. Mittal, D. Chen. *Poisoning Retrieval Corpora by Injecting Adversarial Passages.* EMNLP, 2023. — [arXiv:2310.19156](https://arxiv.org/abs/2310.19156) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.849)
+- **[Attack]** A. Shafran, R. Schuster, V. Shmatikov. *Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents.* USENIX Security, 2025. — [arXiv:2406.05870](https://arxiv.org/abs/2406.05870)
+- **[Attack]** K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, M. Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* ACM AISec, 2023. — [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+- **[Related certification]** A. Kumar, C. Agarwal, S. Srinivas, S. Feizi. *Certifying LLM Safety against Adversarial Prompting.* COLM, 2024. — [arXiv:2309.02705](https://arxiv.org/abs/2309.02705)
+- **[Context effects]** N. F. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, P. Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Optimal Kernel Feature Maps for Linear Attention"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Kernel Feature Maps for Linear Attention
@@ -92,6 +93,8 @@ Second, the named evaluation does not measure the named thing. $\varepsilon_{\te
 - **Polynomial sketching**: PolySketchFormer (ICML 2024) reduces the $d^p$ blowup of degree-$p$ polynomial kernels by sketching, which is the only line giving explicit $d'$-vs-error bounds.
 - **Hardware-shaped choice**: chunked kernels make $d'$ a tiling parameter; some maps are strictly better only at $d'$ values that align with tensor-core tiles. Cited informally, rarely reported.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Parallelizing Linear Transformers with the Delta Rule over Sequence Length* ([DOI](https://doi.org/10.52202/079017-3668)); and Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at *matched recurrent state bytes*, does the feature map matter at all?
@@ -105,19 +108,21 @@ Cost estimate: roughly 7 × 1.3B × 100B-token runs, about 3,000–5,000 H100-ho
 
 ## 9. Key References
 
-- **[Foundational]** Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, François Fleuret. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.* ICML 2020. — arXiv:2006.16236
-- **[Foundational]** Krzysztof Choromanski et al. *Rethinking Attention with Performers.* ICLR 2021. — arXiv:2009.14794
-- **[Foundational]** Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML 2021. — arXiv:2102.11174
-- **[Foundational]** Hao Peng, Nikolaos Pappas, Dani Yogatama, Roy Schwartz, Noah A. Smith, Lingpeng Kong. *Random Feature Attention.* ICLR 2021. — arXiv:2103.02143
-- **[SOTA]** Michael Zhang, Kush Bhatia, Hermann Kumbong, Christopher Ré. *The Hedgehog & the Porcupine: Expressive Linear Attentions with Softmax Mimicry.* ICLR 2024. — arXiv:2402.04347
-- **[SOTA]** Simran Arora, Sabri Eyuboglu, Michael Zhang, Aman Timalsina, Silas Alberti, Dylan Zinsley, James Zou, Atri Rudra, Christopher Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024. — arXiv:2402.18668
-- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — arXiv:2312.06635
-- **[Theory]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS 2023. — arXiv:2302.13214
-- **[Theory]** Feyza Duman Keles, Pruthuvi Mahesakya Wijewardena, Chinmay Hegde. *On the Computational Complexity of Self-Attention.* ALT 2023. — arXiv:2209.04881
-- **[Theory/SOTA]** Praneeth Kacham, Vahab Mirrokni, Peilin Zhong. *PolySketchFormer: Fast Transformers via Sketching Polynomial Kernels.* ICML 2024. — arXiv:2310.01655
-- **[Related]** Zhen Qin, Weixuan Sun, Hui Deng, Dongxu Li, Yunshen Wei, Baohong Lv, Junjie Yan, Lingpeng Kong, Yiran Zhong. *cosFormer: Rethinking Softmax in Attention.* ICLR 2022. — arXiv:2202.08791
-- **[Related]** Yaroslav Aksenov, Nikita Balagansky, Sofia Maria Lo Cicero Vaina, Boris Shaposhnikov, Alexey Gorbatovski, Daniil Gavrilov. *Linear Transformers with Learnable Kernel Functions are Better In-Context Models.* ACL 2024. — arXiv:2402.10644
-- **[Survey]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James Zou, Atri Rudra, Christopher Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — arXiv:2312.04927
+- **[Foundational]** Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, François Fleuret. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.* ICML 2020. — [arXiv:2006.16236](https://arxiv.org/abs/2006.16236)
+- **[Foundational]** Krzysztof Choromanski et al. *Rethinking Attention with Performers.* ICLR 2021. — [arXiv:2009.14794](https://arxiv.org/abs/2009.14794)
+- **[Foundational]** Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML 2021. — [arXiv:2102.11174](https://arxiv.org/abs/2102.11174)
+- **[Foundational]** Hao Peng, Nikolaos Pappas, Dani Yogatama, Roy Schwartz, Noah A. Smith, Lingpeng Kong. *Random Feature Attention.* ICLR 2021. — [arXiv:2103.02143](https://arxiv.org/abs/2103.02143)
+- **[SOTA]** Michael Zhang, Kush Bhatia, Hermann Kumbong, Christopher Ré. *The Hedgehog & the Porcupine: Expressive Linear Attentions with Softmax Mimicry.* ICLR 2024. — [arXiv:2402.04347](https://arxiv.org/abs/2402.04347)
+- **[SOTA]** Simran Arora, Sabri Eyuboglu, Michael Zhang, Aman Timalsina, Silas Alberti, Dylan Zinsley, James Zou, Atri Rudra, Christopher Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[Theory]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Theory]** Feyza Duman Keles, Pruthuvi Mahesakya Wijewardena, Chinmay Hegde. *On the Computational Complexity of Self-Attention.* ALT 2023. — [arXiv:2209.04881](https://arxiv.org/abs/2209.04881)
+- **[Theory/SOTA]** Praneeth Kacham, Vahab Mirrokni, Peilin Zhong. *PolySketchFormer: Fast Transformers via Sketching Polynomial Kernels.* ICML 2024. — [arXiv:2310.01655](https://arxiv.org/abs/2310.01655)
+- **[Related]** Zhen Qin, Weixuan Sun, Hui Deng, Dongxu Li, Yunshen Wei, Baohong Lv, Junjie Yan, Lingpeng Kong, Yiran Zhong. *cosFormer: Rethinking Softmax in Attention.* ICLR 2022. — [arXiv:2202.08791](https://arxiv.org/abs/2202.08791)
+- **[Related]** Yaroslav Aksenov, Nikita Balagansky, Sofia Maria Lo Cicero Vaina, Boris Shaposhnikov, Alexey Gorbatovski, Daniil Gavrilov. *Linear Transformers with Learnable Kernel Functions are Better In-Context Models.* ACL 2024. — [arXiv:2402.10644](https://arxiv.org/abs/2402.10644)
+- **[Survey]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James Zou, Atri Rudra, Christopher Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Songlin Yang, Bailin Wang, et al.. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* 2024. — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
 
 ## 10. Worked Example
 

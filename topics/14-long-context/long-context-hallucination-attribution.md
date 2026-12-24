@@ -4,10 +4,11 @@ title: "Long-Context Hallucination Attribution"
 topic: 14-long-context
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Hallucination Attribution
@@ -122,18 +123,18 @@ Compute is a secondary cost, not the blocker: $k=64$ masks $\times$ 128K tokens 
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Foundational]** Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm, Lora Aroyo, Michael Collins, Dipanjan Das, Slav Petrov, Gaurav Singh Tomar, Iulia Turc, David Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023.
-- **[SOTA]** Benjamin Cohen-Wang, Harshay Shah, Kristian Georgiev, Aleksander Mądry. *ContextCite: Attributing Model Generation to Context.* NeurIPS, 2024. — arXiv:2409.00729
-- **[SOTA]** Yung-Sung Chuang, Linlu Qiu, Cheng-Yu Hsieh, Ranjay Krishna, Yoon Kim, James Glass. *Lookback Lens: Detecting and Mitigating Contextual Hallucinations in Large Language Models Using Only Attention Maps.* EMNLP, 2024. — arXiv:2407.07071
-- **[Benchmark]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Benchmark]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — arXiv:2406.16264
-- **[Benchmark]** Cheng Niu, Yuanhao Wu, Juno Zhu, Siliang Xu, Kashun Shum, Randy Zhong, Juntong Song, Tong Zhang. *RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models.* ACL, 2024. — arXiv:2401.00396
-- **[Method]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Method]** Weijia Shi, Xiaochuang Han, Mike Lewis, Yulia Tsvetkov, Luke Zettlemoyer, Scott Wen-tau Yih. *Trusting Your Evidence: Hallucinate Less with Context-aware Decoding.* NAACL, 2024. — arXiv:2305.14739
-- **[Critique]** Sara Hooker, Dumitru Erhan, Pieter-Jan Kindermans, Been Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019.
-- **[Critique]** Sarthak Jain, Byron C. Wallace. *Attention is not Explanation.* NAACL, 2019.
-- **[Survey]** Ashish Ravichander, Shrusti Ghela, David Wadden, Yejin Choi. *HALoGEN: Fantastic LLM Hallucinations and Where to Find Them.* ACL, 2025. — arXiv:2501.08292
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Foundational]** Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm, Lora Aroyo, Michael Collins, Dipanjan Das, Slav Petrov, Gaurav Singh Tomar, Iulia Turc, David Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023 — [arXiv:2112.12870](https://arxiv.org/abs/2112.12870)
+- **[SOTA]** Benjamin Cohen-Wang, Harshay Shah, Kristian Georgiev, Aleksander Mądry. *ContextCite: Attributing Model Generation to Context.* NeurIPS, 2024. — [arXiv:2409.00729](https://arxiv.org/abs/2409.00729) — [DOI](https://doi.org/10.52202/079017-3035)
+- **[SOTA]** Yung-Sung Chuang, Linlu Qiu, Cheng-Yu Hsieh, Ranjay Krishna, Yoon Kim, James Glass. *Lookback Lens: Detecting and Mitigating Contextual Hallucinations in Large Language Models Using Only Attention Maps.* EMNLP, 2024. — [arXiv:2407.07071](https://arxiv.org/abs/2407.07071) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.84)
+- **[Benchmark]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Benchmark]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — [arXiv:2406.16264](https://arxiv.org/abs/2406.16264) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Benchmark]** Cheng Niu, Yuanhao Wu, Juno Zhu, Siliang Xu, Kashun Shum, Randy Zhong, Juntong Song, Tong Zhang. *RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models.* ACL, 2024. — [arXiv:2401.00396](https://arxiv.org/abs/2401.00396)
+- **[Method]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Method]** Weijia Shi, Xiaochuang Han, Mike Lewis, Yulia Tsvetkov, Luke Zettlemoyer, Scott Wen-tau Yih. *Trusting Your Evidence: Hallucinate Less with Context-aware Decoding.* NAACL, 2024. — [arXiv:2305.14739](https://arxiv.org/abs/2305.14739)
+- **[Critique]** Sara Hooker, Dumitru Erhan, Pieter-Jan Kindermans, Been Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS, 2019 — [arXiv:1806.10758](https://arxiv.org/abs/1806.10758)
+- **[Critique]** Sarthak Jain, Byron C. Wallace. *Attention is not Explanation.* NAACL, 2019 — [arXiv:1902.10186](https://arxiv.org/abs/1902.10186)
+- **[Survey]** Ashish Ravichander, Shrusti Ghela, David Wadden, Yejin Choi. *HALoGEN: Fantastic LLM Hallucinations and Where to Find Them.* ACL, 2025. — [arXiv:2501.08292](https://arxiv.org/abs/2501.08292) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.71)
 
 ## 10. Worked Example
 

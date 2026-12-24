@@ -4,10 +4,11 @@ title: "Music Source Separation Ceiling from Mastering Nonlinearity"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Music Source Separation Ceiling from Mastering Nonlinearity
@@ -89,6 +90,8 @@ after BSS Eval's 512-tap distortion filters (Vincent et al., 2006). Utterance-SD
 - **Richer stem datasets.** MoisesDB (Pereira et al., ISMIR 2023) — 240 tracks with a deeper stem taxonomy — gives the raw material for a paired mastered/unmastered corpus, though the mastering arm still has to be synthesized.
 - **Benchmark reform.** Successors to SDX23 continue to add non-ideal-mixture tracks (label noise, bleeding) *(frontier — verify current edition)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2026) on *SepPrune: Structured Pruning for Efficient Deep Speech Separation* ([DOI](https://doi.org/10.1609/aaai.v40i38.40455)).
+
 ## 8. Concrete Next Experiment
 
 **The paired-master oracle ablation.** No training required.
@@ -104,20 +107,21 @@ Cost: ~3 GPU-hours inference plus rendering. It is unrun, not unrunnable.
 
 ## 9. Key References
 
-- **[Foundational]** E. Vincent, R. Gribonval, C. Févotte. *Performance Measurement in Blind Audio Source Separation.* IEEE TASLP, 2006.
+- **[Foundational]** E. Vincent, R. Gribonval, C. Févotte. *Performance Measurement in Blind Audio Source Separation.* IEEE TASLP, 2006 — [DOI](https://doi.org/10.1109/tsa.2005.858005)
 - **[Foundational]** Z. Rafii, A. Liutkus, F.-R. Stöter, S. I. Mimilakis, R. Bittner. *The MUSDB18 corpus for music separation.* 2017. — DOI:10.5281/zenodo.1117372
-- **[Foundational]** F.-R. Stöter, A. Liutkus, N. Ito. *The 2018 Signal Separation Evaluation Campaign.* LVA/ICA, 2018.
-- **[Foundational]** J. Le Roux, S. Wisdom, H. Erdogan, J. R. Hershey. *SDR – Half-baked or Well Done?* ICASSP, 2019.
-- **[SOTA]** W.-T. Lu, J.-C. Wang, Q. Kong, Y.-N. Hung. *Music Source Separation with Band-Split RoPE Transformer.* ICASSP, 2024.
-- **[SOTA]** A. Défossez. *Hybrid Transformers for Music Source Separation.* ICASSP, 2023.
-- **[SOTA]** Y. Luo, J. Yu. *Music Source Separation with Band-Split RNN.* IEEE/ACM TASLP, 2023.
-- **[Key]** C.-B. Jeon, K. Lee. *Towards Robust Music Source Separation on Loud Commercial Music.* ISMIR, 2022.
-- **[Key]** C.-B. Jeon, K. Lee. *Music De-limiter Networks via Sample-wise Gain Inversion.* WASPAA, 2023.
+- **[Foundational]** F.-R. Stöter, A. Liutkus, N. Ito. *The 2018 Signal Separation Evaluation Campaign.* LVA/ICA, 2018 — [DOI](https://doi.org/10.1007/978-3-319-93764-9_28)
+- **[Foundational]** J. Le Roux, S. Wisdom, H. Erdogan, J. R. Hershey. *SDR – Half-baked or Well Done?* ICASSP, 2019 — [DOI](https://doi.org/10.1109/icassp.2019.8683855)
+- **[SOTA]** W.-T. Lu, J.-C. Wang, Q. Kong, Y.-N. Hung. *Music Source Separation with Band-Split RoPE Transformer.* ICASSP, 2024 — [DOI](https://doi.org/10.1109/icassp48485.2024.10446843)
+- **[SOTA]** A. Défossez. *Hybrid Transformers for Music Source Separation.* ICASSP, 2023 — [DOI](https://doi.org/10.1109/icassp49357.2023.10096956)
+- **[SOTA]** Y. Luo, J. Yu. *Music Source Separation with Band-Split RNN.* IEEE/ACM TASLP, 2023 — [DOI](https://doi.org/10.1109/taslp.2023.3271145)
+- **[Key]** C.-B. Jeon, K. Lee. *Towards Robust Music Source Separation on Loud Commercial Music.* ISMIR, 2022 — [arXiv:2208.14355](https://arxiv.org/abs/2208.14355)
+- **[Key]** C.-B. Jeon, K. Lee. *Music De-limiter Networks via Sample-wise Gain Inversion.* WASPAA, 2023 — [DOI](https://doi.org/10.1109/waspaa58266.2023.10248055)
 - **[Key]** J. Imort, G. Fabbro, M. A. Martínez Ramírez, S. Uhlich, Y. Koyama, Y. Mitsufuji. *Removing Distortion Effects in Music Using Deep Neural Networks.* ISMIR, 2022.
-- **[Key]** C. J. Steinmetz, N. J. Bryan, J. D. Reiss. *Style Transfer of Audio Effects with Differentiable Signal Processing.* Journal of the AES, 2022.
-- **[Dataset]** I. Pereira, F. Araújo, F. Korzeniowski, R. Vogl. *MoisesDB: A Dataset for Source Separation Beyond 4-Stems.* ISMIR, 2023.
-- **[Survey]** G. Fabbro, S. Uhlich, C.-H. Lai, W. Choi, M. Martínez-Ramírez, W. Liao, et al. *The Sound Demixing Challenge 2023 – Music Demixing Track.* TMLR, 2024.
-- **[Survey]** Y. Mitsufuji, G. Fabbro, S. Uhlich, F.-R. Stöter, et al. *Music Demixing Challenge 2021.* Frontiers in Signal Processing, 2022.
+- **[Key]** C. J. Steinmetz, N. J. Bryan, J. D. Reiss. *Style Transfer of Audio Effects with Differentiable Signal Processing.* Journal of the AES, 2022 — [DOI](https://doi.org/10.17743/jaes.2022.0025)
+- **[Dataset]** I. Pereira, F. Araújo, F. Korzeniowski, R. Vogl. *MoisesDB: A Dataset for Source Separation Beyond 4-Stems.* ISMIR, 2023 — [arXiv:2307.15913](https://arxiv.org/abs/2307.15913)
+- **[Survey]** G. Fabbro, S. Uhlich, C.-H. Lai, W. Choi, M. Martínez-Ramírez, W. Liao, et al. *The Sound Demixing Challenge 2023 – Music Demixing Track.* TMLR, 2024 — [DOI](https://doi.org/10.5334/tismir.171)
+- **[Survey]** Y. Mitsufuji, G. Fabbro, S. Uhlich, F.-R. Stöter, et al. *Music Demixing Challenge 2021.* Frontiers in Signal Processing, 2022 — [DOI](https://doi.org/10.3389/frsip.2021.808395)
+- **[SOTA]** Yuqi Li, Kai Li, et al.. *SepPrune: Structured Pruning for Efficient Deep Speech Separation.* 2026. — [DOI](https://doi.org/10.1609/aaai.v40i38.40455)
 
 ## 10. Worked Example
 

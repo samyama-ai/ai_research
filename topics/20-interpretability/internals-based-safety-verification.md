@@ -4,10 +4,11 @@ title: "Scalable Verification of Safety Properties From Internals"
 topic: 20-interpretability
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scalable Verification of Safety Properties From Internals
@@ -103,18 +104,18 @@ Three distinct obstructions, only the first of which is compute.
 
 ## 9. Key References
 
-- **[Foundational]** Katz, Barrett, Dill, Julian, Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017. — arXiv:1702.01135
+- **[Foundational]** Katz, Barrett, Dill, Julian, Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017. — [arXiv:1702.01135](https://arxiv.org/abs/1702.01135)
 - **[Foundational]** Elhage, Nanda, Olsson et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, 2021.
-- **[SOTA]** Gross, Chughtai, et al. *Compact Proofs of Model Performance via Mechanistic Interpretability.* 2024. — arXiv:2406.11779
+- **[SOTA]** Gross, Chughtai, et al. *Compact Proofs of Model Performance via Mechanistic Interpretability.* 2024. — [arXiv:2406.11779](https://arxiv.org/abs/2406.11779) — [DOI](https://doi.org/10.52202/079017-2523)
 - **[SOTA]** Wang, Zhang, Xu, Lin, Jana, Hsieh, Kolter. *Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Neural Network Robustness Verification.* NeurIPS, 2021.
-- **[SOTA]** Templeton, Conerly, Marcus et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, Anthropic, 2024.
-- **[Method]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[Caution]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — arXiv:2311.17030
-- **[Caution]** Kantamneni, Engels, Rajamanoharan, Tegmark, Nanda. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* 2025. — arXiv:2502.16681
-- **[Auditing]** Marks, Treutlein, et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — arXiv:2503.10965
-- **[Programme]** Dalrymple, Skalse, Bengio, Russell, Tegmark, Seshia et al. *Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems.* 2024. — arXiv:2405.06624
-- **[Survey]** Sharkey, Chughtai, Batson, Lindsey et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
-- **[Survey]** Brix, Müller, Bak, Johnson, Liu. *First Three Years of the International Verification of Neural Networks Competition (VNN-COMP).* STTT, 2023.
+- **[SOTA]** Templeton, Conerly, Marcus et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, Anthropic, 2024 — [arXiv:2605.29358](https://arxiv.org/abs/2605.29358)
+- **[Method]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Caution]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR, 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[Caution]** Kantamneni, Engels, Rajamanoharan, Tegmark, Nanda. *Are Sparse Autoencoders Useful? A Case Study in Sparse Probing.* 2025. — [arXiv:2502.16681](https://arxiv.org/abs/2502.16681)
+- **[Auditing]** Marks, Treutlein, et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[Programme]** Dalrymple, Skalse, Bengio, Russell, Tegmark, Seshia et al. *Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems.* 2024. — [arXiv:2405.06624](https://arxiv.org/abs/2405.06624)
+- **[Survey]** Sharkey, Chughtai, Batson, Lindsey et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[Survey]** Brix, Müller, Bak, Johnson, Liu. *First Three Years of the International Verification of Neural Networks Competition (VNN-COMP).* STTT, 2023 — [DOI](https://doi.org/10.1007/s10009-023-00703-4)
 
 ## 10. Worked Example
 

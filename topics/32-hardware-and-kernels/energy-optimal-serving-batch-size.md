@@ -4,10 +4,11 @@ title: "Energy-Optimal Batch Size for LLM Serving"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Energy-Optimal Batch Size for LLM Serving
@@ -99,17 +100,17 @@ Second obstruction: the SLO constraint is measured on a workload whose output-le
 
 ## 9. Key References
 
-- **[Foundational]** Williams, Waterman, Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM, 2009.
+- **[Foundational]** Williams, Waterman, Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM, 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
 - **[Foundational]** Yu, Jeong, Kim, Kim, Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[SOTA]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
-- **[SOTA]** Stojkovic, Choukse, Zhang, Goiri, Torrellas. *DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency.* HPCA, 2025. — arXiv:2408.00741
-- **[SOTA]** Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — arXiv:2311.18677
-- **[Measurement]** You, Chung, Chowdhury. *Zeus: Understanding and Optimizing GPU Energy Consumption of DNN Training.* NSDI, 2023. — arXiv:2208.06102
-- **[Measurement]** Chung, Gu, Jeong, Jang, Ye, Chowdhury. *Perseus: Reducing Energy Bloat in Large Model Training.* SOSP, 2024. — arXiv:2312.06902
-- **[Measurement]** Tschand et al. *MLPerf Power: Benchmarking the Energy Efficiency of Machine Learning Systems from Microwatts to Megawatts for Sustainable AI.* MLSys, 2025. — arXiv:2410.12032
-- **[Empirical]** Samsi, Zhao, McDonald, Li, Michaleas, Jones, Bergeron, Kepner, Tiwari, Gadepally. *From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference.* IEEE HPEC, 2023. — arXiv:2310.03003
-- **[Survey]** Luccioni, Jernite, Strubell. *Power Hungry Processing: Watts Driving the Cost of AI Deployment?* ACM FAccT, 2024. — arXiv:2311.16863
+- **[SOTA]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[SOTA]** Stojkovic, Choukse, Zhang, Goiri, Torrellas. *DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency.* HPCA, 2025. — [arXiv:2408.00741](https://arxiv.org/abs/2408.00741) — [DOI](https://doi.org/10.1109/hpca61900.2025.00102)
+- **[SOTA]** Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — [arXiv:2311.18677](https://arxiv.org/abs/2311.18677)
+- **[Measurement]** You, Chung, Chowdhury. *Zeus: Understanding and Optimizing GPU Energy Consumption of DNN Training.* NSDI, 2023. — [arXiv:2208.06102](https://arxiv.org/abs/2208.06102)
+- **[Measurement]** Chung, Gu, Jeong, Jang, Ye, Chowdhury. *Perseus: Reducing Energy Bloat in Large Model Training.* SOSP, 2024. — [arXiv:2312.06902](https://arxiv.org/abs/2312.06902) — [DOI](https://doi.org/10.1145/3694715.3695970)
+- **[Measurement]** Tschand et al. *MLPerf Power: Benchmarking the Energy Efficiency of Machine Learning Systems from Microwatts to Megawatts for Sustainable AI.* MLSys, 2025. — [arXiv:2410.12032](https://arxiv.org/abs/2410.12032)
+- **[Empirical]** Samsi, Zhao, McDonald, Li, Michaleas, Jones, Bergeron, Kepner, Tiwari, Gadepally. *From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference.* IEEE HPEC, 2023. — [arXiv:2310.03003](https://arxiv.org/abs/2310.03003) — [DOI](https://doi.org/10.1109/hpec58863.2023.10363447)
+- **[Survey]** Luccioni, Jernite, Strubell. *Power Hungry Processing: Watts Driving the Cost of AI Deployment?* ACM FAccT, 2024. — [arXiv:2311.16863](https://arxiv.org/abs/2311.16863) — [DOI](https://doi.org/10.1145/3630106.3658542)
 
 ## 10. Worked Example
 

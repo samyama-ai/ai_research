@@ -4,10 +4,11 @@ title: "Model Collapse Threshold Under Synthetic Data Recycling"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model Collapse Threshold Under Synthetic Data Recycling
@@ -97,6 +98,8 @@ The binding obstruction is **an evaluation that does not measure the thing it na
 - **Provenance infrastructure.** C2PA content credentials and statistical watermarking as the route around the measurement blockage — the only path to observing $\lambda$ in the wild rather than assuming it. *(frontier — verify: adoption rates and whether watermarks survive the re-encoding typical of web scraping.)*
 - **Diffusion-specific loops.** Self-consuming behaviour under classifier-free guidance and under latent-space rather than pixel-space training is being probed but not yet settled. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** does a fixed real fraction $\lambda$ admit a threshold, and does it depend on $\lambda$ or on $\lambda n$?
@@ -112,17 +115,18 @@ Report FID alongside, but do not decide on it: FID's null-arm variance at $N = 5
 
 ## 9. Key References
 
-- **[Foundational]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024. (earlier as *The Curse of Recursion: Training on Generated Data Makes Models Forget*, arXiv:2305.17493)
-- **[Foundational]** Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, Richard G. Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — arXiv:2307.01850
-- **[SOTA]** Matthias Gerstgrasser, Rylan Schaeffer, Apratim Dey, Rafael Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[SOTA]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — arXiv:2402.07043
-- **[SOTA]** Quentin Bertrand, Avishek Joey Bose, Alexandre Duplessis, Marco Jiralerspong, Gauthier Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — arXiv:2310.00429
-- **[Theory]** Elvis Dohmatob, Yunzhen Feng, Julia Kempe. *Model Collapse Demystified: The Case of Regression.* NeurIPS 2024. — arXiv:2402.07712
-- **[Theory]** Mohamed El Amine Seddik, Suei-Wen Chen, Soufiane Hayou, Pierre Youssef, Merouane Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM 2024. — arXiv:2404.05090
-- **[Theory]** Damien Ferbach, Quentin Bertrand, Avishek Joey Bose, Gauthier Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — arXiv:2407.09499
-- **[Method]** Yunzhen Feng, Elvis Dohmatob, Pu Yang, Francois Charton, Julia Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024. — arXiv:2406.07515
-- **[Measurement]** Min Jin Chong, David Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR 2020. — arXiv:1911.07023
-- **[Measurement]** Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — arXiv:1904.06991
+- **[Foundational]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024. (earlier as *The Curse of Recursion: Training on Generated Data Makes Models Forget*, [arXiv:2305.17493](https://arxiv.org/abs/2305.17493))
+- **[Foundational]** Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, Richard G. Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850)
+- **[SOTA]** Matthias Gerstgrasser, Rylan Schaeffer, Apratim Dey, Rafael Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[SOTA]** Quentin Bertrand, Avishek Joey Bose, Alexandre Duplessis, Marco Jiralerspong, Gauthier Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429)
+- **[Theory]** Elvis Dohmatob, Yunzhen Feng, Julia Kempe. *Model Collapse Demystified: The Case of Regression.* NeurIPS 2024. — [arXiv:2402.07712](https://arxiv.org/abs/2402.07712) — [DOI](https://doi.org/10.52202/079017-1490)
+- **[Theory]** Mohamed El Amine Seddik, Suei-Wen Chen, Soufiane Hayou, Pierre Youssef, Merouane Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM 2024. — [arXiv:2404.05090](https://arxiv.org/abs/2404.05090)
+- **[Theory]** Damien Ferbach, Quentin Bertrand, Avishek Joey Bose, Gauthier Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — [arXiv:2407.09499](https://arxiv.org/abs/2407.09499) — [DOI](https://doi.org/10.52202/079017-3256)
+- **[Method]** Yunzhen Feng, Elvis Dohmatob, Pu Yang, Francois Charton, Julia Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024. — [arXiv:2406.07515](https://arxiv.org/abs/2406.07515)
+- **[Measurement]** Min Jin Chong, David Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR 2020. — [arXiv:1911.07023](https://arxiv.org/abs/1911.07023) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00611)
+- **[Measurement]** Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

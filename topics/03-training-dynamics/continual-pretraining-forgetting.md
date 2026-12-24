@@ -4,10 +4,11 @@ title: "Continual Pretraining Without Forgetting"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continual Pretraining Without Forgetting
@@ -101,6 +102,8 @@ Second obstruction: **non-identifiability of the zero point**. $\mathcal{D}_0$ i
 - **Synthetic replay** — sampling from $\theta_0$ to substitute for unavailable $\mathcal{D}_0$. Attractive for open-weight adaptation; evidence at $\ge 7$B is thin. *(frontier — verify.)*
 - **Optimizer-state carryover and re-decay geometry** — whether preserving Adam second moments across the phase boundary removes the re-warm spike. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wang et al. (2024) on *A Comprehensive Survey of Continual Learning: Theory, Method and Application* ([DOI](https://doi.org/10.1109/tpami.2024.3367329)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the re-warm + replay recipe close the gap to the joint oracle, and does that gap grow or shrink with scale?
@@ -119,18 +122,19 @@ Estimated cost: ~$6\times10^{22}$ FLOPs total, within a mid-size academic cluste
 
 ## 9. Key References
 
-- **[Foundational]** Kirkpatrick, Pascanu, Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017.
-- **[Foundational]** Gururangan, Marasović, Swayamdipta, et al. *Don't Stop Pretraining: Adapt Language Models to Domains and Tasks.* ACL, 2020. — arXiv:2004.10964
-- **[SOTA]** Ibrahim, Thérien, Gupta, et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — arXiv:2403.08763
-- **[SOTA]** Gupta, Thérien, Ibrahim, et al. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* 2023. — arXiv:2308.04014
-- **[SOTA]** Parmar, Satheesh, Patwary, et al. *Reuse, Don't Retrain: A Recipe for Continued Pretraining of Language Models.* 2024. — arXiv:2407.07263
-- **[SOTA]** Que, Liu, Zhang, et al. *D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models.* NeurIPS, 2024.
+- **[Foundational]** Kirkpatrick, Pascanu, Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS, 2017 — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** Gururangan, Marasović, Swayamdipta, et al. *Don't Stop Pretraining: Adapt Language Models to Domains and Tasks.* ACL, 2020. — [arXiv:2004.10964](https://arxiv.org/abs/2004.10964) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.740)
+- **[SOTA]** Ibrahim, Thérien, Gupta, et al. *Simple and Scalable Strategies to Continually Pre-train Large Language Models.* TMLR, 2024. — [arXiv:2403.08763](https://arxiv.org/abs/2403.08763)
+- **[SOTA]** Gupta, Thérien, Ibrahim, et al. *Continual Pre-Training of Large Language Models: How to (re)warm your model?* 2023. — [arXiv:2308.04014](https://arxiv.org/abs/2308.04014)
+- **[SOTA]** Parmar, Satheesh, Patwary, et al. *Reuse, Don't Retrain: A Recipe for Continued Pretraining of Language Models.* 2024. — [arXiv:2407.07263](https://arxiv.org/abs/2407.07263)
+- **[SOTA]** Que, Liu, Zhang, et al. *D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2867)
 - **[Empirical]** Ramasesh, Lewkowycz, Dyer. *Effect of scale on catastrophic forgetting in neural networks.* ICLR, 2022.
-- **[Empirical]** Luo, Yang, Meng, et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023. — arXiv:2308.08747
-- **[Empirical]** Rozière, Gehring, Gloeckle, et al. *Code Llama: Open Foundation Models for Code.* 2023. — arXiv:2308.12950
-- **[Method]** Wu, Gan, Ge, et al. *LLaMA Pro: Progressive LLaMA with Block Expansion.* ACL, 2024. — arXiv:2401.02415
-- **[Theory]** Mirzadeh, Farajtabar, Gorur, Pascanu, Ghasemzadeh. *Linear Mode Connectivity in Multitask and Continual Learning.* ICLR, 2021.
-- **[Survey]** Shi, Wang, Fang, et al. *Continual Learning of Large Language Models: A Comprehensive Survey.* 2024. — arXiv:2404.16789
+- **[Empirical]** Luo, Yang, Meng, et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023. — [arXiv:2308.08747](https://arxiv.org/abs/2308.08747) — [DOI](https://doi.org/10.1109/taslpro.2025.3606231)
+- **[Empirical]** Rozière, Gehring, Gloeckle, et al. *Code Llama: Open Foundation Models for Code.* 2023. — [arXiv:2308.12950](https://arxiv.org/abs/2308.12950)
+- **[Method]** Wu, Gan, Ge, et al. *LLaMA Pro: Progressive LLaMA with Block Expansion.* ACL, 2024. — [arXiv:2401.02415](https://arxiv.org/abs/2401.02415)
+- **[Theory]** Mirzadeh, Farajtabar, Gorur, Pascanu, Ghasemzadeh. *Linear Mode Connectivity in Multitask and Continual Learning.* ICLR, 2021 — [arXiv:2010.04495](https://arxiv.org/abs/2010.04495)
+- **[Survey]** Shi, Wang, Fang, et al. *Continual Learning of Large Language Models: A Comprehensive Survey.* 2024. — [arXiv:2404.16789](https://arxiv.org/abs/2404.16789) — [DOI](https://doi.org/10.1145/3735633)
+- **[SOTA]** Liyuan Wang, Xingxing Zhang, et al.. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
 
 ## 10. Worked Example
 

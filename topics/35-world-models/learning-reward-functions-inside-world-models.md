@@ -4,10 +4,11 @@ title: "Learning Reward Functions Inside World Models"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning Reward Functions Inside World Models
@@ -85,6 +86,8 @@ which requires decoding an imagined latent to a real state and querying the true
 - **Ensemble/uncertainty penalties on the reward head** (pessimism transplanted from offline RL). Reported to reduce imagination exploitation; ablations separating reward-head from dynamics uncertainty are thin.
 - **Reward-model interpretability and STARC-style reward distances** (Skalse et al., ICLR 2024) — provides a policy-order-preserving metric on reward functions that could replace MSE as the reported number. Not yet adopted by world-model papers *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hafner et al. (2025) on *Mastering diverse control tasks through world models* ([DOI](https://doi.org/10.1038/s41586-025-08744-2)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Crafter (22 achievements, programmatic reward) plus 6 DMC tasks. DreamerV3 XS/S/M (~8M/18M/37M parameters), 1M environment steps, 5 seeds. Total ~90 runs, roughly 300 GPU-hours on A100-class hardware — small enough for one lab.
@@ -103,22 +106,23 @@ If $\rho > 0.5$ at 1M steps with non-overlapping 95% CIs across 5 seeds, reward 
 
 - **[Foundational]** Ng, A. Y., Harada, D., Russell, S. *Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping.* ICML, 1999.
 - **[Foundational]** Ng, A. Y., Russell, S. *Algorithms for Inverse Reinforcement Learning.* ICML, 2000.
-- **[Foundational]** Oh, J., Singh, S., Lee, H. *Value Prediction Networks.* NeurIPS, 2017. — arXiv:1707.03497
-- **[Foundational]** Schrittwieser, J. et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020. — arXiv:1911.08265
-- **[Theory]** Grimm, C., Barreto, A., Singh, S., Silver, D. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS, 2020. — arXiv:2011.03506
-- **[Theory]** Jin, C., Krishnamurthy, A., Simchowitz, M., Yu, T. *Reward-Free Exploration for Reinforcement Learning.* ICML, 2020. — arXiv:2002.02794
-- **[Theory]** Abel, D., Dabney, W., Harutyunyan, A., Ho, M. K., Littman, M. L., Precup, D., Singh, S. *On the Expressivity of Markov Reward.* NeurIPS, 2021 (outstanding paper). — arXiv:2111.00876
-- **[Theory]** Cao, H., Cohen, S., Szpruch, L. *Identifiability in Inverse Reinforcement Learning.* NeurIPS, 2021.
-- **[Theory]** Skalse, J., Farrugia-Roberts, M., Russell, S., Abate, A., Gleave, A. *Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.* ICML, 2023. — arXiv:2203.07475
-- **[Theory]** Skalse, J. et al. *STARC: A General Framework For Quantifying Differences Between Reward Functions.* ICLR, 2024.
-- **[SOTA]** Hafner, D., Pasukonis, J., Ba, J., Lillicrap, T. *Mastering Diverse Domains through World Models* (DreamerV3). arXiv:2301.04104, 2023; published in Nature, 2025.
-- **[SOTA]** Hansen, N., Su, H., Wang, X. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — arXiv:2310.16828
-- **[SOTA]** Micheli, V., Alonso, E., Fleuret, F. *Transformers are Sample-Efficient World Models* (IRIS). ICLR, 2023. — arXiv:2209.00588
-- **[SOTA]** Alonso, E. et al. *Diffusion for World Modeling: Visual Details Matter in Atari* (DIAMOND). NeurIPS, 2024. — arXiv:2405.12399
-- **[Empirical]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Empirical]** Escontrela, A. et al. *Video Prediction Models as Rewards for Reinforcement Learning* (VIPER). NeurIPS, 2023. — arXiv:2305.14343
-- **[Empirical]** Christiano, P. et al. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — arXiv:1706.03741
-- **[Survey]** Moerland, T., Broekens, J., Plaat, A., Jonker, C. *Model-based Reinforcement Learning: A Survey.* Foundations and Trends in Machine Learning, 2023.
+- **[Foundational]** Oh, J., Singh, S., Lee, H. *Value Prediction Networks.* NeurIPS, 2017. — [arXiv:1707.03497](https://arxiv.org/abs/1707.03497)
+- **[Foundational]** Schrittwieser, J. et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020. — [arXiv:1911.08265](https://arxiv.org/abs/1911.08265) — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- **[Theory]** Grimm, C., Barreto, A., Singh, S., Silver, D. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS, 2020. — [arXiv:2011.03506](https://arxiv.org/abs/2011.03506)
+- **[Theory]** Jin, C., Krishnamurthy, A., Simchowitz, M., Yu, T. *Reward-Free Exploration for Reinforcement Learning.* ICML, 2020. — [arXiv:2002.02794](https://arxiv.org/abs/2002.02794)
+- **[Theory]** Abel, D., Dabney, W., Harutyunyan, A., Ho, M. K., Littman, M. L., Precup, D., Singh, S. *On the Expressivity of Markov Reward.* NeurIPS, 2021 (outstanding paper). — [arXiv:2111.00876](https://arxiv.org/abs/2111.00876)
+- **[Theory]** Cao, H., Cohen, S., Szpruch, L. *Identifiability in Inverse Reinforcement Learning.* NeurIPS, 2021 — [arXiv:2106.03498](https://arxiv.org/abs/2106.03498)
+- **[Theory]** Skalse, J., Farrugia-Roberts, M., Russell, S., Abate, A., Gleave, A. *Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.* ICML, 2023. — [arXiv:2203.07475](https://arxiv.org/abs/2203.07475)
+- **[Theory]** Skalse, J. et al. *STARC: A General Framework For Quantifying Differences Between Reward Functions.* ICLR, 2024 — [arXiv:2309.15257](https://arxiv.org/abs/2309.15257)
+- **[SOTA]** Hafner, D., Pasukonis, J., Ba, J., Lillicrap, T. *Mastering Diverse Domains through World Models* (DreamerV3). [arXiv:2301.04104](https://arxiv.org/abs/2301.04104), 2023; published in Nature, 2025.
+- **[SOTA]** Hansen, N., Su, H., Wang, X. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
+- **[SOTA]** Micheli, V., Alonso, E., Fleuret, F. *Transformers are Sample-Efficient World Models* (IRIS). ICLR, 2023. — [arXiv:2209.00588](https://arxiv.org/abs/2209.00588)
+- **[SOTA]** Alonso, E. et al. *Diffusion for World Modeling: Visual Details Matter in Atari* (DIAMOND). NeurIPS, 2024. — [arXiv:2405.12399](https://arxiv.org/abs/2405.12399)
+- **[Empirical]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Empirical]** Escontrela, A. et al. *Video Prediction Models as Rewards for Reinforcement Learning* (VIPER). NeurIPS, 2023. — [arXiv:2305.14343](https://arxiv.org/abs/2305.14343) — [DOI](https://doi.org/10.52202/075280-3009)
+- **[Empirical]** Christiano, P. et al. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
+- **[Survey]** Moerland, T., Broekens, J., Plaat, A., Jonker, C. *Model-based Reinforcement Learning: A Survey.* Foundations and Trends in Machine Learning, 2023 — [DOI](https://doi.org/10.1561/2200000086)
+- **[SOTA]** Danijar Hafner, Jurgis Pašukonis, et al.. *Mastering diverse control tasks through world models.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
 
 ## 10. Worked Example
 

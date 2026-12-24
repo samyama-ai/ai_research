@@ -4,10 +4,11 @@ title: "Sample-Efficient On-Device Personalization of Speech Models"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample-Efficient On-Device Personalization of Speech Models
@@ -92,6 +93,8 @@ Third: **statistical floor**. With $n=30$ utterances, a held-out set of the same
 - **Test-time and single-utterance adaptation** — entropy-minimization-style TTA carried over from vision into ASR; gains reported but fragile. *(frontier — verify)*
 - **On-device training runtimes** — quantized/sparse backward passes and int8 optimizer states making $\le 60$ s adaptation of 100 M-parameter models routine on flagship SoCs. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)); and Wang et al. (2024) on *A Comprehensive Survey of Continual Learning: Theory, Method and Application* ([DOI](https://doi.org/10.1109/tpami.2024.3367329)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** How many labelled user utterances buy how much relative WER reduction, and does the adapter family change the answer?
@@ -104,21 +107,23 @@ Third: **statistical floor**. With $n=30$ utterances, a held-out set of the same
 
 ## 9. Key References
 
-- **[Foundational]** Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas. *Communication-Efficient Learning of Deep Networks from Decentralized Data.* AISTATS, 2017. — arXiv:1602.05629
-- **[Foundational]** Pawel Swietojanski, Steve Renals. *Learning Hidden Unit Contributions for Unsupervised Speaker Adaptation of Neural Network Acoustic Models.* IEEE SLT, 2014.
-- **[Foundational]** James Kirkpatrick et al. *Overcoming Catastrophic Forgetting in Neural Networks.* PNAS 114(13), 2017. — arXiv:1612.00796
-- **[SOTA]** Katrin Tomanek, Françoise Beaufays, Julie Cattiau, Angad Chandorkar, Khe Chai Sim. *On-Device Personalization of Automatic Speech Recognition Models for Disordered Speech.* Interspeech, 2021. — arXiv:2106.10259
-- **[SOTA]** Khe Chai Sim, Françoise Beaufays, Arnaud Benard, et al. *Personalization of End-to-End Speech Recognition on Mobile Devices for Named Entities.* IEEE ASRU, 2019.
-- **[SOTA]** Khe Chai Sim, Angad Chandorkar, Fan Gao, Mason Chua, Tsendsuren Munkhdalai, Françoise Beaufays. *Robust Continuous On-Device Personalization for Automatic Speech Recognition.* Interspeech, 2021.
-- **[SOTA]** Edward Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[SOTA]** Neil Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — arXiv:1902.00751
-- **[Empirical]** Jordan R. Green, Robert L. MacDonald, Pan-Pan Jiang, et al. *Automatic Speech Recognition of Disordered Speech: Personalized Models Outperforming Human Listeners on Short Phrases.* Interspeech, 2021.
-- **[Empirical]** Robert L. MacDonald, Pan-Pan Jiang, Julie Cattiau, et al. *Disordered Speech Data Collection: Lessons Learned at 1 Million Utterances from Project Euphonia.* Interspeech, 2021.
-- **[Empirical]** Dhruv Guliani, Françoise Beaufays, Giovanni Motta. *Training Speech Recognition Models with Federated Learning: A Quality/Cost Framework.* IEEE ICASSP, 2021. — arXiv:2010.15965
-- **[Backbones]** Alexei Baevski, Henry Zhou, Abdelrahman Mohamed, Michael Auli. *wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations.* NeurIPS, 2020. — arXiv:2006.11477
-- **[Backbones]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — arXiv:2212.04356
-- **[Privacy]** Martín Abadi et al. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- **[Survey]** Shu-wen Yang et al. *SUPERB: Speech Processing Universal PERformance Benchmark.* Interspeech, 2021. — arXiv:2105.01051
+- **[Foundational]** Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas. *Communication-Efficient Learning of Deep Networks from Decentralized Data.* AISTATS, 2017. — [arXiv:1602.05629](https://arxiv.org/abs/1602.05629)
+- **[Foundational]** Pawel Swietojanski, Steve Renals. *Learning Hidden Unit Contributions for Unsupervised Speaker Adaptation of Neural Network Acoustic Models.* IEEE SLT, 2014 — [DOI](https://doi.org/10.1109/slt.2014.7078569)
+- **[Foundational]** James Kirkpatrick et al. *Overcoming Catastrophic Forgetting in Neural Networks.* PNAS 114(13), 2017. — [arXiv:1612.00796](https://arxiv.org/abs/1612.00796) — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[SOTA]** Katrin Tomanek, Françoise Beaufays, Julie Cattiau, Angad Chandorkar, Khe Chai Sim. *On-Device Personalization of Automatic Speech Recognition Models for Disordered Speech.* Interspeech, 2021. — [arXiv:2106.10259](https://arxiv.org/abs/2106.10259)
+- **[SOTA]** Khe Chai Sim, Françoise Beaufays, Arnaud Benard, et al. *Personalization of End-to-End Speech Recognition on Mobile Devices for Named Entities.* IEEE ASRU, 2019 — [DOI](https://doi.org/10.1109/asru46091.2019.9003775)
+- **[SOTA]** Khe Chai Sim, Angad Chandorkar, Fan Gao, Mason Chua, Tsendsuren Munkhdalai, Françoise Beaufays. *Robust Continuous On-Device Personalization for Automatic Speech Recognition.* Interspeech, 2021 — [DOI](https://doi.org/10.21437/interspeech.2021-318)
+- **[SOTA]** Edward Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** Neil Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Empirical]** Jordan R. Green, Robert L. MacDonald, Pan-Pan Jiang, et al. *Automatic Speech Recognition of Disordered Speech: Personalized Models Outperforming Human Listeners on Short Phrases.* Interspeech, 2021 — [DOI](https://doi.org/10.21437/interspeech.2021-1384)
+- **[Empirical]** Robert L. MacDonald, Pan-Pan Jiang, Julie Cattiau, et al. *Disordered Speech Data Collection: Lessons Learned at 1 Million Utterances from Project Euphonia.* Interspeech, 2021 — [DOI](https://doi.org/10.21437/interspeech.2021-697)
+- **[Empirical]** Dhruv Guliani, Françoise Beaufays, Giovanni Motta. *Training Speech Recognition Models with Federated Learning: A Quality/Cost Framework.* IEEE ICASSP, 2021. — [arXiv:2010.15965](https://arxiv.org/abs/2010.15965) — [DOI](https://doi.org/10.1109/icassp39728.2021.9413397)
+- **[Backbones]** Alexei Baevski, Henry Zhou, Abdelrahman Mohamed, Michael Auli. *wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations.* NeurIPS, 2020. — [arXiv:2006.11477](https://arxiv.org/abs/2006.11477) — [DOI](https://doi.org/10.4230/oasics.nines.2026.13)
+- **[Backbones]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[Privacy]** Martín Abadi et al. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[Survey]** Shu-wen Yang et al. *SUPERB: Speech Processing Universal PERformance Benchmark.* Interspeech, 2021. — [arXiv:2105.01051](https://arxiv.org/abs/2105.01051)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
+- **[SOTA]** Liyuan Wang, Xingxing Zhang, et al.. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
 
 ## 10. Worked Example
 

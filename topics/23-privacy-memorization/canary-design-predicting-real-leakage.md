@@ -4,10 +4,11 @@ title: "Canary Design That Predicts Real Data Leakage"
 topic: 23-privacy-memorization
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Canary Design That Predicts Real Data Leakage
@@ -94,6 +95,8 @@ A canary design is **calibrated** if $|\text{Gap}| \le \varepsilon_{\text{cal}}$
 - **Worst-case evaluation** — Tramèr group (ETH Zürich), following the CCS 2024 result, pushing toward canaries drawn from the *tail of the real distribution* rather than from a synthetic space. This is the most promising route to closing the gap.
 - **Unlearning audits** reuse canaries as verification targets, inheriting the same unvalidated transfer assumption. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Maini et al. (2024) on *TOFU: A Task of Fictitious Unlearning for LLMs* ([DOI](https://doi.org/10.52202/087200-0029)); and Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does canary exposure predict real-record extraction rate, and with what error?
@@ -108,19 +111,21 @@ A canary design is **calibrated** if $|\text{Gap}| \le \varepsilon_{\text{cal}}$
 
 ## 9. Key References
 
-- **[Foundational]** Carlini, Liu, Erlingsson, Kos, Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — arXiv:1802.08232
-- **[Foundational]** Carlini, Tramèr, Wallace, Jagielski, Herbert-Voss, Lee, Roberts, Brown, Song, Erlingsson, Oprea, Raffel. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[SOTA]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Steinke, Nasr, Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[SOTA]** Aerni, Zhang, Tramèr. *Evaluations of Machine Learning Privacy Defenses Are Misleading.* ACM CCS, 2024. — arXiv:2404.17399
-- **[Related]** Jagielski, Ullman, Oprea. *Auditing Differentially Private Machine Learning: How Private is Private SGD?* NeurIPS, 2020. — arXiv:2006.07709
-- **[Related]** Nasr, Songi, Thakurta, Papernot, Carlini. *Adversary Instantiation: Lower Bounds for Differentially Private Machine Learning.* IEEE S&P, 2021. — arXiv:2101.04535
-- **[Related]** Carlini, Chien, Nasr, Song, Terzis, Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[Related]** Kandpal, Wallace, Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- **[Related]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Related]** Meeus, Shilov, Faysse, de Montjoye. *Copyright Traps for Large Language Models.* ICML, 2024.
-- **[Related]** Wei, Wang, Jia. *Proving Membership in LLM Pretraining Data with Data Watermarks.* ACL, 2024.
-- **[Related]** Nasr, Carlini, Hayase, Jagielski, Cooper, Ippolito, Choquette-Choo, Wallace, Tramèr, Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
+- **[Foundational]** Carlini, Liu, Erlingsson, Kos, Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — [arXiv:1802.08232](https://arxiv.org/abs/1802.08232)
+- **[Foundational]** Carlini, Tramèr, Wallace, Jagielski, Herbert-Voss, Lee, Roberts, Brown, Song, Erlingsson, Oprea, Raffel. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[SOTA]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Steinke, Nasr, Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[SOTA]** Aerni, Zhang, Tramèr. *Evaluations of Machine Learning Privacy Defenses Are Misleading.* ACM CCS, 2024. — [arXiv:2404.17399](https://arxiv.org/abs/2404.17399) — [DOI](https://doi.org/10.1145/3658644.3690194)
+- **[Related]** Jagielski, Ullman, Oprea. *Auditing Differentially Private Machine Learning: How Private is Private SGD?* NeurIPS, 2020. — [arXiv:2006.07709](https://arxiv.org/abs/2006.07709)
+- **[Related]** Nasr, Songi, Thakurta, Papernot, Carlini. *Adversary Instantiation: Lower Bounds for Differentially Private Machine Learning.* IEEE S&P, 2021. — [arXiv:2101.04535](https://arxiv.org/abs/2101.04535) — [DOI](https://doi.org/10.1109/sp40001.2021.00069)
+- **[Related]** Carlini, Chien, Nasr, Song, Terzis, Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[Related]** Kandpal, Wallace, Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Related]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Related]** Meeus, Shilov, Faysse, de Montjoye. *Copyright Traps for Large Language Models.* ICML, 2024 — [arXiv:2402.09363](https://arxiv.org/abs/2402.09363)
+- **[Related]** Wei, Wang, Jia. *Proving Membership in LLM Pretraining Data with Data Watermarks.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.788)
+- **[Related]** Nasr, Carlini, Hayase, Jagielski, Cooper, Ippolito, Choquette-Choo, Wallace, Tramèr, Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[SOTA]** Pratyush Maini, Zhili Feng, et al.. *TOFU: A Task of Fictitious Unlearning for LLMs.* 2024. — [DOI](https://doi.org/10.52202/087200-0029)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
 
 ## 10. Worked Example
 

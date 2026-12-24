@@ -4,10 +4,11 @@ title: "Do Latent Reasoning Tokens Carry More Than Extra Compute?"
 topic: 17-reasoning
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Do Latent Reasoning Tokens Carry More Than Extra Compute?
@@ -101,6 +102,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 - **Faithfulness and chain-of-thought monitorability.** Anthropic and Redwood-adjacent groups: whether reasoning traces are causally load-bearing. Supplies the $\Delta_{\text{causal}}$ machinery this problem needs.
 - **Expressivity theory of padding and depth.** Merrill, Sabharwal and coauthors (AI2/NYU); Li, Liu, Ma and coauthors. Direction: exact classes for padding, log-depth, and looped transformers.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 1.4B-parameter decoder, trained from scratch on ~100B tokens, plus a matched 7B replicate if the 1.4B result is positive. About 2–4k A100-hours per arm.
@@ -125,17 +128,18 @@ Report $A_A$ and $A_B$ alongside to locate the pure-compute floor.
 
 ## 9. Key References
 
-- **[Foundational]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[Foundational]** Sachin Goyal, Ziwei Ji, Ankit Singh Rawat, Aditya Krishna Menon, Sanjiv Kumar, Vaishnavh Nagarajan. *Think Before You Speak: Training Language Models With Pause Tokens.* ICLR, 2024. — arXiv:2310.02226
-- **[Foundational]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory]** Zhiyuan Li, Hong Liu, Denny Zhou, Tengyu Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Theory]** William Merrill, Ashish Sabharwal. *Exact Expressive Power of Transformers with Padding.* 2025. (identifier omitted — verify before citing a preprint number)
-- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — arXiv:2412.06769
-- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[Related]** Yuntian Deng, Yejin Choi, Stuart Shieber. *From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step.* 2024. — arXiv:2405.14838
-- **[Related]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Survey]** Iván Arcuschin et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025.
+- **[Foundational]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Foundational]** Sachin Goyal, Ziwei Ji, Ankit Singh Rawat, Aditya Krishna Menon, Sanjiv Kumar, Vaishnavh Nagarajan. *Think Before You Speak: Training Language Models With Pause Tokens.* ICLR, 2024. — [arXiv:2310.02226](https://arxiv.org/abs/2310.02226)
+- **[Foundational]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Zhiyuan Li, Hong Liu, Denny Zhou, Tengyu Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory]** William Merrill, Ashish Sabharwal. *Exact Expressive Power of Transformers with Padding.* 2025. (identifier omitted — verify before citing a preprint number) — [DOI](https://doi.org/10.52202/085713-3758)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — [arXiv:2412.06769](https://arxiv.org/abs/2412.06769)
+- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[Related]** Yuntian Deng, Yejin Choi, Stuart Shieber. *From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step.* 2024. — [arXiv:2405.14838](https://arxiv.org/abs/2405.14838)
+- **[Related]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Survey]** Iván Arcuschin et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025 — [arXiv:2503.08679](https://arxiv.org/abs/2503.08679)
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
 
 ## 10. Worked Example
 

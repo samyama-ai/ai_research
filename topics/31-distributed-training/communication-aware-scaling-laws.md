@@ -4,10 +4,11 @@ title: "Scaling Laws That Include Communication Cost"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws That Include Communication Cost
@@ -96,6 +97,8 @@ Third: **each data point is a full pretraining run.** Fitting exponents needs $\
 - **Cost-inclusive scaling laws.** Follow-ons to Sardana & Frankle adding serving and hardware cost terms; the communication term is the obvious missing one.
 - **Overlap-aware kernels.** DeepSeek's DualPipe, NVIDIA's fine-grained tensor-parallel overlap. These change the constant that the law would fit, which is why the law must specify the overlap regime.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Do the Chinchilla exponents move when bandwidth changes, or is bandwidth purely a constraint?
@@ -110,18 +113,20 @@ Third: **each data point is a full pretraining run.** Fitting exponents needs $\
 
 ## 9. Key References
 
-- **[Foundational]** Jared Kaplan, Sam McCandlish, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Sam McCandlish, Jared Kaplan, Dario Amodei, et al. *An Empirical Model of Large-Batch Training.* 2018. — arXiv:1812.06162
-- **[SOTA]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — arXiv:2401.00448
-- **[SOTA]** Deepak Narayanan, Mohammad Shoeybi, Jared Casper, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC 2021. — arXiv:2104.04473
-- **[SOTA]** Lianmin Zheng, Zhuohan Li, Hao Zhang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI 2022. — arXiv:2201.12023
+- **[Foundational]** Jared Kaplan, Sam McCandlish, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Sam McCandlish, Jared Kaplan, Dario Amodei, et al. *An Empirical Model of Large-Batch Training.* 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[SOTA]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[SOTA]** Deepak Narayanan, Mohammad Shoeybi, Jared Casper, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[SOTA]** Lianmin Zheng, Zhuohan Li, Hao Zhang, et al. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
 - **[SOTA]** Mikhail Isaev, Nic McDonald, Larry Dennison, Richard Vuduc. *Calculon: A Methodology and Tool for High-Level Codesign of Systems and Large Language Models.* SC 2023.
-- **[SOTA]** Arthur Douillard, Qixuan Feng, Andrei Rusu, et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[Foundational]** Samyam Rajbhandari, Jeff Rasley, Olatunji Ruwase, Yuxiong He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — arXiv:1910.02054
-- **[Foundational]** Sebastian U. Stich. *Local SGD Converges Fast and Communicates Little.* ICLR 2019. — arXiv:1805.09767
-- **[Replication]** Tamay Besiroglu, Ege Erdil, Matthew Barnett, Josh You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Survey/Report]** Aaron Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
+- **[SOTA]** Arthur Douillard, Qixuan Feng, Andrei Rusu, et al. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[Foundational]** Samyam Rajbhandari, Jeff Rasley, Olatunji Ruwase, Yuxiong He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[Foundational]** Sebastian U. Stich. *Local SGD Converges Fast and Communicates Little.* ICLR 2019. — [arXiv:1805.09767](https://arxiv.org/abs/1805.09767)
+- **[Replication]** Tamay Besiroglu, Ege Erdil, Matthew Barnett, Josh You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Survey/Report]** Aaron Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

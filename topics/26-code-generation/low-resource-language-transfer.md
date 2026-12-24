@@ -4,10 +4,11 @@ title: "Low-Resource Programming Language Transfer"
 topic: 26-code-generation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Resource Programming Language Transfer
@@ -98,6 +99,8 @@ Second, the control arm is expensive in exactly the regime that matters. $M_{\te
 - **Hardware and legacy DSLs** — Verilog/VHDL and COBOL as the commercially motivated instances of the same problem; benchmark-only results so far.
 - **Massively multilingual execution benchmarks** covering 20–40 languages *(frontier — verify)*; coverage has grown faster than validation of translation fidelity.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Hou et al. (2024) on *Large Language Models for Software Engineering: A Systematic Literature Review* ([DOI](https://doi.org/10.1145/3695988)).
+
 ## 8. Concrete Next Experiment
 
 **Measure $G$ and $\rho$ for one language.** Target: OCaml.
@@ -111,16 +114,18 @@ Secondary readout: fit $\rho_{\text{OCaml}}$ from the two budgets in arms A and 
 
 ## 9. Key References
 
-- **[Foundational]** Mark Chen, Jerry Tworek, Heewoo Jun, et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — arXiv:2107.03374
-- **[Foundational]** Denis Kocetkov, Raymond Li, Loubna Ben Allal, et al. *The Stack: 3 TB of Permissively Licensed Source Code.* TMLR, 2023. — arXiv:2211.15533
-- **[SOTA]** Federico Cassano, John Gouwar, Daniel Nguyen, Sydney Nguyen, Luna Phipps-Costin, Donald Pinckney, Ming-Ho Yee, Yangtian Zi, Carolyn Jane Anderson, Molly Q Feldman, Arjun Guha, Michael Greenberg, Abhinav Jangda. *MultiPL-E: A Scalable and Polyglot Approach to Benchmarking Neural Code Generation.* IEEE Transactions on Software Engineering, 2023.
-- **[SOTA]** Federico Cassano, John Gouwar, Francesca Lucchetti, Claire Schlesinger, Anders Freeman, Carolyn Jane Anderson, Molly Q Feldman, Michael Greenberg, Abhinav Jangda, Arjun Guha. *Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs.* OOPSLA, 2024.
-- **[SOTA]** Gabriel Orlanski, Kefan Xiao, Xavier Garcia, Jeffrey Hui, Joshua Howland, Jonathan Malmaud, Jacob Austin, Rishabh Singh, Michele Catasta. *Measuring the Impact of Programming Language Distribution.* ICML, 2023.
-- **[SOTA]** Anton Lozhkov, Raymond Li, Loubna Ben Allal, et al. *StarCoder 2 and The Stack v2: The Next Generation.* 2024. — arXiv:2402.19173
-- **[Foundational]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Survey]** Ben Athiwaratkun, Sanjay Krishna Gouda, Zijian Wang, et al. *Multi-lingual Evaluation of Code Generation Models.* ICLR, 2023. — arXiv:2210.14868
-- **[Survey]** Qinkai Zheng, Xiao Xia, Xu Zou, et al. *CodeGeeX: A Pre-Trained Model for Code Generation with Multilingual Benchmarking on HumanEval-X.* KDD, 2023.
+- **[Foundational]** Mark Chen, Jerry Tworek, Heewoo Jun, et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[Foundational]** Denis Kocetkov, Raymond Li, Loubna Ben Allal, et al. *The Stack: 3 TB of Permissively Licensed Source Code.* TMLR, 2023. — [arXiv:2211.15533](https://arxiv.org/abs/2211.15533)
+- **[SOTA]** Federico Cassano, John Gouwar, Daniel Nguyen, Sydney Nguyen, Luna Phipps-Costin, Donald Pinckney, Ming-Ho Yee, Yangtian Zi, Carolyn Jane Anderson, Molly Q Feldman, Arjun Guha, Michael Greenberg, Abhinav Jangda. *MultiPL-E: A Scalable and Polyglot Approach to Benchmarking Neural Code Generation.* IEEE Transactions on Software Engineering, 2023 — [DOI](https://doi.org/10.1109/tse.2023.3267446)
+- **[SOTA]** Federico Cassano, John Gouwar, Francesca Lucchetti, Claire Schlesinger, Anders Freeman, Carolyn Jane Anderson, Molly Q Feldman, Michael Greenberg, Abhinav Jangda, Arjun Guha. *Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs.* OOPSLA, 2024 — [DOI](https://doi.org/10.1145/3689735)
+- **[SOTA]** Gabriel Orlanski, Kefan Xiao, Xavier Garcia, Jeffrey Hui, Joshua Howland, Jonathan Malmaud, Jacob Austin, Rishabh Singh, Michele Catasta. *Measuring the Impact of Programming Language Distribution.* ICML, 2023 — [arXiv:2302.01973](https://arxiv.org/abs/2302.01973)
+- **[SOTA]** Anton Lozhkov, Raymond Li, Loubna Ben Allal, et al. *StarCoder 2 and The Stack v2: The Next Generation.* 2024. — [arXiv:2402.19173](https://arxiv.org/abs/2402.19173)
+- **[Foundational]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Survey]** Ben Athiwaratkun, Sanjay Krishna Gouda, Zijian Wang, et al. *Multi-lingual Evaluation of Code Generation Models.* ICLR, 2023. — [arXiv:2210.14868](https://arxiv.org/abs/2210.14868)
+- **[Survey]** Qinkai Zheng, Xiao Xia, Xu Zou, et al. *CodeGeeX: A Pre-Trained Model for Code Generation with Multilingual Benchmarking on HumanEval-X.* KDD, 2023 — [DOI](https://doi.org/10.1145/3580305.3599790)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Xinyi Hou, Yanjie Zhao, et al.. *Large Language Models for Software Engineering: A Systematic Literature Review.* 2024. — [DOI](https://doi.org/10.1145/3695988)
 
 ## 10. Worked Example
 

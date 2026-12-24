@@ -4,10 +4,11 @@ title: "Extrapolation of Continuous-Time Discretization Step Size"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Extrapolation of Continuous-Time Discretization Step Size
@@ -101,6 +102,8 @@ Compounding it: the two published discretizations disagree. ZOH is invariant, Eu
 - **Genuinely continuous-time modeling** where $\Delta$ is data (irregular sampling): neural ODE/CDE lineage (Chen et al. 2018; Kidger 2022), Liquid-S4 (Hasani et al., ICLR 2023). Here the extrapolation question is well posed and least studied at scale.
 - **Memory/approximation theory** for SSM length extension (S. Wang and collaborators, NUS).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Liu et al. (2024) on *VMamba: Visual State Space Model* ([DOI](https://doi.org/10.52202/079017-3273)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** is Mamba's $\Delta$ a transferable timescale, or a fitted decay radius?
@@ -112,19 +115,21 @@ Compounding it: the two published discretizations disagree. ZOH is invariant, Eu
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Albert Gu, Isys Johnson, Aman Timalsina, Atri Rudra, Christopher Ré. *How to Train Your HiPPO: State Space Models with Generalized Orthogonal Basis Projections.* ICLR 2023. — arXiv:2206.12037
-- **[SOTA]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS 2022. — arXiv:2206.11893
-- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Jimmy T.H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR 2023. — arXiv:2208.04933
-- **[Counter-claim]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — arXiv:2303.06349
-- **[Theory]** Shida Wang, Beichen Xue. *State-space models with layer-wise nonlinearity are universal approximators with exponentially decaying memory.* NeurIPS 2023.
-- **[Theory]** Shida Wang, Qianxiao Li. *Inverse Approximation Theory for Nonlinear Recurrent Neural Networks.* ICLR 2024.
-- **[Empirical]** Assaf Ben-Kish, Itamar Zimerman, Shady Abu-Hussein, Nadav Cohen, Amir Globerson, Lior Wolf, Raja Giryes. *DeciMamba: Exploring the Length Extrapolation Potential of Mamba.* ICLR 2025.
-- **[Continuous-time]** Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud. *Neural Ordinary Differential Equations.* NeurIPS 2018.
-- **[Continuous-time]** Ramin Hasani, Mathias Lechner, Tsun-Hsuan Wang, Makram Chahine, Alexander Amini, Daniela Rus. *Liquid Structural State-Space Models.* ICLR 2023.
-- **[Survey]** Matteo Tiezzi, Michele Casoni, Alessandro Betti, Marco Gori, Stefano Melacci. *State-Space Modeling in Long Sequence Processing: A Survey on Recurrence in the Transformer Era.* 2024.
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Albert Gu, Isys Johnson, Aman Timalsina, Atri Rudra, Christopher Ré. *How to Train Your HiPPO: State Space Models with Generalized Orthogonal Basis Projections.* ICLR 2023. — [arXiv:2206.12037](https://arxiv.org/abs/2206.12037)
+- **[SOTA]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS 2022. — [arXiv:2206.11893](https://arxiv.org/abs/2206.11893) — [DOI](https://doi.org/10.52202/068431-2607)
+- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Jimmy T.H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR 2023. — [arXiv:2208.04933](https://arxiv.org/abs/2208.04933)
+- **[Counter-claim]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[Theory]** Shida Wang, Beichen Xue. *State-space models with layer-wise nonlinearity are universal approximators with exponentially decaying memory.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-3239)
+- **[Theory]** Shida Wang, Qianxiao Li. *Inverse Approximation Theory for Nonlinear Recurrent Neural Networks.* ICLR 2024 — [arXiv:2305.19190](https://arxiv.org/abs/2305.19190)
+- **[Empirical]** Assaf Ben-Kish, Itamar Zimerman, Shady Abu-Hussein, Nadav Cohen, Amir Globerson, Lior Wolf, Raja Giryes. *DeciMamba: Exploring the Length Extrapolation Potential of Mamba.* ICLR 2025 — [arXiv:2406.14528](https://arxiv.org/abs/2406.14528)
+- **[Continuous-time]** Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud. *Neural Ordinary Differential Equations.* NeurIPS 2018 — [arXiv:1806.07366](https://arxiv.org/abs/1806.07366)
+- **[Continuous-time]** Ramin Hasani, Mathias Lechner, Tsun-Hsuan Wang, Makram Chahine, Alexander Amini, Daniela Rus. *Liquid Structural State-Space Models.* ICLR 2023 — [arXiv:2209.12951](https://arxiv.org/abs/2209.12951)
+- **[Survey]** Matteo Tiezzi, Michele Casoni, Alessandro Betti, Marco Gori, Stefano Melacci. *State-Space Modeling in Long Sequence Processing: A Survey on Recurrence in the Transformer Era.* 2024 — [DOI](https://doi.org/10.1016/j.neunet.2025.108039)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yue Liu, Yunjie Tian, et al.. *VMamba: Visual State Space Model.* 2024. — [DOI](https://doi.org/10.52202/079017-3273)
 
 ## 10. Worked Example
 

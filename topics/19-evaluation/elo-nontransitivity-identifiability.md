@@ -4,10 +4,11 @@ title: "Identifiability of Elo Ratings Under Non-Transitive Model Preferences"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Identifiability of Elo Ratings Under Non-Transitive Model Preferences
@@ -111,19 +112,19 @@ Fit batch BT on each. Report $\Delta_i = R_i^{U}-R_i^{A}$ (after mean-centering)
 
 ## 9. Key References
 
-- **[Foundational]** E. Zermelo. *Die Berechnung der Turnier-Ergebnisse als ein Maximumproblem der Wahrscheinlichkeitsrechnung.* Mathematische Zeitschrift, 1929.
-- **[Foundational]** L. R. Ford Jr. *Solution of a Ranking Problem from Binary Comparisons.* The American Mathematical Monthly, 1957.
-- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952.
-- **[Foundational]** X. Jiang, L.-H. Lim, Y. Yao, Y. Ye. *Statistical Ranking and Combinatorial Hodge Theory.* Mathematical Programming, 2011.
-- **[SOTA]** D. Balduzzi, K. Tuyls, J. Pérolat, T. Graepel. *Re-evaluating Evaluation.* NeurIPS, 2018. — arXiv:1806.02643
+- **[Foundational]** E. Zermelo. *Die Berechnung der Turnier-Ergebnisse als ein Maximumproblem der Wahrscheinlichkeitsrechnung.* Mathematische Zeitschrift, 1929 — [DOI](https://doi.org/10.1007/bf01180541)
+- **[Foundational]** L. R. Ford Jr. *Solution of a Ranking Problem from Binary Comparisons.* The American Mathematical Monthly, 1957 — [DOI](https://doi.org/10.1080/00029890.1957.11989117)
+- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952 — [DOI](https://doi.org/10.2307/2334029)
+- **[Foundational]** X. Jiang, L.-H. Lim, Y. Yao, Y. Ye. *Statistical Ranking and Combinatorial Hodge Theory.* Mathematical Programming, 2011 — [DOI](https://doi.org/10.1007/s10107-010-0419-x)
+- **[SOTA]** D. Balduzzi, K. Tuyls, J. Pérolat, T. Graepel. *Re-evaluating Evaluation.* NeurIPS, 2018. — [arXiv:1806.02643](https://arxiv.org/abs/1806.02643)
 - **[SOTA]** Q. Bertrand, W. M. Czarnecki, G. Gidel. *On the Limitations of the Elo: Real-World Games are Transitive, not Additive.* AISTATS, 2023.
-- **[SOTA]** S. Chen, T. Joachims. *Modeling Intransitivity in Matchup and Comparison Data.* WSDM, 2016.
-- **[SOTA]** W. M. Czarnecki, G. Gidel, B. Tracey, K. Tuyls, S. Omidshafiei, D. Balduzzi, M. Jaderberg. *Real World Games Look Like Spinning Tops.* NeurIPS, 2020.
-- **[SOTA]** W.-S. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024. — arXiv:2403.04132
-- **[SOTA]** M. Boubdir, E. Kim, B. Ermis, S. Hooker, M. Fadaee. *Elo Uncovered: Robustness and Best Practices in Language Model Evaluation.* GEM Workshop / EMNLP, 2023.
-- **[SOTA]** S. Singh et al. *The Leaderboard Illusion.* 2025 (preprint).
-- **[Theory]** H. Bong, A. Rinaldo. *Generalized Results for the Existence and Consistency of the MLE in the Bradley-Terry-Luce Model.* ICML, 2022.
-- **[Survey]** N. B. Shah, S. Balakrishnan, A. Guntuboyina, M. J. Wainwright. *Stochastically Transitive Models for Pairwise Comparisons: Statistical and Computational Issues.* ICML 2016 / IEEE Trans. Information Theory, 2017.
+- **[SOTA]** S. Chen, T. Joachims. *Modeling Intransitivity in Matchup and Comparison Data.* WSDM, 2016 — [DOI](https://doi.org/10.1145/2835776.2835787)
+- **[SOTA]** W. M. Czarnecki, G. Gidel, B. Tracey, K. Tuyls, S. Omidshafiei, D. Balduzzi, M. Jaderberg. *Real World Games Look Like Spinning Tops.* NeurIPS, 2020 — [arXiv:2004.09468](https://arxiv.org/abs/2004.09468)
+- **[SOTA]** W.-S. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024. — [arXiv:2403.04132](https://arxiv.org/abs/2403.04132) — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
+- **[SOTA]** M. Boubdir, E. Kim, B. Ermis, S. Hooker, M. Fadaee. *Elo Uncovered: Robustness and Best Practices in Language Model Evaluation.* GEM Workshop / EMNLP, 2023 — [DOI](https://doi.org/10.52202/079017-3367)
+- **[SOTA]** S. Singh et al. *The Leaderboard Illusion.* 2025 (preprint) — [DOI](https://doi.org/10.52202/085713-2620)
+- **[Theory]** H. Bong, A. Rinaldo. *Generalized Results for the Existence and Consistency of the MLE in the Bradley-Terry-Luce Model.* ICML, 2022 — [arXiv:2110.11487](https://arxiv.org/abs/2110.11487)
+- **[Survey]** N. B. Shah, S. Balakrishnan, A. Guntuboyina, M. J. Wainwright. *Stochastically Transitive Models for Pairwise Comparisons: Statistical and Computational Issues.* ICML 2016 / IEEE Trans. Information Theory, 2017 — [DOI](https://doi.org/10.1109/tit.2016.2634418)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Environmental Sound Event Detection Under Polyphony"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Environmental Sound Event Detection Under Polyphony
@@ -92,6 +93,8 @@ Second obstruction: **the label floor moves with $P$**. Annotators miss more eve
 - **Separation-informed detection.** Google/Inria line from FUSS and the 2020 separation baseline; currently a minority approach. *(frontier — verify: whether any 2025–26 entrant re-established separation front ends as competitive.)*
 - **Audio-language and open-vocabulary SED.** Text-queried detection over unbounded vocabularies, which raises $C$ and therefore raises attainable $P$ sharply. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ghosh et al. (2025) on *Audio Flamingo 3: Advancing Audio Intelligence with Fully Open Large Audio Language Models* ([DOI](https://doi.org/10.52202/085713-1396)); and Mei et al. (2024) on *WavCaps: A ChatGPT-Assisted Weakly-Labelled Audio Captioning Dataset for Audio-Language Multimodal Research* ([DOI](https://doi.org/10.1109/taslp.2024.3419446)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** how much of the polyphony penalty is model error versus label/metric artifact?
@@ -106,20 +109,22 @@ per additional concurrent event, reported for each system, alongside the same sl
 
 ## 9. Key References
 
-- **[Foundational]** A. Mesaros, T. Heittola, T. Virtanen. *Metrics for Polyphonic Sound Event Detection.* Applied Sciences, 6(6):162, 2016.
-- **[Foundational]** J. F. Gemmeke, D. P. W. Ellis, D. Freedman, A. Jansen, W. Lawrence, R. C. Moore, M. Plakal, M. Ritter. *Audio Set: An Ontology and Human-Labeled Dataset for Audio Events.* ICASSP, 2017.
-- **[Metric]** Ç. Bilen, G. Ferroni, F. Tuveri, J. Azcarreta, S. Krstulović. *A Framework for the Robust Evaluation of Sound Event Detection.* ICASSP, 2020. — arXiv:1910.08440
+- **[Foundational]** A. Mesaros, T. Heittola, T. Virtanen. *Metrics for Polyphonic Sound Event Detection.* Applied Sciences, 6(6):162, 2016 — [DOI](https://doi.org/10.3390/app6060162)
+- **[Foundational]** J. F. Gemmeke, D. P. W. Ellis, D. Freedman, A. Jansen, W. Lawrence, R. C. Moore, M. Plakal, M. Ritter. *Audio Set: An Ontology and Human-Labeled Dataset for Audio Events.* ICASSP, 2017 — [DOI](https://doi.org/10.1109/icassp.2017.7952261)
+- **[Metric]** Ç. Bilen, G. Ferroni, F. Tuveri, J. Azcarreta, S. Krstulović. *A Framework for the Robust Evaluation of Sound Event Detection.* ICASSP, 2020. — [arXiv:1910.08440](https://arxiv.org/abs/1910.08440) — [DOI](https://doi.org/10.1109/icassp40776.2020.9052995)
 - **[Dataset]** N. Turpault, R. Serizel, A. Parag Shah, J. Salamon. *Sound Event Detection in Domestic Environments with Weak Labeling and Soundscape Synthesis.* DCASE Workshop, 2019.
-- **[Polyphony]** I. Martín-Morató, A. Mesaros. *What Is the Ground Truth? Reliability of Multi-Annotator Data for Audio Tagging.* EUSIPCO, 2021.
-- **[Polyphony]** F. Ronchini, R. Serizel. *A Benchmark of State-of-the-Art Sound Event Detection Systems Evaluated on Synthetic Soundscapes.* ICASSP, 2022.
-- **[Polyphony]** F. Ronchini, R. Serizel, N. Turpault, S. Cornell. *The Impact of Non-Target Events in Synthetic Soundscapes for Sound Event Detection.* DCASE Workshop, 2021.
-- **[Separation]** N. Turpault, S. Wisdom, H. Erdogan, J. R. Hershey, R. Serizel, E. Fonseca, P. Seetharaman, J. Salamon. *Improving Sound Event Detection in Domestic Environments Using Sound Separation.* DCASE Workshop, 2020.
-- **[Separation]** S. Wisdom, H. Erdogan, D. P. W. Ellis, R. Serizel, N. Turpault, E. Fonseca, J. Salamon, J. R. Hershey. *What's All the FUSS About Free Universal Sound Separation Data?* ICASSP, 2021.
-- **[SOTA]** N. Shao, X. Li, X. Li. *Fine-Tune the Pretrained ATST Model for Sound Event Detection.* ICASSP, 2024.
-- **[SOTA]** S. Chen, Y. Wu, C. Wang, S. Liu, D. Tompkins, Z. Chen, F. Wei. *BEATs: Audio Pre-Training with Acoustic Tokenizers.* ICML, 2023.
-- **[Labels]** S. Hershey, D. P. W. Ellis, E. Fonseca, A. Jansen, C. Liu, R. C. Moore, M. Plakal. *The Benefit of Temporally-Strong Labels in Audio Event Classification.* ICASSP, 2021.
-- **[Metric]** J. Ebbers, R. Haeb-Umbach, R. Serizel. *Sound Event Bounding Boxes.* Interspeech, 2024.
-- **[Survey]** T. Virtanen, M. D. Plumbley, D. P. W. Ellis (eds.). *Computational Analysis of Sound Scenes and Events.* Springer, 2018.
+- **[Polyphony]** I. Martín-Morató, A. Mesaros. *What Is the Ground Truth? Reliability of Multi-Annotator Data for Audio Tagging.* EUSIPCO, 2021 — [DOI](https://doi.org/10.23919/eusipco54536.2021.9616087)
+- **[Polyphony]** F. Ronchini, R. Serizel. *A Benchmark of State-of-the-Art Sound Event Detection Systems Evaluated on Synthetic Soundscapes.* ICASSP, 2022 — [DOI](https://doi.org/10.1109/icassp43922.2022.9747577)
+- **[Polyphony]** F. Ronchini, R. Serizel, N. Turpault, S. Cornell. *The Impact of Non-Target Events in Synthetic Soundscapes for Sound Event Detection.* DCASE Workshop, 2021 — [DOI](https://doi.org/10.31219/osf.io/zcvs3)
+- **[Separation]** N. Turpault, S. Wisdom, H. Erdogan, J. R. Hershey, R. Serizel, E. Fonseca, P. Seetharaman, J. Salamon. *Improving Sound Event Detection in Domestic Environments Using Sound Separation.* DCASE Workshop, 2020 — [arXiv:2007.03932](https://arxiv.org/abs/2007.03932)
+- **[Separation]** S. Wisdom, H. Erdogan, D. P. W. Ellis, R. Serizel, N. Turpault, E. Fonseca, J. Salamon, J. R. Hershey. *What's All the FUSS About Free Universal Sound Separation Data?* ICASSP, 2021 — [DOI](https://doi.org/10.1109/icassp39728.2021.9414774)
+- **[SOTA]** N. Shao, X. Li, X. Li. *Fine-Tune the Pretrained ATST Model for Sound Event Detection.* ICASSP, 2024 — [DOI](https://doi.org/10.1109/icassp48485.2024.10446159)
+- **[SOTA]** S. Chen, Y. Wu, C. Wang, S. Liu, D. Tompkins, Z. Chen, F. Wei. *BEATs: Audio Pre-Training with Acoustic Tokenizers.* ICML, 2023 — [arXiv:2212.09058](https://arxiv.org/abs/2212.09058)
+- **[Labels]** S. Hershey, D. P. W. Ellis, E. Fonseca, A. Jansen, C. Liu, R. C. Moore, M. Plakal. *The Benefit of Temporally-Strong Labels in Audio Event Classification.* ICASSP, 2021 — [DOI](https://doi.org/10.1109/icassp39728.2021.9414579)
+- **[Metric]** J. Ebbers, R. Haeb-Umbach, R. Serizel. *Sound Event Bounding Boxes.* Interspeech, 2024 — [DOI](https://doi.org/10.21437/interspeech.2024-2075)
+- **[Survey]** T. Virtanen, M. D. Plumbley, D. P. W. Ellis (eds.). *Computational Analysis of Sound Scenes and Events.* Springer, 2018 — [DOI](https://doi.org/10.1007/978-3-319-63450-0)
+- **[SOTA]** Sreyan Ghosh, Arushi Goel, et al.. *Audio Flamingo 3: Advancing Audio Intelligence with Fully Open Large Audio Language Models.* 2025. — [DOI](https://doi.org/10.52202/085713-1396)
+- **[SOTA]** Xinhao Mei, Chutong Meng, et al.. *WavCaps: A ChatGPT-Assisted Weakly-Labelled Audio Captioning Dataset for Audio-Language Multimodal Research.* 2024. — [DOI](https://doi.org/10.1109/taslp.2024.3419446)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Exposure Bias in Sequence-Level Distillation"
 topic: 29-distillation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exposure Bias in Sequence-Level Distillation
@@ -90,6 +91,8 @@ Both terms are directly computable: sample prefixes from each source, run both m
 - **MBR-distillation.** Distilling from minimum-Bayes-risk decoded teacher outputs (following Eikema & Aziz, COLING 2020; Freitag et al., TACL 2022) rather than beam outputs, which directly attacks assumption 1 of §2 rather than exposure. *(frontier — verify)*
 - **RL-from-teacher-reward** blurring the KD/RLHF boundary; exposure bias here is subsumed into on-policy training and stops being separately measured.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **The 2×2 attribution run.**
@@ -105,20 +108,21 @@ Both terms are directly computable: sample prefixes from each source, run both m
 
 ## 9. Key References
 
-- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP 2016. — arXiv:1606.07947
-- **[Foundational]** Stéphane Ross, Geoffrey J. Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS 2011. — arXiv:1011.0686
-- **[Foundational]** Marc'Aurelio Ranzato, Sumit Chopra, Michael Auli, Wojciech Zaremba. *Sequence Level Training with Recurrent Neural Networks.* ICLR 2016. — arXiv:1511.06732
-- **[Foundational]** Samy Bengio, Oriol Vinyals, Navdeep Jaitly, Noam Shazeer. *Scheduled Sampling for Sequence Prediction with Recurrent Neural Networks.* NeurIPS 2015. — arXiv:1506.03099
-- **[Theory]** Ferenc Huszár. *How (not) to Train your Generative Model: Scheduled Sampling, Likelihood, Adversary?* 2015. — arXiv:1511.05101
-- **[Theory]** Kushal Arora, Layla El Asri, Hareesh Bahuleyan, Jackie Chi Kit Cheung. *Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation.* Findings of ACL 2022.
+- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Foundational]** Stéphane Ross, Geoffrey J. Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS 2011. — [arXiv:1011.0686](https://arxiv.org/abs/1011.0686) — [DOI](https://doi.org/10.1184/r1/6550949)
+- **[Foundational]** Marc'Aurelio Ranzato, Sumit Chopra, Michael Auli, Wojciech Zaremba. *Sequence Level Training with Recurrent Neural Networks.* ICLR 2016. — [arXiv:1511.06732](https://arxiv.org/abs/1511.06732)
+- **[Foundational]** Samy Bengio, Oriol Vinyals, Navdeep Jaitly, Noam Shazeer. *Scheduled Sampling for Sequence Prediction with Recurrent Neural Networks.* NeurIPS 2015. — [arXiv:1506.03099](https://arxiv.org/abs/1506.03099)
+- **[Theory]** Ferenc Huszár. *How (not) to Train your Generative Model: Scheduled Sampling, Likelihood, Adversary?* 2015. — [arXiv:1511.05101](https://arxiv.org/abs/1511.05101)
+- **[Theory]** Kushal Arora, Layla El Asri, Hareesh Bahuleyan, Jackie Chi Kit Cheung. *Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation.* Findings of ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.58)
 - **[SOTA]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR 2024.
 - **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR 2024.
-- **[SOTA]** Alexander Lin, Jeremy Wohlwend, Howard Chen, Tao Lei. *Autoregressive Knowledge Distillation through Imitation Learning.* EMNLP 2020.
-- **[Evidence]** Chunting Zhou, Jiatao Gu, Graham Neubig. *Understanding Knowledge Distillation in Non-autoregressive Machine Translation.* ICLR 2020.
-- **[Evidence]** Tianxing He, Jingzhao Zhang, Zhiming Zhou, James Glass. *Exposure Bias versus Self-Recovery: Are Distortions Really Incremental for Autoregressive Text Generation?* EMNLP 2021.
-- **[Evidence]** Felix Stahlberg, Bill Byrne. *On NMT Search Errors and Model Errors: Cat Got Your Tongue?* EMNLP 2019.
-- **[Evidence]** Chaojun Wang, Rico Sennrich. *On Exposure Bias, Hallucination and Domain Shift in Neural Machine Translation.* ACL 2020.
-- **[Context]** Bryan Eikema, Wilker Aziz. *Is MAP Decoding All You Need? The Inadequacy of the Mode in Neural Machine Translation.* COLING 2020.
+- **[SOTA]** Alexander Lin, Jeremy Wohlwend, Howard Chen, Tao Lei. *Autoregressive Knowledge Distillation through Imitation Learning.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.494)
+- **[Evidence]** Chunting Zhou, Jiatao Gu, Graham Neubig. *Understanding Knowledge Distillation in Non-autoregressive Machine Translation.* ICLR 2020 — [arXiv:1911.02727](https://arxiv.org/abs/1911.02727)
+- **[Evidence]** Tianxing He, Jingzhao Zhang, Zhiming Zhou, James Glass. *Exposure Bias versus Self-Recovery: Are Distortions Really Incremental for Autoregressive Text Generation?* EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.415)
+- **[Evidence]** Felix Stahlberg, Bill Byrne. *On NMT Search Errors and Model Errors: Cat Got Your Tongue?* EMNLP 2019 — [DOI](https://doi.org/10.17863/cam.43277)
+- **[Evidence]** Chaojun Wang, Rico Sennrich. *On Exposure Bias, Hallucination and Domain Shift in Neural Machine Translation.* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.326)
+- **[Context]** Bryan Eikema, Wilker Aziz. *Is MAP Decoding All You Need? The Inadequacy of the Mode in Neural Machine Translation.* COLING 2020 — [DOI](https://doi.org/10.18653/v1/2020.coling-main.398)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

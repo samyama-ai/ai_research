@@ -4,10 +4,11 @@ title: "Cross-Lingual Retrieval Parity for Low-Resource Languages"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Retrieval Parity for Low-Resource Languages
@@ -92,6 +93,9 @@ Causes 2–4 are properties of the collection. Any method paper that reports onl
 - **Collection building.** MMTEB (Enevoldsen et al., 2025) broadened multilingual coverage; CIRAL continues African-language cross-lingual judgments. Both are the correct response to the measurement blockage.
 - **Agentic multilingual RAG.** Retrieve-in-English-then-answer-in-$\ell$ pipelines with NLLB or LLM translation in the loop; strong in practice, rarely ablated against native retrieval *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *mGTE: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.103)); and Wang et al. (2024) on *Improving Text Embeddings with Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.642)).
+- **Graph-constrained cross-lingual retrieval & deep-quantile abstention (2026):** Mandarapu and Kunkunuru ([arXiv:2612.29724](https://arxiv.org/abs/2612.29724)) show property-graph jurisdiction walks rescue cross-state multilingual retrieval collisions across 15 Indic languages and formalize deep-quantile background studentization against sibling-cluster tail collapse.
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the parity gap a system property or a pool artifact?
@@ -108,16 +112,19 @@ If $\delta \ge 5$ nDCG@10 points, the published gap is substantially a measureme
 
 ## 9. Key References
 
-- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Foundational]** Asai, Kasai, Clark, Lee, Choi, Hajishirzi. *XOR QA: Cross-lingual Open-Retrieval Question Answering.* NAACL 2021. — arXiv:2010.11856
-- **[Benchmark]** Zhang, Thakur, Ogundepo, Kamalloo, Alfonso-Hermelo, Li, Liu, Rezagholizadeh, Lin. *MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages.* TACL, 2023. — arXiv:2210.09984
-- **[Benchmark]** Zhang, Ma, Shi, Lin. *Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval.* MRL Workshop @ EMNLP 2021. — arXiv:2108.08787
+- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Foundational]** Asai, Kasai, Clark, Lee, Choi, Hajishirzi. *XOR QA: Cross-lingual Open-Retrieval Question Answering.* NAACL 2021. — [arXiv:2010.11856](https://arxiv.org/abs/2010.11856)
+- **[Benchmark]** Zhang, Thakur, Ogundepo, Kamalloo, Alfonso-Hermelo, Li, Liu, Rezagholizadeh, Lin. *MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages.* TACL, 2023. — [arXiv:2210.09984](https://arxiv.org/abs/2210.09984)
+- **[Benchmark]** Zhang, Ma, Shi, Lin. *Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval.* MRL Workshop @ EMNLP 2021. — [arXiv:2108.08787](https://arxiv.org/abs/2108.08787) — [DOI](https://doi.org/10.18653/v1/2021.mrl-1.12)
 - **[Benchmark]** Ogundepo, Zhang, Lin et al. *CIRAL: A Test Collection for Cross-Lingual Information Retrieval in African Languages.* FIRE evaluation track, 2023.
-- **[SOTA]** Chen, Xiao, Zhang, Luo, Lian, Liu. *BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation.* ACL Findings 2024. — arXiv:2402.03216
-- **[SOTA]** Wang, Yang, Huang, Yang, Majumder, Wei. *Multilingual E5 Text Embeddings: A Technical Report.* 2024. — arXiv:2402.05672
-- **[Method]** Thakur, Ni, Hernández Ábrego, Wieting, Lin, Cer. *Leveraging LLMs for Synthetic Multilingual Retrieval Training Data (SWIM-IR).* NAACL Findings 2024. — arXiv:2311.05800
-- **[Survey/Resource]** Enevoldsen et al. *MMTEB: Massive Multilingual Text Embedding Benchmark.* ICLR 2025. — arXiv:2502.13595
-- **[Resource]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022. — arXiv:2207.04672
+- **[SOTA]** Chen, Xiao, Zhang, Luo, Lian, Liu. *BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation.* ACL Findings 2024. — [arXiv:2402.03216](https://arxiv.org/abs/2402.03216) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.137)
+- **[SOTA]** Wang, Yang, Huang, Yang, Majumder, Wei. *Multilingual E5 Text Embeddings: A Technical Report.* 2024. — [arXiv:2402.05672](https://arxiv.org/abs/2402.05672)
+- **[Method]** Thakur, Ni, Hernández Ábrego, Wieting, Lin, Cer. *Leveraging LLMs for Synthetic Multilingual Retrieval Training Data (SWIM-IR).* NAACL Findings 2024. — [arXiv:2311.05800](https://arxiv.org/abs/2311.05800)
+- **[Survey/Resource]** Enevoldsen et al. *MMTEB: Massive Multilingual Text Embedding Benchmark.* ICLR 2025. — [arXiv:2502.13595](https://arxiv.org/abs/2502.13595)
+- **[Resource]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* 2022. — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
+- **[SOTA]** Xin Zhang, Yanzhao Zhang, et al.. *mGTE: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.103)
+- **[SOTA]** Liang Wang, Nan Yang, et al.. *Improving Text Embeddings with Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.642)
+- **[Recent]** Mandarapu, M., Kunkunuru, S. *Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy.* arXiv, 2026. — [arXiv:2612.29724](https://arxiv.org/abs/2612.29724)
 
 ## 10. Worked Example
 

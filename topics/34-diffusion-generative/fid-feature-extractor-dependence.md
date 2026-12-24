@@ -4,10 +4,11 @@ title: "FID Sensitivity to Feature Extractor Choice"
 topic: 34-diffusion-generative
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # FID Sensitivity to Feature Extractor Choice
@@ -93,6 +94,8 @@ Secondary obstruction: **non-identifiability**. Any $\phi$ composed with an inve
 - **Text-conditional evaluation** displacing FID entirely for text-to-image, with human preference models (PickScore, HPSv2, ImageReward) and VQA-based faithfulness scores. This changes the problem rather than solving it: the preference model is now the encoder, with its own training-set bias.
 - **Aalto/NVIDIA line** (Kynkäänniemi, Aila and colleagues) continues on what FID's feature space actually encodes.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bar-Tal et al. (2024) on *Lumiere: A Space-Time Diffusion Model for Video Generation* ([DOI](https://doi.org/10.1145/3680528.3687614)); and Ma et al. (2024) on *DeepCache: Accelerating Diffusion Models for Free* ([DOI](https://doi.org/10.1109/cvpr52733.2024.01492)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the encoder change the *ranking that would be published*, and which encoder's ranking best predicts human preference under a protocol that includes diversity?
@@ -107,18 +110,20 @@ Cost estimate: sampling dominates at roughly 1M images; about 4–6 GPU-days on 
 
 ## 9. Key References
 
-- **[Foundational]** Heusel, Ramsauer, Unterthiner, Nessler, Hochreiter. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium.* NeurIPS, 2017. — arXiv:1706.08500
-- **[Foundational]** Salimans, Goodfellow, Zaremba, Cheung, Radford, Chen. *Improved Techniques for Training GANs.* NeurIPS, 2016. — arXiv:1606.03498
-- **[SOTA]** Stein, Cresswell, Hosseinzadeh, Sui, Ross, Villecroze, Liu, Caterini, Taylor, Loaiza-Ganem. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS, 2023. — arXiv:2306.04675
-- **[SOTA]** Jayasumana, Ramalingam, Veit, Glasner, Chakrabarti, Kumar. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR, 2024. — arXiv:2401.09603
-- **[SOTA]** Kynkäänniemi, Karras, Aittala, Aila, Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — arXiv:2203.06026
-- **[SOTA]** Parmar, Zhang, Zhu. *On Aliased Resizing and Surprising Subtleties in GAN Evaluation.* CVPR, 2022. — arXiv:2104.11222
-- **[SOTA]** Chong, Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR, 2020. — arXiv:1911.07023
+- **[Foundational]** Heusel, Ramsauer, Unterthiner, Nessler, Hochreiter. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium.* NeurIPS, 2017. — [arXiv:1706.08500](https://arxiv.org/abs/1706.08500)
+- **[Foundational]** Salimans, Goodfellow, Zaremba, Cheung, Radford, Chen. *Improved Techniques for Training GANs.* NeurIPS, 2016. — [arXiv:1606.03498](https://arxiv.org/abs/1606.03498)
+- **[SOTA]** Stein, Cresswell, Hosseinzadeh, Sui, Ross, Villecroze, Liu, Caterini, Taylor, Loaiza-Ganem. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS, 2023. — [arXiv:2306.04675](https://arxiv.org/abs/2306.04675) — [DOI](https://doi.org/10.52202/075280-0165)
+- **[SOTA]** Jayasumana, Ramalingam, Veit, Glasner, Chakrabarti, Kumar. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR, 2024. — [arXiv:2401.09603](https://arxiv.org/abs/2401.09603) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00889)
+- **[SOTA]** Kynkäänniemi, Karras, Aittala, Aila, Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[SOTA]** Parmar, Zhang, Zhu. *On Aliased Resizing and Surprising Subtleties in GAN Evaluation.* CVPR, 2022. — [arXiv:2104.11222](https://arxiv.org/abs/2104.11222) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01112)
+- **[SOTA]** Chong, Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR, 2020. — [arXiv:1911.07023](https://arxiv.org/abs/1911.07023) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00611)
 - **[SOTA]** Morozov, Voynov, Babenko. *On Self-Supervised Image Representations for GAN Evaluation.* ICLR, 2021.
-- **[Related]** Kynkäänniemi, Karras, Laine, Lehtinen, Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS, 2019. — arXiv:1904.06991
-- **[Related]** Naeem, Oh, Uh, Choi, Yoo. *Reliable Fidelity and Diversity Metrics for Generative Models.* ICML, 2020. — arXiv:2002.09797
-- **[Survey]** Betzalel, Penso, Navon, Fetaya. *A Study on the Evaluation of Generative Models.* 2022. — arXiv:2206.10935
-- **[Related]** Barratt, Sharma. *A Note on the Inception Score.* ICML Workshop, 2018. — arXiv:1801.01973
+- **[Related]** Kynkäänniemi, Karras, Laine, Lehtinen, Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS, 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[Related]** Naeem, Oh, Uh, Choi, Yoo. *Reliable Fidelity and Diversity Metrics for Generative Models.* ICML, 2020. — [arXiv:2002.09797](https://arxiv.org/abs/2002.09797)
+- **[Survey]** Betzalel, Penso, Navon, Fetaya. *A Study on the Evaluation of Generative Models.* 2022. — [arXiv:2206.10935](https://arxiv.org/abs/2206.10935)
+- **[Related]** Barratt, Sharma. *A Note on the Inception Score.* ICML Workshop, 2018. — [arXiv:1801.01973](https://arxiv.org/abs/1801.01973)
+- **[SOTA]** Omer Bar-Tal, Hila Chefer, et al.. *Lumiere: A Space-Time Diffusion Model for Video Generation.* 2024. — [DOI](https://doi.org/10.1145/3680528.3687614)
+- **[SOTA]** Xinyin Ma, Gongfan Fang, Xinchao Wang. *DeepCache: Accelerating Diffusion Models for Free.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.01492)
 
 ## 10. Worked Example
 

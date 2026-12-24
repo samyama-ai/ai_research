@@ -4,10 +4,11 @@ title: "Intrinsic Hallucination Rate Lower Bound for Calibrated Generators"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Intrinsic Hallucination Rate Lower Bound for Calibrated Generators
@@ -109,6 +110,8 @@ with $\varepsilon_{\text{cal}}$ a miscalibration term.
 - **Detection.** Semantic entropy (Oxford, Gal group) and self-consistency methods are being repositioned as estimators of the missing-mass region rather than as generic detectors *(frontier — verify)*.
 - **Retrieval as an escape.** RAG changes $n$ at inference time and should lower $\hat{M}$ for the retrieved family; no published work measures the singleton rate of the retrieval index and compares it against post-RAG hallucination.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does measured hallucination track the singleton rate, once calibration is enforced and abstention is disallowed?
@@ -120,17 +123,18 @@ with $\varepsilon_{\text{cal}}$ a miscalibration term.
 
 ## 9. Key References
 
-- **[Foundational]** Kalai, A. T. & Vempala, S. S. *Calibrated Language Models Must Hallucinate.* STOC 2024. — arXiv:2311.14648
-- **[Foundational]** Good, I. J. *The Population Frequencies of Species and the Estimation of Population Parameters.* Biometrika, 1953.
+- **[Foundational]** Kalai, A. T. & Vempala, S. S. *Calibrated Language Models Must Hallucinate.* STOC 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Foundational]** Good, I. J. *The Population Frequencies of Species and the Estimation of Population Parameters.* Biometrika, 1953 — [DOI](https://doi.org/10.1093/biomet/40.3-4.237)
 - **[Foundational]** McAllester, D. & Schapire, R. E. *On the Convergence Rate of Good-Turing Estimators.* COLT 2000.
-- **[SOTA]** Kalai, A. T., Nachum, O., Vempala, S. S. & Zhang, E. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[SOTA]** Wei, J. et al. *Measuring Short-Form Factuality in Large Language Models (SimpleQA).* 2024. — arXiv:2411.04368
-- **[Method]** Guo, C., Pleiss, G., Sun, Y. & Weinberger, K. Q. *On Calibration of Modern Neural Networks.* ICML 2017. — arXiv:1706.04599
-- **[Method]** Kadavath, S. et al. *Language Models (Mostly) Know What They Know.* 2022. — arXiv:2207.05221
-- **[Method]** Farquhar, S., Kossen, J., Kuhn, L. & Gal, Y. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature, 2024.
-- **[Method]** Min, S. et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — arXiv:2305.14251
-- **[Contrast]** Xu, Z., Jain, S. & Kankanhalli, M. *Hallucination is Inevitable: An Innate Limitation of Large Language Models.* 2024. — arXiv:2401.11817
-- **[Context]** OpenAI. *GPT-4 Technical Report.* 2023. — arXiv:2303.08774
+- **[SOTA]** Kalai, A. T., Nachum, O., Vempala, S. S. & Zhang, E. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[SOTA]** Wei, J. et al. *Measuring Short-Form Factuality in Large Language Models (SimpleQA).* 2024. — [arXiv:2411.04368](https://arxiv.org/abs/2411.04368)
+- **[Method]** Guo, C., Pleiss, G., Sun, Y. & Weinberger, K. Q. *On Calibration of Modern Neural Networks.* ICML 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Method]** Kadavath, S. et al. *Language Models (Mostly) Know What They Know.* 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Method]** Farquhar, S., Kossen, J., Kuhn, L. & Gal, Y. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Method]** Min, S. et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Contrast]** Xu, Z., Jain, S. & Kankanhalli, M. *Hallucination is Inevitable: An Innate Limitation of Large Language Models.* 2024. — [arXiv:2401.11817](https://arxiv.org/abs/2401.11817)
+- **[Context]** OpenAI. *GPT-4 Technical Report.* 2023. — [arXiv:2303.08774](https://arxiv.org/abs/2303.08774) — [DOI](https://doi.org/10.4230/lipics.cosit.2024.11)
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
 
 ## 10. Worked Example
 
