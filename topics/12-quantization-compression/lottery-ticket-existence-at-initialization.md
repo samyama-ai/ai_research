@@ -4,10 +4,11 @@ title: "Lottery Ticket Existence at Initialization"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lottery Ticket Existence at Initialization
@@ -86,6 +87,8 @@ Making the measurement clean is expensive. Distinguishing a real mask effect fro
 - **SLTH constructive complexity.** Groups around the Pensia/Papailiopoulos and Burkholz lines pushing toward algorithms with guarantees for restricted architectures. *(frontier — verify)*
 - **Hardware-aligned tickets.** Searching for $N{:}M$-constrained masks at init, where the shuffle control is nearly free to construct and the claim is directly falsifiable.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cheng et al. (2024) on *A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations* ([DOI](https://doi.org/10.1109/tpami.2024.3447085)); and Dohare et al. (2024) on *Loss of plasticity in deep continual learning* ([DOI](https://doi.org/10.1038/s41586-024-07711-7)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any at-init mask carry per-weight information beyond its layer budget, at a scale where $\varepsilon$ is small?
@@ -102,19 +105,21 @@ Making the measurement clean is expensive. Distinguishing a real mask effect fro
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Frankle, Michael Carbin. *The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks.* ICLR, 2019. — arXiv:1803.03635
-- **[SOTA]** Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, Michael Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML, 2020. — arXiv:1912.05671
-- **[Critical]** Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, Michael Carbin. *Pruning Neural Networks at Initialization: Why Are We Missing the Mark?* ICLR, 2021. — arXiv:2009.08576
-- **[Theory]** Eran Malach, Gilad Yehudai, Shai Shalev-Shwartz, Ohad Shamir. *Proving the Lottery Ticket Hypothesis: Pruning is All You Need.* ICML, 2020. — arXiv:2002.00585
-- **[Theory]** Ankit Pensia, Shashank Rajput, Alliot Nagle, Harit Vishwakarma, Dimitris Papailiopoulos. *Optimal Lottery Tickets via SubsetSum: Logarithmic Over-Parameterization is Sufficient.* NeurIPS, 2020. — arXiv:2006.07990
-- **[Theory]** Laurent Orseau, Marcus Hutter, Omar Rivasplata. *Logarithmic Pruning is All You Need.* NeurIPS, 2020.
+- **[Foundational]** Jonathan Frankle, Michael Carbin. *The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks.* ICLR, 2019. — [arXiv:1803.03635](https://arxiv.org/abs/1803.03635)
+- **[SOTA]** Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, Michael Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML, 2020. — [arXiv:1912.05671](https://arxiv.org/abs/1912.05671)
+- **[Critical]** Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, Michael Carbin. *Pruning Neural Networks at Initialization: Why Are We Missing the Mark?* ICLR, 2021. — [arXiv:2009.08576](https://arxiv.org/abs/2009.08576)
+- **[Theory]** Eran Malach, Gilad Yehudai, Shai Shalev-Shwartz, Ohad Shamir. *Proving the Lottery Ticket Hypothesis: Pruning is All You Need.* ICML, 2020. — [arXiv:2002.00585](https://arxiv.org/abs/2002.00585)
+- **[Theory]** Ankit Pensia, Shashank Rajput, Alliot Nagle, Harit Vishwakarma, Dimitris Papailiopoulos. *Optimal Lottery Tickets via SubsetSum: Logarithmic Over-Parameterization is Sufficient.* NeurIPS, 2020. — [arXiv:2006.07990](https://arxiv.org/abs/2006.07990)
+- **[Theory]** Laurent Orseau, Marcus Hutter, Omar Rivasplata. *Logarithmic Pruning is All You Need.* NeurIPS, 2020 — [arXiv:2006.12156](https://arxiv.org/abs/2006.12156)
 - **[Theory]** Arthur da Cunha, Emanuele Natale, Laurent Viennot. *Proving the Lottery Ticket Hypothesis for Convolutional Neural Networks.* ICLR, 2022.
-- **[Method]** Namhoon Lee, Thalaiyasingam Ajanthan, Philip H. S. Torr. *SNIP: Single-shot Network Pruning based on Connection Sensitivity.* ICLR, 2019. — arXiv:1810.02340
-- **[Method]** Hidenori Tanaka, Daniel Kunin, Daniel L. K. Yamins, Surya Ganguli. *Pruning neural networks without any data by iteratively conserving synaptic flow.* NeurIPS, 2020. — arXiv:2006.05467
-- **[Method]** Kartik Sreenivasan, Jy-yong Sohn, Liu Yang, Matthew Grinde, Alliot Nagle, Hongyi Wang, Eric Xing, Kangwook Lee, Dimitris Papailiopoulos. *Rare Gems: Finding Lottery Tickets at Initialization.* NeurIPS, 2022. — arXiv:2202.12002
-- **[Mechanism]** Mansheej Paul, Feng Chen, Brett W. Larsen, Jonathan Frankle, Surya Ganguli, Gintare Karolina Dziugaite. *Unmasking the Lottery Ticket Hypothesis: What's Encoded in a Winning Ticket's Mask?* ICLR, 2023. — arXiv:2210.03044
-- **[Baseline]** Utku Evci, Trevor Gale, Jacob Menick, Pablo Samuel Castro, Erich Elsen. *Rigging the Lottery: Making All Tickets Winners.* ICML, 2020. — arXiv:1911.11134
-- **[Survey]** Trevor Gale, Erich Elsen, Sara Hooker. *The State of Sparsity in Deep Neural Networks.* 2019. — arXiv:1902.09574
+- **[Method]** Namhoon Lee, Thalaiyasingam Ajanthan, Philip H. S. Torr. *SNIP: Single-shot Network Pruning based on Connection Sensitivity.* ICLR, 2019. — [arXiv:1810.02340](https://arxiv.org/abs/1810.02340)
+- **[Method]** Hidenori Tanaka, Daniel Kunin, Daniel L. K. Yamins, Surya Ganguli. *Pruning neural networks without any data by iteratively conserving synaptic flow.* NeurIPS, 2020. — [arXiv:2006.05467](https://arxiv.org/abs/2006.05467)
+- **[Method]** Kartik Sreenivasan, Jy-yong Sohn, Liu Yang, Matthew Grinde, Alliot Nagle, Hongyi Wang, Eric Xing, Kangwook Lee, Dimitris Papailiopoulos. *Rare Gems: Finding Lottery Tickets at Initialization.* NeurIPS, 2022. — [arXiv:2202.12002](https://arxiv.org/abs/2202.12002) — [DOI](https://doi.org/10.52202/068431-1056)
+- **[Mechanism]** Mansheej Paul, Feng Chen, Brett W. Larsen, Jonathan Frankle, Surya Ganguli, Gintare Karolina Dziugaite. *Unmasking the Lottery Ticket Hypothesis: What's Encoded in a Winning Ticket's Mask?* ICLR, 2023. — [arXiv:2210.03044](https://arxiv.org/abs/2210.03044)
+- **[Baseline]** Utku Evci, Trevor Gale, Jacob Menick, Pablo Samuel Castro, Erich Elsen. *Rigging the Lottery: Making All Tickets Winners.* ICML, 2020. — [arXiv:1911.11134](https://arxiv.org/abs/1911.11134)
+- **[Survey]** Trevor Gale, Erich Elsen, Sara Hooker. *The State of Sparsity in Deep Neural Networks.* 2019. — [arXiv:1902.09574](https://arxiv.org/abs/1902.09574)
+- **[SOTA]** Hongrong Cheng, Miao Zhang, Qinfeng Shi. *A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3447085)
+- **[SOTA]** Shibhansh Dohare, J. Fernando Hernandez-Garcia, et al.. *Loss of plasticity in deep continual learning.* 2024. — [DOI](https://doi.org/10.1038/s41586-024-07711-7)
 
 ## 10. Worked Example
 

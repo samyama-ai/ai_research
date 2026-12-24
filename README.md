@@ -12,6 +12,7 @@ Sibling catalogs, same discipline and structure:
 - **[`TAXONOMY.md`](./TAXONOMY.md)** — the topic map (35 topics).
 - **[`INDEX.md`](./INDEX.md)** — flat, generated list of every problem.
 - **[`TEMPLATE.md`](./TEMPLATE.md)** — the 10-section schema every problem page follows.
+- **[`iterations/2026-12.md`](./iterations/2026-12.md)** — December 2026 problem-centric OpenAlex V4 citation, ontology, and co-citation frontier refresh ([`data/openalex_v4_summary.json`](./data/openalex_v4_summary.json)).
 - **`topics/NN-topic-slug/<problem-slug>.md`** — one file per problem.
 
 ## What a page is for
@@ -61,6 +62,18 @@ Everything above is at [`open-problems-as-data`](https://github.com/samyama-ai/o
 (tag `v1.0-paper29`). The state of this catalog those numbers describe is tagged here as
 **`v1.0-paper29`**.
 
+### Iteration `2026-12` — Problem-centric OpenAlex V4 refresh
+
+In December 2026 ([`iterations/2026-12.md`](./iterations/2026-12.md)), we replaced the 40-researcher author-snowball harvest with a **problem-centric OpenAlex V4 pipeline** that queries OpenAlex directly per problem over its verified Section-9 anchor works:
+
+| Metric (`2026-12` OpenAlex V4) | Value |
+|---|---:|
+| Problems bridged to $\ge 1$ OpenAlex anchor & 4,516-Topic ontology | **999 / 1,000** (99.9%, up from 592) |
+| Problems gaining `2024–2026` co-citing frontier evidence | **999 / 1,000** (971 with $c \ge 2$ co-cited anchors; 835 with $c \ge 3$) |
+| Section-9 citations resolved to OpenAlex `Work` IDs | **12,459 / 12,864** (96.9%, + 1,272 newly added `c >= 3` `2024–2026` works) |
+| Verified publisher DOIs & clickable arXiv links attached | **4,772** DOIs back-filled · **10,364** arXiv links upgraded |
+| Automatic status overwrites (`R4` discipline) | **0** (all GROBID XML full-text status candidates logged as proposals in [`iterations/2026-12.md`](./iterations/2026-12.md)) |
+
 ## Honesty rules
 - **Citations must be real.** No fabricated DOIs, arXiv IDs, or links. Where an identifier is uncertain,
   cite the metadata (authors, title, venue, year) and omit the link rather than guess.
@@ -75,3 +88,7 @@ Everything above is at [`open-problems-as-data`](https://github.com/samyama-ai/o
 python3 tools/audit.py         # structure + sync + safety
 python3 tools/audit.py --links # also resolve every external URL (slow)
 ```
+
+## License
+
+Content released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [`LICENSE`](./LICENSE)) — share and adapt with attribution.

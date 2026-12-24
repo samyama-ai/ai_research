@@ -4,10 +4,11 @@ title: "Optimal KV Cache Compression Rate Under Exact-Recall Constraints"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal KV Cache Compression Rate Under Exact-Recall Constraints
@@ -102,6 +103,8 @@ Second obstruction: **non-identifiability of the budget**. Query-aware sparse-at
 - Rate-distortion formalization extended from prompt text to cache tensors, following Nagle et al. *(frontier — verify)*.
 - Benchmark work moving toward shared-context, multi-turn settings (SCBench, Li et al., ICLR 2025), which stresses reuse of a compressed cache across queries — the setting where query-agnostic eviction is worst.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yuan et al. (2025) on *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.1126)); and Jiang et al. (2024) on *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention* ([DOI](https://doi.org/10.52202/079017-1663)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does exact-recall risk have a sharp threshold in $\rho$, and is that threshold set by context entropy or by cache geometry?
@@ -115,18 +118,20 @@ Cost estimate: ~$7\times10^4$ probe generations, dominated by 70B prefill at 128
 
 ## 9. Key References
 
-- **[Foundational]** Zhang, Sheng, Zhou, Chen, et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — arXiv:2306.14048
-- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Theory]** Nagle, Girish, Bondaschi, Gastpar, Makkuva, Jaggi. *Fundamental Limits of Prompt Compression: A Rate-Distortion Framework for Black-Box Language Models.* NeurIPS, 2024. — arXiv:2407.15504
-- **[SOTA]** Li, Huang, Yang, Shrivastava, et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS, 2024. — arXiv:2404.14469
-- **[SOTA]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML, 2024. — arXiv:2402.02750
-- **[SOTA]** Tang, Zhao, Zhu, Cai, Wang, Han. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML, 2024. — arXiv:2406.10774
-- **[SOTA]** Xiao, Tang, Zhu, et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR, 2025. — arXiv:2410.10819
-- **[Evaluation]** Hsieh, Sun, Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Evaluation]** Yuan, Liu, Zhong, et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP, 2024. — arXiv:2407.01527
-- **[Mechanism]** Wu, Wang, Xiao, Wang, Yan, Han, Xie. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — arXiv:2404.15574
-- **[Survey]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
+- **[Foundational]** Zhang, Sheng, Zhou, Chen, et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Nagle, Girish, Bondaschi, Gastpar, Makkuva, Jaggi. *Fundamental Limits of Prompt Compression: A Rate-Distortion Framework for Black-Box Language Models.* NeurIPS, 2024. — [arXiv:2407.15504](https://arxiv.org/abs/2407.15504) — [DOI](https://doi.org/10.52202/079017-3009)
+- **[SOTA]** Li, Huang, Yang, Shrivastava, et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS, 2024. — [arXiv:2404.14469](https://arxiv.org/abs/2404.14469) — [DOI](https://doi.org/10.52202/079017-0722)
+- **[SOTA]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML, 2024. — [arXiv:2402.02750](https://arxiv.org/abs/2402.02750)
+- **[SOTA]** Tang, Zhao, Zhu, Cai, Wang, Han. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML, 2024. — [arXiv:2406.10774](https://arxiv.org/abs/2406.10774)
+- **[SOTA]** Xiao, Tang, Zhu, et al. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR, 2025. — [arXiv:2410.10819](https://arxiv.org/abs/2410.10819)
+- **[Evaluation]** Hsieh, Sun, Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Yuan, Liu, Zhong, et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP, 2024. — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Mechanism]** Wu, Wang, Xiao, Wang, Yan, Han, Xie. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[Survey]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Jingyang Yuan, Huazuo Gao, et al.. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1126)
+- **[SOTA]** Huiqiang Jiang, Yucheng Li, et al.. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* 2024. — [DOI](https://doi.org/10.52202/079017-1663)
 
 ## 10. Worked Example
 

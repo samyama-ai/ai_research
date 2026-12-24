@@ -4,10 +4,11 @@ title: "Fidelity Metrics Decoupled from the Generator's Own Likelihood"
 topic: 30-synthetic-data
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fidelity Metrics Decoupled from the Generator's Own Likelihood
@@ -115,22 +116,22 @@ plus the copier's percentile rank. A metric passes only if $\rho^{\min} \ge 0.8$
 
 ## 9. Key References
 
-- **[Foundational]** L. Theis, A. van den Oord, M. Bethge. *A Note on the Evaluation of Generative Models.* ICLR 2016. — arXiv:1511.01844
-- **[Foundational]** M. Heusel, H. Ramsauer, T. Unterthiner, B. Nessler, S. Hochreiter. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium.* NeurIPS 2017. — arXiv:1706.08500
-- **[Foundational]** E. Nalisnick, A. Matsukawa, Y. W. Teh, D. Gorur, B. Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR 2019. — arXiv:1810.09136
-- **[SOTA]** G. Stein et al. *Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models.* NeurIPS 2023. — arXiv:2306.04675
-- **[SOTA]** T. Kynkäänniemi, T. Karras, M. Aittala, T. Aila, J. Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023.
-- **[SOTA]** S. Jayasumana, S. Ramalingam, A. Veit, D. Glasner, A. Chakrabarti, S. Kumar. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR 2024. — arXiv:2401.09603
-- **[SOTA]** A. Alaa, B. van Breugel, E. Saveliev, M. van der Schaar. *How Faithful Is Your Synthetic Data? Sample-Level Metrics for Evaluating and Auditing Generative Models.* ICML 2022. — arXiv:2102.08921
-- **[SOTA]** M. Jiralerspong, A. Bose, I. Gemp, C. Qin, Y. Bachrach, G. Gidel. *Feature Likelihood Divergence: Evaluating the Generalization of Generative Models Using Samples.* NeurIPS 2023.
-- **[Method]** T. Kynkäänniemi, T. Karras, S. Laine, J. Lehtinen, T. Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — arXiv:1904.06991
-- **[Method]** M. F. Naeem, S. J. Oh, Y. Uh, Y. Choi, J. Yoo. *Reliable Fidelity and Diversity Metrics for Generative Models.* ICML 2020. — arXiv:2002.09797
-- **[Method]** M. Bińkowski, D. J. Sutherland, M. Arbel, A. Gretton. *Demystifying MMD GANs.* ICLR 2018. — arXiv:1801.01401
-- **[Method]** M. Chong, D. Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR 2020. — arXiv:1911.07023
-- **[Method]** D. Lopez-Paz, M. Oquab. *Revisiting Classifier Two-Sample Tests.* ICLR 2017. — arXiv:1610.06545
-- **[Method]** K. Pillutla et al. *MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers.* NeurIPS 2021. — arXiv:2102.01454
-- **[Evidence]** N. Carlini et al. *Extracting Training Data from Diffusion Models.* USENIX Security 2023. — arXiv:2301.13188
-- **[Evidence]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI Models Collapse When Trained on Recursively Generated Data.* Nature 631, 2024.
+- **[Foundational]** L. Theis, A. van den Oord, M. Bethge. *A Note on the Evaluation of Generative Models.* ICLR 2016. — [arXiv:1511.01844](https://arxiv.org/abs/1511.01844)
+- **[Foundational]** M. Heusel, H. Ramsauer, T. Unterthiner, B. Nessler, S. Hochreiter. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium.* NeurIPS 2017. — [arXiv:1706.08500](https://arxiv.org/abs/1706.08500)
+- **[Foundational]** E. Nalisnick, A. Matsukawa, Y. W. Teh, D. Gorur, B. Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR 2019. — [arXiv:1810.09136](https://arxiv.org/abs/1810.09136)
+- **[SOTA]** G. Stein et al. *Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models.* NeurIPS 2023. — [arXiv:2306.04675](https://arxiv.org/abs/2306.04675) — [DOI](https://doi.org/10.52202/075280-0165)
+- **[SOTA]** T. Kynkäänniemi, T. Karras, M. Aittala, T. Aila, J. Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023 — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[SOTA]** S. Jayasumana, S. Ramalingam, A. Veit, D. Glasner, A. Chakrabarti, S. Kumar. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR 2024. — [arXiv:2401.09603](https://arxiv.org/abs/2401.09603) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00889)
+- **[SOTA]** A. Alaa, B. van Breugel, E. Saveliev, M. van der Schaar. *How Faithful Is Your Synthetic Data? Sample-Level Metrics for Evaluating and Auditing Generative Models.* ICML 2022. — [arXiv:2102.08921](https://arxiv.org/abs/2102.08921)
+- **[SOTA]** M. Jiralerspong, A. Bose, I. Gemp, C. Qin, Y. Bachrach, G. Gidel. *Feature Likelihood Divergence: Evaluating the Generalization of Generative Models Using Samples.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1436)
+- **[Method]** T. Kynkäänniemi, T. Karras, S. Laine, J. Lehtinen, T. Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[Method]** M. F. Naeem, S. J. Oh, Y. Uh, Y. Choi, J. Yoo. *Reliable Fidelity and Diversity Metrics for Generative Models.* ICML 2020. — [arXiv:2002.09797](https://arxiv.org/abs/2002.09797)
+- **[Method]** M. Bińkowski, D. J. Sutherland, M. Arbel, A. Gretton. *Demystifying MMD GANs.* ICLR 2018. — [arXiv:1801.01401](https://arxiv.org/abs/1801.01401)
+- **[Method]** M. Chong, D. Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR 2020. — [arXiv:1911.07023](https://arxiv.org/abs/1911.07023) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00611)
+- **[Method]** D. Lopez-Paz, M. Oquab. *Revisiting Classifier Two-Sample Tests.* ICLR 2017. — [arXiv:1610.06545](https://arxiv.org/abs/1610.06545)
+- **[Method]** K. Pillutla et al. *MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers.* NeurIPS 2021. — [arXiv:2102.01454](https://arxiv.org/abs/2102.01454)
+- **[Evidence]** N. Carlini et al. *Extracting Training Data from Diffusion Models.* USENIX Security 2023. — [arXiv:2301.13188](https://arxiv.org/abs/2301.13188)
+- **[Evidence]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI Models Collapse When Trained on Recursively Generated Data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
 
 ## 10. Worked Example
 

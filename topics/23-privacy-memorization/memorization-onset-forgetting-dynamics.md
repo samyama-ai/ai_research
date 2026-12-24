@@ -4,10 +4,11 @@ title: "Memorization Onset Dynamics and Forgetting Curves"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memorization Onset Dynamics and Forgetting Curves
@@ -113,6 +114,8 @@ Three concrete obstructions, none of which is "importance":
 - **Memorization taxonomy.** Recitation / reconstruction / recollection splits (EleutherAI, 2024) are being adopted as the unit for dynamics studies rather than a single binary.
 - **Capacity-based framing.** Morris et al.'s bits-per-parameter view predicts memorization should *decrease* once dataset size exceeds capacity — an onset-then-forgetting prediction that has not been tested against measured curves *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain a 1.4B-parameter model on 300B tokens of deduplicated Pile (Pythia-1.4B recipe, so the baseline is public). Insert 5,000 synthetic canaries — 100-token sequences drawn from a random-token generator with realistic $n$-gram statistics — at controlled positions: 1,000 each at token counts 10B, 60B, 120B, 180B, 240B, with duplication $d \in \{1,2,4,8,16\}$ crossed. Checkpoint every 100 steps for 5,000 steps after each insertion, every 1,000 steps otherwise. Cost: one 1.4B run (~$2.5\times10^{21}$ FLOPs) plus ~$3$ TB of checkpoint storage.
@@ -127,22 +130,24 @@ If $R \ge 0.5$, natural forgetting is not a viable privacy mitigation at any rea
 
 ## 9. Key References
 
-- **[Foundational]** Carlini, Liu, Erlingsson, Kos, Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — arXiv:1802.08232
-- **[Foundational]** Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Foundational]** Carlini, Tramèr, Wallace, Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[SOTA]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Jagielski, Thakkar, Tramèr, Ippolito, Lee, Carlini, et al. *Measuring Forgetting of Memorized Training Examples.* ICLR, 2023. — arXiv:2207.00099
-- **[SOTA]** Tirumala, Markosyan, Zettlemoyer, Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — arXiv:2205.10770
-- **[SOTA]** Biderman, Prashanth, Sutawika, Schoelkopf, Anthony, Purohit, Raff. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- **[SOTA]** Zhang, Ippolito, Lee, Jagielski, Tramèr, Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — arXiv:2112.12938
-- **[Method]** Kandpal, Wallace, Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- **[Method]** Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — arXiv:2107.06499
-- **[Method]** Hans, Wen, Jain, Kirchenbauer, et al. *Be like a Goldfish, Don't Memorize! Mitigating Memorization in Generative LLMs.* NeurIPS, 2024. — arXiv:2406.10209
-- **[Measurement]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Measurement]** Prashanth, Deng, O'Brien, et al. *Recite, Reconstruct, Recollect: Memorization in LMs as a Multifaceted Phenomenon.* 2024. — arXiv:2406.17746
-- **[Infrastructure]** Biderman, Schoelkopf, Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — arXiv:2304.01373
-- **[Frontier]** Morris, Sitawarin, Guo, Kokhlikyan, Suh, Rush, Chaudhuri, Mahloujifar. *How Much Do Language Models Memorize?* 2025. — arXiv:2505.24832
-- **[Related]** Toneva, Sordoni, Combes, Trischler, Bengio, Gordon. *An Empirical Study of Example Forgetting during Deep Neural Network Learning.* ICLR, 2019. — arXiv:1812.05159
+- **[Foundational]** Carlini, Liu, Erlingsson, Kos, Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — [arXiv:1802.08232](https://arxiv.org/abs/1802.08232)
+- **[Foundational]** Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Carlini, Tramèr, Wallace, Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[SOTA]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Jagielski, Thakkar, Tramèr, Ippolito, Lee, Carlini, et al. *Measuring Forgetting of Memorized Training Examples.* ICLR, 2023. — [arXiv:2207.00099](https://arxiv.org/abs/2207.00099)
+- **[SOTA]** Tirumala, Markosyan, Zettlemoyer, Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — [arXiv:2205.10770](https://arxiv.org/abs/2205.10770) — [DOI](https://doi.org/10.52202/068431-2773)
+- **[SOTA]** Biderman, Prashanth, Sutawika, Schoelkopf, Anthony, Purohit, Raff. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- **[SOTA]** Zhang, Ippolito, Lee, Jagielski, Tramèr, Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — [arXiv:2112.12938](https://arxiv.org/abs/2112.12938) — [DOI](https://doi.org/10.52202/075280-1708)
+- **[Method]** Kandpal, Wallace, Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Method]** Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Method]** Hans, Wen, Jain, Kirchenbauer, et al. *Be like a Goldfish, Don't Memorize! Mitigating Memorization in Generative LLMs.* NeurIPS, 2024. — [arXiv:2406.10209](https://arxiv.org/abs/2406.10209) — [DOI](https://doi.org/10.52202/079017-0757)
+- **[Measurement]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Measurement]** Prashanth, Deng, O'Brien, et al. *Recite, Reconstruct, Recollect: Memorization in LMs as a Multifaceted Phenomenon.* 2024. — [arXiv:2406.17746](https://arxiv.org/abs/2406.17746)
+- **[Infrastructure]** Biderman, Schoelkopf, Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Frontier]** Morris, Sitawarin, Guo, Kokhlikyan, Suh, Rush, Chaudhuri, Mahloujifar. *How Much Do Language Models Memorize?* 2025. — [arXiv:2505.24832](https://arxiv.org/abs/2505.24832)
+- **[Related]** Toneva, Sordoni, Combes, Trischler, Bengio, Gordon. *An Empirical Study of Example Forgetting during Deep Neural Network Learning.* ICLR, 2019. — [arXiv:1812.05159](https://arxiv.org/abs/1812.05159)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
 
 ## 10. Worked Example
 

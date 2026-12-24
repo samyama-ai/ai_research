@@ -4,10 +4,11 @@ title: "Sharp Characterization of Hallucination as Calibration Error"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sharp Characterization of Hallucination as Calibration Error
@@ -99,6 +100,8 @@ Second obstruction, compounding: **the evaluation does not measure what it names
 - **Synthetic-corpus interpretability (Allen-Zhu, Li; and the growing "Physics of LMs" replication community)** — controlled fact-multiplicity pretraining, the closest existing infrastructure to the deciding experiment.
 - *(frontier — verify)* Several groups report that reinforcement learning with an explicit abstention reward reduces hallucination without proportionate accuracy loss; ablations isolating calibration change are not yet public.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)).
+
 ## 8. Concrete Next Experiment
 
 **Goal.** Measure the slack in the lower bound as a function of the singleton fraction.
@@ -122,19 +125,21 @@ Report $\Delta(s)$ with bootstrap CIs. One number, five runs, a month of compute
 
 ## 9. Key References
 
-- **[Foundational]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC 2024. — arXiv:2311.14648
-- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[Foundational]** I. J. Good. *The Population Frequencies of Species and the Estimation of Population Parameters.* Biometrika 40(3–4), 1953.
-- **[Theory]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023. — arXiv:2211.16886
-- **[Method]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — arXiv:1909.10155
-- **[Method]** Rebecca Roelofs, Nicholas Cain, Jonathon Shlens, Michael C. Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022.
-- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Empirical]** OpenAI. *GPT-4 Technical Report.* 2023. — arXiv:2303.08774
-- **[Empirical]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024.
-- **[Empirical]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.1, Knowledge Storage and Extraction.* ICML 2024. — arXiv:2309.14316
-- **[Contrast]** Ziwei Xu, Sanjay Jain, Mohan Kankanhalli. *Hallucination is Inevitable: An Innate Limitation of Large Language Models.* 2024. — arXiv:2401.11817
-- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — arXiv:1706.04599
-- **[Survey]** Lei Huang et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
+- **[Foundational]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[Foundational]** I. J. Good. *The Population Frequencies of Species and the Estimation of Population Parameters.* Biometrika 40(3–4), 1953 — [DOI](https://doi.org/10.1093/biomet/40.3-4.237)
+- **[Theory]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[Method]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Method]** Rebecca Roelofs, Nicholas Cain, Jonathon Shlens, Michael C. Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Empirical]** OpenAI. *GPT-4 Technical Report.* 2023. — [arXiv:2303.08774](https://arxiv.org/abs/2303.08774) — [DOI](https://doi.org/10.4230/lipics.cosit.2024.11)
+- **[Empirical]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Empirical]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.1, Knowledge Storage and Extraction.* ICML 2024. — [arXiv:2309.14316](https://arxiv.org/abs/2309.14316) — [DOI](https://doi.org/10.2139/ssrn.5250633)
+- **[Contrast]** Ziwei Xu, Sanjay Jain, Mohan Kankanhalli. *Hallucination is Inevitable: An Innate Limitation of Large Language Models.* 2024. — [arXiv:2401.11817](https://arxiv.org/abs/2401.11817)
+- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Survey]** Lei Huang et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
 
 ## 10. Worked Example
 

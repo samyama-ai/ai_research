@@ -4,10 +4,11 @@ title: "Distillation versus Pruning versus Quantization Frontier"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation versus Pruning versus Quantization Frontier
@@ -96,6 +97,8 @@ Third, the failure mode is tail-concentrated. Without a labeled tail set per mod
 - **Inference-aware training-budget theory.** Sardana et al. (ICML 2024) reframed Chinchilla to account for inference cost — the natural home for a compression frontier, not yet extended to it.
 - **Compression auditing.** Extension of Hooker's CIE methodology to LLM generation *(frontier — verify)*; no standard tail benchmark yet.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu et al. (2024) on *A Survey on Model Compression for Large Language Models* ([DOI](https://doi.org/10.1162/tacl_a_00704)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One teacher: an open 8B dense model with published training data (e.g. an OLMo/Pythia-class model, so the distillation arm uses the *teacher's own* corpus and the data confound is removed).
@@ -112,21 +115,23 @@ Sweep $D_s \in \{5, 20, 80\}$B tokens so arm 3 crosses the distillation threshol
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Song Han, Jeff Pool, John Tran, William Dally. *Learning both Weights and Connections for Efficient Neural Networks.* NeurIPS, 2015. — arXiv:1506.02626
-- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — arXiv:2301.00774
-- **[SOTA]** Mingjie Sun, Zhuang Liu, Anna Bair, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR, 2024. — arXiv:2306.11695
-- **[SOTA]** Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** Saurav Muralidharan, Sharath Turuvekere Sreenivas, Raviraj Joshi, et al. *Compact Language Models via Pruning and Knowledge Distillation.* NeurIPS, 2024. — arXiv:2407.14679
-- **[SOTA]** Mengzhou Xia, Tianyu Gao, Zhiyuan Zeng, Danqi Chen. *Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning.* ICLR, 2024. — arXiv:2310.06694
-- **[Scaling law]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Scaling law]** Elias Frantar, Carlos Riquelme, Neil Houlsby, Dan Alistarh, Utku Evci. *Scaling Laws for Sparsely-Connected Foundation Models.* ICLR, 2024. — arXiv:2309.08520
-- **[Scaling law]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, et al. *Scaling Laws for Precision.* 2024. — arXiv:2411.04330
-- **[Scaling law]** Dan Busbridge, Amitis Shidani, Floris Weers, et al. *Distillation Scaling Laws.* Apple, 2025. — arXiv:2502.08606
-- **[Critique]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- **[Critique]** Ajay Jaiswal, Zhe Gan, Xianzhi Du, et al. *Compressing LLMs: The Truth is Rarely Pure and Simple.* ICLR, 2024. — arXiv:2310.01382
-- **[Context]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — arXiv:2401.00448
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Song Han, Jeff Pool, John Tran, William Dally. *Learning both Weights and Connections for Efficient Neural Networks.* NeurIPS, 2015. — [arXiv:1506.02626](https://arxiv.org/abs/1506.02626)
+- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[SOTA]** Mingjie Sun, Zhuang Liu, Anna Bair, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR, 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[SOTA]** Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, et al. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Saurav Muralidharan, Sharath Turuvekere Sreenivas, Raviraj Joshi, et al. *Compact Language Models via Pruning and Knowledge Distillation.* NeurIPS, 2024. — [arXiv:2407.14679](https://arxiv.org/abs/2407.14679)
+- **[SOTA]** Mengzhou Xia, Tianyu Gao, Zhiyuan Zeng, Danqi Chen. *Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning.* ICLR, 2024. — [arXiv:2310.06694](https://arxiv.org/abs/2310.06694)
+- **[Scaling law]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Scaling law]** Elias Frantar, Carlos Riquelme, Neil Houlsby, Dan Alistarh, Utku Evci. *Scaling Laws for Sparsely-Connected Foundation Models.* ICLR, 2024. — [arXiv:2309.08520](https://arxiv.org/abs/2309.08520)
+- **[Scaling law]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, et al. *Scaling Laws for Precision.* 2024. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Scaling law]** Dan Busbridge, Amitis Shidani, Floris Weers, et al. *Distillation Scaling Laws.* Apple, 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[Critique]** Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- **[Critique]** Ajay Jaiswal, Zhe Gan, Xianzhi Du, et al. *Compressing LLMs: The Truth is Rarely Pure and Simple.* ICLR, 2024. — [arXiv:2310.01382](https://arxiv.org/abs/2310.01382)
+- **[Context]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[SOTA]** Xunyu Zhu, Jian Li, et al.. *A Survey on Model Compression for Large Language Models.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

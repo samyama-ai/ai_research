@@ -4,10 +4,11 @@ title: "Local SGD Communication-Round Lower Bounds for Nonconvex Objectives"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Local SGD Communication-Round Lower Bounds for Nonconvex Objectives
@@ -91,16 +92,16 @@ Cost estimate: 10 arms × 2 shard conditions × 40B tokens ≈ 8×$10^{20}$ FLOP
 
 ## 9. Key References
 
-- **[Foundational]** Yossi Arjevani, Yair Carmon, John C. Duchi, Dylan J. Foster, Nathan Srebro, Blake Woodworth. *Lower Bounds for Non-Convex Stochastic Optimization.* Mathematical Programming, 2023. — arXiv:1912.02365
-- **[Foundational]** Yair Carmon, John C. Duchi, Oliver Hinder, Aaron Sidford. *Lower Bounds for Finding Stationary Points I.* Mathematical Programming, 2020.
-- **[Foundational]** Sebastian U. Stich. *Local SGD Converges Fast and Communicates Little.* ICLR, 2019. — arXiv:1805.09767
-- **[SOTA-theory]** Margalit Glasgow, Honglin Yuan, Tengyu Ma. *Sharp Bounds for Federated Averaging (Local SGD) and Continuous Perspective.* AISTATS, 2022.
+- **[Foundational]** Yossi Arjevani, Yair Carmon, John C. Duchi, Dylan J. Foster, Nathan Srebro, Blake Woodworth. *Lower Bounds for Non-Convex Stochastic Optimization.* Mathematical Programming, 2023. — [arXiv:1912.02365](https://arxiv.org/abs/1912.02365) — [DOI](https://doi.org/10.1007/s10107-022-01822-7)
+- **[Foundational]** Yair Carmon, John C. Duchi, Oliver Hinder, Aaron Sidford. *Lower Bounds for Finding Stationary Points I.* Mathematical Programming, 2020 — [DOI](https://doi.org/10.1007/s10107-019-01406-y)
+- **[Foundational]** Sebastian U. Stich. *Local SGD Converges Fast and Communicates Little.* ICLR, 2019. — [arXiv:1805.09767](https://arxiv.org/abs/1805.09767)
+- **[SOTA-theory]** Margalit Glasgow, Honglin Yuan, Tengyu Ma. *Sharp Bounds for Federated Averaging (Local SGD) and Continuous Perspective.* AISTATS, 2022 — [arXiv:2111.03741](https://arxiv.org/abs/2111.03741)
 - **[SOTA-theory]** Kumar Kshitij Patel, Margalit Glasgow, Ali Zindari, Lingxiao Wang, Sebastian U. Stich, Ziheng Cheng, Nirmit Joshi, Nathan Srebro. *The Limits and Potentials of Local SGD for Distributed Heterogeneous Learning with Intermittent Communication.* COLT, 2024.
-- **[SOTA-theory]** Blake Woodworth, Kumar Kshitij Patel, Nathan Srebro. *Minibatch vs Local SGD for Heterogeneous Distributed Learning.* NeurIPS, 2020.
-- **[SOTA-theory]** Blake Woodworth, Kumar Kshitij Patel, Sebastian U. Stich, Zhen Dai, Brian Bullins, H. Brendan McMahan, Ohad Shamir, Nathan Srebro. *Is Local SGD Better than Minibatch SGD?* ICML, 2020.
-- **[SOTA-method]** Sai Praneeth Karimireddy, Satyen Kale, Mehryar Mohri, Sashank Reddi, Sebastian Stich, Ananda Theertha Suresh. *SCAFFOLD: Stochastic Controlled Averaging for Federated Learning.* ICML, 2020. — arXiv:1910.06378
-- **[SOTA-systems]** Arthur Douillard, Qixuan Feng, Andrei A. Rusu, Rachita Chhaparia, Yani Donchev, Adhiguna Kuncoro, Marc'Aurelio Ranzato, Arthur Szlam, Jiajun Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[Survey]** Anastasia Koloskova, Nicolas Loizou, Sadra Boreiri, Martin Jaggi, Sebastian U. Stich. *A Unified Theory of Decentralized SGD with Changing Topology and Local Updates.* ICML, 2020.
+- **[SOTA-theory]** Blake Woodworth, Kumar Kshitij Patel, Nathan Srebro. *Minibatch vs Local SGD for Heterogeneous Distributed Learning.* NeurIPS, 2020 — [arXiv:2006.04735](https://arxiv.org/abs/2006.04735)
+- **[SOTA-theory]** Blake Woodworth, Kumar Kshitij Patel, Sebastian U. Stich, Zhen Dai, Brian Bullins, H. Brendan McMahan, Ohad Shamir, Nathan Srebro. *Is Local SGD Better than Minibatch SGD?* ICML, 2020 — [arXiv:2002.07839](https://arxiv.org/abs/2002.07839)
+- **[SOTA-method]** Sai Praneeth Karimireddy, Satyen Kale, Mehryar Mohri, Sashank Reddi, Sebastian Stich, Ananda Theertha Suresh. *SCAFFOLD: Stochastic Controlled Averaging for Federated Learning.* ICML, 2020. — [arXiv:1910.06378](https://arxiv.org/abs/1910.06378)
+- **[SOTA-systems]** Arthur Douillard, Qixuan Feng, Andrei A. Rusu, Rachita Chhaparia, Yani Donchev, Adhiguna Kuncoro, Marc'Aurelio Ranzato, Arthur Szlam, Jiajun Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[Survey]** Anastasia Koloskova, Nicolas Loizou, Sadra Boreiri, Martin Jaggi, Sebastian U. Stich. *A Unified Theory of Decentralized SGD with Changing Topology and Local Updates.* ICML, 2020 — [arXiv:2003.10422](https://arxiv.org/abs/2003.10422)
 
 ## 10. Worked Example
 

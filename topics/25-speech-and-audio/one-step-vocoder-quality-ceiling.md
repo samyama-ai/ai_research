@@ -4,10 +4,11 @@ title: "One-Step Vocoder Quality Ceiling"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # One-Step Vocoder Quality Ceiling
@@ -100,6 +101,8 @@ Second: the comparison is not identified. "One-step vs multi-step" in the litera
 - **Codec-decoder vocoders** — DAC/EnCodec descendants, where the one-step decoder is the default and diffusion decoders are the challenger at very low bitrate.
 - **Evaluation** — FAD embedding choice and its instability; artifact-specific listening protocols. This is the least-funded and most load-bearing direction.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)); and Cao et al. (2024) on *A Survey on Generative Diffusion Models* ([DOI](https://doi.org/10.1109/tkde.2024.3361474)).
+
 ## 8. Concrete Next Experiment
 
 **Isolate NFE.** Take one architecture — Vocos-style ConvNeXt backbone, 120M params, 44.1 kHz, iSTFT head — and train four arms on the same 5,000 h corpus (LibriTTS-R + MTG-Jamendo + a singing set), same optimizer, same 400 GPU-hours per arm on H100s ($\approx 3\times10^{20}$ FLOPs):
@@ -119,20 +122,22 @@ Repeat at 30M and 400M params to get a slope: a ceiling that shrinks with scale 
 
 ## 9. Key References
 
-- **[Foundational]** Aaron van den Oord et al. *Parallel WaveNet: Fast High-Fidelity Speech Synthesis.* ICML 2018. — arXiv:1711.10433
-- **[Foundational]** Jungil Kong, Jaehyeon Kim, Jaekyoung Bae. *HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis.* NeurIPS 2020. — arXiv:2010.05646
-- **[Foundational]** Nanxin Chen et al. *WaveGrad: Estimating Gradients for Waveform Generation.* ICLR 2021. — arXiv:2009.00713
-- **[Foundational]** Zhifeng Kong et al. *DiffWave: A Versatile Diffusion Model for Audio Synthesis.* ICLR 2021. — arXiv:2009.09761
-- **[SOTA]** Sang-gil Lee, Wei Ping, Boris Ginsburg, Bryan Catanzaro, Sungroh Yoon. *BigVGAN: A Universal Neural Vocoder with Large-Scale Training.* ICLR 2023. — arXiv:2206.04658
-- **[SOTA]** Hubert Siuzdak. *Vocos: Closing the Gap between Time-Domain and Fourier-Based Neural Vocoders for High-Quality Audio Synthesis.* ICLR 2024. — arXiv:2306.00814
-- **[SOTA]** Rithesh Kumar, Prem Seetharaman, Alejandro Luebs, Ishaan Kumar, Kundan Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS 2023. — arXiv:2306.06546
-- **[Theory]** Antoine Salmona, Valentin de Bortoli, Julie Delon, Agnès Desolneux. *Can Push-forward Generative Models Fit Multimodal Distributions?* NeurIPS 2022. — arXiv:2206.14476
-- **[Method]** Yang Song, Prafulla Dhariwal, Mark Chen, Ilya Sutskever. *Consistency Models.* ICML 2023. — arXiv:2303.01469
-- **[Method]** Tim Salimans, Jonathan Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR 2022. — arXiv:2202.00512
-- **[Method]** Yuma Koizumi et al. *WaveFit: An Iterative and Non-autoregressive Neural Vocoder based on Fixed-Point Iteration.* IEEE SLT 2022. — arXiv:2210.01029
-- **[Evaluation]** Kevin Kilgour, Mauricio Zuluaga, Dominik Roblek, Matthew Sharifi. *Fréchet Audio Distance: A Reference-Free Metric for Evaluating Music Enhancement Algorithms.* Interspeech 2019. — arXiv:1812.08466
-- **[Evaluation]** Takaaki Saeki et al. *UTMOS: UTokyo-SaruLab System for VoiceMOS Challenge 2022.* Interspeech 2022. — arXiv:2204.02152
-- **[Survey]** Xu Tan, Tao Qin, Frank Soong, Tie-Yan Liu. *A Survey on Neural Speech Synthesis.* 2021. — arXiv:2106.15561
+- **[Foundational]** Aaron van den Oord et al. *Parallel WaveNet: Fast High-Fidelity Speech Synthesis.* ICML 2018. — [arXiv:1711.10433](https://arxiv.org/abs/1711.10433)
+- **[Foundational]** Jungil Kong, Jaehyeon Kim, Jaekyoung Bae. *HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis.* NeurIPS 2020. — [arXiv:2010.05646](https://arxiv.org/abs/2010.05646)
+- **[Foundational]** Nanxin Chen et al. *WaveGrad: Estimating Gradients for Waveform Generation.* ICLR 2021. — [arXiv:2009.00713](https://arxiv.org/abs/2009.00713)
+- **[Foundational]** Zhifeng Kong et al. *DiffWave: A Versatile Diffusion Model for Audio Synthesis.* ICLR 2021. — [arXiv:2009.09761](https://arxiv.org/abs/2009.09761)
+- **[SOTA]** Sang-gil Lee, Wei Ping, Boris Ginsburg, Bryan Catanzaro, Sungroh Yoon. *BigVGAN: A Universal Neural Vocoder with Large-Scale Training.* ICLR 2023. — [arXiv:2206.04658](https://arxiv.org/abs/2206.04658)
+- **[SOTA]** Hubert Siuzdak. *Vocos: Closing the Gap between Time-Domain and Fourier-Based Neural Vocoders for High-Quality Audio Synthesis.* ICLR 2024. — [arXiv:2306.00814](https://arxiv.org/abs/2306.00814)
+- **[SOTA]** Rithesh Kumar, Prem Seetharaman, Alejandro Luebs, Ishaan Kumar, Kundan Kumar. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS 2023. — [arXiv:2306.06546](https://arxiv.org/abs/2306.06546) — [DOI](https://doi.org/10.52202/075280-1214)
+- **[Theory]** Antoine Salmona, Valentin de Bortoli, Julie Delon, Agnès Desolneux. *Can Push-forward Generative Models Fit Multimodal Distributions?* NeurIPS 2022. — [arXiv:2206.14476](https://arxiv.org/abs/2206.14476)
+- **[Method]** Yang Song, Prafulla Dhariwal, Mark Chen, Ilya Sutskever. *Consistency Models.* ICML 2023. — [arXiv:2303.01469](https://arxiv.org/abs/2303.01469)
+- **[Method]** Tim Salimans, Jonathan Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR 2022. — [arXiv:2202.00512](https://arxiv.org/abs/2202.00512)
+- **[Method]** Yuma Koizumi et al. *WaveFit: An Iterative and Non-autoregressive Neural Vocoder based on Fixed-Point Iteration.* IEEE SLT 2022. — [arXiv:2210.01029](https://arxiv.org/abs/2210.01029) — [DOI](https://doi.org/10.1109/slt54892.2023.10022496)
+- **[Evaluation]** Kevin Kilgour, Mauricio Zuluaga, Dominik Roblek, Matthew Sharifi. *Fréchet Audio Distance: A Reference-Free Metric for Evaluating Music Enhancement Algorithms.* Interspeech 2019. — [arXiv:1812.08466](https://arxiv.org/abs/1812.08466)
+- **[Evaluation]** Takaaki Saeki et al. *UTMOS: UTokyo-SaruLab System for VoiceMOS Challenge 2022.* Interspeech 2022. — [arXiv:2204.02152](https://arxiv.org/abs/2204.02152) — [DOI](https://doi.org/10.21437/interspeech.2022-439)
+- **[Survey]** Xu Tan, Tao Qin, Frank Soong, Tie-Yan Liu. *A Survey on Neural Speech Synthesis.* 2021. — [arXiv:2106.15561](https://arxiv.org/abs/2106.15561)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
+- **[SOTA]** Hanqun Cao, Cheng Tan, et al.. *A Survey on Generative Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3361474)
 
 ## 10. Worked Example
 

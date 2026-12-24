@@ -4,10 +4,11 @@ title: "Full-Duplex Conversational Turn-Taking Prediction Limit"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Full-Duplex Conversational Turn-Taking Prediction Limit
@@ -95,6 +96,8 @@ Underneath that: the label is a choice, not a fact. If B declines to take the fl
 - **Benchmark consolidation.** Full-Duplex-Bench and successors are converging on a shared event protocol; adoption is partial.
 - **Cross-cultural and multiparty extension.** Corpora such as Candor (face-to-face, large-scale) enable overlap-rate questions telephone corpora cannot answer. *(frontier — verify)* whether models trained on Switchboard transfer to face-to-face timing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cui et al. (2025) on *Recent Advances in Speech Language Models: A Survey* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.682)); and Roy et al. (2026) on *PersonaPlex: Voice and Role Control for Full Duplex Conversational Speech Models* ([DOI](https://doi.org/10.1109/icassp55912.2026.11463413)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a 7B full-duplex audio LM beat a 40M causal VAP head on turn-taking, and where is the human ceiling?
@@ -113,17 +116,19 @@ Underneath that: the label is a choice, not a fact. If B declines to take the fl
 
 ## 9. Key References
 
-- **[Foundational]** Harvey Sacks, Emanuel A. Schegloff, Gail Jefferson. *A Simplest Systematics for the Organization of Turn-Taking for Conversation.* Language 50(4), 1974.
-- **[Foundational]** Tanya Stivers et al. *Universals and cultural variation in turn-taking in conversation.* PNAS 106(26), 2009.
-- **[Foundational]** Mattias Heldner, Jens Edlund. *Pauses, gaps and overlaps in conversations.* Journal of Phonetics 38(4), 2010.
-- **[Foundational]** Stephen C. Levinson, Francisco Torreira. *Timing in turn-taking and its implications for processing models of language.* Frontiers in Psychology 6:731, 2015.
-- **[SOTA]** Erik Ekstedt, Gabriel Skantze. *Voice Activity Projection: Self-supervised Learning of Turn-taking Events.* Interspeech, 2022.
-- **[SOTA]** Erik Ekstedt, Gabriel Skantze. *TurnGPT: a Transformer-based Language Model for Predicting Turn-taking in Spoken Dialog.* Findings of EMNLP, 2020.
-- **[SOTA]** Alexandre Défossez et al. *Moshi: a speech-text foundation model for real-time dialogue.* Kyutai technical report, 2024.
-- **[SOTA]** Bandhav Veluri et al. *Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents.* EMNLP, 2024.
-- **[SOTA]** Tuan Dinh Nguyen et al. *Generative Spoken Dialogue Language Modeling.* TACL, 2023.
-- **[Benchmark]** Guan-Ting Lin et al. *Full-Duplex-Bench: A Benchmark to Evaluate Full-duplex Spoken Dialogue Models on Turn-taking Capabilities.* 2025.
-- **[Survey]** Gabriel Skantze. *Turn-taking in Conversational Systems and Human-Robot Interaction: A Review.* Computer Speech & Language 67, 2021.
+- **[Foundational]** Harvey Sacks, Emanuel A. Schegloff, Gail Jefferson. *A Simplest Systematics for the Organization of Turn-Taking for Conversation.* Language 50(4), 1974 — [DOI](https://doi.org/10.1353/lan.1974.0010)
+- **[Foundational]** Tanya Stivers et al. *Universals and cultural variation in turn-taking in conversation.* PNAS 106(26), 2009 — [DOI](https://doi.org/10.1073/pnas.0903616106)
+- **[Foundational]** Mattias Heldner, Jens Edlund. *Pauses, gaps and overlaps in conversations.* Journal of Phonetics 38(4), 2010 — [DOI](https://doi.org/10.1016/j.wocn.2010.08.002)
+- **[Foundational]** Stephen C. Levinson, Francisco Torreira. *Timing in turn-taking and its implications for processing models of language.* Frontiers in Psychology 6:731, 2015 — [DOI](https://doi.org/10.3389/fpsyg.2015.00731)
+- **[SOTA]** Erik Ekstedt, Gabriel Skantze. *Voice Activity Projection: Self-supervised Learning of Turn-taking Events.* Interspeech, 2022 — [DOI](https://doi.org/10.21437/interspeech.2022-10955)
+- **[SOTA]** Erik Ekstedt, Gabriel Skantze. *TurnGPT: a Transformer-based Language Model for Predicting Turn-taking in Spoken Dialog.* Findings of EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.268)
+- **[SOTA]** Alexandre Défossez et al. *Moshi: a speech-text foundation model for real-time dialogue.* Kyutai technical report, 2024 — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[SOTA]** Bandhav Veluri et al. *Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1192)
+- **[SOTA]** Tuan Dinh Nguyen et al. *Generative Spoken Dialogue Language Modeling.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00545)
+- **[Benchmark]** Guan-Ting Lin et al. *Full-Duplex-Bench: A Benchmark to Evaluate Full-duplex Spoken Dialogue Models on Turn-taking Capabilities.* 2025 — [DOI](https://doi.org/10.1109/asru65441.2025.11433838)
+- **[Survey]** Gabriel Skantze. *Turn-taking in Conversational Systems and Human-Robot Interaction: A Review.* Computer Speech & Language 67, 2021 — [DOI](https://doi.org/10.1016/j.csl.2020.101178)
+- **[SOTA]** Wenqian Cui, Dianzhi Yu, et al.. *Recent Advances in Speech Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.682)
+- **[SOTA]** Rajarshi Roy, Jonathan Raiman, et al.. *PersonaPlex: Voice and Role Control for Full Duplex Conversational Speech Models.* 2026. — [DOI](https://doi.org/10.1109/icassp55912.2026.11463413)
 
 ## 10. Worked Example
 

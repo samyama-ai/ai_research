@@ -4,10 +4,11 @@ title: "In-Context Learning Mechanism in State-Space Models"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # In-Context Learning Mechanism in State-Space Models
@@ -86,6 +87,8 @@ The second obstruction is **evaluation drift**: $\Delta_{\mathrm{ICL}}$ measures
 - **Expressivity limits.** Merrill & Sabharwal (AI2) on circuit complexity of recurrent and chain-of-thought-augmented models.
 - **Test-time-training framings** (Sun et al., 2024) that write the mechanism explicitly as inner-loop SGD; whether standard Mamba approximates this is the live comparison.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two 370M-parameter models, identical tokenizer, data order and token budget (50B tokens, FineWeb-Edu-like): (a) Mamba-2, $N=128$; (b) a Llama-style transformer control. Plus a synthetic arm: both architectures at 4 layers / 64 width trained to convergence on $d=16$ noiseless linear-regression prompts.
@@ -98,22 +101,24 @@ The second obstruction is **evaluation drift**: $\Delta_{\mathrm{ICL}}$ measures
 
 ## 9. Key References
 
-- **[Foundational]** Gu, A. & Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Dao, T. & Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[Foundational]** Olsson, C. et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[Foundational]** von Oswald, J. et al. *Transformers Learn In-Context by Gradient Descent.* ICML, 2023. — arXiv:2212.07677
-- **[Foundational]** Akyürek, E., Schuurmans, D., Andreas, J., Ma, T. & Zhou, D. *What Learning Algorithm Is In-Context Learning? Investigations with Linear Models.* ICLR, 2023. — arXiv:2211.15661
-- **[SOTA]** Park, J. et al. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — arXiv:2402.04248
-- **[SOTA]** Grazzi, R., Siems, J., Schrodi, S., Brox, T. & Hutter, F. *Is Mamba Capable of In-Context Learning?* 2024. — arXiv:2402.03170
-- **[SOTA]** Jelassi, S., Brandfonbrener, D., Kakade, S. & Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[SOTA]** Merrill, W., Petty, J. & Sabharwal, A. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[SOTA]** Arora, S. et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[SOTA]** Waleffe, R. et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — arXiv:2406.07887
-- **[SOTA]** Yang, S., Wang, B., Zhang, Y., Shen, Y. & Kim, Y. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024.
-- **[Related]** Schlag, I., Irie, K. & Schmidhuber, J. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021.
-- **[Related]** Ali, A., Zimerman, I. & Wolf, L. *The Hidden Attention of Mamba Models.* 2024.
+- **[Foundational]** Gu, A. & Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Dao, T. & Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Foundational]** Olsson, C. et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Foundational]** von Oswald, J. et al. *Transformers Learn In-Context by Gradient Descent.* ICML, 2023. — [arXiv:2212.07677](https://arxiv.org/abs/2212.07677)
+- **[Foundational]** Akyürek, E., Schuurmans, D., Andreas, J., Ma, T. & Zhou, D. *What Learning Algorithm Is In-Context Learning? Investigations with Linear Models.* ICLR, 2023. — [arXiv:2211.15661](https://arxiv.org/abs/2211.15661)
+- **[SOTA]** Park, J. et al. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — [arXiv:2402.04248](https://arxiv.org/abs/2402.04248)
+- **[SOTA]** Grazzi, R., Siems, J., Schrodi, S., Brox, T. & Hutter, F. *Is Mamba Capable of In-Context Learning?* 2024. — [arXiv:2402.03170](https://arxiv.org/abs/2402.03170)
+- **[SOTA]** Jelassi, S., Brandfonbrener, D., Kakade, S. & Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA]** Merrill, W., Petty, J. & Sabharwal, A. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA]** Arora, S. et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Waleffe, R. et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA]** Yang, S., Wang, B., Zhang, Y., Shen, Y. & Kim, Y. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3668)
+- **[Related]** Schlag, I., Irie, K. & Schmidhuber, J. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021 — [arXiv:2102.11174](https://arxiv.org/abs/2102.11174)
+- **[Related]** Ali, A., Zimerman, I. & Wolf, L. *The Hidden Attention of Mamba Models.* 2024 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.76)
 - **[Related]** Sushma, N. M. et al. *State-Space Models Can Learn In-Context by Gradient Descent.* 2024/2025. (identifier uncertain — omitted)
-- **[Survey]** Tiezzi, M. et al. *State-Space Modeling in Long Sequence Processing: A Survey on Recurrence in the Transformer Era.* 2024.
+- **[Survey]** Tiezzi, M. et al. *State-Space Modeling in Long Sequence Processing: A Survey on Recurrence in the Transformer Era.* 2024 — [DOI](https://doi.org/10.1016/j.neunet.2025.108039)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

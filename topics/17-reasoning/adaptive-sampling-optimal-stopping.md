@@ -4,10 +4,11 @@ title: "Optimal Stopping Rule for Adaptive Sampling"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Stopping Rule for Adaptive Sampling
@@ -102,6 +103,8 @@ Secondary obstructions: (i) the dual variable $c$ is a deployment choice, so Par
 - **Budget forcing in long-CoT models.** s1 (Muennighoff et al., 2025) shows stopping can be imposed *inside* a single trace by appending "Final Answer" or "Wait", which changes the problem: the unit is a thinking token, not a sample, and i.i.d. fails outright.
 - **Verifier-in-the-loop stopping.** Stop when a process/outcome reward model exceeds a threshold; ties the stopping rule's quality to verifier calibration and shifts the open problem onto the verifier *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any adaptive stopping rule beat fixed-$n$ at matched *token* budget, once the certificate targets correctness rather than stability?
@@ -113,19 +116,21 @@ Secondary obstructions: (i) the dual variable $c$ is a deployment choice, so Par
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
-- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Chow, Robbins, Siegmund. *Great Expectations: The Theory of Optimal Stopping.* Houghton Mifflin, 1971.
-- **[Foundational]** Wald. *Sequential Tests of Statistical Hypotheses.* Annals of Mathematical Statistics, 1945.
-- **[SOTA]** Aggarwal, Madaan, Yang, Mausam. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP 2023. — arXiv:2305.11860
-- **[SOTA]** Li, Yuan, Zhang, et al. *Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning.* ICLR 2024. — arXiv:2401.10480
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Damani, Shenfeld, Peng, Bobu, Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR 2025. — arXiv:2410.04707
-- **[SOTA]** Muennighoff, Yang, Shi, et al. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
+- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Chow, Robbins, Siegmund. *Great Expectations: The Theory of Optimal Stopping.* Houghton Mifflin, 1971 — [DOI](https://doi.org/10.2307/2344690)
+- **[Foundational]** Wald. *Sequential Tests of Statistical Hypotheses.* Annals of Mathematical Statistics, 1945 — [DOI](https://doi.org/10.1214/aoms/1177731118)
+- **[SOTA]** Aggarwal, Madaan, Yang, Mausam. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP 2023. — [arXiv:2305.11860](https://arxiv.org/abs/2305.11860) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.761)
+- **[SOTA]** Li, Yuan, Zhang, et al. *Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning.* ICLR 2024. — [arXiv:2401.10480](https://arxiv.org/abs/2401.10480)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Damani, Shenfeld, Peng, Bobu, Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR 2025. — [arXiv:2410.04707](https://arxiv.org/abs/2410.04707)
+- **[SOTA]** Muennighoff, Yang, Shi, et al. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
 - **[Theory]** Howard, Ramdas, McAuliffe, Sekhon. *Time-uniform, Nonasymptotic Confidence Sequences.* Annals of Statistics, 2021.
-- **[Theory]** Kaufmann, Cappé, Garivier. *On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models.* JMLR 17(1), 2016.
-- **[Systems]** Fu, Chen, Jha, et al. *Efficiently Serving LLM Reasoning Programs with Certaindex.* 2024. — arXiv:2412.20993
+- **[Theory]** Kaufmann, Cappé, Garivier. *On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models.* JMLR 17(1), 2016 — [DOI](https://doi.org/10.5555/2946645.2946646)
+- **[Systems]** Fu, Chen, Jha, et al. *Efficiently Serving LLM Reasoning Programs with Certaindex.* 2024. — [arXiv:2412.20993](https://arxiv.org/abs/2412.20993)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

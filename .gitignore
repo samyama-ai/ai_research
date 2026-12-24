@@ -6,3 +6,6 @@ catalog-run.nohup
 progress.watch
 autopush.log
 stallwatch.log
+*.log
+*.nohup
+*.watch

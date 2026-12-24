@@ -4,10 +4,11 @@ title: "Communication Lower Bounds for Distributed Decoding"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Communication Lower Bounds for Distributed Decoding
@@ -89,6 +90,8 @@ Secondary: the measurement is confounded. $\alpha$ and $\beta$ are not constants
 
 No group is, to my knowledge, working the lower-bound side directly. This is the gap.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does reducing bits per all-reduce buy latency at fixed faithfulness, or is decode purely round-bound?
@@ -101,17 +104,19 @@ No group is, to my knowledge, working the lower-bound side directly. This is the
 ## 9. Key References
 
 - **[Foundational]** A. C.-C. Yao. *Some complexity questions related to distributive computing.* STOC, 1979.
-- **[Foundational]** H. Abelson. *Lower bounds on information transfer in distributed computations.* Journal of the ACM, 1980.
-- **[Foundational]** E. Chan, M. Heimlich, A. Purkayastha, R. van de Geijn. *Collective communication: theory, practice, and experience.* Concurrency and Computation: Practice and Experience, 2007.
-- **[Foundational]** P. Patarasuk, X. Yuan. *Bandwidth optimal all-reduce algorithms for clusters of workstations.* Journal of Parallel and Distributed Computing, 2009.
-- **[Foundational]** J. N. Tsitsiklis, Z.-Q. Luo. *Communication complexity of convex optimization.* Journal of Complexity, 1987.
-- **[Theory]** Y. Arjevani, O. Shamir. *Communication complexity of distributed convex learning and optimization.* NeurIPS, 2015.
-- **[SOTA]** R. Pope, S. Douglas, A. Chowdhery, J. Devlin, J. Bradbury, A. Levskaya, J. Heek, K. Xiao, S. Agrawal, J. Dean. *Efficiently scaling transformer inference.* MLSys, 2023. — arXiv:2211.05102
-- **[SOTA]** M. Shoeybi, M. Patwary, R. Puri, P. LeGresley, J. Casper, B. Catanzaro. *Megatron-LM: Training multi-billion parameter language models using model parallelism.* 2019. — arXiv:1909.08053
-- **[SOTA]** Y. Leviathan, M. Kalman, Y. Matias. *Fast inference from transformers via speculative decoding.* ICML, 2023.
-- **[SOTA]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient memory management for large language model serving with PagedAttention.* SOSP, 2023.
+- **[Foundational]** H. Abelson. *Lower bounds on information transfer in distributed computations.* Journal of the ACM, 1980 — [DOI](https://doi.org/10.1145/322186.322200)
+- **[Foundational]** E. Chan, M. Heimlich, A. Purkayastha, R. van de Geijn. *Collective communication: theory, practice, and experience.* Concurrency and Computation: Practice and Experience, 2007 — [DOI](https://doi.org/10.1002/cpe.1206)
+- **[Foundational]** P. Patarasuk, X. Yuan. *Bandwidth optimal all-reduce algorithms for clusters of workstations.* Journal of Parallel and Distributed Computing, 2009 — [DOI](https://doi.org/10.1016/j.jpdc.2008.09.002)
+- **[Foundational]** J. N. Tsitsiklis, Z.-Q. Luo. *Communication complexity of convex optimization.* Journal of Complexity, 1987 — [DOI](https://doi.org/10.1016/0885-064x(87)90013-6)
+- **[Theory]** Y. Arjevani, O. Shamir. *Communication complexity of distributed convex learning and optimization.* NeurIPS, 2015 — [arXiv:1506.01900](https://arxiv.org/abs/1506.01900)
+- **[SOTA]** R. Pope, S. Douglas, A. Chowdhery, J. Devlin, J. Bradbury, A. Levskaya, J. Heek, K. Xiao, S. Agrawal, J. Dean. *Efficiently scaling transformer inference.* MLSys, 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[SOTA]** M. Shoeybi, M. Patwary, R. Puri, P. LeGresley, J. Casper, B. Catanzaro. *Megatron-LM: Training multi-billion parameter language models using model parallelism.* 2019. — [arXiv:1909.08053](https://arxiv.org/abs/1909.08053)
+- **[SOTA]** Y. Leviathan, M. Kalman, Y. Matias. *Fast inference from transformers via speculative decoding.* ICML, 2023 — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[SOTA]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient memory management for large language model serving with PagedAttention.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613165)
 - **[SOTA]** Y. Zhong, S. Liu, J. Chen, J. Hu, Y. Zhu, X. Liu, X. Jin, H. Zhang. *DistServe: Disaggregating prefill and decoding for goodput-optimized LLM serving.* OSDI, 2024.
-- **[Survey]** T. Hoefler, T. Schneider, A. Lumsdaine. *Performance modeling for systematic performance tuning.* SC, 2011.
+- **[Survey]** T. Hoefler, T. Schneider, A. Lumsdaine. *Performance modeling for systematic performance tuning.* SC, 2011 — [DOI](https://doi.org/10.1145/2063348.2063356)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
 
 ## 10. Worked Example
 

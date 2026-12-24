@@ -4,10 +4,11 @@ title: "Scaling Law for Best-of-N Sampling Returns"
 topic: 17-reasoning
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Law for Best-of-N Sampling Returns
@@ -97,6 +98,8 @@ Assumptions, with the ones known to fail marked:
 - **Pass@$k$ as a capability metric under attack** — Yue et al. (2025) and follow-ups argue large-$k$ coverage reflects the base model, not post-training. *(frontier — verify)* whether this survives false-positive filtering.
 - **Contamination of the premise** — reasoning models trained with RL on long chains-of-thought have much flatter pass@$k$ curves than instruct models; whether the same law family applies is untested at $N \ge 10^3$ *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the fitted asymptotic floor $\pi$ differ from zero, and does small-$N$ extrapolation predict large-$N$ coverage?
@@ -112,17 +115,19 @@ Assumptions, with the ones known to fail marked:
 
 ## 9. Key References
 
-- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Chen, Tworek, Jun, et al. *Evaluating Large Language Models Trained on Code.* 2021. — arXiv:2107.03374 (unbiased pass@$k$ estimator)
-- **[SOTA / theory]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[SOTA / empirical]** Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Wu, Sun, Li, Welleck, Yue. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with LLMs.* 2024. — arXiv:2408.00724
-- **[Theory]** Beirami, Agarwal, Berant, D'Amour, Eisenstein, Nagpal, Suresh. *Theoretical Guarantees on the Best-of-n Alignment Policy.* 2024. — arXiv:2401.01879
-- **[Critique]** Stroebl, Kapoor, Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Critique]** Yue, Chen, Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[Related]** Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- **[Related]** Wang, Wei, Schuurmans, et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
+- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Chen, Tworek, Jun, et al. *Evaluating Large Language Models Trained on Code.* 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) (unbiased pass@$k$ estimator) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[SOTA / theory]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA / empirical]** Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Wu, Sun, Li, Welleck, Yue. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with LLMs.* 2024. — [arXiv:2408.00724](https://arxiv.org/abs/2408.00724)
+- **[Theory]** Beirami, Agarwal, Berant, D'Amour, Eisenstein, Nagpal, Suresh. *Theoretical Guarantees on the Best-of-n Alignment Policy.* 2024. — [arXiv:2401.01879](https://arxiv.org/abs/2401.01879)
+- **[Critique]** Stroebl, Kapoor, Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Critique]** Yue, Chen, Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Related]** Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Related]** Wang, Wei, Schuurmans, et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

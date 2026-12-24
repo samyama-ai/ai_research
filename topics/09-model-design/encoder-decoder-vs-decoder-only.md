@@ -4,10 +4,11 @@ title: "Encoder-Decoder Versus Decoder-Only at Matched Compute"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Encoder-Decoder Versus Decoder-Only at Matched Compute
@@ -87,6 +88,8 @@ The obstruction is **confounded measurement compounded by asymmetric recipe matu
 - **Objective unification.** Mixture-of-denoisers pretraining for decoder-only models continues, which if successful removes the strongest historical argument for encoder-decoders (infilling and multitask finetuning quality).
 - **Encoder reuse in multimodal stacks.** Vision-language models are de facto encoder-decoders with a non-text encoder; whether the same argument transfers to text conditioning is untested.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two arms at $C \approx 6\times10^{21}$ FLOPs each (≈1.4B-parameter decoder-only equivalent, 20 tokens/param ≈ 28B tokens), identical corpus, tokenizer, optimizer, and 2026 recipe (RoPE, SwiGLU, GQA, µP-transferred LR).
@@ -101,17 +104,19 @@ Cost estimate: 4 runs × ~$6\times10^{21}$ FLOPs ≈ 3–4k H100-days total. Thi
 
 ## 9. Key References
 
-- **[Foundational]** Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, Peter J. Liu. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR 21(140), 2020. — arXiv:1910.10683
-- **[Foundational]** Mike Lewis, Yinhan Liu, Naman Goyal, Marjan Ghazvininejad, Abdelrahman Mohamed, Omer Levy, Ves Stoyanov, Luke Zettlemoyer. *BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension.* ACL 2020. — arXiv:1910.13461
-- **[SOTA]** Thomas Wang, Adam Roberts, Daniel Hesslow, Teven Le Scao, Hyung Won Chung, Iz Beltagy, Julien Launay, Colin Raffel. *What Language Model Architecture and Pretraining Objective Work Best for Zero-Shot Generalization?* ICML 2022. — arXiv:2204.05832
-- **[SOTA]** Yi Tay, Mostafa Dehghani, Vinh Q. Tran, Xavier Garcia, Jason Wei, Xuezhi Wang, Hyung Won Chung, Siamak Shakeri, Dara Bahri, Tal Schuster, Huaixiu Steven Zheng, Denny Zhou, Neil Houlsby, Donald Metzler. *UL2: Unifying Language Learning Paradigms.* ICLR 2023. — arXiv:2205.05131
-- **[SOTA]** Yi Tay, Mostafa Dehghani, Samira Abnar, Hyung Won Chung, William Fedus, Jinfeng Rao, Sharan Narang, Vinh Q. Tran, Dani Yogatama, Donald Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — arXiv:2207.10551
-- **[Analysis]** Biao Zhang, Behrooz Ghorbani, Ankur Bapna, Yong Cheng, Xavier Garcia, Jonathan Shen, Orhan Firat. *Examining Scaling and Transfer of Language Model Architectures for Machine Translation.* ICML 2022. — arXiv:2202.00528
-- **[Analysis]** Behrooz Ghorbani, Orhan Firat, Markus Freitag, Ankur Bapna, Maxim Krikun, Xavier Garcia, Ciprian Chelba, Colin Cherry. *Scaling Laws for Neural Machine Translation.* ICLR 2022. — arXiv:2109.07740
-- **[Theory]** Zihao Fu, Wai Lam, Qian Yu, Anthony Man-Cho So, Shengding Hu, Zhiyuan Liu, Nigel Collier. *Decoder-Only or Encoder-Decoder? Interpreting Language Model as a Regularized Encoder-Decoder.* 2023. — arXiv:2304.04052
-- **[Compute]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Claimed]** Saleh Soltan et al. *AlexaTM 20B: Few-Shot Learning Using a Large-Scale Multilingual Seq2Seq Model.* 2022. — arXiv:2208.01448
+- **[Foundational]** Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, Peter J. Liu. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR 21(140), 2020. — [arXiv:1910.10683](https://arxiv.org/abs/1910.10683)
+- **[Foundational]** Mike Lewis, Yinhan Liu, Naman Goyal, Marjan Ghazvininejad, Abdelrahman Mohamed, Omer Levy, Ves Stoyanov, Luke Zettlemoyer. *BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension.* ACL 2020. — [arXiv:1910.13461](https://arxiv.org/abs/1910.13461) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.703)
+- **[SOTA]** Thomas Wang, Adam Roberts, Daniel Hesslow, Teven Le Scao, Hyung Won Chung, Iz Beltagy, Julien Launay, Colin Raffel. *What Language Model Architecture and Pretraining Objective Work Best for Zero-Shot Generalization?* ICML 2022. — [arXiv:2204.05832](https://arxiv.org/abs/2204.05832)
+- **[SOTA]** Yi Tay, Mostafa Dehghani, Vinh Q. Tran, Xavier Garcia, Jason Wei, Xuezhi Wang, Hyung Won Chung, Siamak Shakeri, Dara Bahri, Tal Schuster, Huaixiu Steven Zheng, Denny Zhou, Neil Houlsby, Donald Metzler. *UL2: Unifying Language Learning Paradigms.* ICLR 2023. — [arXiv:2205.05131](https://arxiv.org/abs/2205.05131)
+- **[SOTA]** Yi Tay, Mostafa Dehghani, Samira Abnar, Hyung Won Chung, William Fedus, Jinfeng Rao, Sharan Narang, Vinh Q. Tran, Dani Yogatama, Donald Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[Analysis]** Biao Zhang, Behrooz Ghorbani, Ankur Bapna, Yong Cheng, Xavier Garcia, Jonathan Shen, Orhan Firat. *Examining Scaling and Transfer of Language Model Architectures for Machine Translation.* ICML 2022. — [arXiv:2202.00528](https://arxiv.org/abs/2202.00528)
+- **[Analysis]** Behrooz Ghorbani, Orhan Firat, Markus Freitag, Ankur Bapna, Maxim Krikun, Xavier Garcia, Ciprian Chelba, Colin Cherry. *Scaling Laws for Neural Machine Translation.* ICLR 2022. — [arXiv:2109.07740](https://arxiv.org/abs/2109.07740)
+- **[Theory]** Zihao Fu, Wai Lam, Qian Yu, Anthony Man-Cho So, Shengding Hu, Zhiyuan Liu, Nigel Collier. *Decoder-Only or Encoder-Decoder? Interpreting Language Model as a Regularized Encoder-Decoder.* 2023. — [arXiv:2304.04052](https://arxiv.org/abs/2304.04052)
+- **[Compute]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Claimed]** Saleh Soltan et al. *AlexaTM 20B: Few-Shot Learning Using a Large-Scale Multilingual Seq2Seq Model.* 2022. — [arXiv:2208.01448](https://arxiv.org/abs/2208.01448)
 - **[Recent]** Google DeepMind. *Encoder-Decoder Gemma (T5Gemma): improving the quality–efficiency trade-off via adaptation.* 2025. (Identifier not verified here; cite by title.)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Batch Size Schedule Optimality"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Batch Size Schedule Optimality
@@ -98,6 +99,8 @@ which gives $B_{\text{crit}} = E_{\min}/T_{\min}$. Every arm needs its own tuned
 - **Adaptive-batch optimizers.** AdaScale SGD (Johnson et al., ICML 2020) and gradient-diversity-based rules (Yin et al., AISTATS 2018) adapt $\eta$ to observed noise rather than $B$ — the dual formulation of the same control problem.
 - **Feedback controllers using $\widehat{\mathcal{B}}_{\text{simple}}$ in LLM pretraining stacks.** Reported informally by several labs; no matched-budget ablation published. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B-parameter decoder-only transformer, 28B tokens (Chinchilla-ratio), one epoch of a public corpus. Sequence length 4096, AdamW, cosine schedule with 1% warmup.
@@ -114,20 +117,21 @@ which gives $B_{\text{crit}} = E_{\min}/T_{\min}$. Every arm needs its own tuned
 
 ## 9. Key References
 
-- **[Foundational]** L. Bottou, F. Curtis, J. Nocedal. *Optimization Methods for Large-Scale Machine Learning.* SIAM Review 60(2), 2018. — arXiv:1606.04838
-- **[Foundational]** R. Byrd, G. Chin, J. Nocedal, Y. Wu. *Sample Size Selection in Optimization Methods for Machine Learning.* Mathematical Programming 134(1), 2012.
-- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — arXiv:1812.06162
-- **[SOTA]** C. Shallue, J. Lee, J. Antognini, J. Sohl-Dickstein, R. Frostig, G. Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
-- **[SOTA]** H. Zhang, D. Morwani, N. Vyas, J. Wu, D. Zou, U. Ghai, D. Foster, S. Kakade. *How Does Critical Batch Size Scale in Pre-training?* 2024. — arXiv:2410.21676
-- **[SOTA]** J. Kaplan, S. McCandlish, T. Henighan, T. Brown, B. Chess, R. Child, S. Gray, A. Radford, J. Wu, D. Amodei. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- P. Goyal, P. Dollár, R. Girshick, P. Noordhuis, L. Wesolowski, A. Kyrola, A. Tulloch, Y. Jia, K. He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — arXiv:1706.02677
-- S. Smith, P.-J. Kindermans, C. Ying, Q. Le. *Don't Decay the Learning Rate, Increase the Batch Size.* ICLR 2018. — arXiv:1711.00489
-- G. Zhang, L. Li, Z. Nado, J. Martens, S. Sachdeva, G. Dahl, C. Shallue, R. Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS 2019. — arXiv:1907.04164
-- S. Malladi, K. Lyu, A. Panigrahi, S. Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS 2022. — arXiv:2205.10287
-- Z. Li, S. Malladi, S. Arora. *On the Validity of Modeling SGD with Stochastic Differential Equations.* NeurIPS 2021. — arXiv:2102.12470
-- T. Johnson, P. Agrawal, H. Gu, C. Guestrin. *AdaScale SGD: A User-Friendly Algorithm for Distributed Training.* ICML 2020. — arXiv:2007.05105
-- N. Golmant, N. Vemuri, Z. Yao, V. Feinberg, A. Gholami, K. Rothauge, M. Mahoney, J. Gonzalez. *On the Computational Inefficiency of Large Batch Sizes for Stochastic Gradient Descent.* 2018. — arXiv:1811.12941
-- **[Survey]** DeepSeek-AI. *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — arXiv:2401.02954
+- **[Foundational]** L. Bottou, F. Curtis, J. Nocedal. *Optimization Methods for Large-Scale Machine Learning.* SIAM Review 60(2), 2018. — [arXiv:1606.04838](https://arxiv.org/abs/1606.04838) — [DOI](https://doi.org/10.1137/16m1080173)
+- **[Foundational]** R. Byrd, G. Chin, J. Nocedal, Y. Wu. *Sample Size Selection in Optimization Methods for Machine Learning.* Mathematical Programming 134(1), 2012 — [DOI](https://doi.org/10.1007/s10107-012-0572-5)
+- **[Foundational]** S. McCandlish, J. Kaplan, D. Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[SOTA]** C. Shallue, J. Lee, J. Antognini, J. Sohl-Dickstein, R. Frostig, G. Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[SOTA]** H. Zhang, D. Morwani, N. Vyas, J. Wu, D. Zou, U. Ghai, D. Foster, S. Kakade. *How Does Critical Batch Size Scale in Pre-training?* 2024. — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[SOTA]** J. Kaplan, S. McCandlish, T. Henighan, T. Brown, B. Chess, R. Child, S. Gray, A. Radford, J. Wu, D. Amodei. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- P. Goyal, P. Dollár, R. Girshick, P. Noordhuis, L. Wesolowski, A. Kyrola, A. Tulloch, Y. Jia, K. He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
+- S. Smith, P.-J. Kindermans, C. Ying, Q. Le. *Don't Decay the Learning Rate, Increase the Batch Size.* ICLR 2018. — [arXiv:1711.00489](https://arxiv.org/abs/1711.00489)
+- G. Zhang, L. Li, Z. Nado, J. Martens, S. Sachdeva, G. Dahl, C. Shallue, R. Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS 2019. — [arXiv:1907.04164](https://arxiv.org/abs/1907.04164)
+- S. Malladi, K. Lyu, A. Panigrahi, S. Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS 2022. — [arXiv:2205.10287](https://arxiv.org/abs/2205.10287) — [DOI](https://doi.org/10.52202/068431-0559)
+- Z. Li, S. Malladi, S. Arora. *On the Validity of Modeling SGD with Stochastic Differential Equations.* NeurIPS 2021. — [arXiv:2102.12470](https://arxiv.org/abs/2102.12470)
+- T. Johnson, P. Agrawal, H. Gu, C. Guestrin. *AdaScale SGD: A User-Friendly Algorithm for Distributed Training.* ICML 2020. — [arXiv:2007.05105](https://arxiv.org/abs/2007.05105)
+- N. Golmant, N. Vemuri, Z. Yao, V. Feinberg, A. Gholami, K. Rothauge, M. Mahoney, J. Gonzalez. *On the Computational Inefficiency of Large Batch Sizes for Stochastic Gradient Descent.* 2018. — [arXiv:1811.12941](https://arxiv.org/abs/1811.12941)
+- **[Survey]** DeepSeek-AI. *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — [arXiv:2401.02954](https://arxiv.org/abs/2401.02954)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

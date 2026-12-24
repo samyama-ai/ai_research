@@ -4,10 +4,11 @@ title: "Softmax Temperature as a Learned Parameter"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Softmax Temperature as a Learned Parameter
@@ -116,20 +117,20 @@ Total 21 runs, ~210 A100-days. Log $s = \beta\,\mathbb{E}[\mathrm{std}_k(z)]$ ev
 
 ## 9. Key References
 
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — arXiv:1503.02531
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — arXiv:1706.04599
-- **[Foundational]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR 2017. — arXiv:1611.01144
-- **[Foundational]** Maddison, Mnih, Teh. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables.* ICLR 2017. — arXiv:1611.00712
-- **[SOTA]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020
-- **[SOTA]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — arXiv:2002.05709
-- **[SOTA]** Wang, Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR 2021. — arXiv:2012.09740
-- **[SOTA]** Kukleva, Böhle, Schiele, Kuehne, Rupprecht. *Temperature Schedules for Self-Supervised Contrastive Methods on Long-Tail Data.* ICLR 2023.
-- **[SOTA]** Qiu et al. *Not All Semantics are Created Equal: Contrastive Self-supervised Learning with Automatic Temperature Individualization.* ICML 2023.
-- **[SOTA]** Zhang, Zhao, Qiao, Wang, Li. *AdaCos: Adaptively Scaling Cosine Logits for Effectively Learning Deep Face Representations.* CVPR 2019.
-- **[Theory]** Agarwala, Pennington, Dauphin, Schoenholz. *Temperature check: theory and practice for training models with softmax-cross-entropy losses.* 2020. — arXiv:2010.07344
-- **[Systems]** Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — arXiv:2309.14322
-- **[Systems]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023.
-- **[Survey]** Kull, Nieto, Kängsepp, Silva Filho, Song, Flach. *Beyond temperature scaling: Obtaining well-calibrated multiclass probabilities with Dirichlet calibration.* NeurIPS 2019.
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR 2017. — [arXiv:1611.01144](https://arxiv.org/abs/1611.01144)
+- **[Foundational]** Maddison, Mnih, Teh. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables.* ICLR 2017. — [arXiv:1611.00712](https://arxiv.org/abs/1611.00712)
+- **[SOTA]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[SOTA]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — [arXiv:2002.05709](https://arxiv.org/abs/2002.05709)
+- **[SOTA]** Wang, Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR 2021. — [arXiv:2012.09740](https://arxiv.org/abs/2012.09740)
+- **[SOTA]** Kukleva, Böhle, Schiele, Kuehne, Rupprecht. *Temperature Schedules for Self-Supervised Contrastive Methods on Long-Tail Data.* ICLR 2023 — [arXiv:2303.13664](https://arxiv.org/abs/2303.13664)
+- **[SOTA]** Qiu et al. *Not All Semantics are Created Equal: Contrastive Self-supervised Learning with Automatic Temperature Individualization.* ICML 2023 — [arXiv:2305.11965](https://arxiv.org/abs/2305.11965)
+- **[SOTA]** Zhang, Zhao, Qiao, Wang, Li. *AdaCos: Adaptively Scaling Cosine Logits for Effectively Learning Deep Face Representations.* CVPR 2019 — [DOI](https://doi.org/10.1109/cvpr.2019.01108)
+- **[Theory]** Agarwala, Pennington, Dauphin, Schoenholz. *Temperature check: theory and practice for training models with softmax-cross-entropy losses.* 2020. — [arXiv:2010.07344](https://arxiv.org/abs/2010.07344)
+- **[Systems]** Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Systems]** Zhai et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023 — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Survey]** Kull, Nieto, Kängsepp, Silva Filho, Song, Flach. *Beyond temperature scaling: Obtaining well-calibrated multiclass probabilities with Dirichlet calibration.* NeurIPS 2019 — [arXiv:1910.12656](https://arxiv.org/abs/1910.12656)
 
 ## 10. Worked Example
 

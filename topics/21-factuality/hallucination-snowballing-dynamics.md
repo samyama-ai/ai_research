@@ -4,10 +4,11 @@ title: "Hallucination Snowballing in Autoregressive Decoding"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hallucination Snowballing in Autoregressive Decoding
@@ -85,6 +86,8 @@ $G>0$ means the model knows better than it acts — the load-bearing observation
 - **Calibration-theoretic extensions.** Groups around Kalai/Vempala and the OpenAI evaluation-incentives line pushing toward sequential/conditional bounds.
 - **Long-horizon agent traces.** Snowballing over tool-call transcripts, where an early wrong retrieval poisons dozens of steps; largely anecdotal, no hazard-ratio measurement published.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Twin-prefix surgery on an open-weight ladder.**
@@ -96,16 +99,17 @@ $G>0$ means the model knows better than it acts — the load-bearing observation
 
 ## 9. Key References
 
-- **[Foundational]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — arXiv:2305.13534
-- **[Foundational]** Kushal Arora, Layla El Asri, Dzmitry Bahdanau, et al. *Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation.* Findings of ACL, 2022.
-- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Theory]** Nouha Dziri, Ximing Lu, Melanie Sclar, et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023.
-- **[SOTA]** Jie Huang, Xinyun Chen, Swaroop Mishra, et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024.
-- **[SOTA]** Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon Kim, James Glass, Pengcheng He. *DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models.* ICLR, 2024.
-- **[Measurement]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023.
-- **[Measurement]** Potsawee Manakul, Adian Liusie, Mark Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP, 2023.
-- **[Related]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023.
-- **[Survey]** Lei Huang, Weijiang Yu, Weitao Ma, et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025.
+- **[Foundational]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — [arXiv:2305.13534](https://arxiv.org/abs/2305.13534)
+- **[Foundational]** Kushal Arora, Layla El Asri, Dzmitry Bahdanau, et al. *Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation.* Findings of ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.58)
+- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Theory]** Nouha Dziri, Ximing Lu, Melanie Sclar, et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3081)
+- **[SOTA]** Jie Huang, Xinyun Chen, Swaroop Mishra, et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024 — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[SOTA]** Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon Kim, James Glass, Pengcheng He. *DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models.* ICLR, 2024 — [arXiv:2309.03883](https://arxiv.org/abs/2309.03883)
+- **[Measurement]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023 — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Measurement]** Potsawee Manakul, Adian Liusie, Mark Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP, 2023 — [arXiv:2303.08896](https://arxiv.org/abs/2303.08896)
+- **[Related]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Survey]** Lei Huang, Weijiang Yu, Weitao Ma, et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025 — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "NP-Hardness Boundary of Optimal Tokenizer Construction"
 topic: 01-tokenization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NP-Hardness Boundary of Optimal Tokenizer Construction
@@ -102,20 +103,20 @@ Cost estimate: ~2,000 A100-hours for the 16 pretraining runs plus the ILP. This 
 
 ## 9. Key References
 
-- **[Foundational]** Storer, J. A. & Szymanski, T. G. *Data Compression via Textual Substitution.* Journal of the ACM 29(4), 1982.
-- **[Foundational]** Charikar, M., Lehman, E., Liu, D., Panigrahy, R., Prabhakaran, M., Sahai, A. & Shelat, A. *The Smallest Grammar Problem.* IEEE Transactions on Information Theory 51(7), 2005.
-- **[Foundational]** Sennrich, R., Haddow, B. & Birch, A. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Kudo, T. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — arXiv:1804.10959
-- **[SOTA]** Whittington, P., Bachmann, G. & Pimentel, T. *Tokenisation Is NP-Complete.* ACL 2025. — arXiv:2412.15210
-- **[SOTA]** Kozma, L. & Voderholzer, J. *Theoretical Analysis of Byte-Pair Encoding.* 2024. — arXiv:2411.08671
-- **[SOTA]** Zouhar, V., Meister, C., Gastaldi, J. L., Du, L., Vieira, T., Sachan, M. & Cotterell, R. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL 2023. — arXiv:2306.16837
-- **[SOTA]** Schmidt, C. W., Reddy, V., Zhang, H., Alameddine, A., Uzan, O., Pinter, Y. & Tanner, C. *Tokenization Is More Than Compression.* EMNLP 2024. — arXiv:2402.18376
-- **[SOTA]** Zouhar, V., Meister, C., Gastaldi, J. L., Du, L., Sachan, M. & Cotterell, R. *Tokenization and the Noiseless Channel.* ACL 2023.
-- **[SOTA]** Cognetta, M., Zouhar, V., Moon, S. & Okazaki, N. *Two Counterexamples to Tokenization and the Noiseless Channel.* LREC-COLING 2024.
-- **[SOTA]** Rajaraman, N., Jiao, J. & Ramchandran, K. *Toward a Theory of Tokenization in LLMs.* 2024. — arXiv:2404.08335
-- **[Survey]** Gastaldi, J. L., Terilla, J., Malagutti, L., DuSell, B., Vieira, T. & Cotterell, R. *The Foundations of Tokenization: Statistical and Computational Concerns.* ICLR 2025.
-- **[Survey]** Gallé, M. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019.
-- **[Context]** Uzan, O., Schmidt, C. W., Tanner, C. & Pinter, Y. *Greed Is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024.
+- **[Foundational]** Storer, J. A. & Szymanski, T. G. *Data Compression via Textual Substitution.* Journal of the ACM 29(4), 1982 — [DOI](https://doi.org/10.1145/322344.322346)
+- **[Foundational]** Charikar, M., Lehman, E., Liu, D., Panigrahy, R., Prabhakaran, M., Sahai, A. & Shelat, A. *The Smallest Grammar Problem.* IEEE Transactions on Information Theory 51(7), 2005 — [DOI](https://doi.org/10.1109/tit.2005.850116)
+- **[Foundational]** Sennrich, R., Haddow, B. & Birch, A. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Kudo, T. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[SOTA]** Whittington, P., Bachmann, G. & Pimentel, T. *Tokenisation Is NP-Complete.* ACL 2025. — [arXiv:2412.15210](https://arxiv.org/abs/2412.15210)
+- **[SOTA]** Kozma, L. & Voderholzer, J. *Theoretical Analysis of Byte-Pair Encoding.* 2024. — [arXiv:2411.08671](https://arxiv.org/abs/2411.08671) — [DOI](https://doi.org/10.4230/lipics.esa.2026.80)
+- **[SOTA]** Zouhar, V., Meister, C., Gastaldi, J. L., Du, L., Vieira, T., Sachan, M. & Cotterell, R. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL 2023. — [arXiv:2306.16837](https://arxiv.org/abs/2306.16837) — [DOI](https://doi.org/10.3929/ethz-b-000643303)
+- **[SOTA]** Schmidt, C. W., Reddy, V., Zhang, H., Alameddine, A., Uzan, O., Pinter, Y. & Tanner, C. *Tokenization Is More Than Compression.* EMNLP 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[SOTA]** Zouhar, V., Meister, C., Gastaldi, J. L., Du, L., Sachan, M. & Cotterell, R. *Tokenization and the Noiseless Channel.* ACL 2023 — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- **[SOTA]** Cognetta, M., Zouhar, V., Moon, S. & Okazaki, N. *Two Counterexamples to Tokenization and the Noiseless Channel.* LREC-COLING 2024 — [DOI](https://doi.org/10.63317/44odcnu7ofdt)
+- **[SOTA]** Rajaraman, N., Jiao, J. & Ramchandran, K. *Toward a Theory of Tokenization in LLMs.* 2024. — [arXiv:2404.08335](https://arxiv.org/abs/2404.08335)
+- **[Survey]** Gastaldi, J. L., Terilla, J., Malagutti, L., DuSell, B., Vieira, T. & Cotterell, R. *The Foundations of Tokenization: Statistical and Computational Concerns.* ICLR 2025 — [DOI](https://doi.org/10.3929/ethz-b-000709079)
+- **[Survey]** Gallé, M. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1141)
+- **[Context]** Uzan, O., Schmidt, C. W., Tanner, C. & Pinter, Y. *Greed Is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-short.73)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Mechanistic Circuit for Cross-Modal Information Routing"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mechanistic Circuit for Cross-Modal Information Routing
@@ -85,6 +86,8 @@ Four named obstructions, in order of bite:
 - **Editing as validation** — Basu et al.'s line: if the circuit is right, editing its MLP sites should change visual-fact answers and nothing else. Strongest available falsifier.
 - **Native-multimodal models** (interleaved-trained, no frozen backbone) — whether $\rho$ falls when the LLM is not frozen is being probed *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is cross-modal routing modality-specific, or reused text machinery? Decide by measuring $\rho$.
@@ -97,18 +100,20 @@ Four named obstructions, in order of bite:
 
 ## 9. Key References
 
-- **[Foundational]** Gabriel Goh, Nick Cammarata, Chelsea Voss, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, Chris Olah. *Multimodal Neurons in Artificial Neural Networks.* Distill, 2021.
-- **[Foundational]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — arXiv:2211.00593
-- **[SOTA]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — arXiv:2304.14997
-- **[SOTA]** Yossi Gandelsman, Alexei A. Efros, Jacob Steinhardt. *Interpreting CLIP's Image Representation via Text-Based Decomposition.* ICLR, 2024. — arXiv:2310.05916
-- **[SOTA]** Samyadeep Basu, Martin Grayson, Cecily Morrison, Besmira Nushi, Soheil Feizi, Daniela Massiceti. *Understanding Information Storage and Transfer in Multi-modal Large Language Models.* NeurIPS, 2024. — arXiv:2406.04236
-- **[SOTA]** Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, Aaron Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* 2024. — arXiv:2403.19647
-- **[Method]** Aaquib Syed, Can Rager, Arthur Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — arXiv:2310.10348
-- **[Method]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Context]** Thomas McGrath, Matthew Rahtz, János Kramár, Vladimir Mikulik, Shane Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — arXiv:2307.15771
-- **[Context]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR, 2024. — arXiv:2309.16588
-- **[Context]** Sarah Schwettmann, Neil Chowdhury, Samuel Klein, David Bau, Antonio Torralba. *Multimodal Neurons in Pretrained Text-Only Transformers.* ICCV Workshops, 2023. — arXiv:2308.01544
-- **[Survey]** Haoyi Qiu et al. / see also Clement Neo, Luke Ong, Philip Torr, Mor Geva, David Krueger, Fazl Barez. *Towards Interpreting Visual Information Processing in Vision-Language Models.* 2024. — arXiv:2410.07149
+- **[Foundational]** Gabriel Goh, Nick Cammarata, Chelsea Voss, Shan Carter, Michael Petrov, Ludwig Schubert, Alec Radford, Chris Olah. *Multimodal Neurons in Artificial Neural Networks.* Distill, 2021 — [DOI](https://doi.org/10.23915/distill.00030)
+- **[Foundational]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Yossi Gandelsman, Alexei A. Efros, Jacob Steinhardt. *Interpreting CLIP's Image Representation via Text-Based Decomposition.* ICLR, 2024. — [arXiv:2310.05916](https://arxiv.org/abs/2310.05916)
+- **[SOTA]** Samyadeep Basu, Martin Grayson, Cecily Morrison, Besmira Nushi, Soheil Feizi, Daniela Massiceti. *Understanding Information Storage and Transfer in Multi-modal Large Language Models.* NeurIPS, 2024. — [arXiv:2406.04236](https://arxiv.org/abs/2406.04236) — [DOI](https://doi.org/10.52202/079017-0237)
+- **[SOTA]** Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, Aaron Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* 2024. — [arXiv:2403.19647](https://arxiv.org/abs/2403.19647)
+- **[Method]** Aaquib Syed, Can Rager, Arthur Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[Method]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Context]** Thomas McGrath, Matthew Rahtz, János Kramár, Vladimir Mikulik, Shane Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — [arXiv:2307.15771](https://arxiv.org/abs/2307.15771)
+- **[Context]** Timothée Darcet, Maxime Oquab, Julien Mairal, Piotr Bojanowski. *Vision Transformers Need Registers.* ICLR, 2024. — [arXiv:2309.16588](https://arxiv.org/abs/2309.16588)
+- **[Context]** Sarah Schwettmann, Neil Chowdhury, Samuel Klein, David Bau, Antonio Torralba. *Multimodal Neurons in Pretrained Text-Only Transformers.* ICCV Workshops, 2023. — [arXiv:2308.01544](https://arxiv.org/abs/2308.01544) — [DOI](https://doi.org/10.1109/iccvw60793.2023.00308)
+- **[Survey]** Haoyi Qiu et al. / see also Clement Neo, Luke Ong, Philip Torr, Mor Geva, David Krueger, Fazl Barez. *Towards Interpreting Visual Information Processing in Vision-Language Models.* 2024. — [arXiv:2410.07149](https://arxiv.org/abs/2410.07149)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

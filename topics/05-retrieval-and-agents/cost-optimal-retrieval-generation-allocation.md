@@ -4,10 +4,11 @@ title: "Cost-Optimal Allocation Between Retrieval and Generation"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cost-Optimal Allocation Between Retrieval and Generation
@@ -93,6 +94,8 @@ The obstruction is **confounded measurement plus a free parameter that dominates
 - **Agentic search vs. static RAG** — deep-research agents trade many cheap retrieval rounds against long reasoning traces; the allocation question reappears as "search rounds vs. thinking tokens" and is largely untuned. *(frontier — verify)*
 - **Context caching as a third sink** — prefix caching makes retrieved-context cost sub-linear in reuse, which shifts the optimum toward retrieval for repeated corpora. Under-studied as an allocation variable.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 8B open-weight model, fixed serving stack (vLLM, fixed batch, measured joules/token). Datastore: Wikipedia + C4 subsets at $\{10^7, 10^8, 10^9, 10^{10}\}$ tokens. Tasks: Natural Questions + HotpotQA + PopQA, 3,000 queries each, exact-match grading only (no LLM judge — removes grader-cost coupling).
@@ -105,17 +108,18 @@ The obstruction is **confounded measurement plus a free parameter that dominates
 
 ## 9. Key References
 
-- **[Foundational]** Lewis et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS, 2020. — arXiv:2005.11401
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Shao, He, Asai, Shi, Dettmers, Min, Zettlemoyer, Koh. *Scaling Retrieval-Based Language Models with a Trillion-Token Datastore.* NeurIPS, 2024. — arXiv:2407.12854
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Li, Li, Lee, Zhang, Lee, Zhang, et al. *Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach.* EMNLP Industry Track, 2024. — arXiv:2407.16833
-- **[Method]** Chen, Zaharia, Zou. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance.* 2023. — arXiv:2305.05176
-- **[Method]** Ong, Almahairi, Wu, Chiang, Wu, Gonzalez, Kadous, Stoica. *RouteLLM: Learning to Route LLMs with Preference Data.* 2024. — arXiv:2406.18665
-- **[Method]** Jeong, Baek, Cho, Hwang, Park. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity.* NAACL, 2024. — arXiv:2403.14403
-- **[Empirical]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — arXiv:2212.10511
-- **[Empirical]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Survey]** Gao, Xiong, Gao, Jia, Pan, Bi, Dai, Sun, Wang, Wang. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — arXiv:2312.10997
+- **[Foundational]** Lewis et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS, 2020. — [arXiv:2005.11401](https://arxiv.org/abs/2005.11401)
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Shao, He, Asai, Shi, Dettmers, Min, Zettlemoyer, Koh. *Scaling Retrieval-Based Language Models with a Trillion-Token Datastore.* NeurIPS, 2024. — [arXiv:2407.12854](https://arxiv.org/abs/2407.12854) — [DOI](https://doi.org/10.52202/079017-2896)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Li, Li, Lee, Zhang, Lee, Zhang, et al. *Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach.* EMNLP Industry Track, 2024. — [arXiv:2407.16833](https://arxiv.org/abs/2407.16833) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.66)
+- **[Method]** Chen, Zaharia, Zou. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance.* 2023. — [arXiv:2305.05176](https://arxiv.org/abs/2305.05176)
+- **[Method]** Ong, Almahairi, Wu, Chiang, Wu, Gonzalez, Kadous, Stoica. *RouteLLM: Learning to Route LLMs with Preference Data.* 2024. — [arXiv:2406.18665](https://arxiv.org/abs/2406.18665)
+- **[Method]** Jeong, Baek, Cho, Hwang, Park. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity.* NAACL, 2024. — [arXiv:2403.14403](https://arxiv.org/abs/2403.14403)
+- **[Empirical]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[Empirical]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Survey]** Gao, Xiong, Gao, Jia, Pan, Bi, Dai, Sun, Wang, Wang. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — [arXiv:2312.10997](https://arxiv.org/abs/2312.10997)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

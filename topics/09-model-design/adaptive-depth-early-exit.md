@@ -4,10 +4,11 @@ title: "Adaptive Depth and Early Exit Without Quality Cliffs"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adaptive Depth and Early Exit Without Quality Cliffs
@@ -95,6 +96,8 @@ Both compound with the KV-cache violation of assumption 2: the cheapest fix (cop
 - **Conformal / risk-controlling routing** — extending Learn-then-Test guarantees from corpus risk to conditional (per-subgroup) risk. *(frontier — verify)*
 - **Depth-pruning skepticism** — follow-ups showing the "deep layers are useless" result weakens under reasoning and long-context evaluation. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Geiping et al. (2025) on *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach* ([DOI](https://doi.org/10.52202/085713-1380)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At matched wall-clock speedup, does a confidence-routed early-exit model have a quality cliff that verification-based routing does not?
@@ -115,20 +118,22 @@ Both compound with the KV-cache violation of assumption 2: the cheapest fix (cop
 
 ## 9. Key References
 
-- **[Foundational]** Graves, A. *Adaptive Computation Time for Recurrent Neural Networks.* 2016. — arXiv:1603.08983
-- **[Foundational]** Teerapittayanon, S., McDanel, B., Kung, H.T. *BranchyNet: Fast Inference via Early Exiting from Deep Neural Networks.* ICPR, 2016.
-- **[Foundational]** Dehghani, M., Gouws, S., Vinyals, O., Uszkoreit, J., Kaiser, Ł. *Universal Transformers.* ICLR, 2019. — arXiv:1807.03819
-- **[Foundational]** Elbayad, M., Gu, J., Grave, E., Auli, M. *Depth-Adaptive Transformer.* ICLR, 2020. — arXiv:1910.10073
-- **[SOTA]** Schuster, T., Fisch, A., Gupta, J., Dehghani, M., Bahri, D., Tran, V.Q., Tay, Y., Metzler, D. *Confident Adaptive Language Modeling.* NeurIPS, 2022. — arXiv:2207.07061
-- **[SOTA]** Elhoushi, M., et al. *LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding.* ACL, 2024. — arXiv:2404.16710
-- **[SOTA]** Raposo, D., Ritter, S., Richards, B., Lillicrap, T., Humphreys, P.C., Santoro, A. *Mixture-of-Depths: Dynamically allocating compute in transformer-based language models.* 2024. — arXiv:2404.02258
-- **[SOTA]** Leviathan, Y., Kalman, M., Matias, Y. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- **[Theory]** Merrill, W., Sabharwal, A. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023.
-- **[Evidence]** Dziri, N., et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — arXiv:2305.18654
-- **[Evidence]** Gromov, A., Tirumala, K., Shapourian, H., Glorioso, P., Roberts, D.A. *The Unreasonable Ineffectiveness of the Deeper Layers.* 2024. — arXiv:2403.17887
-- **[Method]** Zhou, W., Xu, C., Ge, T., McAuley, J., Xu, K., Wei, F. *BERT Loses Patience: Fast and Robust Inference with Early Exit.* NeurIPS, 2020. — arXiv:2006.04152
-- **[Calibration]** Angelopoulos, A.N., Bates, S., Candès, E.J., Jordan, M.I., Lei, L. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — arXiv:2110.01052
-- **[Survey]** Han, Y., Huang, G., Song, S., Yang, L., Wang, H., Wang, Y. *Dynamic Neural Networks: A Survey.* IEEE TPAMI, 2022. — arXiv:2102.04906
+- **[Foundational]** Graves, A. *Adaptive Computation Time for Recurrent Neural Networks.* 2016. — [arXiv:1603.08983](https://arxiv.org/abs/1603.08983)
+- **[Foundational]** Teerapittayanon, S., McDanel, B., Kung, H.T. *BranchyNet: Fast Inference via Early Exiting from Deep Neural Networks.* ICPR, 2016 — [arXiv:1709.01686](https://arxiv.org/abs/1709.01686)
+- **[Foundational]** Dehghani, M., Gouws, S., Vinyals, O., Uszkoreit, J., Kaiser, Ł. *Universal Transformers.* ICLR, 2019. — [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)
+- **[Foundational]** Elbayad, M., Gu, J., Grave, E., Auli, M. *Depth-Adaptive Transformer.* ICLR, 2020. — [arXiv:1910.10073](https://arxiv.org/abs/1910.10073)
+- **[SOTA]** Schuster, T., Fisch, A., Gupta, J., Dehghani, M., Bahri, D., Tran, V.Q., Tay, Y., Metzler, D. *Confident Adaptive Language Modeling.* NeurIPS, 2022. — [arXiv:2207.07061](https://arxiv.org/abs/2207.07061) — [DOI](https://doi.org/10.52202/068431-1269)
+- **[SOTA]** Elhoushi, M., et al. *LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding.* ACL, 2024. — [arXiv:2404.16710](https://arxiv.org/abs/2404.16710) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.681)
+- **[SOTA]** Raposo, D., Ritter, S., Richards, B., Lillicrap, T., Humphreys, P.C., Santoro, A. *Mixture-of-Depths: Dynamically allocating compute in transformer-based language models.* 2024. — [arXiv:2404.02258](https://arxiv.org/abs/2404.02258)
+- **[SOTA]** Leviathan, Y., Kalman, M., Matias, Y. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[Theory]** Merrill, W., Sabharwal, A. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Evidence]** Dziri, N., et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- **[Evidence]** Gromov, A., Tirumala, K., Shapourian, H., Glorioso, P., Roberts, D.A. *The Unreasonable Ineffectiveness of the Deeper Layers.* 2024. — [arXiv:2403.17887](https://arxiv.org/abs/2403.17887)
+- **[Method]** Zhou, W., Xu, C., Ge, T., McAuley, J., Xu, K., Wei, F. *BERT Loses Patience: Fast and Robust Inference with Early Exit.* NeurIPS, 2020. — [arXiv:2006.04152](https://arxiv.org/abs/2006.04152)
+- **[Calibration]** Angelopoulos, A.N., Bates, S., Candès, E.J., Jordan, M.I., Lei, L. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — [arXiv:2110.01052](https://arxiv.org/abs/2110.01052) — [DOI](https://doi.org/10.1214/24-aoas1998)
+- **[Survey]** Han, Y., Huang, G., Song, S., Yang, L., Wang, H., Wang, Y. *Dynamic Neural Networks: A Survey.* IEEE TPAMI, 2022. — [arXiv:2102.04906](https://arxiv.org/abs/2102.04906) — [DOI](https://doi.org/10.1109/tpami.2021.3117837)
+- **[SOTA]** Jonas Geiping, Sean McLeish, et al.. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

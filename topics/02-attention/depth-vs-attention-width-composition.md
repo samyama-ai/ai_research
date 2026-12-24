@@ -4,10 +4,11 @@ title: "Depth versus Attention Width for Composition Tasks"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Depth versus Attention Width for Composition Tasks
@@ -93,18 +94,18 @@ The obstruction is **confounded measurement plus non-identifiability**, not comp
 
 ## 9. Key References
 
-- **[Foundational]** Sanford, C., Hsu, D., Telgarsky, M. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — arXiv:2306.02896
-- **[SOTA]** Sanford, C., Hsu, D., Telgarsky, M. *Transformers, Parallel Computation, and Logarithmic Depth.* ICML 2024. — arXiv:2402.09268
-- **[SOTA]** Peng, B., Narayanan, S., Papadimitriou, C. *On Limitations of the Transformer Architecture.* COLM 2024. — arXiv:2402.08164
-- **[Foundational]** Liu, B., Ash, J. T., Goel, S., Krishnamurthy, A., Zhang, C. *Transformers Learn Shortcuts to Automata.* ICLR 2023. — arXiv:2210.10749
-- **[Foundational]** Merrill, W., Sabharwal, A. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023. — arXiv:2207.00729
-- **[SOTA]** Li, Z., Liu, H., Zhou, D., Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — arXiv:2402.12875
-- **[Empirical]** Petty, J., van Steenkiste, S., Dasgupta, I., Sha, F., Garrette, D., Linzen, T. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL 2024. — arXiv:2310.19956
-- **[Empirical]** Tay, Y., Dehghani, M., Rao, J., Fedus, W., Abnar, S., Chung, H. W., Narang, S., Yogatama, D., Vaswani, A., Metzler, D. *Scale Efficiently: Insights from Pretraining and Finetuning Transformers.* ICLR 2022. — arXiv:2109.10686
+- **[Foundational]** Sanford, C., Hsu, D., Telgarsky, M. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[SOTA]** Sanford, C., Hsu, D., Telgarsky, M. *Transformers, Parallel Computation, and Logarithmic Depth.* ICML 2024. — [arXiv:2402.09268](https://arxiv.org/abs/2402.09268)
+- **[SOTA]** Peng, B., Narayanan, S., Papadimitriou, C. *On Limitations of the Transformer Architecture.* COLM 2024. — [arXiv:2402.08164](https://arxiv.org/abs/2402.08164)
+- **[Foundational]** Liu, B., Ash, J. T., Goel, S., Krishnamurthy, A., Zhang, C. *Transformers Learn Shortcuts to Automata.* ICLR 2023. — [arXiv:2210.10749](https://arxiv.org/abs/2210.10749)
+- **[Foundational]** Merrill, W., Sabharwal, A. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023. — [arXiv:2207.00729](https://arxiv.org/abs/2207.00729) — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[SOTA]** Li, Z., Liu, H., Zhou, D., Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Empirical]** Petty, J., van Steenkiste, S., Dasgupta, I., Sha, F., Garrette, D., Linzen, T. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL 2024. — [arXiv:2310.19956](https://arxiv.org/abs/2310.19956)
+- **[Empirical]** Tay, Y., Dehghani, M., Rao, J., Fedus, W., Abnar, S., Chung, H. W., Narang, S., Yogatama, D., Vaswani, A., Metzler, D. *Scale Efficiently: Insights from Pretraining and Finetuning Transformers.* ICLR 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
 - **[Foundational]** Levine, Y., Wies, N., Sharir, O., Bata, H., Shashua, A. *Limits to Depth Efficiencies of Self-Attention.* NeurIPS 2020.
-- **[Empirical]** Dziri, N., et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS 2023. — arXiv:2305.18654
-- **[Theory]** Chen, L., Peng, B., Wu, H. *Theoretical Limitations of Multi-Layer Transformer.* 2024.
-- **[Survey]** Strobl, L., Merrill, W., Weiss, G., Chiang, D., Angluin, D. *What Formal Languages Can Transformers Express? A Survey.* TACL, 2024.
+- **[Empirical]** Dziri, N., et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- **[Theory]** Chen, L., Peng, B., Wu, H. *Theoretical Limitations of Multi-Layer Transformer.* 2024 — [DOI](https://doi.org/10.1109/focs63196.2025.00136)
+- **[Survey]** Strobl, L., Merrill, W., Weiss, G., Chiang, D., Angluin, D. *What Formal Languages Can Transformers Express? A Survey.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00663)
 
 ## 10. Worked Example
 

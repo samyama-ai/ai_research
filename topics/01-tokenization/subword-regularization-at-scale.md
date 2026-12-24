@@ -4,10 +4,11 @@ title: "Subword Regularization Gains at Large Scale"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Subword Regularization Gains at Large Scale
@@ -97,6 +98,8 @@ Three specific obstructions.
 - **Vocabulary scaling laws** (Tao et al., NeurIPS 2024) fit $|V|$ jointly with $N$ and $D$; extending that fit with a stochasticity parameter $\alpha$ or $p$ is the natural next paper and, as far as public work goes, unwritten.
 - **Tokenizer-quality intrinsics** (Zouhar et al., ACL 2023; Schmidt et al., EMNLP 2024, *Tokenization Is More Than Compression*) are converging on the finding that compression rate alone is a poor predictor of downstream loss — which weakens the main indirect argument that SR should not matter.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.0B-parameter decoder-only Transformer, $|V| = 32{,}768$ unigram-LM (SentencePiece) tokenizer fitted once on the control corpus and frozen. Two data regimes: (a) **single-epoch**, 20B unique tokens; (b) **repeated**, 5B unique tokens × 4 epochs. Three seeds per arm. Total: 6 configurations × 3 seeds ≈ 18 runs, roughly 2×10²¹ FLOPs, order 5,000 A100-hours.
@@ -114,19 +117,20 @@ Same optimizer, schedule, and total FLOPs across arms; log bytes seen, tokens se
 
 ## 9. Key References
 
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — arXiv:1804.10959
-- **[Foundational]** Taku Kudo, John Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP 2018 (System Demonstrations). — arXiv:1808.06226
-- **[SOTA]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL 2020. — arXiv:1910.13267
-- **[SOTA]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP 2021. — arXiv:2109.02550
-- **[SOTA]** Nadezhda Chirkova, Germán Kruszewski, Jos Rozen, Marc Dymetman. *Should you marginalize over possible tokenizations?* ACL 2023 (short).
-- Xinyi Wang, Sebastian Ruder, Graham Neubig. *Multi-view Subword Regularization.* NAACL 2021. — arXiv:2103.08490
-- Tatsuya Hiraoka. *MaxMatch-Dropout: Subword Regularization for WordPiece.* COLING 2022.
-- Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023.
-- Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024.
-- Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the most out of your tokenizer for pre-training and domain adaptation.* ICML 2024. — arXiv:2402.01035
-- Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — arXiv:2407.13623
-- **[Survey]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL 2021.
-- Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Taku Kudo, John Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP 2018 (System Demonstrations). — [arXiv:1808.06226](https://arxiv.org/abs/1808.06226) — [DOI](https://doi.org/10.18653/v1/d18-2012)
+- **[SOTA]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL 2020. — [arXiv:1910.13267](https://arxiv.org/abs/1910.13267) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.170)
+- **[SOTA]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP 2021. — [arXiv:2109.02550](https://arxiv.org/abs/2109.02550) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.161)
+- **[SOTA]** Nadezhda Chirkova, Germán Kruszewski, Jos Rozen, Marc Dymetman. *Should you marginalize over possible tokenizations?* ACL 2023 (short) — [DOI](https://doi.org/10.18653/v1/2023.acl-short.1)
+- Xinyi Wang, Sebastian Ruder, Graham Neubig. *Multi-view Subword Regularization.* NAACL 2021. — [arXiv:2103.08490](https://arxiv.org/abs/2103.08490) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.40)
+- Tatsuya Hiraoka. *MaxMatch-Dropout: Subword Regularization for WordPiece.* COLING 2022 — [arXiv:2209.04126](https://arxiv.org/abs/2209.04126)
+- Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023 — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the most out of your tokenizer for pre-training and domain adaptation.* ICML 2024. — [arXiv:2402.01035](https://arxiv.org/abs/2402.01035)
+- Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[Survey]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

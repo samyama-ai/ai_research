@@ -4,10 +4,11 @@ title: "Gradient and Optimizer State Compression Limits"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gradient and Optimizer State Compression Limits
@@ -94,6 +95,8 @@ The specific obstruction is **confounded measurement compounded by a compute cli
 - **Optimizer benchmarking under matched tuning**, e.g. Zhao et al., "Deconstructing What Makes a Good Optimizer for Language Models" (2024), which is the methodology this problem needs applied to precision.
 - **Rate–distortion framing of training**: treating the optimizer as a lossy channel and asking for the distortion–convergence tradeoff. Little published; a natural home for the missing lower bound *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two model sizes, 350M and 1.3B decoder-only, on FineWeb/C4 at 20 tokens/param (7B and 26B tokens). Total ≈ $2.6\times10^{20}$ FLOPs per arm-pair; ~5 arms × 2 scales × 3 seeds ≈ 8 GPU-months on H100.
@@ -110,19 +113,20 @@ The specific obstruction is **confounded measurement compounded by a compute cli
 ## 9. Key References
 
 - **[Foundational]** Seide, Fu, Droppo, Li, Yu. *1-Bit Stochastic Gradient Descent and Application to Data-Parallel Distributed Training of Speech DNNs.* INTERSPEECH, 2014.
-- **[Foundational]** Alistarh, Grubic, Li, Tomioka, Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — arXiv:1610.02132
-- **[Foundational]** Shazeer, Stern. *Adafactor: Adaptive Learning Rates with Sublinear Memory Cost.* ICML, 2018. — arXiv:1804.04235
-- **[Foundational]** Suresh, Yu, Kumar, McMahan. *Distributed Mean Estimation with Limited Communication.* ICML, 2017. — arXiv:1611.00429
-- **[Theory]** Karimireddy, Rebjock, Stich, Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — arXiv:1901.09847
-- **[Theory]** Richtárik, Sokolov, Fatkhullin. *EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback.* NeurIPS, 2021. — arXiv:2106.05203
-- **[Theory]** Beznosikov, Horváth, Richtárik, Safaryan. *On Biased Compression for Distributed Learning.* JMLR, 2023. — arXiv:2002.12410
-- **[SOTA]** Dettmers, Lewis, Shleifer, Zettlemoyer. *8-bit Optimizers via Block-wise Quantization.* ICLR, 2022. — arXiv:2110.02861
-- **[SOTA]** Li, Chen, Zhu. *Memory Efficient Optimizers with 4-bit States.* NeurIPS, 2023. — arXiv:2309.01507
-- **[SOTA]** Zhao, Zhang, Chen, Wang, Anandkumar, Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML, 2024. — arXiv:2403.03507
-- **[SOTA]** Modoranu, Safaryan, Malinovsky, Kurtic, Robert, Richtárik, Alistarh. *MicroAdam: Accurate Adaptive Optimization with Low Space Overhead and Provable Convergence.* NeurIPS, 2024. — arXiv:2405.15593
-- **[Related]** Lin, Han, Mao, Wang, Dally. *Deep Gradient Compression.* ICLR, 2018. — arXiv:1712.01887
-- **[Related]** Zhang, Chen, Zhu, Sun, Luo, Ruan, Xiao, Yin. *Adam-mini: Use Fewer Learning Rates To Gain More.* 2024. — arXiv:2406.16793
-- **[Methodology]** Dahl, Schneider, Nado, et al. *Benchmarking Neural Network Training Algorithms.* 2023. — arXiv:2306.07179
+- **[Foundational]** Alistarh, Grubic, Li, Tomioka, Vojnovic. *QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding.* NeurIPS, 2017. — [arXiv:1610.02132](https://arxiv.org/abs/1610.02132)
+- **[Foundational]** Shazeer, Stern. *Adafactor: Adaptive Learning Rates with Sublinear Memory Cost.* ICML, 2018. — [arXiv:1804.04235](https://arxiv.org/abs/1804.04235)
+- **[Foundational]** Suresh, Yu, Kumar, McMahan. *Distributed Mean Estimation with Limited Communication.* ICML, 2017. — [arXiv:1611.00429](https://arxiv.org/abs/1611.00429)
+- **[Theory]** Karimireddy, Rebjock, Stich, Jaggi. *Error Feedback Fixes SignSGD and other Gradient Compression Schemes.* ICML, 2019. — [arXiv:1901.09847](https://arxiv.org/abs/1901.09847)
+- **[Theory]** Richtárik, Sokolov, Fatkhullin. *EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback.* NeurIPS, 2021. — [arXiv:2106.05203](https://arxiv.org/abs/2106.05203)
+- **[Theory]** Beznosikov, Horváth, Richtárik, Safaryan. *On Biased Compression for Distributed Learning.* JMLR, 2023. — [arXiv:2002.12410](https://arxiv.org/abs/2002.12410)
+- **[SOTA]** Dettmers, Lewis, Shleifer, Zettlemoyer. *8-bit Optimizers via Block-wise Quantization.* ICLR, 2022. — [arXiv:2110.02861](https://arxiv.org/abs/2110.02861)
+- **[SOTA]** Li, Chen, Zhu. *Memory Efficient Optimizers with 4-bit States.* NeurIPS, 2023. — [arXiv:2309.01507](https://arxiv.org/abs/2309.01507) — [DOI](https://doi.org/10.52202/075280-0666)
+- **[SOTA]** Zhao, Zhang, Chen, Wang, Anandkumar, Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML, 2024. — [arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- **[SOTA]** Modoranu, Safaryan, Malinovsky, Kurtic, Robert, Richtárik, Alistarh. *MicroAdam: Accurate Adaptive Optimization with Low Space Overhead and Provable Convergence.* NeurIPS, 2024. — [arXiv:2405.15593](https://arxiv.org/abs/2405.15593) — [DOI](https://doi.org/10.52202/079017-0001)
+- **[Related]** Lin, Han, Mao, Wang, Dally. *Deep Gradient Compression.* ICLR, 2018. — [arXiv:1712.01887](https://arxiv.org/abs/1712.01887)
+- **[Related]** Zhang, Chen, Zhu, Sun, Luo, Ruan, Xiao, Yin. *Adam-mini: Use Fewer Learning Rates To Gain More.* 2024. — [arXiv:2406.16793](https://arxiv.org/abs/2406.16793)
+- **[Methodology]** Dahl, Schneider, Nado, et al. *Benchmarking Neural Network Training Algorithms.* 2023. — [arXiv:2306.07179](https://arxiv.org/abs/2306.07179)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

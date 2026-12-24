@@ -4,10 +4,11 @@ title: "Context Compression Without Task-Relevant Information Loss"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Context Compression Without Task-Relevant Information Loss
@@ -97,6 +98,8 @@ Compute is not the binding constraint: the deciding experiment costs on the orde
 - **Agentic memory and compaction** — production frameworks compact tool transcripts on a token threshold; academic replication with a matched no-compaction control is largely absent *(frontier — verify)*.
 - **Diagnostic long-context benchmarks** — RULER, ∞Bench and successors are being reused as compression stress tests rather than model tests *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Hooper et al. (2024) on *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization* ([DOI](https://doi.org/10.52202/079017-0040)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any compressor at $8\times$ preserve worst-case task-relevant information, or only average-case?
@@ -115,19 +118,21 @@ Cost estimate: $10{,}000 \times 5$ arms $\times \sim$100K prompt tokens with cac
 
 ## 9. Key References
 
-- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Foundational]** Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[Foundational]** Mu, Li, Goodman. *Learning to Compress Prompts with Gist Tokens.* NeurIPS 2023. — arXiv:2304.08467
-- **[SOTA]** Jiang, Wu, Lin, Yang, Qiu. *LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models.* EMNLP 2023. — arXiv:2310.05736
-- **[SOTA]** Jiang, Wu, Luo, Li, Lin, Yang, Qiu. *LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression.* ACL 2024. — arXiv:2310.06839
-- **[SOTA]** Li, Li, Chen, Su, Yang, Ye, Wang, Wu, Lin, Qiu, et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS 2024.
-- **[Theory]** Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zinsley, Zou, Rudra, Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024.
-- **[Theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024.
-- **[Theory]** Nagle, Girish, Bondaschi, Gastpar, Makkuva, Jaggi. *Fundamental Limits of Prompt Compression: A Rate-Distortion Framework for Black-Box Language Models.* NeurIPS 2024.
-- **[Evaluation]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Evaluation]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — arXiv:2307.03172
-- **[Survey/Ablation]** Yuan, Liu, Zhang, et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP 2024.
-- **[Context]** Huang, Wang, Zhang, et al. *Compression Represents Intelligence Linearly.* COLM 2024. — arXiv:2404.09937
+- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Foundational]** Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Foundational]** Mu, Li, Goodman. *Learning to Compress Prompts with Gist Tokens.* NeurIPS 2023. — [arXiv:2304.08467](https://arxiv.org/abs/2304.08467) — [DOI](https://doi.org/10.52202/075280-0848)
+- **[SOTA]** Jiang, Wu, Lin, Yang, Qiu. *LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models.* EMNLP 2023. — [arXiv:2310.05736](https://arxiv.org/abs/2310.05736) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.825)
+- **[SOTA]** Jiang, Wu, Luo, Li, Lin, Yang, Qiu. *LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression.* ACL 2024. — [arXiv:2310.06839](https://arxiv.org/abs/2310.06839)
+- **[SOTA]** Li, Li, Chen, Su, Yang, Ye, Wang, Wu, Lin, Qiu, et al. *SnapKV: LLM Knows What You are Looking for Before Generation.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-0722)
+- **[Theory]** Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zinsley, Zou, Rudra, Ré. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML 2024 — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024 — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Nagle, Girish, Bondaschi, Gastpar, Makkuva, Jaggi. *Fundamental Limits of Prompt Compression: A Rate-Distortion Framework for Black-Box Language Models.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3009)
+- **[Evaluation]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Survey/Ablation]** Yuan, Liu, Zhang, et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP 2024 — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Context]** Huang, Wang, Zhang, et al. *Compression Represents Intelligence Linearly.* COLM 2024. — [arXiv:2404.09937](https://arxiv.org/abs/2404.09937)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Coleman Richard Charles Hooper, Sehoon Kim, et al.. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* 2024. — [DOI](https://doi.org/10.52202/079017-0040)
 
 ## 10. Worked Example
 

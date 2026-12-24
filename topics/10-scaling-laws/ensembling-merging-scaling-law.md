@@ -4,10 +4,11 @@ title: "Scaling Laws for Model Ensembling and Merging"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws for Model Ensembling and Merging
@@ -101,6 +102,8 @@ Four named obstructions:
 - **Observational laws.** Ruan, Maddison and Hashimoto (NeurIPS 2024) fit scaling laws across existing public models via latent capability axes — a cheap route to a first $K$-exponent estimate from checkpoints that already exist *(frontier — verify: no published application to merged models)*.
 - **Open-weight merge ecosystems.** Thousands of community merges exist as artifacts; they are an uncontrolled observational dataset, not an experiment.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** A $4\times4$ grid at $10^{19}$–$3\times10^{20}$ FLOPs. Decoder-only LMs at $N \in \{70\text{M}, 160\text{M}, 410\text{M}, 1\text{B}\}$, each trained Chinchilla-optimal ($D = 20N$) on disjoint shards of one corpus, $K \in \{1,2,4,8\}$ members per cell. Report three combination arms: output ensemble, uniform weight merge from independent inits, and uniform merge from a shared 10%-of-budget pretrained anchor $\theta_0$.
@@ -113,22 +116,23 @@ Cost estimate: ~40 runs totalling $\sim 4\times10^{21}$ FLOPs — days on a 64-G
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Lakshminarayanan, Pritzel, Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS 2017. — arXiv:1612.01474
-- **[SOTA]** Lobacheva, Chirkova, Kodryan, Vetrov. *On Power Laws in Deep Ensembles.* NeurIPS 2020. — arXiv:2007.08483
-- **[SOTA]** Wortsman, Ilharco, Gadre, et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy Without Increasing Inference Time.* ICML 2022. — arXiv:2203.05482
-- **[SOTA]** Yadav, Raffel, Muqeeth, et al. *What Matters for Model Merging at Scale?* 2024. — arXiv:2410.03617
-- **[SOTA]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- Ilharco, Ribeiro, Wortsman, et al. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — arXiv:2306.01708
-- Matena, Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS 2022. — arXiv:2111.09832
-- Frankle, Dziugaite, Roy, Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML 2020. — arXiv:1912.05671
-- Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — arXiv:2209.04836
-- Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — arXiv:2305.12827
-- Ramé, Kirchmeyer, Rahier, et al. *Diverse Weight Averaging for Out-of-Distribution Generalization.* NeurIPS 2022. — arXiv:2205.09739
-- Ramé, Vieillard, Hussenot, et al. *WARM: On the Benefits of Weight Averaged Reward Models.* ICML 2024. — arXiv:2401.12187
-- **[Survey]** Yang, Shen, Wang, et al. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities.* 2024. — arXiv:2408.07666
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Lakshminarayanan, Pritzel, Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[SOTA]** Lobacheva, Chirkova, Kodryan, Vetrov. *On Power Laws in Deep Ensembles.* NeurIPS 2020. — [arXiv:2007.08483](https://arxiv.org/abs/2007.08483)
+- **[SOTA]** Wortsman, Ilharco, Gadre, et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy Without Increasing Inference Time.* ICML 2022. — [arXiv:2203.05482](https://arxiv.org/abs/2203.05482)
+- **[SOTA]** Yadav, Raffel, Muqeeth, et al. *What Matters for Model Merging at Scale?* 2024. — [arXiv:2410.03617](https://arxiv.org/abs/2410.03617)
+- **[SOTA]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- Ilharco, Ribeiro, Wortsman, et al. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- Matena, Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS 2022. — [arXiv:2111.09832](https://arxiv.org/abs/2111.09832) — [DOI](https://doi.org/10.52202/068431-1287)
+- Frankle, Dziugaite, Roy, Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML 2020. — [arXiv:1912.05671](https://arxiv.org/abs/1912.05671)
+- Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- Ramé, Kirchmeyer, Rahier, et al. *Diverse Weight Averaging for Out-of-Distribution Generalization.* NeurIPS 2022. — [arXiv:2205.09739](https://arxiv.org/abs/2205.09739)
+- Ramé, Vieillard, Hussenot, et al. *WARM: On the Benefits of Weight Averaged Reward Models.* ICML 2024. — [arXiv:2401.12187](https://arxiv.org/abs/2401.12187)
+- **[Survey]** Yang, Shen, Wang, et al. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities.* 2024. — [arXiv:2408.07666](https://arxiv.org/abs/2408.07666)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

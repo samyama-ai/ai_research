@@ -4,10 +4,11 @@ title: "Error-Message Informativeness for Automated Repair"
 topic: 26-code-generation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Error-Message Informativeness for Automated Repair
@@ -112,6 +113,8 @@ Compounding these: absent ground truth ($e^\star$ is not unique), a proxy object
 - **Information-theoretic prompt attribution** — pointwise-information estimators applied to feedback channels rather than training data. *(frontier — verify)*
 - **Verifier-generated feedback** (proof obligations, type errors from refinement checkers) as a higher-$\mathcal{I}^\star$ channel than test failures. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hou et al. (2024) on *Large Language Models for Software Engineering: A Systematic Literature Review* ([DOI](https://doi.org/10.1145/3695988)); and Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)).
+
 ## 8. Concrete Next Experiment
 
 **The redaction-ladder ablation.**
@@ -125,16 +128,18 @@ Compounding these: absent ground truth ($e^\star$ is not unique), a proxy object
 ## 9. Key References
 
 - **[Foundational]** Brett A. Becker et al. *Compiler Error Messages Considered Unhelpful: The Landscape of Text-Based Programming Error Message Research.* ITiCSE-WGR, 2019.
-- **[Foundational]** Paul Denny, Andrew Luxton-Reilly, Dave Carpenter. *Enhancing Syntax Error Messages Appears Ineffectual.* ITiCSE, 2014.
-- **[SOTA]** Theo X. Olausson, Jeevana Priya Inala, Chenglong Wang, Jianfeng Gao, Armando Solar-Lezama. *Is Self-Repair a Silver Bullet for Code Generation?* ICLR, 2024. — arXiv:2306.09896
-- **[SOTA]** Xinyun Chen, Maxwell Lin, Nathanael Schärli, Denny Zhou. *Teaching Large Language Models to Self-Debug.* ICLR, 2024. — arXiv:2304.05128
-- **[SOTA]** Jie Huang et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — arXiv:2310.01798
-- **[Benchmark]** Carlos E. Jimenez et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Benchmark]** Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, Lingming Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024. — arXiv:2407.01489
-- **[Established]** Edward K. Smith, Earl T. Barr, Claire Le Goues, Yuriy Brun. *Is the Cure Worse Than the Disease? Overfitting in Automated Program Repair.* ESEC/FSE, 2015.
-- **[Established]** Zichao Qi, Fan Long, Sara Achour, Martin Rinard. *An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems.* ISSTA, 2015.
-- **[Related]** Juho Leinonen et al. *Using Large Language Models to Enhance Programming Error Messages.* SIGCSE, 2023.
-- **[Survey]** Chunqiu Steven Xia, Yuxiang Wei, Lingming Zhang. *Automated Program Repair in the Era of Large Pre-trained Language Models.* ICSE, 2023.
+- **[Foundational]** Paul Denny, Andrew Luxton-Reilly, Dave Carpenter. *Enhancing Syntax Error Messages Appears Ineffectual.* ITiCSE, 2014 — [DOI](https://doi.org/10.1145/2591708.2591748)
+- **[SOTA]** Theo X. Olausson, Jeevana Priya Inala, Chenglong Wang, Jianfeng Gao, Armando Solar-Lezama. *Is Self-Repair a Silver Bullet for Code Generation?* ICLR, 2024. — [arXiv:2306.09896](https://arxiv.org/abs/2306.09896)
+- **[SOTA]** Xinyun Chen, Maxwell Lin, Nathanael Schärli, Denny Zhou. *Teaching Large Language Models to Self-Debug.* ICLR, 2024. — [arXiv:2304.05128](https://arxiv.org/abs/2304.05128)
+- **[SOTA]** Jie Huang et al. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Benchmark]** Carlos E. Jimenez et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Benchmark]** Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, Lingming Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024. — [arXiv:2407.01489](https://arxiv.org/abs/2407.01489)
+- **[Established]** Edward K. Smith, Earl T. Barr, Claire Le Goues, Yuriy Brun. *Is the Cure Worse Than the Disease? Overfitting in Automated Program Repair.* ESEC/FSE, 2015 — [DOI](https://doi.org/10.1145/2786805.2786825)
+- **[Established]** Zichao Qi, Fan Long, Sara Achour, Martin Rinard. *An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems.* ISSTA, 2015 — [DOI](https://doi.org/10.1145/2771783.2771791)
+- **[Related]** Juho Leinonen et al. *Using Large Language Models to Enhance Programming Error Messages.* SIGCSE, 2023 — [DOI](https://doi.org/10.1145/3545945.3569770)
+- **[Survey]** Chunqiu Steven Xia, Yuxiang Wei, Lingming Zhang. *Automated Program Repair in the Era of Large Pre-trained Language Models.* ICSE, 2023 — [DOI](https://doi.org/10.1109/icse48619.2023.00129)
+- **[SOTA]** Xinyi Hou, Yanjie Zhao, et al.. *Large Language Models for Software Engineering: A Systematic Literature Review.* 2024. — [DOI](https://doi.org/10.1145/3695988)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
 
 ## 10. Worked Example
 

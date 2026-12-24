@@ -4,10 +4,11 @@ title: "Latent Knowledge Persistence After Weight-Level Erasure"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent Knowledge Persistence After Weight-Level Erasure
@@ -92,6 +93,8 @@ Second obstruction: **non-identifiability of the erasure target.** $\theta_u$ ca
 - **Data-level prevention** — filtering and deduplicating before training rather than erasing after; motivated by the argument that post-hoc erasure of duplicated pretraining knowledge is ill-posed.
 - **Certificate-oriented unlearning with retrain anchors at small scale** *(frontier — verify)* — building open 1–3B model suites with genuine retrained twins for held-out fact sets, so $R$ has a real control. If such suites exist publicly at 2026, they are the fastest route to unblocking Section 5.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Yao et al. (2024) on *Large Language Model Unlearning* ([DOI](https://doi.org/10.52202/079017-3346)).
+
 ## 8. Concrete Next Experiment
 
 **The relearn-curve experiment with a real retrained control.**
@@ -104,18 +107,20 @@ Second obstruction: **non-identifiability of the erasure target.** $\theta_u$ ca
 
 ## 9. Key References
 
-- **[Foundational]** Vaidehi Patil, Peter Hase, Mohit Bansal. *Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks.* ICLR, 2024. — arXiv:2309.17410
-- **[Foundational]** Anvith Thudi, Hengrui Jia, Ilia Shumailov, Nicolas Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — arXiv:2110.11891
-- **[Foundational]** Chuan Guo, Tom Goldstein, Awni Hannun, Laurens van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — arXiv:1911.03030
-- **[SOTA]** Nathaniel Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — arXiv:2403.03218
-- **[SOTA]** Ruiqi Zhang, Licong Lin, Yu Bai, Song Mei. *Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning.* COLM, 2024. — arXiv:2404.05868
-- **[SOTA]** Nora Belrose, David Schneider-Joseph, Shauli Ravfogel, Ryan Cotterell, Edward Raff, Stella Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS, 2023. — arXiv:2306.03819
-- **[Attack]** Jakub Łucki, Boyi Wei, Yangsibo Huang, Peter Henderson, Florian Tramèr, Javier Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — arXiv:2409.18025
-- **[Attack]** Aghyad Deeb, Fabien Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024. — arXiv:2410.08827
-- **[Evaluation]** Aengus Lynch, Phillip Guo, Aidan Ewart, Stephen Casper, Dylan Hadfield-Menell. *Eight Methods to Evaluate Robust Unlearning in LLMs.* 2024. — arXiv:2402.16835
-- **[Benchmark]** Pratyush Maini, Zhili Feng, Avi Schwarzschild, Zachary C. Lipton, J. Zico Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — arXiv:2401.06121
-- **[Position]** Ilia Shumailov et al. *UnUnlearning: Unlearning is Not Sufficient for Content Regulation in Advanced Generative AI.* 2024. — arXiv:2407.00106
-- **[Survey]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
+- **[Foundational]** Vaidehi Patil, Peter Hase, Mohit Bansal. *Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks.* ICLR, 2024. — [arXiv:2309.17410](https://arxiv.org/abs/2309.17410)
+- **[Foundational]** Anvith Thudi, Hengrui Jia, Ilia Shumailov, Nicolas Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[Foundational]** Chuan Guo, Tom Goldstein, Awni Hannun, Laurens van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[SOTA]** Nathaniel Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[SOTA]** Ruiqi Zhang, Licong Lin, Yu Bai, Song Mei. *Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning.* COLM, 2024. — [arXiv:2404.05868](https://arxiv.org/abs/2404.05868)
+- **[SOTA]** Nora Belrose, David Schneider-Joseph, Shauli Ravfogel, Ryan Cotterell, Edward Raff, Stella Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS, 2023. — [arXiv:2306.03819](https://arxiv.org/abs/2306.03819) — [DOI](https://doi.org/10.52202/075280-2884)
+- **[Attack]** Jakub Łucki, Boyi Wei, Yangsibo Huang, Peter Henderson, Florian Tramèr, Javier Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — [arXiv:2409.18025](https://arxiv.org/abs/2409.18025) — [DOI](https://doi.org/10.3929/ethz-b-000706957)
+- **[Attack]** Aghyad Deeb, Fabien Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024. — [arXiv:2410.08827](https://arxiv.org/abs/2410.08827)
+- **[Evaluation]** Aengus Lynch, Phillip Guo, Aidan Ewart, Stephen Casper, Dylan Hadfield-Menell. *Eight Methods to Evaluate Robust Unlearning in LLMs.* 2024. — [arXiv:2402.16835](https://arxiv.org/abs/2402.16835)
+- **[Benchmark]** Pratyush Maini, Zhili Feng, Avi Schwarzschild, Zachary C. Lipton, J. Zico Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Position]** Ilia Shumailov et al. *UnUnlearning: Unlearning is Not Sufficient for Content Regulation in Advanced Generative AI.* 2024. — [arXiv:2407.00106](https://arxiv.org/abs/2407.00106)
+- **[Survey]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Yuanshun Yao, Xiaojun Xu, Yang Liu. *Large Language Model Unlearning.* 2024. — [DOI](https://doi.org/10.52202/079017-3346)
 
 ## 10. Worked Example
 

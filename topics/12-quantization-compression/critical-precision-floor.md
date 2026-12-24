@@ -4,10 +4,11 @@ title: "Existence of a Critical Precision Floor"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of a Critical Precision Floor
@@ -82,6 +83,8 @@ Second obstruction: **compute cost of the decisive regime**. The floor, if it ex
 - **Lattice and incoherence-processing PTQ.** Cornell (Tseng, De Sa) on QuIP#/QTIP-style trellis codes; Yandex Research/IST Austria on AQLM/PV-tuning — pushing 2 bits toward losslessness and thereby lowering any empirical floor estimate.
 - **Hardware co-design.** NVFP4/MXFP4 microscaling block formats in Blackwell-class hardware make 4-bit *training* economically testable for the first time, which is what converts the empirical variant from unrunnable to expensive *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ashkboos et al. (2024) on *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs* ([DOI](https://doi.org/10.52202/079017-3180)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain a fixed architecture at $N \in \{0.3, 1, 3, 8\}$B, each at $D = 1$T tokens (so $D/N$ spans 125 to 3300), at weight precisions $P \in \{1.58, 2, 3, 4, 8\}$ via QAT with identical data order and hyperparameter sweeps per cell. 20 runs. Activations fixed at BF16 in *all* arms so the single manipulated variable is weight bit-width; report audited total bits $B$ including scales and embeddings.
@@ -92,16 +95,18 @@ Second obstruction: **compute cost of the decisive regime**. The floor, if it ex
 
 ## 9. Key References
 
-- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Foundational]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, Blake Bordelon, Niklas Muennighoff, Mansheej Paul, Cengiz Pehlevan, Christopher Ré, Aditi Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[SOTA]** Shuming Ma, Hongyu Wang, Lingxiao Ma, Lei Wang, Wenhui Wang, Shaohan Huang, Li Dong, Ruiping Wang, Jilong Xue, Furu Wei. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* 2024. — arXiv:2402.17764
-- **[SOTA]** Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, Christopher De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — arXiv:2402.04396
-- **[SOTA]** Vage Egiazarian, Andrei Panferov, Denis Kuznedelev, Elias Frantar, Artem Babenko, Dan Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — arXiv:2401.06118
-- **[Method]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Method]** Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Xingyu Dang, Song Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[Theory]** Eran Malach, Gilad Yehudai, Shai Shalev-Shwartz, Ohad Shamir. *Proving the Lottery Ticket Hypothesis: Pruning is All You Need.* ICML, 2020. — arXiv:2002.00585
-- **[Survey]** Ayush Kaushal, Tejas Vaidhya, et al. *Spectra: A Comprehensive Study of Ternary, Quantized, and FP16 Language Models.* 2024. — arXiv:2407.12327
+- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, Blake Bordelon, Niklas Muennighoff, Mansheej Paul, Cengiz Pehlevan, Christopher Ré, Aditi Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[SOTA]** Shuming Ma, Hongyu Wang, Lingxiao Ma, Lei Wang, Wenhui Wang, Shaohan Huang, Li Dong, Ruiping Wang, Jilong Xue, Furu Wei. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* 2024. — [arXiv:2402.17764](https://arxiv.org/abs/2402.17764)
+- **[SOTA]** Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, Christopher De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[SOTA]** Vage Egiazarian, Andrei Panferov, Denis Kuznedelev, Elias Frantar, Artem Babenko, Dan Alistarh. *Extreme Compression of Large Language Models via Additive Quantization.* ICML, 2024. — [arXiv:2401.06118](https://arxiv.org/abs/2401.06118)
+- **[Method]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Method]** Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Xingyu Dang, Song Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Theory]** Eran Malach, Gilad Yehudai, Shai Shalev-Shwartz, Ohad Shamir. *Proving the Lottery Ticket Hypothesis: Pruning is All You Need.* ICML, 2020. — [arXiv:2002.00585](https://arxiv.org/abs/2002.00585)
+- **[Survey]** Ayush Kaushal, Tejas Vaidhya, et al. *Spectra: A Comprehensive Study of Ternary, Quantized, and FP16 Language Models.* 2024. — [arXiv:2407.12327](https://arxiv.org/abs/2407.12327)
+- **[SOTA]** Saleh Ashkboos, Amirkeivan Mohtashami, et al.. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* 2024. — [DOI](https://doi.org/10.52202/079017-3180)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

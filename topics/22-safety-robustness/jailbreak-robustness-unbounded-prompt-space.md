@@ -4,10 +4,11 @@ title: "Jailbreak Robustness Under Unbounded Prompt Space"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jailbreak Robustness Under Unbounded Prompt Space
@@ -99,6 +100,8 @@ Second obstruction: the harm judge is itself a model with 0.6–0.8 $\kappa$ aga
 - **Instruction hierarchy** (Wallace et al., OpenAI, 2024) — treating jailbreaks as privilege escalation and training explicit trust levels. Reframes the problem as access control, which admits a cleaner threat model.
 - **Attack-cost economics** — reporting dollars-per-successful-jailbreak rather than ASR. The most promising direction because it is measurable and does not pretend to be a bound.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chao et al. (2024) on *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models* ([DOI](https://doi.org/10.52202/079017-1745)); and Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does defense-in-depth change the *exponent* of attacker scaling, or only the intercept?
@@ -111,21 +114,23 @@ Second obstruction: the harm judge is itself a model with 0.6–0.8 $\kappa$ aga
 
 ## 9. Key References
 
-- **[Foundational]** Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Foundational]** Alexander Wei, Nika Haghtalab, Jacob Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS 2023. — arXiv:2307.02483
-- **[Foundational]** Nicholas Carlini et al. *Are Aligned Neural Networks Adversarially Aligned?* NeurIPS 2023. — arXiv:2306.15447
-- **[SOTA attack]** Maksym Andriushchenko, Francesco Croce, Nicolas Flammarion. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR 2025. — arXiv:2404.02151
-- **[SOTA attack]** John Hughes et al. *Best-of-N Jailbreaking.* 2024. — arXiv:2412.03556
-- **[SOTA attack]** Cem Anil et al. *Many-Shot Jailbreaking.* NeurIPS 2024.
-- **[SOTA defense]** Mrinank Sharma et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* Anthropic, 2025. — arXiv:2501.18837
-- **[SOTA defense]** Andy Zou et al. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS 2024. — arXiv:2406.04313
-- **[Certification]** Aounon Kumar, Chirag Agarwal, Suraj Srinivas, Soheil Feizi, Hima Lakkaraju. *Certifying LLM Safety against Adversarial Prompting.* 2023. — arXiv:2309.02705
-- **[Evaluation]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — arXiv:2402.04249
-- **[Evaluation]** Alexandra Souly et al. *A StrongREJECT for Empty Jailbreaks.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2402.10260
-- **[Mechanism]** Xiangyu Qi et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — arXiv:2406.05946
-- **[Mechanism]** Xiangyu Qi et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — arXiv:2310.03693
-- **[Threat model]** Eric Wallace et al. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — arXiv:2404.13208
-- **[Baseline]** Neel Jain et al. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — arXiv:2309.00614
+- **[Foundational]** Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Foundational]** Alexander Wei, Nika Haghtalab, Jacob Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS 2023. — [arXiv:2307.02483](https://arxiv.org/abs/2307.02483) — [DOI](https://doi.org/10.52202/075280-3508)
+- **[Foundational]** Nicholas Carlini et al. *Are Aligned Neural Networks Adversarially Aligned?* NeurIPS 2023. — [arXiv:2306.15447](https://arxiv.org/abs/2306.15447) — [DOI](https://doi.org/10.52202/075280-2687)
+- **[SOTA attack]** Maksym Andriushchenko, Francesco Croce, Nicolas Flammarion. *Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks.* ICLR 2025. — [arXiv:2404.02151](https://arxiv.org/abs/2404.02151)
+- **[SOTA attack]** John Hughes et al. *Best-of-N Jailbreaking.* 2024. — [arXiv:2412.03556](https://arxiv.org/abs/2412.03556) — [DOI](https://doi.org/10.52202/085713-2453)
+- **[SOTA attack]** Cem Anil et al. *Many-Shot Jailbreaking.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-4121)
+- **[SOTA defense]** Mrinank Sharma et al. *Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming.* Anthropic, 2025. — [arXiv:2501.18837](https://arxiv.org/abs/2501.18837)
+- **[SOTA defense]** Andy Zou et al. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS 2024. — [arXiv:2406.04313](https://arxiv.org/abs/2406.04313) — [DOI](https://doi.org/10.52202/079017-2651)
+- **[Certification]** Aounon Kumar, Chirag Agarwal, Suraj Srinivas, Soheil Feizi, Hima Lakkaraju. *Certifying LLM Safety against Adversarial Prompting.* 2023. — [arXiv:2309.02705](https://arxiv.org/abs/2309.02705)
+- **[Evaluation]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Evaluation]** Alexandra Souly et al. *A StrongREJECT for Empty Jailbreaks.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2402.10260](https://arxiv.org/abs/2402.10260) — [DOI](https://doi.org/10.52202/079017-3984)
+- **[Mechanism]** Xiangyu Qi et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[Mechanism]** Xiangyu Qi et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Threat model]** Eric Wallace et al. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
+- **[Baseline]** Neel Jain et al. *Baseline Defenses for Adversarial Attacks Against Aligned Language Models.* 2023. — [arXiv:2309.00614](https://arxiv.org/abs/2309.00614)
+- **[SOTA]** Patrick Chao, Edoardo Debenedetti, et al.. *JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1745)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

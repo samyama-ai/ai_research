@@ -4,10 +4,11 @@ title: "Benchmark Contamination Detection Without Test-Set Access"
 topic: 06-data-pipeline
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benchmark Contamination Detection Without Test-Set Access
@@ -100,6 +101,8 @@ $\Delta$ is the target, and it is **not measurable** without a retrain — the c
 - **Cryptographic commitments.** Publishing hashes of test items pre-release so post-hoc leakage is provable; no adopted standard.
 - **Surveys.** Xu et al., *Benchmark Data Contamination of Large Language Models: A Survey* (2024) is the current map.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** can any blind detector beat a difficulty-matched control arm?
@@ -114,20 +117,21 @@ $\Delta$ is the target, and it is **not measurable** without a retrain — the c
 
 ## 9. Key References
 
-- **[Foundational]** Brown et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020. — arXiv:2005.14165 (§4, 13-gram contamination analysis)
-- **[Foundational]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** Zhang, da Costa, Marion, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2405.00332
-- **[SOTA]** White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR, 2025. — arXiv:2406.19314
-- **[Negative result]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Negative result]** Das, Zhang, Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — arXiv:2406.16201
-- **[Method]** Shi, Ajith, Xia, Huang, Liu, Blevins, Chen, Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — arXiv:2310.16789
-- **[Method]** Maini, Jia, Papernot, Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024. — arXiv:2406.06443
-- **[Method]** Golchin, Surdeanu. *Time Travel in LLMs: Tracing Data Contamination in Large Language Models.* ICLR, 2024. — arXiv:2308.08493
-- **[Mitigation]** Jacovi, Caciularu, Goldman, Goldberg. *Stop Uploading Test Data in Plain Text.* EMNLP, 2023. — arXiv:2305.10160
-- **[Evasion]** Yang, Chiang, Zheng, Gonzalez, Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[Survey]** Xu, Wang, Poon, et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
-- **[Survey]** Sainz, Campos, García-Ferrero, Etxaniz, de Lacalle, Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023. — arXiv:2310.18018
+- **[Foundational]** Brown et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020. — [arXiv:2005.14165](https://arxiv.org/abs/2005.14165) (§4, 13-gram contamination analysis)
+- **[Foundational]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Zhang, da Costa, Marion, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR, 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[Negative result]** Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Negative result]** Das, Zhang, Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — [arXiv:2406.16201](https://arxiv.org/abs/2406.16201) — [DOI](https://doi.org/10.1109/spw67851.2025.00016)
+- **[Method]** Shi, Ajith, Xia, Huang, Liu, Blevins, Chen, Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[Method]** Maini, Jia, Papernot, Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024. — [arXiv:2406.06443](https://arxiv.org/abs/2406.06443) — [DOI](https://doi.org/10.52202/079017-3941)
+- **[Method]** Golchin, Surdeanu. *Time Travel in LLMs: Tracing Data Contamination in Large Language Models.* ICLR, 2024. — [arXiv:2308.08493](https://arxiv.org/abs/2308.08493)
+- **[Mitigation]** Jacovi, Caciularu, Goldman, Goldberg. *Stop Uploading Test Data in Plain Text.* EMNLP, 2023. — [arXiv:2305.10160](https://arxiv.org/abs/2305.10160) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.308)
+- **[Evasion]** Yang, Chiang, Zheng, Gonzalez, Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[Survey]** Xu, Wang, Poon, et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
+- **[Survey]** Sainz, Campos, García-Ferrero, Etxaniz, de Lacalle, Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023. — [arXiv:2310.18018](https://arxiv.org/abs/2310.18018) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

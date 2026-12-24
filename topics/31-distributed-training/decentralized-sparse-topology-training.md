@@ -4,10 +4,11 @@ title: "Decentralized Training Over Sparse Topologies at Frontier Scale"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decentralized Training Over Sparse Topologies at Frontier Scale
@@ -109,19 +110,19 @@ Cost: about $5\times10^{22}$ FLOPs per arm, ~4 arms — roughly 2,500 H100-month
 
 ## 9. Key References
 
-- **[Foundational]** X. Lian, C. Zhang, H. Zhang, C.-J. Hsieh, W. Zhang, J. Liu. *Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent.* NeurIPS 2017. — arXiv:1705.09056
-- **[Foundational]** A. Nedić, A. Ozdaglar. *Distributed Subgradient Methods for Multi-Agent Optimization.* IEEE Trans. Automatic Control, 2009.
-- **[Theory SOTA]** A. Koloskova, N. Loizou, S. Boyd, S. U. Stich, M. Jaggi. *A Unified Theory of Decentralized SGD with Changing Topology and Local Updates.* ICML 2020. — arXiv:2003.10422
-- **[Theory SOTA]** Y. Lu, C. De Sa. *Optimal Complexity in Decentralized Training.* ICML 2021.
-- **[Theory]** B. Ying, K. Yuan, Y. Chen, H. Hu, P. Pan, W. Yin. *Exponential Graph is Provably Efficient for Decentralized Deep Training.* NeurIPS 2021.
-- **[Theory/Empirical]** L. Kong, T. Lin, A. Koloskova, M. Jaggi, S. U. Stich. *Consensus Control for Decentralized Deep Learning.* ICML 2021.
-- **[Systems SOTA]** M. Assran, N. Loizou, N. Ballas, M. Rabbat. *Stochastic Gradient Push for Distributed Deep Learning.* ICML 2019. — arXiv:1811.10792
-- **[Systems SOTA]** M. Ryabinin, T. Dettmers, M. Diskin, A. Borzunov. *SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient.* ICML 2023.
-- **[Systems]** B. Yuan et al. *Decentralized Training of Foundation Models in Heterogeneous Environments.* NeurIPS 2022.
-- **[SOTA — claimed]** A. Douillard, Q. Feng, A. A. Rusu, R. Chhaparia, Y. Donchev, A. Kuncoro, M. Ranzato, A. Szlam, J. Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[SOTA — claimed]** S. Jaghouar, J. M. Ong, J. Hagemann. *OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.* 2024. — arXiv:2407.07852
-- **[SOTA — claimed]** Prime Intellect team. *INTELLECT-1 Technical Report.* 2024.
-- **[Survey]** T. Ben-Nun, T. Hoefler. *Demystifying Parallel and Distributed Deep Learning: An In-Depth Concurrency Analysis.* ACM Computing Surveys, 2019.
+- **[Foundational]** X. Lian, C. Zhang, H. Zhang, C.-J. Hsieh, W. Zhang, J. Liu. *Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent.* NeurIPS 2017. — [arXiv:1705.09056](https://arxiv.org/abs/1705.09056)
+- **[Foundational]** A. Nedić, A. Ozdaglar. *Distributed Subgradient Methods for Multi-Agent Optimization.* IEEE Trans. Automatic Control, 2009 — [DOI](https://doi.org/10.1109/tac.2008.2009515)
+- **[Theory SOTA]** A. Koloskova, N. Loizou, S. Boyd, S. U. Stich, M. Jaggi. *A Unified Theory of Decentralized SGD with Changing Topology and Local Updates.* ICML 2020. — [arXiv:2003.10422](https://arxiv.org/abs/2003.10422)
+- **[Theory SOTA]** Y. Lu, C. De Sa. *Optimal Complexity in Decentralized Training.* ICML 2021 — [arXiv:2006.08085](https://arxiv.org/abs/2006.08085)
+- **[Theory]** B. Ying, K. Yuan, Y. Chen, H. Hu, P. Pan, W. Yin. *Exponential Graph is Provably Efficient for Decentralized Deep Training.* NeurIPS 2021 — [arXiv:2110.13363](https://arxiv.org/abs/2110.13363)
+- **[Theory/Empirical]** L. Kong, T. Lin, A. Koloskova, M. Jaggi, S. U. Stich. *Consensus Control for Decentralized Deep Learning.* ICML 2021 — [arXiv:2102.04828](https://arxiv.org/abs/2102.04828)
+- **[Systems SOTA]** M. Assran, N. Loizou, N. Ballas, M. Rabbat. *Stochastic Gradient Push for Distributed Deep Learning.* ICML 2019. — [arXiv:1811.10792](https://arxiv.org/abs/1811.10792)
+- **[Systems SOTA]** M. Ryabinin, T. Dettmers, M. Diskin, A. Borzunov. *SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient.* ICML 2023 — [arXiv:2301.11913](https://arxiv.org/abs/2301.11913)
+- **[Systems]** B. Yuan et al. *Decentralized Training of Foundation Models in Heterogeneous Environments.* NeurIPS 2022 — [arXiv:2206.01288](https://arxiv.org/abs/2206.01288)
+- **[SOTA — claimed]** A. Douillard, Q. Feng, A. A. Rusu, R. Chhaparia, Y. Donchev, A. Kuncoro, M. Ranzato, A. Szlam, J. Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[SOTA — claimed]** S. Jaghouar, J. M. Ong, J. Hagemann. *OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.* 2024. — [arXiv:2407.07852](https://arxiv.org/abs/2407.07852)
+- **[SOTA — claimed]** Prime Intellect team. *INTELLECT-1 Technical Report.* 2024 — [arXiv:2412.01152](https://arxiv.org/abs/2412.01152)
+- **[Survey]** T. Ben-Nun, T. Hoefler. *Demystifying Parallel and Distributed Deep Learning: An In-Depth Concurrency Analysis.* ACM Computing Surveys, 2019 — [arXiv:1802.09941](https://arxiv.org/abs/1802.09941)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "DPO versus PPO Equivalence at Scale"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # DPO versus PPO Equivalence at Scale
@@ -109,20 +110,20 @@ If $|\Delta| < 2$ points (inside the $\pm 2.2$-point 95% CI at $n=2000$), the me
 
 ## 9. Key References
 
-- **[Foundational]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — arXiv:2305.18290
-- **[Foundational]** Ouyang et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Theory]** Azar, Guo, Piot, Munos, Rowland, Valko, Calandriello. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — arXiv:2310.12036
-- **[Theory]** Rafailov, Hejna, Park, Finn. *From $r$ to $Q^\star$: Your Language Model is Secretly a Q-Function.* COLM, 2024. — arXiv:2404.12358
-- **[SOTA]** Ivison, Wang, Liu, Wu, Pyatkin, Lambert, Smith, Choi, Hajishirzi. *Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback.* NeurIPS, 2024. — arXiv:2406.09279
-- **[SOTA]** Xu, Fu, Gao, Ye, Liu, Mei, Wang, Yu, Wu. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML, 2024. — arXiv:2404.10719
-- **[Key empirical]** Tang, Guo, Zheng, Calandriello, Munos, Rowland, Richemond, Valko, Pires, Piot. *Understanding the performance gap between online and offline alignment algorithms.* 2024. — arXiv:2405.08448
-- **[Key empirical]** Tajwar, Singh, Sharma, Rafailov, Schneider, Xie, Ermon, Finn, Kumar. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML, 2024. — arXiv:2404.14367
-- **[Key empirical]** Ahmadian, Cremer, Gallé, Fadaee, Kreutzer, Pietquin, Üstün, Hooker. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — arXiv:2402.14740
-- **[Key empirical]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Systems]** Huang, Liu, Lambert, et al. *The N+ Implementation Details of RLHF with PPO: A Case Study on TL;DR Summarization.* 2024. — arXiv:2403.17031
-- **[Related]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS, 2024. — arXiv:2405.14734
-- **[Related]** Munos et al. *Nash Learning from Human Feedback.* ICML, 2024. — arXiv:2312.00886
-- **[Deployment]** Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
+- **[Foundational]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[Foundational]** Ouyang et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Theory]** Azar, Guo, Piot, Munos, Rowland, Valko, Calandriello. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[Theory]** Rafailov, Hejna, Park, Finn. *From $r$ to $Q^\star$: Your Language Model is Secretly a Q-Function.* COLM, 2024. — [arXiv:2404.12358](https://arxiv.org/abs/2404.12358)
+- **[SOTA]** Ivison, Wang, Liu, Wu, Pyatkin, Lambert, Smith, Choi, Hajishirzi. *Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback.* NeurIPS, 2024. — [arXiv:2406.09279](https://arxiv.org/abs/2406.09279) — [DOI](https://doi.org/10.52202/079017-1154)
+- **[SOTA]** Xu, Fu, Gao, Ye, Liu, Mei, Wang, Yu, Wu. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML, 2024. — [arXiv:2404.10719](https://arxiv.org/abs/2404.10719)
+- **[Key empirical]** Tang, Guo, Zheng, Calandriello, Munos, Rowland, Richemond, Valko, Pires, Piot. *Understanding the performance gap between online and offline alignment algorithms.* 2024. — [arXiv:2405.08448](https://arxiv.org/abs/2405.08448)
+- **[Key empirical]** Tajwar, Singh, Sharma, Rafailov, Schneider, Xie, Ermon, Finn, Kumar. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML, 2024. — [arXiv:2404.14367](https://arxiv.org/abs/2404.14367)
+- **[Key empirical]** Ahmadian, Cremer, Gallé, Fadaee, Kreutzer, Pietquin, Üstün, Hooker. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740)
+- **[Key empirical]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Systems]** Huang, Liu, Lambert, et al. *The N+ Implementation Details of RLHF with PPO: A Case Study on TL;DR Summarization.* 2024. — [arXiv:2403.17031](https://arxiv.org/abs/2403.17031)
+- **[Related]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS, 2024. — [arXiv:2405.14734](https://arxiv.org/abs/2405.14734)
+- **[Related]** Munos et al. *Nash Learning from Human Feedback.* ICML, 2024. — [arXiv:2312.00886](https://arxiv.org/abs/2312.00886)
+- **[Deployment]** Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Learning-Rate Transfer Across Adapter Rank"
 topic: 13-parameter-efficient-adaptation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning-Rate Transfer Across Adapter Rank
@@ -87,6 +88,8 @@ Compounding it: the exponent that *should* appear is set by $\gamma_t$, the alig
 - **Spectral / init-aware adapters.** PiSSA (Meng et al., NeurIPS 2024) initializes $BA$ from the top singular subspace of $W_0$, which changes $\gamma_0$ from $r^{-1/2}$ to $\approx 1$ and should therefore change the correct $c$ outright. The interaction with LR transfer is untested.
 - **Automated per-layer LR.** Work on adapter-side preconditioning (LoRA-GA-style gradient alignment, and Riemannian/scale-invariant LoRA optimizers) aims to make $\eta^\ast$ rank-free by construction rather than by parametrization *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B, LoRA on all attention and MLP projections, 200M tokens of a fixed instruction mix, constant LR (no schedule), bf16, Adam $\epsilon=10^{-8}$, no weight decay. Held-out loss on 5M tokens.
@@ -99,16 +102,17 @@ Compounding it: the exponent that *should* appear is set by $\gamma_t$, the alig
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — arXiv:2402.12354
-- **[SOTA]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* Preprint, 2023. — arXiv:2312.03732
-- **[SOTA]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *The Impact of Initialization on LoRA Finetuning Dynamics.* NeurIPS, 2024. — arXiv:2406.08447
-- **[Empirical]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, Mansheej Paul, Philip Greengard, Connor Jennings, Daniel King, Sam Havens, Vitaliy Chiley, Jonathan Frankle, Cody Blakeney, John P. Cunningham. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[Empirical]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
-- **[Related]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-µP: The Unit-Scaled Maximal Update Parametrization.* Preprint, 2024. — arXiv:2407.17465
-- **[Related]** Fanxu Meng, Zhaohui Wang, Muhan Zhang. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models.* NeurIPS, 2024. — arXiv:2404.02948
-- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — [arXiv:2402.12354](https://arxiv.org/abs/2402.12354)
+- **[SOTA]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* Preprint, 2023. — [arXiv:2312.03732](https://arxiv.org/abs/2312.03732)
+- **[SOTA]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *The Impact of Initialization on LoRA Finetuning Dynamics.* NeurIPS, 2024. — [arXiv:2406.08447](https://arxiv.org/abs/2406.08447) — [DOI](https://doi.org/10.52202/079017-3715)
+- **[Empirical]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, Mansheej Paul, Philip Greengard, Connor Jennings, Daniel King, Sam Havens, Vitaliy Chiley, Jonathan Frankle, Cody Blakeney, John P. Cunningham. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Empirical]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[Related]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-µP: The Unit-Scaled Maximal Update Parametrization.* Preprint, 2024. — [arXiv:2407.17465](https://arxiv.org/abs/2407.17465)
+- **[Related]** Fanxu Meng, Zhaohui Wang, Muhan Zhang. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models.* NeurIPS, 2024. — [arXiv:2404.02948](https://arxiv.org/abs/2404.02948)
+- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

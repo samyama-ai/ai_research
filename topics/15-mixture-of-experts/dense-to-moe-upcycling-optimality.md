@@ -4,10 +4,11 @@ title: "Upcycling Dense Checkpoints Into MoE Optimally"
 topic: 15-mixture-of-experts
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Upcycling Dense Checkpoints Into MoE Optimally
@@ -90,6 +91,8 @@ Second, the decisive comparison is expensive in exactly the regime where it matt
 - **Merge-then-route.** Branch-Train-MiX descendants building experts from domain-specialized continuations rather than copies (Meta and academic groups) *(frontier — verify)*.
 - **Upcycling attention.** Extending $U$ beyond FFNs to KV heads or attention experts; reported at small scale only.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Lu et al. (2024) on *Twin-Merging: Dynamic Integration of Modular Expertise in Model Merging* ([DOI](https://doi.org/10.52202/079017-2505)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One dense source: a 1.5B-parameter transformer pretrained on 300B tokens ($C_D \approx 2.7 \times 10^{21}$ FLOPs). Budget per arm: 100B tokens ($\rho = 0.33$), five arms, ~$10^{21}$ FLOPs total per arm.
@@ -107,15 +110,17 @@ Every arm shares the LR schedule, data order, and load-balance coefficient. Arms
 
 ## 9. Key References
 
-- **[Foundational]** Komatsuzaki, Puigcerver, Lee-Thorp, Ruiz, Mustafa, Ainslie, Tay, Dehghani, Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — arXiv:2212.05055
-- **[SOTA]** Nakamura, Mizuki, Fujii, et al. *Drop-Upcycling: Training Sparse Mixture of Experts with Partial Re-initialization.* ICLR, 2025. — arXiv:2502.19261
-- **[SOTA]** He, Sun, Shen, et al. *Upcycling Large Language Models into Mixture of Experts.* NVIDIA, 2024. — arXiv:2410.07524
-- **[Counterpoint]** Doubov, Sardana, Chiley. *Sparse Upcycling: Inference Inefficient Finetuning.* 2024. — arXiv:2411.08968
-- **[Theory]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
-- **[Theory]** Ludziejewski, Krajewski, Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — arXiv:2402.07871
-- **[Related]** Sukhbaatar, Golovneva, Sharma, et al. *Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM.* 2024. — arXiv:2403.07816
-- **[Related]** Zhu, Wei, Qu, et al. *LLaMA-MoE: Building Mixture-of-Experts from LLaMA with Continual Pre-training.* EMNLP, 2024.
-- **[Systems]** Wei, Zhu, Zhao, et al. *Skywork-MoE: A Deep Dive into Training Techniques for Mixture-of-Experts Language Models.* 2024. — arXiv:2406.06563
+- **[Foundational]** Komatsuzaki, Puigcerver, Lee-Thorp, Ruiz, Mustafa, Ainslie, Tay, Dehghani, Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — [arXiv:2212.05055](https://arxiv.org/abs/2212.05055)
+- **[SOTA]** Nakamura, Mizuki, Fujii, et al. *Drop-Upcycling: Training Sparse Mixture of Experts with Partial Re-initialization.* ICLR, 2025. — [arXiv:2502.19261](https://arxiv.org/abs/2502.19261)
+- **[SOTA]** He, Sun, Shen, et al. *Upcycling Large Language Models into Mixture of Experts.* NVIDIA, 2024. — [arXiv:2410.07524](https://arxiv.org/abs/2410.07524)
+- **[Counterpoint]** Doubov, Sardana, Chiley. *Sparse Upcycling: Inference Inefficient Finetuning.* 2024. — [arXiv:2411.08968](https://arxiv.org/abs/2411.08968)
+- **[Theory]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Theory]** Ludziejewski, Krajewski, Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Related]** Sukhbaatar, Golovneva, Sharma, et al. *Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM.* 2024. — [arXiv:2403.07816](https://arxiv.org/abs/2403.07816)
+- **[Related]** Zhu, Wei, Qu, et al. *LLaMA-MoE: Building Mixture-of-Experts from LLaMA with Continual Pre-training.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.890)
+- **[Systems]** Wei, Zhu, Zhao, et al. *Skywork-MoE: A Deep Dive into Training Techniques for Mixture-of-Experts Language Models.* 2024. — [arXiv:2406.06563](https://arxiv.org/abs/2406.06563)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Zhenyi Lu, Chenghao Fan, et al.. *Twin-Merging: Dynamic Integration of Modular Expertise in Model Merging.* 2024. — [DOI](https://doi.org/10.52202/079017-2505)
 
 ## 10. Worked Example
 

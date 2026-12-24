@@ -4,10 +4,11 @@ title: "Morphological Generalization in Agglutinative Languages"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Morphological Generalization in Agglutinative Languages
@@ -96,6 +97,8 @@ Secondary: exact match over a $10^5$-cell paradigm is a heavy-tailed target. Mos
 - **Cognitive-model framing.** Corkery, Matusevych & Goldwater (ACL 2019) and Kirov & Cotterell (TACL 2018) argue over whether seq2seq models match human wug behavior — the same measurement problem, with human data as the reference. Extension to agglutinative languages is thin.
 - **Language-specific NLP groups** (Boğaziçi/METU for Turkish, Turku for Finnish, HUN-REN for Hungarian, SNU/KAIST for Korean) maintain the analyzers that make gold segmentation possible; these resources are the bottleneck asset.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shliazhko et al. (2024) on *mGPT: Few-Shot Learners Go Multilingual* ([DOI](https://doi.org/10.1162/tacl_a_00633)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does morphological generalization gap $\Delta$ shrink with pretraining scale, or is it flat?
@@ -113,23 +116,24 @@ Secondary: exact match over a $10^5$-cell paradigm is a heavy-tailed target. Mos
 
 ## 9. Key References
 
-- **[Foundational]** Jean Berko. *The Child's Learning of English Morphology.* Word, 1958. — the wug test; the protocol every novel-form evaluation descends from.
-- **[Foundational]** Kemal Oflazer. *Two-level Description of Turkish Morphology.* Literary and Linguistic Computing, 1994.
-- **[Foundational]** Ryan Cotterell, Sabrina J. Mielke, Jason Eisner, Brian Roark. *Are All Languages Equally Hard to Language-Model?* NAACL-HLT, 2018.
-- **[SOTA]** Katharina Kann, Hinrich Schütze. *MED: The LMU System for the SIGMORPHON 2016 Shared Task on Morphological Reinflection.* SIGMORPHON @ ACL, 2016.
-- **[SOTA]** Shijie Wu, Ryan Cotterell, Mans Hulden. *Applying the Transformer to Character-level Transduction.* EACL, 2021.
-- **[SOTA]** Omer Goldman, David Guriel, Reut Tsarfaty. *(Un)solving Morphological Inflection: Lemma Overlap Artificially Inflates Models' Performance.* ACL, 2022.
+- **[Foundational]** Jean Berko. *The Child's Learning of English Morphology.* Word, 1958. — the wug test; the protocol every novel-form evaluation descends from — [DOI](https://doi.org/10.1080/00437956.1958.11659661)
+- **[Foundational]** Kemal Oflazer. *Two-level Description of Turkish Morphology.* Literary and Linguistic Computing, 1994 — [DOI](https://doi.org/10.1093/llc/9.2.137)
+- **[Foundational]** Ryan Cotterell, Sabrina J. Mielke, Jason Eisner, Brian Roark. *Are All Languages Equally Hard to Language-Model?* NAACL-HLT, 2018 — [DOI](https://doi.org/10.18653/v1/n18-2085)
+- **[SOTA]** Katharina Kann, Hinrich Schütze. *MED: The LMU System for the SIGMORPHON 2016 Shared Task on Morphological Reinflection.* SIGMORPHON @ ACL, 2016 — [DOI](https://doi.org/10.18653/v1/w16-2010)
+- **[SOTA]** Shijie Wu, Ryan Cotterell, Mans Hulden. *Applying the Transformer to Character-level Transduction.* EACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.163)
+- **[SOTA]** Omer Goldman, David Guriel, Reut Tsarfaty. *(Un)solving Morphological Inflection: Lemma Overlap Artificially Inflates Models' Performance.* ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-short.96)
 - **[SOTA]** Ling Liu, Mans Hulden. *Can a Transformer Pass the Wug Test? Tuning Copying Bias in Word Inflection Tasks.* ACL (short), 2021.
-- **[Benchmark]** Jordan Kodner, Salam Khalifa, Khuyagbaatar Batsuren et al. *SIGMORPHON–UniMorph 2022 Shared Task 0: Generalization and Typologically Diverse Morphological Inflection.* SIGMORPHON, 2022.
-- **[Benchmark]** Khuyagbaatar Batsuren et al. *UniMorph 4.0: Universal Morphology.* LREC, 2022.
-- **[Benchmark]** Khuyagbaatar Batsuren, Gábor Bella, Fausto Giunchiglia. *MorphyNet: a Large Multilingual Database of Derivational and Inflectional Morphology.* SIGMORPHON, 2021.
-- **[Method]** Antonios Anastasopoulos, Graham Neubig. *Pushing the Limits of Low-Resource Morphological Inflection.* EMNLP, 2019.
-- **[Method]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020.
-- **[Method]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021.
-- **[Analysis]** Catherine Arnett, Benjamin Bergen. *Why Do Language Models Perform Worse for Morphologically Complex Languages?* COLING, 2025.
-- **[Analysis]** Hyunji Hayley Park, Katherine J. Zhang, Coleman Haley, Kenneth Steimel, Han Liu, Lane Schwartz. *Morphology Matters: A Multilingual Language Modeling Analysis.* TACL, 2021.
-- **[Analysis]** Maria Corkery, Yevgen Matusevych, Sharon Goldwater. *Are We There Yet? Encoder-Decoder Neural Networks as Cognitive Models of English Past Tense Inflection.* ACL, 2019.
-- **[Survey]** Sabrina J. Mielke, Zaid Alyafeai, Elizabeth Salesky et al. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021.
+- **[Benchmark]** Jordan Kodner, Salam Khalifa, Khuyagbaatar Batsuren et al. *SIGMORPHON–UniMorph 2022 Shared Task 0: Generalization and Typologically Diverse Morphological Inflection.* SIGMORPHON, 2022 — [DOI](https://doi.org/10.18653/v1/2022.sigmorphon-1.19)
+- **[Benchmark]** Khuyagbaatar Batsuren et al. *UniMorph 4.0: Universal Morphology.* LREC, 2022 — [arXiv:2205.03608](https://arxiv.org/abs/2205.03608)
+- **[Benchmark]** Khuyagbaatar Batsuren, Gábor Bella, Fausto Giunchiglia. *MorphyNet: a Large Multilingual Database of Derivational and Inflectional Morphology.* SIGMORPHON, 2021 — [DOI](https://doi.org/10.18653/v1/2021.sigmorphon-1.5)
+- **[Method]** Antonios Anastasopoulos, Graham Neubig. *Pushing the Limits of Low-Resource Morphological Inflection.* EMNLP, 2019 — [DOI](https://doi.org/10.18653/v1/d19-1091)
+- **[Method]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[Method]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- **[Analysis]** Catherine Arnett, Benjamin Bergen. *Why Do Language Models Perform Worse for Morphologically Complex Languages?* COLING, 2025 — [arXiv:2411.14198](https://arxiv.org/abs/2411.14198)
+- **[Analysis]** Hyunji Hayley Park, Katherine J. Zhang, Coleman Haley, Kenneth Steimel, Han Liu, Lane Schwartz. *Morphology Matters: A Multilingual Language Modeling Analysis.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00365)
+- **[Analysis]** Maria Corkery, Yevgen Matusevych, Sharon Goldwater. *Are We There Yet? Encoder-Decoder Neural Networks as Cognitive Models of English Past Tense Inflection.* ACL, 2019 — [DOI](https://doi.org/10.18653/v1/p19-1376)
+- **[Survey]** Sabrina J. Mielke, Zaid Alyafeai, Elizabeth Salesky et al. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021 — [arXiv:2112.10508](https://arxiv.org/abs/2112.10508)
+- **[SOTA]** Oleh Shliazhko, Alena Fenogenova, et al.. *mGPT: Few-Shot Learners Go Multilingual.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00633)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Editing Mixture-of-Experts Models"
 topic: 28-knowledge-editing
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Mixture-of-Experts Models
@@ -94,6 +95,8 @@ The specific obstruction is **non-identifiability of the write target compounded
 - **Shared-expert editing.** DeepSeekMoE's always-on shared expert is a routing-free write target; whether it has the capacity to hold many edits is untested. *(frontier — verify)*
 - **Benchmark work.** Adding MoE checkpoints and routing telemetry to EasyEdit-style harnesses.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is MoE editing failure caused by the write or by the router?
@@ -114,22 +117,23 @@ Report $c(e)$ and layer-wise $\delta$ for every arm. Without them the result is 
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Mor Geva, Roei Schuster, Jonathan Berant, Omer Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP 2021. — arXiv:2012.14913
-- **[SOTA]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — arXiv:2110.11309
-- **[SOTA]** Thomas Hartvigsen, Swami Sankaranarayanan, Hamid Palangi, Yoon Kim, Marzyeh Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023. — arXiv:2211.11031
-- **[SOTA]** Peng Wang et al. *WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models.* NeurIPS 2024. — arXiv:2405.14768
-- **[Architecture]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Architecture]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — arXiv:2401.06066
-- **[Architecture]** Niklas Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Architecture]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — arXiv:2101.03961
-- **[Critique]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Critique]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024. — arXiv:2401.07453
-- **[Critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — arXiv:2307.12976
-- **[Survey]** Yunzhi Yao et al. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — arXiv:2305.13172
-- **[Adjacent, often miscited]** Renzhi Wang, Piji Li. *MEMoE: Enhancing Model Editing with Mixture of Experts Adaptors.* 2024. — MoE *as editor*, dense backbone; not evidence about editing MoE models.
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Mor Geva, Roei Schuster, Jonathan Berant, Omer Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP 2021. — [arXiv:2012.14913](https://arxiv.org/abs/2012.14913) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.446)
+- **[SOTA]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[SOTA]** Thomas Hartvigsen, Swami Sankaranarayanan, Hamid Palangi, Yoon Kim, Marzyeh Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023. — [arXiv:2211.11031](https://arxiv.org/abs/2211.11031) — [DOI](https://doi.org/10.52202/075280-2079)
+- **[SOTA]** Peng Wang et al. *WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models.* NeurIPS 2024. — [arXiv:2405.14768](https://arxiv.org/abs/2405.14768) — [DOI](https://doi.org/10.52202/079017-1703)
+- **[Architecture]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Architecture]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Architecture]** Niklas Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Architecture]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Critique]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Critique]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Survey]** Yunzhi Yao et al. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[Adjacent, often miscited]** Renzhi Wang, Piji Li. *MEMoE: Enhancing Model Editing with Mixture of Experts Adaptors.* 2024. — MoE *as editor*, dense backbone; not evidence about editing MoE models — [arXiv:2405.19086](https://arxiv.org/abs/2405.19086)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

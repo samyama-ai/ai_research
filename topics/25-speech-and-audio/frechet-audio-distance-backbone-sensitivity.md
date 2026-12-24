@@ -4,10 +4,11 @@ title: "Frechet Audio Distance Sensitivity to Backbone Choice"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fréchet Audio Distance Sensitivity to Backbone Choice
@@ -114,14 +115,14 @@ Secondary number: $\rho(f)$ per backbone against MOS, to say whether any single 
 ## 9. Key References
 
 - **[Foundational]** K. Kilgour, M. Zuluaga, D. Roblek, M. Sharifi. *Fréchet Audio Distance: A Reference-Free Metric for Evaluating Music Enhancement Algorithms.* Interspeech, 2019.
-- **[Foundational]** S. Hershey et al. *CNN Architectures for Large-Scale Audio Classification.* ICASSP, 2017. — VGGish.
-- **[SOTA]** A. Gui, H. Gamper, S. Braun, D. Emmanouilidou. *Adapting Frechet Audio Distance for Generative Music Evaluation.* ICASSP, 2024. — $\mathrm{FAD}_\infty$, per-song FAD, `fadtk`.
+- **[Foundational]** S. Hershey et al. *CNN Architectures for Large-Scale Audio Classification.* ICASSP, 2017. — VGGish — [DOI](https://doi.org/10.1109/icassp.2017.7952132)
+- **[SOTA]** A. Gui, H. Gamper, S. Braun, D. Emmanouilidou. *Adapting Frechet Audio Distance for Generative Music Evaluation.* ICASSP, 2024. — $\mathrm{FAD}_\infty$, per-song FAD, `fadtk` — [DOI](https://doi.org/10.1109/icassp48485.2024.10446663)
 - **[SOTA]** M. Tailleur, J. Lee, M. Lagrange, K. Choi, L. M. Heller, K. Imoto, Y. Okamoto. *Correlation of Fréchet Audio Distance With Human Perception of Environmental Audio Is Embedding Dependent.* EUSIPCO, 2024.
-- **[Related]** M. F. Chong, D. Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR, 2020.
-- **[Related]** T. Kynkäänniemi, T. Karras, M. Aittala, T. Aila, J. Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023.
-- **[Related]** S. Jayasumana, S. Ramalingam, A. Veit, D. Glasner, A. Chakrabarti, S. Kumar. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR, 2024.
-- **[Related]** M. Bińkowski, D. J. Sutherland, M. Arbel, A. Gretton. *Demystifying MMD GANs.* ICLR, 2018.
-- **[Backbones]** Q. Kong et al. *PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition.* IEEE/ACM TASLP, 2020. · Y. Wu, K. Chen, T. Zhang, Y. Hui, T. Berg-Kirkpatrick, S. Dubnov. *Large-Scale Contrastive Language-Audio Pretraining with Feature Fusion and Keyword-to-Caption Augmentation.* ICASSP, 2023. · A. Défossez, J. Copet, G. Synnaeve, Y. Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023.
+- **[Related]** M. F. Chong, D. Forsyth. *Effectively Unbiased FID and Inception Score and Where to Find Them.* CVPR, 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.00611)
+- **[Related]** T. Kynkäänniemi, T. Karras, M. Aittala, T. Aila, J. Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023 — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[Related]** S. Jayasumana, S. Ramalingam, A. Veit, D. Glasner, A. Chakrabarti, S. Kumar. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.00889)
+- **[Related]** M. Bińkowski, D. J. Sutherland, M. Arbel, A. Gretton. *Demystifying MMD GANs.* ICLR, 2018 — [arXiv:1801.01401](https://arxiv.org/abs/1801.01401)
+- **[Backbones]** Q. Kong et al. *PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition.* IEEE/ACM TASLP, 2020. · Y. Wu, K. Chen, T. Zhang, Y. Hui, T. Berg-Kirkpatrick, S. Dubnov. *Large-Scale Contrastive Language-Audio Pretraining with Feature Fusion and Keyword-to-Caption Augmentation.* ICASSP, 2023. · A. Défossez, J. Copet, G. Synnaeve, Y. Adi. *High Fidelity Neural Audio Compression.* TMLR, 2023 — [DOI](https://doi.org/10.17023/ktz0-7c31)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Data-Constrained Optimal Model Size"
 topic: 03-training-dynamics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data-Constrained Optimal Model Size
@@ -94,6 +95,8 @@ Second obstruction: **absent ground truth on the target**. "Data-constrained" in
 - **Inference-aware allocation.** Sardana et al. (ICML 2024, arXiv:2401.00448) shift $N^\star$ down by folding in serving cost; this compounds with the data constraint and the two corrections have not been fitted jointly.
 - **Downstream-metric scaling laws** (Gadre et al. line) — the route to replacing loss as the decision variable.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does $R_D^\star$ depend on model size?
@@ -108,18 +111,19 @@ If $\Delta > 0.20$ with bootstrap CI excluding zero, $R^\star$ is size-dependent
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[SOTA]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** Xue, Fu, Zheng, et al. *To Repeat or Not To Repeat: Insights from Scaling LLM under Token-Crisis.* NeurIPS 2023. — arXiv:2305.13230
-- Hernandez, Brown, Conerly, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* Anthropic, 2022. — arXiv:2205.10487
-- Sorscher, Geirhos, Shekhar, Ganguli, Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022. — arXiv:2206.14486
-- Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- Gadre, Smyrnis, Shankar, et al. *Language models scale reliably with over-training and on downstream tasks.* 2024. — arXiv:2403.08540
-- Sardana, Portes, Doubov, Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — arXiv:2401.00448
-- Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Survey]** Villalobos, Ho, Sevilla, Besiroglu, Heim, Hobbhahn. *Will we run out of data? Limits of LLM scaling based on human-generated data.* ICML 2024. — arXiv:2211.04325
-- Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR 2024.
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Xue, Fu, Zheng, et al. *To Repeat or Not To Repeat: Insights from Scaling LLM under Token-Crisis.* NeurIPS 2023. — [arXiv:2305.13230](https://arxiv.org/abs/2305.13230) — [DOI](https://doi.org/10.52202/075280-2590)
+- Hernandez, Brown, Conerly, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* Anthropic, 2022. — [arXiv:2205.10487](https://arxiv.org/abs/2205.10487)
+- Sorscher, Geirhos, Shekhar, Ganguli, Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- Gadre, Smyrnis, Shankar, et al. *Language models scale reliably with over-training and on downstream tasks.* 2024. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- Sardana, Portes, Doubov, Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Survey]** Villalobos, Ho, Sevilla, Besiroglu, Heim, Hobbhahn. *Will we run out of data? Limits of LLM scaling based on human-generated data.* ICML 2024. — [arXiv:2211.04325](https://arxiv.org/abs/2211.04325)
+- Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

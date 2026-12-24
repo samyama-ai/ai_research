@@ -4,10 +4,11 @@ title: "All-to-All Communication Lower Bound for MoE"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # All-to-All Communication Lower Bound for MoE
@@ -89,6 +90,8 @@ Secondary: the measurement is confounded. Step-time share mixes bytes, fabric co
 - **Expert migration vs token movement** — dynamic shadowing (FasterMoE) and data-centric variants; the crossover condition $sdBk/E$ vs $w$ is understood arithmetically but not exploited adaptively at scale.
 - **Inference-side disaggregation** — prefill/decode split with expert-parallel decode at very large $P$ (DeepSeek's inference stack); decode has tiny $B$, so latency $\alpha$ dominates over bandwidth $\beta$ and the bound question changes character entirely.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is deployed MoE all-to-all within a constant factor of the offline optimum, or asymptotically off?
@@ -106,20 +109,21 @@ Secondary: the measurement is confounded. Step-time share mixes bytes, fabric co
 
 ## 9. Key References
 
-- **[Foundational]** Jia-Wei Hong, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981.
-- **[Foundational]** Dror Irony, Sivan Toledo, Alexander Tiskin. *Communication lower bounds for distributed-memory matrix multiplication.* Journal of Parallel and Distributed Computing, 2004.
-- **[Foundational]** Grey Ballard, James Demmel, Olga Holtz, Oded Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM J. Matrix Anal. Appl., 2011.
-- **[Foundational]** Jehoshua Bruck, Ching-Tien Ho, Shlomo Kipnis, Eli Upfal, Derrick Weathersby. *Efficient Algorithms for All-to-All Communications in Multiport Message-Passing Systems.* IEEE Trans. Parallel and Distributed Systems, 1997.
-- **[Foundational]** Dmitry Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Samyam Rajbhandari et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — arXiv:2201.05596
-- **[SOTA]** Jiaao He et al. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022.
-- **[SOTA]** Chang Hwang et al. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — arXiv:2206.03382
-- **[SOTA]** Trevor Gale, Deepak Narayanan, Cliff Young, Matei Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — arXiv:2211.15841
-- **[SOTA]** Jiamin Li et al. *Accelerating Distributed MoE Training and Inference with Lina.* USENIX ATC, 2023.
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Survey]** Jakub Krajewski et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — arXiv:2402.07871
-- **[Survey]** Ernie Chan, Marcel Heimlich, Avi Purkayastha, Robert van de Geijn. *Collective communication: theory, practice, and experience.* Concurrency and Computation: Practice and Experience, 2007.
+- **[Foundational]** Jia-Wei Hong, H. T. Kung. *I/O Complexity: The Red-Blue Pebble Game.* STOC, 1981 — [DOI](https://doi.org/10.1145/800076.802486)
+- **[Foundational]** Dror Irony, Sivan Toledo, Alexander Tiskin. *Communication lower bounds for distributed-memory matrix multiplication.* Journal of Parallel and Distributed Computing, 2004 — [DOI](https://doi.org/10.1016/j.jpdc.2004.03.021)
+- **[Foundational]** Grey Ballard, James Demmel, Olga Holtz, Oded Schwartz. *Minimizing Communication in Numerical Linear Algebra.* SIAM J. Matrix Anal. Appl., 2011 — [DOI](https://doi.org/10.1137/090769156)
+- **[Foundational]** Jehoshua Bruck, Ching-Tien Ho, Shlomo Kipnis, Eli Upfal, Derrick Weathersby. *Efficient Algorithms for All-to-All Communications in Multiport Message-Passing Systems.* IEEE Trans. Parallel and Distributed Systems, 1997 — [DOI](https://doi.org/10.1109/71.642949)
+- **[Foundational]** Dmitry Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Samyam Rajbhandari et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — [arXiv:2201.05596](https://arxiv.org/abs/2201.05596)
+- **[SOTA]** Jiaao He et al. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022 — [DOI](https://doi.org/10.1145/3503221.3508418)
+- **[SOTA]** Chang Hwang et al. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — [arXiv:2206.03382](https://arxiv.org/abs/2206.03382)
+- **[SOTA]** Trevor Gale, Deepak Narayanan, Cliff Young, Matei Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[SOTA]** Jiamin Li et al. *Accelerating Distributed MoE Training and Inference with Lina.* USENIX ATC, 2023 — [arXiv:2210.17223](https://arxiv.org/abs/2210.17223)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Survey]** Jakub Krajewski et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Survey]** Ernie Chan, Marcel Heimlich, Avi Purkayastha, Robert van de Geijn. *Collective communication: theory, practice, and experience.* Concurrency and Computation: Practice and Experience, 2007 — [DOI](https://doi.org/10.1002/cpe.1206)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

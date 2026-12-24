@@ -4,10 +4,11 @@ title: "Batch-Size Invariance of Model Outputs"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Batch-Size Invariance of Model Outputs
@@ -91,6 +92,8 @@ Second obstruction: **confounded measurement**. Batch size in a live server co-v
 - Numerical-reproducibility groups (descendants of the ReproBLAS line, Demmel et al.): reproducible reductions with bounded cost; not yet fused into attention kernels.
 - Evaluation-reliability work quantifying run-to-run variance in LLM benchmarks and calling for repeat-count reporting; largely descriptive so far.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** How much throughput does bitwise batch invariance cost, and does it change any benchmark conclusion?
@@ -106,16 +109,17 @@ Second obstruction: **confounded measurement**. Batch size in a live server co-v
 
 ## 9. Key References
 
-- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, September 2025.
-- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993.
-- **[Foundational]** James Demmel and Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013.
+- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, September 2025 — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993 — [DOI](https://doi.org/10.1137/0914050)
+- **[Foundational]** James Demmel and Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013 — [DOI](https://doi.org/10.1109/arith.2013.9)
 - **[Foundational]** Nathan Whitehead and Alex Fit-Florea. *Precision & Performance: Floating Point and IEEE 754 Compliance for NVIDIA GPUs.* NVIDIA technical whitepaper, 2011.
-- **[Systems]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Systems]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024.
-- **[Systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[Systems]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024.
+- **[Systems]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Systems]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024 — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[Systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[Systems]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2000)
 - **[Empirical]** Berk Atil, Alexa Chittams, Liseng Fu, Ferhan Ture, Lixinyu Xu, Breck Baldwin. *LLM Stability: A Detailed Analysis with Some Surprises.* 2024.
-- **[Empirical]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
+- **[Empirical]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

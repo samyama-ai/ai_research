@@ -4,10 +4,11 @@ title: "Definition of Edit Locality Metric"
 topic: 28-knowledge-editing
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Definition of Edit Locality Metric
@@ -100,6 +101,8 @@ Compute is *not* the obstruction here — the deciding experiments fit on a sing
 - **Distributional locality.** KL/perplexity over a general corpus rather than curated prompts, used as a collapse detector after the ROME-collapse results. Calibration remains unaddressed.
 - **Tooling.** EasyEdit (Zhejiang University NLP group) is the de facto harness and its metric choices are becoming the field default by inertia rather than by argument. *(frontier — verify)* Whether EasyEdit v2+ has changed its locality definition should be checked against the current repo.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhang et al. (2025) on *A Survey on the Memory Mechanism of Large Language Model-based Agents* ([DOI](https://doi.org/10.1145/3748302)).
+
 ## 8. Concrete Next Experiment
 
 **Rank-stability of locality metrics.**
@@ -114,19 +117,21 @@ Cost: roughly 200–400 GPU-hours on A100s.
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[Foundational]** Nicola De Cao, Wilker Aziz, Ivan Titov. *Editing Factual Knowledge in Language Models.* EMNLP 2021. — arXiv:2104.08164
-- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — arXiv:2110.11309
-- **[SOTA / metric critique]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* ACL Findings 2023. — arXiv:2305.17553
-- **[SOTA / metric critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — arXiv:2307.12976
-- **[SOTA]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP 2023. — arXiv:2305.14795
-- **[SOTA]** Jia-Chen Gu, Hao-Xiang Xu, Jun-Yu Ma, Pan Lu, Zhen-Hua Ling, Kai-Wei Chang, Nanyun Peng. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP 2024. — arXiv:2401.04700
-- **[SOTA]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* ACL Findings 2024. — arXiv:2401.07453
-- **[Analysis]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Evaluation]** Domenic Rosati, Robie Gonzales, Jinkun Chen, Xuemin Yu, Yahya Kayani, Frank Rudzicz, Hassan Sajjad. *Long-form evaluation of model editing.* NAACL 2024. — arXiv:2402.09394
-- **[Survey]** Song Wang, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024. — arXiv:2310.16218
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — arXiv:2305.13172
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[Foundational]** Nicola De Cao, Wilker Aziz, Ivan Titov. *Editing Factual Knowledge in Language Models.* EMNLP 2021. — [arXiv:2104.08164](https://arxiv.org/abs/2104.08164) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.522)
+- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[SOTA / metric critique]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* ACL Findings 2023. — [arXiv:2305.17553](https://arxiv.org/abs/2305.17553) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[SOTA / metric critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[SOTA]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP 2023. — [arXiv:2305.14795](https://arxiv.org/abs/2305.14795) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[SOTA]** Jia-Chen Gu, Hao-Xiang Xu, Jun-Yu Ma, Pan Lu, Zhen-Hua Ling, Kai-Wei Chang, Nanyun Peng. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP 2024. — [arXiv:2401.04700](https://arxiv.org/abs/2401.04700) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.934)
+- **[SOTA]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* ACL Findings 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Analysis]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Evaluation]** Domenic Rosati, Robie Gonzales, Jinkun Chen, Xuemin Yu, Yahya Kayani, Frank Rudzicz, Hassan Sajjad. *Long-form evaluation of model editing.* NAACL 2024. — [arXiv:2402.09394](https://arxiv.org/abs/2402.09394)
+- **[Survey]** Song Wang, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024. — [arXiv:2310.16218](https://arxiv.org/abs/2310.16218) — [DOI](https://doi.org/10.1145/3698590)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Zeyu Zhang, Quanyu Dai, et al.. *A Survey on the Memory Mechanism of Large Language Model-based Agents.* 2025. — [DOI](https://doi.org/10.1145/3748302)
 
 ## 10. Worked Example
 

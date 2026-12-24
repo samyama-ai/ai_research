@@ -4,10 +4,11 @@ title: "Distillation of Chain-of-Thought Reasoning"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation of Chain-of-Thought Reasoning
@@ -95,6 +96,8 @@ Secondary: AIME-style evals are 30 items, so a 1-item swing is 3.3 points and co
 - **Trace compression / latent CoT** — distilling System 2 into System 1 (Yu et al., Meta 2024); training students to skip explicit tokens, which directly attacks the $\bar{m}$ inflation that eats the parameter savings.
 - **Faithfulness auditing of distilled students** — Anthropic and academic groups extending Lanham-style perturbation tests to distilled reasoners *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed base model and fixed training tokens, how much of distilled reasoning gain is procedure transfer versus format adaptation?
@@ -113,22 +116,23 @@ Secondary: AIME-style evals are 30 items, so a 1-item swing is 3.3 points and co
 
 ## 9. Key References
 
-- **[Foundational]** Zelikman, Wu, Mu, Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — arXiv:2203.14465
-- **[Foundational]** Kim, Rush. *Sequence-Level Knowledge Distillation.* EMNLP 2016. — arXiv:1606.07947
-- **[Foundational]** Hsieh et al. *Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes.* Findings of ACL 2023. — arXiv:2305.02301
-- **[Foundational]** Magister, Mallinson, Adamek, Malmi, Severyn. *Teaching Small Language Models to Reason.* ACL 2023. — arXiv:2212.08410
-- **[Foundational]** Ho, Schmid, Yun. *Large Language Models Are Reasoning Teachers.* ACL 2023. — arXiv:2212.10071
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — arXiv:2501.12948
-- **[SOTA]** Muennighoff et al. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[SOTA]** Ye et al. *LIMO: Less Is More for Reasoning.* 2025. — arXiv:2502.03387
-- **[SOTA]** Agarwal et al. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR 2024. — arXiv:2306.13649
-- **[SOTA]** Gu, Dong, Wei, Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR 2024. — arXiv:2306.08543
-- **[Method]** Fu, Peng, Ou, Sabharwal, Khot. *Specializing Smaller Language Models towards Multi-Step Reasoning.* ICML 2023. — arXiv:2301.12726
-- **[Measurement]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think.* NeurIPS 2023. — arXiv:2305.04388
-- **[Measurement]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* 2023. — arXiv:2307.13702
-- **[Theory]** Feng et al. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS 2023. — arXiv:2305.15408
-- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — arXiv:2402.12875
-- **[Capacity gap]** Mirzadeh et al. *Improved Knowledge Distillation via Teacher Assistant.* AAAI 2020. — arXiv:1902.03393
+- **[Foundational]** Zelikman, Wu, Mu, Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[Foundational]** Kim, Rush. *Sequence-Level Knowledge Distillation.* EMNLP 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Foundational]** Hsieh et al. *Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes.* Findings of ACL 2023. — [arXiv:2305.02301](https://arxiv.org/abs/2305.02301)
+- **[Foundational]** Magister, Mallinson, Adamek, Malmi, Severyn. *Teaching Small Language Models to Reason.* ACL 2023. — [arXiv:2212.08410](https://arxiv.org/abs/2212.08410)
+- **[Foundational]** Ho, Schmid, Yun. *Large Language Models Are Reasoning Teachers.* ACL 2023. — [arXiv:2212.10071](https://arxiv.org/abs/2212.10071) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.830)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Muennighoff et al. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[SOTA]** Ye et al. *LIMO: Less Is More for Reasoning.* 2025. — [arXiv:2502.03387](https://arxiv.org/abs/2502.03387)
+- **[SOTA]** Agarwal et al. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[SOTA]** Gu, Dong, Wei, Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[Method]** Fu, Peng, Ou, Sabharwal, Khot. *Specializing Smaller Language Models towards Multi-Step Reasoning.* ICML 2023. — [arXiv:2301.12726](https://arxiv.org/abs/2301.12726)
+- **[Measurement]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think.* NeurIPS 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Measurement]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Theory]** Feng et al. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS 2023. — [arXiv:2305.15408](https://arxiv.org/abs/2305.15408) — [DOI](https://doi.org/10.52202/075280-3100)
+- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Capacity gap]** Mirzadeh et al. *Improved Knowledge Distillation via Teacher Assistant.* AAAI 2020. — [arXiv:1902.03393](https://arxiv.org/abs/1902.03393) — [DOI](https://doi.org/10.1609/aaai.v34i04.5963)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

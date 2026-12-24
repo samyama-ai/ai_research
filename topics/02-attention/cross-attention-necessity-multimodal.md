@@ -4,10 +4,11 @@ title: "Cross-Attention Necessity in Multimodal Fusion"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Attention Necessity in Multimodal Fusion
@@ -102,6 +103,8 @@ the gated form of Flamingo ($\alpha$ initialized to 0).
 - **Cross-attention revival for long context.** Llama-3.2-Vision and video models retain cross-attention specifically because $N_v$ grows with frames — the efficiency argument, not the accuracy argument.
 - **Token compression as the real variable.** Q-Former, Perceiver Resampler, and pruning methods (visual-token dropping) suggest the fusion-type question partly dissolves into "how many modality tokens does the backbone need to see?"
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks* ([DOI](https://doi.org/10.1109/cvpr52733.2024.02283)); and Xiang et al. (2024) on *MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00913)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two arms, LM widths giving 160M / 700M / 3B non-embedding parameters, trained on an identical 30B-token interleaved image-text mix, ViT-L/14 encoder shared and identical across arms.
@@ -114,15 +117,17 @@ the gated form of Flamingo ($\alpha$ initialized to 0).
 
 ## 9. Key References
 
-- **[Foundational]** Jaegle, Gimpel, Brock, Zisserman, Vinyals, Carreira. *Perceiver: General Perception with Iterative Attention.* ICML 2021. — arXiv:2103.03206
-- **[Foundational]** Nagrani, Yang, Arnab, Jansen, Schmid, Sun. *Attention Bottlenecks for Multimodal Fusion.* NeurIPS 2021. — arXiv:2107.00135
-- **[Foundational]** Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS 2022. — arXiv:2204.14198
-- **[SOTA / key ablation]** Laurençon, Tronchon, Cord, Sanh. *What matters when building vision-language models?* NeurIPS Datasets & Benchmarks 2024. — arXiv:2405.02246
-- **[SOTA]** Li, Li, Savarese, Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML 2023. — arXiv:2301.12597
-- **[SOTA]** Liu, Li, Li, Lee. *Improved Baselines with Visual Instruction Tuning.* CVPR 2024. — arXiv:2310.03744
-- **[SOTA]** Chameleon Team (FAIR). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
-- **[Robustness]** Ma, Xu, Wang, Wang, Zhang, Sun. *Are Multimodal Transformers Robust to Missing Modality?* CVPR 2022.
-- **[Survey]** Xu, Zhu, Clifton. *Multimodal Learning with Transformers: A Survey.* IEEE TPAMI, 2023. — arXiv:2206.06488
+- **[Foundational]** Jaegle, Gimpel, Brock, Zisserman, Vinyals, Carreira. *Perceiver: General Perception with Iterative Attention.* ICML 2021. — [arXiv:2103.03206](https://arxiv.org/abs/2103.03206)
+- **[Foundational]** Nagrani, Yang, Arnab, Jansen, Schmid, Sun. *Attention Bottlenecks for Multimodal Fusion.* NeurIPS 2021. — [arXiv:2107.00135](https://arxiv.org/abs/2107.00135)
+- **[Foundational]** Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[SOTA / key ablation]** Laurençon, Tronchon, Cord, Sanh. *What matters when building vision-language models?* NeurIPS Datasets & Benchmarks 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[SOTA]** Li, Li, Savarese, Hoi. *BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models.* ICML 2023. — [arXiv:2301.12597](https://arxiv.org/abs/2301.12597)
+- **[SOTA]** Liu, Li, Li, Lee. *Improved Baselines with Visual Instruction Tuning.* CVPR 2024. — [arXiv:2310.03744](https://arxiv.org/abs/2310.03744) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02484)
+- **[SOTA]** Chameleon Team (FAIR). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[Robustness]** Ma, Xu, Wang, Wang, Zhang, Sun. *Are Multimodal Transformers Robust to Missing Modality?* CVPR 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.01764)
+- **[Survey]** Xu, Zhu, Clifton. *Multimodal Learning with Transformers: A Survey.* IEEE TPAMI, 2023. — [arXiv:2206.06488](https://arxiv.org/abs/2206.06488) — [DOI](https://doi.org/10.1109/tpami.2023.3275156)
+- **[SOTA]** Zhe Chen, Jiannan Wu, et al.. *Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.02283)
+- **[SOTA]** Yue Xiang, Yuansheng Ni, et al.. *MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00913)
 
 ## 10. Worked Example
 

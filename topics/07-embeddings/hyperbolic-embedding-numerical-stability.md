@@ -4,10 +4,11 @@ title: "Numerical Stability Limits of Hyperbolic Embeddings"
 topic: 07-embeddings
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Numerical Stability Limits of Hyperbolic Embeddings
@@ -89,6 +90,8 @@ Second obstruction: **cost asymmetry**. The fix is known — more bits — but 1
 - **Curvature learning and mixed-curvature products** as an implicit numerical fix: learning small $|c|$ shrinks the working radius. Whether this is a geometry gain or a precision workaround is unresolved. *(frontier — verify)*
 - **Hyperbolic components inside large pretrained models** (hierarchy-aware retrieval heads, hyperbolic attention). Reported gains are small and, so far, not precision-ablated. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mettes et al. (2024) on *Hyperbolic Deep Learning in Computer Vision: A Survey* ([DOI](https://doi.org/10.1007/s11263-024-02043-5)); and Yang et al. (2025) on *Hyperbolic Fine-Tuning for Large Language Models* ([DOI](https://doi.org/10.52202/085713-0992)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At what hierarchy depth does float64 hyperbolic training start losing accuracy to arithmetic rather than to optimization?
@@ -107,18 +110,20 @@ Second obstruction: **cost asymmetry**. The fix is known — more bits — but 1
 
 ## 9. Key References
 
-- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Poincaré Embeddings for Learning Hierarchical Representations.* NeurIPS, 2017. — arXiv:1705.08039
-- **[Foundational]** Rik Sarkar. *Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane.* Graph Drawing (GD), 2011.
-- **[SOTA — theory]** Frederic Sala, Christopher De Sa, Albert Gu, Christopher Ré. *Representation Tradeoffs for Hyperbolic Embeddings.* ICML, 2018. — arXiv:1804.03329
+- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Poincaré Embeddings for Learning Hierarchical Representations.* NeurIPS, 2017. — [arXiv:1705.08039](https://arxiv.org/abs/1705.08039)
+- **[Foundational]** Rik Sarkar. *Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane.* Graph Drawing (GD), 2011 — [DOI](https://doi.org/10.1007/978-3-642-25878-7_34)
+- **[SOTA — theory]** Frederic Sala, Christopher De Sa, Albert Gu, Christopher Ré. *Representation Tradeoffs for Hyperbolic Embeddings.* ICML, 2018. — [arXiv:1804.03329](https://arxiv.org/abs/1804.03329)
 - **[SOTA — exact arithmetic]** Tao Yu, Christopher De Sa. *Numerically Accurate Hyperbolic Embeddings Using Tiling-Based Models.* NeurIPS, 2019.
 - **[SOTA — precision]** Tao Yu, Christopher De Sa. *Representing Hyperbolic Space Accurately using Multi-Component Floats.* NeurIPS, 2021.
-- **[SOTA — stability analysis]** Gal Mishne, Zhengchao Wan, Yusu Wang, Sheng Yang. *The Numerical Stability of Hyperbolic Representation Learning.* ICML, 2023. — arXiv:2211.00181
-- **[Method]** Maximilian Nickel, Douwe Kiela. *Learning Continuous Hierarchies in the Lorentz Model of Hyperbolic Geometry.* ICML, 2018. — arXiv:1806.03417
-- **[Method]** Octavian-Eugen Ganea, Gary Bécigneul, Thomas Hofmann. *Hyperbolic Neural Networks.* NeurIPS, 2018. — arXiv:1805.09112
-- **[Method]** Ines Chami, Rex Ying, Christopher Ré, Jure Leskovec. *Hyperbolic Graph Convolutional Neural Networks.* NeurIPS, 2019. — arXiv:1910.12933
-- **[Evidence of confound]** Yunhui Guo, Xudong Wang, Yubei Chen, Stella X. Yu. *Clipped Hyperbolic Classifiers Are Super-Hyperbolic Classifiers.* CVPR, 2022.
-- **[Method]** Weize Chen, Xu Han, Yankai Lin, Hexu Zhao, Zhiyuan Liu, Peng Li, Maosong Sun, Jie Zhou. *Fully Hyperbolic Neural Networks.* ACL, 2022.
-- **[Survey]** Wenjie Peng, Tobias Varanka, Abdelrahman Mostafa, Henglin Shi, Guoying Zhao. *Hyperbolic Deep Neural Networks: A Survey.* IEEE TPAMI, 2022.
+- **[SOTA — stability analysis]** Gal Mishne, Zhengchao Wan, Yusu Wang, Sheng Yang. *The Numerical Stability of Hyperbolic Representation Learning.* ICML, 2023. — [arXiv:2211.00181](https://arxiv.org/abs/2211.00181)
+- **[Method]** Maximilian Nickel, Douwe Kiela. *Learning Continuous Hierarchies in the Lorentz Model of Hyperbolic Geometry.* ICML, 2018. — [arXiv:1806.03417](https://arxiv.org/abs/1806.03417)
+- **[Method]** Octavian-Eugen Ganea, Gary Bécigneul, Thomas Hofmann. *Hyperbolic Neural Networks.* NeurIPS, 2018. — [arXiv:1805.09112](https://arxiv.org/abs/1805.09112)
+- **[Method]** Ines Chami, Rex Ying, Christopher Ré, Jure Leskovec. *Hyperbolic Graph Convolutional Neural Networks.* NeurIPS, 2019. — [arXiv:1910.12933](https://arxiv.org/abs/1910.12933)
+- **[Evidence of confound]** Yunhui Guo, Xudong Wang, Yubei Chen, Stella X. Yu. *Clipped Hyperbolic Classifiers Are Super-Hyperbolic Classifiers.* CVPR, 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.00010)
+- **[Method]** Weize Chen, Xu Han, Yankai Lin, Hexu Zhao, Zhiyuan Liu, Peng Li, Maosong Sun, Jie Zhou. *Fully Hyperbolic Neural Networks.* ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.389)
+- **[Survey]** Wenjie Peng, Tobias Varanka, Abdelrahman Mostafa, Henglin Shi, Guoying Zhao. *Hyperbolic Deep Neural Networks: A Survey.* IEEE TPAMI, 2022 — [DOI](https://doi.org/10.1109/tpami.2021.3136921)
+- **[SOTA]** Pascal Mettes, Mina Ghadimi Atigh, et al.. *Hyperbolic Deep Learning in Computer Vision: A Survey.* 2024. — [DOI](https://doi.org/10.1007/s11263-024-02043-5)
+- **[SOTA]** Menglin Yang, Ram B, et al.. *Hyperbolic Fine-Tuning for Large Language Models.* 2025. — [DOI](https://doi.org/10.52202/085713-0992)
 
 ## 10. Worked Example
 

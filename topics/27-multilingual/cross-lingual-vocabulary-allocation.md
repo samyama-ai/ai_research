@@ -4,10 +4,11 @@ title: "Compute-Optimal Vocabulary Allocation Across Languages"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Vocabulary Allocation Across Languages
@@ -103,6 +104,8 @@ where $\mathcal{L}_\ell^{\mathrm{mono}}$ is a monolingual model trained at compu
 - **Post-hoc vocabulary transplantation** — adapting an English-centric model's tokenizer to a new language with embedding initialization from the old vocabulary; widely used in regional-LLM projects (Indic, African, Southeast Asian consortia). Practically effective, theoretically unprincipled.
 - **Tokenizer-free pricing/fairness auditing** following Ahia et al., now with per-language cost disclosures in some model cards *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Raiaan et al. (2024) on *A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges* ([DOI](https://doi.org/10.1109/access.2024.3365742)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does equalizing marginal loss reduction across languages beat temperature-sampled allocation at fixed compute?
@@ -114,22 +117,24 @@ where $\mathcal{L}_\ell^{\mathrm{mono}}$ is a monolingual model trained at compu
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo, John Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP 2018 (demo). — arXiv:1808.06226
-- **[Foundational]** Alexis Conneau, Guillaume Lample. *Cross-lingual Language Model Pretraining.* NeurIPS 2019. — arXiv:1901.07291
-- **[Foundational]** Alexis Conneau et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — arXiv:2407.13623
-- **[SOTA]** Davis Liang et al. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP 2023. — arXiv:2301.10472
-- **[SOTA]** Bo Zheng, Li Dong, Shaohan Huang, Saksham Singhal, Wanxiang Che, Ting Liu, Xia Song, Furu Wei. *Allocating Large Vocabulary Capacity for Cross-lingual Language Model Pre-training.* EMNLP 2021.
-- Hyung Won Chung, Dan Garrette, Kiat Chuan Tan, Jason Riesa. *Improving Multilingual Models with Language-Clustered Vocabularies.* EMNLP 2020.
-- Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — arXiv:2305.15425
-- Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023. — arXiv:2305.13707
-- Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL 2021. — arXiv:2012.15613
-- Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL 2024. — arXiv:2403.06265
-- Tomasz Limisiewicz, Terra Blevins, Hila Gonen, Orevaoghene Ahia, Luke Zettlemoyer. *MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling.* ACL 2024. — arXiv:2403.10691
-- Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — arXiv:2310.08754
-- Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Survey]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a token-free future with pre-trained byte-to-byte models.* TACL 2022. — arXiv:2105.13626
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo, John Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP 2018 (demo). — [arXiv:1808.06226](https://arxiv.org/abs/1808.06226) — [DOI](https://doi.org/10.18653/v1/d18-2012)
+- **[Foundational]** Alexis Conneau, Guillaume Lample. *Cross-lingual Language Model Pretraining.* NeurIPS 2019. — [arXiv:1901.07291](https://arxiv.org/abs/1901.07291)
+- **[Foundational]** Alexis Conneau et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[SOTA]** Davis Liang et al. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP 2023. — [arXiv:2301.10472](https://arxiv.org/abs/2301.10472) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.813)
+- **[SOTA]** Bo Zheng, Li Dong, Shaohan Huang, Saksham Singhal, Wanxiang Che, Ting Liu, Xia Song, Furu Wei. *Allocating Large Vocabulary Capacity for Cross-lingual Language Model Pre-training.* EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.257)
+- Hyung Won Chung, Dan Garrette, Kiat Chuan Tan, Jason Riesa. *Improving Multilingual Models with Language-Clustered Vocabularies.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.367)
+- Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL 2021. — [arXiv:2012.15613](https://arxiv.org/abs/2012.15613) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL 2024. — [arXiv:2403.06265](https://arxiv.org/abs/2403.06265) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- Tomasz Limisiewicz, Terra Blevins, Hila Gonen, Orevaoghene Ahia, Luke Zettlemoyer. *MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling.* ACL 2024. — [arXiv:2403.10691](https://arxiv.org/abs/2403.10691) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.804)
+- Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Survey]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a token-free future with pre-trained byte-to-byte models.* TACL 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Mohaimenul Azam Khan Raiaan, Md. Saddam Hossain Mukta, et al.. *A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges.* 2024. — [DOI](https://doi.org/10.1109/access.2024.3365742)
 
 ## 10. Worked Example
 

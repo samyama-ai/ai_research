@@ -4,10 +4,11 @@ title: "Audio-Text Alignment Bottleneck in Speech LLMs"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Audio-Text Alignment Bottleneck in Speech LLMs
@@ -96,6 +97,8 @@ Third: **non-identifiability of soft tokens.** $Z$ lives in a continuous space w
 - **Description-based alignment** — DeSTA-family work that trains on LLM-authored descriptions of audio rather than transcripts, to avoid ASR-shaped adapters. *(frontier — verify.)*
 - **Groups:** Meta AI (SpiRit-LM, TWIST lineage), Kyutai (Moshi), Alibaba Qwen team, Tsinghua/Zhipu, NTU Taiwan (Dynamic-SUPERB), MIT/CMU (LTU lineage), Hebrew University (scaling analyses).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *MM-LLMs: Recent Advances in MultiModal Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.findings-acl.738)); and Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)).
+
 ## 8. Concrete Next Experiment
 
 **The transcript-oracle control grid.**
@@ -107,22 +110,24 @@ Third: **non-identifiability of soft tokens.** $Z$ lives in a continuous space w
 
 ## 9. Key References
 
-- **[Foundational]** Lakhotia, Kharitonov, Hsu, et al. *On Generative Spoken Language Modeling from Raw Audio.* TACL, 2021.
-- **[Foundational]** Hsu, Bolte, Tsai, Lakhotia, Salakhutdinov, Mohamed. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP, 2021.
-- **[Foundational]** Radford, Kim, Xu, Brockman, McLeavey, Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023.
-- **[Foundational]** Liang, Zhang, Kwon, Yeung, Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022.
+- **[Foundational]** Lakhotia, Kharitonov, Hsu, et al. *On Generative Spoken Language Modeling from Raw Audio.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00430)
+- **[Foundational]** Hsu, Bolte, Tsai, Lakhotia, Salakhutdinov, Mohamed. *HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units.* IEEE/ACM TASLP, 2021 — [DOI](https://doi.org/10.1109/taslp.2021.3122291)
+- **[Foundational]** Radford, Kim, Xu, Brockman, McLeavey, Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023 — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[Foundational]** Liang, Zhang, Kwon, Yeung, Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022 — [arXiv:2203.02053](https://arxiv.org/abs/2203.02053)
 - **[SOTA]** Hassid, Remez, Nguyen, et al. *Textually Pretrained Speech Language Models (TWIST).* NeurIPS, 2023.
-- **[SOTA]** Rubenstein, Asawaroengchai, Nguyen, et al. *AudioPaLM: A Large Language Model That Can Speak and Listen.* 2023.
-- **[SOTA]** Tang, Yu, Sun, et al. *SALMONN: Towards Generic Hearing Abilities for Large Language Models.* ICLR, 2024.
+- **[SOTA]** Rubenstein, Asawaroengchai, Nguyen, et al. *AudioPaLM: A Large Language Model That Can Speak and Listen.* 2023 — [arXiv:2306.12925](https://arxiv.org/abs/2306.12925)
+- **[SOTA]** Tang, Yu, Sun, et al. *SALMONN: Towards Generic Hearing Abilities for Large Language Models.* ICLR, 2024 — [arXiv:2310.13289](https://arxiv.org/abs/2310.13289)
 - **[SOTA]** Gong, Liu, Karlinsky, Glass. *Listen, Think, and Understand (LTU).* ICLR, 2024.
-- **[SOTA]** Chu, Xu, Yang, et al. *Qwen2-Audio Technical Report.* 2024.
-- **[SOTA]** Ma, Yang, Gao, et al. *An Embarrassingly Simple Approach for LLM with Strong ASR Capacity.* 2024.
-- **[SOTA]** Défossez, Mazaré, Orsini, et al. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* Kyutai, 2024.
+- **[SOTA]** Chu, Xu, Yang, et al. *Qwen2-Audio Technical Report.* 2024 — [arXiv:2407.10759](https://arxiv.org/abs/2407.10759)
+- **[SOTA]** Ma, Yang, Gao, et al. *An Embarrassingly Simple Approach for LLM with Strong ASR Capacity.* 2024 — [arXiv:2402.08846](https://arxiv.org/abs/2402.08846)
+- **[SOTA]** Défossez, Mazaré, Orsini, et al. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* Kyutai, 2024 — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
 - **[SOTA]** Nguyen, Muller, Yu, et al. *SpiRit-LM: Interleaved Spoken and Written Language Model.* TACL, 2025.
-- **[Benchmark]** Sakshi, Tyagi, Kumar, et al. *MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark.* ICLR, 2025.
-- **[Benchmark]** Yang, Xu, Hu, et al. *AIR-Bench: Benchmarking Large Audio-Language Models via Generative Comprehension.* ACL, 2024.
-- **[Benchmark]** Huang, Lu, Wang, et al. *Dynamic-SUPERB: Towards a Dynamic, Collaborative, and Comprehensive Instruction-Tuning Benchmark for Speech.* ICASSP, 2024.
-- **[Survey]** Yang, Chi, Chuang, et al. *SUPERB: Speech Processing Universal PERformance Benchmark.* Interspeech, 2021.
+- **[Benchmark]** Sakshi, Tyagi, Kumar, et al. *MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark.* ICLR, 2025 — [arXiv:2410.19168](https://arxiv.org/abs/2410.19168)
+- **[Benchmark]** Yang, Xu, Hu, et al. *AIR-Bench: Benchmarking Large Audio-Language Models via Generative Comprehension.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.109)
+- **[Benchmark]** Huang, Lu, Wang, et al. *Dynamic-SUPERB: Towards a Dynamic, Collaborative, and Comprehensive Instruction-Tuning Benchmark for Speech.* ICASSP, 2024 — [DOI](https://doi.org/10.1109/icassp48485.2024.10448257)
+- **[Survey]** Yang, Chi, Chuang, et al. *SUPERB: Speech Processing Universal PERformance Benchmark.* Interspeech, 2021 — [arXiv:2105.01051](https://arxiv.org/abs/2105.01051)
+- **[SOTA]** Duzhen Zhang, Yahan Yu, et al.. *MM-LLMs: Recent Advances in MultiModal Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.738)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
 
 ## 10. Worked Example
 

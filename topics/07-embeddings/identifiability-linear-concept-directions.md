@@ -4,10 +4,11 @@ title: "Provable Identifiability of Linear Concept Directions"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Identifiability of Linear Concept Directions
@@ -93,6 +94,8 @@ Absent ground truth: the standard evaluation is probe accuracy or an interpretab
 - **Benchmarks with partial ground truth.** SAEBench (Karvonen et al., 2025) and the principled-evaluation protocol of Makelov, Lange & Nanda (ICLR 2024), which uses the IOI task in GPT-2-small where the causal variables are known.
 - **Non-linear feature geometry** (Tegmark group, MIT): circular and manifold features, and what identifiability means when the feature is not a direction.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)); and Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any current estimator recover planted concept directions when the planted latents are correlated?
@@ -108,21 +111,23 @@ Absent ground truth: the standard evaluation is probe accuracy or an interpretab
 
 ## 9. Key References
 
-- **[Foundational]** Hyvärinen, A. & Pajunen, P. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks, 1999.
-- **[Foundational]** Spielman, D., Wang, H. & Wright, J. *Exact Recovery of Sparsely-Used Dictionaries.* COLT, 2012.
-- **[Foundational]** Arora, S., Ge, R. & Moitra, A. *New Algorithms for Learning Incoherent and Overcomplete Dictionaries.* COLT, 2014.
-- **[Foundational]** Arora, S., Li, Y., Liang, Y., Ma, T. & Risteski, A. *A Latent Variable Model Approach to PMI-based Word Embeddings.* TACL, 2016.
-- **[Theory SOTA]** Khemakhem, I., Kingma, D., Monti, R. & Hyvärinen, A. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — arXiv:1907.04809
-- **[Theory SOTA]** Roeder, G., Metz, L. & Kingma, D. *On Linear Identifiability of Learned Representations.* ICML, 2021.
-- **[Theory SOTA]** Park, K., Choe, Y. J. & Veitch, V. *The Linear Representation Hypothesis and the Geometry of Large Language Models.* ICML, 2024.
-- **[SOTA]** Templeton, A. et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, Anthropic, 2024.
-- **[SOTA]** Gao, L. et al. *Scaling and Evaluating Sparse Autoencoders.* OpenAI, 2024.
-- **[SOTA]** Cunningham, H., Ewart, A., Riggs, L., Huben, R. & Sharkey, L. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024.
-- **[Evidence]** Locatello, F. et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019 (best paper). — arXiv:1811.12359
-- **[Evidence]** Elhage, N. et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022.
+- **[Foundational]** Hyvärinen, A. & Pajunen, P. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks, 1999 — [DOI](https://doi.org/10.1016/s0893-6080(98)00140-3)
+- **[Foundational]** Spielman, D., Wang, H. & Wright, J. *Exact Recovery of Sparsely-Used Dictionaries.* COLT, 2012 — [arXiv:1206.5882](https://arxiv.org/abs/1206.5882)
+- **[Foundational]** Arora, S., Ge, R. & Moitra, A. *New Algorithms for Learning Incoherent and Overcomplete Dictionaries.* COLT, 2014 — [arXiv:1308.6273](https://arxiv.org/abs/1308.6273)
+- **[Foundational]** Arora, S., Li, Y., Liang, Y., Ma, T. & Risteski, A. *A Latent Variable Model Approach to PMI-based Word Embeddings.* TACL, 2016 — [arXiv:1502.03520](https://arxiv.org/abs/1502.03520)
+- **[Theory SOTA]** Khemakhem, I., Kingma, D., Monti, R. & Hyvärinen, A. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — [arXiv:1907.04809](https://arxiv.org/abs/1907.04809)
+- **[Theory SOTA]** Roeder, G., Metz, L. & Kingma, D. *On Linear Identifiability of Learned Representations.* ICML, 2021 — [arXiv:2007.00810](https://arxiv.org/abs/2007.00810)
+- **[Theory SOTA]** Park, K., Choe, Y. J. & Veitch, V. *The Linear Representation Hypothesis and the Geometry of Large Language Models.* ICML, 2024 — [arXiv:2311.03658](https://arxiv.org/abs/2311.03658)
+- **[SOTA]** Templeton, A. et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, Anthropic, 2024 — [arXiv:2605.29358](https://arxiv.org/abs/2605.29358)
+- **[SOTA]** Gao, L. et al. *Scaling and Evaluating Sparse Autoencoders.* OpenAI, 2024 — [arXiv:2406.04093](https://arxiv.org/abs/2406.04093)
+- **[SOTA]** Cunningham, H., Ewart, A., Riggs, L., Huben, R. & Sharkey, L. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024 — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[Evidence]** Locatello, F. et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019 (best paper). — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Evidence]** Elhage, N. et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
 - **[Evidence]** Engels, J., Liao, I., Michaud, E., Gurnee, W. & Tegmark, M. *Not All Language Model Features Are Linear.* ICLR, 2025.
-- **[Evaluation]** Makelov, A., Lange, G. & Nanda, N. *Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control.* ICLR, 2024.
-- **[Survey/Benchmark]** Karvonen, A. et al. *SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability.* 2025.
+- **[Evaluation]** Makelov, A., Lange, G. & Nanda, N. *Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control.* ICLR, 2024 — [arXiv:2405.08366](https://arxiv.org/abs/2405.08366)
+- **[Survey/Benchmark]** Karvonen, A. et al. *SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability.* 2025 — [arXiv:2503.09532](https://arxiv.org/abs/2503.09532)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

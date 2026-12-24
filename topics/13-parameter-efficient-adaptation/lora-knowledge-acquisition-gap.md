@@ -4,10 +4,11 @@ title: "Full Fine-Tuning Gap on Novel Knowledge"
 topic: 13-parameter-efficient-adaptation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Full Fine-Tuning Gap on Novel Knowledge
@@ -93,6 +94,8 @@ Second, **absent ground truth**: for open-weight models with undisclosed pretrai
 - **Knowledge editing as the alternative channel** — ROME/MEMIT-descended methods treat fact insertion as a rank-one MLP edit, a different and better-instrumented framing of the same capacity question.
 - **RAG-vs-tuning practice** — industrial consensus since 2024 is retrieval for facts, adapters for behavior. This has reduced pressure to close the gap, which is why it stays open.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)); and Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B base (or Qwen-3-8B). Synthetic corpus of $N = 10^5$ biographies over fictional entities (Allen-Zhu/Li generator), five attributes each, 20 paraphrase templates, 10 held out for evaluation. Train 3 epochs, ~2B tokens. Total ~10 GPU-days on 8×H100 for the full grid.
@@ -109,19 +112,21 @@ evaluated where $R(\theta)$ is within 0.5 pt of the full-FT arm. If $\rho_{\text
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Theory]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — arXiv:2310.17513
-- **[Capacity]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Knowledge injection]** Oded Ovadia, Menachem Brief, Moshik Mishaeli, Oren Elisha. *Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs.* EMNLP, 2024. — arXiv:2312.05934
-- **[Knowledge injection]** Zorik Gekhman, Gal Yona, Roee Aharoni, Matan Eyal, Amir Feder, Roi Reichart, Jonathan Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP, 2024. — arXiv:2405.05904
-- **[Scaling fix]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — arXiv:2312.03732
-- **[Optimizer]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — arXiv:2402.12354
-- **[Variant]** Shih-Yang Liu et al. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — arXiv:2402.09353
-- **[Systems]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Theory]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[Capacity]** Zeyuan Allen-Zhu, Yuanzhi Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Knowledge injection]** Oded Ovadia, Menachem Brief, Moshik Mishaeli, Oren Elisha. *Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs.* EMNLP, 2024. — [arXiv:2312.05934](https://arxiv.org/abs/2312.05934) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.15)
+- **[Knowledge injection]** Zorik Gekhman, Gal Yona, Roee Aharoni, Matan Eyal, Amir Feder, Roi Reichart, Jonathan Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP, 2024. — [arXiv:2405.05904](https://arxiv.org/abs/2405.05904) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.444)
+- **[Scaling fix]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — [arXiv:2312.03732](https://arxiv.org/abs/2312.03732)
+- **[Optimizer]** Soufiane Hayou, Nikhil Ghosh, Bin Yu. *LoRA+: Efficient Low Rank Adaptation of Large Models.* ICML, 2024. — [arXiv:2402.12354](https://arxiv.org/abs/2402.12354)
+- **[Variant]** Shih-Yang Liu et al. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — [arXiv:2402.09353](https://arxiv.org/abs/2402.09353)
+- **[Systems]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
 
 ## 10. Worked Example
 

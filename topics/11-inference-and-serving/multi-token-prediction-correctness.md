@@ -4,10 +4,11 @@ title: "Verification-Free Multi-Token Prediction Correctness"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Verification-Free Multi-Token Prediction Correctness
@@ -87,6 +88,8 @@ The failure introduced by dropping intra-block conditioning is *mode mixing*: th
 - **Entropy- and confidence-gated block commit** — commit unverified only when a cheap uncertainty statistic is low, verify otherwise. This is the most likely near-term practical answer and is largely an engineering literature at present. *(frontier — verify)*
 - **Serving-stack work** (vLLM, TensorRT-LLM, SGLang) exposing speculative depth as a tunable; correctness stays verified by policy, so the empirical question remains unforced.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Li et al. (2024) on *SnapKV: LLM Knows What You are Looking for Before Generation* ([DOI](https://doi.org/10.52202/079017-0722)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 7–8B open-weights base model with 4 MTP heads trained on 50B tokens (roughly 2–3k A100-hours). Evaluate on 4 suites spanning the entropy range: HumanEval (164), GSM8K (1319), MT-Bench (80), and 2000 held-out open-ended web-text continuations.
@@ -101,17 +104,19 @@ Secondary readout: the largest $k$ at which the 95% CI on $\delta$ excludes $-1.
 
 ## 9. Key References
 
-- **[Foundational]** Mitchell Stern, Noam Shazeer, Jakob Uszkoreit. *Blockwise Parallel Decoding for Deep Autoregressive Models.* NeurIPS, 2018. — arXiv:1811.03115
-- **[Foundational]** Jiatao Gu, James Bradbury, Caiming Xiong, Victor O.K. Li, Richard Socher. *Non-Autoregressive Neural Machine Translation.* ICLR, 2018. — arXiv:1711.02281
-- **[Foundational]** Marjan Ghazvininejad, Omer Levy, Yinhan Liu, Luke Zettlemoyer. *Mask-Predict: Parallel Decoding of Conditional Masked Language Models.* EMNLP, 2019. — arXiv:1904.09324
-- **[Theory]** Yaniv Leviathan, Matan Kalman, Yossi Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- **[Theory]** Charlie Chen, Sebastian Borgeaud, Geoffrey Irving, Jean-Baptiste Lespiau, Laurent Sifre, John Jumper. *Accelerating Large Language Model Decoding with Speculative Sampling.* 2023. — arXiv:2302.01318
-- **[SOTA]** Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML, 2024. — arXiv:2404.19737
-- **[SOTA]** Tianle Cai, Yuhong Li, Zhengyang Geng, Hongwu Peng, Jason D. Lee, Deming Chen, Tri Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML, 2024. — arXiv:2401.10774
-- **[SOTA]** Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty.* ICML, 2024. — arXiv:2401.15077
-- **[SOTA]** Yichao Fu, Peter Bailis, Ion Stoica, Hao Zhang. *Break the Sequential Dependency of LLM Inference Using Lookahead Decoding.* ICML, 2024. — arXiv:2402.02057
-- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Survey]** Heming Xia, Zhe Yang, Qingxiu Dong, Peiyi Wang, Yongqi Li, Tao Ge, Tianyu Liu, Wenjie Li, Zhifang Sui. *Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding.* Findings of ACL, 2024. — arXiv:2401.07851
+- **[Foundational]** Mitchell Stern, Noam Shazeer, Jakob Uszkoreit. *Blockwise Parallel Decoding for Deep Autoregressive Models.* NeurIPS, 2018. — [arXiv:1811.03115](https://arxiv.org/abs/1811.03115)
+- **[Foundational]** Jiatao Gu, James Bradbury, Caiming Xiong, Victor O.K. Li, Richard Socher. *Non-Autoregressive Neural Machine Translation.* ICLR, 2018. — [arXiv:1711.02281](https://arxiv.org/abs/1711.02281)
+- **[Foundational]** Marjan Ghazvininejad, Omer Levy, Yinhan Liu, Luke Zettlemoyer. *Mask-Predict: Parallel Decoding of Conditional Masked Language Models.* EMNLP, 2019. — [arXiv:1904.09324](https://arxiv.org/abs/1904.09324) — [DOI](https://doi.org/10.18653/v1/d19-1633)
+- **[Theory]** Yaniv Leviathan, Matan Kalman, Yossi Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[Theory]** Charlie Chen, Sebastian Borgeaud, Geoffrey Irving, Jean-Baptiste Lespiau, Laurent Sifre, John Jumper. *Accelerating Large Language Model Decoding with Speculative Sampling.* 2023. — [arXiv:2302.01318](https://arxiv.org/abs/2302.01318)
+- **[SOTA]** Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML, 2024. — [arXiv:2404.19737](https://arxiv.org/abs/2404.19737)
+- **[SOTA]** Tianle Cai, Yuhong Li, Zhengyang Geng, Hongwu Peng, Jason D. Lee, Deming Chen, Tri Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML, 2024. — [arXiv:2401.10774](https://arxiv.org/abs/2401.10774)
+- **[SOTA]** Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty.* ICML, 2024. — [arXiv:2401.15077](https://arxiv.org/abs/2401.15077)
+- **[SOTA]** Yichao Fu, Peter Bailis, Ion Stoica, Hao Zhang. *Break the Sequential Dependency of LLM Inference Using Lookahead Decoding.* ICML, 2024. — [arXiv:2402.02057](https://arxiv.org/abs/2402.02057)
+- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Survey]** Heming Xia, Zhe Yang, Qingxiu Dong, Peiyi Wang, Yongqi Li, Tao Ge, Tianyu Liu, Wenjie Li, Zhifang Sui. *Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding.* Findings of ACL, 2024. — [arXiv:2401.07851](https://arxiv.org/abs/2401.07851) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.456)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yuhong Li, Yingbing Huang, et al.. *SnapKV: LLM Knows What You are Looking for Before Generation.* 2024. — [DOI](https://doi.org/10.52202/079017-0722)
 
 ## 10. Worked Example
 

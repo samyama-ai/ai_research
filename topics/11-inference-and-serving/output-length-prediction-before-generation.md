@@ -4,10 +4,11 @@ title: "Predicting Output Length Before Generation"
 topic: 11-inference-and-serving
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Predicting Output Length Before Generation
@@ -109,14 +110,14 @@ Both branches are decisive, and the measurement has never been published.
 - **[Foundational]** L. Schrage. *A Proof of the Optimality of the Shortest Remaining Processing Time Discipline.* Operations Research, 1968.
 - **[Foundational]** R. Motwani, S. Phillips, E. Torng. *Non-Clairvoyant Scheduling.* Theoretical Computer Science, 1994.
 - **[Foundational]** M. Purohit, Z. Svitkina, R. Kumar. *Improving Online Algorithms via ML Predictions.* NeurIPS, 2018.
-- **[Theory]** M. Mitzenmacher. *Scheduling with Predictions and the Price of Misprediction.* ITCS, 2020. — arXiv:1902.00732
-- **[SOTA]** Y. Fu, S. Zhu, R. Su, A. Qiao, I. Stoica, H. Zhang. *Efficient LLM Scheduling by Learning to Rank.* NeurIPS, 2024. — arXiv:2408.15792
-- **[SOTA]** Z. Zheng, X. Ren, F. Xue, Y. Luo, X. Jiang, Y. You. *Response Length Perception and Sequence Scheduling: An LLM-Empowered LLM Inference Pipeline.* NeurIPS, 2023. — arXiv:2305.13144
-- **[SOTA]** Y. Jin, C.-F. Wu, D. Brooks, G.-Y. Wei. *$S^3$: Increasing GPU Utilization during Generative Inference for Higher Throughput.* NeurIPS, 2023. — arXiv:2306.06000
-- **[Systems]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
+- **[Theory]** M. Mitzenmacher. *Scheduling with Predictions and the Price of Misprediction.* ITCS, 2020. — [arXiv:1902.00732](https://arxiv.org/abs/1902.00732) — [DOI](https://doi.org/10.4230/lipics.itcs.2020.14)
+- **[SOTA]** Y. Fu, S. Zhu, R. Su, A. Qiao, I. Stoica, H. Zhang. *Efficient LLM Scheduling by Learning to Rank.* NeurIPS, 2024. — [arXiv:2408.15792](https://arxiv.org/abs/2408.15792) — [DOI](https://doi.org/10.52202/079017-1882)
+- **[SOTA]** Z. Zheng, X. Ren, F. Xue, Y. Luo, X. Jiang, Y. You. *Response Length Perception and Sequence Scheduling: An LLM-Empowered LLM Inference Pipeline.* NeurIPS, 2023. — [arXiv:2305.13144](https://arxiv.org/abs/2305.13144) — [DOI](https://doi.org/10.52202/075280-2859)
+- **[SOTA]** Y. Jin, C.-F. Wu, D. Brooks, G.-Y. Wei. *$S^3$: Increasing GPU Utilization during Generative Inference for Higher Throughput.* NeurIPS, 2023. — [arXiv:2306.06000](https://arxiv.org/abs/2306.06000) — [DOI](https://doi.org/10.52202/075280-0791)
+- **[Systems]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
 - **[Systems]** G.-I. Yu, J. S. Jeong, G.-W. Kim, S. Kim, B.-G. Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[Systems]** A. Agrawal, N. Kedia, A. Panwar, J. Mohan, N. Kwatra, B. S. Gulavani, A. Tumanov, R. Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
-- **[Related]** R. Shahout, E. Malach, C. Liu, W. Jiang, M. Yu, M. Mitzenmacher. *Don't Stop Me Now: Embedding Based Scheduling for LLMs.* 2024. — arXiv:2410.01035
+- **[Systems]** A. Agrawal, N. Kedia, A. Panwar, J. Mohan, N. Kwatra, B. S. Gulavani, A. Tumanov, R. Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[Related]** R. Shahout, E. Malach, C. Liu, W. Jiang, M. Yu, M. Mitzenmacher. *Don't Stop Me Now: Embedding Based Scheduling for LLMs.* 2024. — [arXiv:2410.01035](https://arxiv.org/abs/2410.01035)
 
 ## 10. Worked Example
 

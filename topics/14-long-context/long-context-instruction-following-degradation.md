@@ -4,10 +4,11 @@ title: "Long-Context Instruction Following Degradation"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Instruction Following Degradation
@@ -112,18 +113,18 @@ Cost is real but secondary: a 128K-token call is roughly $60\times$ the prefill 
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Foundational]** Jeffrey Zhou, Tianjian Lu, Swaroop Mishra, Siddhartha Brahma, Sujoy Basu, Yi Luan, Denny Zhou, Le Hou. *Instruction-Following Evaluation for Large Language Models.* 2023. — arXiv:2311.07911
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Yang Zhang, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — arXiv:2410.02694
-- **[SOTA]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Empirical]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "Novel" Challenge for Long-Context Language Models.* EMNLP, 2024. — arXiv:2406.16264
-- **[Empirical]** Yushi Bai, Xin Lv, Jiajie Zhang, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — arXiv:2308.14508
-- **[Empirical]** Xinrong Zhang, Yingfa Chen, Shengding Hu, et al. *∞Bench: Extending Long Context Evaluation Beyond 100K Tokens.* ACL, 2024. — arXiv:2402.13718
-- **[Mechanism]** Cheng-Ping Hsieh, Yung-Sung Chuang, et al. *Found in the Middle: Calibrating Positional Attention Bias Improves Long Context Utilization.* NAACL Findings, 2025. — arXiv:2406.16008
-- **[Mechanism]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — arXiv:2404.15574
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023. — arXiv:2207.00729
-- **[Survey]** Saurav Pawar, S.M Towhidul Islam Tonmoy, S M Mehedi Zaman, Vinija Jain, Aman Chadha, Amitava Das. *The What, Why, and How of Context Length Extension Techniques in Large Language Models — A Detailed Survey.* 2024. — arXiv:2401.07872
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Foundational]** Jeffrey Zhou, Tianjian Lu, Swaroop Mishra, Siddhartha Brahma, Sujoy Basu, Yi Luan, Denny Zhou, Le Hou. *Instruction-Following Evaluation for Large Language Models.* 2023. — [arXiv:2311.07911](https://arxiv.org/abs/2311.07911)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Yang Zhang, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
+- **[SOTA]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Empirical]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "Novel" Challenge for Long-Context Language Models.* EMNLP, 2024. — [arXiv:2406.16264](https://arxiv.org/abs/2406.16264) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Empirical]** Yushi Bai, Xin Lv, Jiajie Zhang, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — [arXiv:2308.14508](https://arxiv.org/abs/2308.14508)
+- **[Empirical]** Xinrong Zhang, Yingfa Chen, Shengding Hu, et al. *∞Bench: Extending Long Context Evaluation Beyond 100K Tokens.* ACL, 2024. — [arXiv:2402.13718](https://arxiv.org/abs/2402.13718)
+- **[Mechanism]** Cheng-Ping Hsieh, Yung-Sung Chuang, et al. *Found in the Middle: Calibrating Positional Attention Bias Improves Long Context Utilization.* NAACL Findings, 2025. — [arXiv:2406.16008](https://arxiv.org/abs/2406.16008)
+- **[Mechanism]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023. — [arXiv:2207.00729](https://arxiv.org/abs/2207.00729) — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Survey]** Saurav Pawar, S.M Towhidul Islam Tonmoy, S M Mehedi Zaman, Vinija Jain, Aman Chadha, Amitava Das. *The What, Why, and How of Context Length Extension Techniques in Large Language Models — A Detailed Survey.* 2024. — [arXiv:2401.07872](https://arxiv.org/abs/2401.07872)
 
 ## 10. Worked Example
 

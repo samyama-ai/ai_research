@@ -4,10 +4,11 @@ title: "Cross-Modal Distillation Alignment"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Modal Distillation Alignment
@@ -101,19 +102,19 @@ Second obstruction: **absent ground truth for alignment**. There is no reference
 
 ## 9. Key References
 
-- **[Foundational]** Gupta, S., Hoffman, J., Malik, J. *Cross Modal Distillation for Supervision Transfer.* CVPR, 2016. — arXiv:1507.00448
-- **[Foundational]** Aytar, Y., Vondrick, C., Torralba, A. *SoundNet: Learning Sound Representations from Unlabeled Video.* NeurIPS, 2016. — arXiv:1610.09001
-- **[Foundational]** Hinton, G., Vinyals, O., Dean, J. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Theory]** Xue, Z., Gao, Z., Ren, S., Zhao, H. *The Modality Focusing Hypothesis: Towards Understanding Crossmodal Knowledge Distillation.* ICLR, 2023. — arXiv:2206.06487
-- **[Theory]** Huang, Y., Du, C., Xue, Z., Chen, X., Zhao, H., Huang, L. *What Makes Multi-modal Learning Better than Single (Provably).* NeurIPS, 2021. — arXiv:2106.04538
-- **[Measurement]** Liang, V. W., Zhang, Y., Kwon, Y., Yeung, S., Zou, J. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — arXiv:2203.02053
-- **[Measurement]** Maniparambil, M., Akshulakov, R., Djilali, Y. A. D., Narayan, S., Seddik, M. E. A., Mangalam, K., O'Connor, N. E. *Do Vision and Language Encoders Represent the World Similarly?* CVPR, 2024. — arXiv:2401.05224
-- **[SOTA]** Tian, Y., Krishnan, D., Isola, P. *Contrastive Representation Distillation.* ICLR, 2020. — arXiv:1910.10699
-- **[SOTA]** Girdhar, R., El-Nouby, A., Liu, Z., Singh, M., Alwala, K. V., Joulin, A., Misra, I. *ImageBind: One Embedding Space To Bind Them All.* CVPR, 2023. — arXiv:2305.05665
-- **[SOTA]** Wu, K., Peng, H., Zhou, Z., et al. *TinyCLIP: CLIP Distillation via Affinity Mimicking and Weight Inheritance.* ICCV, 2023. — arXiv:2309.12314
-- **[SOTA]** Vasu, P. K. A., Pouransari, H., Faghri, F., Vemulapalli, R., Tuzel, O. *MobileCLIP: Fast Image-Text Models through Multi-Modal Reinforced Training.* CVPR, 2024. — arXiv:2311.17049
-- **[Context]** Huh, M., Cheung, B., Wang, T., Isola, P. *The Platonic Representation Hypothesis.* ICML, 2024. — arXiv:2405.07987
-- **[Context]** Radford, A., et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
+- **[Foundational]** Gupta, S., Hoffman, J., Malik, J. *Cross Modal Distillation for Supervision Transfer.* CVPR, 2016. — [arXiv:1507.00448](https://arxiv.org/abs/1507.00448)
+- **[Foundational]** Aytar, Y., Vondrick, C., Torralba, A. *SoundNet: Learning Sound Representations from Unlabeled Video.* NeurIPS, 2016. — [arXiv:1610.09001](https://arxiv.org/abs/1610.09001)
+- **[Foundational]** Hinton, G., Vinyals, O., Dean, J. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Theory]** Xue, Z., Gao, Z., Ren, S., Zhao, H. *The Modality Focusing Hypothesis: Towards Understanding Crossmodal Knowledge Distillation.* ICLR, 2023. — [arXiv:2206.06487](https://arxiv.org/abs/2206.06487)
+- **[Theory]** Huang, Y., Du, C., Xue, Z., Chen, X., Zhao, H., Huang, L. *What Makes Multi-modal Learning Better than Single (Provably).* NeurIPS, 2021. — [arXiv:2106.04538](https://arxiv.org/abs/2106.04538)
+- **[Measurement]** Liang, V. W., Zhang, Y., Kwon, Y., Yeung, S., Zou, J. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — [arXiv:2203.02053](https://arxiv.org/abs/2203.02053)
+- **[Measurement]** Maniparambil, M., Akshulakov, R., Djilali, Y. A. D., Narayan, S., Seddik, M. E. A., Mangalam, K., O'Connor, N. E. *Do Vision and Language Encoders Represent the World Similarly?* CVPR, 2024. — [arXiv:2401.05224](https://arxiv.org/abs/2401.05224) — [DOI](https://doi.org/10.1109/cvpr52733.2024.01359)
+- **[SOTA]** Tian, Y., Krishnan, D., Isola, P. *Contrastive Representation Distillation.* ICLR, 2020. — [arXiv:1910.10699](https://arxiv.org/abs/1910.10699)
+- **[SOTA]** Girdhar, R., El-Nouby, A., Liu, Z., Singh, M., Alwala, K. V., Joulin, A., Misra, I. *ImageBind: One Embedding Space To Bind Them All.* CVPR, 2023. — [arXiv:2305.05665](https://arxiv.org/abs/2305.05665) — [DOI](https://doi.org/10.1109/cvpr52729.2023.01457)
+- **[SOTA]** Wu, K., Peng, H., Zhou, Z., et al. *TinyCLIP: CLIP Distillation via Affinity Mimicking and Weight Inheritance.* ICCV, 2023. — [arXiv:2309.12314](https://arxiv.org/abs/2309.12314) — [DOI](https://doi.org/10.1109/iccv51070.2023.02008)
+- **[SOTA]** Vasu, P. K. A., Pouransari, H., Faghri, F., Vemulapalli, R., Tuzel, O. *MobileCLIP: Fast Image-Text Models through Multi-Modal Reinforced Training.* CVPR, 2024. — [arXiv:2311.17049](https://arxiv.org/abs/2311.17049) — [DOI](https://doi.org/10.1109/cvpr52733.2024.01511)
+- **[Context]** Huh, M., Cheung, B., Wang, T., Isola, P. *The Platonic Representation Hypothesis.* ICML, 2024. — [arXiv:2405.07987](https://arxiv.org/abs/2405.07987)
+- **[Context]** Radford, A., et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
 
 ## 10. Worked Example
 

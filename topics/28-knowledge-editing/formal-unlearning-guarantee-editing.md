@@ -4,10 +4,11 @@ title: "Formal Guarantee of Unlearning by Editing"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Formal Guarantee of Unlearning by Editing
@@ -90,6 +91,8 @@ The obstruction is **non-identifiability of the reference distribution combined 
 - **Differential-privacy-adjacent training.** Group-DP-trained models give removal for free at known $\varepsilon$; utility cost at LLM pretraining scale remains prohibitive.
 - **Benchmarks.** TOFU (Maini et al., COLM 2024), MUSE (Shi et al., 2024), WMDP (Li et al., ICML 2024) — all behavioral, none certifying.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Zhang et al. (2024) on *Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning* ([DOI](https://doi.org/10.52202/087200-0122)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any editing method produce a measurable removal guarantee, or only a suppression that a fixed attack budget undoes?
@@ -101,18 +104,20 @@ The obstruction is **non-identifiability of the reference distribution combined 
 
 ## 9. Key References
 
-- **[Foundational]** Chuan Guo, Tom Goldstein, Awni Hannun, Laurens van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — arXiv:1911.03030
-- **[Foundational]** Lucas Bourtoule, Varun Chandrasekaran, Christopher A. Choquette-Choo, Hengrui Jia, Adelin Travers, Baiwu Zhang, David Lie, Nicolas Papernot. *Machine Unlearning.* IEEE S&P, 2021. — arXiv:1912.03817
-- **[Foundational]** Ayush Sekhari, Jayadev Acharya, Gautam Kamath, Ananda Theertha Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — arXiv:2103.03279
-- **[Impossibility]** Anvith Thudi, Hengrui Jia, Ilia Shumailov, Nicolas Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — arXiv:2110.11891
-- **[SOTA-editing]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[SOTA-attack]** Vaidehi Patil, Peter Hase, Mohit Bansal. *Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks.* ICLR, 2024. — arXiv:2309.17410
-- **[SOTA-attack]** Jakub Łucki, Boyi Wei, Yangsibo Huang, Peter Henderson, Florian Tramèr, Javier Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — arXiv:2409.18025
-- **[Auditing]** Jamie Hayes, Ilia Shumailov, Eleni Triantafillou, Amr Khalifa, Nicolas Papernot. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024. — arXiv:2403.01218
-- **[Benchmark]** Pratyush Maini, Zhili Feng, Avi Schwarzschild, Zachary C. Lipton, J. Zico Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — arXiv:2401.06121
-- **[Benchmark]** Nathaniel Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — arXiv:2403.03218
-- **[Negative result]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Survey]** Sijia Liu et al. *Rethinking Machine Unlearning for Large Language Models.* 2024. — arXiv:2402.08787
+- **[Foundational]** Chuan Guo, Tom Goldstein, Awni Hannun, Laurens van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[Foundational]** Lucas Bourtoule, Varun Chandrasekaran, Christopher A. Choquette-Choo, Hengrui Jia, Adelin Travers, Baiwu Zhang, David Lie, Nicolas Papernot. *Machine Unlearning.* IEEE S&P, 2021. — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Foundational]** Ayush Sekhari, Jayadev Acharya, Gautam Kamath, Ananda Theertha Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[Impossibility]** Anvith Thudi, Hengrui Jia, Ilia Shumailov, Nicolas Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[SOTA-editing]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA-attack]** Vaidehi Patil, Peter Hase, Mohit Bansal. *Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks.* ICLR, 2024. — [arXiv:2309.17410](https://arxiv.org/abs/2309.17410)
+- **[SOTA-attack]** Jakub Łucki, Boyi Wei, Yangsibo Huang, Peter Henderson, Florian Tramèr, Javier Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — [arXiv:2409.18025](https://arxiv.org/abs/2409.18025) — [DOI](https://doi.org/10.3929/ethz-b-000706957)
+- **[Auditing]** Jamie Hayes, Ilia Shumailov, Eleni Triantafillou, Amr Khalifa, Nicolas Papernot. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024. — [arXiv:2403.01218](https://arxiv.org/abs/2403.01218) — [DOI](https://doi.org/10.1109/satml64287.2025.00034)
+- **[Benchmark]** Pratyush Maini, Zhili Feng, Avi Schwarzschild, Zachary C. Lipton, J. Zico Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Benchmark]** Nathaniel Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[Negative result]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Survey]** Sijia Liu et al. *Rethinking Machine Unlearning for Large Language Models.* 2024. — [arXiv:2402.08787](https://arxiv.org/abs/2402.08787)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Ruiqi Zhang, Licong Lin, et al.. *Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning.* 2024. — [DOI](https://doi.org/10.52202/087200-0122)
 
 ## 10. Worked Example
 

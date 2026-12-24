@@ -4,10 +4,11 @@ title: "Analog In-Memory Compute Error Tolerance for Transformer Inference"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Analog In-Memory Compute Error Tolerance for Transformer Inference
@@ -92,6 +93,8 @@ Second obstruction: **confounded measurement**. Reported AIMC accuracy conflates
 - **Tsinghua / Peking University** — large RRAM arrays and on-chip learning; strongest device-scale integration results.
 - **Startups (Mythic, EnCharge, Sagence)** — EnCharge's switched-capacitor analog approach sidesteps device drift by computing in charge domain rather than conductance; the error model differs qualitatively. *(frontier — verify published accuracy data.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Aguirre et al. (2024) on *Hardware implementation of memristor-based artificial neural networks* ([DOI](https://doi.org/10.1038/s41467-024-45670-9)); and Kudithipudi et al. (2025) on *Neuromorphic computing at scale* ([DOI](https://doi.org/10.1038/s41586-024-08253-8)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B (or Qwen2.5-7B), all linear layers of all 32 blocks mapped to a simulated 512$\times$512 PCM tile array in AIHWKit or CrossSim, with 8-bit ADC and per-tile calibrated clipping. Attention scores and LayerNorm digital, and *report that fraction explicitly*.
@@ -104,19 +107,21 @@ Second obstruction: **confounded measurement**. Reported AIMC accuracy conflates
 
 ## 9. Key References
 
-- **[Foundational]** Sebastian, Le Gallo, Khaddam-Aljameh, Eleftheriou. *Memory devices and applications for in-memory computing.* Nature Nanotechnology, 2020.
-- **[Foundational]** Joshi, Le Gallo, Haefeli, Boybat, Nandakumar, Piveteau, Dazzi, Rajendran, Sebastian, Eleftheriou. *Accurate deep neural network inference using computational phase-change memory.* Nature Communications 11:2473, 2020.
-- **[SOTA]** Ambrogio, Narayanan, Okazaki, Fasoli, Mackin, Hosokawa, et al. *An analog-AI chip for energy-efficient speech recognition and transcription.* Nature 620, 2023.
-- **[SOTA]** Le Gallo, Khaddam-Aljameh, Stanisavljevic, Vasilopoulos, Kersting, et al. *A 64-core mixed-signal in-memory compute chip based on phase-change memory for deep neural network inference.* Nature Electronics 6, 2023.
-- **[SOTA]** Wan, Wu, Hu, Liu, Deiss, et al. *A compute-in-memory chip based on resistive random-access memory.* Nature 608, 2022.
-- **[Method]** Rasch, Mackin, Le Gallo, Chen, Fasoli, Odermatt, et al. *Hardware-aware training for large-scale and diverse deep learning inference workloads using in-memory computing-based accelerators.* Nature Communications 14:5282, 2023.
-- **[Method]** Mackin, Rasch, Chen, Timcheck, Bruce, et al. *Optimised weight programming for analogue memory-based deep neural networks.* Nature Communications 13:3765, 2022.
-- **[Tooling]** Rasch, Moreda, Gokmen, Le Gallo, Carta, et al. *A flexible and fast PyTorch toolkit for simulating training and inference on analog crossbar arrays.* IEEE AICAS, 2021.
-- **[Tooling]** Xiao, Feinberg, Bennett, Agrawal, Prabhakar, et al. *On the accuracy of analog neural network inference accelerators.* IEEE Circuits and Systems Magazine, 2022.
-- **[Transformer]** Spoon, Tsai, Chen, Rasch, Ambrogio, et al. *Toward software-equivalent accuracy on transformer-based deep neural networks with analog memory devices.* Frontiers in Computational Neuroscience, 2021.
-- **[Context]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Context]** Xiao, Lin, Seznec, Wu, Demouth, Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — arXiv:2211.10438
-- **[Survey]** Burr, Shelby, Sebastian, Kim, Kim, et al. *Neuromorphic computing using non-volatile memory.* Advances in Physics: X, 2017.
+- **[Foundational]** Sebastian, Le Gallo, Khaddam-Aljameh, Eleftheriou. *Memory devices and applications for in-memory computing.* Nature Nanotechnology, 2020 — [DOI](https://doi.org/10.1038/s41565-020-0655-z)
+- **[Foundational]** Joshi, Le Gallo, Haefeli, Boybat, Nandakumar, Piveteau, Dazzi, Rajendran, Sebastian, Eleftheriou. *Accurate deep neural network inference using computational phase-change memory.* Nature Communications 11:2473, 2020 — [DOI](https://doi.org/10.1038/s41467-020-16108-9)
+- **[SOTA]** Ambrogio, Narayanan, Okazaki, Fasoli, Mackin, Hosokawa, et al. *An analog-AI chip for energy-efficient speech recognition and transcription.* Nature 620, 2023 — [DOI](https://doi.org/10.1038/s41586-023-06337-5)
+- **[SOTA]** Le Gallo, Khaddam-Aljameh, Stanisavljevic, Vasilopoulos, Kersting, et al. *A 64-core mixed-signal in-memory compute chip based on phase-change memory for deep neural network inference.* Nature Electronics 6, 2023 — [DOI](https://doi.org/10.1038/s41928-023-01010-1)
+- **[SOTA]** Wan, Wu, Hu, Liu, Deiss, et al. *A compute-in-memory chip based on resistive random-access memory.* Nature 608, 2022 — [DOI](https://doi.org/10.1038/s41586-022-04992-8)
+- **[Method]** Rasch, Mackin, Le Gallo, Chen, Fasoli, Odermatt, et al. *Hardware-aware training for large-scale and diverse deep learning inference workloads using in-memory computing-based accelerators.* Nature Communications 14:5282, 2023 — [DOI](https://doi.org/10.1038/s41467-023-40770-4)
+- **[Method]** Mackin, Rasch, Chen, Timcheck, Bruce, et al. *Optimised weight programming for analogue memory-based deep neural networks.* Nature Communications 13:3765, 2022 — [DOI](https://doi.org/10.1038/s41467-022-31405-1)
+- **[Tooling]** Rasch, Moreda, Gokmen, Le Gallo, Carta, et al. *A flexible and fast PyTorch toolkit for simulating training and inference on analog crossbar arrays.* IEEE AICAS, 2021 — [DOI](https://doi.org/10.1109/aicas51828.2021.9458494)
+- **[Tooling]** Xiao, Feinberg, Bennett, Agrawal, Prabhakar, et al. *On the accuracy of analog neural network inference accelerators.* IEEE Circuits and Systems Magazine, 2022 — [DOI](https://doi.org/10.1109/mcas.2022.3214409)
+- **[Transformer]** Spoon, Tsai, Chen, Rasch, Ambrogio, et al. *Toward software-equivalent accuracy on transformer-based deep neural networks with analog memory devices.* Frontiers in Computational Neuroscience, 2021 — [DOI](https://doi.org/10.3389/fncom.2021.675741)
+- **[Context]** Dettmers, Lewis, Belkada, Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Context]** Xiao, Lin, Seznec, Wu, Demouth, Han. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — [arXiv:2211.10438](https://arxiv.org/abs/2211.10438)
+- **[Survey]** Burr, Shelby, Sebastian, Kim, Kim, et al. *Neuromorphic computing using non-volatile memory.* Advances in Physics: X, 2017 — [DOI](https://doi.org/10.1080/23746149.2016.1259585)
+- **[SOTA]** Fernando Leonel Aguirre, Abu Sebastian, et al.. *Hardware implementation of memristor-based artificial neural networks.* 2024. — [DOI](https://doi.org/10.1038/s41467-024-45670-9)
+- **[SOTA]** Dhireesha Kudithipudi, Catherine D. Schuman, et al.. *Neuromorphic computing at scale.* 2025. — [DOI](https://doi.org/10.1038/s41586-024-08253-8)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Fine-Tuning Delta Composability"
 topic: 29-distillation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fine-Tuning Delta Composability
@@ -97,6 +98,8 @@ i.e. off-task deltas must not change the function on $\mathcal{D}_t$'s support. 
 - **Merging as a safety surface**: whether merging a benign delta into an aligned base restores unsafe behavior. Early results say yes, sometimes. *(frontier — verify)*
 - **Delta interference scaling laws** — fitting $G(T)$ across model sizes. *(frontier — verify; no published fit at 2026-09)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2026) on *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities* ([DOI](https://doi.org/10.1145/3787849)); and Goddard et al. (2024) on *Arcee’s MergeKit: A Toolkit for Merging Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.36)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a delta-only statistic predict the composition gap, without any task data?
@@ -109,17 +112,19 @@ i.e. off-task deltas must not change the function on $\mathcal{D}_t$'s support. 
 
 ## 9. Key References
 
-- **[Foundational]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- **[Foundational]** Wortsman et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy Without Increasing Inference Time.* ICML 2022. — arXiv:2203.05482
-- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — arXiv:2306.01708
-- **[SOTA]** Yu, Yu, Shen, Wang, Li, Tao. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch (DARE).* ICML 2024. — arXiv:2311.03099
-- **[Theory]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023 (oral). — arXiv:2305.12827
-- **[SOTA]** Yang, Wang, Shen, Liu, Guo, Wang, Tao. *AdaMerging: Adaptive Model Merging for Multi-Task Learning.* ICLR 2024. — arXiv:2310.02575
-- **[Foundational]** Matena, Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS 2022. — arXiv:2111.09832
-- **[Foundational]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — arXiv:2209.04836
-- **[Foundational]** Neyshabur, Sedghi, Zhang. *What is Being Transferred in Transfer Learning?* NeurIPS 2020. — arXiv:2008.11687
-- **[SOTA]** Huang, Liu, Lin, Pang, Du, Lin. *LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition.* COLM 2024. — arXiv:2307.13269
+- **[Foundational]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[Foundational]** Wortsman et al. *Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy Without Increasing Inference Time.* ICML 2022. — [arXiv:2203.05482](https://arxiv.org/abs/2203.05482)
+- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[SOTA]** Yu, Yu, Shen, Wang, Li, Tao. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch (DARE).* ICML 2024. — [arXiv:2311.03099](https://arxiv.org/abs/2311.03099)
+- **[Theory]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023 (oral). — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- **[SOTA]** Yang, Wang, Shen, Liu, Guo, Wang, Tao. *AdaMerging: Adaptive Model Merging for Multi-Task Learning.* ICLR 2024. — [arXiv:2310.02575](https://arxiv.org/abs/2310.02575)
+- **[Foundational]** Matena, Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS 2022. — [arXiv:2111.09832](https://arxiv.org/abs/2111.09832) — [DOI](https://doi.org/10.52202/068431-1287)
+- **[Foundational]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Foundational]** Neyshabur, Sedghi, Zhang. *What is Being Transferred in Transfer Learning?* NeurIPS 2020. — [arXiv:2008.11687](https://arxiv.org/abs/2008.11687)
+- **[SOTA]** Huang, Liu, Lin, Pang, Du, Lin. *LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition.* COLM 2024. — [arXiv:2307.13269](https://arxiv.org/abs/2307.13269)
 - **[Survey]** Yadav, Choshen, Raffel, Bansal, et al. *Model merging surveys* (see "Model Merging in LLMs, MLLMs, and Beyond", 2024) — treat coverage as of 2024.
+- **[SOTA]** Enneng Yang, Li Shen, et al.. *Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications, and Opportunities.* 2026. — [DOI](https://doi.org/10.1145/3787849)
+- **[SOTA]** Charles Goddard, Shamane Siriwardhana, et al.. *Arcee’s MergeKit: A Toolkit for Merging Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.36)
 
 ## 10. Worked Example
 

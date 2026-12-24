@@ -4,10 +4,11 @@ title: "Interpretability of Latent Variables in World Models"
 topic: 35-world-models
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Interpretability of Latent Variables in World Models
@@ -88,6 +89,8 @@ Three specific obstructions, in order of bite.
 - **World-model evaluation without probes** (Harvard/Vafa, Rambachan, Mullainathan) — Myhill–Nerode and inductive-bias probes as model-free coherence tests.
 - **Interpretability of large video world models** (DeepMind Genie line, and open replications) — largely aspirational; no published latent-identifiability measurement at that scale. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Marks et al. (2024) on *The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets* ([DOI](https://doi.org/10.52202/087200-0064)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any current interpretability method recover latent variables that the model actually uses, when the answer key is known and the confounds are controlled?
@@ -106,22 +109,23 @@ Three specific obstructions, in order of bite.
 
 ## 9. Key References
 
-- **[Foundational]** Ha, D., Schmidhuber, J. *World Models.* NeurIPS, 2018. — arXiv:1803.10122
-- **[Foundational]** Hyvärinen, A., Pajunen, P. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks, 1999.
-- **[Foundational]** Locatello, F., Bauer, S., Lucic, M., Rätsch, G., Gelly, S., Schölkopf, B., Bachem, O. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019. — arXiv:1811.12359
-- **[Theory]** Khemakhem, I., Kingma, D. P., Monti, R. P., Hyvärinen, A. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — arXiv:1907.04809
-- **[Theory]** Lippe, P., Magliacane, S., Löwe, S., Asano, Y. M., Cohen, T., Gavves, E. *CITRIS: Causal Identifiability from Temporal Intervened Sequences.* ICML, 2022.
-- **[Theory]** Geiger, A., Lu, H., Icard, T., Potts, C. *Causal Abstractions of Neural Networks.* NeurIPS, 2021.
-- **[SOTA]** Li, K., Hopkins, A. K., Bau, D., Viégas, F., Pfister, H., Wattenberg, M. *Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.* ICLR, 2023. — arXiv:2210.13382
-- **[SOTA]** Nanda, N., Lee, A., Wattenberg, M. *Emergent Linear Representations in World Models of Self-Supervised Sequence Models.* BlackboxNLP @ EMNLP, 2023. — arXiv:2309.00941
-- **[SOTA]** Vafa, K., Chen, J. Y., Rambachan, A., Kleinberg, J., Mullainathan, S. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024. — arXiv:2406.03689
-- **[SOTA]** Karvonen, A. *Emergent World Models and Latent Variable Estimation in Chess-Playing Language Models.* COLM, 2024.
-- **[SOTA]** Hafner, D., Pasukonis, J., Ba, J., Lillicrap, T. *Mastering diverse control tasks through world models.* Nature, 2025.
-- **[Method]** Cunningham, H., Ewart, A., Riggs, L., Huben, R., Sharkey, L. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — arXiv:2309.08600
-- **[Method]** Bruce, J. et al. *Genie: Generative Interactive Environments.* ICML, 2024. — arXiv:2402.15391
-- **[Critique]** Hewitt, J., Liang, P. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019.
-- **[Survey]** Belinkov, Y. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics, 2022.
-- **[Survey]** Schölkopf, B., Locatello, F., Bauer, S., Ke, N. R., Kalchbrenner, N., Goyal, A., Bengio, Y. *Toward Causal Representation Learning.* Proceedings of the IEEE, 2021.
+- **[Foundational]** Ha, D., Schmidhuber, J. *World Models.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
+- **[Foundational]** Hyvärinen, A., Pajunen, P. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks, 1999 — [DOI](https://doi.org/10.1016/s0893-6080(98)00140-3)
+- **[Foundational]** Locatello, F., Bauer, S., Lucic, M., Rätsch, G., Gelly, S., Schölkopf, B., Bachem, O. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019. — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Theory]** Khemakhem, I., Kingma, D. P., Monti, R. P., Hyvärinen, A. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — [arXiv:1907.04809](https://arxiv.org/abs/1907.04809)
+- **[Theory]** Lippe, P., Magliacane, S., Löwe, S., Asano, Y. M., Cohen, T., Gavves, E. *CITRIS: Causal Identifiability from Temporal Intervened Sequences.* ICML, 2022 — [arXiv:2202.03169](https://arxiv.org/abs/2202.03169)
+- **[Theory]** Geiger, A., Lu, H., Icard, T., Potts, C. *Causal Abstractions of Neural Networks.* NeurIPS, 2021 — [arXiv:2106.02997](https://arxiv.org/abs/2106.02997)
+- **[SOTA]** Li, K., Hopkins, A. K., Bau, D., Viégas, F., Pfister, H., Wattenberg, M. *Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.* ICLR, 2023. — [arXiv:2210.13382](https://arxiv.org/abs/2210.13382)
+- **[SOTA]** Nanda, N., Lee, A., Wattenberg, M. *Emergent Linear Representations in World Models of Self-Supervised Sequence Models.* BlackboxNLP @ EMNLP, 2023. — [arXiv:2309.00941](https://arxiv.org/abs/2309.00941) — [DOI](https://doi.org/10.18653/v1/2023.blackboxnlp-1.2)
+- **[SOTA]** Vafa, K., Chen, J. Y., Rambachan, A., Kleinberg, J., Mullainathan, S. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024. — [arXiv:2406.03689](https://arxiv.org/abs/2406.03689) — [DOI](https://doi.org/10.52202/079017-0846)
+- **[SOTA]** Karvonen, A. *Emergent World Models and Latent Variable Estimation in Chess-Playing Language Models.* COLM, 2024 — [arXiv:2403.15498](https://arxiv.org/abs/2403.15498)
+- **[SOTA]** Hafner, D., Pasukonis, J., Ba, J., Lillicrap, T. *Mastering diverse control tasks through world models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[Method]** Cunningham, H., Ewart, A., Riggs, L., Huben, R., Sharkey, L. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[Method]** Bruce, J. et al. *Genie: Generative Interactive Environments.* ICML, 2024. — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
+- **[Critique]** Hewitt, J., Liang, P. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019 — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[Survey]** Belinkov, Y. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics, 2022 — [DOI](https://doi.org/10.1162/coli_a_00422)
+- **[Survey]** Schölkopf, B., Locatello, F., Bauer, S., Ke, N. R., Kalchbrenner, N., Goyal, A., Bengio, Y. *Toward Causal Representation Learning.* Proceedings of the IEEE, 2021 — [DOI](https://doi.org/10.1109/jproc.2021.3058954)
+- **[SOTA]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets.* 2024. — [DOI](https://doi.org/10.52202/087200-0064)
 
 ## 10. Worked Example
 

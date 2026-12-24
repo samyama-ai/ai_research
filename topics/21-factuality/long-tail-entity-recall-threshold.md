@@ -4,10 +4,11 @@ title: "Entity Popularity Threshold for Reliable Recall"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Entity Popularity Threshold for Reliable Recall
@@ -96,6 +97,8 @@ The threshold is *useful* only if the conditional dispersion above it is small: 
 - **Training-data attribution at scale** — influence-function and datamodel approaches applied to specific factual outputs, aiming to identify the documents responsible for a recalled fact rather than counting mentions. *(frontier — verify)*
 - **Hallucination-as-incentive framing.** Kalai, Nachum, Vempala, Zhang, *Why Language Models Hallucinate* (arXiv:2509.04664, 2025), arguing that binary scoring rewards guessing over abstention — relevant because it predicts post-training moves the *reporting* threshold independently of the recall threshold.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** OLMo 2 7B and 13B (or Pythia 6.9B/12B), which have public, indexable pretraining corpora. Sample 6,000 Wikidata triples across 12 relations, stratified into 6 log-spaced buckets of measured salient-pair count $c(e,o) \in [10^0, 10^5]$, 1,000 per bucket, all with entity pages created before the pretraining cutoff.
@@ -110,18 +113,20 @@ The threshold is *useful* only if the conditional dispersion above it is small: 
 
 ## 9. Key References
 
-- **[Foundational]** Kandpal, Deng, Roberts, Wallace, Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML, 2023. — arXiv:2211.08411
-- **[Foundational]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — arXiv:2212.10511
-- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[SOTA]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Theory]** Kalai, Nachum, Vempala, Zhang. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[Benchmark]** Sun, Xu, Wang, et al. *Head-to-Tail: How Knowledgeable are Large Language Models? A.K.A. Will LLMs Replace Knowledge Graphs?* NAACL, 2024. — arXiv:2308.10168
-- **[Infrastructure]** Biderman, Schoelkopf, Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — arXiv:2304.01373
-- **[Infrastructure]** Elazar, Bhagia, Magnusson, et al. *What's In My Big Data?* ICLR, 2024. — arXiv:2310.20707
-- **[Related]** Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — arXiv:2107.06499
-- **[Related]** Asai, Wu, Wang, Sil, Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024. — arXiv:2310.11511
-- **[Related]** Min, Krishna, Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
+- **[Foundational]** Kandpal, Deng, Roberts, Wallace, Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML, 2023. — [arXiv:2211.08411](https://arxiv.org/abs/2211.08411)
+- **[Foundational]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[SOTA]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Theory]** Kalai, Nachum, Vempala, Zhang. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[Benchmark]** Sun, Xu, Wang, et al. *Head-to-Tail: How Knowledgeable are Large Language Models? A.K.A. Will LLMs Replace Knowledge Graphs?* NAACL, 2024. — [arXiv:2308.10168](https://arxiv.org/abs/2308.10168)
+- **[Infrastructure]** Biderman, Schoelkopf, Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Infrastructure]** Elazar, Bhagia, Magnusson, et al. *What's In My Big Data?* ICLR, 2024. — [arXiv:2310.20707](https://arxiv.org/abs/2310.20707)
+- **[Related]** Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Related]** Asai, Wu, Wang, Sil, Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024. — [arXiv:2310.11511](https://arxiv.org/abs/2310.11511) — [DOI](https://doi.org/10.4230/lipics.esem.2026.1)
+- **[Related]** Min, Krishna, Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

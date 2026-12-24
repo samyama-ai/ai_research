@@ -4,10 +4,11 @@ title: "Induction Head Formation Phase Transition"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Induction Head Formation Phase Transition
@@ -97,6 +98,8 @@ The secondary obstruction is cost with checkpoint granularity. Resolving $\Delta
 - Developmental interpretability / singular learning theory: local learning coefficient as a stage-detection statistic over checkpoints, applied to induction formation (Timaeus and collaborators). *(frontier — verify current results.)*
 - Attribution-based replacements for $\mathrm{PM}$ built on cross-layer transcoders and attribution graphs, aiming at an on-distribution circuit measure. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the induction transition a single coordinated event, and is it causally responsible for the ICL jump at $\geq 1$B scale?
@@ -109,16 +112,17 @@ The secondary obstruction is cost with checkpoint granularity. Resolving $\Delta
 ## 9. Key References
 
 - **[Foundational]** N. Elhage, N. Nanda, C. Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, Anthropic, 2021.
-- **[Foundational]** C. Olsson, N. Elhage, N. Nanda, et al. *In-Context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[SOTA]** A. Bietti, V. Cabannes, D. Bouchacourt, H. Jégou, L. Bottou. *Birth of a Transformer: A Memory Viewpoint.* NeurIPS, 2023. — arXiv:2306.00802
-- **[SOTA]** G. Reddy. *The mechanistic basis of data dependence and abrupt learning in an in-context classification task.* ICLR, 2024. — arXiv:2312.03002
-- **[SOTA]** A. K. Singh, T. Moskovitz, F. Hill, S. C. Y. Chan, A. M. Saxe. *What needs to go right for an induction head? A mechanistic study of in-context learning circuits and their formation.* ICML, 2024. — arXiv:2404.07129
-- **[SOTA]** E. Nichani, A. Damian, J. D. Lee. *How Transformers Learn Causal Structure with Gradient Descent.* ICML, 2024. — arXiv:2402.14735
-- **[SOTA]** S. Chen, H. Sheen, T. Wang, Z. Yang. *Unveiling Induction Heads: Provable Training Dynamics and Feature Learning in Transformers.* NeurIPS, 2024. — arXiv:2409.10559
-- **[Empirical]** S. C. Y. Chan, A. Santoro, A. K. Lampinen, et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS, 2022. — arXiv:2205.05055
-- **[Empirical]** A. K. Singh, S. C. Y. Chan, T. Moskovitz, E. Grant, A. M. Saxe, F. Hill. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS, 2023. — arXiv:2311.08360
-- **[Empirical]** B. L. Edelman, E. Edelman, S. Goel, E. Malach, N. Tsilivis. *The Evolution of Statistical Induction Heads: In-Context Learning Markov Chains.* NeurIPS, 2024. — arXiv:2402.11004
-- **[Infrastructure]** S. Biderman, H. Schoelkopf, Q. Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — arXiv:2304.01373
+- **[Foundational]** C. Olsson, N. Elhage, N. Nanda, et al. *In-Context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[SOTA]** A. Bietti, V. Cabannes, D. Bouchacourt, H. Jégou, L. Bottou. *Birth of a Transformer: A Memory Viewpoint.* NeurIPS, 2023. — [arXiv:2306.00802](https://arxiv.org/abs/2306.00802) — [DOI](https://doi.org/10.52202/075280-0077)
+- **[SOTA]** G. Reddy. *The mechanistic basis of data dependence and abrupt learning in an in-context classification task.* ICLR, 2024. — [arXiv:2312.03002](https://arxiv.org/abs/2312.03002)
+- **[SOTA]** A. K. Singh, T. Moskovitz, F. Hill, S. C. Y. Chan, A. M. Saxe. *What needs to go right for an induction head? A mechanistic study of in-context learning circuits and their formation.* ICML, 2024. — [arXiv:2404.07129](https://arxiv.org/abs/2404.07129)
+- **[SOTA]** E. Nichani, A. Damian, J. D. Lee. *How Transformers Learn Causal Structure with Gradient Descent.* ICML, 2024. — [arXiv:2402.14735](https://arxiv.org/abs/2402.14735)
+- **[SOTA]** S. Chen, H. Sheen, T. Wang, Z. Yang. *Unveiling Induction Heads: Provable Training Dynamics and Feature Learning in Transformers.* NeurIPS, 2024. — [arXiv:2409.10559](https://arxiv.org/abs/2409.10559) — [DOI](https://doi.org/10.52202/079017-2127)
+- **[Empirical]** S. C. Y. Chan, A. Santoro, A. K. Lampinen, et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS, 2022. — [arXiv:2205.05055](https://arxiv.org/abs/2205.05055) — [DOI](https://doi.org/10.52202/068431-1371)
+- **[Empirical]** A. K. Singh, S. C. Y. Chan, T. Moskovitz, E. Grant, A. M. Saxe, F. Hill. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS, 2023. — [arXiv:2311.08360](https://arxiv.org/abs/2311.08360) — [DOI](https://doi.org/10.52202/075280-1208)
+- **[Empirical]** B. L. Edelman, E. Edelman, S. Goel, E. Malach, N. Tsilivis. *The Evolution of Statistical Induction Heads: In-Context Learning Markov Chains.* NeurIPS, 2024. — [arXiv:2402.11004](https://arxiv.org/abs/2402.11004)
+- **[Infrastructure]** S. Biderman, H. Schoelkopf, Q. Anthony, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
 
 ## 10. Worked Example
 

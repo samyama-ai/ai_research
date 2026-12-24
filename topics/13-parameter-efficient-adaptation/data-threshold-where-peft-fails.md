@@ -4,10 +4,11 @@ title: "Data Scaling Threshold Where PEFT Fails"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Scaling Threshold Where PEFT Fails
@@ -93,6 +94,8 @@ Three named obstructions.
 - **Post-training-scale LoRA.** Thinking Machines Lab and several open-source RL groups argue LoRA suffices for RL post-training because policy-gradient runs carry very few bits per episode; if true, $n^\*$ in bits is far above the RL data regime and only SFT/CPT hits the wall *(frontier — verify)*.
 - **Spectral diagnostics.** Intruder-dimension analysis (Shuttleworth et al.) as an early-warning signal for the gap, measurable without the full fine-tuning control. Unvalidated as a predictor of $n^\*$ *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3-8B base. One domain with abundant clean text (e.g. Python from The Stack v2). Continued-pretraining ladder $n \in \{10^7, 10^8, 10^9\}$ target tokens, single epoch, fixed token budget per cell.
@@ -105,19 +108,21 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — arXiv:1902.00751
-- **[Foundational]** Aghajanyan, Gupta, Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[SOTA]** Zhang, Liu, Cherry, Firat. *When Scaling Meets LLM Finetuning: The Effect of Data, Model and Finetuning Method.* ICLR, 2024. — arXiv:2402.17193
-- **[SOTA]** Biderman, Portes, Ortiz, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** Zeng, Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — arXiv:2310.17513
-- **[SOTA]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[SOTA]** Lester, Al-Rfou, Constant. *The Power of Scale for Parameter-Efficient Prompt Tuning.* EMNLP, 2021. — arXiv:2104.08691
-- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* ICML, 2025. — arXiv:2404.05405
-- **[SOTA]** Dettmers, Pagnoni, Holtzman, Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- **[SOTA]** Liu, Wang, Yin, Molchanov, Wang, Cheng, Chen. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — arXiv:2402.09353
-- **[Survey]** Lialin, Deshpande, Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — arXiv:2303.15647
-- **[Frontier]** Thinking Machines Lab. *LoRA Without Regret.* Lab blog post, 2025. — capacity-threshold claim; not peer reviewed.
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Aghajanyan, Gupta, Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[SOTA]** Zhang, Liu, Cherry, Firat. *When Scaling Meets LLM Finetuning: The Effect of Data, Model and Finetuning Method.* ICLR, 2024. — [arXiv:2402.17193](https://arxiv.org/abs/2402.17193)
+- **[SOTA]** Biderman, Portes, Ortiz, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Zeng, Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[SOTA]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[SOTA]** Lester, Al-Rfou, Constant. *The Power of Scale for Parameter-Efficient Prompt Tuning.* EMNLP, 2021. — [arXiv:2104.08691](https://arxiv.org/abs/2104.08691) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.243)
+- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* ICML, 2025. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[SOTA]** Dettmers, Pagnoni, Holtzman, Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[SOTA]** Liu, Wang, Yin, Molchanov, Wang, Cheng, Chen. *DoRA: Weight-Decomposed Low-Rank Adaptation.* ICML, 2024. — [arXiv:2402.09353](https://arxiv.org/abs/2402.09353)
+- **[Survey]** Lialin, Deshpande, Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — [arXiv:2303.15647](https://arxiv.org/abs/2303.15647)
+- **[Frontier]** Thinking Machines Lab. *LoRA Without Regret.* Lab blog post, 2025. — capacity-threshold claim; not peer reviewed — [DOI](https://doi.org/10.64434/tml.20250929)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

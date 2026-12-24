@@ -4,10 +4,11 @@ title: "Long-Context Attention Utilization for Whole-Repository Reasoning"
 topic: 26-code-generation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Attention Utilization for Whole-Repository Reasoning
@@ -107,6 +108,8 @@ Add a fourth, softer one: SWE-bench-style suites are named as repository reasoni
 - **Mechanistic work on retrieval heads and induction circuits** extended to code-specific structures (import resolution, type propagation) *(frontier — verify)*.
 - **Theory**: depth-vs-context separations for multi-hop retrieval, following Sanford et al. and Peng et al.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)).
+
 ## 8. Concrete Next Experiment
 
 **"Oracle-versus-repo" utilization curve.**
@@ -119,22 +122,23 @@ Contamination check: for each instance, a closed-book arm with $q$ and file path
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — arXiv:2502.05167
-- **[Foundational]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* ICLR, 2025. — arXiv:2404.15574
-- **[SOTA]** Tianyang Liu, Canwen Xu, Julian McAuley. *RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems.* ICLR, 2024. — arXiv:2306.03091
-- **[SOTA]** Yangruibo Ding, Zijian Wang, Wasi Uddin Ahmad, Hantian Ding, Ming Tan, Nihal Jain, Murali Krishna Ramanathan, Ramesh Nallapati, Parminder Bhatia, Dan Roth, Bing Xiang. *CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2310.11248
-- **[SOTA]** Fengji Zhang, Bei Chen, Yue Zhang, Jacky Keung, Jin Liu, Daoguang Zan, Yi Mao, Jian-Guang Lou, Weizhu Chen. *RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation.* EMNLP, 2023. — arXiv:2303.12570
-- **[SOTA]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[SOTA]** Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, Lingming Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024. — arXiv:2407.01489
-- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — arXiv:2306.02896
-- **[Theory]** Binghui Peng, Srini Narayanan, Christos Papadimitriou. *On Limitations of the Transformer Architecture.* COLM, 2024. — arXiv:2402.08164
-- **[Empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Method]** Shengnan An, Zexiong Ma, Zeqi Lin, Nanning Zheng, Jian-Guang Lou, Weizhu Chen. *Make Your LLM Fully Utilize the Context.* NeurIPS, 2024. — arXiv:2404.16811
-- **[Survey/Benchmark]** Egor Bogomolov, Aleksandra Eliseeva, Timur Galimzyanov, Evgeniy Glukhov, Anton Shapkin, Maria Tigina, Yaroslav Golubev, Alexander Kovrigin, Arie van Deursen, Maliheh Izadi, Timofey Bryksin. *Long Code Arena: a Set of Benchmarks for Long-Context Code Models.* 2024. — arXiv:2406.11612
-- **[Comparison]** Zhuowan Li, Cheng Li, Mingyang Zhang, Qiaozhu Mei, Michael Bendersky. *Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach.* EMNLP (industry track), 2024. — arXiv:2407.16833
-- **[Caution]** Sarthak Jain, Byron C. Wallace. *Attention is not Explanation.* NAACL, 2019. — arXiv:1902.10186
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — [arXiv:2502.05167](https://arxiv.org/abs/2502.05167)
+- **[Foundational]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* ICLR, 2025. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[SOTA]** Tianyang Liu, Canwen Xu, Julian McAuley. *RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems.* ICLR, 2024. — [arXiv:2306.03091](https://arxiv.org/abs/2306.03091)
+- **[SOTA]** Yangruibo Ding, Zijian Wang, Wasi Uddin Ahmad, Hantian Ding, Ming Tan, Nihal Jain, Murali Krishna Ramanathan, Ramesh Nallapati, Parminder Bhatia, Dan Roth, Bing Xiang. *CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2310.11248](https://arxiv.org/abs/2310.11248) — [DOI](https://doi.org/10.52202/075280-2023)
+- **[SOTA]** Fengji Zhang, Bei Chen, Yue Zhang, Jacky Keung, Jin Liu, Daoguang Zan, Yi Mao, Jian-Guang Lou, Weizhu Chen. *RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation.* EMNLP, 2023. — [arXiv:2303.12570](https://arxiv.org/abs/2303.12570)
+- **[SOTA]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[SOTA]** Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, Lingming Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024. — [arXiv:2407.01489](https://arxiv.org/abs/2407.01489)
+- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Theory]** Binghui Peng, Srini Narayanan, Christos Papadimitriou. *On Limitations of the Transformer Architecture.* COLM, 2024. — [arXiv:2402.08164](https://arxiv.org/abs/2402.08164)
+- **[Empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Method]** Shengnan An, Zexiong Ma, Zeqi Lin, Nanning Zheng, Jian-Guang Lou, Weizhu Chen. *Make Your LLM Fully Utilize the Context.* NeurIPS, 2024. — [arXiv:2404.16811](https://arxiv.org/abs/2404.16811) — [DOI](https://doi.org/10.52202/079017-1986)
+- **[Survey/Benchmark]** Egor Bogomolov, Aleksandra Eliseeva, Timur Galimzyanov, Evgeniy Glukhov, Anton Shapkin, Maria Tigina, Yaroslav Golubev, Alexander Kovrigin, Arie van Deursen, Maliheh Izadi, Timofey Bryksin. *Long Code Arena: a Set of Benchmarks for Long-Context Code Models.* 2024. — [arXiv:2406.11612](https://arxiv.org/abs/2406.11612)
+- **[Comparison]** Zhuowan Li, Cheng Li, Mingyang Zhang, Qiaozhu Mei, Michael Bendersky. *Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach.* EMNLP (industry track), 2024. — [arXiv:2407.16833](https://arxiv.org/abs/2407.16833) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-industry.66)
+- **[Caution]** Sarthak Jain, Byron C. Wallace. *Attention is not Explanation.* NAACL, 2019. — [arXiv:1902.10186](https://arxiv.org/abs/1902.10186)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
 
 ## 10. Worked Example
 

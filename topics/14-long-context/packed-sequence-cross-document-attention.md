@@ -4,10 +4,11 @@ title: "Cross-Document Attention Contamination in Packed Training"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Document Attention Contamination in Packed Training
@@ -99,6 +100,8 @@ The specific obstruction is **confounded measurement compounded by an untestable
 - Kernel-side, FlexAttention block masks have made arbitrary per-document masks cheap enough that the throughput argument against masking is weakening *(frontier — verify: no published occupancy benchmark across realistic length distributions)*.
 - Long-context continued-pretraining recipes ($L: 8$k $\to 128$k) are where the disagreement is live, because the pack holds hundreds of documents *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B parameters, 300B tokens, $L = 32768$, RoPE base scaled for the window, identical data order and identical step count across arms. ~$3.5\times10^{21}$ FLOP per arm; four arms fit in ~6k H100-hours.
@@ -115,17 +118,18 @@ Three seeds per arm — mandatory, because the expected effect size is near seed
 
 ## 9. Key References
 
-- **[Foundational]** Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, Peter J. Liu. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR, 2020. — arXiv:1910.10683
-- **[Foundational]** Mario Michael Krell, Matej Kosec, Sergio P. Perez, Andrew Fitzgibbon. *Efficient Sequence Packing without Cross-contamination: Accelerating Large Language Models without Impacting Performance.* arXiv preprint, 2021. — arXiv:2107.02027
-- **[SOTA]** Yu Zhao, Yuanbin Qu, Konrad Staniszewski, Szymon Tworkowski, Wei Liu, Piotr Miłoś, Yuxiang Wu, Pasquale Minervini. *Analysing the Impact of Sequence Composition on Language Model Pre-Training.* ACL, 2024. — arXiv:2402.13991
-- **[SOTA]** Weijia Shi, Sewon Min, Maria Lomeli, Chunting Zhou, Margaret Li, Gergely Szilvasy, Rich James, Xi Victoria Lin, Noah A. Smith, Luke Zettlemoyer, Scott Yih, Mike Lewis. *In-Context Pretraining: Language Modeling Beyond Document Boundaries.* ICLR, 2024. — arXiv:2310.10638
-- **[SOTA]** Hantian Ding et al. *Fewer Truncations Improve Language Modeling.* ICML, 2024. — arXiv:2404.10830
-- **[Systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — arXiv:2307.08691
-- **[Context]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Context]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025. — arXiv:2410.10781
-- **[Eval]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Report]** Aaron Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
-- **[Related]** Hadi Pouransari, Chun-Liang Li, Jen-Hao Rick Chang, Pavan Kumar Anasosalu Vasu, Cem Koc, Vaishaal Shankar, Oncel Tuzel. *Dataset Decomposition: Faster LLM Training with Variable Sequence Length Curriculum.* NeurIPS, 2024. — arXiv:2405.13226
+- **[Foundational]** Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, Peter J. Liu. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR, 2020. — [arXiv:1910.10683](https://arxiv.org/abs/1910.10683)
+- **[Foundational]** Mario Michael Krell, Matej Kosec, Sergio P. Perez, Andrew Fitzgibbon. *Efficient Sequence Packing without Cross-contamination: Accelerating Large Language Models without Impacting Performance.* arXiv preprint, 2021. — [arXiv:2107.02027](https://arxiv.org/abs/2107.02027)
+- **[SOTA]** Yu Zhao, Yuanbin Qu, Konrad Staniszewski, Szymon Tworkowski, Wei Liu, Piotr Miłoś, Yuxiang Wu, Pasquale Minervini. *Analysing the Impact of Sequence Composition on Language Model Pre-Training.* ACL, 2024. — [arXiv:2402.13991](https://arxiv.org/abs/2402.13991) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.427)
+- **[SOTA]** Weijia Shi, Sewon Min, Maria Lomeli, Chunting Zhou, Margaret Li, Gergely Szilvasy, Rich James, Xi Victoria Lin, Noah A. Smith, Luke Zettlemoyer, Scott Yih, Mike Lewis. *In-Context Pretraining: Language Modeling Beyond Document Boundaries.* ICLR, 2024. — [arXiv:2310.10638](https://arxiv.org/abs/2310.10638)
+- **[SOTA]** Hantian Ding et al. *Fewer Truncations Improve Language Modeling.* ICML, 2024. — [arXiv:2404.10830](https://arxiv.org/abs/2404.10830)
+- **[Systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[Context]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Context]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[Eval]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Report]** Aaron Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Related]** Hadi Pouransari, Chun-Liang Li, Jen-Hao Rick Chang, Pavan Kumar Anasosalu Vasu, Cem Koc, Vaishaal Shankar, Oncel Tuzel. *Dataset Decomposition: Faster LLM Training with Variable Sequence Length Curriculum.* NeurIPS, 2024. — [arXiv:2405.13226](https://arxiv.org/abs/2405.13226) — [DOI](https://doi.org/10.52202/079017-1139)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

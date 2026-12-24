@@ -4,10 +4,11 @@ title: "Information-Theoretic Ceiling of Self-Generated Training Data"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Information-Theoretic Ceiling of Self-Generated Training Data
@@ -87,6 +88,8 @@ with $\log_2 k = 1$ for a binary checker. This is the only rigorous, computable 
 - **Verification-as-oracle scaling.** Whether test-time compute plus a cheap verifier substitutes for data. *(frontier — verify)*
 - **Bit-accounting for pipelines.** No group is publicly running the controlled bit-budget ablation. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Do additional self-training rounds add capability when the oracle-bit budget is held constant?
@@ -110,19 +113,20 @@ Cost estimate: ~4,000 A100-hours.
 
 ## 9. Key References
 
-- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 755–759, 2024. (Preprint: *The Curse of Recursion*, arXiv:2305.17493)
-- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — arXiv:2307.01850
-- **[SOTA — theory]** Gerstgrasser, Schaeffer, Dey, Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[SOTA — theory]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — arXiv:2402.07043
-- **[Theory]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — arXiv:2310.00429
-- **[Theory]** Seddik, Chen, Hayou, Youssef, Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM 2024. — arXiv:2404.05090
-- **[Theory]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — arXiv:2407.09499
-- **[SOTA — empirical]** Singh, Co-Reyes, Agarwal, et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — arXiv:2312.06585
-- **[Empirical]** Zelikman, Wu, Mu, Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — arXiv:2203.14465
-- **[Empirical]** Yue, Chen, Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[Empirical]** Feng, Dohmatob, Yang, Charton, Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024. — arXiv:2406.07515
-- **[Survey/context]** Villalobos, Ho, Sevilla, Besiroglu, Heim, Hobbhahn. *Will We Run Out of Data? Limits of LLM Scaling Based on Human-Generated Data.* ICML 2025. — arXiv:2211.04325
-- **[Foundational]** Cover, Thomas. *Elements of Information Theory,* 2nd ed. Wiley, 2006. (Data processing inequality, Thm. 2.8.1)
+- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 755–759, 2024. (Preprint: *The Curse of Recursion*, [arXiv:2305.17493](https://arxiv.org/abs/2305.17493))
+- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850)
+- **[SOTA — theory]** Gerstgrasser, Schaeffer, Dey, Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA — theory]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[Theory]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429)
+- **[Theory]** Seddik, Chen, Hayou, Youssef, Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM 2024. — [arXiv:2404.05090](https://arxiv.org/abs/2404.05090)
+- **[Theory]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — [arXiv:2407.09499](https://arxiv.org/abs/2407.09499) — [DOI](https://doi.org/10.52202/079017-3256)
+- **[SOTA — empirical]** Singh, Co-Reyes, Agarwal, et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — [arXiv:2312.06585](https://arxiv.org/abs/2312.06585)
+- **[Empirical]** Zelikman, Wu, Mu, Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[Empirical]** Yue, Chen, Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Empirical]** Feng, Dohmatob, Yang, Charton, Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024. — [arXiv:2406.07515](https://arxiv.org/abs/2406.07515)
+- **[Survey/context]** Villalobos, Ho, Sevilla, Besiroglu, Heim, Hobbhahn. *Will We Run Out of Data? Limits of LLM Scaling Based on Human-Generated Data.* ICML 2025. — [arXiv:2211.04325](https://arxiv.org/abs/2211.04325)
+- **[Foundational]** Cover, Thomas. *Elements of Information Theory,* 2nd ed. Wiley, 2006. (Data processing inequality, Thm. 2.8.1) — [DOI](https://doi.org/10.1002/047174882x)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

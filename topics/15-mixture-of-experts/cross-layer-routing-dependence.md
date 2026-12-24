@@ -4,10 +4,11 @@ title: "Cross-Layer Routing Dependence"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Layer Routing Dependence
@@ -101,6 +102,8 @@ Compute is *not* the primary obstruction: routing traces are ~24 bytes/token for
 - **Routing interpretability.** Work relating expert selection to token identity, position, and induction-head-like circuits, mostly at OLMoE and Mixtral scale, from Allen Institute for AI and academic interpretability groups.
 - **Mixture-of-Depths** (Raposo et al., 2024) — per-layer capacity routing over the residual stream — is the nearest neighbour: it makes the depth-wise skip pattern itself the routed object, but keeps per-layer independence.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train three MoE language models, 1.3B active / 8B total, $E=64$ fine-grained experts, top-8, $L=24$ MoE layers, 100B tokens of a public corpus (DCLM or FineWeb-Edu), 3 seeds each. Roughly 3–5k H100-hours per arm.
@@ -120,20 +123,22 @@ Decide **yes, cross-layer conditioning is load-bearing** if $\delta \le -0.01$ n
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — arXiv:2101.03961
-- **[Foundational]** Lepikhin, Lee, Xu, Chen, Firat, Huang, Krikun, Shazeer, Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR 2021. — arXiv:2006.16668
-- **[SOTA]** Jiang, Sablayrolles, Roux, Mensch, et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088 (contains the consecutive-layer routing repetition analysis)
-- **[SOTA]** Dai, Deng, Zhao, Xu, Gao, Chen, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — arXiv:2401.06066
-- **[SOTA]** Muennighoff, Soldaini, Groeneveld, Lo, Morrison, et al. *OLMoE: Open Mixture-of-Experts Language Models.* ICLR 2025. — arXiv:2409.02060
-- **[SOTA]** Clark, de las Casas, Guy, Mensch, Paganini, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[Contrast]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS 2021. — arXiv:2106.04426
-- **[Contrast]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML 2021. — arXiv:2103.16716
-- **[Theory]** Chen, Deng, Wu, Gu, Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS 2022.
-- **[Systems]** Hwang, Wei, Zheng, Kim, et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA 2024. — arXiv:2308.12066
-- **[Systems]** Eliseev, Mazur. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* 2023. — arXiv:2312.17238
-- **[Related]** Raposo, Ritter, Richards, Lillicrap, Humphreys, Santoro. *Mixture-of-Depths: Dynamically allocating compute in transformer-based language models.* 2024. — arXiv:2404.02258
-- **[Related]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — arXiv:2202.09368
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Foundational]** Lepikhin, Lee, Xu, Chen, Firat, Huang, Krikun, Shazeer, Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[SOTA]** Jiang, Sablayrolles, Roux, Mensch, et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088) (contains the consecutive-layer routing repetition analysis)
+- **[SOTA]** Dai, Deng, Zhao, Xu, Gao, Chen, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[SOTA]** Muennighoff, Soldaini, Groeneveld, Lo, Morrison, et al. *OLMoE: Open Mixture-of-Experts Language Models.* ICLR 2025. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[SOTA]** Clark, de las Casas, Guy, Mensch, Paganini, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Contrast]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS 2021. — [arXiv:2106.04426](https://arxiv.org/abs/2106.04426)
+- **[Contrast]** Lewis, Bhosale, Dettmers, Goyal, Zettlemoyer. *BASE Layers: Simplifying Training of Large, Sparse Models.* ICML 2021. — [arXiv:2103.16716](https://arxiv.org/abs/2103.16716)
+- **[Theory]** Chen, Deng, Wu, Gu, Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Systems]** Hwang, Wei, Zheng, Kim, et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA 2024. — [arXiv:2308.12066](https://arxiv.org/abs/2308.12066)
+- **[Systems]** Eliseev, Mazur. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* 2023. — [arXiv:2312.17238](https://arxiv.org/abs/2312.17238)
+- **[Related]** Raposo, Ritter, Richards, Lillicrap, Humphreys, Santoro. *Mixture-of-Depths: Dynamically allocating compute in transformer-based language models.* 2024. — [arXiv:2404.02258](https://arxiv.org/abs/2404.02258)
+- **[Related]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

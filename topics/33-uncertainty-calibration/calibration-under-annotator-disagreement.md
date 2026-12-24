@@ -4,10 +4,11 @@ title: "Calibrated Uncertainty Under Label Noise and Disagreement"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibrated Uncertainty Under Label Noise and Disagreement
@@ -101,6 +102,8 @@ Compute is *not* the obstruction. Annotation cost is: 100 labels/item over a 5,0
 - **Proper-scoring-rule-based calibration estimation** — Gruber & Buettner (NeurIPS 2022) and kernel calibration tests (Widmann et al., NeurIPS 2019) as replacements for binned ECE.
 - **LLM uncertainty vs human distributions** *(frontier — verify)*: measuring whether instruction-tuned models' output distributions on ambiguous NLI/annotation tasks approach $h$, and whether RLHF flattens or sharpens them. Reported informally; no clean matched-accuracy ablation known to us.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hashemi et al. (2024) on *LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.745)); and Geng et al. (2024) on *A Survey of Confidence Estimation and Calibration in Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.naacl-long.366)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does distribution-matching recalibration transfer to a *different* annotator pool, or does it fit pool-specific idiosyncrasy?
@@ -118,20 +121,22 @@ Decision rule: soft-label calibration transfers iff $\Delta > 0$ with the 95% CI
 
 ## 9. Key References
 
-- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society C, 1979.
-- **[Foundational]** E. Pavlick, T. Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019.
-- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[SOTA]** J. C. Peterson, R. M. Battleday, T. L. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019. — arXiv:1908.07086
-- **[SOTA]** Y. Nie, X. Zhou, M. Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020. — arXiv:2010.03532
-- **[SOTA]** J. Baan, W. Aziz, B. Plank, R. Fernández. *Stop Measuring Calibration When Humans Disagree.* EMNLP, 2022. — arXiv:2210.16133
-- **[SOTA]** M. Kull, M. Perelló-Nieto, M. Kängsepp, T. Silva Filho, H. Song, P. Flach. *Beyond Temperature Scaling: Obtaining Well-Calibrated Multiclass Probabilities with Dirichlet Calibration.* NeurIPS, 2019.
-- **[SOTA]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[SOTA]** S. G. Gruber, F. Buettner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022.
-- **[SOTA]** K. M. Collins, U. Bhatt, A. Weller. *Eliciting and Learning with Soft Labels from Every Annotator.* AAAI HCOMP, 2022. — arXiv:2207.00810
-- **[Survey]** A. Uma, T. Fornaciari, D. Hovy, S. Paun, B. Plank, M. Poesio. *Learning from Disagreement: A Survey.* JAIR, 2021.
-- **[Survey]** B. Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022. — arXiv:2211.02570
-- **[Context]** J. Vaicenavicius, D. Widmann, C. Andersson, F. Lindsten, J. Roll, T. B. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019.
-- **[Context]** L. Aroyo, C. Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine, 2015.
+- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society C, 1979 — [DOI](https://doi.org/10.2307/2346806)
+- **[Foundational]** E. Pavlick, T. Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019 — [DOI](https://doi.org/10.1162/tacl_a_00293)
+- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[SOTA]** J. C. Peterson, R. M. Battleday, T. L. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019. — [arXiv:1908.07086](https://arxiv.org/abs/1908.07086) — [DOI](https://doi.org/10.1109/iccv.2019.00971)
+- **[SOTA]** Y. Nie, X. Zhou, M. Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020. — [arXiv:2010.03532](https://arxiv.org/abs/2010.03532) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.734)
+- **[SOTA]** J. Baan, W. Aziz, B. Plank, R. Fernández. *Stop Measuring Calibration When Humans Disagree.* EMNLP, 2022. — [arXiv:2210.16133](https://arxiv.org/abs/2210.16133) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.124)
+- **[SOTA]** M. Kull, M. Perelló-Nieto, M. Kängsepp, T. Silva Filho, H. Song, P. Flach. *Beyond Temperature Scaling: Obtaining Well-Calibrated Multiclass Probabilities with Dirichlet Calibration.* NeurIPS, 2019 — [arXiv:1910.12656](https://arxiv.org/abs/1910.12656)
+- **[SOTA]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[SOTA]** S. G. Gruber, F. Buettner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0627)
+- **[SOTA]** K. M. Collins, U. Bhatt, A. Weller. *Eliciting and Learning with Soft Labels from Every Annotator.* AAAI HCOMP, 2022. — [arXiv:2207.00810](https://arxiv.org/abs/2207.00810) — [DOI](https://doi.org/10.17863/cam.87954)
+- **[Survey]** A. Uma, T. Fornaciari, D. Hovy, S. Paun, B. Plank, M. Poesio. *Learning from Disagreement: A Survey.* JAIR, 2021 — [DOI](https://doi.org/10.1613/jair.1.12752)
+- **[Survey]** B. Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022. — [arXiv:2211.02570](https://arxiv.org/abs/2211.02570) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.731)
+- **[Context]** J. Vaicenavicius, D. Widmann, C. Andersson, F. Lindsten, J. Roll, T. B. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Context]** L. Aroyo, C. Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine, 2015 — [DOI](https://doi.org/10.1609/aimag.v36i1.2564)
+- **[SOTA]** Helia Hashemi, Jason M. Eisner, et al.. *LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.745)
+- **[SOTA]** Jiahui Geng, Fengyu Cai, et al.. *A Survey of Confidence Estimation and Calibration in Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.naacl-long.366)
 
 ## 10. Worked Example
 

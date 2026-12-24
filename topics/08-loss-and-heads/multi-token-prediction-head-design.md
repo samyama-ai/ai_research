@@ -4,10 +4,11 @@ title: "Multi-Token Prediction Head Design and Depth"
 topic: 08-loss-and-heads
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Token Prediction Head Design and Depth
@@ -91,6 +92,8 @@ with weights $w_i$ (uniform in Gloeckle et al.; DeepSeek-V3 scales the $i>1$ ter
 - **Diffusion / any-order language models** as the alternative answer to the same question: predict a set rather than a chain. Relevant because they make the factorization gap explicit rather than implicit.
 - **Theory of teacher forcing** following Bachmann & Nagarajan — small but active, mostly on synthetic graph tasks.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Li et al. (2024) on *SnapKV: LLM Knows What You are Looking for Before Generation* ([DOI](https://doi.org/10.52202/079017-0722)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed head FLOPs, does head *depth* or head *count* buy more?
@@ -106,15 +109,17 @@ with weights $w_i$ (uniform in Gloeckle et al.; DeepSeek-V3 scales the $i>1$ ter
 
 ## 9. Key References
 
-- **[Foundational]** Mitchell Stern, Noam Shazeer, Jakob Uszkoreit. *Blockwise Parallel Decoding for Deep Autoregressive Models.* NeurIPS 2018. — arXiv:1811.03115
-- **[Foundational]** Weizhen Qi, Yu Yan, Yeyun Gong, Dayiheng Liu, Nan Duan, Jiusheng Chen, Ruofei Zhang, Ming Zhou. *ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training.* Findings of EMNLP 2020. — arXiv:2001.04063
-- **[SOTA]** Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML 2024. — arXiv:2404.19737
-- **[SOTA]** Tianle Cai, Yuhong Li, Zhengyang Geng, Hongwu Peng, Jason D. Lee, Deming Chen, Tri Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML 2024. — arXiv:2401.10774
-- **[SOTA]** Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty.* ICML 2024. — arXiv:2401.15077
-- **[Foundational]** Yaniv Leviathan, Matan Kalman, Yossi Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML 2023. — arXiv:2211.17192
-- **[Theory]** Gregor Bachmann, Vaishnavh Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML 2024. — arXiv:2403.06963
-- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Recent]** Anastasios Gerontopoulos, Spyros Gidaris, Nikos Komodakis. *Multi-Token Prediction Needs Registers.* NeurIPS 2025. — arXiv:2505.10518
+- **[Foundational]** Mitchell Stern, Noam Shazeer, Jakob Uszkoreit. *Blockwise Parallel Decoding for Deep Autoregressive Models.* NeurIPS 2018. — [arXiv:1811.03115](https://arxiv.org/abs/1811.03115)
+- **[Foundational]** Weizhen Qi, Yu Yan, Yeyun Gong, Dayiheng Liu, Nan Duan, Jiusheng Chen, Ruofei Zhang, Ming Zhou. *ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training.* Findings of EMNLP 2020. — [arXiv:2001.04063](https://arxiv.org/abs/2001.04063) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.217)
+- **[SOTA]** Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML 2024. — [arXiv:2404.19737](https://arxiv.org/abs/2404.19737)
+- **[SOTA]** Tianle Cai, Yuhong Li, Zhengyang Geng, Hongwu Peng, Jason D. Lee, Deming Chen, Tri Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML 2024. — [arXiv:2401.10774](https://arxiv.org/abs/2401.10774)
+- **[SOTA]** Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty.* ICML 2024. — [arXiv:2401.15077](https://arxiv.org/abs/2401.15077)
+- **[Foundational]** Yaniv Leviathan, Matan Kalman, Yossi Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[Theory]** Gregor Bachmann, Vaishnavh Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML 2024. — [arXiv:2403.06963](https://arxiv.org/abs/2403.06963)
+- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Recent]** Anastasios Gerontopoulos, Spyros Gidaris, Nikos Komodakis. *Multi-Token Prediction Needs Registers.* NeurIPS 2025. — [arXiv:2505.10518](https://arxiv.org/abs/2505.10518) — [DOI](https://doi.org/10.52202/085713-2013)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yuhong Li, Yingbing Huang, et al.. *SnapKV: LLM Knows What You are Looking for Before Generation.* 2024. — [DOI](https://doi.org/10.52202/079017-0722)
 
 ## 10. Worked Example
 

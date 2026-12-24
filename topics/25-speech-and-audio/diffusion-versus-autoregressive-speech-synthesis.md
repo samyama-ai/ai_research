@@ -4,10 +4,11 @@ title: "Diffusion Versus Autoregressive Speech Synthesis Sample Efficiency"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Diffusion Versus Autoregressive Speech Synthesis Sample Efficiency
@@ -86,6 +87,8 @@ Second obstruction: **the deciding metric has no ground truth**. If the two fami
 - Speech-LM scaling laws extended to *synthesis* quality rather than linguistic probing *(frontier — verify)*.
 - Open large corpora (Emilia, ~100k h multilingual) making the matched-data experiment affordable for academic labs.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)); and Cao et al. (2024) on *A Survey on Generative Diffusion Models* ([DOI](https://doi.org/10.1109/tkde.2024.3361474)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four data budgets $D \in \{100, 1\,000, 10\,000, 100\,000\}$ hours, sampled as nested subsets of one corpus (Emilia-EN or LibriHeavy) so smaller budgets are strict subsets. Two model sizes: 150M and 600M params. Train to matched $C_{\mathrm{train}}$ per cell (equal FLOPs, not equal epochs). Eight cells per arm, ~16 runs; ≈3–6k A100-hours total.
@@ -101,21 +104,23 @@ Second obstruction: **the deciding metric has no ground truth**. If the two fami
 
 ## 9. Key References
 
-- **[Foundational]** Popov, Vovk, Gogoryan, Sadekova, Kudinov. *Grad-TTS: A Diffusion Probabilistic Model for Text-to-Speech.* ICML, 2021. — arXiv:2105.06337
-- **[Foundational]** Kong, Ping, Huang, Zhao, Catanzaro. *DiffWave: A Versatile Diffusion Model for Audio Synthesis.* ICLR, 2021. — arXiv:2009.09761
-- **[Foundational]** Wang, Chen, Zhou, Wang, Liu, Chen, Wu, Liu, Ko, Zhao, Huang, Li, Wei. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers (VALL-E).* 2023. — arXiv:2301.02111
-- **[SOTA]** Le, Vyas, Shi, Karrer, Sari, Moritz, Williamson, Manohar, Adi, Mahadeokar, Hsu. *Voicebox: Text-Guided Multilingual Universal Speech Generation at Scale.* NeurIPS, 2023. — arXiv:2306.15687
-- **[SOTA]** Shen, Ju, Tan, Liu, Leng, He, Qin, Zhao, Bian. *NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers.* ICLR, 2024. — arXiv:2304.09116
-- **[SOTA]** Chen, Niu, Chen, Wang, Wang, Liu. *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching.* 2024. — arXiv:2410.06885
-- **[SOTA]** Anastassiou et al. *Seed-TTS: A Family of High-Quality Versatile Speech Generation Models.* 2024. — arXiv:2406.02430
+- **[Foundational]** Popov, Vovk, Gogoryan, Sadekova, Kudinov. *Grad-TTS: A Diffusion Probabilistic Model for Text-to-Speech.* ICML, 2021. — [arXiv:2105.06337](https://arxiv.org/abs/2105.06337)
+- **[Foundational]** Kong, Ping, Huang, Zhao, Catanzaro. *DiffWave: A Versatile Diffusion Model for Audio Synthesis.* ICLR, 2021. — [arXiv:2009.09761](https://arxiv.org/abs/2009.09761)
+- **[Foundational]** Wang, Chen, Zhou, Wang, Liu, Chen, Wu, Liu, Ko, Zhao, Huang, Li, Wei. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers (VALL-E).* 2023. — [arXiv:2301.02111](https://arxiv.org/abs/2301.02111)
+- **[SOTA]** Le, Vyas, Shi, Karrer, Sari, Moritz, Williamson, Manohar, Adi, Mahadeokar, Hsu. *Voicebox: Text-Guided Multilingual Universal Speech Generation at Scale.* NeurIPS, 2023. — [arXiv:2306.15687](https://arxiv.org/abs/2306.15687) — [DOI](https://doi.org/10.52202/075280-0618)
+- **[SOTA]** Shen, Ju, Tan, Liu, Leng, He, Qin, Zhao, Bian. *NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers.* ICLR, 2024. — [arXiv:2304.09116](https://arxiv.org/abs/2304.09116)
+- **[SOTA]** Chen, Niu, Chen, Wang, Wang, Liu. *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching.* 2024. — [arXiv:2410.06885](https://arxiv.org/abs/2410.06885) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.313)
+- **[SOTA]** Anastassiou et al. *Seed-TTS: A Family of High-Quality Versatile Speech Generation Models.* 2024. — [arXiv:2406.02430](https://arxiv.org/abs/2406.02430)
 - **[Control arm]** Meng, Chen, Wang, Wang, Liu, Qian, Wei. *Autoregressive Speech Synthesis without Vector Quantization (MELLE).* ACL, 2025.
-- **[Method]** Lipman, Chen, Ben-Hamu, Nickel, Le. *Flow Matching for Generative Modeling.* ICLR, 2023. — arXiv:2210.02747
-- **[Scaling]** Cuervo, Marxer. *Scaling Properties of Speech Language Models.* EMNLP, 2024. — arXiv:2404.00685
-- **[Scaling]** Betker. *Better Speech Synthesis Through Scaling (TorToiSe).* 2023. — arXiv:2305.07243
-- **[Evaluation]** Chiang, Huang, Lee. *Why We Should Report the Details in Subjective Evaluation of TTS More Rigorously.* Interspeech, 2023.
-- **[Evaluation]** Saeki, Xin, Nakata, Koriyama, Takamichi, Saruwatari. *UTMOS: UTokyo-SaruLab System for VoiceMOS Challenge 2022.* Interspeech, 2022. — arXiv:2204.02152
-- **[Evaluation]** Kilgour, Zuluaga, Roblek, Sharifi. *Fréchet Audio Distance: A Metric for Evaluating Music Enhancement Algorithms.* Interspeech, 2019.
-- **[Survey]** Tan, Qin, Soong, Liu. *A Survey on Neural Speech Synthesis.* 2021. — arXiv:2106.15561
+- **[Method]** Lipman, Chen, Ben-Hamu, Nickel, Le. *Flow Matching for Generative Modeling.* ICLR, 2023. — [arXiv:2210.02747](https://arxiv.org/abs/2210.02747)
+- **[Scaling]** Cuervo, Marxer. *Scaling Properties of Speech Language Models.* EMNLP, 2024. — [arXiv:2404.00685](https://arxiv.org/abs/2404.00685) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.21)
+- **[Scaling]** Betker. *Better Speech Synthesis Through Scaling (TorToiSe).* 2023. — [arXiv:2305.07243](https://arxiv.org/abs/2305.07243)
+- **[Evaluation]** Chiang, Huang, Lee. *Why We Should Report the Details in Subjective Evaluation of TTS More Rigorously.* Interspeech, 2023 — [DOI](https://doi.org/10.21437/interspeech.2023-416)
+- **[Evaluation]** Saeki, Xin, Nakata, Koriyama, Takamichi, Saruwatari. *UTMOS: UTokyo-SaruLab System for VoiceMOS Challenge 2022.* Interspeech, 2022. — [arXiv:2204.02152](https://arxiv.org/abs/2204.02152) — [DOI](https://doi.org/10.21437/interspeech.2022-439)
+- **[Evaluation]** Kilgour, Zuluaga, Roblek, Sharifi. *Fréchet Audio Distance: A Metric for Evaluating Music Enhancement Algorithms.* Interspeech, 2019 — [arXiv:1812.08466](https://arxiv.org/abs/1812.08466)
+- **[Survey]** Tan, Qin, Soong, Liu. *A Survey on Neural Speech Synthesis.* 2021. — [arXiv:2106.15561](https://arxiv.org/abs/2106.15561)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
+- **[SOTA]** Hanqun Cao, Cheng Tan, et al.. *A Survey on Generative Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3361474)
 
 ## 10. Worked Example
 

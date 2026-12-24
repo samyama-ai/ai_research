@@ -4,10 +4,11 @@ title: "Gradient-Free Adaptation Sample Complexity"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gradient-Free Adaptation Sample Complexity
@@ -117,18 +118,18 @@ Cost estimate: $\approx 10^7$ forward-equivalents at 13B for the ZO arms — rou
 
 ## 9. Key References
 
-- **[Foundational]** James C. Spall. *Multivariate Stochastic Approximation Using a Simultaneous Perturbation Gradient Approximation.* IEEE Transactions on Automatic Control, 1992.
-- **[Foundational]** Yurii Nesterov, Vladimir Spokoiny. *Random Gradient-Free Minimization of Convex Functions.* Foundations of Computational Mathematics, 2017.
-- **[Foundational]** Saeed Ghadimi, Guanghui Lan. *Stochastic First- and Zeroth-order Methods for Nonconvex Stochastic Programming.* SIAM Journal on Optimization, 2013.
-- **[Lower bound]** John Duchi, Michael I. Jordan, Martin Wainwright, Andre Wibisono. *Optimal Rates for Zero-Order Convex Optimization: The Power of Two Function Evaluations.* IEEE Transactions on Information Theory, 2015.
-- **[Lower bound]** Kevin Jamieson, Robert Nowak, Benjamin Recht. *Query Complexity of Derivative-Free Optimization.* NeurIPS, 2012.
-- **[SOTA]** Sadhika Malladi, Tianyu Gao, Eshaan Nichani, Alex Damian, Jason D. Lee, Danqi Chen, Sanjeev Arora. *Fine-Tuning Language Models with Just Forward Passes.* NeurIPS, 2023. — arXiv:2305.17333
-- **[SOTA]** Tianxiang Sun, Yunfan Shao, Hong Qian, Xuanjing Huang, Xipeng Qiu. *Black-Box Tuning for Language-Model-as-a-Service.* ICML, 2022.
-- **[SOTA]** Tianxiang Sun, Zhengfu He, Hong Qian, Yunhua Zhou, Xuanjing Huang, Xipeng Qiu. *BBTv2: Towards a Gradient-Free Future with Large Language Models.* EMNLP, 2022.
-- **[Benchmark]** Yihua Zhang et al. *Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark.* ICML, 2024.
-- **[Related]** Aochuan Chen, Yimeng Zhang, Jinghan Jia, James Diffenderfer, Jiancheng Liu, Konstantinos Parasyris, Yihua Zhang, Zheng Zhang, Bhavya Kailkhura, Sijia Liu. *DeepZero: Scaling Up Zeroth-Order Optimization for Deep Model Training.* ICLR, 2024.
-- **[Related]** Atılım Güneş Baydin, Barak A. Pearlmutter, Don Syme, Frank Wood, Philip Torr. *Gradients without Backpropagation.* arXiv preprint, 2022.
-- **[Related]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022.
+- **[Foundational]** James C. Spall. *Multivariate Stochastic Approximation Using a Simultaneous Perturbation Gradient Approximation.* IEEE Transactions on Automatic Control, 1992 — [DOI](https://doi.org/10.1109/9.119632)
+- **[Foundational]** Yurii Nesterov, Vladimir Spokoiny. *Random Gradient-Free Minimization of Convex Functions.* Foundations of Computational Mathematics, 2017 — [DOI](https://doi.org/10.1007/s10208-015-9296-2)
+- **[Foundational]** Saeed Ghadimi, Guanghui Lan. *Stochastic First- and Zeroth-order Methods for Nonconvex Stochastic Programming.* SIAM Journal on Optimization, 2013 — [DOI](https://doi.org/10.1137/120880811)
+- **[Lower bound]** John Duchi, Michael I. Jordan, Martin Wainwright, Andre Wibisono. *Optimal Rates for Zero-Order Convex Optimization: The Power of Two Function Evaluations.* IEEE Transactions on Information Theory, 2015 — [DOI](https://doi.org/10.1109/tit.2015.2409256)
+- **[Lower bound]** Kevin Jamieson, Robert Nowak, Benjamin Recht. *Query Complexity of Derivative-Free Optimization.* NeurIPS, 2012 — [arXiv:1209.2434](https://arxiv.org/abs/1209.2434)
+- **[SOTA]** Sadhika Malladi, Tianyu Gao, Eshaan Nichani, Alex Damian, Jason D. Lee, Danqi Chen, Sanjeev Arora. *Fine-Tuning Language Models with Just Forward Passes.* NeurIPS, 2023. — [arXiv:2305.17333](https://arxiv.org/abs/2305.17333) — [DOI](https://doi.org/10.52202/075280-2308)
+- **[SOTA]** Tianxiang Sun, Yunfan Shao, Hong Qian, Xuanjing Huang, Xipeng Qiu. *Black-Box Tuning for Language-Model-as-a-Service.* ICML, 2022 — [arXiv:2201.03514](https://arxiv.org/abs/2201.03514)
+- **[SOTA]** Tianxiang Sun, Zhengfu He, Hong Qian, Yunhua Zhou, Xuanjing Huang, Xipeng Qiu. *BBTv2: Towards a Gradient-Free Future with Large Language Models.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.259)
+- **[Benchmark]** Yihua Zhang et al. *Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark.* ICML, 2024 — [arXiv:2402.11592](https://arxiv.org/abs/2402.11592)
+- **[Related]** Aochuan Chen, Yimeng Zhang, Jinghan Jia, James Diffenderfer, Jiancheng Liu, Konstantinos Parasyris, Yihua Zhang, Zheng Zhang, Bhavya Kailkhura, Sijia Liu. *DeepZero: Scaling Up Zeroth-Order Optimization for Deep Model Training.* ICLR, 2024 — [arXiv:2310.02025](https://arxiv.org/abs/2310.02025)
+- **[Related]** Atılım Güneş Baydin, Barak A. Pearlmutter, Don Syme, Frank Wood, Philip Torr. *Gradients without Backpropagation.* arXiv preprint, 2022 — [arXiv:2202.08587](https://arxiv.org/abs/2202.08587)
+- **[Related]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022 — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
 
 ## 10. Worked Example
 

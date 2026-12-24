@@ -4,10 +4,11 @@ title: "Architectural Determinants of Quantization Robustness"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Architectural Determinants of Quantization Robustness
@@ -90,6 +91,8 @@ Second obstruction: **the evaluation does not measure what it names.** Perplexit
 - **Native low-precision training** (BitNet b1.58 line, Microsoft Research; fp4/fp8 pretraining at NVIDIA), which sidesteps PTQ entirely and changes what "robustness" means.
 - **Precision-aware scaling laws** extending Kumar et al. to architecture terms.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does attention gating (Bondarenko-style) reduce W4A4 degradation at matched full-precision loss, at a scale where outliers are known to exist?
@@ -101,18 +104,19 @@ Second obstruction: **the evaluation does not measure what it names.** Perplexit
 
 ## 9. Key References
 
-- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[Foundational]** Tim Dettmers, Luke Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Foundational]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — arXiv:2306.12929
-- **[SOTA]** Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — arXiv:2404.00456
-- **[SOTA]** Zechun Liu, Changsheng Zhao, Igor Fedorov, et al. *SpinQuant: LLM Quantization with Learned Rotations.* ICLR, 2025. — arXiv:2405.16406
-- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[SOTA]** Ji Lin, Jiaming Tang, Haotian Tang, et al. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[Theory]** Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, Christopher De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — arXiv:2307.13304
-- **[Key result]** Arash Ahmadian, Saurabh Dash, Hongyu Chen, et al. *Intriguing Properties of Quantization at Scale.* NeurIPS, 2023. — arXiv:2305.19268
-- **[Key result]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, et al. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[Mechanism]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — arXiv:2402.17762
-- **[Related]** Guangxuan Xiao, Ji Lin, Mickael Seznec, et al. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — arXiv:2211.10438
+- **[Foundational]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Foundational]** Tim Dettmers, Luke Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Foundational]** Yelysei Bondarenko, Markus Nagel, Tijmen Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[SOTA]** Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, et al. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs.* NeurIPS, 2024. — [arXiv:2404.00456](https://arxiv.org/abs/2404.00456) — [DOI](https://doi.org/10.52202/079017-3180)
+- **[SOTA]** Zechun Liu, Changsheng Zhao, Igor Fedorov, et al. *SpinQuant: LLM Quantization with Learned Rotations.* ICLR, 2025. — [arXiv:2405.16406](https://arxiv.org/abs/2405.16406)
+- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Ji Lin, Jiaming Tang, Haotian Tang, et al. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[Theory]** Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, Christopher De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS, 2023. — [arXiv:2307.13304](https://arxiv.org/abs/2307.13304)
+- **[Key result]** Arash Ahmadian, Saurabh Dash, Hongyu Chen, et al. *Intriguing Properties of Quantization at Scale.* NeurIPS, 2023. — [arXiv:2305.19268](https://arxiv.org/abs/2305.19268) — [DOI](https://doi.org/10.52202/075280-1486)
+- **[Key result]** Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, et al. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Mechanism]** Mingjie Sun, Xinlei Chen, J. Zico Kolter, Zhuang Liu. *Massive Activations in Large Language Models.* COLM, 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Related]** Guangxuan Xiao, Ji Lin, Mickael Seznec, et al. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models.* ICML, 2023. — [arXiv:2211.10438](https://arxiv.org/abs/2211.10438)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

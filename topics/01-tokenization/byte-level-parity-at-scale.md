@@ -4,10 +4,11 @@ title: "Byte-Level Models Matching Subword Models at Scale"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Byte-Level Models Matching Subword Models at Scale
@@ -100,6 +101,8 @@ Third, latency parity is not FLOP parity. Entropy-based patching requires runnin
 - **Multilingual equity as the primary motivation** — byte models framed as the fix for the token-cost disparity documented by Petrov et al. and Ahia et al.
 - **Adjacent**: tokenizer transfer/retrofitting, which competes with byte models by making the subword stage cheap to replace rather than deleting it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qin et al. (2025) on *A survey of multilingual large language models* ([DOI](https://doi.org/10.1016/j.patter.2024.101118)).
+
 ## 8. Concrete Next Experiment
 
 **The 3B, three-arm, latency-matched ablation.**
@@ -118,17 +121,18 @@ Arm 2 is the point of the design. No published study runs it.
 
 ## 9. Key References
 
-- **[Foundational]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — arXiv:2105.13626
-- **[Foundational]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — arXiv:2103.06874
-- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL, 2025. — arXiv:2412.09871
-- **[SOTA]** Sukjun Hwang, Brandon Wang, Albert Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[SOTA]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
-- **[SOTA]** Junxiong Wang, Tushaar Gangavarapu, Jing Nathan Yan, Alexander M. Rush. *MambaByte: Token-free Selective State Space Model.* COLM, 2024. — arXiv:2401.13660
-- **[Method]** Piotr Nawrot, Jan Chorowski, Adrian Łańcucki, Edoardo M. Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — arXiv:2211.09761
-- **[Evidence]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Evidence]** Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David R. Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — arXiv:2305.13707
-- **[Theory]** Nived Rajaraman, Jiantao Jiao, Kannan Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — arXiv:2404.08335
+- **[Foundational]** Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir Kale, Adam Roberts, Colin Raffel. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL, 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[Foundational]** Jonathan H. Clark, Dan Garrette, Iulia Turc, John Wieting. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL, 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[SOTA]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer. *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL, 2025. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[SOTA]** Sukjun Hwang, Brandon Wang, Albert Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[SOTA]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA]** Junxiong Wang, Tushaar Gangavarapu, Jing Nathan Yan, Alexander M. Rush. *MambaByte: Token-free Selective State Space Model.* COLM, 2024. — [arXiv:2401.13660](https://arxiv.org/abs/2401.13660)
+- **[Method]** Piotr Nawrot, Jan Chorowski, Adrian Łańcucki, Edoardo M. Ponti. *Efficient Transformers with Dynamic Token Pooling.* ACL, 2023. — [arXiv:2211.09761](https://arxiv.org/abs/2211.09761) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.353)
+- **[Evidence]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Evidence]** Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David R. Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Theory]** Nived Rajaraman, Jiantao Jiao, Kannan Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — [arXiv:2404.08335](https://arxiv.org/abs/2404.08335)
 - **[Survey]** Sander Land, Catherine Arnett et al. — see the tokenization-analysis literature; no single authoritative survey of byte-vs-subword scaling exists as of 2026.
+- **[SOTA]** Libo Qin, Qiguang Chen, et al.. *A survey of multilingual large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2024.101118)
 
 ## 10. Worked Example
 

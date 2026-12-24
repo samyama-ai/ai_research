@@ -4,10 +4,11 @@ title: "Scaling Behavior of Chain-of-Thought Length"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Behavior of Chain-of-Thought Length
@@ -89,6 +90,8 @@ Third: **benchmark granularity**. AIME 2024 has 30 problems. A one-item change i
 - **Latent / continuous CoT.** Recurrent-depth and looped-transformer variants that add serial compute without emitting tokens, which would decouple "reasoning" from "length" and make the measurement problem tractable *(frontier — verify)*.
 - **Faithfulness measurement.** Anthropic-style work on whether traces mention the cues that actually drive the answer; directly relevant to the methodological block in §5.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** under exogenous budget control, is $\mathrm{Acc}(B)$ monotone-saturating or peaked?
@@ -99,19 +102,21 @@ Third: **benchmark granularity**. AIME 2024 has 30 problems. A one-item change i
 
 ## 9. Key References
 
-- **[Foundational]** Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory]** Feng, Zhang, Gu, Ye, He, Wang. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS, 2023. — arXiv:2305.15408
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
-- **[SOTA]** Muennighoff, Yang, Shi, Li, Fei-Fei, Hajishirzi, Zettlemoyer, Liang, Candès, Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[Counterpoint]** Chen et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* 2024. — arXiv:2412.21187
-- **[Counterpoint]** Shojaee, Mirzadeh, Alizadeh, Horton, Bengio, Farajtabar. *The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity.* Apple, 2025.
-- **[Related]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
-- **[Related]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
+- **[Foundational]** Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Feng, Zhang, Gu, Ye, He, Wang. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS, 2023. — [arXiv:2305.15408](https://arxiv.org/abs/2305.15408) — [DOI](https://doi.org/10.52202/075280-3100)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Brown, Juravsky, Ehrlich, Clark, Le, Ré, Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Muennighoff, Yang, Shi, Li, Fei-Fei, Hajishirzi, Zettlemoyer, Liang, Candès, Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Counterpoint]** Chen et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* 2024. — [arXiv:2412.21187](https://arxiv.org/abs/2412.21187)
+- **[Counterpoint]** Shojaee, Mirzadeh, Alizadeh, Horton, Bengio, Farajtabar. *The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity.* Apple, 2025 — [DOI](https://doi.org/10.52202/085713-3603)
+- **[Related]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Related]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

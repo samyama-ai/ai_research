@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting During RL Fine-Tuning"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting During RL Fine-Tuning
@@ -116,18 +117,18 @@ Tertiary and real, but not primary: matched-reward comparisons need the control 
 
 ## 9. Key References
 
-- **[Foundational]** Kirkpatrick, Pascanu, Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017.
-- **[Foundational]** Ouyang, Wu, Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Foundational]** Stiennon, Ouyang, Wu, et al. *Learning to summarize from human feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Kotha, Jain, Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024.
-- **[SOTA]** Kirk, Mediratta, Nalmpantis, et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024.
-- **[SOTA]** Shenfeld, Pari, Agrawal. *RL's Razor: Why Online Reinforcement Learning Forgets Less.* Preprint, 2025.
-- **[Theory]** Evron, Moroshko, Ward, Srebro, Soudry. *How catastrophic can catastrophic forgetting be in linear regression?* COLT, 2022.
+- **[Foundational]** Kirkpatrick, Pascanu, Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017 — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** Ouyang, Wu, Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** Stiennon, Ouyang, Wu, et al. *Learning to summarize from human feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Kotha, Jain, Raghunathan. *Understanding Catastrophic Forgetting in Language Models via Implicit Inference.* ICLR, 2024 — [arXiv:2309.10105](https://arxiv.org/abs/2309.10105)
+- **[SOTA]** Kirk, Mediratta, Nalmpantis, et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024 — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[SOTA]** Shenfeld, Pari, Agrawal. *RL's Razor: Why Online Reinforcement Learning Forgets Less.* Preprint, 2025 — [arXiv:2509.04259](https://arxiv.org/abs/2509.04259)
+- **[Theory]** Evron, Moroshko, Ward, Srebro, Soudry. *How catastrophic can catastrophic forgetting be in linear regression?* COLT, 2022 — [arXiv:2205.09588](https://arxiv.org/abs/2205.09588)
 - **[Theory]** Ramasesh, Lewkowycz, Dyer. *Effect of scale on catastrophic forgetting in neural networks.* ICLR, 2022.
-- **[Method]** Kumar, Raghunathan, Jones, Ma, Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — arXiv:2202.10054
-- **[Method]** Wortsman, Ilharco, Kim, et al. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — arXiv:2109.01903
-- **[Survey]** Wang, Zhang, Su, Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024.
+- **[Method]** Kumar, Raghunathan, Jones, Ma, Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — [arXiv:2202.10054](https://arxiv.org/abs/2202.10054)
+- **[Method]** Wortsman, Ilharco, Kim, et al. *Robust fine-tuning of zero-shot models.* CVPR, 2022. — [arXiv:2109.01903](https://arxiv.org/abs/2109.01903) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00780)
+- **[Survey]** Wang, Zhang, Su, Zhu. *A Comprehensive Survey of Continual Learning: Theory, Method and Application.* IEEE TPAMI, 2024 — [DOI](https://doi.org/10.1109/tpami.2024.3367329)
 
 ## 10. Worked Example
 

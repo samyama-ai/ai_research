@@ -4,10 +4,11 @@ title: "Provable Manifold Adaptivity of Diffusion Sampling"
 topic: 34-diffusion-generative
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Manifold Adaptivity of Diffusion Sampling
@@ -109,18 +110,18 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** V. De Bortoli. *Convergence of Denoising Diffusion Models under the Manifold Hypothesis.* TMLR, 2022. — arXiv:2208.05314
-- **[Foundational]** S. Chen, S. Chewi, J. Li, Y. Li, A. Salim, A. R. Zhang. *Sampling is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023. — arXiv:2209.11215
-- **[SOTA]** J. Benton, V. De Bortoli, A. Doucet, G. Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024. — arXiv:2308.03686
-- **[SOTA]** K. Oko, S. Akiyama, T. Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — arXiv:2303.01861
-- **[SOTA]** M. Chen, K. Huang, T. Zhao, M. Wang. *Score Approximation, Estimation and Distribution Recovery of Diffusion Models on Low-Dimensional Data.* ICML, 2023. — arXiv:2302.07194
-- **[SOTA]** G. Li, Y. Yan. *Adapting to Unknown Low-Dimensional Structures in Score-Based Diffusion Models.* NeurIPS, 2024. — arXiv:2405.14861
-- **[SOTA]** P. Potaptchik, I. Azangulov, G. Deligiannidis. *Linear Convergence of Diffusion Models Under the Manifold Hypothesis.* 2024. — arXiv:2410.09046
-- **[SOTA]** I. Azangulov, G. Deligiannidis, J. Rousseau. *Convergence of Diffusion Models Under the Manifold Hypothesis in High-Dimensions.* 2024. — arXiv:2409.18804
-- **[Measurement]** J. Stanczuk, G. Batzolis, T. Cristianini, C.-B. Schönlieb. *Diffusion Models Encode the Intrinsic Dimension of Data Manifolds.* ICML, 2024. — arXiv:2212.12611
-- **[Measurement]** P. Pope, C. Zhu, A. Abdelkader, M. Goldblum, T. Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR, 2021. — arXiv:2104.08894
-- **[Alternative mechanism]** Z. Kadkhodaie, F. Guth, E. P. Simoncelli, S. Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024. — arXiv:2310.02557
-- **[Survey]** T. Karras, M. Aittala, T. Aila, S. Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — arXiv:2206.00364
+- **[Foundational]** V. De Bortoli. *Convergence of Denoising Diffusion Models under the Manifold Hypothesis.* TMLR, 2022. — [arXiv:2208.05314](https://arxiv.org/abs/2208.05314)
+- **[Foundational]** S. Chen, S. Chewi, J. Li, Y. Li, A. Salim, A. R. Zhang. *Sampling is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[SOTA]** J. Benton, V. De Bortoli, A. Doucet, G. Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024. — [arXiv:2308.03686](https://arxiv.org/abs/2308.03686)
+- **[SOTA]** K. Oko, S. Akiyama, T. Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — [arXiv:2303.01861](https://arxiv.org/abs/2303.01861)
+- **[SOTA]** M. Chen, K. Huang, T. Zhao, M. Wang. *Score Approximation, Estimation and Distribution Recovery of Diffusion Models on Low-Dimensional Data.* ICML, 2023. — [arXiv:2302.07194](https://arxiv.org/abs/2302.07194)
+- **[SOTA]** G. Li, Y. Yan. *Adapting to Unknown Low-Dimensional Structures in Score-Based Diffusion Models.* NeurIPS, 2024. — [arXiv:2405.14861](https://arxiv.org/abs/2405.14861) — [DOI](https://doi.org/10.52202/079017-4012)
+- **[SOTA]** P. Potaptchik, I. Azangulov, G. Deligiannidis. *Linear Convergence of Diffusion Models Under the Manifold Hypothesis.* 2024. — [arXiv:2410.09046](https://arxiv.org/abs/2410.09046)
+- **[SOTA]** I. Azangulov, G. Deligiannidis, J. Rousseau. *Convergence of Diffusion Models Under the Manifold Hypothesis in High-Dimensions.* 2024. — [arXiv:2409.18804](https://arxiv.org/abs/2409.18804)
+- **[Measurement]** J. Stanczuk, G. Batzolis, T. Cristianini, C.-B. Schönlieb. *Diffusion Models Encode the Intrinsic Dimension of Data Manifolds.* ICML, 2024. — [arXiv:2212.12611](https://arxiv.org/abs/2212.12611)
+- **[Measurement]** P. Pope, C. Zhu, A. Abdelkader, M. Goldblum, T. Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR, 2021. — [arXiv:2104.08894](https://arxiv.org/abs/2104.08894)
+- **[Alternative mechanism]** Z. Kadkhodaie, F. Guth, E. P. Simoncelli, S. Mallat. *Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations.* ICLR, 2024. — [arXiv:2310.02557](https://arxiv.org/abs/2310.02557)
+- **[Survey]** T. Karras, M. Aittala, T. Aila, S. Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
 
 ## 10. Worked Example
 

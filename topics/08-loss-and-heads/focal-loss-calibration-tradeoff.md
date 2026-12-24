@@ -4,10 +4,11 @@ title: "Focal Loss and Calibration Trade-off"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Focal Loss and Calibration Trade-off
@@ -87,6 +88,8 @@ i.e. focal loss upper-bounds a cross-entropy objective with an entropy bonus of 
 - Calibration of LLM token heads and of RLHF reward models, where focal-style reweighting is being tried against selective-prediction objectives. *(frontier — verify.)*
 - Detection- and segmentation-specific calibration where focal loss is the default classification loss (Pathiraja et al., CVPR 2023; Küppers et al., CVPR-W 2020) — here the trade-off is unavoidable, since removing focal loss changes the imbalance handling too.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does focal loss improve calibration beyond what one temperature parameter buys?
@@ -104,17 +107,18 @@ Report NLL and Brier alongside; a calibration gain paid for with worse NLL is a 
 
 ## 9. Key References
 
-- **[Foundational]** Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. *Focal Loss for Dense Object Detection.* ICCV, 2017. — arXiv:1708.02002
-- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[SOTA]** Jishnu Mukhoti, Viveka Kulharia, Amartya Sanyal, Stuart Golodetz, Philip H.S. Torr, Puneet K. Dokania. *Calibrating Deep Neural Networks using Focal Loss.* NeurIPS, 2020. — arXiv:2002.09437
-- **[Theory]** Nontawat Charoenphakdee, Jayakorn Vongkulbhisal, Nuttapong Chairatanakul, Masashi Sugiyama. *On Focal Loss for Class-Posterior Probability Estimation: A Theoretical Perspective.* CVPR, 2021. — arXiv:2011.09172
-- **[SOTA]** Arindam Ghosh, Thomas Schaaf, Matthew R. Gormley. *AdaFocal: Calibration-aware Adaptive Focal Loss.* NeurIPS, 2022.
-- **[SOTA]** Linwei Tao, Minjing Dong, Chang Xu. *Dual Focal Loss for Calibration.* ICML, 2023.
-- **[Measurement]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[Measurement]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — arXiv:2211.16886
-- **[Measurement]** Sebastian G. Gruber, Florian Büttner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022.
-- **[Counter-evidence]** Matthias Minderer, Josip Djolonga, Rob Romijnders, Frances Hubis, Xiaohua Zhai, Neil Houlsby, Dustin Tran, Mario Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — arXiv:2106.07998
-- **[Survey]** Jeremy Nixon, Michael W. Dusenberry, Linchuan Zhang, Ghassen Jerfel, Dustin Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019. — arXiv:1904.01685
+- **[Foundational]** Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. *Focal Loss for Dense Object Detection.* ICCV, 2017. — [arXiv:1708.02002](https://arxiv.org/abs/1708.02002)
+- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[SOTA]** Jishnu Mukhoti, Viveka Kulharia, Amartya Sanyal, Stuart Golodetz, Philip H.S. Torr, Puneet K. Dokania. *Calibrating Deep Neural Networks using Focal Loss.* NeurIPS, 2020. — [arXiv:2002.09437](https://arxiv.org/abs/2002.09437)
+- **[Theory]** Nontawat Charoenphakdee, Jayakorn Vongkulbhisal, Nuttapong Chairatanakul, Masashi Sugiyama. *On Focal Loss for Class-Posterior Probability Estimation: A Theoretical Perspective.* CVPR, 2021. — [arXiv:2011.09172](https://arxiv.org/abs/2011.09172) — [DOI](https://doi.org/10.1109/cvpr46437.2021.00516)
+- **[SOTA]** Arindam Ghosh, Thomas Schaaf, Matthew R. Gormley. *AdaFocal: Calibration-aware Adaptive Focal Loss.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0116)
+- **[SOTA]** Linwei Tao, Minjing Dong, Chang Xu. *Dual Focal Loss for Calibration.* ICML, 2023 — [arXiv:2305.13665](https://arxiv.org/abs/2305.13665)
+- **[Measurement]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Measurement]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[Measurement]** Sebastian G. Gruber, Florian Büttner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0627)
+- **[Counter-evidence]** Matthias Minderer, Josip Djolonga, Rob Romijnders, Frances Hubis, Xiaohua Zhai, Neil Houlsby, Dustin Tran, Mario Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[Survey]** Jeremy Nixon, Michael W. Dusenberry, Linchuan Zhang, Ghassen Jerfel, Dustin Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019. — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

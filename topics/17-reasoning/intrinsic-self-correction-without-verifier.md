@@ -4,10 +4,11 @@ title: "Verifier-Free Self-Correction Without External Signal"
 topic: 17-reasoning
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Verifier-Free Self-Correction Without External Signal
@@ -106,6 +107,8 @@ Underneath: the critic and the generator are the *same* distribution. If $\pi_\t
 - **Confidence/internal-state probes** — using hidden-state calibration rather than verbalized critique as the correction signal. Verifier-free by construction; reported gains are small and single-lab. *(frontier — verify)*
 - **Long-CoT ablation** — isolating backtracking tokens in R1-class traces. Several preprints; no consensus. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is verifier-free self-correction net-positive at matched compute for any current model?
@@ -120,18 +123,20 @@ Cost estimate: about $10^7$ generated tokens per cell, 6 cells, 4 arms — a few
 
 ## 9. Key References
 
-- **[Foundational]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — arXiv:2310.01798
-- **[Foundational]** Madaan et al. *Self-Refine: Iterative Refinement with Self-Feedback.* NeurIPS 2023. — arXiv:2303.17651
-- **[Foundational]** Shinn, Cassano, Berman, Gopinath, Narasimhan, Yao. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS 2023. — arXiv:2303.11366
-- **[Survey]** Kamoi, Zhang, Zhang, Han, Zhang. *When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs.* TACL, 2024. — arXiv:2406.01297
-- **[SOTA]** Kumar, Zhuang, Agarwal, Su, Co-Reyes, Singh, et al. *Training Language Models to Self-Correct via Reinforcement Learning.* ICLR 2025. — arXiv:2409.12917
-- **[SOTA]** Qu, Zhang, Starre, Setlur, Kumar. *Recursive Introspection: Teaching Language Model Agents How to Self-Improve.* NeurIPS 2024. — arXiv:2407.18219
-- **[Evidence]** Tyen, Mansoor, Cărbune, Chen, Mak. *LLMs Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location.* Findings of ACL 2024. — arXiv:2311.08516
-- **[Evidence]** Stechly, Valmeekam, Kambhampati. *On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks.* ICLR 2025.
-- **[Control]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
-- **[Theory]** Huang, Zhao, Rohatgi, Foster, Krishnamurthy, et al. *Self-Improvement in Language Models: The Sharpening Mechanism.* ICLR 2025. — arXiv:2412.01951
-- **[Scaling]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
+- **[Foundational]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Foundational]** Madaan et al. *Self-Refine: Iterative Refinement with Self-Feedback.* NeurIPS 2023. — [arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — [DOI](https://doi.org/10.52202/075280-2019)
+- **[Foundational]** Shinn, Cassano, Berman, Gopinath, Narasimhan, Yao. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS 2023. — [arXiv:2303.11366](https://arxiv.org/abs/2303.11366) — [DOI](https://doi.org/10.52202/075280-0377)
+- **[Survey]** Kamoi, Zhang, Zhang, Han, Zhang. *When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs.* TACL, 2024. — [arXiv:2406.01297](https://arxiv.org/abs/2406.01297)
+- **[SOTA]** Kumar, Zhuang, Agarwal, Su, Co-Reyes, Singh, et al. *Training Language Models to Self-Correct via Reinforcement Learning.* ICLR 2025. — [arXiv:2409.12917](https://arxiv.org/abs/2409.12917)
+- **[SOTA]** Qu, Zhang, Starre, Setlur, Kumar. *Recursive Introspection: Teaching Language Model Agents How to Self-Improve.* NeurIPS 2024. — [arXiv:2407.18219](https://arxiv.org/abs/2407.18219) — [DOI](https://doi.org/10.52202/079017-1754)
+- **[Evidence]** Tyen, Mansoor, Cărbune, Chen, Mak. *LLMs Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location.* Findings of ACL 2024. — [arXiv:2311.08516](https://arxiv.org/abs/2311.08516) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.826)
+- **[Evidence]** Stechly, Valmeekam, Kambhampati. *On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks.* ICLR 2025 — [arXiv:2402.08115](https://arxiv.org/abs/2402.08115)
+- **[Control]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Theory]** Huang, Zhao, Rohatgi, Foster, Krishnamurthy, et al. *Self-Improvement in Language Models: The Sharpening Mechanism.* ICLR 2025. — [arXiv:2412.01951](https://arxiv.org/abs/2412.01951)
+- **[Scaling]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
 - **[RL]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

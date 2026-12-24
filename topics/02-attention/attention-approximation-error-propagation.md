@@ -4,10 +4,11 @@ title: "Attention Approximation Error Propagation Across Layers"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Approximation Error Propagation Across Layers
@@ -94,6 +95,8 @@ Four named obstructions:
 - **Mechanistic accounts of sinks and massive activations** — Anthropic/EleutherAI-adjacent interpretability groups; Bondarenko et al. (NeurIPS 2023) show sinks are a "no-op" mechanism and that training variants remove them, which would restore the bounded-entry assumption.
 - **Quantization error propagation** — the closest existing analogue, with per-layer sensitivity metrics (Hessian-based, as in GPTQ-lineage work) that are known to transfer poorly across depth. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does per-layer injected error $\epsilon_\ell$ predict end-to-end behavioral error $\Delta$, and is accumulation linear or super-linear in depth?
@@ -105,19 +108,20 @@ Four named obstructions:
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — arXiv:1706.03762
-- **[Theory]** Alman, Song. *Fast Attention Requires Bounded Entries.* NeurIPS 2023. — arXiv:2302.13214
-- **[Theory]** Keles, Wijewardena, Hegde. *On the Computational Complexity of Self-Attention.* ALT 2023.
-- **[Theory]** Kim, Papamakarios, Mnih. *The Lipschitz Constant of Self-Attention.* ICML 2021. — arXiv:2006.04710
-- **[Theory]** Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS 2020. — arXiv:2007.14062
-- **[Theory]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — arXiv:2306.02896
-- **[SOTA]** Han, Zandieh et al. *HyperAttention: Long-context Attention in Near-Linear Time.* ICLR 2024. — arXiv:2310.05869
-- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[SOTA]** Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[Empirical]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[Empirical]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — arXiv:2306.12929
-- **[Evaluation]** Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Survey]** Tay, Dehghani, Bahri, Metzler. *Efficient Transformers: A Survey.* ACM Computing Surveys, 2022. — arXiv:2009.06732
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Theory]** Alman, Song. *Fast Attention Requires Bounded Entries.* NeurIPS 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Theory]** Keles, Wijewardena, Hegde. *On the Computational Complexity of Self-Attention.* ALT 2023 — [arXiv:2209.04881](https://arxiv.org/abs/2209.04881)
+- **[Theory]** Kim, Papamakarios, Mnih. *The Lipschitz Constant of Self-Attention.* ICML 2021. — [arXiv:2006.04710](https://arxiv.org/abs/2006.04710)
+- **[Theory]** Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS 2020. — [arXiv:2007.14062](https://arxiv.org/abs/2007.14062)
+- **[Theory]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[SOTA]** Han, Zandieh et al. *HyperAttention: Long-context Attention in Near-Linear Time.* ICLR 2024. — [arXiv:2310.05869](https://arxiv.org/abs/2310.05869)
+- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Empirical]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Empirical]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[Evaluation]** Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Survey]** Tay, Dehghani, Bahri, Metzler. *Efficient Transformers: A Survey.* ACM Computing Surveys, 2022. — [arXiv:2009.06732](https://arxiv.org/abs/2009.06732) — [DOI](https://doi.org/10.1145/3530811)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

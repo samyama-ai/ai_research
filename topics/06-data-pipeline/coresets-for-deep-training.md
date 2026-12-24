@@ -4,10 +4,11 @@ title: "Coreset Guarantees for Deep Network Training"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Coreset Guarantees for Deep Network Training
@@ -86,6 +87,8 @@ Second obstruction: **the evaluation does not measure what it names**. "Coreset"
 - Coreset theory pushing outward from near-convex classes and from clustering to kernel/NTK-linearized regimes — the honest statement is that NTK-regime results do not transfer to feature-learning regimes. *(frontier — verify)*
 - LLM-side: dedup, quality classifiers, domain mixture optimization. Explicitly not coresets, and rarely evaluated as such.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lin et al. (2024) on *Data-efficient Fine-tuning for LLM-based Recommendation* ([DOI](https://doi.org/10.1145/3626772.3657807)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any selection method beat random uniform sampling at *matched total compute*, once selection cost is charged?
@@ -104,23 +107,24 @@ Second obstruction: **the evaluation does not measure what it names**. "Coreset"
 
 ## 9. Key References
 
-- **[Foundational]** Dan Feldman, Michael Langberg. *A Unified Framework for Approximating and Clustering Data.* STOC, 2011.
-- **[Foundational]** Sariel Har-Peled, Soham Mazumdar. *On Coresets for k-Means and k-Median Clustering.* STOC, 2004.
-- **[Foundational / lower bound]** Alexander Munteanu, Chris Schwiegelshohn, Christian Sohler, David P. Woodruff. *On Coresets for Logistic Regression.* NeurIPS, 2018.
-- **[Theory]** Vladimir Braverman, Vincent Cohen-Addad, Shaofeng H.-C. Jiang, Robert Krauthgamer, Chris Schwiegelshohn, Mads Bjerregaard Toftrup, Xuan Wu. *The Power of Uniform Sampling for Coresets.* FOCS, 2022.
-- **[Theory]** Murad Tukan, Alaa Maalouf, Dan Feldman. *Coresets for Near-Convex Functions.* NeurIPS, 2020.
-- **[SOTA — method]** Baharan Mirzasoleiman, Jeff Bilmes, Jure Leskovec. *Coresets for Data-Efficient Training of Machine Learning Models.* ICML, 2020.
-- **[SOTA — method]** Krishnateja Killamsetty, Durga Sivasubramanian, Ganesh Ramakrishnan, Abir De, Rishabh Iyer. *GRAD-MATCH: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training.* ICML, 2021.
-- **[SOTA — scoring]** Mansheej Paul, Surya Ganguli, Gintare Karolina Dziugaite. *Deep Learning on a Data Diet: Finding Important Examples Early in Training.* NeurIPS, 2021.
-- **[SOTA — scaling claim]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022.
-- **[SOTA — coverage]** Haizhong Zheng, Rui Liu, Fan Lai, Atul Prakash. *Coverage-Centric Coreset Selection for High Pruning Rates.* ICLR, 2023.
-- **[SOTA — influence]** Logan Engstrom, Axel Feldmann, Aleksander Mądry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML, 2024.
-- **[Benchmark]** Chengcheng Guo, Bo Zhao, Yanbing Zhao. *DeepCore: A Comprehensive Library for Coreset Selection in Deep Learning.* DEXA, 2022.
-- **[Benchmark]** Samir Yitzhak Gadre et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS Datasets & Benchmarks, 2023.
-- **[Compute-awareness]** Sachin Goyal, Pratyush Maini, Zachary C. Lipton, Aditi Raghunathan, J. Zico Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR, 2024.
+- **[Foundational]** Dan Feldman, Michael Langberg. *A Unified Framework for Approximating and Clustering Data.* STOC, 2011 — [DOI](https://doi.org/10.1145/1993636.1993712)
+- **[Foundational]** Sariel Har-Peled, Soham Mazumdar. *On Coresets for k-Means and k-Median Clustering.* STOC, 2004 — [DOI](https://doi.org/10.1145/1007352.1007400)
+- **[Foundational / lower bound]** Alexander Munteanu, Chris Schwiegelshohn, Christian Sohler, David P. Woodruff. *On Coresets for Logistic Regression.* NeurIPS, 2018 — [arXiv:1805.08571](https://arxiv.org/abs/1805.08571)
+- **[Theory]** Vladimir Braverman, Vincent Cohen-Addad, Shaofeng H.-C. Jiang, Robert Krauthgamer, Chris Schwiegelshohn, Mads Bjerregaard Toftrup, Xuan Wu. *The Power of Uniform Sampling for Coresets.* FOCS, 2022 — [DOI](https://doi.org/10.1109/focs54457.2022.00051)
+- **[Theory]** Murad Tukan, Alaa Maalouf, Dan Feldman. *Coresets for Near-Convex Functions.* NeurIPS, 2020 — [arXiv:2006.05482](https://arxiv.org/abs/2006.05482)
+- **[SOTA — method]** Baharan Mirzasoleiman, Jeff Bilmes, Jure Leskovec. *Coresets for Data-Efficient Training of Machine Learning Models.* ICML, 2020 — [arXiv:1906.01827](https://arxiv.org/abs/1906.01827)
+- **[SOTA — method]** Krishnateja Killamsetty, Durga Sivasubramanian, Ganesh Ramakrishnan, Abir De, Rishabh Iyer. *GRAD-MATCH: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training.* ICML, 2021 — [arXiv:2103.00123](https://arxiv.org/abs/2103.00123)
+- **[SOTA — scoring]** Mansheej Paul, Surya Ganguli, Gintare Karolina Dziugaite. *Deep Learning on a Data Diet: Finding Important Examples Early in Training.* NeurIPS, 2021 — [arXiv:2107.07075](https://arxiv.org/abs/2107.07075)
+- **[SOTA — scaling claim]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1419)
+- **[SOTA — coverage]** Haizhong Zheng, Rui Liu, Fan Lai, Atul Prakash. *Coverage-Centric Coreset Selection for High Pruning Rates.* ICLR, 2023 — [arXiv:2210.15809](https://arxiv.org/abs/2210.15809)
+- **[SOTA — influence]** Logan Engstrom, Axel Feldmann, Aleksander Mądry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML, 2024 — [arXiv:2401.12926](https://arxiv.org/abs/2401.12926)
+- **[Benchmark]** Chengcheng Guo, Bo Zhao, Yanbing Zhao. *DeepCore: A Comprehensive Library for Coreset Selection in Deep Learning.* DEXA, 2022 — [DOI](https://doi.org/10.1007/978-3-031-12423-5_14)
+- **[Benchmark]** Samir Yitzhak Gadre et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-1179)
+- **[Compute-awareness]** Sachin Goyal, Pratyush Maini, Zachary C. Lipton, Aditi Raghunathan, J. Zico Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
 - **[Robustness]** Baharan Mirzasoleiman, Kaidi Cao, Jure Leskovec. *Coresets for Robust Training of Deep Neural Networks against Noisy Labels.* NeurIPS, 2020.
-- **[Proxy]** Cody Coleman, Christopher Yeh, Stephen Mussmann, Baharan Mirzasoleiman, Peter Bailis, Percy Liang, Jure Leskovec, Matei Zaharia. *Selection via Proxy: Efficient Data Selection for Deep Learning.* ICLR, 2020.
-- **[Survey]** Dan Feldman. *Core-Sets: Updated Survey.* In *Sampling Techniques for Supervised or Unsupervised Tasks*, Springer, 2020.
+- **[Proxy]** Cody Coleman, Christopher Yeh, Stephen Mussmann, Baharan Mirzasoleiman, Peter Bailis, Percy Liang, Jure Leskovec, Matei Zaharia. *Selection via Proxy: Efficient Data Selection for Deep Learning.* ICLR, 2020 — [arXiv:1906.11829](https://arxiv.org/abs/1906.11829)
+- **[Survey]** Dan Feldman. *Core-Sets: Updated Survey.* In *Sampling Techniques for Supervised or Unsupervised Tasks*, Springer, 2020 — [DOI](https://doi.org/10.1007/978-3-030-29349-9_2)
+- **[SOTA]** Xinyu Lin, Wenjie Wang, et al.. *Data-efficient Fine-tuning for LLM-based Recommendation.* 2024. — [DOI](https://doi.org/10.1145/3626772.3657807)
 
 ## 10. Worked Example
 

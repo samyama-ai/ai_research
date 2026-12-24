@@ -4,10 +4,11 @@ title: "Dynamic Adversarial Benchmarks That Do Not Drift"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dynamic Adversarial Benchmarks That Do Not Drift
@@ -97,6 +98,8 @@ and the adversarial loop makes the last three co-move with the first: the item g
 - **Psychometrics-for-LLM:** IRT-based and adaptive-testing evaluation (Vania et al. line; groups at NYU, Stanford CRFM, and Cambridge) *(frontier — verify)*. The adaptive-testing framing supplies the anchor machinery but has not been applied to an adversarial collection loop.
 - **Automated adversarial generation:** red-team and self-play item synthesis, which makes $\mathcal{G}$ cheap enough that a controlled multi-round drift study is finally affordable *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)); and Chen et al. (2025) on *Unleashing the potential of prompt engineering for large language models* ([DOI](https://doi.org/10.1016/j.patter.2025.101260)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a standard DADC loop shift the measurement scale by more than the leaderboard's claimed resolution?
@@ -108,18 +111,20 @@ and the adversarial loop makes the last three co-move with the first: the item g
 
 ## 9. Key References
 
-- **[Foundational]** Nie, Williams, Dinan, Bansal, Weston, Kiela. *Adversarial NLI: A New Benchmark for Natural Language Understanding.* ACL 2020. — arXiv:1910.14599
-- **[Foundational]** Bartolo, Roberts, Welbl, Riedel, Stenetorp. *Beat the AI: Investigating Adversarial Human Annotation for Reading Comprehension.* TACL 8, 2020. — arXiv:2002.00293
-- **[SOTA]** Kiela et al. *Dynabench: Rethinking Benchmarking in NLP.* NAACL 2021. — arXiv:2104.14337
-- **[SOTA]** Wallace, Williams, Jia, Kiela. *Analyzing Dynamic Adversarial Training Data in the Limit.* Findings of ACL 2022.
-- **[SOTA]** White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — arXiv:2406.19314
-- **[SOTA]** Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML 2024. — arXiv:2403.04132
-- **[Method]** Vania, Htut, Huang, Mungra, Pang, Phang, Liu, Cho, Bowman. *Comparing Test Sets with Item Response Theory.* ACL 2021.
-- **[Method]** Kolen, Brennan. *Test Equating, Scaling, and Linking: Methods and Practices.* Springer, 3rd ed., 2014.
-- **[Critique]** Phang, Chen, Huang, Bowman. *Adversarially Constructed Evaluation Sets Are More Challenging, but May Not Be Fair.* Workshop on Dynamic Adversarial Data Collection, 2022.
-- **[Critique]** Singh et al. *The Leaderboard Illusion.* 2025.
-- **[Survey]** Bowman, Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL 2021. — arXiv:2104.02145
-- **[Survey]** Dehghani, Tay, Gritsenko, Zhao, Houlsby, Diaz, Metzler, Vinyals. *The Benchmark Lottery.* 2021. — arXiv:2107.07002
+- **[Foundational]** Nie, Williams, Dinan, Bansal, Weston, Kiela. *Adversarial NLI: A New Benchmark for Natural Language Understanding.* ACL 2020. — [arXiv:1910.14599](https://arxiv.org/abs/1910.14599) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.441)
+- **[Foundational]** Bartolo, Roberts, Welbl, Riedel, Stenetorp. *Beat the AI: Investigating Adversarial Human Annotation for Reading Comprehension.* TACL 8, 2020. — [arXiv:2002.00293](https://arxiv.org/abs/2002.00293) — [DOI](https://doi.org/10.1162/tacl_a_00338)
+- **[SOTA]** Kiela et al. *Dynabench: Rethinking Benchmarking in NLP.* NAACL 2021. — [arXiv:2104.14337](https://arxiv.org/abs/2104.14337) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.324)
+- **[SOTA]** Wallace, Williams, Jia, Kiela. *Analyzing Dynamic Adversarial Training Data in the Limit.* Findings of ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.18)
+- **[SOTA]** White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[SOTA]** Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML 2024. — [arXiv:2403.04132](https://arxiv.org/abs/2403.04132) — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
+- **[Method]** Vania, Htut, Huang, Mungra, Pang, Phang, Liu, Cho, Bowman. *Comparing Test Sets with Item Response Theory.* ACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.92)
+- **[Method]** Kolen, Brennan. *Test Equating, Scaling, and Linking: Methods and Practices.* Springer, 3rd ed., 2014 — [DOI](https://doi.org/10.1007/978-1-4939-0317-7)
+- **[Critique]** Phang, Chen, Huang, Bowman. *Adversarially Constructed Evaluation Sets Are More Challenging, but May Not Be Fair.* Workshop on Dynamic Adversarial Data Collection, 2022 — [DOI](https://doi.org/10.18653/v1/2022.dadc-1.8)
+- **[Critique]** Singh et al. *The Leaderboard Illusion.* 2025 — [DOI](https://doi.org/10.52202/085713-2620)
+- **[Survey]** Bowman, Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL 2021. — [arXiv:2104.02145](https://arxiv.org/abs/2104.02145) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.385)
+- **[Survey]** Dehghani, Tay, Gritsenko, Zhao, Houlsby, Diaz, Metzler, Vinyals. *The Benchmark Lottery.* 2021. — [arXiv:2107.07002](https://arxiv.org/abs/2107.07002)
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
+- **[SOTA]** B.‐C. Chen, Zhaofeng Zhang, et al.. *Unleashing the potential of prompt engineering for large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2025.101260)
 
 ## 10. Worked Example
 

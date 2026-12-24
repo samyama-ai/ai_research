@@ -4,10 +4,11 @@ title: "Compression and Safety Alignment Erosion"
 topic: 12-quantization-compression
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compression and Safety Alignment Erosion
@@ -99,6 +100,8 @@ Compute is the secondary cost: a full grid (5 bit-widths × 3 model sizes × 4 a
 - **Depth of alignment.** Post-Qi-et-al. work on deepening safety beyond the first tokens, which if successful would predict *reduced* compression fragility — an untested falsifiable consequence.
 - **KV-cache and activation quantization safety.** Nearly unstudied compared to weight quantization; a live gap.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does 4-bit quantization erode refusal at fixed capability, and does it worsen with scale?
@@ -111,20 +114,22 @@ Compute is the secondary cost: a full grid (5 bit-widths × 3 model sizes × 4 a
 
 ## 9. Key References
 
-- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — arXiv:2210.17323
-- **[Foundational]** Frantar, Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — arXiv:2301.00774
-- **[Foundational]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** Hong, Duan, Zhang, Wang, Yao, Zhou, et al. *Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression.* ICML, 2024.
-- **[SOTA]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS, 2024. — arXiv:2405.18137
-- **[SOTA]** Wei, Huang, Huang, Xie, Qi, Xia, Mittal, Wang, Henderson. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML, 2024. — arXiv:2402.05162
-- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — arXiv:2306.00978
-- **[SOTA]** Sun, Zhou, Zhao, Kolter. *A Simple and Effective Pruning Approach for Large Language Models (Wanda).* ICLR, 2024. — arXiv:2306.11695
-- **[Context]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Context]** Qi, Panda, Lyu, Ma, Roy, Beirami, Mittal, Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — arXiv:2406.05946
-- **[Benchmark]** Mazeika, Phan, Yin, Zou, Wang, Hendrycks, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Benchmark]** Röttger, Kirk, Vidgen, Attanasio, Bianchi, Hovy. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models.* NAACL, 2024. — arXiv:2308.01263
-- **[Survey]** Xu, Gupta, Li, Bentham, Srikumar. *Beyond Perplexity: Multi-dimensional Safety Evaluation of LLM Compression.* 2024.
-- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024.
+- **[Foundational]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR, 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[Foundational]** Frantar, Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML, 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[Foundational]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Hong, Duan, Zhang, Wang, Yao, Zhou, et al. *Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression.* ICML, 2024 — [arXiv:2403.15447](https://arxiv.org/abs/2403.15447)
+- **[SOTA]** Egashira, Vero, Staab, He, Vechev. *Exploiting LLM Quantization.* NeurIPS, 2024. — [arXiv:2405.18137](https://arxiv.org/abs/2405.18137)
+- **[SOTA]** Wei, Huang, Huang, Xie, Qi, Xia, Mittal, Wang, Henderson. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML, 2024. — [arXiv:2402.05162](https://arxiv.org/abs/2402.05162)
+- **[SOTA]** Lin, Tang, Tang, Yang, Dang, Han. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys, 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Sun, Zhou, Zhao, Kolter. *A Simple and Effective Pruning Approach for Large Language Models (Wanda).* ICLR, 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[Context]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Context]** Qi, Panda, Lyu, Ma, Roy, Beirami, Mittal, Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[Benchmark]** Mazeika, Phan, Yin, Zou, Wang, Hendrycks, et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Benchmark]** Röttger, Kirk, Vidgen, Attanasio, Bianchi, Hovy. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models.* NAACL, 2024. — [arXiv:2308.01263](https://arxiv.org/abs/2308.01263)
+- **[Survey]** Xu, Gupta, Li, Bentham, Srikumar. *Beyond Perplexity: Multi-dimensional Safety Evaluation of LLM Compression.* 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.901)
+- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

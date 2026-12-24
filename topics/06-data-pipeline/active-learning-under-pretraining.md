@@ -4,10 +4,11 @@ title: "Active Learning Gains Under Foundation-Model Pretraining"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Active Learning Gains Under Foundation-Model Pretraining
@@ -99,6 +100,8 @@ Additionally, the ceiling is small by construction: when zero-shot error is alre
 - **Active preference/annotation selection for RLHF and reward models** — selecting which comparisons to have labeled. *(frontier — verify)* the strongest reported gains here remain internal to labs and largely unablated in public.
 - **Benchmark infrastructure** for honest AL comparison — the reproducibility line started by Munjal et al. (CVPR 2022) and Lowell et al. (2019) has not yet been extended to LLM-scale checkpoints. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *A Survey on Deep Active Learning: Recent Advances and New Frontiers* ([DOI](https://doi.org/10.1109/tnnls.2024.3396463)); and Wang et al. (2024) on *A comprehensive survey on deep active learning in medical image analysis* ([DOI](https://doi.org/10.1016/j.media.2024.103201)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three checkpoints spanning capability — a 0.5B, a 8B, and a 70B open-weights LLM — on five text classification/extraction tasks with $\ge 50{,}000$ pool items each and a *held-out, decontaminated* test set (n-gram overlap screened against a public pretraining corpus proxy). Label budgets $B\in\{50,200,800,3200\}$, $R=4$ rounds, 10 seeds per cell.
@@ -115,18 +118,20 @@ Secondary readout: $\rho_{\text{tr}}$ of the 0.5B-acquired set evaluated on the 
 ## 9. Key References
 
 - **[Foundational]** Burr Settles. *Active Learning Literature Survey.* University of Wisconsin–Madison Technical Report 1648, 2009.
-- **[Foundational]** Ozan Sener, Silvio Savarese. *Active Learning for Convolutional Neural Networks: A Core-Set Approach.* ICLR, 2018. — arXiv:1708.00489
-- **[SOTA]** Jordan Ash, Chicheng Zhang, Akshay Krishnamurthy, John Langford, Alekh Agarwal. *Deep Batch Active Learning by Diverse, Uncertain Gradient Lower Bounds (BADGE).* ICLR, 2020. — arXiv:1906.03671
-- **[Critique]** David Lowell, Zachary C. Lipton, Byron C. Wallace. *Practical Obstacles to Deploying Active Learning.* EMNLP-IJCNLP, 2019.
-- **[Critique]** Prateek Munjal, Nasir Hayat, Munawar Hayat, Jamshid Sourati, Shadab Khan. *Towards Robust and Reproducible Active Learning Using Neural Networks.* CVPR, 2022.
-- **[SOTA]** Guy Hacohen, Avihu Dekel, Daphna Weinshall. *Active Learning on a Budget: Opposite Strategies Suit High and Low Budgets.* ICML, 2022.
-- **[SOTA]** Alex Tamkin, Dat Pham Nguyen, Salil Deshpande, Jesse Mu, Noah Goodman. *Active Learning Helps Pretrained Models Learn the Intended Task.* NeurIPS, 2022.
-- **[SOTA]** Katerina Margatina, Timo Schick, Nikolaos Aletras, Jane Dwivedi-Yu. *Active Learning Principles for In-Context Learning with Large Language Models.* Findings of EMNLP, 2023.
-- **[Adjacent]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022.
+- **[Foundational]** Ozan Sener, Silvio Savarese. *Active Learning for Convolutional Neural Networks: A Core-Set Approach.* ICLR, 2018. — [arXiv:1708.00489](https://arxiv.org/abs/1708.00489)
+- **[SOTA]** Jordan Ash, Chicheng Zhang, Akshay Krishnamurthy, John Langford, Alekh Agarwal. *Deep Batch Active Learning by Diverse, Uncertain Gradient Lower Bounds (BADGE).* ICLR, 2020. — [arXiv:1906.03671](https://arxiv.org/abs/1906.03671)
+- **[Critique]** David Lowell, Zachary C. Lipton, Byron C. Wallace. *Practical Obstacles to Deploying Active Learning.* EMNLP-IJCNLP, 2019 — [DOI](https://doi.org/10.18653/v1/d19-1003)
+- **[Critique]** Prateek Munjal, Nasir Hayat, Munawar Hayat, Jamshid Sourati, Shadab Khan. *Towards Robust and Reproducible Active Learning Using Neural Networks.* CVPR, 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.00032)
+- **[SOTA]** Guy Hacohen, Avihu Dekel, Daphna Weinshall. *Active Learning on a Budget: Opposite Strategies Suit High and Low Budgets.* ICML, 2022 — [arXiv:2202.02794](https://arxiv.org/abs/2202.02794)
+- **[SOTA]** Alex Tamkin, Dat Pham Nguyen, Salil Deshpande, Jesse Mu, Noah Goodman. *Active Learning Helps Pretrained Models Learn the Intended Task.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2040)
+- **[SOTA]** Katerina Margatina, Timo Schick, Nikolaos Aletras, Jane Dwivedi-Yu. *Active Learning Principles for In-Context Learning with Large Language Models.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.334)
+- **[Adjacent]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1419)
 - **[Adjacent]** Sören Mindermann et al. *Prioritized Training on Points that are Learnable, Worth Learning, and Not Yet Learnt (RHO-Loss).* ICML, 2022.
-- **[Adjacent]** Cody Coleman et al. *Selection via Proxy: Efficient Data Selection for Deep Learning.* ICLR, 2020.
-- **[Cold start]** Michelle Yuan, Hsuan-Tien Lin, Jordan Boyd-Graber. *Cold-start Active Learning through Self-supervised Language Modeling.* EMNLP, 2020.
-- **[Survey]** Zhisong Zhang, Emma Strubell, Eduard Hovy. *A Survey of Active Learning for Natural Language Processing.* EMNLP, 2022.
+- **[Adjacent]** Cody Coleman et al. *Selection via Proxy: Efficient Data Selection for Deep Learning.* ICLR, 2020 — [arXiv:1906.11829](https://arxiv.org/abs/1906.11829)
+- **[Cold start]** Michelle Yuan, Hsuan-Tien Lin, Jordan Boyd-Graber. *Cold-start Active Learning through Self-supervised Language Modeling.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.637)
+- **[Survey]** Zhisong Zhang, Emma Strubell, Eduard Hovy. *A Survey of Active Learning for Natural Language Processing.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.414)
+- **[SOTA]** Dongyuan Li, Zhen Rong Wang, et al.. *A Survey on Deep Active Learning: Recent Advances and New Frontiers.* 2024. — [DOI](https://doi.org/10.1109/tnnls.2024.3396463)
+- **[SOTA]** Haoran Wang, Qiuye Jin, et al.. *A comprehensive survey on deep active learning in medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.media.2024.103201)
 
 ## 10. Worked Example
 

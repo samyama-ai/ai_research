@@ -4,10 +4,11 @@ title: "Loss Landscape Effect of Output Head Initialization"
 topic: 08-loss-and-heads
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Landscape Effect of Output Head Initialization
@@ -107,16 +108,16 @@ Secondary readout: $\Delta_T$ at 1% of training, which the lazy-training theory 
 ## 9. Key References
 
 - **[Foundational]** Xavier Glorot, Yoshua Bengio. *Understanding the difficulty of training deep feedforward neural networks.* AISTATS, 2010.
-- **[Foundational]** Lénaïc Chizat, Edouard Oyallon, Francis Bach. *On Lazy Training in Differentiable Programming.* NeurIPS, 2019. — arXiv:1812.07956
-- **[Foundational]** Laurent Dinh, Razvan Pascanu, Samy Bengio, Yoshua Bengio. *Sharp Minima Can Generalize For Deep Nets.* ICML, 2017. — arXiv:1703.04933
-- **[SOTA]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[SOTA]** Ananya Kumar, Aditi Raghunathan, Robbie Jones, Tengyu Ma, Percy Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — arXiv:2202.10054
-- **[Established]** Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. *Focal Loss for Dense Object Detection.* ICCV, 2017. — arXiv:1708.02002
-- **[Established]** Hongyi Zhang, Yann N. Dauphin, Tengyu Ma. *Fixup Initialization: Residual Learning Without Normalization.* ICLR, 2019. — arXiv:1901.09321
-- **[Established]** Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, Michael Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML, 2020. — arXiv:1912.05671
-- **[Established]** Vardan Papyan, X. Y. Han, David L. Donoho. *Prevalence of neural collapse during the terminal phase of deep learning training.* PNAS 117(40), 2020. — arXiv:2008.08186
-- **[Survey]** Vardan Papyan. *Traces of Class/Cross-Class Structure Pervade Deep Learning Spectra.* JMLR 21(252), 2020.
+- **[Foundational]** Lénaïc Chizat, Edouard Oyallon, Francis Bach. *On Lazy Training in Differentiable Programming.* NeurIPS, 2019. — [arXiv:1812.07956](https://arxiv.org/abs/1812.07956)
+- **[Foundational]** Laurent Dinh, Razvan Pascanu, Samy Bengio, Yoshua Bengio. *Sharp Minima Can Generalize For Deep Nets.* ICML, 2017. — [arXiv:1703.04933](https://arxiv.org/abs/1703.04933)
+- **[SOTA]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Ananya Kumar, Aditi Raghunathan, Robbie Jones, Tengyu Ma, Percy Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — [arXiv:2202.10054](https://arxiv.org/abs/2202.10054)
+- **[Established]** Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. *Focal Loss for Dense Object Detection.* ICCV, 2017. — [arXiv:1708.02002](https://arxiv.org/abs/1708.02002)
+- **[Established]** Hongyi Zhang, Yann N. Dauphin, Tengyu Ma. *Fixup Initialization: Residual Learning Without Normalization.* ICLR, 2019. — [arXiv:1901.09321](https://arxiv.org/abs/1901.09321)
+- **[Established]** Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, Michael Carbin. *Linear Mode Connectivity and the Lottery Ticket Hypothesis.* ICML, 2020. — [arXiv:1912.05671](https://arxiv.org/abs/1912.05671)
+- **[Established]** Vardan Papyan, X. Y. Han, David L. Donoho. *Prevalence of neural collapse during the terminal phase of deep learning training.* PNAS 117(40), 2020. — [arXiv:2008.08186](https://arxiv.org/abs/2008.08186) — [DOI](https://doi.org/10.1073/pnas.2015509117)
+- **[Survey]** Vardan Papyan. *Traces of Class/Cross-Class Structure Pervade Deep Learning Spectra.* JMLR 21(252), 2020 — [arXiv:2008.11865](https://arxiv.org/abs/2008.11865)
 
 ## 10. Worked Example
 

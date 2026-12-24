@@ -4,10 +4,11 @@ title: "Sparse Model Expressivity Separation From Dense"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sparse Model Expressivity Separation From Dense
@@ -97,6 +98,8 @@ There is no budget under which the two families are obviously commensurable, bec
 - **Extreme granularity and shared experts.** DeepSeek-lineage and Qwen-lineage models push $E \ge 256$ with shared always-on experts, which partially converts an MoE back into a dense model plus a sparse residual — quietly hedging the reasoning deficit.
 - **Routing as computation, not selection.** Work on expert-choice, dynamic-$k$, and depth-recurrent routing asks whether adaptive *compute per token* rather than adaptive *parameters per token* is where the separation actually lives. Largely unmeasured at scale.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the MoE advantage at matched training compute survive when both arms are separately tuned and the metric is decomposed?
@@ -111,18 +114,19 @@ There is no budget under which the two families are obviously commensurable, bec
 
 ## 9. Key References
 
-- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — arXiv:2101.03961
-- **[SOTA — theory]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Mixture of Parrots: Experts Improve Memorization More Than Reasoning.* ICLR 2025. — arXiv:2410.19034
-- **[SOTA — theory]** Z. Chen, Y. Deng, Y. Wu, Q. Gu, Y. Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS 2022.
-- **[SOTA — scaling]** A. Clark, D. de las Casas, A. Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[SOTA — scaling]** J. Krajewski, J. Ludziejewski, K. Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML 2024. — arXiv:2402.07871
-- **[Supporting]** N. Dikkala, N. Parikh, et al. *On the Benefits of Learning to Route in Mixture-of-Experts Models.* EMNLP 2023.
-- **[Supporting]** Z. Allen-Zhu, Y. Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Supporting]** L. Sanford, D. Hsu, M. Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023.
-- **[Systems]** N. Muennighoff, L. Soldaini, D. Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* ICLR 2025. — arXiv:2409.02060
-- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Survey]** W. Cai, J. Jiang, F. Wang, J. Tang, S. Kim, J. Huang. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
+- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA — theory]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Mixture of Parrots: Experts Improve Memorization More Than Reasoning.* ICLR 2025. — [arXiv:2410.19034](https://arxiv.org/abs/2410.19034)
+- **[SOTA — theory]** Z. Chen, Y. Deng, Y. Wu, Q. Gu, Y. Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[SOTA — scaling]** A. Clark, D. de las Casas, A. Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[SOTA — scaling]** J. Krajewski, J. Ludziejewski, K. Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[Supporting]** N. Dikkala, N. Parikh, et al. *On the Benefits of Learning to Route in Mixture-of-Experts Models.* EMNLP 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.583)
+- **[Supporting]** Z. Allen-Zhu, Y. Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Supporting]** L. Sanford, D. Hsu, M. Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Systems]** N. Muennighoff, L. Soldaini, D. Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* ICLR 2025. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Survey]** W. Cai, J. Jiang, F. Wang, J. Tang, S. Kim, J. Huang. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

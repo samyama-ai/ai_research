@@ -4,10 +4,11 @@ title: "Prosody Controllability Versus Naturalness Trade-off"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prosody Controllability Versus Naturalness Trade-off
@@ -94,6 +95,8 @@ The obstruction is **confounded measurement compounded by statistical cost**.
 - **Flow-matching and diffusion backbones** (Voicebox, Matcha-TTS, E2/F5-style models) trade sampling steps for quality; the classifier-free guidance weight is itself an untracked controllability/naturalness knob. *(frontier — verify)*
 - **Evaluation reform.** VoiceMOS Challenge organizers and the Blizzard/Interspeech evaluation community continue pushing shared anchors and reporting standards; adoption in TTS papers remains partial.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.313)); and Chen et al. (2025) on *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers* ([DOI](https://doi.org/10.1109/taslpro.2025.3530270)).
+
 ## 8. Concrete Next Experiment
 
 **Sweep the control magnitude on one system and measure the curve.**
@@ -106,20 +109,22 @@ The obstruction is **confounded measurement compounded by statistical cost**.
 
 ## 9. Key References
 
-- **[Foundational]** Y. Wang, D. Stanton, Y. Zhang, et al. *Style Tokens: Unsupervised Style Modeling, Control and Transfer in End-to-End Speech Synthesis.* ICML, 2018. — arXiv:1803.09017
-- **[Foundational]** R. Skerry-Ryan, E. Battenberg, Y. Xiao, et al. *Towards End-to-End Prosody Transfer for Expressive Speech Synthesis with Tacotron.* ICML, 2018. — arXiv:1803.09047
-- **[Foundational]** W.-N. Hsu, Y. Zhang, R. Weiss, et al. *Hierarchical Generative Modeling for Controllable Speech Synthesis.* ICLR, 2019. — arXiv:1810.07217
-- **[Foundational]** E. Battenberg, S. Mariooryad, D. Stanton, et al. *Effective Use of Variational Embedding Capacity in Expressive End-to-End Speech Synthesis.* ICASSP, 2020.
-- **[Foundational]** Y. Blau, T. Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML, 2019.
-- **[SOTA]** Y. Ren, C. Hu, X. Tan, et al. *FastSpeech 2: Fast and High-Quality End-to-End Text to Speech.* ICLR, 2021. — arXiv:2006.04558
-- **[SOTA]** Y. A. Li, C. Han, V. S. Raghavan, G. Mischler, N. Mesgarani. *StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models.* NeurIPS, 2023.
-- **[SOTA]** Z. Ju, Y. Wang, K. Shen, et al. *NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models.* ICML, 2024.
-- **[SOTA]** M. Le, A. Vyas, B. Shi, et al. *Voicebox: Text-Guided Multilingual Universal Speech Generation at Scale.* NeurIPS, 2023.
-- **[Method]** Z. Guo, Y. Leng, Y. Wu, S. Zhao, X. Tan. *PromptTTS: Controllable Text-to-Speech with Text Descriptions.* ICASSP, 2023.
-- **[Evaluation]** M. Wester, C. Valentini-Botinhao, G. E. Henter. *Are We Using Enough Listeners? No! An Empirically-Supported Critique of Interspeech 2014 TTS Evaluations.* Interspeech, 2015.
-- **[Evaluation]** S. Le Maguer, S. King, N. Harte. *Back to the Future: Extending the Blizzard Challenge 2013.* Interspeech, 2022.
-- **[Evaluation]** T. Saeki, D. Xin, W. Nakata, et al. *UTMOS: UTokyo-SaruLab System for VoiceMOS Challenge 2022.* Interspeech, 2022.
-- **[Survey]** X. Tan, T. Qin, F. Soong, T.-Y. Liu. *A Survey on Neural Speech Synthesis.* arXiv, 2021. — arXiv:2106.15561
+- **[Foundational]** Y. Wang, D. Stanton, Y. Zhang, et al. *Style Tokens: Unsupervised Style Modeling, Control and Transfer in End-to-End Speech Synthesis.* ICML, 2018. — [arXiv:1803.09017](https://arxiv.org/abs/1803.09017)
+- **[Foundational]** R. Skerry-Ryan, E. Battenberg, Y. Xiao, et al. *Towards End-to-End Prosody Transfer for Expressive Speech Synthesis with Tacotron.* ICML, 2018. — [arXiv:1803.09047](https://arxiv.org/abs/1803.09047)
+- **[Foundational]** W.-N. Hsu, Y. Zhang, R. Weiss, et al. *Hierarchical Generative Modeling for Controllable Speech Synthesis.* ICLR, 2019. — [arXiv:1810.07217](https://arxiv.org/abs/1810.07217)
+- **[Foundational]** E. Battenberg, S. Mariooryad, D. Stanton, et al. *Effective Use of Variational Embedding Capacity in Expressive End-to-End Speech Synthesis.* ICASSP, 2020 — [arXiv:1906.03402](https://arxiv.org/abs/1906.03402)
+- **[Foundational]** Y. Blau, T. Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML, 2019 — [arXiv:1901.07821](https://arxiv.org/abs/1901.07821)
+- **[SOTA]** Y. Ren, C. Hu, X. Tan, et al. *FastSpeech 2: Fast and High-Quality End-to-End Text to Speech.* ICLR, 2021. — [arXiv:2006.04558](https://arxiv.org/abs/2006.04558)
+- **[SOTA]** Y. A. Li, C. Han, V. S. Raghavan, G. Mischler, N. Mesgarani. *StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models.* NeurIPS, 2023 — [arXiv:2306.07691](https://arxiv.org/abs/2306.07691)
+- **[SOTA]** Z. Ju, Y. Wang, K. Shen, et al. *NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models.* ICML, 2024 — [arXiv:2403.03100](https://arxiv.org/abs/2403.03100)
+- **[SOTA]** M. Le, A. Vyas, B. Shi, et al. *Voicebox: Text-Guided Multilingual Universal Speech Generation at Scale.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0618)
+- **[Method]** Z. Guo, Y. Leng, Y. Wu, S. Zhao, X. Tan. *PromptTTS: Controllable Text-to-Speech with Text Descriptions.* ICASSP, 2023 — [DOI](https://doi.org/10.1109/icassp49357.2023.10096285)
+- **[Evaluation]** M. Wester, C. Valentini-Botinhao, G. E. Henter. *Are We Using Enough Listeners? No! An Empirically-Supported Critique of Interspeech 2014 TTS Evaluations.* Interspeech, 2015 — [DOI](https://doi.org/10.21437/interspeech.2015-689)
+- **[Evaluation]** S. Le Maguer, S. King, N. Harte. *Back to the Future: Extending the Blizzard Challenge 2013.* Interspeech, 2022 — [DOI](https://doi.org/10.21437/interspeech.2022-10633)
+- **[Evaluation]** T. Saeki, D. Xin, W. Nakata, et al. *UTMOS: UTokyo-SaruLab System for VoiceMOS Challenge 2022.* Interspeech, 2022 — [DOI](https://doi.org/10.21437/interspeech.2022-439)
+- **[Survey]** X. Tan, T. Qin, F. Soong, T.-Y. Liu. *A Survey on Neural Speech Synthesis.* arXiv, 2021. — [arXiv:2106.15561](https://arxiv.org/abs/2106.15561)
+- **[SOTA]** Yushen Chen, Zhikang Niu, et al.. *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.313)
+- **[SOTA]** Sanyuan Chen, Chengyi Wang, et al.. *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers.* 2025. — [DOI](https://doi.org/10.1109/taslpro.2025.3530270)
 
 ## 10. Worked Example
 

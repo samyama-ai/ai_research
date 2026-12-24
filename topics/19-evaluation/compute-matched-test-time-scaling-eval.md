@@ -4,10 +4,11 @@ title: "Compute-Matched Comparison Protocols for Test-Time Scaling"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Matched Comparison Protocols for Test-Time Scaling
@@ -99,6 +100,8 @@ Third, ground truth for the selector is absent: verifier false positives mean th
 - **Inference-scaling measurement.** Balachandran et al. (Microsoft, 2025, *Inference-Time Scaling for Complex Tasks: Where We Stand and What Lies Ahead*, arXiv:2504.00294) report token-cost distributions and show high variance in tokens spent per problem even at equal accuracy.
 - **Reproducibility audits.** Hochlehnert et al. (2025) and follow-on work on AIME/MATH variance are the main empirical pressure toward multi-seed, matched-decoding protocols. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Muennighoff et al. (2025) on *s1: Simple test-time scaling* ([DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1025)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At matched inference FLOPs, does serial reasoning-token scaling beat parallel sampling with a verifier, and does the ordering survive a change of budget unit?
@@ -114,17 +117,19 @@ Third, ground truth for the selector is absent: verifier false positives mean th
 
 ## 9. Key References
 
-- **[Foundational]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024 — arXiv:2408.03314
-- **[Foundational]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024 — arXiv:2407.21787
-- **[SOTA]** Yangzhen Wu, Zhiqing Sun, Shanda Li, Sean Welleck, Yiming Yang. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models.* 2024 — arXiv:2408.00724
-- **[SOTA]** Niklas Muennighoff, Zitong Yang, Weijia Shi, et al. *s1: Simple test-time scaling.* 2025 — arXiv:2501.19393
-- **[Critique]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024 — arXiv:2411.17501
-- **[Critique]** Andreas Hochlehnert, Hardik Bhatnagar, Vishaal Udandarao, et al. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* 2025 — arXiv:2504.07086
-- **[Critique]** Yang Yue, Zhiqi Chen, Rui Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025 — arXiv:2504.13837
-- **[Theory]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024 — arXiv:2401.00448
-- **[Method]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024 — arXiv:2411.00640
-- **[Survey]** Vidhisha Balachandran, Jingya Chen, Lingjiao Chen, et al. *Inference-Time Scaling for Complex Tasks: Where We Stand and What Lies Ahead.* Microsoft Research, 2025 — arXiv:2504.00294
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022 — arXiv:2203.15556
+- **[Foundational]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024 — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Foundational]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024 — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Yangzhen Wu, Zhiqing Sun, Shanda Li, Sean Welleck, Yiming Yang. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models.* 2024 — [arXiv:2408.00724](https://arxiv.org/abs/2408.00724)
+- **[SOTA]** Niklas Muennighoff, Zitong Yang, Weijia Shi, et al. *s1: Simple test-time scaling.* 2025 — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Critique]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024 — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Critique]** Andreas Hochlehnert, Hardik Bhatnagar, Vishaal Udandarao, et al. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* 2025 — [arXiv:2504.07086](https://arxiv.org/abs/2504.07086)
+- **[Critique]** Yang Yue, Zhiqi Chen, Rui Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025 — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Theory]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024 — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Method]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024 — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Survey]** Vidhisha Balachandran, Jingya Chen, Lingjiao Chen, et al. *Inference-Time Scaling for Complex Tasks: Where We Stand and What Lies Ahead.* Microsoft Research, 2025 — [arXiv:2504.00294](https://arxiv.org/abs/2504.00294)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022 — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Niklas Muennighoff, Zitong Yang, et al.. *s1: Simple test-time scaling.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1025)
 
 ## 10. Worked Example
 

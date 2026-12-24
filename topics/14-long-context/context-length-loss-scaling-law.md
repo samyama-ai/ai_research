@@ -4,10 +4,11 @@ title: "Context Length Scaling Laws for Loss"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Context Length Scaling Laws for Loss
@@ -105,6 +106,8 @@ Secondary: the quantity people care about (does the model *use* position $t$?) i
 - **Sub-quadratic architectures.** Mamba/SSM and hybrid-attention families change the compute term in $C$, so the optimal $c$ under a budget is architecture-dependent; joint $(N,D,c)$ laws for hybrids are *(frontier — verify)*.
 - **Perplexity-decomposition metrics.** Proposals to weight tokens by how much they depend on distant context, rather than averaging uniformly, are active but not standardised *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three model sizes — 150M, 600M, 2.4B — each trained Chinchilla-optimally on a *single* corpus filtered to documents $\ge 256$k tokens (books, long code repos, legal), with **no cross-document packing**. Sweep $c \in \{2\text{k}, 8\text{k}, 32\text{k}, 128\text{k}\}$ at fixed total token budget. Nine to twelve runs; roughly $1$–$3\times10^5$ A100-hours.
@@ -115,19 +118,21 @@ Secondary: the quantity people care about (does the model *use* position $t$?) i
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Xiong, Liu, Molybog, et al. *Effective Long-Context Scaling of Foundation Models.* NAACL, 2024. — arXiv:2309.16039
-- **[SOTA]** Fu, Panda, Niu, et al. *Data Engineering for Scaling Language Models to 128K Context.* ICML, 2024. — arXiv:2402.10171
-- **[SOTA]** Gao, Wettig, Yen, Chen. *How to Train Long-Context Language Models (Effectively).* 2025. — arXiv:2410.02660
-- **[Method]** Press, Smith, Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR, 2022. — arXiv:2108.12409
-- **[Method]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — arXiv:2309.00071
-- **[Measurement]** Hsieh, Sun, Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Measurement]** Liu, Lin, Hewitt, et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Measurement]** Levy, Jacoby, Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Mechanism]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — arXiv:2209.11895
-- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024. — arXiv:2102.06701
-- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — arXiv:2303.13506
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Xiong, Liu, Molybog, et al. *Effective Long-Context Scaling of Foundation Models.* NAACL, 2024. — [arXiv:2309.16039](https://arxiv.org/abs/2309.16039)
+- **[SOTA]** Fu, Panda, Niu, et al. *Data Engineering for Scaling Language Models to 128K Context.* ICML, 2024. — [arXiv:2402.10171](https://arxiv.org/abs/2402.10171)
+- **[SOTA]** Gao, Wettig, Yen, Chen. *How to Train Long-Context Language Models (Effectively).* 2025. — [arXiv:2410.02660](https://arxiv.org/abs/2410.02660) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.366)
+- **[Method]** Press, Smith, Lewis. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation.* ICLR, 2022. — [arXiv:2108.12409](https://arxiv.org/abs/2108.12409)
+- **[Method]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[Measurement]** Hsieh, Sun, Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Measurement]** Liu, Lin, Hewitt, et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Measurement]** Levy, Jacoby, Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Mechanism]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024. — [arXiv:2102.06701](https://arxiv.org/abs/2102.06701) — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Theory]** Michaud, Liu, Girit, Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

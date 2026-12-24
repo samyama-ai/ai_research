@@ -4,10 +4,11 @@ title: "Self-Consistency as a Substitute for Ground Truth Labels"
 topic: 30-synthetic-data
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Self-Consistency as a Substitute for Ground Truth Labels
@@ -94,6 +95,8 @@ Compounding it: **absent ground truth is the premise, not an accident**. Any eva
 - **Diagnostics of the gain.** Pass@$k$ coverage analyses (Yue et al.), spurious-reward ablations (Shao et al., Washington/AI2). *(frontier — verify)* Work on separating "sharpening" from "capability gain" is active and unsettled.
 - **Semantic-agreement uncertainty** for open generation (Oxford OATML; semantic entropy, *Nature* 2024, Farquhar et al.) — the current best handle on the methodologically blocked variant.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B *and* Qwen2.5-7B base (two families, to catch family artifacts). 7,500 MATH training prompts. $k = 64$ samples at $T = 0.8$.
@@ -115,18 +118,20 @@ Cost estimate: roughly $7.5\text{k} \times 64 \times 2$ generations plus 6 fine-
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
-- **[Foundational]** Zelikman, Wu, Mu, Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — arXiv:2203.14465
-- **[SOTA]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- **[SOTA]** Singh, Co-Reyes, Agarwal, et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — arXiv:2312.06585
-- **[Key]** Huang, Gu, Hou, Wu, Wang, Yu, Han. *Large Language Models Can Self-Improve.* EMNLP 2023. — arXiv:2210.11610
-- **[Key]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — arXiv:2310.01798
-- **[Key]** Yue, Chen, Lu, Zhao, Zeng, Yao, Liu, Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[Key]** Kadavath, Conerly, Askell, et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Key]** Manakul, Liusie, Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP 2023. — arXiv:2303.08896
-- **[Key]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024.
-- **[Key]** Gerstgrasser, Schaeffer, Dey, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[Survey]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
+- **[Foundational]** Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[Foundational]** Zelikman, Wu, Mu, Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[SOTA]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Singh, Co-Reyes, Agarwal, et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — [arXiv:2312.06585](https://arxiv.org/abs/2312.06585)
+- **[Key]** Huang, Gu, Hou, Wu, Wang, Yu, Han. *Large Language Models Can Self-Improve.* EMNLP 2023. — [arXiv:2210.11610](https://arxiv.org/abs/2210.11610) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.67)
+- **[Key]** Huang, Chen, Mishra, Zheng, Yu, Song, Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Key]** Yue, Chen, Lu, Zhao, Zeng, Yao, Liu, Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Key]** Kadavath, Conerly, Askell, et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Key]** Manakul, Liusie, Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.* EMNLP 2023. — [arXiv:2303.08896](https://arxiv.org/abs/2303.08896)
+- **[Key]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Key]** Gerstgrasser, Schaeffer, Dey, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Survey]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

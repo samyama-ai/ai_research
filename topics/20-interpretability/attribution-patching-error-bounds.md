@@ -4,10 +4,11 @@ title: "Attribution Patching Approximation Error"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attribution Patching Approximation Error
@@ -116,14 +117,14 @@ The third is that **the standard evaluation does not measure what it names**: ci
 ## 9. Key References
 
 - **[Foundational]** Neel Nanda. *Attribution Patching: Activation Patching at Industrial Scale.* Blog post, 2023. — the original proposal; not peer-reviewed.
-- **[Foundational]** Mukund Sundararajan, Ankur Taly, Qiqi Yan. *Axiomatic Attribution for Deep Networks.* ICML, 2017. — arXiv:1703.01365
-- **[Foundational]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — arXiv:2304.14997
-- **[SOTA]** János Kramár, Tom Lieberum, Rohin Shah, Neel Nanda. *AtP\*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components.* 2024. — arXiv:2403.00745
-- **[SOTA]** Aaquib Syed, Can Rager, Arthur Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* BlackboxNLP, 2024. — arXiv:2310.10348
-- **[SOTA]** Michael Hanna, Sandro Pezzelle, Yonatan Belinkov. *Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms.* COLM, 2024. — arXiv:2403.17806
-- **[Related]** Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, Aaron Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* 2024. — arXiv:2403.19647
-- **[Critique]** Joseph Miller, Bilal Chughtai, William Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM, 2024. — arXiv:2407.08734
-- **[Survey]** Stefan Heimersheim, Neel Nanda. *How to Use and Interpret Activation Patching.* 2024. — arXiv:2404.15255
+- **[Foundational]** Mukund Sundararajan, Ankur Taly, Qiqi Yan. *Axiomatic Attribution for Deep Networks.* ICML, 2017. — [arXiv:1703.01365](https://arxiv.org/abs/1703.01365)
+- **[Foundational]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** János Kramár, Tom Lieberum, Rohin Shah, Neel Nanda. *AtP\*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components.* 2024. — [arXiv:2403.00745](https://arxiv.org/abs/2403.00745)
+- **[SOTA]** Aaquib Syed, Can Rager, Arthur Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* BlackboxNLP, 2024. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[SOTA]** Michael Hanna, Sandro Pezzelle, Yonatan Belinkov. *Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms.* COLM, 2024. — [arXiv:2403.17806](https://arxiv.org/abs/2403.17806)
+- **[Related]** Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, Aaron Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* 2024. — [arXiv:2403.19647](https://arxiv.org/abs/2403.19647)
+- **[Critique]** Joseph Miller, Bilal Chughtai, William Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM, 2024. — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Survey]** Stefan Heimersheim, Neel Nanda. *How to Use and Interpret Activation Patching.* 2024. — [arXiv:2404.15255](https://arxiv.org/abs/2404.15255)
 
 ## 10. Worked Example
 

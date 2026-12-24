@@ -4,10 +4,11 @@ title: "Faithfulness of Rewarded Chain-of-Thought"
 topic: 18-rl-for-llms
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Faithfulness of Rewarded Chain-of-Thought
@@ -109,17 +110,17 @@ The obstruction is **absent ground truth compounded by non-identifiability**. Th
 
 ## 9. Key References
 
-- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Foundational]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[SOTA]** Yanda Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[SOTA]** Bowen Baker et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[SOTA]** Scott Emmons et al. *When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors.* Google DeepMind, 2025. — arXiv:2507.05246
-- **[Survey/Position]** Tomek Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — arXiv:2507.11473
-- **[Related]** Iván Arcuschin et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025. — arXiv:2503.08679
-- **[Related]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[Related]** Qing Lyu et al. *Faithful Chain-of-Thought Reasoning.* IJCNLP-AACL, 2023. — arXiv:2301.13379
-- **[Theory]** Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — arXiv:2209.13085
-- **[Related]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
+- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Foundational]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[SOTA]** Yanda Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[SOTA]** Bowen Baker et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[SOTA]** Scott Emmons et al. *When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors.* Google DeepMind, 2025. — [arXiv:2507.05246](https://arxiv.org/abs/2507.05246)
+- **[Survey/Position]** Tomek Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — [arXiv:2507.11473](https://arxiv.org/abs/2507.11473)
+- **[Related]** Iván Arcuschin et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025. — [arXiv:2503.08679](https://arxiv.org/abs/2503.08679)
+- **[Related]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Related]** Qing Lyu et al. *Faithful Chain-of-Thought Reasoning.* IJCNLP-AACL, 2023. — [arXiv:2301.13379](https://arxiv.org/abs/2301.13379)
+- **[Theory]** Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[Related]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
 
 ## 10. Worked Example
 

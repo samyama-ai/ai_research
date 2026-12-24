@@ -4,10 +4,11 @@ title: "Length Generalization of Selective SSMs"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Length Generalization of Selective SSMs
@@ -88,6 +89,8 @@ Second obstruction: the control arm is expensive. $G(\kappa)$ as defined require
 - **Test-time training and chunked recurrence.** Treating the recurrent state as fast weights updated by an inner loss, which changes the length-scaling story entirely *(frontier — verify)*.
 - **Length curricula and document-boundary handling.** Under-reported and probably a large fraction of observed effects, given assumption (ii) in §2.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is post-$L$ degradation in selective SSMs drift or capacity?
@@ -110,19 +113,21 @@ Report $\rho(t)$ and median $\tau_t$ alongside, so the mechanism is visible, not
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — arXiv:2111.00396
-- **[Foundational]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Assaf Ben-Kish, Itamar Zimerman, Shady Abu-Hussein, Nadav Cohen, Amir Globerson, Lior Wolf, Raja Giryes. *DeciMamba: Exploring the Length Extrapolation Potential of Mamba.* ICLR, 2025. — arXiv:2406.14528
-- **[SOTA]** Yingfa Chen, Xinrong Zhang, Shengding Hu, Xu Han, Zhiyuan Liu, Maosong Sun. *Stuffed Mamba: State Collapse and State Capacity of RNN-Based Long-Context Modeling.* 2024. — arXiv:2410.07145
-- **[SOTA]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — arXiv:2406.07887
-- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Theory]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS, 2024. — arXiv:2405.17394
-- **[Theory]** Riccardo Grazzi, Julien Siems, Jörg Franke, Arber Zela, Frank Hutter, Massimiliano Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — arXiv:2411.12537
-- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Empirical]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James Zou, Atri Rudra, Christopher Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Benchmark]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Context]** Cedric Anil et al. *Exploring Length Generalization in Large Language Models.* NeurIPS, 2022. — arXiv:2207.04901
+- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Assaf Ben-Kish, Itamar Zimerman, Shady Abu-Hussein, Nadav Cohen, Amir Globerson, Lior Wolf, Raja Giryes. *DeciMamba: Exploring the Length Extrapolation Potential of Mamba.* ICLR, 2025. — [arXiv:2406.14528](https://arxiv.org/abs/2406.14528)
+- **[SOTA]** Yingfa Chen, Xinrong Zhang, Shengding Hu, Xu Han, Zhiyuan Liu, Maosong Sun. *Stuffed Mamba: State Collapse and State Capacity of RNN-Based Long-Context Modeling.* 2024. — [arXiv:2410.07145](https://arxiv.org/abs/2410.07145)
+- **[SOTA]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS, 2024. — [arXiv:2405.17394](https://arxiv.org/abs/2405.17394) — [DOI](https://doi.org/10.52202/079017-1304)
+- **[Theory]** Riccardo Grazzi, Julien Siems, Jörg Franke, Arber Zela, Frank Hutter, Massimiliano Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Empirical]** Simran Arora, Sabri Eyuboglu, Aman Timalsina, Isys Johnson, Michael Poli, James Zou, Atri Rudra, Christopher Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Benchmark]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Context]** Cedric Anil et al. *Exploring Length Generalization in Large Language Models.* NeurIPS, 2022. — [arXiv:2207.04901](https://arxiv.org/abs/2207.04901)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

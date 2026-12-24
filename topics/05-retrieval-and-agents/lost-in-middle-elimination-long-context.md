@@ -4,10 +4,11 @@ title: "Lost-in-the-Middle Elimination in Long-Context Readers"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lost-in-the-Middle Elimination in Long-Context Readers
@@ -114,17 +115,17 @@ The specific obstruction is **confounded measurement compounded by benchmark sat
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[SOTA]** Zhenyu Zhang, Runjin Chen, Shiwei Liu, Zhewei Yao, Olatunji Ruwase, Beidi Chen, Xiaoxia Wu, Zhangyang Wang. *Found in the Middle: How Language Models Use Long Contexts Better via Plug-and-Play Positional Encoding.* NeurIPS, 2024. — arXiv:2403.04797
-- **[SOTA]** Ziqi Wang, Hanlin Zhang, Xiner Li, Kuan-Hao Huang, Chi Han, Shuiwang Ji, Sham Kakade, Hao Peng, Heng Ji. *Eliminating Position Bias of Language Models: A Mechanistic Approach.* 2024. — arXiv:2407.01100
-- **[SOTA]** Shengnan An, Zexiong Ma, Zeqi Lin, Nanning Zheng, Jian-Guang Lou, Weizhu Chen. *Make Your LLM Fully Utilize the Context.* 2024. — arXiv:2404.16811
-- **[Mechanism]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* ICLR, 2025. — arXiv:2404.15574
-- **[Theory]** Federico Barbero, Andrea Banino, Steven Kapturowski, Dharshan Kumaran, João Madeira Araújo, Alex Vitvitskyi, Razvan Pascanu, Petar Veličković. *Transformers Need Glasses! Information Over-squashing in Language Tasks.* NeurIPS, 2024. — arXiv:2406.04267
-- **[Evaluation]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Evaluation]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — arXiv:2502.05167
-- **[Evaluation]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — arXiv:2410.02694
-- **[Survey]** Mo Li, Songyang Zhang, Yunxin Liu, Kai Chen. *NeedleBench: Can LLMs Do Retrieval and Reasoning in Information-Dense Contexts?* 2024. — arXiv:2407.11963
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Foundational]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Zhenyu Zhang, Runjin Chen, Shiwei Liu, Zhewei Yao, Olatunji Ruwase, Beidi Chen, Xiaoxia Wu, Zhangyang Wang. *Found in the Middle: How Language Models Use Long Contexts Better via Plug-and-Play Positional Encoding.* NeurIPS, 2024. — [arXiv:2403.04797](https://arxiv.org/abs/2403.04797) — [DOI](https://doi.org/10.52202/079017-1943)
+- **[SOTA]** Ziqi Wang, Hanlin Zhang, Xiner Li, Kuan-Hao Huang, Chi Han, Shuiwang Ji, Sham Kakade, Hao Peng, Heng Ji. *Eliminating Position Bias of Language Models: A Mechanistic Approach.* 2024. — [arXiv:2407.01100](https://arxiv.org/abs/2407.01100)
+- **[SOTA]** Shengnan An, Zexiong Ma, Zeqi Lin, Nanning Zheng, Jian-Guang Lou, Weizhu Chen. *Make Your LLM Fully Utilize the Context.* 2024. — [arXiv:2404.16811](https://arxiv.org/abs/2404.16811) — [DOI](https://doi.org/10.52202/079017-1986)
+- **[Mechanism]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* ICLR, 2025. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[Theory]** Federico Barbero, Andrea Banino, Steven Kapturowski, Dharshan Kumaran, João Madeira Araújo, Alex Vitvitskyi, Razvan Pascanu, Petar Veličković. *Transformers Need Glasses! Information Over-squashing in Language Tasks.* NeurIPS, 2024. — [arXiv:2406.04267](https://arxiv.org/abs/2406.04267) — [DOI](https://doi.org/10.52202/079017-3114)
+- **[Evaluation]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — [arXiv:2502.05167](https://arxiv.org/abs/2502.05167)
+- **[Evaluation]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
+- **[Survey]** Mo Li, Songyang Zhang, Yunxin Liu, Kai Chen. *NeedleBench: Can LLMs Do Retrieval and Reasoning in Information-Dense Contexts?* 2024. — [arXiv:2407.11963](https://arxiv.org/abs/2407.11963)
 
 ## 10. Worked Example
 

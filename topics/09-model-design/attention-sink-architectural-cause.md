@@ -4,10 +4,11 @@ title: "Architectural Cause of the Softmax Attention Sink"
 topic: 09-model-design
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Architectural Cause of the Softmax Attention Sink
@@ -109,14 +110,14 @@ $$\text{contribution}_i = \Big\| \sum_{j\le i} A_{ij} W_V x_j \Big\|, \qquad \te
 
 ## 9. Key References
 
-- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Foundational]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — arXiv:2306.12929
-- **[SOTA]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[SOTA]** Gu, Pang, Du, Liu, Wang, Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — arXiv:2410.10781
-- **[SOTA]** Barbero, Arroyo, Gu, Perivolaropoulos, Bronstein, Veličković, et al. *Why Do LLMs Attend to the First Token?* 2025. — arXiv:2504.02732
-- **[Mechanistic]** Guo, Huang, Zhang, Chen, Lee, et al. *Active-Dormant Attention Heads: Mechanistically Demystifying Extreme-Token Phenomena in LLMs.* 2024. — arXiv:2410.13835
-- **[Vision analogue]** Darcet, Oquab, Mairal, Bojanowski. *Vision Transformers Need Registers.* ICLR 2024. — arXiv:2309.16588
-- **[Related]** Cancedda. *Spectral Filters, Dark Signals, and Attention Sinks.* ACL 2024.
+- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Foundational]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS 2023. — [arXiv:2306.12929](https://arxiv.org/abs/2306.12929) — [DOI](https://doi.org/10.52202/075280-3282)
+- **[SOTA]** Sun, Chen, Kolter, Liu. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[SOTA]** Gu, Pang, Du, Liu, Wang, Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[SOTA]** Barbero, Arroyo, Gu, Perivolaropoulos, Bronstein, Veličković, et al. *Why Do LLMs Attend to the First Token?* 2025. — [arXiv:2504.02732](https://arxiv.org/abs/2504.02732)
+- **[Mechanistic]** Guo, Huang, Zhang, Chen, Lee, et al. *Active-Dormant Attention Heads: Mechanistically Demystifying Extreme-Token Phenomena in LLMs.* 2024. — [arXiv:2410.13835](https://arxiv.org/abs/2410.13835)
+- **[Vision analogue]** Darcet, Oquab, Mairal, Bojanowski. *Vision Transformers Need Registers.* ICLR 2024. — [arXiv:2309.16588](https://arxiv.org/abs/2309.16588)
+- **[Related]** Cancedda. *Spectral Filters, Dark Signals, and Attention Sinks.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.263)
 
 ## 10. Worked Example
 

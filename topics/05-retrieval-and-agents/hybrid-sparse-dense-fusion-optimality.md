@@ -4,10 +4,11 @@ title: "Hybrid Sparse-Dense Fusion Optimality"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hybrid Sparse-Dense Fusion Optimality
@@ -101,15 +102,15 @@ On top of that, the judgment pools were built before hybrid systems existed. The
 ## 9. Key References
 
 - **[Foundational]** Fox, E. A., Shaw, J. A. *Combination of Multiple Searches.* TREC-2, 1994. — CombSUM/CombMNZ, the origin of score fusion.
-- **[Foundational]** Cormack, G. V., Clarke, C. L. A., Buettcher, S. *Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods.* SIGIR 2009.
-- **[SOTA / Theory]** Bruch, S., Gai, S., Ingber, A. *An Analysis of Fusion Functions for Hybrid Retrieval.* ACM Transactions on Information Systems, 2023. — arXiv:2210.11934
-- **[Foundational]** Luan, Y., Eisenstein, J., Toutanova, K., Collins, M. *Sparse, Dense, and Attentional Representations for Text Retrieval.* TACL 9, 2021.
+- **[Foundational]** Cormack, G. V., Clarke, C. L. A., Buettcher, S. *Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods.* SIGIR 2009 — [DOI](https://doi.org/10.1145/1571941.1572114)
+- **[SOTA / Theory]** Bruch, S., Gai, S., Ingber, A. *An Analysis of Fusion Functions for Hybrid Retrieval.* ACM Transactions on Information Systems, 2023. — [arXiv:2210.11934](https://arxiv.org/abs/2210.11934) — [DOI](https://doi.org/10.1145/3596512)
+- **[Foundational]** Luan, Y., Eisenstein, J., Toutanova, K., Collins, M. *Sparse, Dense, and Attentional Representations for Text Retrieval.* TACL 9, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00369)
 - **[Benchmark]** Thakur, N., Reimers, N., Rücklé, A., Srivastava, A., Gurevych, I. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets and Benchmarks, 2021.
-- **[Empirical]** Ma, X., Sun, K., Pradeep, R., Lin, J. *A Replication Study of Dense Passage Retriever.* arXiv:2104.05740, 2021.
-- **[SOTA]** Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., Liu, Z. *M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation.* Findings of ACL 2024.
-- **[Systems]** Bruch, S., Nardini, F. M., Rulli, C., Venturini, R. *Efficient Inverted Indexes for Approximate Retrieval over Learned Sparse Representations.* SIGIR 2024.
-- **[Limits]** Weller, O., Boratko, M., Naim, I., Lee, J. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. (LIMIT dataset.)
-- **[Survey]** Bruch, S. *Foundations of Vector Retrieval.* Springer, 2024.
+- **[Empirical]** Ma, X., Sun, K., Pradeep, R., Lin, J. *A Replication Study of Dense Passage Retriever.* [arXiv:2104.05740](https://arxiv.org/abs/2104.05740), 2021.
+- **[SOTA]** Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., Liu, Z. *M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.137)
+- **[Systems]** Bruch, S., Nardini, F. M., Rulli, C., Venturini, R. *Efficient Inverted Indexes for Approximate Retrieval over Learned Sparse Representations.* SIGIR 2024 — [DOI](https://doi.org/10.1145/3626772.3657769)
+- **[Limits]** Weller, O., Boratko, M., Naim, I., Lee, J. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. (LIMIT dataset.) — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[Survey]** Bruch, S. *Foundations of Vector Retrieval.* Springer, 2024 — [DOI](https://doi.org/10.1007/978-3-031-55182-6)
 - **[Hybrid, early]** Gao, L., Dai, Z., Chen, Z., Fan, Z., Van Durme, B., Callan, J. *Complement Lexical Retrieval Model with Semantic Residual Embeddings (CLEAR).* ECIR 2021.
 
 ## 10. Worked Example

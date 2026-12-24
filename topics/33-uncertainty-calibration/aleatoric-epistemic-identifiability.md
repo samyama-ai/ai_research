@@ -4,10 +4,11 @@ title: "Separating Aleatoric from Epistemic Uncertainty Identifiably"
 topic: 33-uncertainty-calibration
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Separating Aleatoric from Epistemic Uncertainty Identifiably
@@ -89,6 +90,8 @@ Compounding this: the standard EU benchmark is OOD detection, which correlates w
 - **LLM uncertainty** — semantic-entropy style estimators for free-form generation, where AU/EU separation is even less defined because $\mathcal{Y}$ is unbounded and human "soft labels" are ill-posed *(frontier — verify)*.
 - **Human-label-informed AU** — soft-label datasets and annotator models as the only available AU ground truth.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes He et al. (2026) on *A Survey on Uncertainty Quantification Methods for Deep Learning* ([DOI](https://doi.org/10.1145/3786319)); and Huang et al. (2025) on *Look Before You Leap: An Exploratory Study of Uncertainty Analysis for Large Language Models* ([DOI](https://doi.org/10.1109/tse.2024.3519464)).
+
 ## 8. Concrete Next Experiment
 
 **The double-dissociation matrix with a total-uncertainty control.**
@@ -100,19 +103,21 @@ Compounding this: the standard EU benchmark is OOD detection, which correlates w
 
 ## 9. Key References
 
-- **[Foundational]** A. Kendall, Y. Gal. *What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?* NeurIPS, 2017. — arXiv:1703.04977
-- **[Foundational]** S. Depeweg, J. M. Hernández-Lobato, F. Doshi-Velez, S. Udluft. *Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and Risk-sensitive Learning.* ICML, 2018. — arXiv:1710.07283
-- **[Survey]** E. Hüllermeier, W. Waegeman. *Aleatoric and Epistemic Uncertainty in Machine Learning: An Introduction to Concepts and Methods.* Machine Learning 110(3), 2021. — arXiv:1910.09457
-- **[Theory]** V. Bengs, E. Hüllermeier, W. Waegeman. *Pitfalls of Epistemic Uncertainty Quantification through Loss Minimisation.* NeurIPS, 2022.
-- **[Theory]** V. Bengs, E. Hüllermeier, W. Waegeman. *On Second-Order Scoring Rules for Epistemic Uncertainty Quantification.* ICML, 2023.
+- **[Foundational]** A. Kendall, Y. Gal. *What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?* NeurIPS, 2017. — [arXiv:1703.04977](https://arxiv.org/abs/1703.04977)
+- **[Foundational]** S. Depeweg, J. M. Hernández-Lobato, F. Doshi-Velez, S. Udluft. *Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and Risk-sensitive Learning.* ICML, 2018. — [arXiv:1710.07283](https://arxiv.org/abs/1710.07283)
+- **[Survey]** E. Hüllermeier, W. Waegeman. *Aleatoric and Epistemic Uncertainty in Machine Learning: An Introduction to Concepts and Methods.* Machine Learning 110(3), 2021. — [arXiv:1910.09457](https://arxiv.org/abs/1910.09457) — [DOI](https://doi.org/10.1007/s10994-021-05946-3)
+- **[Theory]** V. Bengs, E. Hüllermeier, W. Waegeman. *Pitfalls of Epistemic Uncertainty Quantification through Loss Minimisation.* NeurIPS, 2022 — [arXiv:2203.06102](https://arxiv.org/abs/2203.06102)
+- **[Theory]** V. Bengs, E. Hüllermeier, W. Waegeman. *On Second-Order Scoring Rules for Epistemic Uncertainty Quantification.* ICML, 2023 — [arXiv:2301.12736](https://arxiv.org/abs/2301.12736)
 - **[Theory]** L. Wimmer, Y. Sale, P. Hofman, B. Bischl, E. Hüllermeier. *Quantifying Aleatoric and Epistemic Uncertainty in Machine Learning: Are Conditional Entropy and Mutual Information Appropriate Measures?* UAI, 2023.
-- **[SOTA]** B. Mucsányi, M. Kirchhof, S. J. Oh. *Benchmarking Uncertainty Disentanglement: Specialized Uncertainties for Specialized Tasks.* NeurIPS Datasets & Benchmarks, 2024.
+- **[SOTA]** B. Mucsányi, M. Kirchhof, S. J. Oh. *Benchmarking Uncertainty Disentanglement: Specialized Uncertainties for Specialized Tasks.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-1614)
 - **[SOTA]** Y. Sale, M. Caprio, E. Hüllermeier. *Second-Order Uncertainty Quantification: A Distance-Based Approach.* ICML, 2024.
-- **[Empirical]** M. Valdenegro-Toro, D. S. Mori. *A Deeper Look into Aleatoric and Epistemic Uncertainty Disentanglement.* CVPR Workshops, 2022.
-- **[Data]** J. C. Peterson, R. M. Battleday, T. L. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019. — arXiv:1908.07086
-- **[Data]** L. Beyer, O. J. Hénaff, A. Kolesnikov, X. Zhai, A. van den Oord. *Are We Done with ImageNet?* 2020. — arXiv:2006.07159
-- **[Baseline]** B. Lakshminarayanan, A. Pritzel, C. Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[Baseline]** A. Malinin, M. Gales. *Predictive Uncertainty Estimation via Prior Networks.* NeurIPS, 2018. — arXiv:1802.10501
+- **[Empirical]** M. Valdenegro-Toro, D. S. Mori. *A Deeper Look into Aleatoric and Epistemic Uncertainty Disentanglement.* CVPR Workshops, 2022 — [DOI](https://doi.org/10.1109/cvprw56347.2022.00157)
+- **[Data]** J. C. Peterson, R. M. Battleday, T. L. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019. — [arXiv:1908.07086](https://arxiv.org/abs/1908.07086) — [DOI](https://doi.org/10.1109/iccv.2019.00971)
+- **[Data]** L. Beyer, O. J. Hénaff, A. Kolesnikov, X. Zhai, A. van den Oord. *Are We Done with ImageNet?* 2020. — [arXiv:2006.07159](https://arxiv.org/abs/2006.07159)
+- **[Baseline]** B. Lakshminarayanan, A. Pritzel, C. Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[Baseline]** A. Malinin, M. Gales. *Predictive Uncertainty Estimation via Prior Networks.* NeurIPS, 2018. — [arXiv:1802.10501](https://arxiv.org/abs/1802.10501)
+- **[SOTA]** Wenchong He, Zhe Jiang, et al.. *A Survey on Uncertainty Quantification Methods for Deep Learning.* 2026. — [DOI](https://doi.org/10.1145/3786319)
+- **[SOTA]** Yuheng Huang, Jiayang Song, et al.. *Look Before You Leap: An Exploratory Study of Uncertainty Analysis for Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tse.2024.3519464)
 
 ## 10. Worked Example
 

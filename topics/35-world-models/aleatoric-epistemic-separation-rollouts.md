@@ -4,10 +4,11 @@ title: "Distinguishing Aleatoric From Epistemic Error in Rollouts"
 topic: 35-world-models
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distinguishing Aleatoric From Epistemic Error in Rollouts
@@ -107,6 +108,8 @@ with $\ell$ a proper scoring rule (log loss or CRPS). $P(\cdot\mid s,a)$ is itse
 - **Conformal and distribution-free rollout bounds** — replacing the split with a calibrated coverage guarantee over trajectories, sidestepping the decomposition entirely. *(frontier — verify)*
 - **DEUP-style direct regression of excess risk** (Mila) — predict reducible error directly instead of decomposing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes He et al. (2026) on *A Survey on Uncertainty Quantification Methods for Deep Learning* ([DOI](https://doi.org/10.1145/3786319)); and Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two environments with a *known, tunable* noise floor: (a) a gridworld/continuous control task where the transition kernel adds Gaussian noise with state-dependent scale $\sigma(s)$ set by the experimenter; (b) DM Control `cheetah-run` with injected action noise on a spatial subregion. Model: 7-member probabilistic ensemble (PETS architecture), ~1M parameters. Data budgets $n \in \{10^4, 10^5, 10^6\}$ transitions, 5 seeds each. Total cost: order 100 GPU-hours.
@@ -119,22 +122,24 @@ with $\ell$ a proper scoring rule (log loss or CRPS). $P(\cdot\mid s,a)$ is itse
 
 ## 9. Key References
 
-- **[Foundational]** A. Der Kiureghian, O. Ditlevsen. *Aleatory or epistemic? Does it matter?* Structural Safety 31(2), 2009.
-- **[Foundational]** A. Kendall, Y. Gal. *What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?* NeurIPS, 2017. — arXiv:1703.04977
-- **[Foundational]** B. Lakshminarayanan, A. Pritzel, C. Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[Foundational]** S. Depeweg, J. M. Hernández-Lobato, F. Doshi-Velez, S. Udluft. *Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and Risk-sensitive Learning.* ICML, 2018. — arXiv:1710.07283
-- **[SOTA]** D. Pathak, D. Gandhi, A. Gupta. *Self-Supervised Exploration via Disagreement.* ICML, 2019. — arXiv:1906.04161
-- **[SOTA]** R. Sekar, O. Rybkin, K. Daniilidis, P. Abbeel, D. Hafner, D. Pathak. *Planning to Explore via Self-Supervised World Models.* ICML, 2020. — arXiv:2005.05960
-- **[SOTA]** I. Osband, Z. Wen, S. M. Asghari, V. Dwaracherla, M. Ibrahimi, X. Lu, B. Van Roy. *Epistemic Neural Networks.* NeurIPS, 2023. — arXiv:2107.08924
-- **[SOTA]** I. Osband et al. *The Neural Testbed: Evaluating Joint Predictions.* NeurIPS Datasets & Benchmarks, 2022.
-- **[Theory]** V. Bengs, E. Hüllermeier, W. Waegeman. *Pitfalls of Epistemic Uncertainty Quantification through Loss Minimisation.* NeurIPS, 2022.
+- **[Foundational]** A. Der Kiureghian, O. Ditlevsen. *Aleatory or epistemic? Does it matter?* Structural Safety 31(2), 2009 — [DOI](https://doi.org/10.1016/j.strusafe.2008.06.020)
+- **[Foundational]** A. Kendall, Y. Gal. *What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?* NeurIPS, 2017. — [arXiv:1703.04977](https://arxiv.org/abs/1703.04977)
+- **[Foundational]** B. Lakshminarayanan, A. Pritzel, C. Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[Foundational]** S. Depeweg, J. M. Hernández-Lobato, F. Doshi-Velez, S. Udluft. *Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and Risk-sensitive Learning.* ICML, 2018. — [arXiv:1710.07283](https://arxiv.org/abs/1710.07283)
+- **[SOTA]** D. Pathak, D. Gandhi, A. Gupta. *Self-Supervised Exploration via Disagreement.* ICML, 2019. — [arXiv:1906.04161](https://arxiv.org/abs/1906.04161)
+- **[SOTA]** R. Sekar, O. Rybkin, K. Daniilidis, P. Abbeel, D. Hafner, D. Pathak. *Planning to Explore via Self-Supervised World Models.* ICML, 2020. — [arXiv:2005.05960](https://arxiv.org/abs/2005.05960)
+- **[SOTA]** I. Osband, Z. Wen, S. M. Asghari, V. Dwaracherla, M. Ibrahimi, X. Lu, B. Van Roy. *Epistemic Neural Networks.* NeurIPS, 2023. — [arXiv:2107.08924](https://arxiv.org/abs/2107.08924)
+- **[SOTA]** I. Osband et al. *The Neural Testbed: Evaluating Joint Predictions.* NeurIPS Datasets & Benchmarks, 2022 — [DOI](https://doi.org/10.52202/068431-0912)
+- **[Theory]** V. Bengs, E. Hüllermeier, W. Waegeman. *Pitfalls of Epistemic Uncertainty Quantification through Loss Minimisation.* NeurIPS, 2022 — [arXiv:2203.06102](https://arxiv.org/abs/2203.06102)
 - **[Theory]** L. Wimmer, Y. Sale, P. Hofman, B. Bischl, E. Hüllermeier. *Quantifying Aleatoric and Epistemic Uncertainty in Machine Learning: Are Conditional Entropy and Mutual Information Appropriate Measures?* UAI, 2023.
-- **[Theory]** N. Meinert, J. Gawlikowski, A. Lavin. *The Unreasonable Effectiveness of Deep Evidential Regression.* AAAI, 2023.
-- **[Empirical]** Y. Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Empirical]** C. Lu, P. J. Ball, J. Parker-Holder, M. A. Osborne, S. J. Roberts. *Revisiting Design Choices in Offline Model-Based Reinforcement Learning.* ICLR, 2022.
-- **[Empirical]** T. Yu, G. Thomas, L. Yu, S. Ermon, J. Zou, S. Levine, C. Finn, T. Ma. *MOPO: Model-based Offline Policy Optimization.* NeurIPS, 2020. — arXiv:2005.13239
-- **[Alternative framing]** S. Lahlou, M. Jain, H. Nekoei, V. Butoi, P. Bertin, J. Rector-Brooks, M. Korablyov, Y. Bengio. *DEUP: Direct Epistemic Uncertainty Prediction.* TMLR, 2023. — arXiv:2102.08501
-- **[Survey]** E. Hüllermeier, W. Waegeman. *Aleatoric and Epistemic Uncertainty in Machine Learning: An Introduction to Concepts and Methods.* Machine Learning 110, 2021. — arXiv:1910.09457
+- **[Theory]** N. Meinert, J. Gawlikowski, A. Lavin. *The Unreasonable Effectiveness of Deep Evidential Regression.* AAAI, 2023 — [DOI](https://doi.org/10.1609/aaai.v37i8.26096)
+- **[Empirical]** Y. Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Empirical]** C. Lu, P. J. Ball, J. Parker-Holder, M. A. Osborne, S. J. Roberts. *Revisiting Design Choices in Offline Model-Based Reinforcement Learning.* ICLR, 2022 — [arXiv:2110.04135](https://arxiv.org/abs/2110.04135)
+- **[Empirical]** T. Yu, G. Thomas, L. Yu, S. Ermon, J. Zou, S. Levine, C. Finn, T. Ma. *MOPO: Model-based Offline Policy Optimization.* NeurIPS, 2020. — [arXiv:2005.13239](https://arxiv.org/abs/2005.13239)
+- **[Alternative framing]** S. Lahlou, M. Jain, H. Nekoei, V. Butoi, P. Bertin, J. Rector-Brooks, M. Korablyov, Y. Bengio. *DEUP: Direct Epistemic Uncertainty Prediction.* TMLR, 2023. — [arXiv:2102.08501](https://arxiv.org/abs/2102.08501)
+- **[Survey]** E. Hüllermeier, W. Waegeman. *Aleatoric and Epistemic Uncertainty in Machine Learning: An Introduction to Concepts and Methods.* Machine Learning 110, 2021. — [arXiv:1910.09457](https://arxiv.org/abs/1910.09457) — [DOI](https://doi.org/10.1007/s10994-021-05946-3)
+- **[SOTA]** Wenchong He, Zhe Jiang, et al.. *A Survey on Uncertainty Quantification Methods for Deep Learning.* 2026. — [DOI](https://doi.org/10.1145/3786319)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

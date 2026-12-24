@@ -4,10 +4,11 @@ title: "Cache-Aware Request Routing in Multi-Replica Clusters"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cache-Aware Request Routing in Multi-Replica Clusters
@@ -117,18 +118,18 @@ Compute cost is secondary but real: a meaningful experiment needs $\ge 16$ repli
 
 ## 9. Key References
 
-- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Foundational]** Sleator, Tarjan. *Amortized Efficiency of List Update and Paging Rules.* Communications of the ACM, 1985.
-- **[Foundational]** Fiat, Karp, Luby, McGeoch, Sleator, Young. *Competitive Paging Algorithms.* Journal of Algorithms, 1991.
-- **[Foundational]** Azar, Broder, Karlin, Upfal. *Balanced Allocations.* SIAM Journal on Computing, 1999.
-- **[SOTA]** Zheng, Yin, Xie, Sun, Huang, Yu, Cao, Kozyrakis, Stoica, Gonzalez, Barrett, Sheng. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — arXiv:2312.07104
-- **[SOTA]** Srivatsa, He, Abhyankar, Li, Zhang. *Preble: Efficient Distributed Prompt Scheduling for LLM Serving.* 2024. — arXiv:2407.00023
-- **[SOTA]** Qin, Cheng, Zhao, Chen, Sheng, Zhang, et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* USENIX FAST, 2025. — arXiv:2407.00079
-- **[SOTA]** Gao, Dai, Peng, Zhang, et al. *Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention.* USENIX ATC, 2024. — arXiv:2403.19708
-- **[SOTA]** Yao, Li, Zhang, Cheng, Jiang, et al. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion.* EuroSys, 2025. — arXiv:2405.16444
-- **[SOTA]** Sun, Huang, Zhao, Zheng, Lin, et al. *Llumnix: Dynamic Scheduling for Large Language Model Serving.* USENIX OSDI, 2024. — arXiv:2406.03243
-- **[Theory]** Mirrokni, Thorup, Zadimoghaddam. *Consistent Hashing with Bounded Loads.* SODA, 2018. — arXiv:1608.01350
-- **[Theory]** Baev, Rajaraman, Swamy. *Approximation Algorithms for Data Placement Problems.* SIAM Journal on Computing, 2008.
+- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Foundational]** Sleator, Tarjan. *Amortized Efficiency of List Update and Paging Rules.* Communications of the ACM, 1985 — [DOI](https://doi.org/10.1145/2786.2793)
+- **[Foundational]** Fiat, Karp, Luby, McGeoch, Sleator, Young. *Competitive Paging Algorithms.* Journal of Algorithms, 1991 — [DOI](https://doi.org/10.1016/0196-6774(91)90041-v)
+- **[Foundational]** Azar, Broder, Karlin, Upfal. *Balanced Allocations.* SIAM Journal on Computing, 1999 — [DOI](https://doi.org/10.1137/s0097539795288490)
+- **[SOTA]** Zheng, Yin, Xie, Sun, Huang, Yu, Cao, Kozyrakis, Stoica, Gonzalez, Barrett, Sheng. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — [arXiv:2312.07104](https://arxiv.org/abs/2312.07104) — [DOI](https://doi.org/10.52202/079017-2000)
+- **[SOTA]** Srivatsa, He, Abhyankar, Li, Zhang. *Preble: Efficient Distributed Prompt Scheduling for LLM Serving.* 2024. — [arXiv:2407.00023](https://arxiv.org/abs/2407.00023)
+- **[SOTA]** Qin, Cheng, Zhao, Chen, Sheng, Zhang, et al. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving.* USENIX FAST, 2025. — [arXiv:2407.00079](https://arxiv.org/abs/2407.00079) — [DOI](https://doi.org/10.1145/3773772)
+- **[SOTA]** Gao, Dai, Peng, Zhang, et al. *Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention.* USENIX ATC, 2024. — [arXiv:2403.19708](https://arxiv.org/abs/2403.19708)
+- **[SOTA]** Yao, Li, Zhang, Cheng, Jiang, et al. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion.* EuroSys, 2025. — [arXiv:2405.16444](https://arxiv.org/abs/2405.16444)
+- **[SOTA]** Sun, Huang, Zhao, Zheng, Lin, et al. *Llumnix: Dynamic Scheduling for Large Language Model Serving.* USENIX OSDI, 2024. — [arXiv:2406.03243](https://arxiv.org/abs/2406.03243)
+- **[Theory]** Mirrokni, Thorup, Zadimoghaddam. *Consistent Hashing with Bounded Loads.* SODA, 2018. — [arXiv:1608.01350](https://arxiv.org/abs/1608.01350)
+- **[Theory]** Baev, Rajaraman, Swamy. *Approximation Algorithms for Data Placement Problems.* SIAM Journal on Computing, 2008 — [DOI](https://doi.org/10.1137/080715421)
 
 ## 10. Worked Example
 

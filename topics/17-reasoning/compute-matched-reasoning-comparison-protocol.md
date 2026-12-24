@@ -4,10 +4,11 @@ title: "Compute-Matched Comparison Protocol for Reasoning Methods"
 topic: 17-reasoning
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Matched Comparison Protocol for Reasoning Methods
@@ -94,6 +95,8 @@ Confounded measurement compounds it: the arm with more compute also produces lon
 - **Efficiency-aware leaderboards** — vendor-published cost-vs-accuracy axes for reasoning modes, and ARC-AGI's \$-per-task reporting, which is the closest existing thing to a normative protocol. *(frontier — verify: adoption outside ARC.)*
 - **Token-budget-controlled training** — s1-style budget forcing (Stanford/UW) makes the budget an explicit input, which is a prerequisite for clean matching.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **The unit-inversion test.** One number decides whether the problem is real.
@@ -108,18 +111,20 @@ Cost estimate: roughly $4 \times 3 \times 5 \times 1000$ questions $\times \le 6
 
 ## 9. Key References
 
-- **[Foundational]** Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Foundational]** Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
-- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* ICLR, 2025. — arXiv:2408.03314
-- **[SOTA]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, Tatsunori Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[Critique]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Critique]** Andreas Hochlehnert, Hardik Bhatnagar, Vishaal Udandarao, Samuel Albanie, Ameya Prabhu, Matthias Bethge. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* 2025. — arXiv:2504.07086
-- **[Critique]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Methods]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — arXiv:2310.11324
-- **[Methods]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* Anthropic, 2024. — arXiv:2411.00640
-- **[Verifiers]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[Scaling]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556 — the precedent: a compute axis defined precisely enough to settle a debate.
+- **[Foundational]** Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Foundational]** Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* ICLR, 2025. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, Tatsunori Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Critique]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Critique]** Andreas Hochlehnert, Hardik Bhatnagar, Vishaal Udandarao, Samuel Albanie, Ameya Prabhu, Matthias Bethge. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* 2025. — [arXiv:2504.07086](https://arxiv.org/abs/2504.07086)
+- **[Critique]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Methods]** Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[Methods]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* Anthropic, 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Verifiers]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Scaling]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — the precedent: a compute axis defined precisely enough to settle a debate — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

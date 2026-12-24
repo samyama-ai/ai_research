@@ -4,10 +4,11 @@ title: "Optimal Item Selection for Benchmark Compression"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Item Selection for Benchmark Compression
@@ -110,6 +111,8 @@ Second obstruction, compounding: **the evaluation does not measure what it names
 - Arena-style preference evaluation replacing static pools in parts of the field, which changes the compression question to *which prompts to route*. *(frontier — verify.)*
 - Contamination-aware item scoring — flagging items whose difficulty is model-family-dependent. Early stage; no standard method. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Polo et al. (2024) on *Efficient multi-prompt evaluation of LLMs* ([DOI](https://doi.org/10.52202/079017-0707)); and Zhou et al. (2026) on *Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory* ([DOI](https://doi.org/10.1609/aaai.v40i41.40814)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Do IRT-selected subsets beat random subsets on *future* models, or only within the cohort they were fit on?
@@ -124,16 +127,18 @@ Second obstruction, compounding: **the evaluation does not measure what it names
 
 ## 9. Key References
 
-- **[Foundational]** Frederic M. Lord. *Applications of Item Response Theory to Practical Testing Problems.* Lawrence Erlbaum, 1980.
-- **[Foundational]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL 2021.
-- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: evaluating LLMs with fewer examples.* ICML 2024. — arXiv:2402.14992
-- **[SOTA]** Alex Kipnis, Konstantinos Voudouris, Luca M. Schulze Buchholtz, Jan Zhang et al. *metabench — A Sparse Benchmark of Reasoning and Knowledge in Large Language Models.* ICLR 2025. — arXiv:2407.12844
-- **[SOTA]** Rajan Vivek, Kawin Ethayarajh, Diyi Yang, Douwe Kiela. *Anchor Points: Benchmarking Models with Much Fewer Examples.* EACL 2024 (Findings). — arXiv:2309.08638
-- **[SOTA]** Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal Shnarch, Noam Slonim, Michal Shmueli-Scheuer, Leshem Choshen. *Efficient Benchmarking (of Language Models).* NAACL 2024. — arXiv:2308.11696
-- **[SOTA]** Ameya Prabhu, Vishaal Udandarao, Philip Torr, Matthias Bethge, Adel Bibi, Samuel Albanie. *Lifelong Benchmarks: Efficient Model Evaluation in an Era of Rapid Progress.* 2024. — arXiv:2402.19472
-- **[Related]** Dallas Card, Peter Henderson, Urvashi Khandelwal, Robin Jia, Kyle Mahowald, Dan Jurafsky. *With Little Power Comes Great Responsibility.* EMNLP 2020.
-- **[Related]** Joshua Vendrow, Edward Vendrow, Sara Beery, Aleksander Mądry. *Do Large Language Model Benchmarks Test Reliability?* 2025 (PlatinumBench).
+- **[Foundational]** Frederic M. Lord. *Applications of Item Response Theory to Practical Testing Problems.* Lawrence Erlbaum, 1980 — [DOI](https://doi.org/10.4324/9780203056615)
+- **[Foundational]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.346)
+- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: evaluating LLMs with fewer examples.* ICML 2024. — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
+- **[SOTA]** Alex Kipnis, Konstantinos Voudouris, Luca M. Schulze Buchholtz, Jan Zhang et al. *metabench — A Sparse Benchmark of Reasoning and Knowledge in Large Language Models.* ICLR 2025. — [arXiv:2407.12844](https://arxiv.org/abs/2407.12844)
+- **[SOTA]** Rajan Vivek, Kawin Ethayarajh, Diyi Yang, Douwe Kiela. *Anchor Points: Benchmarking Models with Much Fewer Examples.* EACL 2024 (Findings). — [arXiv:2309.08638](https://arxiv.org/abs/2309.08638) — [DOI](https://doi.org/10.18653/v1/2024.eacl-long.95)
+- **[SOTA]** Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal Shnarch, Noam Slonim, Michal Shmueli-Scheuer, Leshem Choshen. *Efficient Benchmarking (of Language Models).* NAACL 2024. — [arXiv:2308.11696](https://arxiv.org/abs/2308.11696)
+- **[SOTA]** Ameya Prabhu, Vishaal Udandarao, Philip Torr, Matthias Bethge, Adel Bibi, Samuel Albanie. *Lifelong Benchmarks: Efficient Model Evaluation in an Era of Rapid Progress.* 2024. — [arXiv:2402.19472](https://arxiv.org/abs/2402.19472) — [DOI](https://doi.org/10.52202/079017-2357)
+- **[Related]** Dallas Card, Peter Henderson, Urvashi Khandelwal, Robin Jia, Kyle Mahowald, Dan Jurafsky. *With Little Power Comes Great Responsibility.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.745)
+- **[Related]** Joshua Vendrow, Edward Vendrow, Sara Beery, Aleksander Mądry. *Do Large Language Model Benchmarks Test Reliability?* 2025 (PlatinumBench) — [arXiv:2502.03461](https://arxiv.org/abs/2502.03461)
 - **[Related]** Yan Zhuang, Qi Liu, Yuting Ning, Weizhe Huang, Zachary Pardos et al. *Efficiently Measuring the Cognitive Ability of LLMs: An Adaptive Testing Perspective.* 2023.
+- **[SOTA]** Felipe Maia Polo, Ronald Xu, et al.. *Efficient multi-prompt evaluation of LLMs.* 2024. — [DOI](https://doi.org/10.52202/079017-0707)
+- **[SOTA]** Hongli Zhou, Hui Huang, et al.. *Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory.* 2026. — [DOI](https://doi.org/10.1609/aaai.v40i41.40814)
 
 ## 10. Worked Example
 

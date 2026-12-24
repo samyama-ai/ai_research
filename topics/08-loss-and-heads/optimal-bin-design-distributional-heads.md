@@ -4,10 +4,11 @@ title: "Optimal Bin Design for Distributional Value Heads"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Bin Design for Distributional Value Heads
@@ -94,6 +95,8 @@ Secondary: **absent ground truth**. The true return distribution $\eta(\cdot\mid
 - Learned/adaptive support: online rescaling of $[v_{\min},v_{\max}]$ from running percentiles of bootstrapped targets, an idea present in FQF-style adaptivity and in reward-normalisation work, not yet isolated *(frontier — verify)*.
 - Theory of statistical functionals in distributional RL (Rowland et al., ICML 2019; Bellemare, Dabney & Rowland, MIT Press 2023) — the framework exists to state a bin-design optimality result; the result has not been stated.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hafner et al. (2025) on *Mastering diverse control tasks through world models* ([DOI](https://doi.org/10.1038/s41586-025-08744-2)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Atari-10 subset (or DMC-15), 50M frames, IMPALA-ResNet (~1.5M params), 10 seeds per cell. ~120 runs, feasible on ~2k GPU-hours.
@@ -106,18 +109,19 @@ Secondary: **absent ground truth**. The true return distribution $\eta(\cdot\mid
 
 ## 9. Key References
 
-- **[Foundational]** Bellemare, Dabney, Munos. *A Distributional Perspective on Reinforcement Learning.* ICML, 2017. — arXiv:1707.06887
-- **[Foundational]** Rowland, Bellemare, Dabney, Munos, Teh. *An Analysis of Categorical Distributional Reinforcement Learning.* AISTATS, 2018. — arXiv:1802.08163
-- **[SOTA]** Farebrother, Orbay, Vuong, Taïga, Chebotar, Xiao, Irpan, Levine, Castro, Faust, Kumar, Agarwal. *Stop Regressing: Training Value Functions via Classification for Scalable Deep RL.* ICML, 2024. — arXiv:2403.03950
-- **[Foundational]** Imani, White. *Improving Regression Performance with Distributional Losses.* ICML, 2018.
-- **[SOTA]** Dabney, Rowland, Bellemare, Munos. *Distributional Reinforcement Learning with Quantile Regression.* AAAI, 2018. — arXiv:1710.10044
-- **[SOTA]** Dabney, Ostrovski, Silver, Munos. *Implicit Quantile Networks for Distributional Reinforcement Learning.* ICML, 2018. — arXiv:1806.06923
-- **[SOTA]** Yang, Zhao, Qiu, Chen, Liu, Liu. *Fully Parameterized Quantile Function for Distributional Reinforcement Learning.* NeurIPS, 2019. — arXiv:1911.02140
-- Schrittwieser, Antonoglou, Hubert, et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020. — arXiv:1911.08265
-- Hafner, Pasukonis, Ba, Lillicrap. *Mastering Diverse Domains through World Models.* 2023. — arXiv:2301.04104
-- Pohlen, Piot, Hester, et al. *Observe and Look Further: Achieving Consistent Performance on Atari.* 2018. — arXiv:1805.11593
-- Lyle, Bellemare, Castro. *A Comparative Analysis of Expected and Distributional Reinforcement Learning.* AAAI, 2019.
-- **[Survey]** Bellemare, Dabney, Rowland. *Distributional Reinforcement Learning.* MIT Press, 2023.
+- **[Foundational]** Bellemare, Dabney, Munos. *A Distributional Perspective on Reinforcement Learning.* ICML, 2017. — [arXiv:1707.06887](https://arxiv.org/abs/1707.06887)
+- **[Foundational]** Rowland, Bellemare, Dabney, Munos, Teh. *An Analysis of Categorical Distributional Reinforcement Learning.* AISTATS, 2018. — [arXiv:1802.08163](https://arxiv.org/abs/1802.08163)
+- **[SOTA]** Farebrother, Orbay, Vuong, Taïga, Chebotar, Xiao, Irpan, Levine, Castro, Faust, Kumar, Agarwal. *Stop Regressing: Training Value Functions via Classification for Scalable Deep RL.* ICML, 2024. — [arXiv:2403.03950](https://arxiv.org/abs/2403.03950)
+- **[Foundational]** Imani, White. *Improving Regression Performance with Distributional Losses.* ICML, 2018 — [arXiv:1806.04613](https://arxiv.org/abs/1806.04613)
+- **[SOTA]** Dabney, Rowland, Bellemare, Munos. *Distributional Reinforcement Learning with Quantile Regression.* AAAI, 2018. — [arXiv:1710.10044](https://arxiv.org/abs/1710.10044)
+- **[SOTA]** Dabney, Ostrovski, Silver, Munos. *Implicit Quantile Networks for Distributional Reinforcement Learning.* ICML, 2018. — [arXiv:1806.06923](https://arxiv.org/abs/1806.06923)
+- **[SOTA]** Yang, Zhao, Qiu, Chen, Liu, Liu. *Fully Parameterized Quantile Function for Distributional Reinforcement Learning.* NeurIPS, 2019. — [arXiv:1911.02140](https://arxiv.org/abs/1911.02140)
+- Schrittwieser, Antonoglou, Hubert, et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020. — [arXiv:1911.08265](https://arxiv.org/abs/1911.08265) — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- Hafner, Pasukonis, Ba, Lillicrap. *Mastering Diverse Domains through World Models.* 2023. — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- Pohlen, Piot, Hester, et al. *Observe and Look Further: Achieving Consistent Performance on Atari.* 2018. — [arXiv:1805.11593](https://arxiv.org/abs/1805.11593)
+- Lyle, Bellemare, Castro. *A Comparative Analysis of Expected and Distributional Reinforcement Learning.* AAAI, 2019 — [DOI](https://doi.org/10.1609/aaai.v33i01.33014504)
+- **[Survey]** Bellemare, Dabney, Rowland. *Distributional Reinforcement Learning.* MIT Press, 2023 — [DOI](https://doi.org/10.7551/mitpress/14207.001.0001)
+- **[SOTA]** Danijar Hafner, Jurgis Pašukonis, et al.. *Mastering diverse control tasks through world models.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
 
 ## 10. Worked Example
 

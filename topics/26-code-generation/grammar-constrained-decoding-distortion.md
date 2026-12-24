@@ -4,10 +4,11 @@ title: "Grammar-Constrained Decoding Distribution Distortion"
 topic: 26-code-generation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grammar-Constrained Decoding Distribution Distortion
@@ -97,6 +98,8 @@ Secondary: **the evaluation does not measure what it names.** pass@1 under GCD c
 - **Constraint-aware fine-tuning.** Make $Z \to 1$ so masking becomes vacuous. Deployed informally in tool-use post-training; no public ablation isolating it from distortion.
 - **Serving-stack integration.** XGrammar, Outlines, llguidance, SynCode inside vLLM/SGLang — the fidelity question is largely absent from this line of work.
 
+- **In-process live-catalog logit masking (2026):** Mandarapu and Kunkunuru ([arXiv:2611.28502](https://arxiv.org/abs/2611.28502); [arXiv:2611.39540](https://arxiv.org/abs/2611.39540)) combine grammar-safe query vocabularies with schema-epoch KV caching and live BPE-prefix catalog masking for sub-1.5B formal query generation.
+
 ## 8. Concrete Next Experiment
 
 **Question:** does masked GCD lose accuracy relative to *unbiased* conditioning on the same grammar?
@@ -114,16 +117,17 @@ Restrict scoring to prompts where $\hat{Z} \ge 0.05$, so arm 1 gets $\ge 50$ exa
 
 ## 9. Key References
 
-- **[Foundational]** Torsten Scholak, Nathan Schucher, Dzmitry Bahdanau. *PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models.* EMNLP 2021. — arXiv:2109.05093
-- **[Foundational]** Gabriel Poesia, Oleksandr Polozov, Vu Le, Ashish Tiwari, Gustavo Soares, Christopher Meek, Sumit Gulwani. *Synchromesh: Reliable Code Generation from Pre-trained Language Models.* ICLR 2022. — arXiv:2201.11227
-- **[Foundational]** Saibo Geng, Martin Josifoski, Maxime Peyrard, Robert West. *Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning.* EMNLP 2023. — arXiv:2305.13971
-- **[Systems SOTA]** Brandon T. Willard, Rémi Louf. *Efficient Guided Generation for Large Language Models.* 2023. — arXiv:2307.09702
-- **[SOTA — fidelity]** Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick, Nadia Polikarpova, Loris D'Antoni. *Grammar-Aligned Decoding.* NeurIPS 2024. — arXiv:2405.21047
-- **[SOTA — soundness]** Luca Beurer-Kellner, Marc Fischer, Martin Vechev. *Guiding LLMs the Right Way: Fast, Non-Invasive Constrained Generation.* ICML 2024. — arXiv:2403.06988
-- **[SOTA — inference]** João Loula, Benjamin LeBrun, Li Du, et al. *Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo.* ICLR 2025. — arXiv:2504.13139
-- **[Empirical counterpoint]** Zhi Rui Tam, Cheng-Kuang Wu, Yi-Lin Tsai, Chieh-Yen Lin, Hung-yi Lee, Yun-Nung Chen. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models.* EMNLP 2024 (Industry Track). — arXiv:2408.02442
-- **[Systems]** Shubham Ugare, Tarun Suresh, Hangoo Kang, Sasa Misailovic, Gagandeep Singh. *SynCode: LLM Generation with Grammar Augmentation.* 2024. — arXiv:2403.01632
-- **[Survey/Systems]** Terry Yue Zhuo et al. *BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions.* ICLR 2025. — arXiv:2406.15877
+- **[Foundational]** Torsten Scholak, Nathan Schucher, Dzmitry Bahdanau. *PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models.* EMNLP 2021. — [arXiv:2109.05093](https://arxiv.org/abs/2109.05093) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.779)
+- **[Foundational]** Gabriel Poesia, Oleksandr Polozov, Vu Le, Ashish Tiwari, Gustavo Soares, Christopher Meek, Sumit Gulwani. *Synchromesh: Reliable Code Generation from Pre-trained Language Models.* ICLR 2022. — [arXiv:2201.11227](https://arxiv.org/abs/2201.11227)
+- **[Foundational]** Saibo Geng, Martin Josifoski, Maxime Peyrard, Robert West. *Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning.* EMNLP 2023. — [arXiv:2305.13971](https://arxiv.org/abs/2305.13971) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.674)
+- **[Systems SOTA]** Brandon T. Willard, Rémi Louf. *Efficient Guided Generation for Large Language Models.* 2023. — [arXiv:2307.09702](https://arxiv.org/abs/2307.09702)
+- **[SOTA — fidelity]** Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick, Nadia Polikarpova, Loris D'Antoni. *Grammar-Aligned Decoding.* NeurIPS 2024. — [arXiv:2405.21047](https://arxiv.org/abs/2405.21047) — [DOI](https://doi.org/10.52202/079017-0774)
+- **[SOTA — soundness]** Luca Beurer-Kellner, Marc Fischer, Martin Vechev. *Guiding LLMs the Right Way: Fast, Non-Invasive Constrained Generation.* ICML 2024. — [arXiv:2403.06988](https://arxiv.org/abs/2403.06988)
+- **[SOTA — inference]** João Loula, Benjamin LeBrun, Li Du, et al. *Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo.* ICLR 2025. — [arXiv:2504.13139](https://arxiv.org/abs/2504.13139) — [DOI](https://doi.org/10.3929/ethz-c-000790205)
+- **[Empirical counterpoint]** Zhi Rui Tam, Cheng-Kuang Wu, Yi-Lin Tsai, Chieh-Yen Lin, Hung-yi Lee, Yun-Nung Chen. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models.* EMNLP 2024 (Industry Track). — [arXiv:2408.02442](https://arxiv.org/abs/2408.02442)
+- **[Systems]** Shubham Ugare, Tarun Suresh, Hangoo Kang, Sasa Misailovic, Gagandeep Singh. *SynCode: LLM Generation with Grammar Augmentation.* 2024. — [arXiv:2403.01632](https://arxiv.org/abs/2403.01632)
+- **[Survey/Systems]** Terry Yue Zhuo et al. *BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions.* ICLR 2025. — [arXiv:2406.15877](https://arxiv.org/abs/2406.15877)
+- **[Recent]** Mandarapu, M., Kunkunuru, S. *Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation.* arXiv, 2026. — [arXiv:2611.28502](https://arxiv.org/abs/2611.28502)
 
 ## 10. Worked Example
 

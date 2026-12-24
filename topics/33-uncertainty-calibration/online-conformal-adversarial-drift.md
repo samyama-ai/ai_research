@@ -4,10 +4,11 @@ title: "Online Conformal Prediction Under Adversarial Drift"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Online Conformal Prediction Under Adversarial Drift
@@ -93,6 +94,8 @@ Compounding this: the two natural knobs (step size $\gamma$, window length $|W_t
 - **Drift detection coupled to calibration.** Podkopaev & Ramdas (ICLR 2022) on sequential detection of harmful shift; combining a detector with a reset of $\theta_t$ is a live but under-evaluated direction.
 - **LLM applications.** Conformal abstention and factuality filtering apply these updates to token-level or claim-level scores where the exchangeability violation is severe and unquantified *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2025) on *Conformal Prediction: A Data Perspective* ([DOI](https://doi.org/10.1145/3736575)); and Lekeufack et al. (2024) on *Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions* ([DOI](https://doi.org/10.1109/icra57147.2024.10610041)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At matched average set width, do PID, DtACI, and SAOCP differ in worst-window local coverage?
@@ -105,18 +108,20 @@ Compounding this: the two natural knobs (step size $\gamma$, window length $|W_t
 
 ## 9. Key References
 
-- **[Foundational]** Isaac Gibbs, Emmanuel Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — arXiv:2106.00170
-- **[Foundational]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021.
-- **[SOTA]** Isaac Gibbs, Emmanuel Candès. *Conformal Inference for Online Prediction with Arbitrary Distribution Shifts.* JMLR, 2024.
-- **[SOTA]** Aadyot Bhatnagar, Huan Wang, Caiming Xiong, Yu Bai. *Improved Online Conformal Prediction via Strongly Adaptive Online Learning.* ICML, 2023.
-- **[SOTA]** Anastasios Angelopoulos, Emmanuel Candès, Ryan Tibshirani. *Conformal PID Control for Time Series Prediction.* NeurIPS, 2023.
-- **[SOTA]** Anastasios Angelopoulos, Rina Foygel Barber, Stephen Bates. *Online conformal prediction with decaying step sizes.* ICML, 2024.
-- **[SOTA]** Osbert Bastani, Varun Gupta, Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth. *Practical Adversarial Multivalid Conformal Prediction.* NeurIPS, 2022.
-- **[Related]** Margaux Zaffran, Olivier Féron, Yannig Goude, Aymeric Dieuleveut, Julie Josse. *Adaptive Conformal Predictions for Time Series.* ICML, 2022.
-- **[Related]** Shai Feldman, Stephen Bates, Yaniv Romano. *Achieving Risk Control in Online Learning Settings.* TMLR, 2023.
-- **[Related]** Aleksandr Podkopaev, Aaditya Ramdas. *Tracking the risk of a deployed model and detecting harmful distribution shifts.* ICLR, 2022.
-- **[Survey]** Anastasios Angelopoulos, Stephen Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* Foundations and Trends in Machine Learning, 2023.
-- **[Survey]** Anastasios Angelopoulos, Rina Foygel Barber, Stephen Bates. *Theoretical Foundations of Conformal Prediction.* Cambridge University Press, 2025.
+- **[Foundational]** Isaac Gibbs, Emmanuel Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — [arXiv:2106.00170](https://arxiv.org/abs/2106.00170)
+- **[Foundational]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021 — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[SOTA]** Isaac Gibbs, Emmanuel Candès. *Conformal Inference for Online Prediction with Arbitrary Distribution Shifts.* JMLR, 2024 — [arXiv:2208.08401](https://arxiv.org/abs/2208.08401)
+- **[SOTA]** Aadyot Bhatnagar, Huan Wang, Caiming Xiong, Yu Bai. *Improved Online Conformal Prediction via Strongly Adaptive Online Learning.* ICML, 2023 — [arXiv:2302.07869](https://arxiv.org/abs/2302.07869)
+- **[SOTA]** Anastasios Angelopoulos, Emmanuel Candès, Ryan Tibshirani. *Conformal PID Control for Time Series Prediction.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1000)
+- **[SOTA]** Anastasios Angelopoulos, Rina Foygel Barber, Stephen Bates. *Online conformal prediction with decaying step sizes.* ICML, 2024 — [arXiv:2402.01139](https://arxiv.org/abs/2402.01139)
+- **[SOTA]** Osbert Bastani, Varun Gupta, Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth. *Practical Adversarial Multivalid Conformal Prediction.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2129)
+- **[Related]** Margaux Zaffran, Olivier Féron, Yannig Goude, Aymeric Dieuleveut, Julie Josse. *Adaptive Conformal Predictions for Time Series.* ICML, 2022 — [arXiv:2202.07282](https://arxiv.org/abs/2202.07282)
+- **[Related]** Shai Feldman, Stephen Bates, Yaniv Romano. *Achieving Risk Control in Online Learning Settings.* TMLR, 2023 — [arXiv:2205.09095](https://arxiv.org/abs/2205.09095)
+- **[Related]** Aleksandr Podkopaev, Aaditya Ramdas. *Tracking the risk of a deployed model and detecting harmful distribution shifts.* ICLR, 2022 — [arXiv:2110.06177](https://arxiv.org/abs/2110.06177)
+- **[Survey]** Anastasios Angelopoulos, Stephen Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* Foundations and Trends in Machine Learning, 2023 — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[Survey]** Anastasios Angelopoulos, Rina Foygel Barber, Stephen Bates. *Theoretical Foundations of Conformal Prediction.* Cambridge University Press, 2025 — [arXiv:2411.11824](https://arxiv.org/abs/2411.11824)
+- **[SOTA]** Xiaofan Zhou, Baiting Chen, et al.. *Conformal Prediction: A Data Perspective.* 2025. — [DOI](https://doi.org/10.1145/3736575)
+- **[SOTA]** Jordan Lekeufack, Anastasios Nikolas Angelopoulos, et al.. *Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions.* 2024. — [DOI](https://doi.org/10.1109/icra57147.2024.10610041)
 
 ## 10. Worked Example
 

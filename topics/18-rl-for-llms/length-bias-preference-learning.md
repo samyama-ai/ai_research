@@ -4,10 +4,11 @@ title: "Length Bias in Preference Learning"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Length Bias in Preference Learning
@@ -89,6 +90,8 @@ Second, the referee is compromised. The standard adjudicator of "did quality sur
 - **Token-efficiency rewards in reasoning RL**: penalize tokens conditional on correctness, so short correct answers dominate long correct ones. Widely used in 2025-era industrial recipes, thinly ablated in public. *(frontier — verify.)*
 - **Judge robustness**: adversarial null-model probes as a standard release check for any new auto-evaluator.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does length-debiased reward modeling preserve quality, or does it trade quality for brevity?
@@ -103,16 +106,17 @@ Second, the referee is compromised. The standard adjudicator of "did quality sur
 
 ## 9. Key References
 
-- **[Foundational]** Prasann Singhal, Tanya Goyal, Jiacheng Xu, Greg Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM, 2024. — arXiv:2310.03716
-- **[Foundational]** Lianmin Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
-- **[SOTA]** Lichang Chen et al. *ODIN: Disentangled Reward Mitigates Hacking in RLHF.* ICML, 2024. — arXiv:2402.07319
-- **[SOTA]** Ryan Park, Rafael Rafailov, Stefano Ermon, Chelsea Finn. *Disentangling Length from Quality in Direct Preference Optimization.* Findings of ACL, 2024. — arXiv:2403.19159
-- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS, 2024. — arXiv:2405.14734
-- **[SOTA]** Yann Dubois, Balázs Galambosi, Percy Liang, Tatsunori Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — arXiv:2404.04475
-- **[SOTA]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783
-- **[Related]** Xiaosen Zheng et al. *Cheating Automatic LLM Benchmarks: Null Models Achieve High Win Rates.* ICLR, 2025. — arXiv:2410.07137
-- **[Related]** Pranjal Aggarwal, Sean Welleck. *L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning.* 2025. — arXiv:2503.04697
-- **[Survey]** Rafael Rafailov et al. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — arXiv:2305.18290
+- **[Foundational]** Prasann Singhal, Tanya Goyal, Jiacheng Xu, Greg Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM, 2024. — [arXiv:2310.03716](https://arxiv.org/abs/2310.03716)
+- **[Foundational]** Lianmin Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[SOTA]** Lichang Chen et al. *ODIN: Disentangled Reward Mitigates Hacking in RLHF.* ICML, 2024. — [arXiv:2402.07319](https://arxiv.org/abs/2402.07319)
+- **[SOTA]** Ryan Park, Rafael Rafailov, Stefano Ermon, Chelsea Finn. *Disentangling Length from Quality in Direct Preference Optimization.* Findings of ACL, 2024. — [arXiv:2403.19159](https://arxiv.org/abs/2403.19159) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.297)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS, 2024. — [arXiv:2405.14734](https://arxiv.org/abs/2405.14734)
+- **[SOTA]** Yann Dubois, Balázs Galambosi, Percy Liang, Tatsunori Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[SOTA]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783)
+- **[Related]** Xiaosen Zheng et al. *Cheating Automatic LLM Benchmarks: Null Models Achieve High Win Rates.* ICLR, 2025. — [arXiv:2410.07137](https://arxiv.org/abs/2410.07137)
+- **[Related]** Pranjal Aggarwal, Sean Welleck. *L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning.* 2025. — [arXiv:2503.04697](https://arxiv.org/abs/2503.04697)
+- **[Survey]** Rafael Rafailov et al. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Bitwise Reproducibility Under Dynamic Rescheduling"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bitwise Reproducibility Under Dynamic Rescheduling
@@ -94,6 +95,8 @@ Define the **divergence horizon** $T_\varepsilon(\sigma,\sigma') = \min\{t : \|\
 - **Compliance-driven demand.** EU AI Act technical-documentation duties and provenance/audit requirements are cited as a motivation for reproducible training pipelines; whether regulators will demand bitwise rather than documented-procedure reproducibility is unsettled.
 - **Deterministic replay for debugging.** Record-replay of collective operations to reproduce loss spikes; adjacent but not the same guarantee.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Duan et al. (2026) on *Efficient training of large language models on distributed infrastructures: a survey* ([DOI](https://doi.org/10.1007/s44336-026-00038-z)); and Yuan et al. (2025) on *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference* ([DOI](https://doi.org/10.52202/085713-5653)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** A 1.3B-parameter decoder-only transformer, 64×H100, tensor-parallel 2, pipeline 1, data-parallel 32, global batch 1M tokens, 10,000 steps (~10B tokens). Roughly 1–2 days on 64 GPUs.
@@ -109,21 +112,23 @@ If arm 1 itself fails to hash-match, the result is still publishable and importa
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. — non-associativity and summation error bounds.
-- **[Foundational]** David Goldberg. *What Every Computer Scientist Should Know About Floating-Point Arithmetic.* ACM Computing Surveys, 1991.
-- **[SOTA, theory]** Peter Ahrens, James Demmel, Hong Diep Nguyen. *Algorithms for Efficient Reproducible Floating Point Summation.* ACM Transactions on Mathematical Software, 2020.
-- **[Foundational]** James Demmel, Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013.
-- **[Key empirical]** Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML, 2021. — arXiv:2103.04514
-- **[Key empirical]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022.
-- **[Key empirical]** Hung Viet Pham, Shangshu Qian, Jiannan Wang, Thibaud Lutellier, Jonathan Rosenthal, Lin Tan, Yaoliang Yu, Nachiappan Nagappan. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE, 2020.
-- **[SOTA, systems]** Insu Jang, Zhenning Yang, Zhen Zhang, Xin Jin, Mosharaf Chowdhury. *Oobleck: Resilient Distributed Training of Large Models Using Pipeline Templates.* SOSP, 2023.
-- **[SOTA, systems]** John Thorpe, Pengzhan Zhao, Jonathan Eyolfson, Yifan Qiao, Zhihao Jia, Minjia Zhang, Ravi Netravali, Guoqing Harry Xu. *Bamboo: Making Preemptible Instances Resilient for Affordable Training of Large DNNs.* NSDI, 2023.
-- **[SOTA, systems]** Sanjith Athlur, Nitika Saran, Muthian Sivathanu, Ramachandran Ramjee, Nipun Kwatra. *Varuna: Scalable, Low-cost Training of Massive Deep Learning Models.* EuroSys, 2022.
-- **[SOTA, systems]** Swapnil Gandhi, Mark Zhao, Athinagoras Skiadopoulos, Christos Kozyrakis. *ReCycle: Resilient Training of Large DNNs using Pipeline Adaptation.* SOSP, 2024.
-- **[Systems]** Dharma Shukla et al. *Singularity: Planet-Scale, Preemptive and Elastic Scheduling of AI Workloads.* Microsoft, 2022. — arXiv:2202.07848
+- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. — non-associativity and summation error bounds — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[Foundational]** David Goldberg. *What Every Computer Scientist Should Know About Floating-Point Arithmetic.* ACM Computing Surveys, 1991 — [DOI](https://doi.org/10.1145/103162.103163)
+- **[SOTA, theory]** Peter Ahrens, James Demmel, Hong Diep Nguyen. *Algorithms for Efficient Reproducible Floating Point Summation.* ACM Transactions on Mathematical Software, 2020 — [DOI](https://doi.org/10.1145/3389360)
+- **[Foundational]** James Demmel, Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013 — [DOI](https://doi.org/10.1109/arith.2013.9)
+- **[Key empirical]** Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML, 2021. — [arXiv:2103.04514](https://arxiv.org/abs/2103.04514)
+- **[Key empirical]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022 — [arXiv:2106.11872](https://arxiv.org/abs/2106.11872)
+- **[Key empirical]** Hung Viet Pham, Shangshu Qian, Jiannan Wang, Thibaud Lutellier, Jonathan Rosenthal, Lin Tan, Yaoliang Yu, Nachiappan Nagappan. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE, 2020 — [DOI](https://doi.org/10.1145/3324884.3416545)
+- **[SOTA, systems]** Insu Jang, Zhenning Yang, Zhen Zhang, Xin Jin, Mosharaf Chowdhury. *Oobleck: Resilient Distributed Training of Large Models Using Pipeline Templates.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613152)
+- **[SOTA, systems]** John Thorpe, Pengzhan Zhao, Jonathan Eyolfson, Yifan Qiao, Zhihao Jia, Minjia Zhang, Ravi Netravali, Guoqing Harry Xu. *Bamboo: Making Preemptible Instances Resilient for Affordable Training of Large DNNs.* NSDI, 2023 — [arXiv:2204.12013](https://arxiv.org/abs/2204.12013)
+- **[SOTA, systems]** Sanjith Athlur, Nitika Saran, Muthian Sivathanu, Ramachandran Ramjee, Nipun Kwatra. *Varuna: Scalable, Low-cost Training of Massive Deep Learning Models.* EuroSys, 2022 — [arXiv:2111.04007](https://arxiv.org/abs/2111.04007)
+- **[SOTA, systems]** Swapnil Gandhi, Mark Zhao, Athinagoras Skiadopoulos, Christos Kozyrakis. *ReCycle: Resilient Training of Large DNNs using Pipeline Adaptation.* SOSP, 2024 — [DOI](https://doi.org/10.1145/3694715.3695960)
+- **[Systems]** Dharma Shukla et al. *Singularity: Planet-Scale, Preemptive and Elastic Scheduling of AI Workloads.* Microsoft, 2022. — [arXiv:2202.07848](https://arxiv.org/abs/2202.07848)
 - **[Systems]** Jayashree Mohan, Amar Phanishayee, Vijay Chidambaram. *CheckFreq: Frequent, Fine-Grained DNN Checkpointing.* USENIX FAST, 2021.
-- **[Systems]** Zhuang Wang, Zhen Jia, Shuai Zheng, Zhen Zhang, Xinwei Fu, T. S. Eugene Ng, Yida Wang. *Gemini: Fast Failure Recovery in Distributed Training with In-Memory Checkpoints.* SOSP, 2023.
-- **[Adjacent SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Technical report / blog, 2025. — batch-invariant kernels for bit-identical inference.
+- **[Systems]** Zhuang Wang, Zhen Jia, Shuai Zheng, Zhen Zhang, Xinwei Fu, T. S. Eugene Ng, Yida Wang. *Gemini: Fast Failure Recovery in Distributed Training with In-Memory Checkpoints.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613145)
+- **[Adjacent SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Technical report / blog, 2025. — batch-invariant kernels for bit-identical inference — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[SOTA]** Jiangfei Duan, Shuo Zhang, et al.. *Efficient training of large language models on distributed infrastructures: a survey.* 2026. — [DOI](https://doi.org/10.1007/s44336-026-00038-z)
+- **[SOTA]** Jiayi Yuan, Hao Jie Li, et al.. *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference.* 2025. — [DOI](https://doi.org/10.52202/085713-5653)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Computational Hardness of Robust Learning"
 topic: 22-safety-robustness
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Computational Hardness of Robust Learning
@@ -94,6 +95,8 @@ Third: compute. PGD-10 adversarial training is $\approx 11\times$ ERM per step, 
 - **Data-scaling defenses.** Diffusion-generated training data for adversarial training (Wang et al. 2023 and follow-ups), now the dominant CIFAR-10 recipe.
 - **LLM robustness.** Jailbreak-resistance framed as robust learning over discrete token perturbations, where the perturbation set is defined by a judge model rather than a norm ball — this makes $R_\epsilon$ *undefined* rather than merely hard. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mohamed et al. (2025) on *ARMOR: A multi-layered adaptive defense framework for robust deep learning systems against evolving adversarial threats* ([DOI](https://doi.org/10.1016/j.csi.2025.104117)); and Vassilev et al. (2024) on *Adversarial machine learning : a taxonomy and terminology of attacks and mitigations* ([DOI](https://doi.org/10.6028/nist.ai.100-2e2023)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the CIFAR-10 robust-accuracy deficit compute/data-limited or intrinsic?
@@ -108,19 +111,21 @@ Third: compute. PGD-10 adversarial training is $\approx 11\times$ ERM per step, 
 
 ## 9. Key References
 
-- **[Foundational]** A. Madry, A. Makelov, L. Schmidt, D. Tsipras, A. Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. — arXiv:1706.06083
-- **[Foundational]** S. Bubeck, E. Price, I. Razenshteyn. *Adversarial Examples from Computational Constraints.* ICML, 2019. — arXiv:1805.10204
-- **[Foundational]** A. Degwekar, P. Nakkiran, V. Vaikuntanathan. *Computational Limitations in Robust Classification and Win-Win Results.* COLT, 2019. — arXiv:1902.01086
-- **[Foundational]** O. Montasser, S. Hanneke, N. Srebro. *VC Classes are Adversarially Robustly Learnable, but Only Improperly.* COLT, 2019. — arXiv:1902.04217
-- **[Foundational]** P. Gourdeau, V. Kanade, M. Kwiatkowska, J. Worrell. *On the Hardness of Robust Classification.* NeurIPS, 2019; JMLR, 2021.
-- **[Foundational]** L. Schmidt, S. Santurkar, D. Tsipras, K. Talwar, A. Madry. *Adversarially Robust Generalization Requires More Data.* NeurIPS, 2018. — arXiv:1804.11285
-- **[Theory SOTA]** S. Bubeck, M. Sellke. *A Universal Law of Robustness via Isoperimetry.* NeurIPS, 2021 (Outstanding Paper). — arXiv:2105.12806
-- **[Theory]** S. Garg, S. Jha, S. Mahloujifar, M. Mahmoody. *Adversarially Robust Learning Could Leverage Computational Hardness.* ALT, 2020.
-- **[Verification]** G. Katz, C. Barrett, D. Dill, K. Julian, M. Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017. — arXiv:1702.01135
-- **[Empirical SOTA]** Z. Wang, T. Pang, C. Du, M. Lin, W. Liu, S. Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML, 2023. — arXiv:2302.04638
-- **[Benchmark]** F. Croce, M. Andriushchenko, V. Sehwag, E. Debenedetti, N. Flammarion, M. Chiang, P. Mittal, M. Hein. *RobustBench: A Standardized Adversarial Robustness Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2010.09670
-- **[Certification]** J. Cohen, E. Rosenfeld, J. Z. Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — arXiv:1902.02918
-- **[Survey / cautionary]** F. Tramèr, N. Carlini, W. Brendel, A. Madry. *On Adaptive Attacks to Adversarial Example Defenses.* NeurIPS, 2020. — arXiv:2002.08347
+- **[Foundational]** A. Madry, A. Makelov, L. Schmidt, D. Tsipras, A. Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. — [arXiv:1706.06083](https://arxiv.org/abs/1706.06083)
+- **[Foundational]** S. Bubeck, E. Price, I. Razenshteyn. *Adversarial Examples from Computational Constraints.* ICML, 2019. — [arXiv:1805.10204](https://arxiv.org/abs/1805.10204)
+- **[Foundational]** A. Degwekar, P. Nakkiran, V. Vaikuntanathan. *Computational Limitations in Robust Classification and Win-Win Results.* COLT, 2019. — [arXiv:1902.01086](https://arxiv.org/abs/1902.01086)
+- **[Foundational]** O. Montasser, S. Hanneke, N. Srebro. *VC Classes are Adversarially Robustly Learnable, but Only Improperly.* COLT, 2019. — [arXiv:1902.04217](https://arxiv.org/abs/1902.04217)
+- **[Foundational]** P. Gourdeau, V. Kanade, M. Kwiatkowska, J. Worrell. *On the Hardness of Robust Classification.* NeurIPS, 2019; JMLR, 2021 — [arXiv:1909.05822](https://arxiv.org/abs/1909.05822)
+- **[Foundational]** L. Schmidt, S. Santurkar, D. Tsipras, K. Talwar, A. Madry. *Adversarially Robust Generalization Requires More Data.* NeurIPS, 2018. — [arXiv:1804.11285](https://arxiv.org/abs/1804.11285)
+- **[Theory SOTA]** S. Bubeck, M. Sellke. *A Universal Law of Robustness via Isoperimetry.* NeurIPS, 2021 (Outstanding Paper). — [arXiv:2105.12806](https://arxiv.org/abs/2105.12806) — [DOI](https://doi.org/10.1145/3578580)
+- **[Theory]** S. Garg, S. Jha, S. Mahloujifar, M. Mahmoody. *Adversarially Robust Learning Could Leverage Computational Hardness.* ALT, 2020 — [arXiv:1905.11564](https://arxiv.org/abs/1905.11564)
+- **[Verification]** G. Katz, C. Barrett, D. Dill, K. Julian, M. Kochenderfer. *Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks.* CAV, 2017. — [arXiv:1702.01135](https://arxiv.org/abs/1702.01135)
+- **[Empirical SOTA]** Z. Wang, T. Pang, C. Du, M. Lin, W. Liu, S. Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML, 2023. — [arXiv:2302.04638](https://arxiv.org/abs/2302.04638)
+- **[Benchmark]** F. Croce, M. Andriushchenko, V. Sehwag, E. Debenedetti, N. Flammarion, M. Chiang, P. Mittal, M. Hein. *RobustBench: A Standardized Adversarial Robustness Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2010.09670](https://arxiv.org/abs/2010.09670)
+- **[Certification]** J. Cohen, E. Rosenfeld, J. Z. Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — [arXiv:1902.02918](https://arxiv.org/abs/1902.02918)
+- **[Survey / cautionary]** F. Tramèr, N. Carlini, W. Brendel, A. Madry. *On Adaptive Attacks to Adversarial Example Defenses.* NeurIPS, 2020. — [arXiv:2002.08347](https://arxiv.org/abs/2002.08347)
+- **[SOTA]** Mahmoud Elshabrawy Mohamed, Fayaz AlJuaid. *ARMOR: A multi-layered adaptive defense framework for robust deep learning systems against evolving adversarial threats.* 2025. — [DOI](https://doi.org/10.1016/j.csi.2025.104117)
+- **[SOTA]** Apostol Vassilev, Alina Oprea, et al.. *Adversarial machine learning : a taxonomy and terminology of attacks and mitigations.* 2024. — [DOI](https://doi.org/10.6028/nist.ai.100-2e2023)
 
 ## 10. Worked Example
 

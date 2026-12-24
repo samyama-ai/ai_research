@@ -4,10 +4,11 @@ title: "Latent State Identifiability in Recurrent World Models"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent State Identifiability in Recurrent World Models
@@ -109,21 +110,21 @@ under behaviour policy $\pi$ and horizon $H$.
 
 ## 9. Key References
 
-- **[Foundational]** A. Hyvärinen, P. Pajunen. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks 12(3), 1999.
-- **[Foundational]** D. Ha, J. Schmidhuber. *World Models.* NeurIPS, 2018. — arXiv:1803.10122
-- **[Foundational]** F. Locatello, S. Bauer, M. Lucic, G. Rätsch, S. Gelly, B. Schölkopf, O. Bachem. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019. — arXiv:1811.12359
-- **[Foundational]** I. Khemakhem, D. Kingma, R. Monti, A. Hyvärinen. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — arXiv:1907.04809
-- **[Foundational]** E. Allman, C. Matias, J. Rhodes. *Identifiability of parameters in latent structure models with many observed variables.* Annals of Statistics 37(6A), 2009.
-- **[Foundational]** D. Hsu, S. Kakade, T. Zhang. *A spectral algorithm for learning hidden Markov models.* Journal of Computer and System Sciences 78(5), 2012.
-- **[SOTA]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025. — arXiv:2301.04104
-- **[SOTA]** P. Lippe, S. Magliacane, S. Löwe, Y. Asano, T. Cohen, E. Gavves. *CITRIS: Causal Identifiability from Temporal Intervened Sequences.* ICML, 2022.
-- **[SOTA]** P. Lippe et al. *BISCUIT: Causal Representation Learning from Binary Interactions.* UAI, 2023.
-- **[SOTA]** W. Yao, G. Chen, K. Zhang. *Temporally Disentangled Representation Learning.* NeurIPS, 2022.
-- **[SOTA]** C. Grimm, A. Barreto, S. Singh, D. Silver. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS, 2020.
-- **[Measurement]** K. Vafa, J. Chen, A. Rambachan, J. Kleinberg, S. Mullainathan. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024.
-- **[Measurement]** J. Hewitt, P. Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019.
-- **[Measurement]** K. Li, A. Hopkins, D. Bau, F. Viégas, H. Pfister, M. Wattenberg. *Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.* ICLR, 2023.
-- **[Survey]** B. Schölkopf, F. Locatello, S. Bauer, N. R. Ke, N. Kalchbrenner, A. Goyal, Y. Bengio. *Toward Causal Representation Learning.* Proceedings of the IEEE 109(5), 2021.
+- **[Foundational]** A. Hyvärinen, P. Pajunen. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks 12(3), 1999 — [DOI](https://doi.org/10.1016/s0893-6080(98)00140-3)
+- **[Foundational]** D. Ha, J. Schmidhuber. *World Models.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
+- **[Foundational]** F. Locatello, S. Bauer, M. Lucic, G. Rätsch, S. Gelly, B. Schölkopf, O. Bachem. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML, 2019. — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Foundational]** I. Khemakhem, D. Kingma, R. Monti, A. Hyvärinen. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — [arXiv:1907.04809](https://arxiv.org/abs/1907.04809)
+- **[Foundational]** E. Allman, C. Matias, J. Rhodes. *Identifiability of parameters in latent structure models with many observed variables.* Annals of Statistics 37(6A), 2009 — [DOI](https://doi.org/10.1214/09-aos689)
+- **[Foundational]** D. Hsu, S. Kakade, T. Zhang. *A spectral algorithm for learning hidden Markov models.* Journal of Computer and System Sciences 78(5), 2012 — [DOI](https://doi.org/10.1016/j.jcss.2011.12.025)
+- **[SOTA]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025. — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- **[SOTA]** P. Lippe, S. Magliacane, S. Löwe, Y. Asano, T. Cohen, E. Gavves. *CITRIS: Causal Identifiability from Temporal Intervened Sequences.* ICML, 2022 — [arXiv:2202.03169](https://arxiv.org/abs/2202.03169)
+- **[SOTA]** P. Lippe et al. *BISCUIT: Causal Representation Learning from Binary Interactions.* UAI, 2023 — [DOI](https://doi.org/10.5281/zenodo.8027137)
+- **[SOTA]** W. Yao, G. Chen, K. Zhang. *Temporally Disentangled Representation Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1921)
+- **[SOTA]** C. Grimm, A. Barreto, S. Singh, D. Silver. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS, 2020 — [arXiv:2011.03506](https://arxiv.org/abs/2011.03506)
+- **[Measurement]** K. Vafa, J. Chen, A. Rambachan, J. Kleinberg, S. Mullainathan. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0846)
+- **[Measurement]** J. Hewitt, P. Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019 — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[Measurement]** K. Li, A. Hopkins, D. Bau, F. Viégas, H. Pfister, M. Wattenberg. *Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.* ICLR, 2023 — [arXiv:2210.13382](https://arxiv.org/abs/2210.13382)
+- **[Survey]** B. Schölkopf, F. Locatello, S. Bauer, N. R. Ke, N. Kalchbrenner, A. Goyal, Y. Bengio. *Toward Causal Representation Learning.* Proceedings of the IEEE 109(5), 2021 — [DOI](https://doi.org/10.1109/jproc.2021.3058954)
 
 ## 10. Worked Example
 

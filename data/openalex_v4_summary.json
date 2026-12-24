@@ -1,0 +1,130 @@
+{
+  "iteration": "2026-12",
+  "method": "OpenAlex V4 (pipe-batched citation bridge + 4,516-Topic ontology profile + per-problem 2024-2026 anchor co-citation coupling + GROBID full-text R4 status proposals)",
+  "catalog": "ai",
+  "problems_total": 1000,
+  "problems_with_openalex_anchors": 999,
+  "problems_ontology_grounded_4516_topics": 999,
+  "problems_with_2024_2026_frontier_evidence": 999,
+  "problems_with_strong_cocite_ge2": 971,
+  "problems_with_very_strong_cocite_ge3": 835,
+  "citation_verification": {
+    "total_refs": 12864,
+    "resolved_oa": 12459,
+    "method_existing_arxiv": 9112,
+    "method_backfill_cached_oa": 3153,
+    "method_backfill_oa_search": 194,
+    "unresolved": 320,
+    "has_id_not_in_oa": 84,
+    "wrong_id_flagged": 9,
+    "nonpaper_skipped": 1
+  },
+  "catalog_updates_applied": {
+    "doi_backfilled": 4772,
+    "arxiv_linked": 10364,
+    "frontier_added": 1272,
+    "samyama_added": 5
+  },
+  "top_25_openalex_topics": [
+    {
+      "topic": "Topic Modeling",
+      "problems": 385
+    },
+    {
+      "topic": "Adversarial Robustness in Machine Learning",
+      "problems": 62
+    },
+    {
+      "topic": "Reinforcement Learning in Robotics",
+      "problems": 58
+    },
+    {
+      "topic": "Domain Adaptation and Few-Shot Learning",
+      "problems": 53
+    },
+    {
+      "topic": "Advanced Neural Network Applications",
+      "problems": 49
+    },
+    {
+      "topic": "Parallel Computing and Optimization Techniques",
+      "problems": 47
+    },
+    {
+      "topic": "Natural Language Processing Techniques",
+      "problems": 42
+    },
+    {
+      "topic": "Stochastic Gradient Optimization Techniques",
+      "problems": 39
+    },
+    {
+      "topic": "Explainable Artificial Intelligence (XAI)",
+      "problems": 36
+    },
+    {
+      "topic": "Generative Adversarial Networks and Image Synthesis",
+      "problems": 34
+    },
+    {
+      "topic": "Multimodal Machine Learning Applications",
+      "problems": 31
+    },
+    {
+      "topic": "Privacy-Preserving Technologies in Data",
+      "problems": 31
+    },
+    {
+      "topic": "Software Engineering Research",
+      "problems": 18
+    },
+    {
+      "topic": "Speech Recognition and Synthesis",
+      "problems": 18
+    },
+    {
+      "topic": "Ethics and Social Impacts of AI",
+      "problems": 16
+    },
+    {
+      "topic": "Numerical Methods and Algorithms",
+      "problems": 7
+    },
+    {
+      "topic": "Neural Networks and Applications",
+      "problems": 5
+    },
+    {
+      "topic": "Statistical Methods and Inference",
+      "problems": 5
+    },
+    {
+      "topic": "Advanced Image and Video Retrieval Techniques",
+      "problems": 4
+    },
+    {
+      "topic": "Gaussian Processes and Bayesian Inference",
+      "problems": 4
+    },
+    {
+      "topic": "Logic, programming, and type systems",
+      "problems": 4
+    },
+    {
+      "topic": "Information Retrieval and Search Behavior",
+      "problems": 3
+    },
+    {
+      "topic": "Machine Learning and Algorithms",
+      "problems": 3
+    },
+    {
+      "topic": "Machine Learning and Data Classification",
+      "problems": 3
+    },
+    {
+      "topic": "Speech and Audio Processing",
+      "problems": 3
+    }
+  ]
+}

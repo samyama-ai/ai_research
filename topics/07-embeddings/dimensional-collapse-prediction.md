@@ -4,10 +4,11 @@ title: "Dimensional Collapse Prediction in Self-Supervised Learning"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dimensional Collapse Prediction in Self-Supervised Learning
@@ -100,6 +101,8 @@ The specific obstruction is **confounded measurement compounded by absent ground
 - **Collapse diagnostics for multimodal encoders.** Effective-rank arguments applied to CLIP-family embedding spaces and to the modality gap *(frontier — verify)*.
 - **Scaling-law framing.** Treating effective rank as the quantity that saturates first as data scales *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)); and Shwartz-Ziv et al. (2024) on *To Compress or Not to Compress—Self-Supervised Learning and Information Theory: A Review* ([DOI](https://doi.org/10.3390/e26030252)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the state at 5% of pretraining predict final downstream accuracy better than the trivial current-value baseline?
@@ -116,18 +119,20 @@ The specific obstruction is **confounded measurement compounded by absent ground
 
 ## 9. Key References
 
-- **[Foundational]** Li Jing, Pascal Vondrick? — *see corrected:* Li Jing, Pascal Vincent, Yann LeCun, Yuandong Tian. *Understanding Dimensional Collapse in Contrastive Self-Supervised Learning.* ICLR, 2022. — arXiv:2110.09348
-- **[Foundational]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO, 2007.
-- **[SOTA]** Quentin Garrido, Randall Balestriero, Laurent Najman, Yann LeCun. *RankMe: Assessing the Downstream Performance of Pretrained Self-Supervised Representations by Their Rank.* ICML, 2023. — arXiv:2210.02885
-- **[SOTA]** Vimal Thilak, Chen Huang, Omid Saremi, Laurent Dinh, Hanlin Goh, Preetum Nakkiran, Joshua Susskind, Etai Littwin. *LiDAR: Sensing Linear Probing Performance in Joint Embedding SSL Architectures.* ICLR, 2024.
-- **[Theory]** Liu Ziyin, Ekdeep Singh Lubana, Masahito Ueda, Hidenori Tanaka. *What shapes the loss landscape of self-supervised learning?* ICLR, 2023.
-- **[Theory]** Yuandong Tian, Xinlei Chen, Surya Ganguli. *Understanding Self-Supervised Learning Dynamics without Contrastive Pairs.* ICML, 2021.
-- **[Theory]** James B. Simon, Maksis Knutins, Liu Ziyin, Daniel Geisz, Abraham J. Fetterman, Joshua Albrecht. *On the Stepwise Nature of Self-Supervised Learning.* ICML, 2023.
-- **[Method]** Jure Zbontar, Li Jing, Ishan Misra, Yann LeCun, Stéphane Deny. *Barlow Twins: Self-Supervised Learning via Redundancy Reduction.* ICML, 2021.
-- **[Method]** Adrien Bardes, Jean Ponce, Yann LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR, 2022.
-- **[Related]** Vardan Papyan, X. Y. Han, David L. Donoho. *Prevalence of Neural Collapse During the Terminal Phase of Deep Learning Training.* PNAS, 2020.
-- **[Related]** Tongyao Feng et al. *Rank Diminishing in Deep Neural Networks.* NeurIPS, 2022.
-- **[Survey]** Randall Balestriero et al. *A Cookbook of Self-Supervised Learning.* Technical report, 2023. — arXiv:2304.12210
+- **[Foundational]** Li Jing, Pascal Vondrick? — *see corrected:* Li Jing, Pascal Vincent, Yann LeCun, Yuandong Tian. *Understanding Dimensional Collapse in Contrastive Self-Supervised Learning.* ICLR, 2022. — [arXiv:2110.09348](https://arxiv.org/abs/2110.09348)
+- **[Foundational]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO, 2007 — [DOI](https://doi.org/10.5281/zenodo.40328)
+- **[SOTA]** Quentin Garrido, Randall Balestriero, Laurent Najman, Yann LeCun. *RankMe: Assessing the Downstream Performance of Pretrained Self-Supervised Representations by Their Rank.* ICML, 2023. — [arXiv:2210.02885](https://arxiv.org/abs/2210.02885)
+- **[SOTA]** Vimal Thilak, Chen Huang, Omid Saremi, Laurent Dinh, Hanlin Goh, Preetum Nakkiran, Joshua Susskind, Etai Littwin. *LiDAR: Sensing Linear Probing Performance in Joint Embedding SSL Architectures.* ICLR, 2024 — [arXiv:2312.04000](https://arxiv.org/abs/2312.04000)
+- **[Theory]** Liu Ziyin, Ekdeep Singh Lubana, Masahito Ueda, Hidenori Tanaka. *What shapes the loss landscape of self-supervised learning?* ICLR, 2023 — [arXiv:2210.00638](https://arxiv.org/abs/2210.00638)
+- **[Theory]** Yuandong Tian, Xinlei Chen, Surya Ganguli. *Understanding Self-Supervised Learning Dynamics without Contrastive Pairs.* ICML, 2021 — [arXiv:2102.06810](https://arxiv.org/abs/2102.06810)
+- **[Theory]** James B. Simon, Maksis Knutins, Liu Ziyin, Daniel Geisz, Abraham J. Fetterman, Joshua Albrecht. *On the Stepwise Nature of Self-Supervised Learning.* ICML, 2023 — [arXiv:2303.15438](https://arxiv.org/abs/2303.15438)
+- **[Method]** Jure Zbontar, Li Jing, Ishan Misra, Yann LeCun, Stéphane Deny. *Barlow Twins: Self-Supervised Learning via Redundancy Reduction.* ICML, 2021 — [arXiv:2103.03230](https://arxiv.org/abs/2103.03230)
+- **[Method]** Adrien Bardes, Jean Ponce, Yann LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR, 2022 — [arXiv:2105.04906](https://arxiv.org/abs/2105.04906)
+- **[Related]** Vardan Papyan, X. Y. Han, David L. Donoho. *Prevalence of Neural Collapse During the Terminal Phase of Deep Learning Training.* PNAS, 2020 — [DOI](https://doi.org/10.1073/pnas.2015509117)
+- **[Related]** Tongyao Feng et al. *Rank Diminishing in Deep Neural Networks.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2395)
+- **[Survey]** Randall Balestriero et al. *A Cookbook of Self-Supervised Learning.* Technical report, 2023. — [arXiv:2304.12210](https://arxiv.org/abs/2304.12210)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
+- **[SOTA]** Ravid Shwartz-Ziv, Yann LeCun. *To Compress or Not to Compress—Self-Supervised Learning and Information Theory: A Review.* 2024. — [DOI](https://doi.org/10.3390/e26030252)
 
 ## 10. Worked Example
 

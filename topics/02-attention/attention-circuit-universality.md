@@ -4,10 +4,11 @@ title: "Attention Circuit Universality Across Random Seeds"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Circuit Universality Across Random Seeds
@@ -93,6 +94,8 @@ Compute is a secondary cost (10 seeds $\times$ 1B params $\approx$ 10 full pretr
 - **Weight-space symmetry / model merging**: Git Re-Basin descendants extended to attention, where head-permutation plus within-head rotation must be handled jointly *(frontier — verify)*.
 - **Sparse feature circuits** (Marks et al.) as an alternative node basis that may be better-identified than heads, since dictionary features are sparse and less rotation-ambiguous.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pretrain $n=8$ seeds of a 160M-param decoder-only transformer (12 layers, 12 heads, $d=768$) on 20B tokens of a fixed, fixed-order-per-seed corpus. Cost: roughly $8 \times 10^{19}$ FLOPs total, a few hundred A100-hours — within a single academic budget.
@@ -111,18 +114,20 @@ $\hat U > 0.7$ *and* causal transfer recovering $>70\%$ of the seed-1 effect siz
 ## 9. Key References
 
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, Anthropic, 2021.
-- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — arXiv:2211.00593
-- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — arXiv:2304.14997
-- **[SOTA]** Gurnee, Horsley, Guo, Kheirkhah, Sun, Hathaway, Nanda, Bertsimas. *Universal Neurons in GPT2 Language Models.* 2024. — arXiv:2401.12181
-- **[SOTA]** Zhong, Liu, Tegmark, Andreas. *The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks.* NeurIPS 2023. — arXiv:2306.17844
-- **[SOTA]** Chughtai, Chan, Nanda. *A Toy Model of Universality: Reverse Engineering How Networks Learn Group Operations.* ICML 2023. — arXiv:2302.03025
-- **[SOTA]** Merullo, Eickhoff, Pavlick. *Circuit Component Reuse Across Tasks in Transformer Language Models.* ICLR 2024. — arXiv:2310.08744
-- **[Related]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — arXiv:2209.04836
-- **[Related]** Entezari, Sedghi, Saukh, Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR 2022. — arXiv:2110.06296
-- **[Related]** McGrath, Rahtz, Kramar, Mikulik, Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — arXiv:2307.15771
-- **[Related]** Li, Yosinski, Clune, Hinton, Lipson. *Convergent Learning: Do different neural networks learn the same representations?* ICLR 2016. — arXiv:1511.07543
-- **[Survey]** Kornblith, Norouzi, Lee, Hinton. *Similarity of Neural Network Representations Revisited.* ICML 2019. — arXiv:1905.00414
+- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Gurnee, Horsley, Guo, Kheirkhah, Sun, Hathaway, Nanda, Bertsimas. *Universal Neurons in GPT2 Language Models.* 2024. — [arXiv:2401.12181](https://arxiv.org/abs/2401.12181)
+- **[SOTA]** Zhong, Liu, Tegmark, Andreas. *The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks.* NeurIPS 2023. — [arXiv:2306.17844](https://arxiv.org/abs/2306.17844) — [DOI](https://doi.org/10.52202/075280-1186)
+- **[SOTA]** Chughtai, Chan, Nanda. *A Toy Model of Universality: Reverse Engineering How Networks Learn Group Operations.* ICML 2023. — [arXiv:2302.03025](https://arxiv.org/abs/2302.03025)
+- **[SOTA]** Merullo, Eickhoff, Pavlick. *Circuit Component Reuse Across Tasks in Transformer Language Models.* ICLR 2024. — [arXiv:2310.08744](https://arxiv.org/abs/2310.08744)
+- **[Related]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Related]** Entezari, Sedghi, Saukh, Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR 2022. — [arXiv:2110.06296](https://arxiv.org/abs/2110.06296)
+- **[Related]** McGrath, Rahtz, Kramar, Mikulik, Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — [arXiv:2307.15771](https://arxiv.org/abs/2307.15771)
+- **[Related]** Li, Yosinski, Clune, Hinton, Lipson. *Convergent Learning: Do different neural networks learn the same representations?* ICLR 2016. — [arXiv:1511.07543](https://arxiv.org/abs/1511.07543)
+- **[Survey]** Kornblith, Norouzi, Lee, Hinton. *Similarity of Neural Network Representations Revisited.* ICML 2019. — [arXiv:1905.00414](https://arxiv.org/abs/1905.00414)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

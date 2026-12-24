@@ -4,10 +4,11 @@ title: "Backdoor Detectability in Distributed Adapters"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Backdoor Detectability in Distributed Adapters
@@ -87,6 +88,8 @@ Second obstruction: **the evaluation does not measure what it names.** Reported 
 - **Adapter provenance/attestation** — signing, training-run attestation and supply-chain metadata as a substitute for detection. Sidesteps the statistical problem rather than solving it. *(frontier — verify)*
 - **Trigger reconstruction in continuous prompt space** — searching soft-prompt preimages instead of discrete tokens; scaling to instruction-following triggers is unresolved.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)); and Chen et al. (2025) on *Unleashing the potential of prompt engineering for large language models* ([DOI](https://doi.org/10.1016/j.patter.2025.101260)).
+
 ## 8. Concrete Next Experiment
 
 **Build the missing negative class, then measure at deployment FPR.**
@@ -98,22 +101,24 @@ Second obstruction: **the evaluation does not measure what it names.** Reported 
 
 ## 9. Key References
 
-- **[Foundational]** T. Gu, B. Dolan-Gavitt, S. Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — arXiv:1708.06733
-- **[Foundational]** K. Kurita, P. Michel, G. Neubig. *Weight Poisoning Attacks on Pre-trained Models.* ACL, 2020. — arXiv:2004.06660
-- **[Theory]** S. Goldwasser, M. P. Kim, V. Vaikuntanathan, O. Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — arXiv:2204.06974
-- **[Foundational]** E. J. Hu et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Detection]** B. Wang et al. *Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks.* IEEE S&P, 2019.
-- **[Detection]** B. Tran, J. Li, A. Madry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — arXiv:1811.00636
-- **[Detection]** K. Liu, B. Dolan-Gavitt, S. Garg. *Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks.* RAID, 2018. — arXiv:1805.12185
-- **[SOTA attack]** E. Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA attack]** J. Rando, F. Tramèr. *Universal Jailbreak Backdoors from Poisoned Human Feedback.* ICLR, 2024. — arXiv:2311.14455
+- **[Foundational]** T. Gu, B. Dolan-Gavitt, S. Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — [arXiv:1708.06733](https://arxiv.org/abs/1708.06733)
+- **[Foundational]** K. Kurita, P. Michel, G. Neubig. *Weight Poisoning Attacks on Pre-trained Models.* ACL, 2020. — [arXiv:2004.06660](https://arxiv.org/abs/2004.06660) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.249)
+- **[Theory]** S. Goldwasser, M. P. Kim, V. Vaikuntanathan, O. Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — [arXiv:2204.06974](https://arxiv.org/abs/2204.06974)
+- **[Foundational]** E. J. Hu et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Detection]** B. Wang et al. *Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks.* IEEE S&P, 2019 — [DOI](https://doi.org/10.1109/sp.2019.00031)
+- **[Detection]** B. Tran, J. Li, A. Madry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — [arXiv:1811.00636](https://arxiv.org/abs/1811.00636)
+- **[Detection]** K. Liu, B. Dolan-Gavitt, S. Garg. *Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks.* RAID, 2018. — [arXiv:1805.12185](https://arxiv.org/abs/1805.12185) — [DOI](https://doi.org/10.1007/978-3-030-00470-5_13)
+- **[SOTA attack]** E. Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA attack]** J. Rando, F. Tramèr. *Universal Jailbreak Backdoors from Poisoned Human Feedback.* ICLR, 2024. — [arXiv:2311.14455](https://arxiv.org/abs/2311.14455)
 - **[SOTA attack]** H. Liu, Z. Liu, R. Tang, et al. *LoRA-as-an-Attack! Piercing LLM Safety Under The Share-and-Play Scenario.* NAACL, 2024.
-- **[Attack]** A. Wan, E. Wallace, S. Shen, D. Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — arXiv:2305.00944
-- **[Attack]** J. Xu, M. D. Ma, F. Wang, C. Xiao, M. Chen. *Instructions as Backdoors: Backdoor Vulnerabilities of Instruction Tuning for Large Language Models.* NAACL, 2024. — arXiv:2305.14710
-- **[Attack]** X. Qi et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Supply chain]** N. Carlini et al. *Poisoning Web-Scale Training Datasets is Practical.* IEEE S&P, 2024. — arXiv:2302.10149
-- **[Defence]** Y. Zeng et al. *BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in Instruction-tuned Language Models.* EMNLP, 2024.
+- **[Attack]** A. Wan, E. Wallace, S. Shen, D. Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — [arXiv:2305.00944](https://arxiv.org/abs/2305.00944)
+- **[Attack]** J. Xu, M. D. Ma, F. Wang, C. Xiao, M. Chen. *Instructions as Backdoors: Backdoor Vulnerabilities of Instruction Tuning for Large Language Models.* NAACL, 2024. — [arXiv:2305.14710](https://arxiv.org/abs/2305.14710)
+- **[Attack]** X. Qi et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Supply chain]** N. Carlini et al. *Poisoning Web-Scale Training Datasets is Practical.* IEEE S&P, 2024. — [arXiv:2302.10149](https://arxiv.org/abs/2302.10149) — [DOI](https://doi.org/10.1109/sp54263.2024.00179)
+- **[Defence]** Y. Zeng et al. *BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in Instruction-tuned Language Models.* EMNLP, 2024 — [arXiv:2406.17092](https://arxiv.org/abs/2406.17092)
 - **[Defence]** A. Arora et al. *Here's a Free Lunch: Sanitizing Backdoored Models with Model Merge.* Findings of ACL, 2024.
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
+- **[SOTA]** B.‐C. Chen, Zhaofeng Zhang, et al.. *Unleashing the potential of prompt engineering for large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2025.101260)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Compression Rate as a Predictor of Downstream Quality"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compression Rate as a Predictor of Downstream Quality
@@ -114,16 +115,16 @@ Secondary: **absent ground truth for the target**. "Downstream quality" is a sui
 
 ## 9. Key References
 
-- **[Foundational]** Zouhar, Meister, Gastaldi, Du, Sachan, Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023.
-- **[SOTA]** Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter, Tanner. *Tokenization Is More Than Compression.* EMNLP 2024.
-- **[SOTA]** Goldman, Caciularu, Eyal, Cao, Szpektor, Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and Its Correlation with Model Performance.* Findings of ACL 2024.
-- **[SOTA]** Ali, Fischer, Chesterman, Sifa et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024.
-- **[Theory]** Delétang, Ruoss, Duquenne, Catt, Genewein, Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, Veness. *Language Modeling Is Compression.* ICLR 2024.
-- **[Scaling]** Tao, Liu, Chen, Zhao, Lin et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024.
-- **[Fairness]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023.
-- **[Applied]** Dagan, Synnaeve, Rozière. *Getting the Most Out of Your Tokenizer for Pre-training and Domain Adaptation.* ICML 2024.
-- **[Adjacent]** Gallé. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019.
-- **[Survey]** Mielke, Alyafeai, Salesky, Raffel et al. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021.
+- **[Foundational]** Zouhar, Meister, Gastaldi, Du, Sachan, Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023 — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- **[SOTA]** Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter, Tanner. *Tokenization Is More Than Compression.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[SOTA]** Goldman, Caciularu, Eyal, Cao, Szpektor, Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and Its Correlation with Model Performance.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- **[SOTA]** Ali, Fischer, Chesterman, Sifa et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024 — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[Theory]** Delétang, Ruoss, Duquenne, Catt, Genewein, Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, Veness. *Language Modeling Is Compression.* ICLR 2024 — [arXiv:2309.10668](https://arxiv.org/abs/2309.10668)
+- **[Scaling]** Tao, Liu, Chen, Zhao, Lin et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3626)
+- **[Fairness]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Applied]** Dagan, Synnaeve, Rozière. *Getting the Most Out of Your Tokenizer for Pre-training and Domain Adaptation.* ICML 2024 — [arXiv:2402.01035](https://arxiv.org/abs/2402.01035)
+- **[Adjacent]** Gallé. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1141)
+- **[Survey]** Mielke, Alyafeai, Salesky, Raffel et al. *Between Words and Characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021 — [arXiv:2112.10508](https://arxiv.org/abs/2112.10508)
 
 ## 10. Worked Example
 

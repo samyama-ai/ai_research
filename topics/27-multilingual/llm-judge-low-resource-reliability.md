@@ -4,10 +4,11 @@ title: "LLM-as-Judge Reliability in Low-Resource Languages"
 topic: 27-multilingual
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # LLM-as-Judge Reliability in Low-Resource Languages
@@ -110,23 +111,23 @@ Cheap precursor, runnable this week with no humans: swap-consistency $C_\ell = \
 
 ## 9. Key References
 
-- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society Series C (Applied Statistics), 1979.
-- **[Foundational]** E. S. Allman, C. Matias, J. A. Rhodes. *Identifiability of Parameters in Latent Structure Models with Many Observed Variables.* Annals of Statistics, 2009.
-- **[Foundational]** L. Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
-- **[Foundational]** P. Joshi, S. Santy, A. Budhiraja, K. Bali, M. Choudhury. *The State and Fate of Linguistic Diversity and Inclusion in the NLP World.* ACL, 2020.
-- **[SOTA]** R. Hada, V. Gumma, A. de Wynter, H. Diddee, M. Ahmed, M. Choudhury, K. Bali, S. Sitaram. *Are Large Language Model-based Evaluators the Solution to Scaling Up Multilingual Evaluation?* Findings of EACL, 2024. — arXiv:2309.07462
-- **[SOTA]** R. Hada et al. *METAL: Towards Multilingual Meta-Evaluation.* Findings of NAACL, 2024. — arXiv:2404.01667
-- **[SOTA]** I. Watts et al. *PARIKSHA: A Large-Scale Investigation of Human-LLM Evaluator Agreement on Multilingual and Multi-Cultural Data.* EMNLP, 2024. — arXiv:2406.15053
-- **[SOTA]** S. Doddapaneni et al. *Cross-Lingual Auto Evaluation for Assessing Multilingual LLMs.* 2024. — arXiv:2410.13394
-- **[SOTA]** S. Kim et al. *Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models.* EMNLP, 2024. — arXiv:2405.01535
-- **[SOTA]** G. Son et al. *MM-Eval: A Multilingual Meta-Evaluation Benchmark for LLM-as-a-Judge and Reward Models.* 2024. — arXiv:2410.17578
-- **[Established bias results]** P. Wang et al. *Large Language Models are not Fair Evaluators.* ACL, 2024. — arXiv:2305.17926
-- **[Established bias results]** A. Panickssery, S. R. Bowman, S. Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — arXiv:2404.13076
-- **[Survey / landscape]** K. Ahuja et al. *MEGA: Multilingual Evaluation of Generative AI.* EMNLP, 2023. — arXiv:2303.12528; and *MEGAVERSE.* NAACL, 2024.
-- **[Survey / landscape]** D. I. Adelani et al. *IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models.* NAACL, 2025. — arXiv:2406.03368
-- **[Survey / landscape]** S. Singh et al. *Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation.* ACL, 2025. — arXiv:2412.03304
-- **[Survey / landscape]** D. Blasi, A. Anastasopoulos, G. Neubig. *Systematic Inequalities in Language Technology Performance across the World's Languages.* ACL, 2021.
-- **[Context]** J. Dang et al. *RLHF Can Speak Many Languages: Unlocking Multilingual Preference Optimization for LLMs.* EMNLP, 2024. — arXiv:2407.02552
+- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society Series C (Applied Statistics), 1979 — [DOI](https://doi.org/10.2307/2346806)
+- **[Foundational]** E. S. Allman, C. Matias, J. A. Rhodes. *Identifiability of Parameters in Latent Structure Models with Many Observed Variables.* Annals of Statistics, 2009 — [DOI](https://doi.org/10.1214/09-aos689)
+- **[Foundational]** L. Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[Foundational]** P. Joshi, S. Santy, A. Budhiraja, K. Bali, M. Choudhury. *The State and Fate of Linguistic Diversity and Inclusion in the NLP World.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.560)
+- **[SOTA]** R. Hada, V. Gumma, A. de Wynter, H. Diddee, M. Ahmed, M. Choudhury, K. Bali, S. Sitaram. *Are Large Language Model-based Evaluators the Solution to Scaling Up Multilingual Evaluation?* Findings of EACL, 2024. — [arXiv:2309.07462](https://arxiv.org/abs/2309.07462)
+- **[SOTA]** R. Hada et al. *METAL: Towards Multilingual Meta-Evaluation.* Findings of NAACL, 2024. — [arXiv:2404.01667](https://arxiv.org/abs/2404.01667) — [DOI](https://doi.org/10.18653/v1/2024.findings-naacl.148)
+- **[SOTA]** I. Watts et al. *PARIKSHA: A Large-Scale Investigation of Human-LLM Evaluator Agreement on Multilingual and Multi-Cultural Data.* EMNLP, 2024. — [arXiv:2406.15053](https://arxiv.org/abs/2406.15053) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.451)
+- **[SOTA]** S. Doddapaneni et al. *Cross-Lingual Auto Evaluation for Assessing Multilingual LLMs.* 2024. — [arXiv:2410.13394](https://arxiv.org/abs/2410.13394)
+- **[SOTA]** S. Kim et al. *Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models.* EMNLP, 2024. — [arXiv:2405.01535](https://arxiv.org/abs/2405.01535)
+- **[SOTA]** G. Son et al. *MM-Eval: A Multilingual Meta-Evaluation Benchmark for LLM-as-a-Judge and Reward Models.* 2024. — [arXiv:2410.17578](https://arxiv.org/abs/2410.17578)
+- **[Established bias results]** P. Wang et al. *Large Language Models are not Fair Evaluators.* ACL, 2024. — [arXiv:2305.17926](https://arxiv.org/abs/2305.17926)
+- **[Established bias results]** A. Panickssery, S. R. Bowman, S. Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — [arXiv:2404.13076](https://arxiv.org/abs/2404.13076)
+- **[Survey / landscape]** K. Ahuja et al. *MEGA: Multilingual Evaluation of Generative AI.* EMNLP, 2023. — [arXiv:2303.12528](https://arxiv.org/abs/2303.12528); and *MEGAVERSE.* NAACL, 2024.
+- **[Survey / landscape]** D. I. Adelani et al. *IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models.* NAACL, 2025. — [arXiv:2406.03368](https://arxiv.org/abs/2406.03368)
+- **[Survey / landscape]** S. Singh et al. *Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation.* ACL, 2025. — [arXiv:2412.03304](https://arxiv.org/abs/2412.03304)
+- **[Survey / landscape]** D. Blasi, A. Anastasopoulos, G. Neubig. *Systematic Inequalities in Language Technology Performance across the World's Languages.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.376)
+- **[Context]** J. Dang et al. *RLHF Can Speak Many Languages: Unlocking Multilingual Preference Optimization for LLMs.* EMNLP, 2024. — [arXiv:2407.02552](https://arxiv.org/abs/2407.02552) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.729)
 
 ## 10. Worked Example
 

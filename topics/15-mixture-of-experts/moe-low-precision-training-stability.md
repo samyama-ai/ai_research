@@ -4,10 +4,11 @@ title: "Stability of MoE Training in Low Precision"
 topic: 15-mixture-of-experts
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Stability of MoE Training in Low Precision
@@ -85,6 +86,8 @@ The obstruction is **confounded measurement compounded by a discontinuity**. In 
 - Microscaling formats (MX-FP8/FP6/FP4, OCP spec, 2023) with hardware block scaling on Blackwell; sub-fp8 MoE training claims are appearing but component ablations are not public *(frontier — verify)*.
 - Small-proxy instability research (Wortsman-style) being extended to sparse models; no published MoE result yet *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the fp32 router the load-bearing exclusion in fp8 MoE training, or is it the gate multiply and expert-gradient accumulation?
@@ -101,18 +104,20 @@ The obstruction is **confounded measurement compounded by a discontinuity**. In 
 
 ## 9. Key References
 
-- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** P. Micikevicius et al. *Mixed Precision Training.* ICLR, 2018. — arXiv:1710.03740
-- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — arXiv:2101.03961
-- **[SOTA]** B. Zoph, I. Bello, S. Kumar, N. Du, Y. Huang, J. Dean, N. Shazeer, W. Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[SOTA]** M. Fishman, B. Chmiel, R. Banner, D. Soudry. *Scaling FP8 Training to Trillion-Token LLMs.* 2024. — arXiv:2409.12517
-- **[SOTA]** L. Wang, H. Gao, C. Zhao, X. Sun, D. Dai. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — arXiv:2408.15664
-- **[Method]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* 2022. — arXiv:2209.05433
-- **[Method]** H. Peng et al. *FP8-LM: Training FP8 Large Language Models.* 2023. — arXiv:2310.18313
-- **[Method]** M. Wortsman et al. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Method]** N. Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Survey]** D. Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
+- **[Foundational]** N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** P. Micikevicius et al. *Mixed Precision Training.* ICLR, 2018. — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740)
+- **[Foundational]** W. Fedus, B. Zoph, N. Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** B. Zoph, I. Bello, S. Kumar, N. Du, Y. Huang, J. Dean, N. Shazeer, W. Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** M. Fishman, B. Chmiel, R. Banner, D. Soudry. *Scaling FP8 Training to Trillion-Token LLMs.* 2024. — [arXiv:2409.12517](https://arxiv.org/abs/2409.12517)
+- **[SOTA]** L. Wang, H. Gao, C. Zhao, X. Sun, D. Dai. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — [arXiv:2408.15664](https://arxiv.org/abs/2408.15664)
+- **[Method]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* 2022. — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433)
+- **[Method]** H. Peng et al. *FP8-LM: Training FP8 Large Language Models.* 2023. — [arXiv:2310.18313](https://arxiv.org/abs/2310.18313)
+- **[Method]** M. Wortsman et al. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Method]** N. Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Survey]** D. Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

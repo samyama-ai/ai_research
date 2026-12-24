@@ -4,10 +4,11 @@ title: "Optimal Rollout Count per Prompt"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Rollout Count per Prompt
@@ -98,6 +99,8 @@ Three named obstructions.
 - **Adaptive per-prompt allocation** — bandit-style budget allocation as a training-time analogue of Snell et al.'s test-time result. *(frontier — verify; no budget-matched published result at scale that I can confirm.)*
 - **Asynchronous rollout engines** decoupling $G$ from the optimizer batch, which turns $G$ from a systems constraint into a free hyperparameter and makes the sweep affordable. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Qwen3-1.7B-Base (small enough to afford, large enough to show RL gains), DAPO-Math-17k prompt pool, binary verifier reward, 4k-token generation cap, Dr. GRPO objective (unbiased — removes confound A1). Fixed budget $B = 8192$ rollouts per optimizer step, 400 steps ($3.3\times10^6$ rollouts per arm). Arms: $G \in \{2, 4, 8, 16, 32, 64\}$ with $N = B/G \in \{4096, \dots, 128\}$. Three seeds per arm: 18 runs, $\approx 1.3\times10^{10}$ tokens total, ~2 cluster-weeks on 16 H100s.
@@ -108,20 +111,22 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Evan Greensmith, Peter L. Bartlett, Jonathan Baxter. *Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning.* JMLR 5, 2004.
+- **[Foundational]** Evan Greensmith, Peter L. Bartlett, Jonathan Baxter. *Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning.* JMLR 5, 2004 — [DOI](https://doi.org/10.5555/1005332.1044710)
 - **[Foundational]** Wouter Kool, Herke van Hoof, Max Welling. *Buy 4 REINFORCE Samples, Get a Baseline for Free!* Deep RL Meets Structured Prediction Workshop, ICLR 2019.
-- **[Foundational]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300 (introduces GRPO).
-- **[SOTA]** Arash Ahmadian et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL 2024. — arXiv:2402.14740 (RLOO).
-- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476 (dynamic sampling).
-- **[SOTA]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783 (Dr. GRPO; GRPO bias terms).
-- **[Empirical]** Bradley Brown et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787.
-- **[Empirical]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314.
-- **[Empirical]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837.
-- **[Empirical]** Wei Xiong et al. *A Minimalist Approach to LLM Reasoning: from Rejection Sampling to Reinforce.* 2025.
-- **[Empirical]** Sanghwan Bae et al. *Online Difficulty Filtering for Reasoning Oriented Reinforcement Learning.* 2025.
-- **[Theory]** Emilie Kaufmann, Olivier Cappé, Aurélien Garivier. *On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models.* JMLR 17, 2016.
-- **[Systems]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948.
-- **[Systems]** Kimi Team. *Kimi k1.5: Scaling Reinforcement Learning with LLMs.* 2025. — arXiv:2501.12599.
+- **[Foundational]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) (introduces GRPO).
+- **[SOTA]** Arash Ahmadian et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740) (RLOO).
+- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) (dynamic sampling) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783) (Dr. GRPO; GRPO bias terms).
+- **[Empirical]** Bradley Brown et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787).
+- **[Empirical]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314).
+- **[Empirical]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Empirical]** Wei Xiong et al. *A Minimalist Approach to LLM Reasoning: from Rejection Sampling to Reinforce.* 2025 — [arXiv:2504.11343](https://arxiv.org/abs/2504.11343)
+- **[Empirical]** Sanghwan Bae et al. *Online Difficulty Filtering for Reasoning Oriented Reinforcement Learning.* 2025 — [DOI](https://doi.org/10.48448/x8hk-2g56)
+- **[Theory]** Emilie Kaufmann, Olivier Cappé, Aurélien Garivier. *On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models.* JMLR 17, 2016 — [DOI](https://doi.org/10.5555/2946645.2946646)
+- **[Systems]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[Systems]** Kimi Team. *Kimi k1.5: Scaling Reinforcement Learning with LLMs.* 2025. — [arXiv:2501.12599](https://arxiv.org/abs/2501.12599).
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Rank Deficiency of Learned LoRA Updates"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rank Deficiency of Learned LoRA Updates
@@ -90,6 +91,8 @@ Absent ground truth: $r^\star$ is defined by a minimum over training runs, so es
 - **Forgetting-as-diagnostic.** Following Shuttleworth et al. and Biderman et al., using source-domain retention rather than target accuracy as the signal that rank is mis-allocated *(frontier — verify)*.
 - **Per-layer allocation learned from spectra** at 7B–70B scale, in industrial fine-tuning stacks; results are mostly unablated internal reports *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zheng et al. (2024) on *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3-8B (or Llama-2-7B for comparability with Biderman et al.), instruction tuning on MetaMathQA (395k) and a code SFT set, adapters on all linear layers. Ranks $r \in \{4, 8, 16, 32, 64, 128\}$, 3 seeds. ~40 runs, roughly 2–4k A100-hours.
@@ -102,21 +105,22 @@ Absent ground truth: $r^\star$ is defined by a minimum over training runs, so es
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Armen Aghajanyan, Sonal Gupta, Luke Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — arXiv:2012.13255
-- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR 2018. — arXiv:1804.08838
-- **[Foundational]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO 2007.
-- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — arXiv:2405.09673
-- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[SOTA]** Qingru Zhang, Minshuo Chen, Alexander Bukharin, Pengcheng He, Yu Cheng, Weizhu Chen, Tuo Zhao. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR 2023. — arXiv:2303.10512
-- **[SOTA]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — arXiv:2312.03732
-- **[Theory]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR 2024. — arXiv:2310.17513
-- **[Theory]** Uijeong Jang, Jason D. Lee, Ernest K. Ryu. *LoRA Training in the NTK Regime has No Spurious Local Minima.* ICML 2024. — arXiv:2402.11867
-- **[Method]** Dawid J. Kopiczko, Tijmen Blankevoort, Yuki M. Asano. *VeRA: Vector-based Random Matrix Adaptation.* ICLR 2024. — arXiv:2310.11454
-- **[Method]** Vladislav Lialin, Sherin Muckatira, Namrata Shivagunde, Anna Rumshisky. *ReLoRA: High-Rank Training Through Low-Rank Updates.* ICLR 2024. — arXiv:2307.05695
-- **[Method]** Jiawei Zhao, Zhenyu Zhang, Beidi Chen, Zhangyang Wang, Anima Anandkumar, Yuandong Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — arXiv:2403.03507
-- **[Method]** Fanxu Meng, Zhaohui Wang, Muhan Zhang. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models.* NeurIPS 2024. — arXiv:2404.02948
-- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — arXiv:2403.14608
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Armen Aghajanyan, Sonal Gupta, Luke Zettlemoyer. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR 2018. — [arXiv:1804.08838](https://arxiv.org/abs/1804.08838)
+- **[Foundational]** Olivier Roy, Martin Vetterli. *The Effective Rank: A Measure of Effective Dimensionality.* EUSIPCO 2007 — [DOI](https://doi.org/10.5281/zenodo.40328)
+- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[SOTA]** Qingru Zhang, Minshuo Chen, Alexander Bukharin, Pengcheng He, Yu Cheng, Weizhu Chen, Tuo Zhao. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR 2023. — [arXiv:2303.10512](https://arxiv.org/abs/2303.10512)
+- **[SOTA]** Damjan Kalajdzievski. *A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA.* 2023. — [arXiv:2312.03732](https://arxiv.org/abs/2312.03732)
+- **[Theory]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[Theory]** Uijeong Jang, Jason D. Lee, Ernest K. Ryu. *LoRA Training in the NTK Regime has No Spurious Local Minima.* ICML 2024. — [arXiv:2402.11867](https://arxiv.org/abs/2402.11867)
+- **[Method]** Dawid J. Kopiczko, Tijmen Blankevoort, Yuki M. Asano. *VeRA: Vector-based Random Matrix Adaptation.* ICLR 2024. — [arXiv:2310.11454](https://arxiv.org/abs/2310.11454)
+- **[Method]** Vladislav Lialin, Sherin Muckatira, Namrata Shivagunde, Anna Rumshisky. *ReLoRA: High-Rank Training Through Low-Rank Updates.* ICLR 2024. — [arXiv:2307.05695](https://arxiv.org/abs/2307.05695)
+- **[Method]** Jiawei Zhao, Zhenyu Zhang, Beidi Chen, Zhangyang Wang, Anima Anandkumar, Yuandong Tian. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection.* ICML 2024. — [arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- **[Method]** Fanxu Meng, Zhaohui Wang, Muhan Zhang. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models.* NeurIPS 2024. — [arXiv:2404.02948](https://arxiv.org/abs/2404.02948)
+- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Yaowei Zheng, Richong Zhang, et al.. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-demos.38)
 
 ## 10. Worked Example
 

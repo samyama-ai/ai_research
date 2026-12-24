@@ -4,10 +4,11 @@ title: "Data-Dimension Scaling Exponent Theory"
 topic: 10-scaling-laws
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data-Dimension Scaling Exponent Theory
@@ -109,18 +110,18 @@ Fit $\alpha_N$ per arm with $L_\infty$ free, and again with $L_\infty$ pinned ac
 
 ## 9. Key References
 
-- **[Foundational]** Utkarsh Sharma, Jared Kaplan. *A Neural Scaling Law from the Dimension of the Data Manifold.* JMLR, 2022 (arXiv:2004.10802).
-- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020 — arXiv:2001.08361.
-- **[SOTA — theory]** Yasaman Bahri, Ethan Dyer, Jared Kaplan, Jaehoon Lee, Utkarsh Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024 — arXiv:2102.06701.
-- **[SOTA — theory]** Alex Havrilla, Wenjing Liao. *Understanding Scaling Laws with Statistical and Approximation Theory for Transformer Neural Networks on Intrinsically Low-dimensional Data.* NeurIPS, 2024 — arXiv:2411.06646.
-- **[SOTA — empirical]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022 — arXiv:2203.15556.
-- **[Competing mechanism]** Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023 — arXiv:2303.13506.
-- **[Competing mechanism]** Marcus Hutter. *Learning Curve Theory.* 2021 — arXiv:2102.04074.
-- **[Measurement]** Phillip Pope, Chen Zhu, Ahmed Abdelkader, Micah Goldblum, Tom Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR, 2021 — arXiv:2104.08894.
-- **[Measurement]** Elena Facco, Maria d'Errico, Alex Rodriguez, Alessandro Laio. *Estimating the intrinsic dimension of datasets by a minimal neighborhood information.* Scientific Reports, 2017.
+- **[Foundational]** Utkarsh Sharma, Jared Kaplan. *A Neural Scaling Law from the Dimension of the Data Manifold.* JMLR, 2022 ([arXiv:2004.10802](https://arxiv.org/abs/2004.10802)).
+- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020 — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361).
+- **[SOTA — theory]** Yasaman Bahri, Ethan Dyer, Jared Kaplan, Jaehoon Lee, Utkarsh Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024 — [arXiv:2102.06701](https://arxiv.org/abs/2102.06701) — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[SOTA — theory]** Alex Havrilla, Wenjing Liao. *Understanding Scaling Laws with Statistical and Approximation Theory for Transformer Neural Networks on Intrinsically Low-dimensional Data.* NeurIPS, 2024 — [arXiv:2411.06646](https://arxiv.org/abs/2411.06646).
+- **[SOTA — empirical]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022 — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Competing mechanism]** Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023 — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506).
+- **[Competing mechanism]** Marcus Hutter. *Learning Curve Theory.* 2021 — [arXiv:2102.04074](https://arxiv.org/abs/2102.04074).
+- **[Measurement]** Phillip Pope, Chen Zhu, Ahmed Abdelkader, Micah Goldblum, Tom Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR, 2021 — [arXiv:2104.08894](https://arxiv.org/abs/2104.08894).
+- **[Measurement]** Elena Facco, Maria d'Errico, Alex Rodriguez, Alessandro Laio. *Estimating the intrinsic dimension of datasets by a minimal neighborhood information.* Scientific Reports, 2017 — [DOI](https://doi.org/10.1038/s41598-017-11873-y)
 - **[Measurement]** Elizaveta Levina, Peter Bickel. *Maximum Likelihood Estimation of Intrinsic Dimension.* NIPS, 2004.
-- **[Counterexample]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS, 2022 — arXiv:2206.14486.
-- **[Classical bound]** Charles J. Stone. *Optimal Global Rates of Convergence for Nonparametric Regression.* Annals of Statistics, 1982.
+- **[Counterexample]** Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, Ari Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS, 2022 — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Classical bound]** Charles J. Stone. *Optimal Global Rates of Convergence for Nonparametric Regression.* Annals of Statistics, 1982 — [DOI](https://doi.org/10.1214/aos/1176345969)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Compounding Error Rates in Multi-Step Agents"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compounding Error Rates in Multi-Step Agents
@@ -93,6 +94,8 @@ Second obstruction: **horizon is endogenous.** $H$ is chosen by the agent, so co
 - **Evaluation hygiene.** Kapoor et al. ("AI Agents That Matter", 2024) push cost-controlled agent evaluation — the exact control arm §8 requires.
 - **Environment-side checkpointing.** Sandbox snapshots and transactional tool APIs that make errors non-absorbing by construction; largely industrial, little published ablation.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** does a self-critique scaffold reduce the decay exponent $\hat\alpha$, or only raise $\rho$ at the cost of more compute?
@@ -110,20 +113,22 @@ Second obstruction: **horizon is endogenous.** $H$ is chosen by the agent, so co
 
 ## 9. Key References
 
-- **[Foundational]** Stéphane Ross, Geoffrey Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — arXiv:1011.0686
-- **[Foundational]** Stéphane Ross, J. Andrew Bagnell. *Efficient Reductions for Imitation Learning.* AISTATS, 2010.
-- **[SOTA]** Thomas Kwa et al. *Measuring AI Ability to Complete Long Tasks.* METR, 2025. — arXiv:2503.14499
-- **[SOTA]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[SOTA]** Lingjiao Chen, Jared Quincy Davis, Boris Hanin, Peter Bailis, Ion Stoica, Matei Zaharia, James Zou. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS, 2024. — arXiv:2403.02419
-- **[Evidence]** Nouha Dziri et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — arXiv:2305.18654
-- **[Evidence]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — arXiv:2305.13534
-- **[Evidence]** Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville. *LLMs Get Lost in Multi-Turn Conversation.* 2025. — arXiv:2505.06120
-- **[Evidence]** Mert Cemri et al. *Why Do Multi-Agent LLM Systems Fail?* 2025. — arXiv:2503.13657
-- **[Benchmark]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — arXiv:2307.13854
-- **[Benchmark]** Grégoire Mialon et al. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — arXiv:2311.12983
-- **[Benchmark]** Tianbao Xie et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — arXiv:2404.07972
-- **[Method]** Hunter Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[Survey]** Lei Wang et al. *A Survey on Large Language Model based Autonomous Agents.* Frontiers of Computer Science, 2024. — arXiv:2308.11432
+- **[Foundational]** Stéphane Ross, Geoffrey Gordon, J. Andrew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — [arXiv:1011.0686](https://arxiv.org/abs/1011.0686) — [DOI](https://doi.org/10.1184/r1/6550949)
+- **[Foundational]** Stéphane Ross, J. Andrew Bagnell. *Efficient Reductions for Imitation Learning.* AISTATS, 2010 — [DOI](https://doi.org/10.1184/r1/6554699)
+- **[SOTA]** Thomas Kwa et al. *Measuring AI Ability to Complete Long Tasks.* METR, 2025. — [arXiv:2503.14499](https://arxiv.org/abs/2503.14499) — [DOI](https://doi.org/10.52202/085713-3086)
+- **[SOTA]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[SOTA]** Lingjiao Chen, Jared Quincy Davis, Boris Hanin, Peter Bailis, Ion Stoica, Matei Zaharia, James Zou. *Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems.* NeurIPS, 2024. — [arXiv:2403.02419](https://arxiv.org/abs/2403.02419)
+- **[Evidence]** Nouha Dziri et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- **[Evidence]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — [arXiv:2305.13534](https://arxiv.org/abs/2305.13534)
+- **[Evidence]** Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville. *LLMs Get Lost in Multi-Turn Conversation.* 2025. — [arXiv:2505.06120](https://arxiv.org/abs/2505.06120)
+- **[Evidence]** Mert Cemri et al. *Why Do Multi-Agent LLM Systems Fail?* 2025. — [arXiv:2503.13657](https://arxiv.org/abs/2503.13657) — [DOI](https://doi.org/10.52202/085713-4082)
+- **[Benchmark]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[Benchmark]** Grégoire Mialon et al. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[Benchmark]** Tianbao Xie et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) — [DOI](https://doi.org/10.52202/079017-1650)
+- **[Method]** Hunter Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Survey]** Lei Wang et al. *A Survey on Large Language Model based Autonomous Agents.* Frontiers of Computer Science, 2024. — [arXiv:2308.11432](https://arxiv.org/abs/2308.11432) — [DOI](https://doi.org/10.1007/s11704-024-40231-1)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

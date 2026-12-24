@@ -4,10 +4,11 @@ title: "Data-Free Distillation Fidelity Limits"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data-Free Distillation Fidelity Limits
@@ -91,6 +92,8 @@ The specific obstruction is **non-identifiability of $P$ from the teacher's expo
 - **Extraction-defence work** (Kariyappa, Qureshi, and others) — perturbing logits to break data-free stealing. This community measures agreement properly and is the best source of honest fidelity numbers.
 - **Data-free quantization beyond 8-bit** — INT4 without data remains unreliable; active in the efficient-inference community.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liang et al. (2024) on *A Comprehensive Survey on Test-Time Adaptation Under Distribution Shifts* ([DOI](https://doi.org/10.1007/s11263-024-02181-w)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At an equal, fully-accounted teacher-query budget, how much fidelity does removing real data actually cost?
@@ -111,21 +114,22 @@ Secondary readout: $\mathcal{K}_P$ at $\tau=1$ and agreement restricted to teach
 
 ## 9. Key References
 
-- **[Foundational]** Hinton, Vinyals & Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Lopes, Fenu & Starner. *Data-Free Knowledge Distillation for Deep Neural Networks.* NIPS LLD Workshop, 2017. — arXiv:1710.07535
-- **[SOTA]** Yin, Molchanov, Alvarez, Li, Mallya, Hoiem, Jha & Kautz. *Dreaming to Distill: Data-free Knowledge Transfer via DeepInversion.* CVPR, 2020. — arXiv:1912.08795
-- **[SOTA]** Chen, Wang, Xu, Yang, Liu, Shi, Xu, Xu & Tian. *Data-Free Learning of Student Networks.* ICCV, 2019. — arXiv:1904.01186
-- **[SOTA]** Nayak, Mopuri, Shaj, Babu & Chakraborty. *Zero-Shot Knowledge Distillation in Deep Networks.* ICML, 2019. — arXiv:1905.08114
-- **[SOTA]** Truong, Maini, Walls & Papernot. *Data-Free Model Extraction.* CVPR, 2021. — arXiv:2011.14779
-- **[SOTA]** Kariyappa, Prakash & Qureshi. *MAZE: Data-Free Model Stealing Attack Using Zeroth-Order Gradient Estimation.* CVPR, 2021.
-- **[Theory]** Carlini, Jagielski & Mironov. *Cryptanalytic Extraction of Neural Network Models.* CRYPTO, 2020. — arXiv:2003.04884
-- **[Theory]** Rolnick & Kording. *Reverse-engineering deep ReLU networks.* ICML, 2020.
-- **[Theory]** Ben-David, Blitzer, Crammer, Kulesza, Pereira & Vaughan. *A theory of learning from different domains.* Machine Learning 79(1–2), 2010.
-- **[Measurement]** Jagielski, Carlini, Berthelot, Kurakin & Papernot. *High Accuracy and High Fidelity Extraction of Neural Networks.* USENIX Security, 2020. — arXiv:1909.01838
-- **[Measurement]** Stanton, Izmailov, Kirichenko, Alemi & Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Applied]** Nagel, van Baalen, Blankevoort & Welling. *Data-Free Quantization Through Weight Equalization and Bias Correction.* ICCV, 2019. — arXiv:1906.04721
-- **[Applied]** Cai, Yao, Dong, Gholami, Mahoney & Keutzer. *ZeroQ: A Novel Zero Shot Quantization Framework.* CVPR, 2020. — arXiv:2001.00281
-- **[Survey]** Liu, Zhang, Wang, Wang, Oyang & Zhao. *Data-Free Knowledge Transfer: A Survey.* 2021. — arXiv:2112.15278
+- **[Foundational]** Hinton, Vinyals & Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Lopes, Fenu & Starner. *Data-Free Knowledge Distillation for Deep Neural Networks.* NIPS LLD Workshop, 2017. — [arXiv:1710.07535](https://arxiv.org/abs/1710.07535)
+- **[SOTA]** Yin, Molchanov, Alvarez, Li, Mallya, Hoiem, Jha & Kautz. *Dreaming to Distill: Data-free Knowledge Transfer via DeepInversion.* CVPR, 2020. — [arXiv:1912.08795](https://arxiv.org/abs/1912.08795) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00874)
+- **[SOTA]** Chen, Wang, Xu, Yang, Liu, Shi, Xu, Xu & Tian. *Data-Free Learning of Student Networks.* ICCV, 2019. — [arXiv:1904.01186](https://arxiv.org/abs/1904.01186) — [DOI](https://doi.org/10.1109/iccv.2019.00361)
+- **[SOTA]** Nayak, Mopuri, Shaj, Babu & Chakraborty. *Zero-Shot Knowledge Distillation in Deep Networks.* ICML, 2019. — [arXiv:1905.08114](https://arxiv.org/abs/1905.08114)
+- **[SOTA]** Truong, Maini, Walls & Papernot. *Data-Free Model Extraction.* CVPR, 2021. — [arXiv:2011.14779](https://arxiv.org/abs/2011.14779) — [DOI](https://doi.org/10.1109/cvpr46437.2021.00474)
+- **[SOTA]** Kariyappa, Prakash & Qureshi. *MAZE: Data-Free Model Stealing Attack Using Zeroth-Order Gradient Estimation.* CVPR, 2021 — [DOI](https://doi.org/10.1109/cvpr46437.2021.01360)
+- **[Theory]** Carlini, Jagielski & Mironov. *Cryptanalytic Extraction of Neural Network Models.* CRYPTO, 2020. — [arXiv:2003.04884](https://arxiv.org/abs/2003.04884) — [DOI](https://doi.org/10.1007/978-3-030-56877-1_7)
+- **[Theory]** Rolnick & Kording. *Reverse-engineering deep ReLU networks.* ICML, 2020 — [arXiv:1910.00744](https://arxiv.org/abs/1910.00744)
+- **[Theory]** Ben-David, Blitzer, Crammer, Kulesza, Pereira & Vaughan. *A theory of learning from different domains.* Machine Learning 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
+- **[Measurement]** Jagielski, Carlini, Berthelot, Kurakin & Papernot. *High Accuracy and High Fidelity Extraction of Neural Networks.* USENIX Security, 2020. — [arXiv:1909.01838](https://arxiv.org/abs/1909.01838)
+- **[Measurement]** Stanton, Izmailov, Kirichenko, Alemi & Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Applied]** Nagel, van Baalen, Blankevoort & Welling. *Data-Free Quantization Through Weight Equalization and Bias Correction.* ICCV, 2019. — [arXiv:1906.04721](https://arxiv.org/abs/1906.04721) — [DOI](https://doi.org/10.1109/iccv.2019.00141)
+- **[Applied]** Cai, Yao, Dong, Gholami, Mahoney & Keutzer. *ZeroQ: A Novel Zero Shot Quantization Framework.* CVPR, 2020. — [arXiv:2001.00281](https://arxiv.org/abs/2001.00281)
+- **[Survey]** Liu, Zhang, Wang, Wang, Oyang & Zhao. *Data-Free Knowledge Transfer: A Survey.* 2021. — [arXiv:2112.15278](https://arxiv.org/abs/2112.15278)
+- **[SOTA]** Jian Liang, Ran He, T.N. Tan. *A Comprehensive Survey on Test-Time Adaptation Under Distribution Shifts.* 2024. — [DOI](https://doi.org/10.1007/s11263-024-02181-w)
 
 ## 10. Worked Example
 

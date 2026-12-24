@@ -4,10 +4,11 @@ title: "Compute-Optimal Arithmetic Format Below FP4"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Arithmetic Format Below FP4
@@ -97,6 +98,8 @@ Secondary: **confounded measurement.** A sub-4-bit run that matches BF16 almost 
 - **Harvard / CMU** — nanoscaling variants (NxFP-style: adaptive microexponents, shared-mantissa tricks) targeting the 3-bit regime *(frontier — verify)*.
 - Open question being actively argued: whether the right sub-4-bit move is *uniform 3-bit* or *mixed 4/2-bit per-layer*, since the average bits are the same but the hardware is not.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train a Llama-style dense decoder at $N \in \{50\text{M}, 150\text{M}, 400\text{M}, 1.2\text{B}\}$ non-embedding parameters, each at $D \in \{4, 12, 40\} \times N$ tokens (12 runs per format) on a fixed corpus. Total: about $4\times10^{21}$ FLOPs per format, roughly 2k H100-days for all four arms.
@@ -111,18 +114,19 @@ If $R(\text{MXFP3}) > 1$, a 3-bit format beats FP4 under a bandwidth-proportiona
 
 ## 9. Key References
 
-- **[Foundational]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[Foundational]** T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[SOTA — theory]** T. Kumar, Z. Ankner, B. F. Spector, B. Bordelon, N. Muennighoff, M. Paul, C. Pehlevan, C. Ré, A. Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — arXiv:2411.04330
-- **[SOTA — systems]** R. L. Castro, A. Panferov, S. Tabesh, O. Sieberling, J. Chen, M. Nikdan, S. Ashkboos, D. Alistarh. *Quartet: Native FP4 Training Can Be Optimal for Large Language Models.* 2025. — arXiv:2505.14669
-- **[SOTA — method]** A. Tseng, T. Yu, Y. Park. *Training LLMs with MXFP4.* 2025. — arXiv:2502.20586
-- **[Format spec]** B. D. Rouhani et al. *Microscaling Data Formats for Deep Learning.* 2023. — arXiv:2310.10537
-- **[Format spec]** B. D. Rouhani et al. *With Shared Microexponents, A Little Shifting Goes a Long Way.* ISCA, 2023.
-- **[Foundational]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* 2022. — arXiv:2209.05433
-- **[Related]** S. Ma, H. Wang, L. Ma, L. Wang, W. Wang, S. Huang, L. Dong, R. Wang, J. Xue, F. Wei. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* 2024. — arXiv:2402.17764
-- **[Related]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — arXiv:2402.04396
-- **[Hardware cost model]** M. Horowitz. *Computing's Energy Problem (and what we can do about it).* ISSCC, 2014.
+- **[Foundational]** T. Dettmers, L. Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Foundational]** T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[SOTA — theory]** T. Kumar, Z. Ankner, B. F. Spector, B. Bordelon, N. Muennighoff, M. Paul, C. Pehlevan, C. Ré, A. Raghunathan. *Scaling Laws for Precision.* ICLR, 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[SOTA — systems]** R. L. Castro, A. Panferov, S. Tabesh, O. Sieberling, J. Chen, M. Nikdan, S. Ashkboos, D. Alistarh. *Quartet: Native FP4 Training Can Be Optimal for Large Language Models.* 2025. — [arXiv:2505.14669](https://arxiv.org/abs/2505.14669) — [DOI](https://doi.org/10.52202/085713-1449)
+- **[SOTA — method]** A. Tseng, T. Yu, Y. Park. *Training LLMs with MXFP4.* 2025. — [arXiv:2502.20586](https://arxiv.org/abs/2502.20586)
+- **[Format spec]** B. D. Rouhani et al. *Microscaling Data Formats for Deep Learning.* 2023. — [arXiv:2310.10537](https://arxiv.org/abs/2310.10537)
+- **[Format spec]** B. D. Rouhani et al. *With Shared Microexponents, A Little Shifting Goes a Long Way.* ISCA, 2023 — [DOI](https://doi.org/10.1145/3579371.3589351)
+- **[Foundational]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* 2022. — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433)
+- **[Related]** S. Ma, H. Wang, L. Ma, L. Wang, W. Wang, S. Huang, L. Dong, R. Wang, J. Xue, F. Wei. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* 2024. — [arXiv:2402.17764](https://arxiv.org/abs/2402.17764)
+- **[Related]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML, 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[Hardware cost model]** M. Horowitz. *Computing's Energy Problem (and what we can do about it).* ISSCC, 2014 — [DOI](https://doi.org/10.1109/isscc.2014.6757323)
 - **[Standard]** Open Compute Project. *OCP Microscaling Formats (MX) Specification v1.0.* 2023.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Gating Functions and the Forgetting Spectrum"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gating Functions and the Forgetting Spectrum
@@ -101,6 +102,8 @@ Compounding this, the standard comparison — Mamba-2 vs. GLA vs. Gated DeltaNet
 - **Hybrids as an implicit answer.** Nvidia, AI21 (Jamba) and Mistral ship interleaved attention+SSM stacks, effectively conceding that the gate cannot supply exact long-range recall; the open question is the minimal attention fraction, empirically around 1-in-6 to 1-in-8 layers *(frontier — verify)*.
 - **Theory of learnable timescales.** Orvieto/Zucchet-line work on landscape conditioning and on what gating buys over reparameterization.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the realized forgetting spectrum predict long-context accuracy after controlling for state capacity?
@@ -113,22 +116,24 @@ Compounding this, the standard comparison — Mamba-2 vs. GLA vs. Gated DeltaNet
 
 ## 9. Key References
 
-- **[Foundational]** F. Gers, J. Schmidhuber, F. Cummins. *Learning to Forget: Continual Prediction with LSTM.* Neural Computation 12(10), 2000.
-- **[Foundational]** C. Tallec, Y. Ollivier. *Can Recurrent Neural Networks Warp Time?* ICLR 2018. — arXiv:1804.11188
-- **[Foundational]** A. Gu, K. Goel, C. Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** A. Orvieto, S. L. Smith, A. Gu, A. Fernando, C. Gulcehre, R. Pascanu, S. De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — arXiv:2303.06349
-- **[SOTA]** A. Gu, T. Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024 (arXiv 2023). — arXiv:2312.00752
-- **[SOTA]** T. Dao, A. Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** S. Yang, B. Wang, Y. Shen, R. Panda, Y. Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — arXiv:2312.06635
-- **[SOTA]** Z. Qin, S. Yang, Y. Zhong. *Hierarchically Gated Recurrent Neural Network for Sequence Modeling.* NeurIPS 2023. — arXiv:2311.04823
-- **[SOTA]** S. De, S. L. Smith, A. Fernando, A. Botev, et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
-- **[SOTA]** S. Yang, J. Kautz, A. Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025. — arXiv:2412.06464
-- **[SOTA]** Z. Lin, E. Nikishin, X. He, A. Courville. *Forgetting Transformer: Softmax Attention with a Forget Gate.* ICLR 2025. — arXiv:2503.02130
-- **[Theory]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Theory]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Theory]** N. Zucchet, A. Orvieto. *Recurrent Neural Networks: Vanishing and Exploding Gradients Are Not the End of the Story.* NeurIPS 2024. — arXiv:2405.21064
-- **[Survey/Benchmark]** C.-P. Hsieh, S. Sun, S. Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Empirical]** R. Waleffe, W. Byeon, D. Riach, et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
+- **[Foundational]** F. Gers, J. Schmidhuber, F. Cummins. *Learning to Forget: Continual Prediction with LSTM.* Neural Computation 12(10), 2000 — [DOI](https://doi.org/10.1162/089976600300015015)
+- **[Foundational]** C. Tallec, Y. Ollivier. *Can Recurrent Neural Networks Warp Time?* ICLR 2018. — [arXiv:1804.11188](https://arxiv.org/abs/1804.11188)
+- **[Foundational]** A. Gu, K. Goel, C. Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** A. Orvieto, S. L. Smith, A. Gu, A. Fernando, C. Gulcehre, R. Pascanu, S. De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[SOTA]** A. Gu, T. Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024 (arXiv 2023). — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** T. Dao, A. Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** S. Yang, B. Wang, Y. Shen, R. Panda, Y. Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Z. Qin, S. Yang, Y. Zhong. *Hierarchically Gated Recurrent Neural Network for Sequence Modeling.* NeurIPS 2023. — [arXiv:2311.04823](https://arxiv.org/abs/2311.04823) — [DOI](https://doi.org/10.52202/075280-1442)
+- **[SOTA]** S. De, S. L. Smith, A. Fernando, A. Botev, et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[SOTA]** S. Yang, J. Kautz, A. Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[SOTA]** Z. Lin, E. Nikishin, X. He, A. Courville. *Forgetting Transformer: Softmax Attention with a Forget Gate.* ICLR 2025. — [arXiv:2503.02130](https://arxiv.org/abs/2503.02130)
+- **[Theory]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** N. Zucchet, A. Orvieto. *Recurrent Neural Networks: Vanishing and Exploding Gradients Are Not the End of the Story.* NeurIPS 2024. — [arXiv:2405.21064](https://arxiv.org/abs/2405.21064) — [DOI](https://doi.org/10.52202/079017-4425)
+- **[Survey/Benchmark]** C.-P. Hsieh, S. Sun, S. Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Empirical]** R. Waleffe, W. Byeon, D. Riach, et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Low-Precision Training Loss Floor"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Low-Precision Training Loss Floor
@@ -106,6 +107,8 @@ Two aggravating factors:
 - **Habana/Intel and academic groups.** Long-horizon FP8 stability, outlier dynamics in SwiGLU/attention, Smooth-SwiGLU-style reparameterizations.
 - **Scaling-law theory.** Extensions of Kumar et al. to separate forward and backward precision; work on whether $\gamma$ is architecture-invariant *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the FP8 (and FP4) loss curve cross the BF16 curve, or stay parallel?
@@ -131,18 +134,20 @@ Total cost: $\approx 8 \times 3\times10^{21}$ FLOP, roughly 3,000 H100-days. Wit
 
 ## 9. Key References
 
-- **[Foundational]** Micikevicius, Narang, Alben, et al. *Mixed Precision Training.* ICLR 2018. — arXiv:1710.03740
-- **[Foundational]** Wang, Choi, Brand, Chen, Gopalakrishnan. *Training Deep Neural Networks with 8-bit Floating Point Numbers.* NeurIPS 2018. — arXiv:1812.08011
-- **[Foundational]** Micikevicius, Stosic, Burgess, et al. *FP8 Formats for Deep Learning.* 2022. — arXiv:2209.05433
-- **[SOTA]** Kumar, Ankner, Spector, Bordelon, Muennighoff, Paul, Pehlevan, Ré, Raghunathan. *Scaling Laws for Precision.* ICLR 2025. — arXiv:2411.04330
-- **[SOTA]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML 2023. — arXiv:2212.09720
-- **[SOTA]** Xi, Li, Chen, Zhu. *Training Transformers with 4-bit Integers.* NeurIPS 2023. — arXiv:2306.11987
+- **[Foundational]** Micikevicius, Narang, Alben, et al. *Mixed Precision Training.* ICLR 2018. — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740)
+- **[Foundational]** Wang, Choi, Brand, Chen, Gopalakrishnan. *Training Deep Neural Networks with 8-bit Floating Point Numbers.* NeurIPS 2018. — [arXiv:1812.08011](https://arxiv.org/abs/1812.08011)
+- **[Foundational]** Micikevicius, Stosic, Burgess, et al. *FP8 Formats for Deep Learning.* 2022. — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433)
+- **[SOTA]** Kumar, Ankner, Spector, Bordelon, Muennighoff, Paul, Pehlevan, Ré, Raghunathan. *Scaling Laws for Precision.* ICLR 2025. — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[SOTA]** Dettmers, Zettlemoyer. *The Case for 4-bit Precision: k-bit Inference Scaling Laws.* ICML 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Xi, Li, Chen, Zhu. *Training Transformers with 4-bit Integers.* NeurIPS 2023. — [arXiv:2306.11987](https://arxiv.org/abs/2306.11987) — [DOI](https://doi.org/10.52202/075280-2137)
 - **[SOTA]** Chmiel, Banner, Hoffer, Ben-Yaacov, Soudry. *Accurate Neural Training with 4-bit Matrix Multiplications at Standard Formats.* ICLR 2024.
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Empirical]** Fishman, Chmiel, Banner, Soudry. *Scaling FP8 Training to Trillion-Token LLMs.* ICLR 2025.
-- **[Empirical]** Ma, Wang, Ma, et al. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* 2024. — arXiv:2402.17764
-- **[Context]** Wortsman, Dettmers, Zettlemoyer, Morcos, Farhadi, Schmidt. *Stable and Low-Precision Training for Large-Scale Vision-Language Models.* NeurIPS 2023. — arXiv:2304.13013
-- **[Context]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Empirical]** Fishman, Chmiel, Banner, Soudry. *Scaling FP8 Training to Trillion-Token LLMs.* ICLR 2025 — [arXiv:2409.12517](https://arxiv.org/abs/2409.12517)
+- **[Empirical]** Ma, Wang, Ma, et al. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* 2024. — [arXiv:2402.17764](https://arxiv.org/abs/2402.17764)
+- **[Context]** Wortsman, Dettmers, Zettlemoyer, Morcos, Farhadi, Schmidt. *Stable and Low-Precision Training for Large-Scale Vision-Language Models.* NeurIPS 2023. — [arXiv:2304.13013](https://arxiv.org/abs/2304.13013) — [DOI](https://doi.org/10.52202/075280-0451)
+- **[Context]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

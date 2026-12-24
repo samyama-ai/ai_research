@@ -4,10 +4,11 @@ title: "Compute-Optimal Split Between Data Curation and Training"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Split Between Data Curation and Training
@@ -102,6 +103,8 @@ Second obstruction: **the decisive experiment is scale-fragile**. The gap to be 
 - **Curation as an amortised asset.** Labs increasingly treat corpora as capital reused across model generations, making the amortised split the operative question; no public accounting standard exists. *(frontier — verify)*
 - **Synthetic-data budget allocation.** How many generator FLOPs per training FLOP, and whether generated tokens obey the same repeat-decay. Actively studied; no compute-matched public result. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fix $C = 10^{21}$ FLOPs total. Fix the pool: 1T tokens of raw Common Crawl text. Fix one curation operator: a 110M-param quality classifier applied at keep-rate $\rho$.
@@ -116,18 +119,20 @@ Then repeat the whole sweep at $C=10^{22}$ (one seed) to test whether the argmin
 
 ## 9. Key References
 
-- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022. — arXiv:2206.14486
-- **[SOTA]** S. Goyal, P. Maini, Z. Lipton, A. Raghunathan, J. Z. Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR 2024. — arXiv:2404.07177
-- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** J. Li, A. Fang, G. Smyrnis, et al. *DataComp-LM: In search of the next generation of training sets for language models.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2406.11794
-- **[SOTA]** G. Penedo, H. Kydlíček, L. von Werra, T. Wolf, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2406.17557
-- **[SOTA]** S. Y. Gadre, G. Ilharco, A. Fang, et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2304.14108
-- **[SOTA]** S. M. Xie, S. Santurkar, T. Ma, P. Liang. *Data Selection for Language Models via Importance Resampling.* NeurIPS 2023. — arXiv:2302.03169
-- **[Related]** M. Marion, A. Üstün, L. Pozzobon, A. Wang, M. Fadaee, S. Hooker. *When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale.* 2023. — arXiv:2309.04564
-- **[Related]** N. Sardana, J. Frankle, et al. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — arXiv:2401.00448
-- **[Survey]** A. Albalak, Y. Elazar, S. M. Xie, et al. *A Survey on Data Selection for Language Model Pretraining.* 2024. — arXiv:2402.16827
+- **[Foundational]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[SOTA]** S. Goyal, P. Maini, Z. Lipton, A. Raghunathan, J. Z. Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR 2024. — [arXiv:2404.07177](https://arxiv.org/abs/2404.07177) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[SOTA]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** J. Li, A. Fang, G. Smyrnis, et al. *DataComp-LM: In search of the next generation of training sets for language models.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[SOTA]** G. Penedo, H. Kydlíček, L. von Werra, T. Wolf, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** S. Y. Gadre, G. Ilharco, A. Fang, et al. *DataComp: In search of the next generation of multimodal datasets.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[SOTA]** S. M. Xie, S. Santurkar, T. Ma, P. Liang. *Data Selection for Language Models via Importance Resampling.* NeurIPS 2023. — [arXiv:2302.03169](https://arxiv.org/abs/2302.03169) — [DOI](https://doi.org/10.52202/075280-1482)
+- **[Related]** M. Marion, A. Üstün, L. Pozzobon, A. Wang, M. Fadaee, S. Hooker. *When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale.* 2023. — [arXiv:2309.04564](https://arxiv.org/abs/2309.04564)
+- **[Related]** N. Sardana, J. Frankle, et al. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Survey]** A. Albalak, Y. Elazar, S. M. Xie, et al. *A Survey on Data Selection for Language Model Pretraining.* 2024. — [arXiv:2402.16827](https://arxiv.org/abs/2402.16827)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
 
 ## 10. Worked Example
 

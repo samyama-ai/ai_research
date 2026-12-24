@@ -4,10 +4,11 @@ title: "Diversity Metrics That Predict Downstream Gain"
 topic: 30-synthetic-data
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Diversity Metrics That Predict Downstream Gain
@@ -109,18 +110,18 @@ The obstruction is **confounded measurement compounded by non-identifiability of
 
 ## 9. Key References
 
-- **[Foundational]** Dan Friedman, Adji Bousso Dieng. *The Vendi Score: A Diversity Evaluation Metric for Machine Learning.* TMLR, 2023. — arXiv:2210.02410
-- **[Foundational]** Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS, 2019. — arXiv:1904.06991
-- **[Foundational]** Alessandro Achille et al. *Task2Vec: Task Embedding for Meta-Learning.* ICCV, 2019. — arXiv:1902.03545
-- **[SOTA]** Alycia Lee, Brando Miranda, Sudharsan Sundar, Sanmi Koyejo. *Beyond Scale: The Diversity Coefficient as a Data Quality Metric for Variability in Natural Language Data.* 2023. — arXiv:2306.13840
-- **[SOTA]** Hao Chen et al. *On the Diversity of Synthetic Data and its Impact on Training Large Language Models.* 2024. — arXiv:2410.15226
-- **[SOTA]** Niklas Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[SOTA]** Sang Michael Xie et al. *Data Selection for Language Models via Importance Resampling.* NeurIPS, 2023. — arXiv:2302.03169
-- **[Context]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024.
-- **[Context]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — arXiv:2402.07043
-- **[Context]** Matthias Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* 2024. — arXiv:2404.01413
-- **[Context]** Robert Kirk et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — arXiv:2310.06452
-- **[Survey]** Vishakh Padmakumar, He He. *Does Writing with Language Models Reduce Content Diversity?* ICLR, 2024. — arXiv:2309.05196
+- **[Foundational]** Dan Friedman, Adji Bousso Dieng. *The Vendi Score: A Diversity Evaluation Metric for Machine Learning.* TMLR, 2023. — [arXiv:2210.02410](https://arxiv.org/abs/2210.02410)
+- **[Foundational]** Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS, 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[Foundational]** Alessandro Achille et al. *Task2Vec: Task Embedding for Meta-Learning.* ICCV, 2019. — [arXiv:1902.03545](https://arxiv.org/abs/1902.03545) — [DOI](https://doi.org/10.1109/iccv.2019.00653)
+- **[SOTA]** Alycia Lee, Brando Miranda, Sudharsan Sundar, Sanmi Koyejo. *Beyond Scale: The Diversity Coefficient as a Data Quality Metric for Variability in Natural Language Data.* 2023. — [arXiv:2306.13840](https://arxiv.org/abs/2306.13840)
+- **[SOTA]** Hao Chen et al. *On the Diversity of Synthetic Data and its Impact on Training Large Language Models.* 2024. — [arXiv:2410.15226](https://arxiv.org/abs/2410.15226)
+- **[SOTA]** Niklas Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Sang Michael Xie et al. *Data Selection for Language Models via Importance Resampling.* NeurIPS, 2023. — [arXiv:2302.03169](https://arxiv.org/abs/2302.03169) — [DOI](https://doi.org/10.52202/075280-1482)
+- **[Context]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Context]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[Context]** Matthias Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Context]** Robert Kirk et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Survey]** Vishakh Padmakumar, He He. *Does Writing with Language Models Reduce Content Diversity?* ICLR, 2024. — [arXiv:2309.05196](https://arxiv.org/abs/2309.05196)
 
 ## 10. Worked Example
 

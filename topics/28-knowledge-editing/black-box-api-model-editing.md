@@ -4,10 +4,11 @@ title: "Editing Without Access to Gradients or Weights"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Without Access to Gradients or Weights
@@ -92,6 +93,8 @@ Second obstruction: **the evaluation does not measure what it names**. "Edit suc
 - **API leakage as a lever.** Finlayson et al. and Carlini et al. suggest partial white-box structure is recoverable from logprob APIs; whether recovered structure suffices to *target* an edit is unexplored *(frontier — verify)*.
 - **Benchmark hygiene.** Re-examination of MQuAKE/COUNTERFACT for shortcut leakage; without this, black-box wins are not credible.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a polylog-cost retrieval wrapper match a weight edit on paraphrase and multi-hop generalization?
@@ -110,19 +113,21 @@ Second obstruction: **the evaluation does not measure what it names**. "Edit suc
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn. *Memory-Based Model Editing at Scale.* ICML, 2022. — arXiv:2206.06520
-- **[SOTA]** Ce Zheng, Lei Li, Qingxiu Dong, Yuxuan Fan, Zhiyong Wu, Jingjing Xu, Baobao Chang. *Can We Edit Factual Knowledge by In-Context Learning?* EMNLP, 2023. — arXiv:2305.12740
-- **[SOTA]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023. — arXiv:2305.14795
-- **[SOTA]** Alisa Liu, Xiaochuang Han, Yizhong Wang, Yulia Tsvetkov, Yejin Choi, Noah A. Smith. *Tuning Language Models by Proxy.* COLM, 2024. — arXiv:2401.08565
-- **[Method]** Tianxiang Sun, Yunfan Shao, Hong Qian, Xuanjing Huang, Xipeng Qiu. *Black-Box Tuning for Language-Model-as-a-Service.* ICML, 2022. — arXiv:2201.03514
-- **[Method]** Aitor Ormazabal, Mikel Artetxe, Eneko Agirre. *CombLM: Adapting Black-Box Language Models through Small Fine-Tuned Models.* EMNLP, 2023. — arXiv:2305.16876
-- **[Evaluation]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — arXiv:2307.12976
-- **[Limits]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL, 2024. — arXiv:2401.07453
-- **[Limits]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[API structure]** Nicholas Carlini, Daniel Paleka, Krishnamurthy Dvijotham, et al. *Stealing Part of a Production Language Model.* ICML, 2024. — arXiv:2403.06634
-- **[API structure]** Matthew Finlayson, Xiang Ren, Swabha Swayamdipta. *Logits of API-Protected LLMs Leak Proprietary Information.* COLM, 2024. — arXiv:2403.09539
-- **[Survey]** Song Wang, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024. — arXiv:2310.16218
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn. *Memory-Based Model Editing at Scale.* ICML, 2022. — [arXiv:2206.06520](https://arxiv.org/abs/2206.06520)
+- **[SOTA]** Ce Zheng, Lei Li, Qingxiu Dong, Yuxuan Fan, Zhiyong Wu, Jingjing Xu, Baobao Chang. *Can We Edit Factual Knowledge by In-Context Learning?* EMNLP, 2023. — [arXiv:2305.12740](https://arxiv.org/abs/2305.12740) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.296)
+- **[SOTA]** Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, Danqi Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023. — [arXiv:2305.14795](https://arxiv.org/abs/2305.14795) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[SOTA]** Alisa Liu, Xiaochuang Han, Yizhong Wang, Yulia Tsvetkov, Yejin Choi, Noah A. Smith. *Tuning Language Models by Proxy.* COLM, 2024. — [arXiv:2401.08565](https://arxiv.org/abs/2401.08565)
+- **[Method]** Tianxiang Sun, Yunfan Shao, Hong Qian, Xuanjing Huang, Xipeng Qiu. *Black-Box Tuning for Language-Model-as-a-Service.* ICML, 2022. — [arXiv:2201.03514](https://arxiv.org/abs/2201.03514)
+- **[Method]** Aitor Ormazabal, Mikel Artetxe, Eneko Agirre. *CombLM: Adapting Black-Box Language Models through Small Fine-Tuned Models.* EMNLP, 2023. — [arXiv:2305.16876](https://arxiv.org/abs/2305.16876) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.180)
+- **[Evaluation]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Limits]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL, 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Limits]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[API structure]** Nicholas Carlini, Daniel Paleka, Krishnamurthy Dvijotham, et al. *Stealing Part of a Production Language Model.* ICML, 2024. — [arXiv:2403.06634](https://arxiv.org/abs/2403.06634)
+- **[API structure]** Matthew Finlayson, Xiang Ren, Swabha Swayamdipta. *Logits of API-Protected LLMs Leak Proprietary Information.* COLM, 2024. — [arXiv:2403.09539](https://arxiv.org/abs/2403.09539)
+- **[Survey]** Song Wang, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024. — [arXiv:2310.16218](https://arxiv.org/abs/2310.16218) — [DOI](https://doi.org/10.1145/3698590)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
 
 ## 10. Worked Example
 

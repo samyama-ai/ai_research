@@ -4,10 +4,11 @@ title: "Asynchronous SGD Staleness Bounds at LLM Scale"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Asynchronous SGD Staleness Bounds at LLM Scale
@@ -121,23 +122,23 @@ Third: **the theory measures a different object than the practice names.** Bound
 
 ## 9. Key References
 
-- **[Foundational]** B. Recht, C. Ré, S. Wright, F. Niu. *Hogwild!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent.* NeurIPS, 2011.
-- **[Foundational]** A. Agarwal, J. Duchi. *Distributed Delayed Stochastic Optimization.* NeurIPS, 2011.
+- **[Foundational]** B. Recht, C. Ré, S. Wright, F. Niu. *Hogwild!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent.* NeurIPS, 2011 — [arXiv:1106.5730](https://arxiv.org/abs/1106.5730)
+- **[Foundational]** A. Agarwal, J. Duchi. *Distributed Delayed Stochastic Optimization.* NeurIPS, 2011 — [DOI](https://doi.org/10.1109/cdc.2012.6426626)
 - **[Foundational]** J. Dean et al. *Large Scale Distributed Deep Networks.* NIPS, 2012.
-- **[Foundational]** Q. Ho, J. Cipar, H. Cui, S. Lee, J. K. Kim, P. Gibbons, G. Gibson, G. Ganger, E. Xing. *More Effective Distributed ML via a Stale Synchronous Parallel Parameter Server.* NIPS, 2013.
-- **[Foundational]** X. Lian, Y. Huang, Y. Li, J. Liu. *Asynchronous Parallel Stochastic Gradient for Nonconvex Optimization.* NeurIPS, 2015.
-- **[Established/negative]** J. Chen, R. Monga, S. Bengio, R. Jozefowicz. *Revisiting Distributed Synchronous SGD.* ICLR Workshop, 2016. — arXiv:1604.00981
-- **[Theory SOTA]** K. Mishchenko, F. Bach, M. Even, B. Woodworth. *Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays.* NeurIPS, 2022. — arXiv:2206.07638
-- **[Theory SOTA]** A. Koloskova, S. U. Stich, M. Jaggi. *Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning.* NeurIPS, 2022. — arXiv:2206.08307
-- **[Theory]** Y. Arjevani, O. Shamir, N. Srebro. *A Tight Convergence Analysis for Stochastic Gradient Descent with Delayed Updates.* ALT, 2020.
-- **[Theory]** A. Cohen, A. Daniely, Y. Drori, T. Koren, M. Schain. *Asynchronous Stochastic Optimization Robust to Arbitrary Delays.* NeurIPS, 2021.
-- **[Method]** S. Zheng, Q. Meng, T. Wang, W. Chen, N. Yu, Z.-M. Ma, T.-Y. Liu. *Asynchronous Stochastic Gradient Descent with Delay Compensation.* ICML, 2017.
-- **[Systems SOTA]** A. Douillard, Q. Feng, A. A. Rusu, R. Chhaparia, Y. Donchev, A. Kuncoro, M. Ranzato, A. Szlam, J. Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — arXiv:2311.08105
-- **[Systems SOTA]** B. Liu, R. Chhaparia, A. Douillard, S. Kale, A. A. Rusu, J. Shen, A. Szlam, M. Ranzato. *Asynchronous Local-SGD Training for Language Modeling.* 2024. — arXiv:2401.09135
-- **[Scale]** Z. Charles, G. Teston, L. Dery, K. Rush, N. Fallen, Z. Garrett, A. Szlam, A. Douillard. *Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo.* 2025. — arXiv:2503.09799
-- **[Systems]** D. Narayanan, A. Harlap, A. Phanishayee, V. Seshadri, N. Devanur, G. Ganger, P. Gibbons, M. Zaharia. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019.
-- **[Survey]** M. Assran, A. Aytekin, H. R. Feyzmahdavian, M. Johansson, M. Rabbat. *Advances in Asynchronous Parallel and Distributed Optimization.* Proceedings of the IEEE, 2020.
-- **[Survey]** P. Kairouz et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in Machine Learning, 2021.
+- **[Foundational]** Q. Ho, J. Cipar, H. Cui, S. Lee, J. K. Kim, P. Gibbons, G. Gibson, G. Ganger, E. Xing. *More Effective Distributed ML via a Stale Synchronous Parallel Parameter Server.* NIPS, 2013 — [DOI](https://doi.org/10.1184/r1/6475898)
+- **[Foundational]** X. Lian, Y. Huang, Y. Li, J. Liu. *Asynchronous Parallel Stochastic Gradient for Nonconvex Optimization.* NeurIPS, 2015 — [arXiv:1506.08272](https://arxiv.org/abs/1506.08272)
+- **[Established/negative]** J. Chen, R. Monga, S. Bengio, R. Jozefowicz. *Revisiting Distributed Synchronous SGD.* ICLR Workshop, 2016. — [arXiv:1604.00981](https://arxiv.org/abs/1604.00981)
+- **[Theory SOTA]** K. Mishchenko, F. Bach, M. Even, B. Woodworth. *Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays.* NeurIPS, 2022. — [arXiv:2206.07638](https://arxiv.org/abs/2206.07638)
+- **[Theory SOTA]** A. Koloskova, S. U. Stich, M. Jaggi. *Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning.* NeurIPS, 2022. — [arXiv:2206.08307](https://arxiv.org/abs/2206.08307)
+- **[Theory]** Y. Arjevani, O. Shamir, N. Srebro. *A Tight Convergence Analysis for Stochastic Gradient Descent with Delayed Updates.* ALT, 2020 — [arXiv:1806.10188](https://arxiv.org/abs/1806.10188)
+- **[Theory]** A. Cohen, A. Daniely, Y. Drori, T. Koren, M. Schain. *Asynchronous Stochastic Optimization Robust to Arbitrary Delays.* NeurIPS, 2021 — [arXiv:2106.11879](https://arxiv.org/abs/2106.11879)
+- **[Method]** S. Zheng, Q. Meng, T. Wang, W. Chen, N. Yu, Z.-M. Ma, T.-Y. Liu. *Asynchronous Stochastic Gradient Descent with Delay Compensation.* ICML, 2017 — [arXiv:1609.08326](https://arxiv.org/abs/1609.08326)
+- **[Systems SOTA]** A. Douillard, Q. Feng, A. A. Rusu, R. Chhaparia, Y. Donchev, A. Kuncoro, M. Ranzato, A. Szlam, J. Shen. *DiLoCo: Distributed Low-Communication Training of Language Models.* 2023. — [arXiv:2311.08105](https://arxiv.org/abs/2311.08105)
+- **[Systems SOTA]** B. Liu, R. Chhaparia, A. Douillard, S. Kale, A. A. Rusu, J. Shen, A. Szlam, M. Ranzato. *Asynchronous Local-SGD Training for Language Modeling.* 2024. — [arXiv:2401.09135](https://arxiv.org/abs/2401.09135)
+- **[Scale]** Z. Charles, G. Teston, L. Dery, K. Rush, N. Fallen, Z. Garrett, A. Szlam, A. Douillard. *Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo.* 2025. — [arXiv:2503.09799](https://arxiv.org/abs/2503.09799) — [DOI](https://doi.org/10.52202/085713-3559)
+- **[Systems]** D. Narayanan, A. Harlap, A. Phanishayee, V. Seshadri, N. Devanur, G. Ganger, P. Gibbons, M. Zaharia. *PipeDream: Generalized Pipeline Parallelism for DNN Training.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359646)
+- **[Survey]** M. Assran, A. Aytekin, H. R. Feyzmahdavian, M. Johansson, M. Rabbat. *Advances in Asynchronous Parallel and Distributed Optimization.* Proceedings of the IEEE, 2020 — [DOI](https://doi.org/10.1109/jproc.2020.3026619)
+- **[Survey]** P. Kairouz et al. *Advances and Open Problems in Federated Learning.* Foundations and Trends in Machine Learning, 2021 — [DOI](https://doi.org/10.1561/2200000083)
 
 ## 10. Worked Example
 

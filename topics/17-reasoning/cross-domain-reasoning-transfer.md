@@ -4,10 +4,11 @@ title: "Transfer of Reasoning Skill Across Domains"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Transfer of Reasoning Skill Across Domains
@@ -122,20 +123,20 @@ Two aggravating factors: benchmark contamination is unmeasurable without pretrai
 
 ## 9. Key References
 
-- **[Foundational]** François Chollet. *On the Measure of Intelligence.* arXiv preprint, 2019. — arXiv:1911.01547
-- **[Foundational]** Jason Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
-- **[SOTA]** Tianzhe Chu et al. *SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training.* ICML, 2025. — arXiv:2501.17161
-- **[Evidence]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv preprint, 2025. — arXiv:2504.13837
-- **[Evidence]** Iman Mirzadeh et al. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR, 2025. — arXiv:2410.05229
-- **[Evidence]** Nouha Dziri et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — arXiv:2305.18654
-- **[Evidence]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2405.00332
-- **[Evidence]** Kanishk Gandhi et al. *Cognitive Behaviors that Enable Self-Improving Reasoners.* arXiv preprint, 2025. — arXiv:2503.01307
-- **[Evidence]** Andrew K. Lampinen et al. *Language models, like humans, show content effects on reasoning tasks.* PNAS Nexus, 2024.
+- **[Foundational]** François Chollet. *On the Measure of Intelligence.* arXiv preprint, 2019. — [arXiv:1911.01547](https://arxiv.org/abs/1911.01547)
+- **[Foundational]** Jason Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Tianzhe Chu et al. *SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training.* ICML, 2025. — [arXiv:2501.17161](https://arxiv.org/abs/2501.17161)
+- **[Evidence]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv preprint, 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Evidence]** Iman Mirzadeh et al. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR, 2025. — [arXiv:2410.05229](https://arxiv.org/abs/2410.05229)
+- **[Evidence]** Nouha Dziri et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- **[Evidence]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[Evidence]** Kanishk Gandhi et al. *Cognitive Behaviors that Enable Self-Improving Reasoners.* arXiv preprint, 2025. — [arXiv:2503.01307](https://arxiv.org/abs/2503.01307)
+- **[Evidence]** Andrew K. Lampinen et al. *Language models, like humans, show content effects on reasoning tasks.* PNAS Nexus, 2024 — [DOI](https://doi.org/10.1093/pnasnexus/pgae233)
 - **[Evidence]** Rulin Shao et al. *Spurious Rewards: Rethinking Reward Signals in RLVR.* arXiv preprint, 2025.
-- **[Method]** Charlie Snell et al. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* arXiv preprint, 2024. — arXiv:2408.03314
-- **[Method]** Niklas Muennighoff et al. *s1: Simple Test-Time Scaling.* arXiv preprint, 2025. — arXiv:2501.19393
-- **[Survey]** Fengli Xu et al. *Towards Large Reasoning Models: A Survey of Reinforced Reasoning with Large Language Models.* arXiv preprint, 2025. — arXiv:2501.09686
+- **[Method]** Charlie Snell et al. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* arXiv preprint, 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Method]** Niklas Muennighoff et al. *s1: Simple Test-Time Scaling.* arXiv preprint, 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[Survey]** Fengli Xu et al. *Towards Large Reasoning Models: A Survey of Reinforced Reasoning with Large Language Models.* arXiv preprint, 2025. — [arXiv:2501.09686](https://arxiv.org/abs/2501.09686)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Offline Model-Based RL Under Distribution Shift"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Offline Model-Based RL Under Distribution Shift
@@ -93,6 +94,8 @@ The specific obstruction is **non-identifiability off-support compounded by an e
 - **Offline model selection.** Fitted-Q-evaluation and density-ratio estimators as model rankers; still not reliable. *(frontier — verify)*
 - **Groups.** Levine's group (Berkeley), Finn/Ma (Stanford), Oxford (Hawes/Rigter, Foerster), MSR (Cheng, Bhardwaj, Agarwal), Nan Jiang (UIUC) and Sun/Uehara (Cornell) on theory.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Luo et al. (2024) on *A survey on model-based reinforcement learning* ([DOI](https://doi.org/10.1007/s11432-022-3696-5)); and Sobal et al. (2025) on *Learning from Reward-Free Offline Data: A Case for Planning with Latent Dynamics Models* ([DOI](https://doi.org/10.52202/085713-1465)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Are deep-ensemble uncertainty penalties admissible, and does admissibility cause return?
@@ -111,20 +114,22 @@ Secondary readout: admissibility rate $\Pr[u(s,a) \ge u^\star(s,a)]$ under $d^{\
 
 ## 9. Key References
 
-- **[Foundational]** Sergey Levine, Aviral Kumar, George Tucker, Justin Fu. *Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems.* 2020. — arXiv:2005.01643
-- **[Foundational]** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine. *When to Trust Your Model: Model-Based Policy Optimization.* NeurIPS 2019. — arXiv:1906.08253
-- **[Foundational]** Tianhe Yu, Garrett Thomas, Lantao Yu, Stefano Ermon, James Zou, Sergey Levine, Chelsea Finn, Tengyu Ma. *MOPO: Model-based Offline Policy Optimization.* NeurIPS 2020. — arXiv:2005.13239
-- **[Foundational]** Rahul Kidambi, Aravind Rajeswaran, Praneeth Netrapalli, Thorsten Joachims. *MOReL: Model-Based Offline Reinforcement Learning.* NeurIPS 2020. — arXiv:2005.05951
-- **[SOTA]** Tianhe Yu, Aviral Kumar, Rafael Rafailov, Aravind Rajeswaran, Sergey Levine, Chelsea Finn. *COMBO: Conservative Offline Model-Based Policy Optimization.* NeurIPS 2021. — arXiv:2102.08363
-- **[SOTA]** Marc Rigter, Bruno Lacerda, Nick Hawes. *RAMBO-RL: Robust Adversarial Model-Based Offline Reinforcement Learning.* NeurIPS 2022. — arXiv:2204.12581
+- **[Foundational]** Sergey Levine, Aviral Kumar, George Tucker, Justin Fu. *Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems.* 2020. — [arXiv:2005.01643](https://arxiv.org/abs/2005.01643)
+- **[Foundational]** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine. *When to Trust Your Model: Model-Based Policy Optimization.* NeurIPS 2019. — [arXiv:1906.08253](https://arxiv.org/abs/1906.08253)
+- **[Foundational]** Tianhe Yu, Garrett Thomas, Lantao Yu, Stefano Ermon, James Zou, Sergey Levine, Chelsea Finn, Tengyu Ma. *MOPO: Model-based Offline Policy Optimization.* NeurIPS 2020. — [arXiv:2005.13239](https://arxiv.org/abs/2005.13239)
+- **[Foundational]** Rahul Kidambi, Aravind Rajeswaran, Praneeth Netrapalli, Thorsten Joachims. *MOReL: Model-Based Offline Reinforcement Learning.* NeurIPS 2020. — [arXiv:2005.05951](https://arxiv.org/abs/2005.05951)
+- **[SOTA]** Tianhe Yu, Aviral Kumar, Rafael Rafailov, Aravind Rajeswaran, Sergey Levine, Chelsea Finn. *COMBO: Conservative Offline Model-Based Policy Optimization.* NeurIPS 2021. — [arXiv:2102.08363](https://arxiv.org/abs/2102.08363)
+- **[SOTA]** Marc Rigter, Bruno Lacerda, Nick Hawes. *RAMBO-RL: Robust Adversarial Model-Based Offline Reinforcement Learning.* NeurIPS 2022. — [arXiv:2204.12581](https://arxiv.org/abs/2204.12581) — [DOI](https://doi.org/10.52202/068431-1170)
 - **[SOTA]** Yihao Sun, Jiaji Zhang, Chengxing Jia, Haoxin Lin, Junyin Ye, Yang Yu. *Model-Bellman Inconsistency for Model-based Offline Reinforcement Learning.* ICML 2023.
-- **[Theory]** Masatoshi Uehara, Wen Sun. *Pessimistic Model-based Offline Reinforcement Learning under Partial Coverage.* ICLR 2022. — arXiv:2107.06226
-- **[Theory]** Ying Jin, Zhuoran Yang, Zhaoran Wang. *Is Pessimism Provably Efficient for Offline RL?* ICML 2021. — arXiv:2012.15085
-- **[Theory]** Dylan J. Foster, Akshay Krishnamurthy, David Simchi-Levi, Yunzong Xu. *Offline Reinforcement Learning: Fundamental Barriers for Value Function Approximation.* COLT 2022.
-- **[Ablation]** Cong Lu, Philip J. Ball, Jack Parker-Holder, Michael A. Osborne, Stephen J. Roberts. *Revisiting Design Choices in Offline Model-Based Reinforcement Learning.* ICLR 2022. — arXiv:2110.04135
-- **[Benchmark]** Justin Fu, Aviral Kumar, Ofir Nachum, George Tucker, Sergey Levine. *D4RL: Datasets for Deep Data-Driven Reinforcement Learning.* 2020. — arXiv:2004.07219
-- **[Benchmark]** Rong-Jun Qin, Xingyuan Zhang, Songyi Gao, et al. *NeoRL: A Near Real-World Benchmark for Offline Reinforcement Learning.* NeurIPS 2022 Datasets & Benchmarks.
-- **[Survey]** Rafael Figueiredo Prudencio, Marcos R. O. A. Maximo, Esther Luna Colombini. *A Survey on Offline Reinforcement Learning: Taxonomy, Review, and Open Problems.* IEEE TNNLS, 2023.
+- **[Theory]** Masatoshi Uehara, Wen Sun. *Pessimistic Model-based Offline Reinforcement Learning under Partial Coverage.* ICLR 2022. — [arXiv:2107.06226](https://arxiv.org/abs/2107.06226)
+- **[Theory]** Ying Jin, Zhuoran Yang, Zhaoran Wang. *Is Pessimism Provably Efficient for Offline RL?* ICML 2021. — [arXiv:2012.15085](https://arxiv.org/abs/2012.15085)
+- **[Theory]** Dylan J. Foster, Akshay Krishnamurthy, David Simchi-Levi, Yunzong Xu. *Offline Reinforcement Learning: Fundamental Barriers for Value Function Approximation.* COLT 2022 — [arXiv:2111.10919](https://arxiv.org/abs/2111.10919)
+- **[Ablation]** Cong Lu, Philip J. Ball, Jack Parker-Holder, Michael A. Osborne, Stephen J. Roberts. *Revisiting Design Choices in Offline Model-Based Reinforcement Learning.* ICLR 2022. — [arXiv:2110.04135](https://arxiv.org/abs/2110.04135)
+- **[Benchmark]** Justin Fu, Aviral Kumar, Ofir Nachum, George Tucker, Sergey Levine. *D4RL: Datasets for Deep Data-Driven Reinforcement Learning.* 2020. — [arXiv:2004.07219](https://arxiv.org/abs/2004.07219)
+- **[Benchmark]** Rong-Jun Qin, Xingyuan Zhang, Songyi Gao, et al. *NeoRL: A Near Real-World Benchmark for Offline Reinforcement Learning.* NeurIPS 2022 Datasets & Benchmarks — [DOI](https://doi.org/10.52202/068431-1795)
+- **[Survey]** Rafael Figueiredo Prudencio, Marcos R. O. A. Maximo, Esther Luna Colombini. *A Survey on Offline Reinforcement Learning: Taxonomy, Review, and Open Problems.* IEEE TNNLS, 2023 — [DOI](https://doi.org/10.1109/tnnls.2023.3250269)
+- **[SOTA]** Fan-Ming Luo, Tian Xu, et al.. *A survey on model-based reinforcement learning.* 2024. — [DOI](https://doi.org/10.1007/s11432-022-3696-5)
+- **[SOTA]** Uladzislau Sobal, Wancong Zhang, et al.. *Learning from Reward-Free Offline Data: A Case for Planning with Latent Dynamics Models.* 2025. — [DOI](https://doi.org/10.52202/085713-1465)
 
 ## 10. Worked Example
 

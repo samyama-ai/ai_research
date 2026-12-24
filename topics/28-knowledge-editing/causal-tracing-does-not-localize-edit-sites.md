@@ -4,10 +4,11 @@ title: "Causal Tracing Does Not Localize Editable Sites"
 topic: 28-knowledge-editing
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Causal Tracing Does Not Localize Editable Sites
@@ -92,6 +93,8 @@ At the scales measured (GPT-2 XL 1.5B, GPT-J 6B, sometimes Llama-2 7B; CounterFa
 - **Lifelong/sequential editing** (GRACE-style external memory, and null-space projection methods such as AlphaEdit) that sidestep site selection entirely by not choosing a "true" site — implicit evidence that localization is not the operative variable.
 - **Patching methodology standardization** following Zhang & Nanda; groups at DeepMind, Northeastern (Bau lab), UNC and Technion are the visible contributors.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does *any* localization statistic predict per-fact edit outcome once the edit metric is hard enough to discriminate?
@@ -104,15 +107,16 @@ At the scales measured (GPT-2 XL 1.5B, GPT-J 6B, sometimes Llama-2 7B; CounterFa
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[SOTA]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[SOTA]** Fred Zhang, Neel Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR 2024. — arXiv:2309.16042
-- **[Evaluation]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023.
-- **[Evaluation]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024.
-- **[Critique]** Jingcheng Niu, Andrew Liu, Zining Zhu, Gerald Penn. *What does the Knowledge Neuron Thesis Have to do with Knowledge?* ICLR 2024.
-- **[Mechanism]** Mor Geva, Roei Schuster, Jonathan Berant, Omer Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP 2021.
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023.
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[SOTA]** Fred Zhang, Neel Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR 2024. — [arXiv:2309.16042](https://arxiv.org/abs/2309.16042)
+- **[Evaluation]** Jason Hoelscher-Obermaier, Julia Persson, Esben Kran, Ioannis Konstas, Fazl Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Evaluation]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024 — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Critique]** Jingcheng Niu, Andrew Liu, Zining Zhu, Gerald Penn. *What does the Knowledge Neuron Thesis Have to do with Knowledge?* ICLR 2024 — [arXiv:2405.02421](https://arxiv.org/abs/2405.02421)
+- **[Mechanism]** Mor Geva, Roei Schuster, Jonathan Berant, Omer Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.446)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Contextual Integrity as a Trainable Objective"
 topic: 23-privacy-memorization
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contextual Integrity as a Trainable Objective
@@ -99,6 +100,8 @@ Compounding it: $\hat\nu$ is typically an LLM judge built on the same base model
 - **Architectural enforcement.** Air-gapped and capability-scoped memory in assistant products; industrially favored precisely because it does not depend on a learned objective.
 - **Regulatory grounding.** GoldCoin-style law-to-norm compilation, mostly for judges and auditors rather than policies.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does CI training produce norm generalization, or only a refusal-rate shift?
@@ -118,14 +121,15 @@ Arm 2 must beat arm 3 by $\Delta \ge 8$ pp with a 95% CI excluding 0, computed w
 ## 9. Key References
 
 - **[Foundational]** Helen Nissenbaum. *Privacy as Contextual Integrity.* Washington Law Review 79(1), 2004.
-- **[Foundational]** Helen Nissenbaum. *Privacy in Context: Technology, Policy, and the Integrity of Social Life.* Stanford University Press, 2010.
-- **[Foundational]** Hannah Brown, Katherine Lee, Fatemehsadat Mireshghallah, Reza Shokri, Florian Tramèr. *What Does it Mean for a Language Model to Preserve Privacy?* FAccT, 2022. — arXiv:2202.05520
-- **[SOTA]** Niloofar Mireshghallah, Hyunwoo Kim, Xuhui Zhou, Yulia Tsvetkov, Maarten Sap, Reza Shokri, Yejin Choi. *Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory.* ICLR, 2024. — arXiv:2310.17884
-- **[SOTA]** Yijia Shao, Tianshi Li, Weiyan Shi, Yanchen Liu, Diyi Yang. *PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2409.00138
-- **[Method]** Eugene Bagdasaryan, Ren Yi, Sahra Ghalebikesabi, Peter Kairouz, Marco Gruteser, Sewoong Oh, Borja Balle, Daniel Ramage. *Air Gap: Protecting Privacy-Conscious Conversational Agents.* 2024. — arXiv:2405.05175
-- **[Method]** Sahra Ghalebikesabi, Eugene Bagdasaryan, Ren Yi, et al. *Operationalizing Contextual Integrity in Privacy-Conscious Assistants.* 2024. — arXiv:2408.02373
-- **[Method]** Wei Fan, Haoran Li, Zheye Deng, Weiqi Wang, Yangqiu Song. *GoldCoin: Grounding Large Language Models in Privacy Laws via Contextual Integrity Theory.* EMNLP, 2024.
-- **[Baseline]** Martín Abadi, Andy Chu, Ian Goodfellow, H. Brendan McMahan, Ilya Mironov, Kunal Talwar, Li Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
+- **[Foundational]** Helen Nissenbaum. *Privacy in Context: Technology, Policy, and the Integrity of Social Life.* Stanford University Press, 2010 — [DOI](https://doi.org/10.5860/choice.47-6940)
+- **[Foundational]** Hannah Brown, Katherine Lee, Fatemehsadat Mireshghallah, Reza Shokri, Florian Tramèr. *What Does it Mean for a Language Model to Preserve Privacy?* FAccT, 2022. — [arXiv:2202.05520](https://arxiv.org/abs/2202.05520) — [DOI](https://doi.org/10.1145/3531146.3534642)
+- **[SOTA]** Niloofar Mireshghallah, Hyunwoo Kim, Xuhui Zhou, Yulia Tsvetkov, Maarten Sap, Reza Shokri, Yejin Choi. *Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory.* ICLR, 2024. — [arXiv:2310.17884](https://arxiv.org/abs/2310.17884)
+- **[SOTA]** Yijia Shao, Tianshi Li, Weiyan Shi, Yanchen Liu, Diyi Yang. *PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2409.00138](https://arxiv.org/abs/2409.00138) — [DOI](https://doi.org/10.52202/079017-2837)
+- **[Method]** Eugene Bagdasaryan, Ren Yi, Sahra Ghalebikesabi, Peter Kairouz, Marco Gruteser, Sewoong Oh, Borja Balle, Daniel Ramage. *Air Gap: Protecting Privacy-Conscious Conversational Agents.* 2024. — [arXiv:2405.05175](https://arxiv.org/abs/2405.05175) — [DOI](https://doi.org/10.1145/3658644.3690350)
+- **[Method]** Sahra Ghalebikesabi, Eugene Bagdasaryan, Ren Yi, et al. *Operationalizing Contextual Integrity in Privacy-Conscious Assistants.* 2024. — [arXiv:2408.02373](https://arxiv.org/abs/2408.02373)
+- **[Method]** Wei Fan, Haoran Li, Zheye Deng, Weiqi Wang, Yangqiu Song. *GoldCoin: Grounding Large Language Models in Privacy Laws via Contextual Integrity Theory.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.195)
+- **[Baseline]** Martín Abadi, Andy Chu, Ian Goodfellow, H. Brendan McMahan, Ilya Mironov, Kunal Talwar, Li Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

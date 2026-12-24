@@ -4,10 +4,11 @@ title: "Error Propagation Rate in Autoregressive Reasoning"
 topic: 17-reasoning
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Error Propagation Rate in Autoregressive Reasoning
@@ -94,6 +95,8 @@ $$\Pr[a = a^\star] \;=\; S_K \;+\; \sum_{k=1}^{K} \Big(\textstyle\prod_{j<k}(1-h
 - **Test-time compute allocation** — Snell et al. (2024) and successors: choosing between more samples and longer chains. This is an implicit bet on the sign of $\lambda$ and would be settled by measuring it.
 - **Mechanistic work on error correction circuits** — small, mostly at ≤7B, looking for where a corrupted intermediate is overwritten. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Controlled error injection with matched-position controls.**
@@ -105,19 +108,21 @@ $$\Pr[a = a^\star] \;=\; S_K \;+\; \sum_{k=1}^{K} \Big(\textstyle\prod_{j<k}(1-h
 
 ## 9. Key References
 
-- **[Foundational]** Stéphane Ross, Geoffrey Gordon, Drew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — arXiv:1011.0686
-- **[Foundational]** Samy Bengio, Oriol Vinyals, Navdeep Jaitly, Noam Shazeer. *Scheduled Sampling for Sequence Prediction with Recurrent Neural Networks.* NeurIPS, 2015. — arXiv:1506.03099
-- **[Foundational]** Jason Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Jonathan Uesato, Nate Kushman, Ramana Kumar, Francis Song, Noah Siegel, Lisa Wang, Antonia Creswell, Geoffrey Irving, Irina Higgins. *Solving Math Word Problems with Process- and Outcome-Based Feedback.* 2022. — arXiv:2211.14275
-- **[Key result]** Nouha Dziri et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — arXiv:2305.18654
-- **[Key result]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — arXiv:2305.13534
-- **[Key result]** Gladys Tyen, Hassan Mansoor, Victor Cărbune, Peter Chen, Tony Mak. *LLMs Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location.* Findings of ACL, 2024. — arXiv:2311.08516
-- **[Key result]** Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — arXiv:2310.01798
-- **[Key result]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — arXiv:2307.13702
-- **[Key result]** Gregor Bachmann, Vaishnavh Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML, 2024. — arXiv:2403.06963
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Survey]** Aske Plaat, Annie Wong, Suzan Verberne, Joost Broekens, Niki van Stein, Thomas Bäck. *Reasoning with Large Language Models, a Survey.* 2024. — arXiv:2407.11511
+- **[Foundational]** Stéphane Ross, Geoffrey Gordon, Drew Bagnell. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning.* AISTATS, 2011. — [arXiv:1011.0686](https://arxiv.org/abs/1011.0686) — [DOI](https://doi.org/10.1184/r1/6550949)
+- **[Foundational]** Samy Bengio, Oriol Vinyals, Navdeep Jaitly, Noam Shazeer. *Scheduled Sampling for Sequence Prediction with Recurrent Neural Networks.* NeurIPS, 2015. — [arXiv:1506.03099](https://arxiv.org/abs/1506.03099)
+- **[Foundational]** Jason Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Jonathan Uesato, Nate Kushman, Ramana Kumar, Francis Song, Noah Siegel, Lisa Wang, Antonia Creswell, Geoffrey Irving, Irina Higgins. *Solving Math Word Problems with Process- and Outcome-Based Feedback.* 2022. — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[Key result]** Nouha Dziri et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS, 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- **[Key result]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — [arXiv:2305.13534](https://arxiv.org/abs/2305.13534)
+- **[Key result]** Gladys Tyen, Hassan Mansoor, Victor Cărbune, Peter Chen, Tony Mak. *LLMs Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location.* Findings of ACL, 2024. — [arXiv:2311.08516](https://arxiv.org/abs/2311.08516) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.826)
+- **[Key result]** Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou. *Large Language Models Cannot Self-Correct Reasoning Yet.* ICLR, 2024. — [arXiv:2310.01798](https://arxiv.org/abs/2310.01798)
+- **[Key result]** Tamera Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Key result]** Gregor Bachmann, Vaishnavh Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML, 2024. — [arXiv:2403.06963](https://arxiv.org/abs/2403.06963)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Survey]** Aske Plaat, Annie Wong, Suzan Verberne, Joost Broekens, Niki van Stein, Thomas Bäck. *Reasoning with Large Language Models, a Survey.* 2024. — [arXiv:2407.11511](https://arxiv.org/abs/2407.11511) — [DOI](https://doi.org/10.1145/3774896)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

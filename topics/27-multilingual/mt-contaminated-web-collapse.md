@@ -4,10 +4,11 @@ title: "Model Collapse from Machine-Translated Web Text"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model Collapse from Machine-Translated Web Text
@@ -107,16 +108,16 @@ Secondary obstruction: **non-identifiability of provenance from surface statisti
 
 ## 9. Key References
 
-- **[Foundational]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Foundational]** Brian Thompson, Mehak Preet Dhaliwal, Peter Frisch, Tobias Domhan, Marcello Federico. *A Shocking Amount of the Web is Machine Translated: Insights from Multi-Way Parallelism.* Findings of ACL, 2024. — arXiv:2401.05749
-- **[Foundational]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 10, 2022.
-- **[SOTA]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — arXiv:2402.07043
-- **[SOTA]** Matthias Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024. — arXiv:2404.01413
-- **[SOTA]** Mohamed El Amine Seddik, Suei-Wen Chen, Soufiane Hayou, Pierre Youssef, Merouane Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM, 2024.
-- **[Supporting]** Eva Vanmassenhove, Dimitar Shterionov, Matthew Gwilliam. *Machine Translationese: Effects of Algorithmic Bias on Linguistic Complexity in Machine Translation.* EACL, 2021.
-- **[Supporting]** Mikel Artetxe, Vedanuj Goswami, Shruti Bhosale, Angela Fan, Luke Zettlemoyer. *Does Corpus Quality Really Matter for Low-Resource Languages?* EMNLP, 2022.
-- **[Supporting]** Terra Blevins, Luke Zettlemoyer. *Language Contamination Helps Explains the Cross-lingual Capabilities of English Pretrained Models.* EMNLP, 2022.
-- **[Supporting]** Sneha Kudugunta et al. *MADLAD-400: A Multilingual And Document-Level Large Audited Dataset.* NeurIPS Datasets & Benchmarks, 2023.
+- **[Foundational]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Foundational]** Brian Thompson, Mehak Preet Dhaliwal, Peter Frisch, Tobias Domhan, Marcello Federico. *A Shocking Amount of the Web is Machine Translated: Insights from Multi-Way Parallelism.* Findings of ACL, 2024. — [arXiv:2401.05749](https://arxiv.org/abs/2401.05749) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.103)
+- **[Foundational]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 10, 2022 — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[SOTA]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[SOTA]** Matthias Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA]** Mohamed El Amine Seddik, Suei-Wen Chen, Soufiane Hayou, Pierre Youssef, Merouane Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM, 2024 — [arXiv:2404.05090](https://arxiv.org/abs/2404.05090)
+- **[Supporting]** Eva Vanmassenhove, Dimitar Shterionov, Matthew Gwilliam. *Machine Translationese: Effects of Algorithmic Bias on Linguistic Complexity in Machine Translation.* EACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.188)
+- **[Supporting]** Mikel Artetxe, Vedanuj Goswami, Shruti Bhosale, Angela Fan, Luke Zettlemoyer. *Does Corpus Quality Really Matter for Low-Resource Languages?* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.499)
+- **[Supporting]** Terra Blevins, Luke Zettlemoyer. *Language Contamination Helps Explains the Cross-lingual Capabilities of English Pretrained Models.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.233)
+- **[Supporting]** Sneha Kudugunta et al. *MADLAD-400: A Multilingual And Document-Level Large Audited Dataset.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-2940)
 
 ## 10. Worked Example
 

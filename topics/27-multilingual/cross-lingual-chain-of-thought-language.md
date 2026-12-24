@@ -4,10 +4,11 @@ title: "Cross-Lingual Chain-of-Thought Language Choice"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Chain-of-Thought Language Choice
@@ -119,17 +120,17 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Foundational/SOTA]** Shi, Suzgun, Freitag, Wang, Srivats, Vosoughi, Chung, Tay, Ruder, Zhou, Das, Wei. *Language Models are Multilingual Chain-of-Thought Reasoners.* ICLR, 2023. — arXiv:2210.03057
-- **[SOTA]** Huang, Tang, Zhang, Zhao, Song, Xia, Wei. *Not All Languages Are Created Equal in LLMs: Improving Multilingual Capability by Cross-Lingual-Thought Prompting.* Findings of EMNLP, 2023. — arXiv:2305.07004
-- **[SOTA]** Etxaniz, Azkune, Soroa, Lopez de Lacalle, Artetxe. *Do Multilingual Language Models Think Better in English?* NAACL, 2024. — arXiv:2308.01223
-- **[SOTA]** Qin, Chen, Fei, Chen, Li, Che. *Cross-lingual Prompting: Improving Zero-shot Chain-of-Thought Reasoning across Languages.* EMNLP, 2023.
-- **[SOTA]** Chen, Zhang, Wang, Yu, Ye, Zhang, Chen, Wang, Yu. *Breaking Language Barriers in Multilingual Mathematical Reasoning: Insights and Observations.* Findings of EMNLP, 2024. — arXiv:2310.20246
-- **[Mechanism]** Wendler, Veselovsky, Monea, West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL, 2024. — arXiv:2402.10588
-- **[Mechanism]** Dumas, Wendler, Veselovsky, Monea, West. *Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations in Transformers.* Workshop paper, 2024.
-- **[Evaluation]** Marchisio, Ko, Bérard, Dehaze, Ruder. *Understanding and Mitigating Language Confusion in LLMs.* EMNLP, 2024. — arXiv:2406.20052
-- **[Method]** Zhang, Wu, Sun, Chen, Zhang, et al. *PLUG: Leveraging Pivot Language in Cross-Lingual Instruction Tuning.* ACL, 2024.
-- **[Survey]** Qin, Chen, Zhang, Chen, Feng, Li, Li, Che, Yu. *Multilingual Large Language Model: A Survey of Resources, Taxonomy and Frontiers.* 2024.
+- **[Foundational]** Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Foundational/SOTA]** Shi, Suzgun, Freitag, Wang, Srivats, Vosoughi, Chung, Tay, Ruder, Zhou, Das, Wei. *Language Models are Multilingual Chain-of-Thought Reasoners.* ICLR, 2023. — [arXiv:2210.03057](https://arxiv.org/abs/2210.03057)
+- **[SOTA]** Huang, Tang, Zhang, Zhao, Song, Xia, Wei. *Not All Languages Are Created Equal in LLMs: Improving Multilingual Capability by Cross-Lingual-Thought Prompting.* Findings of EMNLP, 2023. — [arXiv:2305.07004](https://arxiv.org/abs/2305.07004) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.826)
+- **[SOTA]** Etxaniz, Azkune, Soroa, Lopez de Lacalle, Artetxe. *Do Multilingual Language Models Think Better in English?* NAACL, 2024. — [arXiv:2308.01223](https://arxiv.org/abs/2308.01223)
+- **[SOTA]** Qin, Chen, Fei, Chen, Li, Che. *Cross-lingual Prompting: Improving Zero-shot Chain-of-Thought Reasoning across Languages.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.163)
+- **[SOTA]** Chen, Zhang, Wang, Yu, Ye, Zhang, Chen, Wang, Yu. *Breaking Language Barriers in Multilingual Mathematical Reasoning: Insights and Observations.* Findings of EMNLP, 2024. — [arXiv:2310.20246](https://arxiv.org/abs/2310.20246)
+- **[Mechanism]** Wendler, Veselovsky, Monea, West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL, 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Mechanism]** Dumas, Wendler, Veselovsky, Monea, West. *Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations in Transformers.* Workshop paper, 2024 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1536)
+- **[Evaluation]** Marchisio, Ko, Bérard, Dehaze, Ruder. *Understanding and Mitigating Language Confusion in LLMs.* EMNLP, 2024. — [arXiv:2406.20052](https://arxiv.org/abs/2406.20052)
+- **[Method]** Zhang, Wu, Sun, Chen, Zhang, et al. *PLUG: Leveraging Pivot Language in Cross-Lingual Instruction Tuning.* ACL, 2024 — [arXiv:2311.08711](https://arxiv.org/abs/2311.08711)
+- **[Survey]** Qin, Chen, Zhang, Chen, Feng, Li, Li, Che, Yu. *Multilingual Large Language Model: A Survey of Resources, Taxonomy and Frontiers.* 2024 — [arXiv:2404.04925](https://arxiv.org/abs/2404.04925)
 
 ## 10. Worked Example
 

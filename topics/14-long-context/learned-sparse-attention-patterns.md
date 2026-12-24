@@ -4,10 +4,11 @@ title: "Sparse Attention Pattern Learnability"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sparse Attention Pattern Learnability
@@ -101,6 +102,8 @@ $\Delta(s) > 0$ is the claim under test.
 - **Trade-off characterization.** Nawrot, Ponti et al. (Edinburgh/Cohere) on isoFLOP sparse frontiers — the group most likely to run the controls in §8.
 - **Benchmark reform.** RULER and successors pushing evaluations that are retrieval-sensitive rather than perplexity-sensitive.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bai et al. (2024) on *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.172)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a learned selector recover the *oracle* pattern's task accuracy, or merely the *static* pattern's?
@@ -127,23 +130,25 @@ Report $\rho$ with a bootstrap CI over 3 seeds. Also report attention-mass recov
 
 ## 9. Key References
 
-- **[Foundational]** Rewon Child, Scott Gray, Alec Radford, Ilya Sutskever. *Generating Long Sequences with Sparse Transformers.* 2019. — arXiv:1904.10509
-- **[Foundational]** Manzil Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS, 2020. — arXiv:2007.14062
-- **[Foundational]** Iz Beltagy, Matthew E. Peters, Arman Cohan. *Longformer: The Long-Document Transformer.* 2020. — arXiv:2004.05150
-- **[Foundational]** Nikita Kitaev, Łukasz Kaiser, Anselm Levskaya. *Reformer: The Efficient Transformer.* ICLR, 2020. — arXiv:2001.04451
-- **[Foundational]** Aurko Roy, Mohammad Saffar, Ashish Vaswani, David Grangier. *Efficient Content-Based Sparse Attention with Routing Transformers.* TACL, 2021. — arXiv:2003.05997
-- **[SOTA]** Jingyang Yuan et al. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* ACL, 2025. — arXiv:2502.11089
-- **[SOTA]** Enzhe Lu et al. *MoBA: Mixture of Block Attention for Long-Context LLMs.* 2025. — arXiv:2502.13189
-- **[SOTA]** Huiqiang Jiang et al. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* NeurIPS, 2024. — arXiv:2407.02490
-- **[SOTA]** Yizhao Gao et al. *SeerAttention: Learning Intrinsic Sparse Attention in Your LLMs.* 2024. — arXiv:2410.13276
-- **[Empirical]** Piotr Nawrot et al. *The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs.* 2025. — arXiv:2504.17768
-- **[Empirical]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Empirical]** Zhenyu Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — arXiv:2306.14048
-- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — arXiv:2306.02896
-- **[Theory]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — arXiv:2302.13214
-- **[Eval]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Eval]** Yi Tay et al. *Long Range Arena: A Benchmark for Efficient Transformers.* ICLR, 2021. — arXiv:2011.04006
-- **[Survey]** Yi Tay, Mostafa Dehghani, Dara Bahri, Donald Metzler. *Efficient Transformers: A Survey.* ACM Computing Surveys, 2022. — arXiv:2009.06732
+- **[Foundational]** Rewon Child, Scott Gray, Alec Radford, Ilya Sutskever. *Generating Long Sequences with Sparse Transformers.* 2019. — [arXiv:1904.10509](https://arxiv.org/abs/1904.10509)
+- **[Foundational]** Manzil Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS, 2020. — [arXiv:2007.14062](https://arxiv.org/abs/2007.14062)
+- **[Foundational]** Iz Beltagy, Matthew E. Peters, Arman Cohan. *Longformer: The Long-Document Transformer.* 2020. — [arXiv:2004.05150](https://arxiv.org/abs/2004.05150)
+- **[Foundational]** Nikita Kitaev, Łukasz Kaiser, Anselm Levskaya. *Reformer: The Efficient Transformer.* ICLR, 2020. — [arXiv:2001.04451](https://arxiv.org/abs/2001.04451)
+- **[Foundational]** Aurko Roy, Mohammad Saffar, Ashish Vaswani, David Grangier. *Efficient Content-Based Sparse Attention with Routing Transformers.* TACL, 2021. — [arXiv:2003.05997](https://arxiv.org/abs/2003.05997) — [DOI](https://doi.org/10.1162/tacl_a_00353)
+- **[SOTA]** Jingyang Yuan et al. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* ACL, 2025. — [arXiv:2502.11089](https://arxiv.org/abs/2502.11089)
+- **[SOTA]** Enzhe Lu et al. *MoBA: Mixture of Block Attention for Long-Context LLMs.* 2025. — [arXiv:2502.13189](https://arxiv.org/abs/2502.13189) — [DOI](https://doi.org/10.52202/085713-0602)
+- **[SOTA]** Huiqiang Jiang et al. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* NeurIPS, 2024. — [arXiv:2407.02490](https://arxiv.org/abs/2407.02490) — [DOI](https://doi.org/10.52202/079017-1663)
+- **[SOTA]** Yizhao Gao et al. *SeerAttention: Learning Intrinsic Sparse Attention in Your LLMs.* 2024. — [arXiv:2410.13276](https://arxiv.org/abs/2410.13276)
+- **[Empirical]** Piotr Nawrot et al. *The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs.* 2025. — [arXiv:2504.17768](https://arxiv.org/abs/2504.17768) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1926)
+- **[Empirical]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Empirical]** Zhenyu Zhang et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Theory]** Josh Alman, Zhao Song. *Fast Attention Requires Bounded Entries.* NeurIPS, 2023. — [arXiv:2302.13214](https://arxiv.org/abs/2302.13214) — [DOI](https://doi.org/10.52202/075280-2755)
+- **[Eval]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Eval]** Yi Tay et al. *Long Range Arena: A Benchmark for Efficient Transformers.* ICLR, 2021. — [arXiv:2011.04006](https://arxiv.org/abs/2011.04006)
+- **[Survey]** Yi Tay, Mostafa Dehghani, Dara Bahri, Donald Metzler. *Efficient Transformers: A Survey.* ACM Computing Surveys, 2022. — [arXiv:2009.06732](https://arxiv.org/abs/2009.06732) — [DOI](https://doi.org/10.1145/3530811)
+- **[SOTA]** Yushi Bai, Xin Lv, et al.. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.172)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

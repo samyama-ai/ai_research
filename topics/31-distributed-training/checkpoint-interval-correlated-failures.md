@@ -4,10 +4,11 @@ title: "Optimal Checkpoint Interval Under Correlated Failures"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Checkpoint Interval Under Correlated Failures
@@ -86,6 +87,8 @@ Second obstruction: **the evaluation does not measure what it names.** "Goodput"
 - **Failure prediction feeding proactive migration**: descended from Gainaru, Cappello, Snir & Kramer (SC 2012). Hyperscaler health-check-and-drain pipelines are the deployed form; precision/recall at LLM scale is unpublished *(frontier — verify)*.
 - Groups plausibly holding the needed traces: Meta, Google DeepMind, ByteDance Seed, Microsoft/OpenAI, NVIDIA, and OLCF/ALCF for HPC-side data.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One 4,096-GPU (H100/B200-class) pretraining job, 21 days, run twice — or once, split into interleaved 12-hour policy epochs to share hardware conditions.
@@ -100,24 +103,25 @@ Second obstruction: **the evaluation does not measure what it names.** "Goodput"
 
 ## 9. Key References
 
-- **[Foundational]** John W. Young. *A first order approximation to the optimum checkpoint interval.* Communications of the ACM, 1974.
-- **[Foundational]** John T. Daly. *A higher order estimate of the optimum checkpoint interval for restart dumps.* Future Generation Computer Systems, 2006.
-- **[Foundational]** Yibei Ling, Jie Mi, Xiaola Lin. *A variational calculus approach to optimal checkpoint placement.* IEEE Transactions on Computers, 2001.
-- **[Foundational]** Bianca Schroeder, Garth A. Gibson. *A large-scale study of failures in high-performance computing systems.* DSN 2006; extended in IEEE TDSC, 2010.
-- **[SOTA-theory]** Marin Bougeret, Henri Casanova, Mikaël Rabie, Yves Robert, Frédéric Vivien, Dounia Zaidouni. *Checkpointing strategies for parallel jobs.* SC 2011.
-- **[SOTA-theory]** Sheng Di, Yves Robert, Frédéric Vivien, Franck Cappello. *Toward an optimal online checkpoint solution under a two-level HPC checkpoint model.* IEEE TPDS, 2017.
-- **[Empirical]** Nosayba El-Sayed, Bianca Schroeder. *Reading between the lines of failure logs: Understanding how HPC systems fail.* DSN 2013.
-- **[Empirical]** Devesh Tiwari, Saurabh Gupta, Sudharshan S. Vazhkudai. *Lazy checkpointing: Exploiting temporal locality in failures to mitigate checkpointing overheads on extreme-scale systems.* DSN 2014.
+- **[Foundational]** John W. Young. *A first order approximation to the optimum checkpoint interval.* Communications of the ACM, 1974 — [DOI](https://doi.org/10.1145/361147.361115)
+- **[Foundational]** John T. Daly. *A higher order estimate of the optimum checkpoint interval for restart dumps.* Future Generation Computer Systems, 2006 — [DOI](https://doi.org/10.1016/j.future.2004.11.016)
+- **[Foundational]** Yibei Ling, Jie Mi, Xiaola Lin. *A variational calculus approach to optimal checkpoint placement.* IEEE Transactions on Computers, 2001 — [DOI](https://doi.org/10.1109/12.936236)
+- **[Foundational]** Bianca Schroeder, Garth A. Gibson. *A large-scale study of failures in high-performance computing systems.* DSN 2006; extended in IEEE TDSC, 2010 — [DOI](https://doi.org/10.1109/tdsc.2009.4)
+- **[SOTA-theory]** Marin Bougeret, Henri Casanova, Mikaël Rabie, Yves Robert, Frédéric Vivien, Dounia Zaidouni. *Checkpointing strategies for parallel jobs.* SC 2011 — [DOI](https://doi.org/10.1145/2063384.2063428)
+- **[SOTA-theory]** Sheng Di, Yves Robert, Frédéric Vivien, Franck Cappello. *Toward an optimal online checkpoint solution under a two-level HPC checkpoint model.* IEEE TPDS, 2017 — [DOI](https://doi.org/10.1109/tpds.2016.2546248)
+- **[Empirical]** Nosayba El-Sayed, Bianca Schroeder. *Reading between the lines of failure logs: Understanding how HPC systems fail.* DSN 2013 — [DOI](https://doi.org/10.1109/dsn.2013.6575356)
+- **[Empirical]** Devesh Tiwari, Saurabh Gupta, Sudharshan S. Vazhkudai. *Lazy checkpointing: Exploiting temporal locality in failures to mitigate checkpointing overheads on extreme-scale systems.* DSN 2014 — [DOI](https://doi.org/10.1109/dsn.2014.101)
 - **[SOTA-systems]** Jayashree Mohan, Amar Phanishayee, Vijay Chidambaram. *CheckFreq: Frequent, fine-grained DNN checkpointing.* USENIX FAST 2021.
 - **[SOTA-systems]** Assaf Eisenman et al. *Check-N-Run: A checkpointing system for training deep learning recommendation models.* USENIX NSDI 2022.
-- **[SOTA-systems]** Zhuang Wang, Zhen Jia, Shuai Zheng, Zhen Zhang, Xinwei Fu, T. S. Eugene Ng, Yida Wang. *GEMINI: Fast failure recovery in distributed training with in-memory checkpoints.* SOSP 2023.
-- **[SOTA-systems]** Tanmaey Gupta, Sanjeev Krishnan, Rimma Kumari, Saurabh Agarwal et al. *Just-In-Time Checkpointing: Low cost error recovery from deep learning training failures.* EuroSys 2024.
-- **[Systems]** John Thorpe et al. *Bamboo: Making preemptible instances resilient for affordable training of large DNNs.* USENIX NSDI 2023.
-- **[Systems]** Insu Jang, Zhenning Yang, Zhen Zhang, Xin Jin, Mosharaf Chowdhury. *Oobleck: Resilient distributed training of large models using pipeline templates.* SOSP 2023.
-- **[Systems]** Ziheng Jiang et al. *MegaScale: Scaling large language model training to more than 10,000 GPUs.* USENIX NSDI 2024.
-- **[Empirical, LLM-scale]** Aaron Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 herd of models.* 2024 — arXiv:2407.21783.
-- **[Empirical, LLM-scale]** Susan Zhang et al. *OPT: Open pre-trained transformer language models.* 2022 — arXiv:2205.01068 (see the accompanying public training logbook).
-- **[Survey]** Jack Dongarra, Thomas Herault, Yves Robert. *Fault tolerance techniques for high-performance computing.* In *Fault-Tolerance Techniques for High-Performance Computing*, Springer, 2015.
+- **[SOTA-systems]** Zhuang Wang, Zhen Jia, Shuai Zheng, Zhen Zhang, Xinwei Fu, T. S. Eugene Ng, Yida Wang. *GEMINI: Fast failure recovery in distributed training with in-memory checkpoints.* SOSP 2023 — [DOI](https://doi.org/10.1145/3600006.3613145)
+- **[SOTA-systems]** Tanmaey Gupta, Sanjeev Krishnan, Rimma Kumari, Saurabh Agarwal et al. *Just-In-Time Checkpointing: Low cost error recovery from deep learning training failures.* EuroSys 2024 — [DOI](https://doi.org/10.1145/3627703.3650085)
+- **[Systems]** John Thorpe et al. *Bamboo: Making preemptible instances resilient for affordable training of large DNNs.* USENIX NSDI 2023 — [arXiv:2204.12013](https://arxiv.org/abs/2204.12013)
+- **[Systems]** Insu Jang, Zhenning Yang, Zhen Zhang, Xin Jin, Mosharaf Chowdhury. *Oobleck: Resilient distributed training of large models using pipeline templates.* SOSP 2023 — [DOI](https://doi.org/10.1145/3600006.3613152)
+- **[Systems]** Ziheng Jiang et al. *MegaScale: Scaling large language model training to more than 10,000 GPUs.* USENIX NSDI 2024 — [arXiv:2402.15627](https://arxiv.org/abs/2402.15627)
+- **[Empirical, LLM-scale]** Aaron Grattafiori et al. (Llama Team, Meta AI). *The Llama 3 herd of models.* 2024 — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Empirical, LLM-scale]** Susan Zhang et al. *OPT: Open pre-trained transformer language models.* 2022 — [arXiv:2205.01068](https://arxiv.org/abs/2205.01068) (see the accompanying public training logbook) — [DOI](https://doi.org/10.4230/oasics.slate.2022.19)
+- **[Survey]** Jack Dongarra, Thomas Herault, Yves Robert. *Fault tolerance techniques for high-performance computing.* In *Fault-Tolerance Techniques for High-Performance Computing*, Springer, 2015 — [DOI](https://doi.org/10.1007/978-3-319-20943-2)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
 
 ## 10. Worked Example
 

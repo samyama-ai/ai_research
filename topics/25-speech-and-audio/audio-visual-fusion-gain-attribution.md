@@ -4,10 +4,11 @@ title: "Audio-Visual Speech Fusion Gain Attribution"
 topic: 25-speech-and-audio
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Audio-Visual Speech Fusion Gain Attribution
@@ -90,6 +91,8 @@ The obstruction is **confounded measurement plus absent ground truth**, not comp
 - **Balanced multimodal training.** On-the-fly gradient modulation and related re-balancing work continues from the Gradient-Blending / greedy-learning findings; the attribution framing is mostly implicit *(frontier — verify)*.
 - **Causal/interventional evaluation.** Mismatched-modality and modality-dropout controls are appearing as ablations in AV separation papers, not yet as a standard protocol.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liang et al. (2024) on *Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3656580)); and Zhang et al. (2026) on *Multimodal fusion on low-quality data: A comprehensive survey* ([DOI](https://doi.org/10.1016/j.inffus.2026.104437)).
+
 ## 8. Concrete Next Experiment
 
 **"Four-arm mismatched-video ablation on LRS3."**
@@ -103,19 +106,21 @@ The obstruction is **confounded measurement plus absent ground truth**, not comp
 
 ## 9. Key References
 
-- **[Foundational]** W. H. Sumby, I. Pollack. *Visual Contribution to Speech Intelligibility in Noise.* Journal of the Acoustical Society of America, 1954.
-- **[Foundational]** H. McGurk, J. MacDonald. *Hearing Lips and Seeing Voices.* Nature, 1976.
-- **[Foundational]** K. W. Grant, P.-F. Seitz. *The use of visible speech cues for improving auditory detection of spoken sentences.* JASA, 2000.
-- **[Foundational]** P. L. Williams, R. D. Beer. *Nonnegative Decomposition of Multivariate Information.* arXiv, 2010. — arXiv:1004.2515 is *not* this paper; cite by title/year.
-- **[Foundational]** N. Bertschinger, J. Rauh, E. Olbrich, J. Jost, N. Ay. *Quantifying Unique Information.* Entropy 16(4), 2014.
+- **[Foundational]** W. H. Sumby, I. Pollack. *Visual Contribution to Speech Intelligibility in Noise.* Journal of the Acoustical Society of America, 1954 — [DOI](https://doi.org/10.1121/1.1907309)
+- **[Foundational]** H. McGurk, J. MacDonald. *Hearing Lips and Seeing Voices.* Nature, 1976 — [DOI](https://doi.org/10.3109/03005367709078839)
+- **[Foundational]** K. W. Grant, P.-F. Seitz. *The use of visible speech cues for improving auditory detection of spoken sentences.* JASA, 2000 — [DOI](https://doi.org/10.1121/1.1288668)
+- **[Foundational]** P. L. Williams, R. D. Beer. *Nonnegative Decomposition of Multivariate Information.* arXiv, 2010. — [arXiv:1004.2515](https://arxiv.org/abs/1004.2515) is *not* this paper; cite by title/year.
+- **[Foundational]** N. Bertschinger, J. Rauh, E. Olbrich, J. Jost, N. Ay. *Quantifying Unique Information.* Entropy 16(4), 2014 — [DOI](https://doi.org/10.3390/e16042161)
 - **[SOTA]** B. Shi, W.-N. Hsu, K. Lakhotia, A. Mohamed. *Learning Audio-Visual Speech Representation by Masked Multimodal Cluster Prediction (AV-HuBERT).* ICLR 2022.
-- **[SOTA]** P. Ma, A. Haliassos, A. Fernandez-Lopez, H. Chen, S. Petridis, M. Pantic. *Auto-AVSR: Audio-Visual Speech Recognition with Automatic Labels.* ICASSP 2023.
-- **[SOTA]** A. Ephrat, I. Mosseri, O. Lang, T. Dekel, K. Wilson, A. Hassidim, W. T. Freeman, M. Rubinstein. *Looking to Listen at the Cocktail Party.* ACM TOG (SIGGRAPH), 2018.
-- **[Attribution]** W. Wang, D. Tran, M. Feiszli. *What Makes Training Multi-Modal Classification Networks Hard?* CVPR 2020.
-- **[Attribution]** N. Wu, S. Jastrzebski, K. Cho, K. J. Geras. *Characterizing and Overcoming the Greedy Nature of Learning in Multi-modal Deep Neural Networks.* ICML 2022.
-- **[Attribution]** P. P. Liang et al. *Quantifying & Modeling Multimodal Interactions: An Information Decomposition Framework.* NeurIPS 2023.
-- **[Theory]** Y. Huang, C. Du, Z. Xue, X. Chen, H. Zhao, L. Huang. *What Makes Multi-modal Learning Better than Single (Provably).* NeurIPS 2021.
+- **[SOTA]** P. Ma, A. Haliassos, A. Fernandez-Lopez, H. Chen, S. Petridis, M. Pantic. *Auto-AVSR: Audio-Visual Speech Recognition with Automatic Labels.* ICASSP 2023 — [DOI](https://doi.org/10.1109/icassp49357.2023.10096889)
+- **[SOTA]** A. Ephrat, I. Mosseri, O. Lang, T. Dekel, K. Wilson, A. Hassidim, W. T. Freeman, M. Rubinstein. *Looking to Listen at the Cocktail Party.* ACM TOG (SIGGRAPH), 2018 — [DOI](https://doi.org/10.1145/3197517.3201357)
+- **[Attribution]** W. Wang, D. Tran, M. Feiszli. *What Makes Training Multi-Modal Classification Networks Hard?* CVPR 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.01271)
+- **[Attribution]** N. Wu, S. Jastrzebski, K. Cho, K. J. Geras. *Characterizing and Overcoming the Greedy Nature of Learning in Multi-modal Deep Neural Networks.* ICML 2022 — [arXiv:2202.05306](https://arxiv.org/abs/2202.05306)
+- **[Attribution]** P. P. Liang et al. *Quantifying & Modeling Multimodal Interactions: An Information Decomposition Framework.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1192)
+- **[Theory]** Y. Huang, C. Du, Z. Xue, X. Chen, H. Zhao, L. Huang. *What Makes Multi-modal Learning Better than Single (Provably).* NeurIPS 2021 — [arXiv:2106.04538](https://arxiv.org/abs/2106.04538)
 - **[Survey]** T. Afouras, J. S. Chung, A. Senior, O. Vinyals, A. Zisserman. *Deep Audio-Visual Speech Recognition.* IEEE TPAMI, 2018/2022.
+- **[SOTA]** Paul Pu Liang, Amir Zadeh, Louis‐Philippe Morency. *Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions.* 2024. — [DOI](https://doi.org/10.1145/3656580)
+- **[SOTA]** Qingyang Zhang, Yake Wei, et al.. *Multimodal fusion on low-quality data: A comprehensive survey.* 2026. — [DOI](https://doi.org/10.1016/j.inffus.2026.104437)
 
 ## 10. Worked Example
 

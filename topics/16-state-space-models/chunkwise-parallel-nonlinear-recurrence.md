@@ -4,10 +4,11 @@ title: "Chunkwise Parallel Form for Nonlinear Recurrences"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chunkwise Parallel Form for Nonlinear Recurrences
@@ -101,6 +102,8 @@ The obstruction is **P-completeness combined with a memory wall**, not compute c
 - **Fixed-point / implicit sequence models.** Parallelizing implicit and diffusion-style token recurrences via Picard/Jacobi iteration; Schöne et al. (2025) on implicit LMs as RNNs. *(frontier — verify)*
 - **Quasi-Newton scans.** Follow-ups to ELK (Gonzalez, Warrington et al.) on damping, trust regions, and low-rank Jacobian sketches. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 340M-parameter decoder-only LM, 15B tokens of FineWeb-Edu, $T = 8192$, $d = 1024$, 8×H100.
@@ -117,17 +120,18 @@ The obstruction is **P-completeness combined with a memory wall**, not compute c
 ## 9. Key References
 
 - **[Foundational]** Guy E. Blelloch. *Prefix Sums and Their Applications.* CMU-CS-90-190, 1990.
-- **[Foundational]** Richard E. Ladner. *The Circuit Value Problem is Log Space Complete for P.* SIGACT News, 1975.
-- **[Foundational]** Eric Martin, Chris Cundy. *Parallelizing Linear Recurrent Neural Nets Over Sequence Length.* ICLR 2018. — arXiv:1709.04057
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — arXiv:2312.06635
-- **[SOTA]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024.
-- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025.
-- **[SOTA]** Yi Heng Lim, Qi Zhu, Joshua Selfridge, Muhammad Firmansyah Kasim. *Parallelizing Non-Linear Sequential Models over the Sequence Length.* ICLR 2024.
-- **[SOTA]** Xavier Gonzalez, Andrew Warrington, Jimmy T.H. Smith, Scott W. Linderman. *Towards Scalable and Stable Parallelization of Nonlinear RNNs.* NeurIPS 2024.
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023.
-- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024.
-- **[Theory]** Riccardo Grazzi, Julien Siems, Simon Schrodi, Thomas Brox, Frank Hutter. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025.
+- **[Foundational]** Richard E. Ladner. *The Circuit Value Problem is Log Space Complete for P.* SIGACT News, 1975 — [DOI](https://doi.org/10.1145/990518.990519)
+- **[Foundational]** Eric Martin, Chris Cundy. *Parallelizing Linear Recurrent Neural Nets Over Sequence Length.* ICLR 2018. — [arXiv:1709.04057](https://arxiv.org/abs/1709.04057)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025 — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[SOTA]** Yi Heng Lim, Qi Zhu, Joshua Selfridge, Muhammad Firmansyah Kasim. *Parallelizing Non-Linear Sequential Models over the Sequence Length.* ICLR 2024 — [arXiv:2309.12252](https://arxiv.org/abs/2309.12252)
+- **[SOTA]** Xavier Gonzalez, Andrew Warrington, Jimmy T.H. Smith, Scott W. Linderman. *Towards Scalable and Stable Parallelization of Nonlinear RNNs.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-0189)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024 — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Riccardo Grazzi, Julien Siems, Simon Schrodi, Thomas Brox, Frank Hutter. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025 — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
 
 ## 10. Worked Example
 

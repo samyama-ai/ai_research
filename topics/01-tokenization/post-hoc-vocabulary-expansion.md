@@ -4,10 +4,11 @@ title: "Post-Hoc Vocabulary Expansion Without Retraining"
 topic: 01-tokenization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Post-Hoc Vocabulary Expansion Without Retraining
@@ -112,18 +113,18 @@ Secondary: arm 4's $\Delta\mathrm{BPB}$ against arm 5 quantifies the true zero-s
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL 2017. — arXiv:1608.05859
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL 2017. — [arXiv:1608.05859](https://arxiv.org/abs/1608.05859) — [DOI](https://doi.org/10.18653/v1/e17-2025)
 - **[Method]** John Hewitt. *Initializing New Word Embeddings for Pretrained Language Models.* Technical report, Stanford, 2021.
-- **[Method]** Benjamin Minixhofer, Fabian Paischer, Navid Rekabsaz. *WECHSEL: Effective Initialization of Subword Embeddings for Cross-lingual Transfer of Monolingual Language Models.* NAACL 2022. — arXiv:2112.06598
-- **[Method]** Konstantin Dobler, Gerard de Melo. *FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models.* EMNLP 2023. — arXiv:2305.14481
-- **[SOTA]** Benjamin Minixhofer, Edoardo Maria Ponti, Ivan Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS 2024. — arXiv:2405.07883
-- **[Empirical]** Atsuki Yamaguchi, Aline Villavicencio, Nikolaos Aletras. *How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?* 2024. — arXiv:2406.11477
-- **[Empirical]** Yiming Cui, Ziqing Yang, Xin Yao. *Efficient and Effective Text Encoding for Chinese LLaMA and Alpaca.* 2023. — arXiv:2304.08177
-- **[Empirical]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — arXiv:2310.08754
-- **[Scaling]** Chaofan Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — arXiv:2407.13623
-- **[Diagnostic]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — arXiv:2405.05417
-- **[Related]** François Remy et al. *Trans-Tokenization and Cross-lingual Vocabulary Transfers: Language Adaptation of LLMs for Low-Resource NLP.* COLM 2024.
+- **[Method]** Benjamin Minixhofer, Fabian Paischer, Navid Rekabsaz. *WECHSEL: Effective Initialization of Subword Embeddings for Cross-lingual Transfer of Monolingual Language Models.* NAACL 2022. — [arXiv:2112.06598](https://arxiv.org/abs/2112.06598) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.293)
+- **[Method]** Konstantin Dobler, Gerard de Melo. *FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models.* EMNLP 2023. — [arXiv:2305.14481](https://arxiv.org/abs/2305.14481) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.829)
+- **[SOTA]** Benjamin Minixhofer, Edoardo Maria Ponti, Ivan Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS 2024. — [arXiv:2405.07883](https://arxiv.org/abs/2405.07883) — [DOI](https://doi.org/10.52202/079017-1484)
+- **[Empirical]** Atsuki Yamaguchi, Aline Villavicencio, Nikolaos Aletras. *How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?* 2024. — [arXiv:2406.11477](https://arxiv.org/abs/2406.11477) — [DOI](https://doi.org/10.1162/coli.a.581)
+- **[Empirical]** Yiming Cui, Ziqing Yang, Xin Yao. *Efficient and Effective Text Encoding for Chinese LLaMA and Alpaca.* 2023. — [arXiv:2304.08177](https://arxiv.org/abs/2304.08177)
+- **[Empirical]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[Scaling]** Chaofan Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[Diagnostic]** Sander Land, Max Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Related]** François Remy et al. *Trans-Tokenization and Cross-lingual Vocabulary Transfers: Language Adaptation of LLMs for Low-Resource NLP.* COLM 2024 — [arXiv:2408.04303](https://arxiv.org/abs/2408.04303)
 
 ## 10. Worked Example
 

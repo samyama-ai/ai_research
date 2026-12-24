@@ -4,10 +4,11 @@ title: "Detecting and Correcting Long-Tail Coverage Gaps"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting and Correcting Long-Tail Coverage Gaps
@@ -105,6 +106,8 @@ A second, compounding obstruction is **cost of the counterfactual**. The only so
 - **Mixture optimization descending to finer groups** — DoReMi-style proxy-model reweighting applied to thousands rather than tens of groups; the open question is variance of the group weights when group counts are small *(frontier — verify)*.
 - **Retrieval as substitute for coverage** — the Mallen et al. result reframed as "do not fix the corpus, fix inference"; unresolved for non-factual gaps (dialect, format, reasoning style).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *DataComp-LM: In search of the next generation of training sets for language models* ([DOI](https://doi.org/10.52202/079017-0455)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does an unsupervised gap detector's ranking predict realized error reduction better than corpus frequency alone?
@@ -122,21 +125,22 @@ Three seeds per arm; nine continued-pretraining runs, ~150 additional GPU-hours 
 
 ## 9. Key References
 
-- **[Foundational]** I. J. Good. *The population frequencies of species and the estimation of population parameters.* Biometrika, 1953.
+- **[Foundational]** I. J. Good. *The population frequencies of species and the estimation of population parameters.* Biometrika, 1953 — [DOI](https://doi.org/10.1093/biomet/40.3-4.237)
 - **[Foundational]** G. Valiant, P. Valiant. *Estimating the unseen: an $n/\log n$-sample estimator for entropy and support size.* STOC 2011; extended in JACM, 2017.
-- **[Foundational]** V. Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC 2020. — arXiv:1906.05271
-- **[Foundational]** V. Feldman, C. Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020. — arXiv:2008.03703
-- **[SOTA]** S. Sagadeeva, M. Boehm. *SliceLine: Fast, Linear-Algebra-based Slice Finding for ML Model Debugging.* SIGMOD 2021.
-- **[SOTA]** Y. Chung, T. Kraska, N. Polyzotis, K. H. Tae, S. E. Whang. *Slice Finder: Automated Data Slicing for Model Validation.* ICDE 2019.
-- **[SOTA]** S. Eyuboglu, M. Varma, K. Saab, J.-B. Delbrouck, C. Lee-Messer, J. Dunnmon, J. Zou, C. Ré. *Domino: Discovering Systematic Errors with Cross-Modal Embeddings.* ICLR 2022.
-- **[SOTA]** G. d'Eon, J. d'Eon, J. R. Wright, K. Leyton-Brown. *The Spotlight: A General Method for Discovering Systematic Errors in Deep Learning Models.* FAccT 2022.
-- **[SOTA]** N. Kandpal, H. Deng, A. Roberts, E. Wallace, C. Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML 2023. — arXiv:2211.08411
-- **[SOTA]** V. Udandarao, A. Prabhu, A. Ghosh, Y. Sharma, P. Torr, A. Bibi, S. Albanie, M. Bethge. *No "Zero-Shot" Without Exponential Data: Pretraining Concept Frequency Determines Multimodal Model Performance.* NeurIPS 2024. — arXiv:2404.04125
-- **[SOTA]** A. Mallen, A. Asai, V. Zhong, R. Das, D. Khashabi, H. Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023.
-- **[SOTA]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. S. Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022.
-- **[SOTA]** S. M. Xie, H. Pham, X. Dong, N. Du, H. Liu, Y. Lu, P. Liang, Q. V. Le, T. Ma, A. W. Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023.
-- **[Survey]** Y. Elazar, A. Bhagia, I. Magnusson, A. Ravichander, D. Schwenk, A. Suhr, P. Walsh, D. Groeneveld, L. Soldaini, S. Singh, H. Hajishirzi, N. A. Smith, J. Dodge. *What's In My Big Data?* ICLR 2024.
+- **[Foundational]** V. Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** V. Feldman, C. Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- **[SOTA]** S. Sagadeeva, M. Boehm. *SliceLine: Fast, Linear-Algebra-based Slice Finding for ML Model Debugging.* SIGMOD 2021 — [DOI](https://doi.org/10.1145/3448016.3457323)
+- **[SOTA]** Y. Chung, T. Kraska, N. Polyzotis, K. H. Tae, S. E. Whang. *Slice Finder: Automated Data Slicing for Model Validation.* ICDE 2019 — [DOI](https://doi.org/10.1109/icde.2019.00139)
+- **[SOTA]** S. Eyuboglu, M. Varma, K. Saab, J.-B. Delbrouck, C. Lee-Messer, J. Dunnmon, J. Zou, C. Ré. *Domino: Discovering Systematic Errors with Cross-Modal Embeddings.* ICLR 2022 — [arXiv:2203.14960](https://arxiv.org/abs/2203.14960)
+- **[SOTA]** G. d'Eon, J. d'Eon, J. R. Wright, K. Leyton-Brown. *The Spotlight: A General Method for Discovering Systematic Errors in Deep Learning Models.* FAccT 2022 — [DOI](https://doi.org/10.1145/3531146.3533240)
+- **[SOTA]** N. Kandpal, H. Deng, A. Roberts, E. Wallace, C. Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML 2023. — [arXiv:2211.08411](https://arxiv.org/abs/2211.08411)
+- **[SOTA]** V. Udandarao, A. Prabhu, A. Ghosh, Y. Sharma, P. Torr, A. Bibi, S. Albanie, M. Bethge. *No "Zero-Shot" Without Exponential Data: Pretraining Concept Frequency Determines Multimodal Model Performance.* NeurIPS 2024. — [arXiv:2404.04125](https://arxiv.org/abs/2404.04125) — [DOI](https://doi.org/10.52202/079017-1973)
+- **[SOTA]** A. Mallen, A. Asai, V. Zhong, R. Das, D. Khashabi, H. Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023 — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[SOTA]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. S. Morcos. *Beyond neural scaling laws: beating power law scaling via data pruning.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-1419)
+- **[SOTA]** S. M. Xie, H. Pham, X. Dong, N. Du, H. Liu, Y. Lu, P. Liang, Q. V. Le, T. Ma, A. W. Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-3059)
+- **[Survey]** Y. Elazar, A. Bhagia, I. Magnusson, A. Ravichander, D. Schwenk, A. Suhr, P. Walsh, D. Groeneveld, L. Soldaini, S. Singh, H. Hajishirzi, N. A. Smith, J. Dodge. *What's In My Big Data?* ICLR 2024 — [arXiv:2310.20707](https://arxiv.org/abs/2310.20707)
 - **[Survey]** S. Longpre, G. Yauney, E. Reif, K. Lee, A. Roberts, B. Zoph, D. Zhou, J. Wei, K. Robinson, D. Mimno, D. Ippolito. *A Pretrainer's Guide to Training Data.* NAACL 2024.
+- **[SOTA]** Jeffrey Ji-Peng Li, Alex Fang, et al.. *DataComp-LM: In search of the next generation of training sets for language models.* 2024. — [DOI](https://doi.org/10.52202/079017-0455)
 
 ## 10. Worked Example
 

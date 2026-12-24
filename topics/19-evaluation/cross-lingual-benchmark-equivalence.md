@@ -4,10 +4,11 @@ title: "Cross-Lingual Benchmark Equivalence After Translation"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Benchmark Equivalence After Translation
@@ -123,21 +124,21 @@ the share of item-difficulty variance introduced by translation relative to nati
 
 ## 9. Key References
 
-- **[Foundational]** William Meredith. *Measurement invariance, factor analysis and factorial invariance.* Psychometrika, 1993.
+- **[Foundational]** William Meredith. *Measurement invariance, factor analysis and factorial invariance.* Psychometrika, 1993 — [DOI](https://doi.org/10.1007/bf02294825)
 - **[Foundational]** Paul W. Holland and Dorothy T. Thayer. *Differential item performance and the Mantel-Haenszel procedure.* In *Test Validity*, Erlbaum, 1988.
-- **[Foundational]** Mikel Artetxe, Gorka Labaka, Eneko Agirre. *Translation Artifacts in Cross-lingual Transfer Learning.* EMNLP, 2020.
-- **[Foundational]** Mike Zhang and Antonio Toral. *The Effect of Translationese in Machine Translation Test Sets.* WMT, 2019.
-- **[Foundational]** Yvette Graham, Barry Haddow, Philipp Koehn. *Translationese in Machine Translation Evaluation.* EMNLP, 2020.
-- **[SOTA]** Lucas Bandarkar et al. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL, 2024.
-- **[SOTA]** Angelika Romanou et al. *INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge.* ICLR, 2025.
-- **[SOTA]** Shivalika Singh et al. *Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation.* Cohere Labs / community, 2024–2025.
-- **[SOTA]** Aryaman Gema et al. *Are We Done with MMLU?* (MMLU-Redux), 2024.
-- **[SOTA]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* Meta AI, 2022. (FLORES-200)
-- **[Survey]** Kabir Ahuja et al. *MEGA: Multilingual Evaluation of Generative AI.* EMNLP, 2023.
-- **[Survey]** Jonathan H. Clark et al. *TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages.* TACL, 2020.
-- **[Survey]** Edoardo Maria Ponti et al. *XCOPA: A Multilingual Dataset for Causal Commonsense Reasoning.* EMNLP, 2020.
-- **[Survey]** Alexis Conneau et al. *XNLI: Evaluating Cross-lingual Sentence Representations.* EMNLP, 2018.
-- **[Survey]** Ricardo Rei et al. *COMET: A Neural Framework for MT Evaluation.* EMNLP, 2020.
+- **[Foundational]** Mikel Artetxe, Gorka Labaka, Eneko Agirre. *Translation Artifacts in Cross-lingual Transfer Learning.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.618)
+- **[Foundational]** Mike Zhang and Antonio Toral. *The Effect of Translationese in Machine Translation Test Sets.* WMT, 2019 — [DOI](https://doi.org/10.18653/v1/w19-5208)
+- **[Foundational]** Yvette Graham, Barry Haddow, Philipp Koehn. *Translationese in Machine Translation Evaluation.* EMNLP, 2020 — [arXiv:1906.09833](https://arxiv.org/abs/1906.09833)
+- **[SOTA]** Lucas Bandarkar et al. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.44)
+- **[SOTA]** Angelika Romanou et al. *INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge.* ICLR, 2025 — [arXiv:2411.19799](https://arxiv.org/abs/2411.19799)
+- **[SOTA]** Shivalika Singh et al. *Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation.* Cohere Labs / community, 2024–2025 — [arXiv:2412.03304](https://arxiv.org/abs/2412.03304)
+- **[SOTA]** Aryaman Gema et al. *Are We Done with MMLU?* (MMLU-Redux), 2024 — [arXiv:2406.04127](https://arxiv.org/abs/2406.04127)
+- **[SOTA]** NLLB Team. *No Language Left Behind: Scaling Human-Centered Machine Translation.* Meta AI, 2022. (FLORES-200) — [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
+- **[Survey]** Kabir Ahuja et al. *MEGA: Multilingual Evaluation of Generative AI.* EMNLP, 2023 — [arXiv:2303.12528](https://arxiv.org/abs/2303.12528)
+- **[Survey]** Jonathan H. Clark et al. *TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages.* TACL, 2020 — [arXiv:2003.05002](https://arxiv.org/abs/2003.05002)
+- **[Survey]** Edoardo Maria Ponti et al. *XCOPA: A Multilingual Dataset for Causal Commonsense Reasoning.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.185)
+- **[Survey]** Alexis Conneau et al. *XNLI: Evaluating Cross-lingual Sentence Representations.* EMNLP, 2018 — [arXiv:1809.05053](https://arxiv.org/abs/1809.05053)
+- **[Survey]** Ricardo Rei et al. *COMET: A Neural Framework for MT Evaluation.* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.213)
 
 ## 10. Worked Example
 

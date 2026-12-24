@@ -4,10 +4,11 @@ title: "Latency-Accuracy Pareto Frontier Characterization"
 topic: 11-inference-and-serving
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latency-Accuracy Pareto Frontier Characterization
@@ -96,6 +97,8 @@ Compute cost is secondary — it makes the sweep expensive, not ill-posed.
 - **Latency-aware test-time compute.** Adaptive reasoning-token budgets and cascades that move along the frontier per request rather than per deployment. *(frontier — verify)*
 - **Prediction rather than search.** Fitting cost models that predict $(L, A)$ for unseen configurations from a few probes; published work covers $L$ well and $A$ almost not at all.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the Pareto ordering of serving configurations survive a change of latency functional and a change of accuracy harness?
@@ -110,19 +113,21 @@ Compute cost is secondary — it makes the sweep expensive, not ill-posed.
 
 ## 9. Key References
 
-- **[Foundational]** Reddi, V. J., Cheng, C., Kanter, D., et al. *MLPerf Inference Benchmark.* ISCA, 2020. — arXiv:1911.02549
+- **[Foundational]** Reddi, V. J., Cheng, C., Kanter, D., et al. *MLPerf Inference Benchmark.* ISCA, 2020. — [arXiv:1911.02549](https://arxiv.org/abs/1911.02549) — [DOI](https://doi.org/10.4230/oasics.parma-ditam.2021.4)
 - **[Foundational]** Yu, G.-I., Jeong, J. S., Kim, G.-W., Kim, S., Chun, B.-G. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[SOTA]** Kwon, W., Li, Z., Zhuang, S., et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** Agrawal, A., Kedia, N., Panwar, A., et al. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
-- **[SOTA]** Leviathan, Y., Kalman, M., Matias, Y. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- **[SOTA]** Chen, C., Borgeaud, S., Irving, G., et al. *Accelerating Large Language Model Decoding with Speculative Sampling.* 2023. — arXiv:2302.01318
-- **[SOTA]** Dettmers, T., Zettlemoyer, L. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** Pope, R., Douglas, S., Chowdhery, A., et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — arXiv:2211.05102
-- **[SOTA]** Zheng, L., Yin, L., Xie, Z., et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024.
+- **[SOTA]** Kwon, W., Li, Z., Zhuang, S., et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** Agrawal, A., Kedia, N., Panwar, A., et al. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[SOTA]** Leviathan, Y., Kalman, M., Matias, Y. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[SOTA]** Chen, C., Borgeaud, S., Irving, G., et al. *Accelerating Large Language Model Decoding with Speculative Sampling.* 2023. — [arXiv:2302.01318](https://arxiv.org/abs/2302.01318)
+- **[SOTA]** Dettmers, T., Zettlemoyer, L. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Pope, R., Douglas, S., Chowdhery, A., et al. *Efficiently Scaling Transformer Inference.* MLSys, 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[SOTA]** Zheng, L., Yin, L., Xie, Z., et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2000)
 - **[Methodology]** Agrawal, A., Kedia, N., Mohan, J., et al. *Metron: Holistic Performance Evaluation Framework for LLM Inference Systems.* 2024. (identifier omitted — verify before citing)
-- **[Methodology]** Dubois, Y., Galambosi, B., Liang, P., Hashimoto, T. B. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — arXiv:2404.04475
-- **[Related]** Snell, C., Lee, J., Xu, K., Kumar, A. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[Survey]** Miao, X., Oliaro, G., Zhang, Z., et al. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithm to System.* 2023. — arXiv:2312.15234
+- **[Methodology]** Dubois, Y., Galambosi, B., Liang, P., Hashimoto, T. B. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[Related]** Snell, C., Lee, J., Xu, K., Kumar, A. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Survey]** Miao, X., Oliaro, G., Zhang, Z., et al. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithm to System.* 2023. — [arXiv:2312.15234](https://arxiv.org/abs/2312.15234) — [DOI](https://doi.org/10.1145/3754448)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

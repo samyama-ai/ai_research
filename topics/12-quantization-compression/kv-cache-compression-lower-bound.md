@@ -4,10 +4,11 @@ title: "KV Cache Compression Information-Theoretic Lower Bound"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KV Cache Compression Information-Theoretic Lower Bound
@@ -96,6 +97,8 @@ Compute cost is secondary but real: sweeping rate against distortion at 70B/128K
 - **Query-aware and multi-turn-safe compression.** DuoAttention (Xiao et al., ICLR 2025), Quest (Tang et al., ICML 2024), and the KV-Press ecosystem (NVIDIA) target the reusability failure that SCBench exposed.
 - **Adversarial evaluation.** RULER, ∞Bench, and SCBench successors are converging on retrieval-hard suites; this is the fastest path to making the measurement well defined.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how far is the best deployed KV compressor from the best *achievable* rate at fixed distortion?
@@ -109,19 +112,20 @@ Cost estimate: ~600 A100-hours.
 
 ## 9. Key References
 
-- **[Foundational]** Kremer, Nisan, Ron. *On randomized one-round communication complexity.* STOC, 1995.
-- **[Foundational]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- **[Foundational]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023.
+- **[Foundational]** Kremer, Nisan, Ron. *On randomized one-round communication complexity.* STOC, 1995 — [DOI](https://doi.org/10.1145/225058.225277)
+- **[Foundational]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Foundational]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
 - **[Theory]** Nagle, Girish, Bondaschi, Gastpar, Makkuva, Kim. *Fundamental Limits of Prompt Compression: A Rate-Distortion Framework.* NeurIPS, 2024.
-- **[Theory]** Duman Keles, Wijewardena, Hegde. *On the Computational Complexity of Self-Attention.* ALT, 2023.
+- **[Theory]** Duman Keles, Wijewardena, Hegde. *On the Computational Complexity of Self-Attention.* ALT, 2023 — [arXiv:2209.04881](https://arxiv.org/abs/2209.04881)
 - **[Theory]** Zandieh, Han, Mirfakhraei, Karbasi. *SubGen: Token Generation in Sublinear Memory.* 2024.
 - **[SOTA]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML, 2024.
-- **[SOTA]** Hooper, Kim, Mohammadzadeh, Mahoney, Shao, Keutzer, Gholami. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* NeurIPS, 2024.
-- **[SOTA]** Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023.
-- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024.
-- **[Evaluation]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024.
-- **[Evaluation]** Yuan, Liu, Zhong, Chen, Ling, Guo, Zhang, Chen, Hu, et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* EMNLP Findings, 2024.
-- **[Survey]** Li, Jiang, Zhang, Qiu, et al. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods.* ICLR, 2025.
+- **[SOTA]** Hooper, Kim, Mohammadzadeh, Mahoney, Shao, Keutzer, Gholami. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0040)
+- **[SOTA]** Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1506)
+- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024 — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Evaluation]** Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024 — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Yuan, Liu, Zhong, Chen, Ling, Guo, Zhang, Chen, Hu, et al. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* EMNLP Findings, 2024 — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Survey]** Li, Jiang, Zhang, Qiu, et al. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods.* ICLR, 2025 — [arXiv:2412.10319](https://arxiv.org/abs/2412.10319)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

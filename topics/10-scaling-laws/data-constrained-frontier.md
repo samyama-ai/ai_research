@@ -4,10 +4,11 @@ title: "Data-Constrained Frontier Beyond Web Text"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data-Constrained Frontier Beyond Web Text
@@ -100,6 +101,8 @@ Three named obstructions.
 - **Token-value weighting.** Selective loss on high-value tokens (Rho-1-style) as a way to raise $k$ without new data.
 - **RL and inference compute as data substitutes.** The claim that verifier-scored self-generated trajectories break the data constraint in verifiable domains (math, code) is now the main frontier argument *(frontier — verify)*; there is no published scaling law relating verifier-filtered synthetic tokens to $U_D$.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Penedo et al. (2024) on *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale* ([DOI](https://doi.org/10.52202/079017-0970)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is repetition or matched-compute synthetic augmentation the better use of a fixed unique corpus, and does $R_D^{*} \approx 15$ hold one order of magnitude up?
@@ -112,21 +115,23 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[SOTA]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** Villalobos, Ho, Sevilla, et al. *Will We Run Out of Data? Limits of LLM Scaling Based on Human-Generated Data.* ICML 2024. — arXiv:2211.04325
-- **[Empirical]** Hernandez, Brown, Conerly, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* 2022. — arXiv:2205.10487
-- **[Empirical]** Xue, Fu, Zheng, et al. *To Repeat or Not To Repeat: Insights from Scaling LLM under Token-Crisis.* NeurIPS 2023. — arXiv:2305.13230
-- **[Theory]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — arXiv:2402.07043
-- **[Theory]** Gerstgrasser, Schaeffer, Dey, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[Empirical]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Method]** Sorscher, Geirhos, Shekhar, Ganguli, Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — arXiv:2206.14486
-- **[Method]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR 2024. — arXiv:2404.07177
-- **[Benchmark]** Li, Fang, Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* NeurIPS 2024 Datasets & Benchmarks. — arXiv:2406.11794
-- **[Empirical]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* 2024. — arXiv:2403.08540
-- **[Empirical]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Claimed]** Gunasekar, Zhang, Aneja, et al. *Textbooks Are All You Need.* 2023. — arXiv:2306.11644
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Villalobos, Ho, Sevilla, et al. *Will We Run Out of Data? Limits of LLM Scaling Based on Human-Generated Data.* ICML 2024. — [arXiv:2211.04325](https://arxiv.org/abs/2211.04325)
+- **[Empirical]** Hernandez, Brown, Conerly, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* 2022. — [arXiv:2205.10487](https://arxiv.org/abs/2205.10487)
+- **[Empirical]** Xue, Fu, Zheng, et al. *To Repeat or Not To Repeat: Insights from Scaling LLM under Token-Crisis.* NeurIPS 2023. — [arXiv:2305.13230](https://arxiv.org/abs/2305.13230) — [DOI](https://doi.org/10.52202/075280-2590)
+- **[Theory]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[Theory]** Gerstgrasser, Schaeffer, Dey, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Empirical]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Method]** Sorscher, Geirhos, Shekhar, Ganguli, Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Method]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR 2024. — [arXiv:2404.07177](https://arxiv.org/abs/2404.07177) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[Benchmark]** Li, Fang, Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* NeurIPS 2024 Datasets & Benchmarks. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[Empirical]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* 2024. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[Empirical]** Allen-Zhu, Li. *Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Claimed]** Gunasekar, Zhang, Aneja, et al. *Textbooks Are All You Need.* 2023. — [arXiv:2306.11644](https://arxiv.org/abs/2306.11644)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, et al.. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* 2024. — [DOI](https://doi.org/10.52202/079017-0970)
 
 ## 10. Worked Example
 

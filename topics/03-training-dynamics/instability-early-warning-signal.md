@@ -4,10 +4,11 @@ title: "Training Instability Early Warning Signal"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Training Instability Early Warning Signal
@@ -112,6 +113,8 @@ A spike starts at $\tau$ if $z_\tau > \kappa$ (commonly $\kappa \in [5,10]$) and
 - **Dynamical-systems EWS imported into ML** — critical-slowing-down statistics (Scheffer et al., *Nature* 2009) applied to loss residuals. Exploratory; no published production validation.
 - **Telemetry infrastructure** — open logging of per-step norms and activation statistics in OLMo-family releases (AI2). The most likely source of a public benchmark.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Twelve runs at 1.4B parameters, 30B tokens each (Chinchilla-ish, roughly $2\times10^4$ H100-hours total). Deliberately spike-rich: set peak LR at $0.9\times$ the empirically measured divergence LR, no qk-LayerNorm, no z-loss. Vary only seed (×4) and data order (×3). Log per step: $\ell_t$, $\rho_t$, $u_t$, per-layer $A^{(\ell)}_t$, $Z_t$, attention entropy, activation kurtosis. Sample $\lambda_{\max}$ every 500 steps. **No interventions** — let every spike run to completion or divergence.
@@ -126,18 +129,19 @@ Cost of the answer: about $10^4$–$10^5$ GPU-hours. Cost of one unpredicted div
 
 ## 9. Key References
 
-- **[Foundational]** Jeremy Cohen, Simran Kaur, Yuanzhi Li, J. Zico Kolter, Ameet Talwalkar. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — arXiv:2103.00065
-- **[Foundational]** Justin Gilmer, Behrooz Ghorbani, Ankush Garg, Sneha Kudugunta, Behnam Neyshabur, David Cardoze, George Dahl, Zachary Nado, Orhan Firat. *A Loss Curvature Perspective on Training Instability in Deep Learning.* ICLR, 2022. — arXiv:2110.04369
-- **[SOTA]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[SOTA]** Shuangfei Zhai, Tatiana Likhomanenko, Eric Littwin, Dan Busbridge, Jason Ramapuram, Yizhe Zhang, Jiatao Gu, Josh Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — arXiv:2303.06296
-- **[Empirical]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — arXiv:2204.02311
-- **[Empirical]** Susan Zhang et al. *OPT: Open Pre-trained Transformer Language Models.* 2022 (includes the training logbook). — arXiv:2205.01068
-- **[Theory]** Igor Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — arXiv:2304.09871
-- **[Method]** Sho Takase, Shun Kiyono, Sosuke Kobayashi, Jun Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* 2023. — arXiv:2312.16903
-- **[Method]** Mostafa Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — arXiv:2302.05442
-- **[Method]** Greg Yang, Edward J. Hu, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* 2022. — arXiv:2203.03466
-- **[Adjacent]** Marten Scheffer et al. *Early-warning signals for critical transitions.* Nature 461, 2009.
-- **[Empirical]** Bobby He, James Martens, et al. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS, 2024.
+- **[Foundational]** Jeremy Cohen, Simran Kaur, Yuanzhi Li, J. Zico Kolter, Ameet Talwalkar. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — [arXiv:2103.00065](https://arxiv.org/abs/2103.00065)
+- **[Foundational]** Justin Gilmer, Behrooz Ghorbani, Ankush Garg, Sneha Kudugunta, Behnam Neyshabur, David Cardoze, George Dahl, Zachary Nado, Orhan Firat. *A Loss Curvature Perspective on Training Instability in Deep Learning.* ICLR, 2022. — [arXiv:2110.04369](https://arxiv.org/abs/2110.04369)
+- **[SOTA]** Mitchell Wortsman, Peter J. Liu, Lechao Xiao, Katie Everett, Alex Alemi, Ben Adlam, John D. Co-Reyes, Izzeddin Gur, Abhishek Kumar, Roman Novak, Jeffrey Pennington, Jascha Sohl-Dickstein, Kelvin Xu, Jaehoon Lee, Justin Gilmer, Simon Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Shuangfei Zhai, Tatiana Likhomanenko, Eric Littwin, Dan Busbridge, Jason Ramapuram, Yizhe Zhang, Jiatao Gu, Josh Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Empirical]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[Empirical]** Susan Zhang et al. *OPT: Open Pre-trained Transformer Language Models.* 2022 (includes the training logbook). — [arXiv:2205.01068](https://arxiv.org/abs/2205.01068) — [DOI](https://doi.org/10.4230/oasics.slate.2022.19)
+- **[Theory]** Igor Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- **[Method]** Sho Takase, Shun Kiyono, Sosuke Kobayashi, Jun Suzuki. *Spike No More: Stabilizing the Pre-training of Large Language Models.* 2023. — [arXiv:2312.16903](https://arxiv.org/abs/2312.16903)
+- **[Method]** Mostafa Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — [arXiv:2302.05442](https://arxiv.org/abs/2302.05442)
+- **[Method]** Greg Yang, Edward J. Hu, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* 2022. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Adjacent]** Marten Scheffer et al. *Early-warning signals for critical transitions.* Nature 461, 2009 — [DOI](https://doi.org/10.1038/nature08227)
+- **[Empirical]** Bobby He, James Martens, et al. *Understanding and Minimising Outlier Features in Transformer Training.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2664)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

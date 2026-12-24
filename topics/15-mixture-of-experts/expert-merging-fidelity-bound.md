@@ -4,10 +4,11 @@ title: "Expert Merging Fidelity Bound"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expert Merging Fidelity Bound
@@ -106,6 +107,8 @@ Compute is a secondary cost, not the binding one: the decisive experiment is a f
 - **Activation-statistics repair** — extending REPAIR-style renormalisation to merged experts, where the merged expert's output variance is systematically lower than any constituent's. Little published for MoE specifically. *(frontier — verify)*
 - **Fine-grained-expert redundancy** — with 256 experts, how much is genuinely distinct? Open, and the natural setting for a fidelity bound.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does layer-local deviation $\delta_\ell$ predict end-task fidelity loss $\Delta$ well enough to serve as a bound surrogate?
@@ -118,20 +121,21 @@ Compute is a secondary cost, not the binding one: the decisive experiment is a f
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Pingzhi Li, Zhenyu Zhang, Prateek Yadav, Yi-Lin Sung, Yu Cheng, Mohit Bansal, Tianlong Chen. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR, 2024. — arXiv:2310.01334
-- **[SOTA]** Xudong Lu, Qi Liu, Yuhui Xu, Aojun Zhou, Siyuan Huang, Bo Zhang, Junchi Yan, Hongsheng Li. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL, 2024. — arXiv:2402.14800
-- **[Theory]** Rahim Entezari, Hanie Sedghi, Olga Saukh, Behnam Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR, 2022. — arXiv:2110.06296
-- **[Theory]** Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — arXiv:2209.04836
-- **[Mechanism]** Keller Jordan, Hanie Sedghi, Olga Saukh, Rahim Entezari, Behnam Neyshabur. *REPAIR: REnormalizing Permuted Activations for Interpolation Repair.* ICLR, 2023. — arXiv:2211.08403
-- **[Method]** Prateek Yadav, Derek Tam, Leshem Choshen, Colin Raffel, Mohit Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS, 2023. — arXiv:2306.01708
-- **[Method]** Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, Ali Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
-- **[Method]** Michael Matena, Colin Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS, 2022. — arXiv:2111.09832
-- **[Method]** Mohammed Muqeeth, Haokun Liu, Colin Raffel. *Soft Merging of Experts with Adaptive Routing.* TMLR, 2024. — arXiv:2306.03745
-- **[Scale]** Prateek Yadav, Tu Vu, Jonathan Lai, Alexandra Chronopoulou, Manaal Faruqui, Mohit Bansal, Tsendsuren Munkhdalai. *What Matters for Model Merging at Scale?* 2024. — arXiv:2410.03617
-- **[Systems]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
+- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Pingzhi Li, Zhenyu Zhang, Prateek Yadav, Yi-Lin Sung, Yu Cheng, Mohit Bansal, Tianlong Chen. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR, 2024. — [arXiv:2310.01334](https://arxiv.org/abs/2310.01334)
+- **[SOTA]** Xudong Lu, Qi Liu, Yuhui Xu, Aojun Zhou, Siyuan Huang, Bo Zhang, Junchi Yan, Hongsheng Li. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL, 2024. — [arXiv:2402.14800](https://arxiv.org/abs/2402.14800)
+- **[Theory]** Rahim Entezari, Hanie Sedghi, Olga Saukh, Behnam Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR, 2022. — [arXiv:2110.06296](https://arxiv.org/abs/2110.06296)
+- **[Theory]** Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Mechanism]** Keller Jordan, Hanie Sedghi, Olga Saukh, Rahim Entezari, Behnam Neyshabur. *REPAIR: REnormalizing Permuted Activations for Interpolation Repair.* ICLR, 2023. — [arXiv:2211.08403](https://arxiv.org/abs/2211.08403)
+- **[Method]** Prateek Yadav, Derek Tam, Leshem Choshen, Colin Raffel, Mohit Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS, 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[Method]** Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, Ali Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[Method]** Michael Matena, Colin Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS, 2022. — [arXiv:2111.09832](https://arxiv.org/abs/2111.09832) — [DOI](https://doi.org/10.52202/068431-1287)
+- **[Method]** Mohammed Muqeeth, Haokun Liu, Colin Raffel. *Soft Merging of Experts with Adaptive Routing.* TMLR, 2024. — [arXiv:2306.03745](https://arxiv.org/abs/2306.03745)
+- **[Scale]** Prateek Yadav, Tu Vu, Jonathan Lai, Alexandra Chronopoulou, Manaal Faruqui, Mohit Bansal, Tsendsuren Munkhdalai. *What Matters for Model Merging at Scale?* 2024. — [arXiv:2410.03617](https://arxiv.org/abs/2410.03617)
+- **[Systems]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Systems]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

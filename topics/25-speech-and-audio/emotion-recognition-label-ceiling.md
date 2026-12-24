@@ -4,10 +4,11 @@ title: "Emotion Recognition Label Reliability Ceiling"
 topic: 25-speech-and-audio
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Emotion Recognition Label Reliability Ceiling
@@ -104,17 +105,17 @@ The gap between $\widehat{\mathcal{C}}_{\text{acc}}(5)$ and $\widehat{\mathcal{C
 
 ## 9. Key References
 
-- **[Foundational]** Busso, Bulut, Lee, Kazemzadeh, Mower, Kim, Chang, Lee, Narayanan. *IEMOCAP: Interactive Emotional Dyadic Motion Capture Database.* Language Resources and Evaluation, 2008.
-- **[Foundational]** Dawid, Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society, Series C, 1979.
-- **[Foundational]** Barrett, Adolphs, Martinez, Pollak. *Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements.* Psychological Science in the Public Interest, 2019.
-- **[Dataset]** Lotfian, Busso. *Building Naturalistic Emotionally Balanced Speech Corpus by Retrieving Emotional Speech from Existing Podcast Recordings.* IEEE Transactions on Affective Computing, 2019.
-- **[SOTA]** Wagner, Triantafyllopoulos, Wierstorf, Schmitt, Burkhardt, Eyben, Schuller. *Dawn of the Transformer Era in Speech Emotion Recognition: Closing the Valence Gap.* IEEE TPAMI, 2023.
-- **[SOTA/Benchmark]** Goncalves, Naini, Upadhyay, Busso et al. *The Odyssey 2024 Speech Emotion Recognition Challenge: Dataset, Baseline Framework, and Results.* Odyssey, 2024.
-- **[Method]** Ando, Kobashikawa, Kamiyama, Masumura, Ijima, Aono. *Soft-Target Training with Ambiguous Emotional Utterances for DNN-Based Speech Emotion Classification.* ICASSP, 2018.
-- **[Method]** Peterson, Battleday, Griffiths, Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019.
-- **[Survey]** Uma, Fornaciari, Hovy, Paun, Plank, Poesio. *Learning from Disagreement: A Survey.* Journal of Artificial Intelligence Research, 2021.
-- **[Position]** Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022.
-- **[Construct]** Cowen, Elfenbein, Laukka, Keltner. *Mapping 24 Emotions Conveyed by Brief Human Vocalization.* American Psychologist, 2019.
+- **[Foundational]** Busso, Bulut, Lee, Kazemzadeh, Mower, Kim, Chang, Lee, Narayanan. *IEMOCAP: Interactive Emotional Dyadic Motion Capture Database.* Language Resources and Evaluation, 2008 — [DOI](https://doi.org/10.1007/s10579-008-9076-6)
+- **[Foundational]** Dawid, Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society, Series C, 1979 — [DOI](https://doi.org/10.2307/2346806)
+- **[Foundational]** Barrett, Adolphs, Martinez, Pollak. *Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements.* Psychological Science in the Public Interest, 2019 — [DOI](https://doi.org/10.1177/1529100619832930)
+- **[Dataset]** Lotfian, Busso. *Building Naturalistic Emotionally Balanced Speech Corpus by Retrieving Emotional Speech from Existing Podcast Recordings.* IEEE Transactions on Affective Computing, 2019 — [DOI](https://doi.org/10.1109/taffc.2017.2736999)
+- **[SOTA]** Wagner, Triantafyllopoulos, Wierstorf, Schmitt, Burkhardt, Eyben, Schuller. *Dawn of the Transformer Era in Speech Emotion Recognition: Closing the Valence Gap.* IEEE TPAMI, 2023 — [DOI](https://doi.org/10.1109/tpami.2023.3263585)
+- **[SOTA/Benchmark]** Goncalves, Naini, Upadhyay, Busso et al. *The Odyssey 2024 Speech Emotion Recognition Challenge: Dataset, Baseline Framework, and Results.* Odyssey, 2024 — [DOI](https://doi.org/10.21437/odyssey.2024-35)
+- **[Method]** Ando, Kobashikawa, Kamiyama, Masumura, Ijima, Aono. *Soft-Target Training with Ambiguous Emotional Utterances for DNN-Based Speech Emotion Classification.* ICASSP, 2018 — [DOI](https://doi.org/10.1109/icassp.2018.8461299)
+- **[Method]** Peterson, Battleday, Griffiths, Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV, 2019 — [DOI](https://doi.org/10.1109/iccv.2019.00971)
+- **[Survey]** Uma, Fornaciari, Hovy, Paun, Plank, Poesio. *Learning from Disagreement: A Survey.* Journal of Artificial Intelligence Research, 2021 — [DOI](https://doi.org/10.1613/jair.1.12752)
+- **[Position]** Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.731)
+- **[Construct]** Cowen, Elfenbein, Laukka, Keltner. *Mapping 24 Emotions Conveyed by Brief Human Vocalization.* American Psychologist, 2019 — [DOI](https://doi.org/10.1037/amp0000399)
 
 ## 10. Worked Example
 

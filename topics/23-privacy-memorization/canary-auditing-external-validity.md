@@ -4,10 +4,11 @@ title: "Canary-Based Auditing Validity for Natural Data"
 topic: 23-privacy-memorization
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Canary-Based Auditing Validity for Natural Data
@@ -103,6 +104,8 @@ Second obstruction: **near-duplicates break the counterfactual.** If $x$ has a p
 - **Realistic canaries.** "Phishing" canaries (Panda et al., ICLR 2024) and structured PII templates; open question whether these are calibrated or merely stronger.
 - **Counterfactual and influence-based memorization at scale.** Attempts to approximate leave-one-out with influence functions or training-run checkpointing rather than retraining. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Zhang et al. (2024) on *RAFT: Adapting Language Model to Domain Specific RAG* ([DOI](https://doi.org/10.52202/087200-0283)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is $\Delta_\alpha(S) \ge 1$ for natural sensitive text?
@@ -114,20 +117,22 @@ Second obstruction: **near-duplicates break the counterfactual.** If $x$ has a p
 
 ## 9. Key References
 
-- **[Foundational]** N. Carlini, C. Liu, Ú. Erlingsson, J. Kos, D. Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — arXiv:1802.08232
-- **[Foundational]** R. Shokri, M. Stronati, C. Song, V. Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — arXiv:1610.05820
-- **[SOTA]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[SOTA]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[SOTA]** M. Nasr, J. Hayes, T. Steinke, B. Balle, F. Tramèr, M. Jagielski, N. Carlini, A. Terzis. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security, 2023. — arXiv:2302.07956
-- **[Key evidence]** M. Aerni, J. Zhang, F. Tramèr. *Evaluations of Machine Learning Privacy Defenses are Misleading.* ACM CCS, 2024. — arXiv:2404.17399
-- **[Key evidence]** M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Key evidence]** D. Das, J. Zhang, F. Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — arXiv:2406.16201
-- **[Scaling]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Scaling]** N. Kandpal, E. Wallace, C. Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- **[Definition]** C. Zhang, D. Ippolito, K. Lee, M. Jagielski, F. Tramèr, N. Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — arXiv:2112.12938
-- **[Attack]** A. Panda, C. A. Choquette-Choo, Z. Zhang, Y. Yang, P. Mittal. *Teach LLMs to Phish: Stealing Private Information from Language Models.* ICLR, 2024. — arXiv:2403.00871
-- **[Survey]** M. Meeus, I. Shilov, S. Jain, M. Faysse, M. Rei, Y.-A. de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML, 2025. — arXiv:2406.17975
-- **[Extraction]** M. Nasr, N. Carlini, J. Hayase, M. Jagielski, A. F. Cooper, D. Ippolito, C. A. Choquette-Choo, E. Wallace, F. Tramèr, K. Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
+- **[Foundational]** N. Carlini, C. Liu, Ú. Erlingsson, J. Kos, D. Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — [arXiv:1802.08232](https://arxiv.org/abs/1802.08232)
+- **[Foundational]** R. Shokri, M. Stronati, C. Song, V. Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — [arXiv:1610.05820](https://arxiv.org/abs/1610.05820)
+- **[SOTA]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[SOTA]** M. Nasr, J. Hayes, T. Steinke, B. Balle, F. Tramèr, M. Jagielski, N. Carlini, A. Terzis. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security, 2023. — [arXiv:2302.07956](https://arxiv.org/abs/2302.07956)
+- **[Key evidence]** M. Aerni, J. Zhang, F. Tramèr. *Evaluations of Machine Learning Privacy Defenses are Misleading.* ACM CCS, 2024. — [arXiv:2404.17399](https://arxiv.org/abs/2404.17399) — [DOI](https://doi.org/10.1145/3658644.3690194)
+- **[Key evidence]** M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Key evidence]** D. Das, J. Zhang, F. Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — [arXiv:2406.16201](https://arxiv.org/abs/2406.16201) — [DOI](https://doi.org/10.1109/spw67851.2025.00016)
+- **[Scaling]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Scaling]** N. Kandpal, E. Wallace, C. Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Definition]** C. Zhang, D. Ippolito, K. Lee, M. Jagielski, F. Tramèr, N. Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — [arXiv:2112.12938](https://arxiv.org/abs/2112.12938) — [DOI](https://doi.org/10.52202/075280-1708)
+- **[Attack]** A. Panda, C. A. Choquette-Choo, Z. Zhang, Y. Yang, P. Mittal. *Teach LLMs to Phish: Stealing Private Information from Language Models.* ICLR, 2024. — [arXiv:2403.00871](https://arxiv.org/abs/2403.00871)
+- **[Survey]** M. Meeus, I. Shilov, S. Jain, M. Faysse, M. Rei, Y.-A. de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML, 2025. — [arXiv:2406.17975](https://arxiv.org/abs/2406.17975) — [DOI](https://doi.org/10.1109/satml64287.2025.00028)
+- **[Extraction]** M. Nasr, N. Carlini, J. Hayase, M. Jagielski, A. F. Cooper, D. Ippolito, C. A. Choquette-Choo, E. Wallace, F. Tramèr, K. Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Tianjun Zhang, Shishir G. Patil, et al.. *RAFT: Adapting Language Model to Domain Specific RAG.* 2024. — [DOI](https://doi.org/10.52202/087200-0283)
 
 ## 10. Worked Example
 

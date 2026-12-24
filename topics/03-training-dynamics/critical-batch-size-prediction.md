@@ -4,10 +4,11 @@ title: "Critical Batch Size Prediction"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Batch Size Prediction
@@ -93,6 +94,8 @@ Finally, the standard evaluation does not measure the named quantity: papers rep
 - **Preconditioner-aware noise scales.** Second-order and Shampoo/SOAP-adjacent work asks whether $B_{\mathrm{crit}}$ moves right under better preconditioning; small-scale results say yes, frontier-scale confirmation absent. *(frontier — verify)*
 - **Systems-side pressure.** Frontier runs use batches of $10^7$–$10^8$ tokens with batch-size ramps; whether the ramp schedule is near-optimal or merely convenient is undocumented publicly. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a CBS law fitted at $10^{19}$–$10^{20}$ FLOPs predict the measured knee at $10^{22}$ FLOPs to within 2×?
@@ -107,16 +110,17 @@ Finally, the standard evaluation does not measure the named quantity: papers rep
 
 ## 9. Key References
 
-- **[Foundational]** Sam McCandlish, Jared Kaplan, Dario Amodei, et al. *An Empirical Model of Large-Batch Training.* arXiv preprint, 2018. — arXiv:1812.06162
-- **[Foundational]** Christopher J. Shallue, Jaehoon Lee, Joseph Antognini, Jascha Sohl-Dickstein, Roy Frostig, George E. Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
-- **[Foundational]** Priya Goyal, Piotr Dollár, Ross Girshick, et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* arXiv preprint, 2017. — arXiv:1706.02677
-- **[Foundational]** Samuel L. Smith, Pieter-Jan Kindermans, Chris Ying, Quoc V. Le. *Don't Decay the Learning Rate, Increase the Batch Size.* ICLR 2018. — arXiv:1711.00489
-- **[SOTA]** Hanlin Zhang, Depen Morwani, Nikhil Vyas, David Brandfonbrener, Sham Kakade, et al. *How Does Critical Batch Size Scale in Pre-training?* ICLR 2025. — arXiv:2410.21676
-- **[SOTA]** Shane Bergsma, Nolan Dey, Gurpreet Gosal, Gavia Gray, Daria Soboleva, Joel Hestness. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025.
-- **[SOTA]** Guodong Zhang, Lala Li, Zachary Nado, James Martens, et al. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS 2019. — arXiv:1907.04164
-- **[Context]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* arXiv preprint, 2020. — arXiv:2001.08361
-- **[Context]** DeepSeek-AI. *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — arXiv:2401.02954
-- **[Context]** Greg Yang, Edward J. Hu, Igor Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — arXiv:2203.03466
+- **[Foundational]** Sam McCandlish, Jared Kaplan, Dario Amodei, et al. *An Empirical Model of Large-Batch Training.* arXiv preprint, 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Foundational]** Christopher J. Shallue, Jaehoon Lee, Joseph Antognini, Jascha Sohl-Dickstein, Roy Frostig, George E. Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[Foundational]** Priya Goyal, Piotr Dollár, Ross Girshick, et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* arXiv preprint, 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
+- **[Foundational]** Samuel L. Smith, Pieter-Jan Kindermans, Chris Ying, Quoc V. Le. *Don't Decay the Learning Rate, Increase the Batch Size.* ICLR 2018. — [arXiv:1711.00489](https://arxiv.org/abs/1711.00489)
+- **[SOTA]** Hanlin Zhang, Depen Morwani, Nikhil Vyas, David Brandfonbrener, Sham Kakade, et al. *How Does Critical Batch Size Scale in Pre-training?* ICLR 2025. — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[SOTA]** Shane Bergsma, Nolan Dey, Gurpreet Gosal, Gavia Gray, Daria Soboleva, Joel Hestness. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025 — [DOI](https://doi.org/10.52202/085713-4171)
+- **[SOTA]** Guodong Zhang, Lala Li, Zachary Nado, James Martens, et al. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS 2019. — [arXiv:1907.04164](https://arxiv.org/abs/1907.04164)
+- **[Context]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* arXiv preprint, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Context]** DeepSeek-AI. *DeepSeek LLM: Scaling Open-Source Language Models with Longtermism.* 2024. — [arXiv:2401.02954](https://arxiv.org/abs/2401.02954)
+- **[Context]** Greg Yang, Edward J. Hu, Igor Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

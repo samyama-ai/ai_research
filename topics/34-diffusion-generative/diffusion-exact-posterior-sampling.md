@@ -4,10 +4,11 @@ title: "Inverse Problem Solving With Exact Posterior Sampling"
 topic: 34-diffusion-generative
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inverse Problem Solving With Exact Posterior Sampling
@@ -100,18 +101,18 @@ Two obstructions, both specific.
 
 ## 9. Key References
 
-- **[Foundational]** Y. Song, J. Sohl-Dickstein, D. P. Kingma, A. Kumar, S. Ermon, B. Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — arXiv:2011.13456
-- **[Foundational]** B. Kawar, M. Elad, S. Ermon, J. Song. *Denoising Diffusion Restoration Models.* NeurIPS, 2022. — arXiv:2201.11793
-- **[SOTA-heuristic]** H. Chung, J. Kim, M. T. McCann, M. L. Klasky, J. C. Ye. *Diffusion Posterior Sampling for General Noisy Inverse Problems.* ICLR, 2023. — arXiv:2209.14687
+- **[Foundational]** Y. Song, J. Sohl-Dickstein, D. P. Kingma, A. Kumar, S. Ermon, B. Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[Foundational]** B. Kawar, M. Elad, S. Ermon, J. Song. *Denoising Diffusion Restoration Models.* NeurIPS, 2022. — [arXiv:2201.11793](https://arxiv.org/abs/2201.11793) — [DOI](https://doi.org/10.52202/068431-1714)
+- **[SOTA-heuristic]** H. Chung, J. Kim, M. T. McCann, M. L. Klasky, J. C. Ye. *Diffusion Posterior Sampling for General Noisy Inverse Problems.* ICLR, 2023. — [arXiv:2209.14687](https://arxiv.org/abs/2209.14687)
 - **[SOTA-heuristic]** J. Song, A. Vahdat, M. Mardani, J. Kautz. *Pseudoinverse-Guided Diffusion Models for Inverse Problems.* ICLR, 2023.
-- **[SOTA-exact]** L. Wu, B. L. Trippe, C. A. Naesseth, D. M. Blei, J. P. Cunningham. *Practical and Asymptotically Exact Conditional Sampling in Diffusion Models.* NeurIPS, 2023. — arXiv:2306.17775
-- **[SOTA-exact]** G. Cardoso, Y. J. El Idrissi, S. Le Corff, E. Moulines. *Monte Carlo Guided Diffusion for Bayesian Linear Inverse Problems.* ICLR, 2024. — arXiv:2308.07983
+- **[SOTA-exact]** L. Wu, B. L. Trippe, C. A. Naesseth, D. M. Blei, J. P. Cunningham. *Practical and Asymptotically Exact Conditional Sampling in Diffusion Models.* NeurIPS, 2023. — [arXiv:2306.17775](https://arxiv.org/abs/2306.17775) — [DOI](https://doi.org/10.52202/075280-1363)
+- **[SOTA-exact]** G. Cardoso, Y. J. El Idrissi, S. Le Corff, E. Moulines. *Monte Carlo Guided Diffusion for Bayesian Linear Inverse Problems.* ICLR, 2024. — [arXiv:2308.07983](https://arxiv.org/abs/2308.07983)
 - **[SOTA-exact]** Z. Dou, Y. Song. *Diffusion Posterior Sampling for Linear Inverse Problem Solving: A Filtering Perspective.* ICLR, 2024.
-- **[Hardness]** S. Gupta, A. Jalal, A. Parulekar, E. Price, Z. Xun. *Diffusion Posterior Sampling is Computationally Intractable.* ICML, 2024. — arXiv:2402.12727
-- **[Theory]** S. Chen, S. Chewi, J. Li, Y. Li, A. Salim, A. R. Zhang. *Sampling is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023. — arXiv:2209.11215
-- **[Theory]** X. Xu, Y. Chi. *Provably Robust Score-Based Diffusion Posterior Sampling for Plug-and-Play Image Reconstruction.* NeurIPS, 2024. — arXiv:2403.17042
-- **[Theory]** Y. Sun, Z. Wu, Y. Chen, B. T. Feng, K. L. Bouman. *Provable Probabilistic Imaging Using Score-Based Generative Priors.* IEEE Transactions on Computational Imaging, 2024. — arXiv:2310.10835
-- **[Survey]** G. Daras, H. Chung, C.-H. Lai, Y. Mitsufuji, J. C. Ye, P. Milanfar, A. G. Dimakis, M. Delbracio. *A Survey on Diffusion Models for Inverse Problems.* 2024. — arXiv:2410.00083
+- **[Hardness]** S. Gupta, A. Jalal, A. Parulekar, E. Price, Z. Xun. *Diffusion Posterior Sampling is Computationally Intractable.* ICML, 2024. — [arXiv:2402.12727](https://arxiv.org/abs/2402.12727)
+- **[Theory]** S. Chen, S. Chewi, J. Li, Y. Li, A. Salim, A. R. Zhang. *Sampling is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[Theory]** X. Xu, Y. Chi. *Provably Robust Score-Based Diffusion Posterior Sampling for Plug-and-Play Image Reconstruction.* NeurIPS, 2024. — [arXiv:2403.17042](https://arxiv.org/abs/2403.17042) — [DOI](https://doi.org/10.52202/079017-1140)
+- **[Theory]** Y. Sun, Z. Wu, Y. Chen, B. T. Feng, K. L. Bouman. *Provable Probabilistic Imaging Using Score-Based Generative Priors.* IEEE Transactions on Computational Imaging, 2024. — [arXiv:2310.10835](https://arxiv.org/abs/2310.10835) — [DOI](https://doi.org/10.1109/tci.2024.3449114)
+- **[Survey]** G. Daras, H. Chung, C.-H. Lai, Y. Mitsufuji, J. C. Ye, P. Milanfar, A. G. Dimakis, M. Delbracio. *A Survey on Diffusion Models for Inverse Problems.* 2024. — [arXiv:2410.00083](https://arxiv.org/abs/2410.00083)
 
 ## 10. Worked Example
 

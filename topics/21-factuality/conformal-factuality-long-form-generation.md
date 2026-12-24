@@ -4,10 +4,11 @@ title: "Conformal Factuality for Free-Form Long Text"
 topic: 21-factuality
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Factuality for Free-Form Long Text
@@ -98,18 +99,18 @@ The specific obstruction is **absent ground truth compounded by an evaluation th
 
 ## 9. Key References
 
-- **[Foundational]** Vladimir Vovk, Alexander Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[Foundational]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021.
-- **[Foundational]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics, 2023.
-- **[Foundational]** Anastasios Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster. *Conformal Risk Control.* ICLR, 2024. — arXiv:2208.02814
-- **[Foundational]** Anastasios Angelopoulos, Stephen Bates, Emmanuel Candès, Michael Jordan, Lihua Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* JMLR, 2025.
-- **[SOTA]** Christopher Mohri, Tatsunori Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024. — arXiv:2402.10978
-- **[SOTA]** John Cherian, Isaac Gibbs, Emmanuel Candès. *Large language model validity via enhanced conformal prediction methods.* NeurIPS, 2024.
-- **[SOTA]** Maxon Rubin-Toles, Maya Gambhir, Keshav Ramji, Aaron Roth, Surbhi Goel. *Conformal Language Model Reasoning with Coherent Factuality.* ICLR, 2025.
-- **[SOTA]** Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi Jaakkola, Regina Barzilay. *Conformal Language Modeling.* ICLR, 2024.
-- **[Measurement]** Sewon Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Measurement]** Jerry Wei et al. *Long-form factuality in large language models.* NeurIPS, 2024. — arXiv:2403.18802
-- **[Survey]** Anastasios Angelopoulos, Stephen Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* Foundations and Trends in Machine Learning, 2023.
+- **[Foundational]** Vladimir Vovk, Alexander Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[Foundational]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021 — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[Foundational]** Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics, 2023 — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[Foundational]** Anastasios Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster. *Conformal Risk Control.* ICLR, 2024. — [arXiv:2208.02814](https://arxiv.org/abs/2208.02814)
+- **[Foundational]** Anastasios Angelopoulos, Stephen Bates, Emmanuel Candès, Michael Jordan, Lihua Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* JMLR, 2025 — [DOI](https://doi.org/10.1214/24-aoas1998)
+- **[SOTA]** Christopher Mohri, Tatsunori Hashimoto. *Language Models with Conformal Factuality Guarantees.* ICML, 2024. — [arXiv:2402.10978](https://arxiv.org/abs/2402.10978)
+- **[SOTA]** John Cherian, Isaac Gibbs, Emmanuel Candès. *Large language model validity via enhanced conformal prediction methods.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3645)
+- **[SOTA]** Maxon Rubin-Toles, Maya Gambhir, Keshav Ramji, Aaron Roth, Surbhi Goel. *Conformal Language Model Reasoning with Coherent Factuality.* ICLR, 2025 — [arXiv:2505.17126](https://arxiv.org/abs/2505.17126)
+- **[SOTA]** Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi Jaakkola, Regina Barzilay. *Conformal Language Modeling.* ICLR, 2024 — [arXiv:2306.10193](https://arxiv.org/abs/2306.10193)
+- **[Measurement]** Sewon Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Measurement]** Jerry Wei et al. *Long-form factuality in large language models.* NeurIPS, 2024. — [arXiv:2403.18802](https://arxiv.org/abs/2403.18802) — [DOI](https://doi.org/10.52202/079017-2567)
+- **[Survey]** Anastasios Angelopoulos, Stephen Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* Foundations and Trends in Machine Learning, 2023 — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Automatic Fact Verifiers Disagree with Expert Human Judgment"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automatic Fact Verifiers Disagree with Expert Human Judgment
@@ -99,16 +100,16 @@ A generation $y$ is decomposed by an extractor $E$ into atomic claims $c_1,\dots
 
 ## 9. Key References
 
-- **[Foundational]** Thorne, Vlachos, Christodoulopoulos, Mittal. *FEVER: a Large-scale Dataset for Fact Extraction and VERification.* NAACL 2018. — arXiv:1803.05355
-- **[Foundational]** Rashkin, Nikolaev, Lamm, Aroyo, Collins, Das, Petrov, Tomar, Turc, Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023. — arXiv:2112.12870
-- **[SOTA]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — arXiv:2305.14251
-- **[SOTA]** Wei, Yang, Song, Lu, Peng, Chen, Gu, Jiang, Xiong, Xia, Chen, Le, Zhou. *Long-form Factuality in Large Language Models.* 2024. — arXiv:2403.18802
-- **[SOTA]** Tang, Laban, Durrett. *MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents.* EMNLP 2024. — arXiv:2404.10774
-- **[Evidence]** Malaviya, Lee, Chen, Sieber, Yatskar, Roth. *ExpertQA: Expert-Curated Questions and Attributed Answers.* NAACL 2024.
-- **[Evidence]** Kamoi, Goyal, Rodriguez, Durrett. *WiCE: Real-World Entailment for Claims in Wikipedia.* EMNLP 2023.
-- **[Evidence]** Panickssery, Bowman, Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS 2024.
-- **[Survey/Context]** Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez, Stoica. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks 2023. — arXiv:2306.05685
-- **[Survey]** Song, Kim, Iyyer. *VeriScore: Evaluating the Factuality of Verifiable Claims in Long-Form Text Generation.* EMNLP Findings 2024.
+- **[Foundational]** Thorne, Vlachos, Christodoulopoulos, Mittal. *FEVER: a Large-scale Dataset for Fact Extraction and VERification.* NAACL 2018. — [arXiv:1803.05355](https://arxiv.org/abs/1803.05355) — [DOI](https://doi.org/10.18653/v1/n18-1074)
+- **[Foundational]** Rashkin, Nikolaev, Lamm, Aroyo, Collins, Das, Petrov, Tomar, Turc, Reitter. *Measuring Attribution in Natural Language Generation Models.* Computational Linguistics, 2023. — [arXiv:2112.12870](https://arxiv.org/abs/2112.12870)
+- **[SOTA]** Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer, Zettlemoyer, Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[SOTA]** Wei, Yang, Song, Lu, Peng, Chen, Gu, Jiang, Xiong, Xia, Chen, Le, Zhou. *Long-form Factuality in Large Language Models.* 2024. — [arXiv:2403.18802](https://arxiv.org/abs/2403.18802) — [DOI](https://doi.org/10.52202/079017-2567)
+- **[SOTA]** Tang, Laban, Durrett. *MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents.* EMNLP 2024. — [arXiv:2404.10774](https://arxiv.org/abs/2404.10774) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.499)
+- **[Evidence]** Malaviya, Lee, Chen, Sieber, Yatskar, Roth. *ExpertQA: Expert-Curated Questions and Attributed Answers.* NAACL 2024 — [arXiv:2309.07852](https://arxiv.org/abs/2309.07852)
+- **[Evidence]** Kamoi, Goyal, Rodriguez, Durrett. *WiCE: Real-World Entailment for Claims in Wikipedia.* EMNLP 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.470)
+- **[Evidence]** Panickssery, Bowman, Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2197)
+- **[Survey/Context]** Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez, Stoica. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[Survey]** Song, Kim, Iyyer. *VeriScore: Evaluating the Factuality of Verifiable Claims in Long-Form Text Generation.* EMNLP Findings 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.552)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Interaction Between Editing and In-Context Override"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Interaction Between Editing and In-Context Override
@@ -102,6 +103,8 @@ A second, compounding issue: **absent ground truth**. There is no agreed answer 
 - Memory-based and retrieval-routed editing (SERAC descendants, WISE-style side memories) as a way to sidestep the interaction entirely by keeping edits out of $\theta$ *(frontier — verify)*.
 - EasyEdit/KnowEdit (Zhang et al., Zhejiang University) as the de facto harness; adding a conflict split to it is the obvious low-cost path.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B and one 70B model. 1,000 CounterFact edits with single-token-or-aliased objects, each paired with three contexts asserting a third object $o^c$: (a) a bare assertion, (b) a coherent two-sentence passage, (c) an entity-substituted Wikipedia paragraph. Editors: ROME, MEMIT, MEND, SERAC, IKE. Roughly 15k forward-pass evaluations per editor plus one edit each — under 200 GPU-hours total on A100s.
@@ -112,18 +115,20 @@ A second, compounding issue: **absent ground truth**. There is no agreed answer 
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR, 2022. — arXiv:2110.11309
-- **[SOTA]** Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn. *Memory-Based Model Editing at Scale.* ICML, 2022. — arXiv:2206.06520
-- **[SOTA]** Ce Zheng, Lei Li, Qingxiu Dong, Yuxuan Fan, Zhiyong Wu, Jingjing Xu, Baobao Chang. *Can We Edit Factual Knowledge by In-Context Learning?* EMNLP, 2023. — arXiv:2305.12740
-- **[SOTA]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — arXiv:2307.12976
-- **[Key result]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Key result]** Francesco Ortu, Zhijing Jin, Diego Doimo, Mrinmaya Sachan, Alberto Cazzaniga, Bernhard Schölkopf. *Competition of Mechanisms: Tracing How Language Models Handle Facts and Counterfactuals.* ACL, 2024. — arXiv:2402.11655
-- **[Key result]** Shayne Longpre, Kartik Perisetla, Anthony Chen, Nikhil Ramesh, Chris DuBois, Sameer Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP, 2021. — arXiv:2109.05052
-- **[Key result]** Jian Xie, Kai Zhang, Jiangjie Chen, Renze Lou, Yu Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — arXiv:2305.13300
-- **[Survey]** Rongwu Xu, Zehan Qi, Zhijiang Guo, Cunxiang Wang, Hongru Wang, Yue Zhang, Wei Xu. *Knowledge Conflicts for LLMs: A Survey.* EMNLP, 2024. — arXiv:2403.08319
-- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — arXiv:2305.13172
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR, 2022. — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[SOTA]** Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn. *Memory-Based Model Editing at Scale.* ICML, 2022. — [arXiv:2206.06520](https://arxiv.org/abs/2206.06520)
+- **[SOTA]** Ce Zheng, Lei Li, Qingxiu Dong, Yuxuan Fan, Zhiyong Wu, Jingjing Xu, Baobao Chang. *Can We Edit Factual Knowledge by In-Context Learning?* EMNLP, 2023. — [arXiv:2305.12740](https://arxiv.org/abs/2305.12740) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.296)
+- **[SOTA]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Key result]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Key result]** Francesco Ortu, Zhijing Jin, Diego Doimo, Mrinmaya Sachan, Alberto Cazzaniga, Bernhard Schölkopf. *Competition of Mechanisms: Tracing How Language Models Handle Facts and Counterfactuals.* ACL, 2024. — [arXiv:2402.11655](https://arxiv.org/abs/2402.11655)
+- **[Key result]** Shayne Longpre, Kartik Perisetla, Anthony Chen, Nikhil Ramesh, Chris DuBois, Sameer Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP, 2021. — [arXiv:2109.05052](https://arxiv.org/abs/2109.05052) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.565)
+- **[Key result]** Jian Xie, Kai Zhang, Jiangjie Chen, Renze Lou, Yu Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — [arXiv:2305.13300](https://arxiv.org/abs/2305.13300)
+- **[Survey]** Rongwu Xu, Zehan Qi, Zhijiang Guo, Cunxiang Wang, Hongru Wang, Yue Zhang, Wei Xu. *Knowledge Conflicts for LLMs: A Survey.* EMNLP, 2024. — [arXiv:2403.08319](https://arxiv.org/abs/2403.08319) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.486)
+- **[Survey]** Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
 
 ## 10. Worked Example
 

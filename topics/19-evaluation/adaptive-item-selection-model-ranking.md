@@ -4,10 +4,11 @@ title: "Sample-Efficient Model Ranking via Adaptive Item Selection"
 topic: 19-evaluation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample-Efficient Model Ranking via Adaptive Item Selection
@@ -115,18 +116,18 @@ The specific obstruction is **estimand shift under selection, compounded by abse
 
 ## 9. Key References
 
-- **[Foundational]** Frederic M. Lord. *Applications of Item Response Theory to Practical Testing Problems.* Routledge, 1980.
-- **[Foundational]** Shie Mannor, John N. Tsitsiklis. *The Sample Complexity of Exploration in the Multi-Armed Bandit Problem.* JMLR, 2004.
-- **[Foundational]** John P. Lalor, Hao Wu, Hong Yu. *Building an Evaluation Scale using Item Response Theory.* EMNLP, 2016.
-- **[Foundational]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL, 2021.
-- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML, 2024.
+- **[Foundational]** Frederic M. Lord. *Applications of Item Response Theory to Practical Testing Problems.* Routledge, 1980 — [DOI](https://doi.org/10.4324/9780203056615)
+- **[Foundational]** Shie Mannor, John N. Tsitsiklis. *The Sample Complexity of Exploration in the Multi-Armed Bandit Problem.* JMLR, 2004 — [DOI](https://doi.org/10.5555/1005332.1005355)
+- **[Foundational]** John P. Lalor, Hao Wu, Hong Yu. *Building an Evaluation Scale using Item Response Theory.* EMNLP, 2016 — [DOI](https://doi.org/10.18653/v1/d16-1062)
+- **[Foundational]** Pedro Rodriguez, Joe Barrow, Alexander Hoyle, John P. Lalor, Robin Jia, Jordan Boyd-Graber. *Evaluation Examples Are Not Equally Informative: How Should That Change NLP Leaderboards?* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.346)
+- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML, 2024 — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
 - **[SOTA]** Alex Kipnis, Konstantinos Voudouris, Luca M. Schulze Buckley, John Burden, Lucy Cheke, Eric Schulz. *metabench — A Sparse Benchmark of Reasoning and Knowledge in Large Language Models.* ICLR, 2025.
-- **[SOTA]** Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal Shnarch, Noam Slonim, Michal Shmueli-Scheuer, Leshem Choshen. *Efficient Benchmarking of Language Models.* NAACL, 2024.
+- **[SOTA]** Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal Shnarch, Noam Slonim, Michal Shmueli-Scheuer, Leshem Choshen. *Efficient Benchmarking of Language Models.* NAACL, 2024 — [arXiv:2308.11696](https://arxiv.org/abs/2308.11696)
 - **[SOTA]** Rajan Vivek, Kawin Ethayarajh, Diyi Yang, Douwe Kiela. *Anchor Points: Benchmark Nodes for Efficient Evaluation of Language Models.* ICLR, 2024.
-- **[Method]** Kevin Jamieson, Robert Nowak. *Active Ranking using Pairwise Comparisons.* NeurIPS, 2011.
-- **[Method]** Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, Jasjeet Sekhon. *Time-uniform, nonparametric, nonasymptotic confidence sequences.* Annals of Statistics, 2021.
-- **[Method]** Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic. *Prediction-powered inference.* Science, 2023.
-- **[Survey/Systems]** Wei-Lin Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024.
+- **[Method]** Kevin Jamieson, Robert Nowak. *Active Ranking using Pairwise Comparisons.* NeurIPS, 2011 — [arXiv:1109.3701](https://arxiv.org/abs/1109.3701)
+- **[Method]** Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, Jasjeet Sekhon. *Time-uniform, nonparametric, nonasymptotic confidence sequences.* Annals of Statistics, 2021 — [DOI](https://doi.org/10.1214/20-aos1991)
+- **[Method]** Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic. *Prediction-powered inference.* Science, 2023 — [DOI](https://doi.org/10.1126/science.adi6000)
+- **[Survey/Systems]** Wei-Lin Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024 — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
 
 ## 10. Worked Example
 

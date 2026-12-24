@@ -4,10 +4,11 @@ title: "Distillation Under Distribution Shift"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation Under Distribution Shift
@@ -105,20 +106,20 @@ The specific obstruction is **confounded measurement compounded by absent off-su
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — arXiv:1503.02531
-- **[Foundational]** Cristian Buciluă, Rich Caruana, Alexandru Niculescu-Mizil. *Model Compression.* KDD, 2006.
-- **[Foundational]** Shai Ben-David, John Blitzer, Koby Crammer, Alex Kulesza, Fernando Pereira, Jennifer Wortman Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010.
-- **[SOTA]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[SOTA]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[SOTA]** Alex Fang, Gabriel Ilharco, Mitchell Wortsman, Yuhao Wan, Vaishaal Shankar, Achal Dave, Ludwig Schmidt. *Data Determines Distributional Robustness in Contrastive Language Image Pre-training (CLIP).* ICML, 2022.
-- **[Measurement]** Rohan Taori, Achal Dave, Vaishaal Shankar, Nicholas Carlini, Benjamin Recht, Ludwig Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — arXiv:2007.00644
-- **[Measurement]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — arXiv:1902.10811
-- **[Theory]** Mary Phuong, Christoph H. Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019.
-- **[Theory]** Guangda Ji, Zhanxing Zhu. *Knowledge Distillation in Wide Neural Networks: Risk Bound, Data Efficiency and Imperfect Teacher.* NeurIPS, 2020.
-- **[Empirical]** Arnav Gudibande, Eric Wallace, Charlie Snell, Xinyang Geng, Hao Liu, Pieter Abbeel, Sergey Levine, Dawn Song. *The False Promise of Imitating Proprietary LLMs.* ICLR, 2024. — arXiv:2305.15717
-- **[Empirical]** Yaxin Ovadia et al. (Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek). *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019.
-- **[Empirical]** Micah Goldblum, Liam Fowl, Soheil Feizi, Tom Goldstein. *Adversarially Robust Distillation.* AAAI, 2020. — arXiv:1905.09747
-- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021.
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Cristian Buciluă, Rich Caruana, Alexandru Niculescu-Mizil. *Model Compression.* KDD, 2006 — [DOI](https://doi.org/10.1145/1150402.1150464)
+- **[Foundational]** Shai Ben-David, John Blitzer, Koby Crammer, Alex Kulesza, Fernando Pereira, Jennifer Wortman Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
+- **[SOTA]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[SOTA]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[SOTA]** Alex Fang, Gabriel Ilharco, Mitchell Wortsman, Yuhao Wan, Vaishaal Shankar, Achal Dave, Ludwig Schmidt. *Data Determines Distributional Robustness in Contrastive Language Image Pre-training (CLIP).* ICML, 2022 — [arXiv:2205.01397](https://arxiv.org/abs/2205.01397)
+- **[Measurement]** Rohan Taori, Achal Dave, Vaishaal Shankar, Nicholas Carlini, Benjamin Recht, Ludwig Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — [arXiv:2007.00644](https://arxiv.org/abs/2007.00644)
+- **[Measurement]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — [arXiv:1902.10811](https://arxiv.org/abs/1902.10811)
+- **[Theory]** Mary Phuong, Christoph H. Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019 — [arXiv:2105.13093](https://arxiv.org/abs/2105.13093)
+- **[Theory]** Guangda Ji, Zhanxing Zhu. *Knowledge Distillation in Wide Neural Networks: Risk Bound, Data Efficiency and Imperfect Teacher.* NeurIPS, 2020 — [arXiv:2010.10090](https://arxiv.org/abs/2010.10090)
+- **[Empirical]** Arnav Gudibande, Eric Wallace, Charlie Snell, Xinyang Geng, Hao Liu, Pieter Abbeel, Sergey Levine, Dawn Song. *The False Promise of Imitating Proprietary LLMs.* ICLR, 2024. — [arXiv:2305.15717](https://arxiv.org/abs/2305.15717)
+- **[Empirical]** Yaxin Ovadia et al. (Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek). *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019 — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Empirical]** Micah Goldblum, Liam Fowl, Soheil Feizi, Tom Goldstein. *Adversarially Robust Distillation.* AAAI, 2020. — [arXiv:1905.09747](https://arxiv.org/abs/1905.09747) — [DOI](https://doi.org/10.1609/aaai.v34i04.5816)
+- **[Survey]** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021 — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
 
 ## 10. Worked Example
 

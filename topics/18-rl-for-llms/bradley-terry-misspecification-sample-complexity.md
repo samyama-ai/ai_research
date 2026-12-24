@@ -4,10 +4,11 @@ title: "Sample Complexity of Preference Learning With Bradley-Terry Misspecifica
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample Complexity of Preference Learning With Bradley-Terry Misspecification
@@ -84,6 +85,8 @@ Secondary: the target itself changes under misspecification. BT-trained policies
 - **Voting-theoretic aggregation:** Condorcet-style objectives for rating systems, including Soft Condorcet Optimization (DeepMind, 2024). *(frontier — verify)*
 - **Measurement work:** multi-annotator re-labeling efforts and annotator-disagreement modeling (Hosking, Blunsom & Bartolo, ICLR 2024 show human preference is confounded by assertiveness and factuality). No public dataset yet reports $\iota$ at response level. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Goal:** find $n^\star$, the sample size at which BT bias overtakes BT statistical error, and test whether it lies below the size of production preference datasets.
@@ -99,20 +102,22 @@ Secondary: the target itself changes under misspecification. BT-trained policies
 
 ## 9. Key References
 
-- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952.
-- **[Foundational]** A. Tversky. *Intransitivity of Preferences.* Psychological Review, 1969.
-- **[SOTA — theory]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023.
-- **[SOTA — theory]** M. G. Azar, M. Rowland, B. Piot, D. Guo, D. Calandriello, M. Valko, R. Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024.
-- **[SOTA — method]** R. Munos, M. Valko, D. Calandriello, M. G. Azar, et al. *Nash Learning from Human Feedback.* ICML, 2024.
-- **[SOTA — method]** G. Swamy, C. Dann, R. Kidambi, Z. S. Wu, A. Agarwal. *A Minimaximalist Approach to Reinforcement Learning from Human Feedback.* ICML, 2024.
-- **[SOTA — theory]** C. Ye, W. Xiong, Y. Zhang, N. Jiang, T. Zhang. *Online Iterative Reinforcement Learning from Human Feedback with General Preference Model.* NeurIPS, 2024.
-- **[Theory]** W. Zhan, M. Uehara, N. Kallus, J. D. Lee, W. Sun. *Provable Offline Preference-Based Reinforcement Learning.* ICLR, 2024.
-- **[Theory]** Y. Wang, Q. Liu, C. Jin. *Is RLHF More Difficult than Standard RL? A Theoretical Perspective.* NeurIPS, 2023.
-- **[Empirical]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023.
-- **[Empirical]** L. Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022.
-- **[Empirical]** T. Hosking, P. Blunsom, M. Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024.
-- **[Benchmark]** N. Lambert et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024.
-- **[Survey/system]** W.-L. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024.
+- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952 — [DOI](https://doi.org/10.2307/2334029)
+- **[Foundational]** A. Tversky. *Intransitivity of Preferences.* Psychological Review, 1969 — [DOI](https://doi.org/10.1037/h0026750)
+- **[SOTA — theory]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023 — [arXiv:2301.11270](https://arxiv.org/abs/2301.11270)
+- **[SOTA — theory]** M. G. Azar, M. Rowland, B. Piot, D. Guo, D. Calandriello, M. Valko, R. Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024 — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[SOTA — method]** R. Munos, M. Valko, D. Calandriello, M. G. Azar, et al. *Nash Learning from Human Feedback.* ICML, 2024 — [arXiv:2312.00886](https://arxiv.org/abs/2312.00886)
+- **[SOTA — method]** G. Swamy, C. Dann, R. Kidambi, Z. S. Wu, A. Agarwal. *A Minimaximalist Approach to Reinforcement Learning from Human Feedback.* ICML, 2024 — [arXiv:2401.04056](https://arxiv.org/abs/2401.04056)
+- **[SOTA — theory]** C. Ye, W. Xiong, Y. Zhang, N. Jiang, T. Zhang. *Online Iterative Reinforcement Learning from Human Feedback with General Preference Model.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2598)
+- **[Theory]** W. Zhan, M. Uehara, N. Kallus, J. D. Lee, W. Sun. *Provable Offline Preference-Based Reinforcement Learning.* ICLR, 2024 — [arXiv:2305.14816](https://arxiv.org/abs/2305.14816)
+- **[Theory]** Y. Wang, Q. Liu, C. Jin. *Is RLHF More Difficult than Standard RL? A Theoretical Perspective.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3321)
+- **[Empirical]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023 — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Empirical]** L. Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2011)
+- **[Empirical]** T. Hosking, P. Blunsom, M. Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024 — [arXiv:2309.16349](https://arxiv.org/abs/2309.16349)
+- **[Benchmark]** N. Lambert et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024 — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
+- **[Survey/system]** W.-L. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024 — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

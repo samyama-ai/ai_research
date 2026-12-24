@@ -4,10 +4,11 @@ title: "Multi-Adapter Serving Throughput Limits"
 topic: 13-parameter-efficient-adaptation
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Adapter Serving Throughput Limits
@@ -95,6 +96,8 @@ Secondary: rank heterogeneity makes the adapter GEMM a ragged-segment problem. P
 - **Cluster side:** dLoRA's adapter-affinity migration (Peking University — Xin Jin's group) is the main line on multi-replica placement.
 - **Quality side:** whether adapters can be *unified* — merged into a shared low-rank basis so $m$ collapses — is an active PEFT question that would dissolve the systems problem if it worked. No result yet shows basis-shared adapters matching per-task LoRA at fleet scale. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **The $T(m)$ sweep.** This is the missing curve.
@@ -107,16 +110,17 @@ Secondary: rank heterogeneity makes the adapter GEMM a ragged-segment problem. P
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
 - **[Foundational]** Zhe Zhou, Xuechao Wei, Jiejing Zhang, Guangyu Sun. *PetS: A Unified Framework for Parameter-Efficient Transformers Serving.* USENIX ATC, 2022.
-- **[SOTA]** Lequn Chen, Zihao Ye, Yongji Wu, Danyang Zhuo, Luis Ceze, Arvind Krishnamurthy. *Punica: Multi-Tenant LoRA Serving.* MLSys, 2024. — arXiv:2310.18547
-- **[SOTA]** Ying Sheng, Shiyi Cao, Dacheng Li, Coleman Hooper, Nicholas Lee, Shuo Yang, Christopher Chou, Banghua Zhu, Lianmin Zheng, Kurt Keutzer, Joseph E. Gonzalez, Ion Stoica. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters.* MLSys, 2024. — arXiv:2311.03285
+- **[SOTA]** Lequn Chen, Zihao Ye, Yongji Wu, Danyang Zhuo, Luis Ceze, Arvind Krishnamurthy. *Punica: Multi-Tenant LoRA Serving.* MLSys, 2024. — [arXiv:2310.18547](https://arxiv.org/abs/2310.18547)
+- **[SOTA]** Ying Sheng, Shiyi Cao, Dacheng Li, Coleman Hooper, Nicholas Lee, Shuo Yang, Christopher Chou, Banghua Zhu, Lianmin Zheng, Kurt Keutzer, Joseph E. Gonzalez, Ion Stoica. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters.* MLSys, 2024. — [arXiv:2311.03285](https://arxiv.org/abs/2311.03285)
 - **[SOTA]** Bingyang Wu, Ruidong Zhu, Zili Zhang, Peng Sun, Xuanzhe Liu, Xin Jin. *dLoRA: Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving.* USENIX OSDI, 2024.
-- **[Systems context]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
+- **[Systems context]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
 - **[Systems context]** Gyeong-In Yu, Joo Seong Jeong, Geon-Woo Kim, Soojeong Kim, Byung-Gon Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* USENIX OSDI, 2022.
-- **[Systems context]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* USENIX OSDI, 2024.
-- **[Related]** Shaoyuan Chen, Yutong Lin, Mingxing Zhang, Yongwei Wu. *CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference.* Preprint, 2024.
-- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
+- **[Systems context]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* USENIX OSDI, 2024 — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[Related]** Shaoyuan Chen, Yutong Lin, Mingxing Zhang, Yongwei Wu. *CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference.* Preprint, 2024 — [arXiv:2401.11240](https://arxiv.org/abs/2401.11240)
+- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

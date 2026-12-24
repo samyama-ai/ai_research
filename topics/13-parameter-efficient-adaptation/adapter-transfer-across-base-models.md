@@ -4,10 +4,11 @@ title: "Adapter Transfer Across Model Families"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adapter Transfer Across Model Families
@@ -118,18 +119,18 @@ Cost: roughly 40 adapter trainings at 7B, rank 16 — on the order of 300–600 
 
 ## 9. Key References
 
-- **[Foundational]** Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — arXiv:1902.00751
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[Foundational]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — arXiv:2212.04089
-- **[Foundational]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — arXiv:2209.04836
-- **[Key negative]** Su, Wang, Qin, Chan, Lin, Wang, Wen, Liu, Li, Li, Sun, Zhou. *On Transferability of Prompt Tuning for Natural Language Processing.* NAACL 2022. — arXiv:2111.06719
-- **[SOTA]** Wang, Ghosh, et al. *Trans-LoRA: towards data-free Transferable Parameter Efficient Finetuning.* 2024. — arXiv:2405.17258
-- **[SOTA]** Farhadzadeh et al. *LoRA-X: Bridging Foundation Models with Training-Free Cross-Model Adaptation.* ICLR 2025.
-- **[Mechanism]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — arXiv:2305.12827
-- **[Alignment]** Moschella, Maiorca, Fumero, Norelli, Locatello, Rodolà. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR 2023. — arXiv:2209.15430
-- **[Alignment]** Huh, Cheung, Wang, Isola. *The Platonic Representation Hypothesis.* ICML 2024. — arXiv:2405.07987
-- **[Stitching]** Bansal, Nakkiran, Barak. *Revisiting Model Stitching to Compare Neural Representations.* NeurIPS 2021. — arXiv:2106.07682
-- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — arXiv:2403.14608
+- **[Foundational]** Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[Foundational]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Key negative]** Su, Wang, Qin, Chan, Lin, Wang, Wen, Liu, Li, Li, Sun, Zhou. *On Transferability of Prompt Tuning for Natural Language Processing.* NAACL 2022. — [arXiv:2111.06719](https://arxiv.org/abs/2111.06719) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.290)
+- **[SOTA]** Wang, Ghosh, et al. *Trans-LoRA: towards data-free Transferable Parameter Efficient Finetuning.* 2024. — [arXiv:2405.17258](https://arxiv.org/abs/2405.17258) — [DOI](https://doi.org/10.52202/079017-1957)
+- **[SOTA]** Farhadzadeh et al. *LoRA-X: Bridging Foundation Models with Training-Free Cross-Model Adaptation.* ICLR 2025 — [arXiv:2501.16559](https://arxiv.org/abs/2501.16559)
+- **[Mechanism]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- **[Alignment]** Moschella, Maiorca, Fumero, Norelli, Locatello, Rodolà. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR 2023. — [arXiv:2209.15430](https://arxiv.org/abs/2209.15430)
+- **[Alignment]** Huh, Cheung, Wang, Isola. *The Platonic Representation Hypothesis.* ICML 2024. — [arXiv:2405.07987](https://arxiv.org/abs/2405.07987)
+- **[Stitching]** Bansal, Nakkiran, Barak. *Revisiting Model Stitching to Compare Neural Representations.* NeurIPS 2021. — [arXiv:2106.07682](https://arxiv.org/abs/2106.07682)
+- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
 
 ## 10. Worked Example
 

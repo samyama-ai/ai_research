@@ -4,10 +4,11 @@ title: "Interpretability of Reasoning in Latent Space Models"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Interpretability of Reasoning in Latent Space Models
@@ -92,6 +93,8 @@ Compute is *not* the binding constraint: a 7B latent reasoner with $T\le 32$ is 
 - **Cross-lingual/abstract latent space** — Wendler et al. (ACL 2024) find a partly language-agnostic concept space in Llama-2; whether latent reasoners use the same space is unmeasured.
 - **Evaluation design for SAEs and probes** — Makelov et al. (ICLR 2025) propose task-grounded evaluation with supervised ground truth; transferring that design to latent trajectories is the most promising unblocking route.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any current decoder produce descriptions of latent steps that beat answer leakage?
@@ -109,16 +112,17 @@ Compute is *not* the binding constraint: a 7B latent reasoner with $T\le 32$ is 
 
 ## 9. Key References
 
-- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Foundational]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — arXiv:2412.06769
-- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[SOTA]** Nora Belrose, Zach Furman, Logan Smith, Danny Halawi, Igor Ostrovsky, Lev McKinney, Stella Biderman, Jacob Steinhardt. *Eliciting Latent Predictions from Transformers with the Tuned Lens.* 2023. — arXiv:2303.08112
-- **[SOTA]** Asma Ghandeharioun, Avi Caciularu, Adam Pearce, Lucas Dixon, Mor Geva. *Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models.* ICML, 2024. — arXiv:2401.06102
-- **[Established]** Yuxin Wang et al. — see instead: Sohee Yang, Elena Gribovskaya, Nora Kassner, Mor Geva, Sebastian Riedel. *Do Large Language Models Latently Perform Multi-Hop Reasoning?* ACL, 2024. — arXiv:2402.16837
-- **[Established]** Yanda Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024.
-- **[Survey/Position]** Tomek Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — arXiv:2507.11473
+- **[Foundational]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Foundational]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — [arXiv:2412.06769](https://arxiv.org/abs/2412.06769)
+- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Nora Belrose, Zach Furman, Logan Smith, Danny Halawi, Igor Ostrovsky, Lev McKinney, Stella Biderman, Jacob Steinhardt. *Eliciting Latent Predictions from Transformers with the Tuned Lens.* 2023. — [arXiv:2303.08112](https://arxiv.org/abs/2303.08112)
+- **[SOTA]** Asma Ghandeharioun, Avi Caciularu, Adam Pearce, Lucas Dixon, Mor Geva. *Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models.* ICML, 2024. — [arXiv:2401.06102](https://arxiv.org/abs/2401.06102)
+- **[Established]** Yuxin Wang et al. — see instead: Sohee Yang, Elena Gribovskaya, Nora Kassner, Mor Geva, Sebastian Riedel. *Do Large Language Models Latently Perform Multi-Hop Reasoning?* ACL, 2024. — [arXiv:2402.16837](https://arxiv.org/abs/2402.16837)
+- **[Established]** Yanda Chen et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024 — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Survey/Position]** Tomek Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — [arXiv:2507.11473](https://arxiv.org/abs/2507.11473)
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
 
 ## 10. Worked Example
 

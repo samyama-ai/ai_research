@@ -4,10 +4,11 @@ title: "Constrained Decoding Distortion of Model Distribution"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Constrained Decoding Distortion of Model Distribution
@@ -100,16 +101,16 @@ Third: **exactness costs samples**. ASAp and SMC both buy correctness with repea
 
 ## 9. Key References
 
-- **[Foundational]** Brandon T. Willard, Rémi Louf. *Efficient Guided Generation for Large Language Models.* Preprint, 2023. — arXiv:2307.09702
-- **[Foundational]** Saibo Geng, Martin Josifoski, Maxime Peyrard, Robert West. *Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning.* EMNLP 2023 (Findings).
-- **[SOTA — theory]** Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick, Nadia Polikarpova, Loris D'Antoni. *Grammar-Aligned Decoding.* NeurIPS 2024. — arXiv:2405.21047
-- **[SOTA — systems]** Yixin Dong et al. *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models.* Preprint, 2024. — arXiv:2411.15100
-- **[SOTA — systems]** Luca Beurer-Kellner, Marc Fischer, Martin Vechev. *Guiding LLMs the Right Way: Fast, Non-Invasive Constrained Generation.* ICML 2024.
-- **[SOTA — sampling]** João Loula et al. *Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo.* ICLR 2025.
-- **[SOTA — sampling]** Benjamin Lipkin et al. *Fast Controlled Generation from Language Models with Adaptive Weighted Rejection Sampling.* Preprint, 2025.
-- **[Foundational — tokenization]** Terry Koo, Frederick Liu, Luheng He. *Automata-Based Constraints for Language Model Decoding.* COLM 2024.
-- **[Contested empirical]** Zhi Rui Tam et al. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models.* EMNLP 2024, Industry Track.
-- **[Objective formulation]** Muhammad Khalifa et al. *Guaranteed Generation from Large Language Models.* ICLR 2025.
+- **[Foundational]** Brandon T. Willard, Rémi Louf. *Efficient Guided Generation for Large Language Models.* Preprint, 2023. — [arXiv:2307.09702](https://arxiv.org/abs/2307.09702)
+- **[Foundational]** Saibo Geng, Martin Josifoski, Maxime Peyrard, Robert West. *Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning.* EMNLP 2023 (Findings) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.674)
+- **[SOTA — theory]** Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick, Nadia Polikarpova, Loris D'Antoni. *Grammar-Aligned Decoding.* NeurIPS 2024. — [arXiv:2405.21047](https://arxiv.org/abs/2405.21047) — [DOI](https://doi.org/10.52202/079017-0774)
+- **[SOTA — systems]** Yixin Dong et al. *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models.* Preprint, 2024. — [arXiv:2411.15100](https://arxiv.org/abs/2411.15100)
+- **[SOTA — systems]** Luca Beurer-Kellner, Marc Fischer, Martin Vechev. *Guiding LLMs the Right Way: Fast, Non-Invasive Constrained Generation.* ICML 2024 — [arXiv:2403.06988](https://arxiv.org/abs/2403.06988)
+- **[SOTA — sampling]** João Loula et al. *Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo.* ICLR 2025 — [DOI](https://doi.org/10.3929/ethz-c-000790205)
+- **[SOTA — sampling]** Benjamin Lipkin et al. *Fast Controlled Generation from Language Models with Adaptive Weighted Rejection Sampling.* Preprint, 2025 — [DOI](https://doi.org/10.3929/ethz-c-000790315)
+- **[Foundational — tokenization]** Terry Koo, Frederick Liu, Luheng He. *Automata-Based Constraints for Language Model Decoding.* COLM 2024 — [arXiv:2407.08103](https://arxiv.org/abs/2407.08103)
+- **[Contested empirical]** Zhi Rui Tam et al. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models.* EMNLP 2024, Industry Track — [arXiv:2408.02442](https://arxiv.org/abs/2408.02442)
+- **[Objective formulation]** Muhammad Khalifa et al. *Guaranteed Generation from Large Language Models.* ICLR 2025 — [arXiv:2410.06716](https://arxiv.org/abs/2410.06716)
 - **[Benchmark]** Saibo Geng et al. *Generating Structured Outputs from Language Models: Benchmark and Studies* (JSONSchemaBench). Preprint, 2025.
 
 ## 10. Worked Example

@@ -4,10 +4,11 @@ title: "Downstream Task Loss Predictability"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Downstream Task Loss Predictability
@@ -101,6 +102,8 @@ Secondary: per-task noise (~1 point) is comparable to claimed accuracy (~2 point
 - **Estimation hygiene**: Choshen et al., "A Hitchhiker's Guide to Scaling Law Estimation" (arXiv:2410.11840) quantifies how many models and what scale range a usable fit needs.
 - **Frontier labs** report predicted-vs-actual benchmark tables in system cards; methodology is undisclosed and unfalsifiable externally *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a $L_T \to M$ link fitted on one model family transfer to another?
@@ -112,20 +115,22 @@ Secondary: per-task noise (~1 point) is comparable to claimed accuracy (~2 point
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Wei, Tay, Bommasani, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — arXiv:2206.07682
-- **[SOTA]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* ICLR, 2025. — arXiv:2403.08540
-- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Analysis]** Schaeffer, Schoelkopf, Miranda, et al. *Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?* 2024. — arXiv:2406.04391
-- **[Method]** Hu, Song, Cui, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — arXiv:2310.03262
-- **[Method]** Bhagia, Liu, Wettig, et al. *Establishing Task Scaling Laws via Compute-Efficient Model Ladders.* 2024. — arXiv:2412.04403
-- **[Analysis]** Du, Zeng, Lu, et al. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* 2024. — arXiv:2403.15796
-- **[Method]** Caballero, Gupta, Rish, Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — arXiv:2210.14891
-- **[Measurement]** Madaan, Esiobu, Stenetorp, et al. *Quantifying Variance in Evaluation Benchmarks.* 2024. — arXiv:2406.10229
-- **[Survey]** Srivastava, Rastogi, Rao, et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — arXiv:2206.04615
-- **[Practice]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024. — arXiv:2410.11840
+- **[Foundational]** Kaplan, McCandlish, Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Wei, Tay, Bommasani, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — [arXiv:2206.07682](https://arxiv.org/abs/2206.07682)
+- **[SOTA]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* ICLR, 2025. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Analysis]** Schaeffer, Schoelkopf, Miranda, et al. *Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?* 2024. — [arXiv:2406.04391](https://arxiv.org/abs/2406.04391)
+- **[Method]** Hu, Song, Cui, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — [arXiv:2310.03262](https://arxiv.org/abs/2310.03262)
+- **[Method]** Bhagia, Liu, Wettig, et al. *Establishing Task Scaling Laws via Compute-Efficient Model Ladders.* 2024. — [arXiv:2412.04403](https://arxiv.org/abs/2412.04403)
+- **[Analysis]** Du, Zeng, Lu, et al. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* 2024. — [arXiv:2403.15796](https://arxiv.org/abs/2403.15796) — [DOI](https://doi.org/10.52202/079017-1683)
+- **[Method]** Caballero, Gupta, Rish, Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- **[Measurement]** Madaan, Esiobu, Stenetorp, et al. *Quantifying Variance in Evaluation Benchmarks.* 2024. — [arXiv:2406.10229](https://arxiv.org/abs/2406.10229)
+- **[Survey]** Srivastava, Rastogi, Rao, et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — [arXiv:2206.04615](https://arxiv.org/abs/2206.04615)
+- **[Practice]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024. — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Identifiability of Generative Models Trained on Their Own Samples"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Identifiability of Generative Models Trained on Their Own Samples
@@ -104,18 +105,18 @@ $$\Phi(p_0,\alpha,T) = \Phi(p_0,\alpha',T') \implies (\alpha,T)=(\alpha',T').$$
 
 ## 9. Key References
 
-- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024. (earlier: *The Curse of Recursion*, arXiv:2305.17493)
-- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — arXiv:2307.01850
-- **[SOTA]** Gerstgrasser, Schaeffer, Dey, Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[SOTA]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — arXiv:2402.07043
-- **[SOTA]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — arXiv:2310.00429
-- **[SOTA]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — arXiv:2407.09499
-- **[Theory]** Fan. *On the Optimal Rates of Convergence for Nonparametric Deconvolution Problems.* Annals of Statistics 19(3), 1991.
-- **[Theory]** Hyvärinen, Pajunen. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks 12(3), 1999.
-- **[Related]** Khemakhem, Kingma, Monti, Hyvärinen. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS 2020. — arXiv:1907.04809
-- **[Related]** Sablayrolles, Douze, Schmid, Jégou. *Radioactive data: tracing through training.* ICML 2020. — arXiv:2002.00937
-- **[Related]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text be Reliably Detected?* 2023. — arXiv:2303.11156
-- **[Survey]** Locatello, Bauer, Lucic, Rätsch, Gelly, Schölkopf, Bachem. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML 2019. — arXiv:1811.12359
+- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024. (earlier: *The Curse of Recursion*, [arXiv:2305.17493](https://arxiv.org/abs/2305.17493))
+- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850)
+- **[SOTA]** Gerstgrasser, Schaeffer, Dey, Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[SOTA]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429)
+- **[SOTA]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — [arXiv:2407.09499](https://arxiv.org/abs/2407.09499) — [DOI](https://doi.org/10.52202/079017-3256)
+- **[Theory]** Fan. *On the Optimal Rates of Convergence for Nonparametric Deconvolution Problems.* Annals of Statistics 19(3), 1991 — [DOI](https://doi.org/10.1214/aos/1176348248)
+- **[Theory]** Hyvärinen, Pajunen. *Nonlinear independent component analysis: Existence and uniqueness results.* Neural Networks 12(3), 1999 — [DOI](https://doi.org/10.1016/s0893-6080(98)00140-3)
+- **[Related]** Khemakhem, Kingma, Monti, Hyvärinen. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS 2020. — [arXiv:1907.04809](https://arxiv.org/abs/1907.04809)
+- **[Related]** Sablayrolles, Douze, Schmid, Jégou. *Radioactive data: tracing through training.* ICML 2020. — [arXiv:2002.00937](https://arxiv.org/abs/2002.00937)
+- **[Related]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text be Reliably Detected?* 2023. — [arXiv:2303.11156](https://arxiv.org/abs/2303.11156)
+- **[Survey]** Locatello, Bauer, Lucic, Rätsch, Gelly, Schölkopf, Bachem. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML 2019. — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
 
 ## 10. Worked Example
 

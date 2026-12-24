@@ -4,10 +4,11 @@ title: "Measuring World Model Consistency Independent of Task Reward"
 topic: 35-world-models
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measuring World Model Consistency Independent of Task Reward
@@ -100,20 +101,20 @@ Compute is *not* the obstruction. The relevant experiments are sub-1000-GPU-hour
 
 ## 9. Key References
 
-- **[Foundational]** Ha, D., Schmidhuber, J. *World Models.* NeurIPS, 2018. — arXiv:1803.10122
+- **[Foundational]** Ha, D., Schmidhuber, J. *World Models.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
 - **[Foundational]** Ferns, N., Panangaden, P., Precup, D. *Metrics for Finite Markov Decision Processes.* UAI, 2004.
-- **[Theory SOTA]** Grimm, C., Barreto, A., Singh, S., Silver, D. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS, 2020.
+- **[Theory SOTA]** Grimm, C., Barreto, A., Singh, S., Silver, D. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS, 2020 — [arXiv:2011.03506](https://arxiv.org/abs/2011.03506)
 - **[Theory]** Farahmand, A., Barreto, A., Nikovski, D. *Value-Aware Loss Function for Model-based Reinforcement Learning.* AISTATS, 2017.
-- **[SOTA — measurement]** Vafa, K., Chen, J. Y., Rambachan, A., Kleinberg, J., Mullainathan, S. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024. — arXiv:2406.03689
-- **[SOTA — measurement]** Vafa, K., Chang, P. G., Rambachan, A., Mullainathan, S. *What Has a Foundation Model Found? Using Inductive Bias to Probe for World Models.* ICML, 2025.
-- **[Empirical]** Li, K., Hopkins, A. K., Bau, D., Viégas, F., Pfister, H., Wattenberg, M. *Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.* ICLR, 2023. — arXiv:2210.13382
-- **[Empirical]** Nanda, N., Lee, A., Wattenberg, M. *Emergent Linear Representations in World Models of Self-Supervised Sequence Models.* BlackboxNLP @ EMNLP, 2023.
-- **[Empirical]** Lambert, N., Wilcox, A., Zhang, H., Pister, K., Calandra, R. *Objective Mismatch in Model-based Reinforcement Learning.* L4DC, 2020.
-- **[Empirical]** Kang, B., et al. *How Far is Video Generation from World Model: A Physical Law Perspective.* 2024. — arXiv:2411.02385
-- **[Methodology]** Hewitt, J., Liang, P. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019.
-- **[Methodology]** Fluri, L., Paleka, D., Tramèr, F. *Evaluating Superhuman Models with Consistency Checks.* IEEE SaTML, 2024.
-- **[Systems]** Schrittwieser, J., et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020.
-- **[Survey]** Belinkov, Y. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics 48(1), 2022.
+- **[SOTA — measurement]** Vafa, K., Chen, J. Y., Rambachan, A., Kleinberg, J., Mullainathan, S. *Evaluating the World Model Implicit in a Generative Model.* NeurIPS, 2024. — [arXiv:2406.03689](https://arxiv.org/abs/2406.03689) — [DOI](https://doi.org/10.52202/079017-0846)
+- **[SOTA — measurement]** Vafa, K., Chang, P. G., Rambachan, A., Mullainathan, S. *What Has a Foundation Model Found? Using Inductive Bias to Probe for World Models.* ICML, 2025 — [arXiv:2507.06952](https://arxiv.org/abs/2507.06952)
+- **[Empirical]** Li, K., Hopkins, A. K., Bau, D., Viégas, F., Pfister, H., Wattenberg, M. *Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.* ICLR, 2023. — [arXiv:2210.13382](https://arxiv.org/abs/2210.13382)
+- **[Empirical]** Nanda, N., Lee, A., Wattenberg, M. *Emergent Linear Representations in World Models of Self-Supervised Sequence Models.* BlackboxNLP @ EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.blackboxnlp-1.2)
+- **[Empirical]** Lambert, N., Wilcox, A., Zhang, H., Pister, K., Calandra, R. *Objective Mismatch in Model-based Reinforcement Learning.* L4DC, 2020 — [arXiv:2002.04523](https://arxiv.org/abs/2002.04523)
+- **[Empirical]** Kang, B., et al. *How Far is Video Generation from World Model: A Physical Law Perspective.* 2024. — [arXiv:2411.02385](https://arxiv.org/abs/2411.02385)
+- **[Methodology]** Hewitt, J., Liang, P. *Designing and Interpreting Probes with Control Tasks.* EMNLP, 2019 — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[Methodology]** Fluri, L., Paleka, D., Tramèr, F. *Evaluating Superhuman Models with Consistency Checks.* IEEE SaTML, 2024 — [DOI](https://doi.org/10.1109/satml59370.2024.00017)
+- **[Systems]** Schrittwieser, J., et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature 588, 2020 — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- **[Survey]** Belinkov, Y. *Probing Classifiers: Promises, Shortcomings, and Advances.* Computational Linguistics 48(1), 2022 — [DOI](https://doi.org/10.1162/coli_a_00422)
 
 ## 10. Worked Example
 

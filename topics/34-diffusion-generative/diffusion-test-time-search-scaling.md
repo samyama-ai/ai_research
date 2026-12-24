@@ -4,10 +4,11 @@ title: "Test-Time Scaling Laws for Generative Search Over Noise"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Test-Time Scaling Laws for Generative Search Over Noise
@@ -88,6 +89,8 @@ Third: **held-out ground truth is scarce.** Human preference at $10^4$ pairwise 
 - **Test-time alignment without fine-tuning** — KAIST and others on SMC-based reward alignment claiming reduced over-optimization relative to reward fine-tuning *(frontier — verify the over-optimization claim; it is a benchmark number, not an ablation)*.
 - **Compute-optimal allocation transfer from LLMs** — the Snell et al. difficulty-conditional allocation applied to prompt difficulty in T2I; discussed, not published at scale *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)); and Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** SiT-XL/2 or DiT-XL/2, ImageNet 256×256, class-conditional, CFG on. $T = 250$, so 500 forward passes per candidate at $118.6$ GFLOPs each $\approx 5.9 \times 10^{13}$ FLOPs per candidate. Sweep $n \in \{1,2,4,\dots,1024\}$ (11 points), 10,000 prompts/classes per point. Largest arm: $10^4 \times 1024 \times 5.9\times10^{13} = 6.0\times10^{20}$ FLOPs $\approx 420$ H100-hours at 40% MFU; geometric sum over all arms $\approx 850$ H100-hours per condition.
@@ -104,17 +107,19 @@ If $\rho_{\text{eff}} \ge 0.7$ and the CI on $\hat\beta$ excludes 0, generative 
 
 ## 9. Key References
 
-- **[SOTA]** Nanye Ma, Shangyuan Tong, Haolin Jia, Hexiang Hu, Yu-Chuan Su, Mingda Zhang, Xuan Yang, Yandong Li, Tommi Jaakkola, Xuhui Jia, Saining Xie. *Inference-Time Scaling for Diffusion Models beyond Scaling Denoising Steps.* 2025. — arXiv:2501.09732
-- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — arXiv:2011.13456
-- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS 2020. — arXiv:2006.11239
-- **[Foundational]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — arXiv:2206.00364
-- **[SOTA]** Luhuan Wu, Brian L. Trippe, Christian A. Naesseth, David M. Blei, John P. Cunningham. *Practical and Asymptotically Exact Conditional Sampling in Diffusion Models.* NeurIPS 2023. — arXiv:2306.17775
-- **[Theory]** Ahmad Beirami, Alekh Agarwal, Jonathan Berant, Alexander D'Amour, Jacob Eisenstein, Chirag Nagpal, Ananda Theertha Suresh. *Theoretical guarantees on the best-of-n alignment policy.* 2024. — arXiv:2401.01879
-- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Raghav Singhal, Zachary Horvitz, Ryan Teehan, Mengye Ren, Zhou Yu, Kathleen McKeown, Rajesh Ranganath. *A General Framework for Inference-time Scaling and Steering of Diffusion Models.* 2025.
-- **[Related]** Kevin Black, Michael Janner, Yilun Du, Ilya Kostrikov, Sergey Levine. *Training Diffusion Models with Reinforcement Learning.* ICLR 2024. — arXiv:2305.13301
-- **[Related]** Kevin Clark, Paul Vicol, Kevin Swersky, David J. Fleet. *Directly Fine-Tuning Diffusion Models on Differentiable Rewards.* ICLR 2024. — arXiv:2309.17400
-- **[Related]** William Peebles, Saining Xie. *Scalable Diffusion Models with Transformers.* ICCV 2023. — arXiv:2212.09748
+- **[SOTA]** Nanye Ma, Shangyuan Tong, Haolin Jia, Hexiang Hu, Yu-Chuan Su, Mingda Zhang, Xuan Yang, Yandong Li, Tommi Jaakkola, Xuhui Jia, Saining Xie. *Inference-Time Scaling for Diffusion Models beyond Scaling Denoising Steps.* 2025. — [arXiv:2501.09732](https://arxiv.org/abs/2501.09732)
+- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[SOTA]** Luhuan Wu, Brian L. Trippe, Christian A. Naesseth, David M. Blei, John P. Cunningham. *Practical and Asymptotically Exact Conditional Sampling in Diffusion Models.* NeurIPS 2023. — [arXiv:2306.17775](https://arxiv.org/abs/2306.17775) — [DOI](https://doi.org/10.52202/075280-1363)
+- **[Theory]** Ahmad Beirami, Alekh Agarwal, Jonathan Berant, Alexander D'Amour, Jacob Eisenstein, Chirag Nagpal, Ananda Theertha Suresh. *Theoretical guarantees on the best-of-n alignment policy.* 2024. — [arXiv:2401.01879](https://arxiv.org/abs/2401.01879)
+- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Raghav Singhal, Zachary Horvitz, Ryan Teehan, Mengye Ren, Zhou Yu, Kathleen McKeown, Rajesh Ranganath. *A General Framework for Inference-time Scaling and Steering of Diffusion Models.* 2025 — [arXiv:2501.06848](https://arxiv.org/abs/2501.06848)
+- **[Related]** Kevin Black, Michael Janner, Yilun Du, Ilya Kostrikov, Sergey Levine. *Training Diffusion Models with Reinforcement Learning.* ICLR 2024. — [arXiv:2305.13301](https://arxiv.org/abs/2305.13301)
+- **[Related]** Kevin Clark, Paul Vicol, Kevin Swersky, David J. Fleet. *Directly Fine-Tuning Diffusion Models on Differentiable Rewards.* ICLR 2024. — [arXiv:2309.17400](https://arxiv.org/abs/2309.17400)
+- **[Related]** William Peebles, Saining Xie. *Scalable Diffusion Models with Transformers.* ICCV 2023. — [arXiv:2212.09748](https://arxiv.org/abs/2212.09748) — [DOI](https://doi.org/10.1109/iccv51070.2023.00387)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
 
 ## 10. Worked Example
 

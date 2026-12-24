@@ -4,10 +4,11 @@ title: "Optimal Sampling Temperature for Training-Data Generation"
 topic: 30-synthetic-data
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Sampling Temperature for Training-Data Generation
@@ -106,6 +107,8 @@ Second, the objective requires a *student training run per temperature per seed*
 - **Verification-first pipelines.** Work arguing that scaling synthetic data requires verification rather than better sampling (Feng et al., 2024) implies the $T$ optimum is set by verifier strength — testable and untested.
 - **Diversity metrology.** Cluster-based and LLM-judged diversity scores for synthetic instruction corpora are being proposed; none is yet validated against student gain *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Generator: Llama-3.1-8B-Instruct. Prompts: 12k MATH + GSM8K training problems. Grid $T \in \{0.2, 0.4, 0.6, 0.8, 1.0, 1.2\}$. **Budget matched in generator output tokens**, not samples: fix $B = 3\times10^9$ tokens per arm, so high-$T$ arms get fewer samples because their completions are longer. Filter by final-answer check plus MinHash dedup at Jaccard $0.8$. Subsample each arm to exactly 200M student-training tokens (discarding surplus) so dataset size is identical across arms. Student: Llama-3.2-1B, full fine-tune, 3 seeds. Total: 18 fine-tunes plus 6 generation runs — roughly a few thousand A100-hours.
@@ -118,20 +121,22 @@ Seed-to-seed std at this scale is about 0.6 points, so the decision rule is: $\D
 
 ## 9. Key References
 
-- **[Foundational]** Ari Holtzman, Jan Buys, Li Du, Maxwell Forbes, Yejin Choi. *The Curious Case of Neural Text Degeneration.* ICLR, 2020. — arXiv:1904.09751
-- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* Technical report, 2021. — arXiv:2107.03374
-- **[Foundational]** Eric Zelikman, Yuhuai Wu, Jesse Mu, Noah D. Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS, 2022. — arXiv:2203.14465
-- **[SOTA]** Hritik Bansal, Arian Hosseini, Rishabh Agarwal, Vinh Q. Tran, Mehran Kazemi. *Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling.* ICLR, 2025.
-- **[SOTA]** Avi Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR, 2024. — arXiv:2312.06585
-- **[Result]** Matthew Renze, Erhan Guven. *The Effect of Sampling Temperature on Problem Solving in Large Language Models.* 2024.
-- **[Result]** Max Peeperkorn, Tom Kouwenhoven, Dan Brown, Anna Jordanous. *Is Temperature the Creativity Parameter of Large Language Models?* ICCC, 2024.
-- **[Result]** John Hewitt, Christopher D. Manning, Percy Liang. *Truncation Sampling as Language Model Desmoothing.* Findings of EMNLP, 2022.
-- **[Result]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Result]** Matthias Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024.
-- **[Result]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024.
-- **[Result]** Robert Kirk et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024.
-- **[Metric]** Dan Friedman, Adji Bousso Dieng. *The Vendi Score: A Diversity Evaluation Metric for Machine Learning.* TMLR, 2023.
-- **[Survey]** Lin Long et al. *On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey.* Findings of ACL, 2024.
+- **[Foundational]** Ari Holtzman, Jan Buys, Li Du, Maxwell Forbes, Yejin Choi. *The Curious Case of Neural Text Degeneration.* ICLR, 2020. — [arXiv:1904.09751](https://arxiv.org/abs/1904.09751)
+- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* Technical report, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[Foundational]** Eric Zelikman, Yuhuai Wu, Jesse Mu, Noah D. Goodman. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS, 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[SOTA]** Hritik Bansal, Arian Hosseini, Rishabh Agarwal, Vinh Q. Tran, Mehran Kazemi. *Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling.* ICLR, 2025 — [arXiv:2408.16737](https://arxiv.org/abs/2408.16737)
+- **[SOTA]** Avi Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR, 2024. — [arXiv:2312.06585](https://arxiv.org/abs/2312.06585)
+- **[Result]** Matthew Renze, Erhan Guven. *The Effect of Sampling Temperature on Problem Solving in Large Language Models.* 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.432)
+- **[Result]** Max Peeperkorn, Tom Kouwenhoven, Dan Brown, Anna Jordanous. *Is Temperature the Creativity Parameter of Large Language Models?* ICCC, 2024 — [arXiv:2405.00492](https://arxiv.org/abs/2405.00492)
+- **[Result]** John Hewitt, Christopher D. Manning, Percy Liang. *Truncation Sampling as Language Model Desmoothing.* Findings of EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.249)
+- **[Result]** Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Result]** Matthias Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024 — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Result]** Elvis Dohmatob, Yunzhen Feng, Pu Yang, Francois Charton, Julia Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024 — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[Result]** Robert Kirk et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024 — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Metric]** Dan Friedman, Adji Bousso Dieng. *The Vendi Score: A Diversity Evaluation Metric for Machine Learning.* TMLR, 2023 — [arXiv:2210.02410](https://arxiv.org/abs/2210.02410)
+- **[Survey]** Lin Long et al. *On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey.* Findings of ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.658)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

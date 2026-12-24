@@ -4,10 +4,11 @@ title: "Lost-in-the-Middle: Mechanistic Cause"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lost-in-the-Middle: Mechanistic Cause
@@ -89,6 +90,8 @@ The core obstruction is **non-identifiability of the standard design** (§2): th
 - **Data-side attribution.** Position-frequency balancing during long-context continued pretraining; largely industry, rarely ablated in public. *(frontier — verify.)*
 - **Bias outside decoders.** Growing evidence in rerankers and multimodal encoders, which constrains decoder-only explanations.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Design: break the collinearity, then attribute.**
@@ -112,17 +115,18 @@ Cost estimate: 4 × 100B tokens at 1.4B params ≈ $4 \times 6ND \approx 3.4\tim
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Theory SOTA]** Xinyi Wu, Yifei Wang, Stefanie Jegelka, Ali Jadbabaie. *On the Emergence of Position Bias in Transformers.* ICML, 2025.
-- **[Mechanism]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Mechanism]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025.
-- **[Mechanism]** Federico Barbero, Alex Vitvitskyi, Christos Perivolaropoulos, Razvan Pascanu, Petar Veličković. *Round and Round We Go! What Makes Rotary Positional Encodings Useful?* ICLR, 2025.
-- **[Mitigation SOTA]** Cheng-Yu Hsieh, Yung-Sung Chuang, Chun-Liang Li, Zifeng Wang, Long T. Le, Abhishek Kumar, James Glass, Alexander Ratner, Chen-Yu Lee, Ranjay Krishna, Tomas Pfister. *Found in the Middle: Calibrating Positional Attention Bias Improves Long Context Utilization.* ACL Findings, 2024.
-- **[Mitigation SOTA]** Zhenyu Zhang, Runjin Chen, Shiwei Liu, Zhewei Yao, Olatunji Ruwase, Beidi Chen, Xiaoxia Wu, Zhangyang Wang. *Found in the Middle: How Language Models Use Long Contexts Better via Plug-and-Play Positional Encoding.* 2024.
-- **[SOTA / data cause]** Chenxin An, Jun Zhang, Ming Zhong, Lei Li, Shansan Gong, Yao Luo, Jingjing Xu, Lingpeng Kong. *Why Does the Effective Context Length of LLMs Fall Short?* ICLR, 2025.
-- **[Benchmark]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024.
-- **[Related]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024.
-- **[Ablation baseline]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS, 2023.
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Theory SOTA]** Xinyi Wu, Yifei Wang, Stefanie Jegelka, Ali Jadbabaie. *On the Emergence of Position Bias in Transformers.* ICML, 2025 — [arXiv:2502.01951](https://arxiv.org/abs/2502.01951)
+- **[Mechanism]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Mechanism]** Xiangming Gu, Tianyu Pang, Chao Du, Qian Liu, Fengzhuo Zhang, Cunxiao Du, Ye Wang, Min Lin. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR, 2025 — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[Mechanism]** Federico Barbero, Alex Vitvitskyi, Christos Perivolaropoulos, Razvan Pascanu, Petar Veličković. *Round and Round We Go! What Makes Rotary Positional Encodings Useful?* ICLR, 2025 — [arXiv:2410.06205](https://arxiv.org/abs/2410.06205)
+- **[Mitigation SOTA]** Cheng-Yu Hsieh, Yung-Sung Chuang, Chun-Liang Li, Zifeng Wang, Long T. Le, Abhishek Kumar, James Glass, Alexander Ratner, Chen-Yu Lee, Ranjay Krishna, Tomas Pfister. *Found in the Middle: Calibrating Positional Attention Bias Improves Long Context Utilization.* ACL Findings, 2024 — [arXiv:2406.16008](https://arxiv.org/abs/2406.16008)
+- **[Mitigation SOTA]** Zhenyu Zhang, Runjin Chen, Shiwei Liu, Zhewei Yao, Olatunji Ruwase, Beidi Chen, Xiaoxia Wu, Zhangyang Wang. *Found in the Middle: How Language Models Use Long Contexts Better via Plug-and-Play Positional Encoding.* 2024 — [DOI](https://doi.org/10.52202/079017-1943)
+- **[SOTA / data cause]** Chenxin An, Jun Zhang, Ming Zhong, Lei Li, Shansan Gong, Yao Luo, Jingjing Xu, Lingpeng Kong. *Why Does the Effective Context Length of LLMs Fall Short?* ICLR, 2025 — [arXiv:2410.18745](https://arxiv.org/abs/2410.18745)
+- **[Benchmark]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024 — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Related]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Ablation baseline]** Amirhossein Kazemnejad, Inkit Padhi, Karthikeyan Natesan Ramamurthy, Payel Das, Siva Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1082)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Attention Head Ablation Redundancy and Self-Repair"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Head Ablation Redundancy and Self-Repair
@@ -98,6 +99,8 @@ Compute is not the binding constraint; a full head-level sweep on GPT-2 small is
 - **Training-dynamics.** Checkpoint-series studies (Pythia, OLMo) asking when backup behaviour appears relative to induction-head formation.
 - **Safety-relevant use.** Whether self-repair defeats ablation-based capability removal / unlearning — i.e. an ablated capability returning through backup pathways. This is the applied motivation and is actively pursued at Anthropic, DeepMind, and in the open-source interpretability community. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does self-repair scale with model size, or is it a small-model artifact of LayerNorm rescaling?
@@ -114,16 +117,18 @@ Cost estimate: about $6 \times 50 \times 3$ ablated evaluation passes over 5,000
 
 ## 9. Key References
 
-- **[Foundational]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[Foundational]** Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, Ivan Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — arXiv:1905.09418
-- **[Foundational]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — arXiv:2211.00593
-- **[SOTA]** Thomas McGrath, Matthew Rahtz, János Kramár, Vladimir Mikulik, Shane Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — arXiv:2307.15771
-- **[SOTA]** Cody Rushing, Neel Nanda. *Explorations of Self-Repair in Language Models.* ICML, 2024. — arXiv:2402.15390
-- **[SOTA]** Callum McDougall, Arthur Conmy, Cody Rushing, Thomas McGrath, Neel Nanda. *Copy Suppression: Comprehensively Understanding an Attention Head.* 2023. — arXiv:2310.04625
-- **[Method]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — arXiv:2304.14997
-- **[Method]** Aaquib Syed, Can Rager, Arthur Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2024. — arXiv:2310.10348
-- **[Survey]** Stefan Heimersheim, Neel Nanda. *How to use and interpret activation patching.* 2024. — arXiv:2404.15255
-- **[Context]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
+- **[Foundational]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, Ivan Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[Foundational]** Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Thomas McGrath, Matthew Rahtz, János Kramár, Vladimir Mikulik, Shane Legg. *The Hydra Effect: Emergent Self-repair in Language Model Computations.* 2023. — [arXiv:2307.15771](https://arxiv.org/abs/2307.15771)
+- **[SOTA]** Cody Rushing, Neel Nanda. *Explorations of Self-Repair in Language Models.* ICML, 2024. — [arXiv:2402.15390](https://arxiv.org/abs/2402.15390)
+- **[SOTA]** Callum McDougall, Arthur Conmy, Cody Rushing, Thomas McGrath, Neel Nanda. *Copy Suppression: Comprehensively Understanding an Attention Head.* 2023. — [arXiv:2310.04625](https://arxiv.org/abs/2310.04625)
+- **[Method]** Arthur Conmy, Augustine Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adrià Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[Method]** Aaquib Syed, Can Rager, Arthur Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2024. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[Survey]** Stefan Heimersheim, Neel Nanda. *How to use and interpret activation patching.* 2024. — [arXiv:2404.15255](https://arxiv.org/abs/2404.15255)
+- **[Context]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Universal Transformers and Parameter Sharing Across Depth"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Universal Transformers and Parameter Sharing Across Depth
@@ -89,6 +90,8 @@ Secondary: **confounded measurement.** ALBERT-style results bundle sharing with 
 - **On-device serving.** Sub-1B models where weight memory, not FLOPs, binds; sharing is already shipping here.
 - **Expressivity.** Merrill & Sabharwal and the formal-languages community on log-depth and chain-of-thought separations.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hao et al. (2025) on *Training Large Language Models to Reason in a Continuous Latent Space* ([DOI](https://doi.org/10.52202/087201-0388)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train a 4-arm grid at three sizes — $N_{\text{act}} \in \{350\text{M}, 1.4\text{B}, 7\text{B}\}$ — on an identical 300B-token corpus, identical tokenizer, identical data order, identical LR schedule tuned per arm.
@@ -103,20 +106,21 @@ Cost: roughly $12 \times 6 \times N_{\text{act}} \times 3\times10^{11}$ FLOPs su
 
 ## 9. Key References
 
-- **[Foundational]** Dehghani, Gouws, Vinyals, Uszkoreit, Kaiser. *Universal Transformers.* ICLR 2019. — arXiv:1807.03819
-- **[Foundational]** Lan, Chen, Goodman, Gimpel, Sharma, Soricut. *ALBERT: A Lite BERT for Self-supervised Learning of Language Representations.* ICLR 2020. — arXiv:1909.11942
-- **[Foundational]** Bai, Kolter, Koltun. *Deep Equilibrium Models.* NeurIPS 2019. — arXiv:1909.01377
+- **[Foundational]** Dehghani, Gouws, Vinyals, Uszkoreit, Kaiser. *Universal Transformers.* ICLR 2019. — [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)
+- **[Foundational]** Lan, Chen, Goodman, Gimpel, Sharma, Soricut. *ALBERT: A Lite BERT for Self-supervised Learning of Language Representations.* ICLR 2020. — [arXiv:1909.11942](https://arxiv.org/abs/1909.11942)
+- **[Foundational]** Bai, Kolter, Koltun. *Deep Equilibrium Models.* NeurIPS 2019. — [arXiv:1909.01377](https://arxiv.org/abs/1909.01377)
 - **[Theory]** Pérez, Barceló, Marinković. *Attention is Turing-Complete.* JMLR 22(75), 2021.
-- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024.
-- **[SOTA]** Csordás, Irie, Schmidhuber, Potts, Manning. *MoEUT: Mixture-of-Experts Universal Transformers.* NeurIPS 2024.
-- **[SOTA]** Bae, Fisch, Harutyunyan, Ji, Kim, Schuster. *Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA.* ICLR 2025.
-- **[SOTA]** Geiping, McLeish, Jain, Kirchenbauer, Singh, Bartoldson, Kailkhura, Bhatele, Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025.
-- **[Empirical]** Takase, Kiyono. *Lessons on Parameter Sharing across Layers in Transformers.* SustaiNLP @ ACL 2023.
-- **[Empirical]** Yang, Lee, Nowak, Papailiopoulos. *Looped Transformers are Better at Learning Learning Algorithms.* ICLR 2024.
-- **[Empirical]** Fan, Du, Wang, Deng, Ma. *Looped Transformers for Length Generalization.* ICLR 2025.
-- **[Empirical]** Liu et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML 2024.
-- **[Empirical]** Ontañón, Ainslie, Cvicek, Fisher. *Making Transformers Solve Compositional Tasks.* ACL 2022.
-- **[Survey]** Giannou, Rajput, Sohn, Lee, Lee, Papailiopoulos. *Looped Transformers as Programmable Computers.* ICML 2023.
+- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024 — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[SOTA]** Csordás, Irie, Schmidhuber, Potts, Manning. *MoEUT: Mixture-of-Experts Universal Transformers.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-0897)
+- **[SOTA]** Bae, Fisch, Harutyunyan, Ji, Kim, Schuster. *Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA.* ICLR 2025 — [arXiv:2410.20672](https://arxiv.org/abs/2410.20672)
+- **[SOTA]** Geiping, McLeish, Jain, Kirchenbauer, Singh, Bartoldson, Kailkhura, Bhatele, Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025 — [DOI](https://doi.org/10.52202/085713-1380)
+- **[Empirical]** Takase, Kiyono. *Lessons on Parameter Sharing across Layers in Transformers.* SustaiNLP @ ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.sustainlp-1.5)
+- **[Empirical]** Yang, Lee, Nowak, Papailiopoulos. *Looped Transformers are Better at Learning Learning Algorithms.* ICLR 2024 — [arXiv:2311.12424](https://arxiv.org/abs/2311.12424)
+- **[Empirical]** Fan, Du, Wang, Deng, Ma. *Looped Transformers for Length Generalization.* ICLR 2025 — [arXiv:2409.15647](https://arxiv.org/abs/2409.15647)
+- **[Empirical]** Liu et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML 2024 — [arXiv:2402.14905](https://arxiv.org/abs/2402.14905)
+- **[Empirical]** Ontañón, Ainslie, Cvicek, Fisher. *Making Transformers Solve Compositional Tasks.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.251)
+- **[Survey]** Giannou, Rajput, Sohn, Lee, Lee, Papailiopoulos. *Looped Transformers as Programmable Computers.* ICML 2023 — [arXiv:2301.13196](https://arxiv.org/abs/2301.13196)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, et al.. *Training Large Language Models to Reason in a Continuous Latent Space.* 2025. — [DOI](https://doi.org/10.52202/087201-0388)
 
 ## 10. Worked Example
 

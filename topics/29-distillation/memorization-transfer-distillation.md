@@ -4,10 +4,11 @@ title: "Memorization Transfer in Distillation"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memorization Transfer in Distillation
@@ -103,18 +104,18 @@ Interpretation: $\tau < 0.05$ at duplication 1 and $\tau > 0.5$ at duplication 3
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — arXiv:1503.02531
-- **[Foundational]** Nicholas Carlini, Chang Liu, Úlfar Erlingsson, Jernej Kos, Dawn Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security 2019. — arXiv:1802.08232
-- **[SOTA]** Matthew Jagielski, Milad Nasr, Katherine Lee, Christopher A. Choquette-Choo, Nicholas Carlini, Florian Tramèr. *Students Parrot Their Teachers: Membership Inference on Model Distillation.* NeurIPS 2023. — arXiv:2303.03446
-- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — arXiv:2202.07646
-- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P 2022. — arXiv:2112.03570
-- **[Foundational]** Nicolas Papernot, Martín Abadi, Úlfar Erlingsson, Ian Goodfellow, Kunal Talwar. *Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data.* ICLR 2017. — arXiv:1610.05755
-- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC 2020. — arXiv:1906.05271
-- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020. — arXiv:2008.03703
-- Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — arXiv:1911.05248
-- Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — arXiv:2402.07841
-- Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
-- **[Survey]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP 2016. — arXiv:1606.07947
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NIPS 2014 Deep Learning Workshop. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Nicholas Carlini, Chang Liu, Úlfar Erlingsson, Jernej Kos, Dawn Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security 2019. — [arXiv:1802.08232](https://arxiv.org/abs/1802.08232)
+- **[SOTA]** Matthew Jagielski, Milad Nasr, Katherine Lee, Christopher A. Choquette-Choo, Nicholas Carlini, Florian Tramèr. *Students Parrot Their Teachers: Membership Inference on Model Distillation.* NeurIPS 2023. — [arXiv:2303.03446](https://arxiv.org/abs/2303.03446) — [DOI](https://doi.org/10.52202/075280-1921)
+- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[Foundational]** Nicolas Papernot, Martín Abadi, Úlfar Erlingsson, Ian Goodfellow, Kunal Talwar. *Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data.* ICLR 2017. — [arXiv:1610.05755](https://arxiv.org/abs/1610.05755)
+- **[Foundational]** Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Foundational]** Vitaly Feldman, Chiyuan Zhang. *What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation.* NeurIPS 2020. — [arXiv:2008.03703](https://arxiv.org/abs/2008.03703)
+- Sara Hooker, Aaron Courville, Gregory Clark, Yann Dauphin, Andrea Frome. *What Do Compressed Deep Neural Networks Forget?* 2019. — [arXiv:1911.05248](https://arxiv.org/abs/1911.05248)
+- Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[Survey]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
 
 ## 10. Worked Example
 

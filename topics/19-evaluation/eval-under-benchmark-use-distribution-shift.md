@@ -4,10 +4,11 @@ title: "Evaluation Under Distribution Shift Between Benchmark and Use"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Evaluation Under Distribution Shift Between Benchmark and Use
@@ -113,22 +114,22 @@ Cost: dominated by human labeling of 3,000 items, roughly 500 annotator-hours. C
 
 ## 9. Key References
 
-- **[Foundational]** Ben-David, Blitzer, Crammer, Kulesza, Pereira, Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010.
+- **[Foundational]** Ben-David, Blitzer, Crammer, Kulesza, Pereira, Vaughan. *A Theory of Learning from Different Domains.* Machine Learning 79(1–2), 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
 - **[Foundational]** Ben-David, Lu, Luu, Pál. *Impossibility Theorems for Domain Adaptation.* AISTATS, 2010.
-- **[Foundational]** Shimodaira. *Improving Predictive Inference under Covariate Shift by Weighting the Log-Likelihood Function.* Journal of Statistical Planning and Inference, 2000.
-- **[Foundational]** Torralba, Efros. *Unbiased Look at Dataset Bias.* CVPR, 2011.
-- **[SOTA]** Recht, Roelofs, Schmidt, Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — arXiv:1902.10811
-- **[SOTA]** Taori, Dave, Shankar, Carlini, Recht, Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — arXiv:2007.00644
-- **[SOTA]** Miller, Taori, Raghunathan, Sagawa, Koh, Shankar, Liang, Carmon, Schmidt. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — arXiv:2107.04649
-- **[SOTA]** Baek, Jiang, Raghunathan, Kolter. *Agreement-on-the-Line: Predicting the Performance of Neural Networks under Distribution Shift.* NeurIPS, 2022.
+- **[Foundational]** Shimodaira. *Improving Predictive Inference under Covariate Shift by Weighting the Log-Likelihood Function.* Journal of Statistical Planning and Inference, 2000 — [DOI](https://doi.org/10.1016/s0378-3758(00)00115-4)
+- **[Foundational]** Torralba, Efros. *Unbiased Look at Dataset Bias.* CVPR, 2011 — [DOI](https://doi.org/10.1109/cvpr.2011.5995347)
+- **[SOTA]** Recht, Roelofs, Schmidt, Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — [arXiv:1902.10811](https://arxiv.org/abs/1902.10811)
+- **[SOTA]** Taori, Dave, Shankar, Carlini, Recht, Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — [arXiv:2007.00644](https://arxiv.org/abs/2007.00644)
+- **[SOTA]** Miller, Taori, Raghunathan, Sagawa, Koh, Shankar, Liang, Carmon, Schmidt. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — [arXiv:2107.04649](https://arxiv.org/abs/2107.04649)
+- **[SOTA]** Baek, Jiang, Raghunathan, Kolter. *Agreement-on-the-Line: Predicting the Performance of Neural Networks under Distribution Shift.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1401)
 - **[SOTA]** Zhao, des Combes, Zhang, Gordon. *On Learning Invariant Representations for Domain Adaptation.* ICML, 2019.
-- **[SOTA]** Angelopoulos, Bates, Fannjiang, Jordan, Zrnic. *Prediction-Powered Inference.* Science 382(6671), 2023.
-- **[SOTA]** Tibshirani, Barber, Candès, Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019.
-- **[Benchmark]** Koh et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts.* ICML, 2021. — arXiv:2012.07421
-- **[Benchmark]** Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — arXiv:2405.00332
+- **[SOTA]** Angelopoulos, Bates, Fannjiang, Jordan, Zrnic. *Prediction-Powered Inference.* Science 382(6671), 2023 — [DOI](https://doi.org/10.1126/science.adi6000)
+- **[SOTA]** Tibshirani, Barber, Candès, Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019 — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[Benchmark]** Koh et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts.* ICML, 2021. — [arXiv:2012.07421](https://arxiv.org/abs/2012.07421)
+- **[Benchmark]** Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
 - **[Survey]** Liao, Taori, Raji, Schmidt. *Are We Learning Yet? A Meta Review of Evaluation Failures Across Machine Learning.* NeurIPS Datasets & Benchmarks, 2021.
-- **[Survey]** Raji, Bender, Paullada, Denton, Hanna. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021.
-- **[Practice]** Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
+- **[Survey]** Raji, Bender, Paullada, Denton, Hanna. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021 — [arXiv:2111.15366](https://arxiv.org/abs/2111.15366)
+- **[Practice]** Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
 
 ## 10. Worked Example
 

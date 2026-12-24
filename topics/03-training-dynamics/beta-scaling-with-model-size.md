@@ -4,10 +4,11 @@ title: "Optimizer Hyperparameter Beta Scaling with Model Size"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimizer Hyperparameter Beta Scaling with Model Size
@@ -97,6 +98,8 @@ Second: the decision requires a *joint* $(\eta, \beta_2, \epsilon)$ sweep, becau
 - **Token-timescale framing** (Marek, Lotfi, Wilson, Goldblum and collaborators, 2025) is the most direct current attack: set $\beta_2$ from a target half-life in tokens rather than steps.
 - **Industrial hyperparameter scaling laws** (StepFun's Step Law 2025; DeepSeek LLM 2024) fit $\eta$ and $B$ surfaces at scale but freeze betas; extending their grids by one axis is the cheapest path to an answer for a lab that already owns the infrastructure. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Decoder-only transformers in $\mu$P, depth $L = 24$ fixed, widths $n \in \{256, 512, 1024, 2048\}$ (64× parameter range). Token budget $D = 20N$ (Chinchilla). **Batch size fixed at $B = 2^{18} = 262{,}144$ tokens for all four widths** — this is the whole point; it removes the confound. Fixed WSD schedule, 2% warmup, no gradient clipping (clipping hides $\beta_2$ effects).
@@ -112,20 +115,21 @@ Second: the decision requires a *joint* $(\eta, \beta_2, \epsilon)$ sweep, becau
 
 ## 9. Key References
 
-- **[Foundational]** Kingma, D. P., Ba, J. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — arXiv:1412.6980
-- **[Foundational]** Loshchilov, I., Hutter, F. *Decoupled Weight Decay Regularization.* ICLR, 2019. — arXiv:1711.05101
-- **[Theory SOTA]** Malladi, S., Lyu, K., Panigrahi, A., Arora, S. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — arXiv:2205.10287
-- **[Theory]** Busbridge, D., Ramapuram, J., Ablin, P., Likhomanenko, T., Dhekane, E. G., Suau, X., Webb, R. *How to Scale Your EMA.* NeurIPS, 2023. — arXiv:2307.13813
-- **[Theory]** Défossez, A., Bottou, L., Bach, F., Usunier, N. *A Simple Convergence Proof of Adam and Adagrad.* TMLR, 2022. — arXiv:2003.02395
-- **[SOTA]** Yang, G., Hu, E. J., Babuschkin, I., Sidor, S., Liu, X., Farhi, D., Ryder, N., Pachocki, J., Chen, W., Gao, J. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021 / arXiv 2022. — arXiv:2203.03466
-- **[SOTA]** Everett, K., Xiao, L., Wortsman, M., Alemi, A. A., Novak, R., Liu, P. J., Gur, I., Sohl-Dickstein, J., Kaelbling, L. P., Lee, J., Pennington, J. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
-- **[SOTA]** Wortsman, M., Liu, P. J., Xiao, L., Everett, K., Alemi, A., Adlam, B., Co-Reyes, J. D., Gur, I., Kumar, A., Novak, R., Pennington, J., Sohl-Dickstein, J., Xu, K., Lee, J., Gilmer, J., Kornblith, S. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Empirical]** Zhang, H., Morwani, D., Vyas, N., Wu, J., Zou, D., Ghosh, U., Ghosh, M., Brandfonbrener, D., Kakade, S. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — arXiv:2410.21676
-- **[Empirical]** Shallue, C. J., Lee, J., Antognini, J., Sohl-Dickstein, J., Frostig, R., Dahl, G. E. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
-- **[Empirical]** Porian, T., Wortsman, M., Jitsev, J., Schmidt, L., Carmon, Y. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS, 2024. — arXiv:2406.19146
-- **[Context]** Brown, T. B., et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020 (GPT-3 config: $\beta_2 = 0.95$). — arXiv:2005.14165
-- **[Context]** Touvron, H., et al. *LLaMA: Open and Efficient Foundation Language Models.* 2023 ($\beta_1=0.9$, $\beta_2=0.95$). — arXiv:2302.13971
-- **[Survey]** Bernstein, J., Newhouse, L. *Old Optimizer, New Norm: An Anthology.* 2024. — arXiv:2409.20325
+- **[Foundational]** Kingma, D. P., Ba, J. *Adam: A Method for Stochastic Optimization.* ICLR, 2015. — [arXiv:1412.6980](https://arxiv.org/abs/1412.6980)
+- **[Foundational]** Loshchilov, I., Hutter, F. *Decoupled Weight Decay Regularization.* ICLR, 2019. — [arXiv:1711.05101](https://arxiv.org/abs/1711.05101)
+- **[Theory SOTA]** Malladi, S., Lyu, K., Panigrahi, A., Arora, S. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — [arXiv:2205.10287](https://arxiv.org/abs/2205.10287) — [DOI](https://doi.org/10.52202/068431-0559)
+- **[Theory]** Busbridge, D., Ramapuram, J., Ablin, P., Likhomanenko, T., Dhekane, E. G., Suau, X., Webb, R. *How to Scale Your EMA.* NeurIPS, 2023. — [arXiv:2307.13813](https://arxiv.org/abs/2307.13813) — [DOI](https://doi.org/10.52202/075280-3197)
+- **[Theory]** Défossez, A., Bottou, L., Bach, F., Usunier, N. *A Simple Convergence Proof of Adam and Adagrad.* TMLR, 2022. — [arXiv:2003.02395](https://arxiv.org/abs/2003.02395)
+- **[SOTA]** Yang, G., Hu, E. J., Babuschkin, I., Sidor, S., Liu, X., Farhi, D., Ryder, N., Pachocki, J., Chen, W., Gao, J. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021 / arXiv 2022. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Everett, K., Xiao, L., Wortsman, M., Alemi, A. A., Novak, R., Liu, P. J., Gur, I., Sohl-Dickstein, J., Kaelbling, L. P., Lee, J., Pennington, J. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[SOTA]** Wortsman, M., Liu, P. J., Xiao, L., Everett, K., Alemi, A., Adlam, B., Co-Reyes, J. D., Gur, I., Kumar, A., Novak, R., Pennington, J., Sohl-Dickstein, J., Xu, K., Lee, J., Gilmer, J., Kornblith, S. *Small-scale Proxies for Large-scale Transformer Training Instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Empirical]** Zhang, H., Morwani, D., Vyas, N., Wu, J., Zou, D., Ghosh, U., Ghosh, M., Brandfonbrener, D., Kakade, S. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025. — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[Empirical]** Shallue, C. J., Lee, J., Antognini, J., Sohl-Dickstein, J., Frostig, R., Dahl, G. E. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[Empirical]** Porian, T., Wortsman, M., Jitsev, J., Schmidt, L., Carmon, Y. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS, 2024. — [arXiv:2406.19146](https://arxiv.org/abs/2406.19146) — [DOI](https://doi.org/10.52202/079017-3189)
+- **[Context]** Brown, T. B., et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020 (GPT-3 config: $\beta_2 = 0.95$). — [arXiv:2005.14165](https://arxiv.org/abs/2005.14165)
+- **[Context]** Touvron, H., et al. *LLaMA: Open and Efficient Foundation Language Models.* 2023 ($\beta_1=0.9$, $\beta_2=0.95$). — [arXiv:2302.13971](https://arxiv.org/abs/2302.13971)
+- **[Survey]** Bernstein, J., Newhouse, L. *Old Optimizer, New Norm: An Anthology.* 2024. — [arXiv:2409.20325](https://arxiv.org/abs/2409.20325)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

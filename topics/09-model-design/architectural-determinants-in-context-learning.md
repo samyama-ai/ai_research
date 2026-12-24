@@ -4,10 +4,11 @@ title: "Architectural Determinants of In-Context Learning"
 topic: 09-model-design
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Architectural Determinants of In-Context Learning
@@ -97,6 +98,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Mechanistic accounts of the phase change.** Task-diversity thresholds, abrupt-learning dynamics (Reddy; Chan/Singh at DeepMind).
 - **Learned-optimizer framing.** Whether trained attention implements preconditioned GD, and what recurrence implements instead *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the ICL gap between attention and fixed-state recurrence explained entirely by recurrent state size?
@@ -109,24 +112,26 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 
 ## 9. Key References
 
-- **[Foundational]** T. Brown et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020. — arXiv:2005.14165
-- **[Foundational]** C. Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — arXiv:2209.11895
+- **[Foundational]** T. Brown et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020. — [arXiv:2005.14165](https://arxiv.org/abs/2005.14165)
+- **[Foundational]** C. Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
 - **[Foundational]** N. Elhage et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, 2021.
-- **[Foundational]** S. Garg, D. Tsipras, P. Liang, G. Valiant. *What Can Transformers Learn In-Context? A Case Study of Simple Function Classes.* NeurIPS, 2022. — arXiv:2208.01066
-- **[Foundational]** E. Akyürek, D. Schuurmans, J. Andreas, T. Ma, D. Zhou. *What Learning Algorithm Is In-Context Learning? Investigations with Linear Models.* ICLR, 2023. — arXiv:2211.15661
-- **[Foundational]** J. von Oswald et al. *Transformers Learn In-Context by Gradient Descent.* ICML, 2023. — arXiv:2212.07677
-- **[SOTA]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[SOTA]** S. Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[SOTA]** S. Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — arXiv:2402.18668
-- **[SOTA]** J. Park, J. Park, Z. Xiong, N. Lee, J. Cho, S. Oymak, K. Lee, D. Papailiopoulos. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — arXiv:2402.04248
-- **[SOTA]** A. Gu, T. Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[SOTA]** O. Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — arXiv:2403.19887
-- **[SOTA]** S. De et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
-- **[Theory]** C. Sanford, D. Hsu, M. Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — arXiv:2306.02896
-- **[Empirical]** S. Min, X. Lyu, A. Holtzman, M. Artetxe, M. Lewis, H. Hajishirzi, L. Zettlemoyer. *Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?* EMNLP, 2022. — arXiv:2202.12837
-- **[Empirical]** S. C. Y. Chan et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS, 2022. — arXiv:2205.05055
-- **[Empirical]** A. K. Singh, S. C. Y. Chan, T. Moskovitz, E. Grant, A. Saxe, F. Hill. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS, 2023. — arXiv:2311.08360
-- **[Survey]** Q. Dong et al. *A Survey on In-context Learning.* EMNLP, 2024. — arXiv:2301.00234
+- **[Foundational]** S. Garg, D. Tsipras, P. Liang, G. Valiant. *What Can Transformers Learn In-Context? A Case Study of Simple Function Classes.* NeurIPS, 2022. — [arXiv:2208.01066](https://arxiv.org/abs/2208.01066) — [DOI](https://doi.org/10.52202/068431-2217)
+- **[Foundational]** E. Akyürek, D. Schuurmans, J. Andreas, T. Ma, D. Zhou. *What Learning Algorithm Is In-Context Learning? Investigations with Linear Models.* ICLR, 2023. — [arXiv:2211.15661](https://arxiv.org/abs/2211.15661)
+- **[Foundational]** J. von Oswald et al. *Transformers Learn In-Context by Gradient Descent.* ICML, 2023. — [arXiv:2212.07677](https://arxiv.org/abs/2212.07677)
+- **[SOTA]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA]** S. Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** S. Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[SOTA]** J. Park, J. Park, Z. Xiong, N. Lee, J. Cho, S. Oymak, K. Lee, D. Papailiopoulos. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — [arXiv:2402.04248](https://arxiv.org/abs/2402.04248)
+- **[SOTA]** A. Gu, T. Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** O. Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — [arXiv:2403.19887](https://arxiv.org/abs/2403.19887)
+- **[SOTA]** S. De et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[Theory]** C. Sanford, D. Hsu, M. Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Empirical]** S. Min, X. Lyu, A. Holtzman, M. Artetxe, M. Lewis, H. Hajishirzi, L. Zettlemoyer. *Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?* EMNLP, 2022. — [arXiv:2202.12837](https://arxiv.org/abs/2202.12837) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.759)
+- **[Empirical]** S. C. Y. Chan et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS, 2022. — [arXiv:2205.05055](https://arxiv.org/abs/2205.05055) — [DOI](https://doi.org/10.52202/068431-1371)
+- **[Empirical]** A. K. Singh, S. C. Y. Chan, T. Moskovitz, E. Grant, A. Saxe, F. Hill. *The Transient Nature of Emergent In-Context Learning in Transformers.* NeurIPS, 2023. — [arXiv:2311.08360](https://arxiv.org/abs/2311.08360) — [DOI](https://doi.org/10.52202/075280-1208)
+- **[Survey]** Q. Dong et al. *A Survey on In-context Learning.* EMNLP, 2024. — [arXiv:2301.00234](https://arxiv.org/abs/2301.00234)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
 
 ## 10. Worked Example
 

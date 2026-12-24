@@ -4,10 +4,11 @@ title: "Automatic Parallelization Search Cost Amortization"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automatic Parallelization Search Cost Amortization
@@ -104,6 +105,8 @@ Four named obstructions.
 - **Compiler-integrated sharding** (XLA/GSPMD, PyTorch DTensor + `torch.compile`) continues to compete by making search unnecessary rather than cheap.
 - **MoE and long-context** break the static-graph assumption; planners that assume fixed shapes are increasingly mismatched to frontier workloads. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2025) on *Resource-efficient Algorithms and Systems of Foundation Models: A Survey* ([DOI](https://doi.org/10.1145/3706418)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does automatic-parallelization search transfer across models, or is it paid in full every time?
@@ -122,19 +125,20 @@ Four named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Jia, Z., Zaharia, M., Aiken, A. *Beyond Data and Model Parallelism for Deep Neural Networks.* MLSys, 2019. — arXiv:1807.05358
-- **[Foundational]** Mirhoseini, A., Pham, H., Le, Q. V., Steiner, B., Larsen, R., Zhou, Y., Kumar, N., Norouzi, M., Bengio, S., Dean, J. *Device Placement Optimization with Reinforcement Learning.* ICML, 2017. — arXiv:1706.04972
-- **[SOTA]** Zheng, L., Li, Z., Zhang, H., Zhuang, Y., Chen, Z., Huang, Y., Wang, Y., Xu, Y., Zhuo, D., Xing, E. P., Gonzalez, J. E., Stoica, I. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — arXiv:2201.12023
+- **[Foundational]** Jia, Z., Zaharia, M., Aiken, A. *Beyond Data and Model Parallelism for Deep Neural Networks.* MLSys, 2019. — [arXiv:1807.05358](https://arxiv.org/abs/1807.05358)
+- **[Foundational]** Mirhoseini, A., Pham, H., Le, Q. V., Steiner, B., Larsen, R., Zhou, Y., Kumar, N., Norouzi, M., Bengio, S., Dean, J. *Device Placement Optimization with Reinforcement Learning.* ICML, 2017. — [arXiv:1706.04972](https://arxiv.org/abs/1706.04972)
+- **[SOTA]** Zheng, L., Li, Z., Zhang, H., Zhuang, Y., Chen, Z., Huang, Y., Wang, Y., Xu, Y., Zhuo, D., Xing, E. P., Gonzalez, J. E., Stoica, I. *Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.* OSDI, 2022. — [arXiv:2201.12023](https://arxiv.org/abs/2201.12023)
 - **[SOTA]** Unger, C., Jia, Z., Wu, W., Lin, S., et al. *Unity: Accelerating DNN Training Through Joint Optimization of Algebraic Transformations and Parallelization.* OSDI, 2022.
 - **[SOTA]** Lin, Z., Miao, Y., Zhang, Q., Yang, F., et al. *nnScaler: Constraint-Guided Parallelization Plan Generation for Deep Learning Training.* OSDI, 2024.
-- **[SOTA]** Liu, G., Miao, Y., Lin, Z., et al. *Aceso: Efficient Parallel DNN Training through Iterative Bottleneck Alleviation.* EuroSys, 2024.
-- **[Theory]** Tarnawski, J., Phanishayee, A., Devanur, N. R., Mahajan, D., Nina Paravecino, F. *Efficient Algorithms for Device Placement of DNN Graph Operators.* NeurIPS, 2020.
+- **[SOTA]** Liu, G., Miao, Y., Lin, Z., et al. *Aceso: Efficient Parallel DNN Training through Iterative Bottleneck Alleviation.* EuroSys, 2024 — [DOI](https://doi.org/10.1145/3627703.3629554)
+- **[Theory]** Tarnawski, J., Phanishayee, A., Devanur, N. R., Mahajan, D., Nina Paravecino, F. *Efficient Algorithms for Device Placement of DNN Graph Operators.* NeurIPS, 2020 — [arXiv:2006.16423](https://arxiv.org/abs/2006.16423)
 - **[Theory]** Tarnawski, J., Narayanan, D., Phanishayee, A. *Piper: Multidimensional Planner for DNN Parallelization.* NeurIPS, 2021.
-- **[Baseline]** Xu, Y., Lee, H., Chen, D., Hechtman, B., et al. *GSPMD: General and Scalable Parallelization for ML Computation Graphs.* 2021. — arXiv:2105.04663
-- **[Related]** Miao, X., Wang, Y., Jiang, Y., Shi, C., Nie, X., Zhang, H., Cui, B. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023. — arXiv:2211.13878
+- **[Baseline]** Xu, Y., Lee, H., Chen, D., Hechtman, B., et al. *GSPMD: General and Scalable Parallelization for ML Computation Graphs.* 2021. — [arXiv:2105.04663](https://arxiv.org/abs/2105.04663)
+- **[Related]** Miao, X., Wang, Y., Jiang, Y., Shi, C., Nie, X., Zhang, H., Cui, B. *Galvatron: Efficient Transformer Training over Multiple GPUs Using Automatic Parallelism.* VLDB, 2023. — [arXiv:2211.13878](https://arxiv.org/abs/2211.13878) — [DOI](https://doi.org/10.14778/3570690.3570697)
 - **[Heterogeneity]** Um, T., Oh, B., Kang, M., et al. *Metis: Fast Automatic Distributed Training on Heterogeneous GPUs.* USENIX ATC, 2024.
-- **[Heterogeneity]** Li, D., Wang, H., Xing, E., Zhang, H. *AMP: Automatically Finding Model Parallel Strategies with Heterogeneity Awareness.* NeurIPS, 2022.
-- **[Baseline]** Narayanan, D., Shoeybi, M., Casper, J., et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — arXiv:2104.04473
+- **[Heterogeneity]** Li, D., Wang, H., Xing, E., Zhang, H. *AMP: Automatically Finding Model Parallel Strategies with Heterogeneity Awareness.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0480)
+- **[Baseline]** Narayanan, D., Shoeybi, M., Casper, J., et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC, 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[SOTA]** Mengwei Xu, Dongqi Cai, et al.. *Resource-efficient Algorithms and Systems of Foundation Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3706418)
 
 ## 10. Worked Example
 

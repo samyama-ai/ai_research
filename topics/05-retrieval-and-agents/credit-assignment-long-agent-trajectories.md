@@ -4,10 +4,11 @@ title: "Credit Assignment over Long Agent Trajectories"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Credit Assignment over Long Agent Trajectories
@@ -108,18 +109,18 @@ Secondary obstruction: **the evaluation does not measure what it names.** PRM be
 ## 9. Key References
 
 - **[Foundational]** Richard S. Sutton. *Temporal Credit Assignment in Reinforcement Learning.* PhD thesis, University of Massachusetts Amherst, 1984.
-- **[Foundational]** Anna Harutyunyan, Will Dabney, Thomas Mesnard, et al. *Hindsight Credit Assignment.* NeurIPS, 2019.
-- **[Foundational]** Jose A. Arjona-Medina, Michael Gillhofer, Michael Widrich, Thomas Unterthiner, Johannes Brandstetter, Sepp Hochreiter. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS, 2019. — arXiv:1806.07857
-- **[Foundational]** Thomas Mesnard, Théophane Weber, Fabio Viola, et al. *Counterfactual Credit Assignment in Model-Free Reinforcement Learning.* ICML, 2021. — arXiv:2011.09464
-- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Amirhossein Kazemnejad, Milad Aghajohari, Eva Portelance, et al. *VinePPO: Refining Credit Assignment in RL Training of LLMs.* 2024/2025. — arXiv:2410.01679
-- **[SOTA]** Peiyi Wang, Lei Li, Zhihong Shao, et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024.
+- **[Foundational]** Anna Harutyunyan, Will Dabney, Thomas Mesnard, et al. *Hindsight Credit Assignment.* NeurIPS, 2019 — [arXiv:1912.02503](https://arxiv.org/abs/1912.02503)
+- **[Foundational]** Jose A. Arjona-Medina, Michael Gillhofer, Michael Widrich, Thomas Unterthiner, Johannes Brandstetter, Sepp Hochreiter. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS, 2019. — [arXiv:1806.07857](https://arxiv.org/abs/1806.07857)
+- **[Foundational]** Thomas Mesnard, Théophane Weber, Fabio Viola, et al. *Counterfactual Credit Assignment in Model-Free Reinforcement Learning.* ICML, 2021. — [arXiv:2011.09464](https://arxiv.org/abs/2011.09464)
+- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Amirhossein Kazemnejad, Milad Aghajohari, Eva Portelance, et al. *VinePPO: Refining Credit Assignment in RL Training of LLMs.* 2024/2025. — [arXiv:2410.01679](https://arxiv.org/abs/2410.01679)
+- **[SOTA]** Peiyi Wang, Lei Li, Zhihong Shao, et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024 — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
 - **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025.
-- **[SOTA]** Yifei Zhou, Andrea Zanette, Jiayi Pan, Sergey Levine, Aviral Kumar. *ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL.* ICML, 2024.
-- **[Benchmark]** Chujie Zheng, Zhenru Zhang, Beichen Zhang, et al. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* ACL, 2025.
-- **[Benchmark]** Carlos E. Jimenez, John Yang, Alexander Wettig, et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024.
+- **[SOTA]** Yifei Zhou, Andrea Zanette, Jiayi Pan, Sergey Levine, Aviral Kumar. *ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL.* ICML, 2024 — [arXiv:2402.19446](https://arxiv.org/abs/2402.19446)
+- **[Benchmark]** Chujie Zheng, Zhenru Zhang, Beichen Zhang, et al. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* ACL, 2025 — [arXiv:2412.06559](https://arxiv.org/abs/2412.06559)
+- **[Benchmark]** Carlos E. Jimenez, John Yang, Alexander Wettig, et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024 — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
 - **[Benchmark]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-Domain Tasks.* 2024.
-- **[Survey]** Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS, 2023.
+- **[Survey]** Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao. *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0377)
 
 ## 10. Worked Example
 

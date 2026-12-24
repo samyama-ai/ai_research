@@ -4,10 +4,11 @@ title: "Flow Matching versus Score Matching Sample Efficiency"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Flow Matching versus Score Matching Sample Efficiency
@@ -84,6 +85,8 @@ The obstruction is **non-identifiability under a confounded measurement**, not c
 - **Few-step distillation.** Consistency-style and reflow-style distillation increasingly dominate the NFE axis, which weakens the "FM samples in fewer steps" claim as a discriminator between objectives. *(frontier — verify)*
 - **Interpolant theory.** Albergo/Vanden-Eijnden (NYU/Flatiron) on interpolant design and the SDE-vs-ODE sampling trade-off.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)); and Xiang et al. (2025) on *Structured 3D Latents for Scalable and Versatile 3D Generation* ([DOI](https://doi.org/10.1109/cvpr52734.2025.02000)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** DiT-B/2 (≈130M params), ImageNet 256×256 latents (SD-VAE), batch 256, 400K steps per cell — roughly 8 A100-days per cell.
@@ -96,19 +99,21 @@ The obstruction is **non-identifiability under a confounded measurement**, not c
 
 ## 9. Key References
 
-- **[Foundational]** Yang Song, Stefano Ermon. *Generative Modeling by Estimating Gradients of the Data Distribution.* NeurIPS, 2019. — arXiv:1907.05600
-- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — arXiv:2011.13456
-- **[Foundational]** Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le. *Flow Matching for Generative Modeling.* ICLR, 2023. — arXiv:2210.02747
-- **[Foundational]** Xingchao Liu, Chengyue Gong, Qiang Liu. *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow.* ICLR, 2023. — arXiv:2209.03003
-- **[Foundational]** Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden. *Stochastic Interpolants: A Unifying Framework for Flows and Diffusions.* 2023. — arXiv:2303.08797
-- **[SOTA]** Nanye Ma, Mark Goldstein, Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden, Saining Xie. *SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers.* ECCV, 2024. — arXiv:2401.08740
-- **[SOTA]** Patrick Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML, 2024. — arXiv:2403.03206
-- **[SOTA]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — arXiv:2206.00364
-- **[Analysis]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS, 2023.
-- **[Theory]** Sitan Chen, Sinho Chewi, Jerry Li, Yuanzhi Li, Adil Salim, Anru R. Zhang. *Sampling is as Easy as Learning the Score.* ICLR, 2023. — arXiv:2209.11215
-- **[Theory]** Joe Benton, Valentin De Bortoli, Arnaud Doucet, George Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024.
-- **[Survey]** Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky T. Q. Chen, David Lopez-Paz, Heli Ben-Hamu, Itai Gat. *Flow Matching Guide and Code.* 2024. — arXiv:2412.06264
+- **[Foundational]** Yang Song, Stefano Ermon. *Generative Modeling by Estimating Gradients of the Data Distribution.* NeurIPS, 2019. — [arXiv:1907.05600](https://arxiv.org/abs/1907.05600)
+- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR, 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[Foundational]** Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le. *Flow Matching for Generative Modeling.* ICLR, 2023. — [arXiv:2210.02747](https://arxiv.org/abs/2210.02747)
+- **[Foundational]** Xingchao Liu, Chengyue Gong, Qiang Liu. *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow.* ICLR, 2023. — [arXiv:2209.03003](https://arxiv.org/abs/2209.03003)
+- **[Foundational]** Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden. *Stochastic Interpolants: A Unifying Framework for Flows and Diffusions.* 2023. — [arXiv:2303.08797](https://arxiv.org/abs/2303.08797)
+- **[SOTA]** Nanye Ma, Mark Goldstein, Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden, Saining Xie. *SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers.* ECCV, 2024. — [arXiv:2401.08740](https://arxiv.org/abs/2401.08740) — [DOI](https://doi.org/10.1007/978-3-031-72980-5_2)
+- **[SOTA]** Patrick Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML, 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
+- **[SOTA]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[Analysis]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2858)
+- **[Theory]** Sitan Chen, Sinho Chewi, Jerry Li, Yuanzhi Li, Adil Salim, Anru R. Zhang. *Sampling is as Easy as Learning the Score.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[Theory]** Joe Benton, Valentin De Bortoli, Arnaud Doucet, George Deligiannidis. *Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization.* ICLR, 2024 — [arXiv:2308.03686](https://arxiv.org/abs/2308.03686)
+- **[Survey]** Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky T. Q. Chen, David Lopez-Paz, Heli Ben-Hamu, Itai Gat. *Flow Matching Guide and Code.* 2024. — [arXiv:2412.06264](https://arxiv.org/abs/2412.06264)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
+- **[SOTA]** Jianfeng Xiang, Zelong Lv, et al.. *Structured 3D Latents for Scalable and Versatile 3D Generation.* 2025. — [DOI](https://doi.org/10.1109/cvpr52734.2025.02000)
 
 ## 10. Worked Example
 

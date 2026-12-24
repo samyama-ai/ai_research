@@ -4,10 +4,11 @@ title: "Recurrent Model Robustness to Adversarial Long Prefixes"
 topic: 16-state-space-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Recurrent Model Robustness to Adversarial Long Prefixes
@@ -104,6 +105,8 @@ where $\mathcal{D}_L$ is natural text of the same length. The max is not computa
 - **Long-context prompt injection and many-shot attacks** (Anthropic; academic red-teaming groups) — Transformer-only so far; the natural source of $\mathcal{P}$ constructions.
 - **Certified robustness for recurrent nets** — dormant since POPQORN-era work; no scaling to selective SSMs. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Matched 1.3B checkpoints trained on identical data and tokenizer: (a) pure Mamba-2, (b) Transformer, (c) Mamba-2-Hybrid at 1 attention layer per 8 recurrent layers. Task: single-key needle retrieval, 500 instances, all at 100% at $L=0$.
@@ -120,19 +123,20 @@ $\rho > 2$ with non-overlapping bootstrap 95% CIs over the 500 instances establi
 
 ## 9. Key References
 
-- **[Foundational]** Gu, A. & Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Gu, A., Goel, K. & Ré, C. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — arXiv:2111.00396
-- **[SOTA-theory]** Jelassi, S., Brandfonbrener, D., Kakade, S. & Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[SOTA-theory]** Merrill, W., Petty, J. & Sabharwal, A. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[SOTA-empirical]** Waleffe, R. et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA technical report, 2024. — arXiv:2406.07887
-- **[SOTA-empirical]** Chen, Y. et al. *Stuffed Mamba: Oversized States Lead to the Inability to Forget.* 2024.
-- **[Benchmark]** Hsieh, C.-P. et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Benchmark]** Liu, N. F. et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Attack]** Zou, A., Wang, Z., Carlini, N., Nasr, M., Kolter, J. Z. & Fredrikson, M. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Attack]** Anil, C. et al. *Many-shot Jailbreaking.* NeurIPS, 2024.
-- **[Certification]** Ko, C.-Y., Lyu, Z., Weng, L., Daniel, L., Wong, N. & Lin, D. *POPQORN: Quantifying Robustness of Recurrent Neural Networks.* ICML, 2019. — arXiv:1905.07387
-- **[Architecture]** De, S. et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
-- **[Survey]** Peng, B. et al. *RWKV: Reinventing RNNs for the Transformer Era.* Findings of EMNLP, 2023. — arXiv:2305.13048
+- **[Foundational]** Gu, A. & Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Gu, A., Goel, K. & Ré, C. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[SOTA-theory]** Jelassi, S., Brandfonbrener, D., Kakade, S. & Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA-theory]** Merrill, W., Petty, J. & Sabharwal, A. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA-empirical]** Waleffe, R. et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA technical report, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA-empirical]** Chen, Y. et al. *Stuffed Mamba: Oversized States Lead to the Inability to Forget.* 2024 — [arXiv:2410.07145](https://arxiv.org/abs/2410.07145)
+- **[Benchmark]** Hsieh, C.-P. et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Benchmark]** Liu, N. F. et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Attack]** Zou, A., Wang, Z., Carlini, N., Nasr, M., Kolter, J. Z. & Fredrikson, M. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Attack]** Anil, C. et al. *Many-shot Jailbreaking.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4121)
+- **[Certification]** Ko, C.-Y., Lyu, Z., Weng, L., Daniel, L., Wong, N. & Lin, D. *POPQORN: Quantifying Robustness of Recurrent Neural Networks.* ICML, 2019. — [arXiv:1905.07387](https://arxiv.org/abs/1905.07387)
+- **[Architecture]** De, S. et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[Survey]** Peng, B. et al. *RWKV: Reinventing RNNs for the Transformer Era.* Findings of EMNLP, 2023. — [arXiv:2305.13048](https://arxiv.org/abs/2305.13048)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

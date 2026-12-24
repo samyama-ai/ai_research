@@ -4,10 +4,11 @@ title: "Learned Invariant Generation for Loop Verification"
 topic: 26-code-generation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learned Invariant Generation for Loop Verification
@@ -95,6 +96,8 @@ Third: **the disjunction wall**. Invariants requiring case splits ($x \ge 0 \vee
 - **Proof-assistant transfer.** Groups working on Lean/Dafny invariant annotation are pushing toward richer logics with quantifiers and arrays *(frontier — verify)*.
 - **Benchmark reconstruction.** Repository-mined, contamination-controlled loop suites are the obvious next artifact; as of this writing no such suite has become standard *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wu et al. (2024) on *LLM Meets Bounded Model Checking: Neuro-symbolic Loop Invariant Inference* ([DOI](https://doi.org/10.1145/3691620.3695014)); and Ma et al. (2025) on *SpecGen: Automated Generation of Formal Program Specifications via Large Language Models* ([DOI](https://doi.org/10.1109/icse55347.2025.00129)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is LLM invariant generation reasoning or retrieval?
@@ -107,17 +110,19 @@ Third: **the disjunction wall**. Invariants requiring case splits ($x \ge 0 \vee
 
 ## 9. Key References
 
-- **[Foundational]** Michael D. Ernst, Jake Cockrell, William G. Griswold, David Notkin. *Dynamically Discovering Likely Program Invariants to Support Program Evolution.* IEEE TSE, 2001.
-- **[Foundational]** Pranav Garg, Christof Löding, P. Madhusudan, Daniel Neider. *ICE: A Robust Framework for Learning Invariants.* CAV, 2014.
-- **[Foundational]** Aaron R. Bradley. *SAT-Based Model Checking Without Unrolling.* VMCAI, 2011.
-- **[Theory SOTA]** Ehud Hrushovski, Joël Ouaknine, Amaury Pouly, James Worrell. *Polynomial Invariants for Affine Programs.* LICS, 2018.
-- **[Theory]** Zachary Kincaid, Jason Breck, John Cyphert, Thomas Reps. *Closed Forms for Numerical Loops.* POPL, 2019.
+- **[Foundational]** Michael D. Ernst, Jake Cockrell, William G. Griswold, David Notkin. *Dynamically Discovering Likely Program Invariants to Support Program Evolution.* IEEE TSE, 2001 — [DOI](https://doi.org/10.1109/32.908957)
+- **[Foundational]** Pranav Garg, Christof Löding, P. Madhusudan, Daniel Neider. *ICE: A Robust Framework for Learning Invariants.* CAV, 2014 — [DOI](https://doi.org/10.1007/978-3-319-08867-9_5)
+- **[Foundational]** Aaron R. Bradley. *SAT-Based Model Checking Without Unrolling.* VMCAI, 2011 — [DOI](https://doi.org/10.1007/978-3-642-18275-4_7)
+- **[Theory SOTA]** Ehud Hrushovski, Joël Ouaknine, Amaury Pouly, James Worrell. *Polynomial Invariants for Affine Programs.* LICS, 2018 — [DOI](https://doi.org/10.1145/3209108.3209142)
+- **[Theory]** Zachary Kincaid, Jason Breck, John Cyphert, Thomas Reps. *Closed Forms for Numerical Loops.* POPL, 2019 — [DOI](https://doi.org/10.1145/3290368)
 - **[SOTA]** Xujie Si, Hanjun Dai, Mukund Raghothaman, Mayur Naik, Le Song. *Learning Loop Invariants for Program Verification.* NeurIPS, 2018.
-- **[SOTA]** Gabriel Ryan, Justin Wong, Jianan Yao, Ronghui Gu, Suman Jana. *CLN2INV: Learning Loop Invariants with Continuous Logic Networks.* ICLR, 2020. — arXiv:1909.11542
-- **[SOTA]** Jianan Yao, Gabriel Ryan, Justin Wong, Suman Jana, Ronghui Gu. *Learning Nonlinear Loop Invariants with Gated Continuous Logic Networks.* PLDI, 2020.
+- **[SOTA]** Gabriel Ryan, Justin Wong, Jianan Yao, Ronghui Gu, Suman Jana. *CLN2INV: Learning Loop Invariants with Continuous Logic Networks.* ICLR, 2020. — [arXiv:1909.11542](https://arxiv.org/abs/1909.11542)
+- **[SOTA]** Jianan Yao, Gabriel Ryan, Justin Wong, Suman Jana, Ronghui Gu. *Learning Nonlinear Loop Invariants with Gated Continuous Logic Networks.* PLDI, 2020 — [DOI](https://doi.org/10.1145/3385412.3385986)
 - **[LLM]** Kexin Pei, David Bieber, Kensen Shi, Charles Sutton, Pengcheng Yin. *Can Large Language Models Reason about Program Invariants?* ICML, 2023.
-- **[LLM]** Saikat Chakraborty, Shuvendu K. Lahiri, Sarah Fakhoury, Madanlal Musuvathi, Akash Lal, Aseem Rastogi, Aditya Senthilnathan, Rahul Sharma, Nikhil Swamy. *Ranking LLM-Generated Loop Invariants for Program Verification.* Findings of EMNLP, 2023.
-- **[Solver]** Anvesh Komuravelli, Arie Gurfinkel, Sagar Chaki. *SMT-Based Model Checking for Recursive Programs.* CAV, 2014.
+- **[LLM]** Saikat Chakraborty, Shuvendu K. Lahiri, Sarah Fakhoury, Madanlal Musuvathi, Akash Lal, Aseem Rastogi, Aditya Senthilnathan, Rahul Sharma, Nikhil Swamy. *Ranking LLM-Generated Loop Invariants for Program Verification.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.614)
+- **[Solver]** Anvesh Komuravelli, Arie Gurfinkel, Sagar Chaki. *SMT-Based Model Checking for Recursive Programs.* CAV, 2014 — [DOI](https://doi.org/10.1007/978-3-319-08867-9_2)
+- **[SOTA]** Guangyuan Wu, Wan-Quan Cao, et al.. *LLM Meets Bounded Model Checking: Neuro-symbolic Loop Invariant Inference.* 2024. — [DOI](https://doi.org/10.1145/3691620.3695014)
+- **[SOTA]** Lezhi Ma, Shangqing Liu, et al.. *SpecGen: Automated Generation of Formal Program Specifications via Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/icse55347.2025.00129)
 
 ## 10. Worked Example
 

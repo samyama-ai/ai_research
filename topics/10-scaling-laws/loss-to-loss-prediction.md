@@ -4,10 +4,11 @@ title: "Loss-to-Loss Prediction Across Datasets"
 topic: 10-scaling-laws
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss-to-Loss Prediction Across Datasets
@@ -91,6 +92,8 @@ Compounding it: the arm that matters for practice — train-to-test, "will switc
 - **Epoch AI** — auditing benchmark predictability from compute (Owen, *How Predictable Is Language Model Benchmark Performance?*, 2024) as the negative control on capability-level claims.
 - **Data-mixture optimization** (Ye et al.; Liu et al.; and industrial mixture search at frontier labs) — the applied consumer of loss-to-loss, generally without testing the functional form's extrapolation.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the shifted power law extrapolate, or is it a flexible fit?
@@ -103,17 +106,18 @@ Compounding it: the arm that matters for practice — train-to-test, "will switc
 
 ## 9. Key References
 
-- **[SOTA]** David Brandfonbrener, Nikhil Anand, Nikhil Vyas, Eran Malach, Sham Kakade. *Loss-to-Loss Prediction: Scaling Laws for All Datasets.* Transactions on Machine Learning Research, 2025. — arXiv:2411.12925
-- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Yangjun Ruan, Chris J. Maddison, Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** Samir Yitzhak Gadre, Georgios Smyrnis, Vaishaal Shankar, et al. *Language Models Scale Reliably with Over-Training and on Downstream Tasks.* ICLR, 2025. — arXiv:2403.08540
-- **[SOTA]** Akshita Bhagia, Jiacheng Liu, Alexander Wettig, et al. *Establishing Task Scaling Laws via Compute-Efficient Model Ladders.* Allen Institute for AI, 2024. — arXiv:2412.04403
-- Ethan Caballero, Kshitij Gupta, Irina Rish, David Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — arXiv:2210.14891
-- Jiasheng Ye, Peiju Liu, Tianxiang Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — arXiv:2403.16952
-- Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Survey]** David Owen. *How Predictable Is Language Model Benchmark Performance?* Epoch AI, 2024. — arXiv:2401.04757
+- **[SOTA]** David Brandfonbrener, Nikhil Anand, Nikhil Vyas, Eran Malach, Sham Kakade. *Loss-to-Loss Prediction: Scaling Laws for All Datasets.* Transactions on Machine Learning Research, 2025. — [arXiv:2411.12925](https://arxiv.org/abs/2411.12925)
+- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Yangjun Ruan, Chris J. Maddison, Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Samir Yitzhak Gadre, Georgios Smyrnis, Vaishaal Shankar, et al. *Language Models Scale Reliably with Over-Training and on Downstream Tasks.* ICLR, 2025. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[SOTA]** Akshita Bhagia, Jiacheng Liu, Alexander Wettig, et al. *Establishing Task Scaling Laws via Compute-Efficient Model Ladders.* Allen Institute for AI, 2024. — [arXiv:2412.04403](https://arxiv.org/abs/2412.04403)
+- Ethan Caballero, Kshitij Gupta, Irina Rish, David Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- Jiasheng Ye, Peiju Liu, Tianxiang Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Survey]** David Owen. *How Predictable Is Language Model Benchmark Performance?* Epoch AI, 2024. — [arXiv:2401.04757](https://arxiv.org/abs/2401.04757)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Why Classifier-Free Guidance Improves FID While Hurting Likelihood"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Why Classifier-Free Guidance Improves FID While Hurting Likelihood
@@ -82,6 +83,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Training-free / degraded-model guidance.** Sadat et al., *No Training, No Problem* (2024), independent condition-free guidance variants.
 - **Metric replacement.** CMMD, DINOv2-feature FD (Stein et al.), and human-preference studies as the arbiter of whether the "quality gain" survives changing the feature space. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)); and Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** EDM2-S on ImageNet-512 (public weights, ~280M params), one training run reused for all arms.
@@ -94,17 +97,19 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Ho, Tim Salimans. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models; arXiv:2207.12598.
-- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021 — arXiv:2105.05233.
-- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021 — arXiv:2011.13456.
-- **[Theory SOTA]** Arwen Bradley, Preetum Nakkiran. *Classifier-Free Guidance is a Predictor-Corrector.* 2024 — arXiv:2408.09000.
-- **[Theory SOTA]** Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, Jianfeng Lu. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024.
-- **[Theory]** Yuchen Wu, Minshuo Chen, Zihao Li, Mengdi Wang, Yuting Wei. *Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models.* ICML 2024.
-- **[SOTA]** Tero Karras, Miika Aittala, Tuomas Kynkäänniemi, Jaakko Lehtinen, Timo Aila, Samuli Laine. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024 — arXiv:2406.02507.
-- **[SOTA]** Tuomas Kynkäänniemi, Miika Aittala, Tero Karras, Samuli Laine, Timo Aila, Jaakko Lehtinen. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024 — arXiv:2404.07724.
-- **[Measurement]** Lucas Theis, Aäron van den Oord, Matthias Bethge. *A note on the evaluation of generative models.* ICLR 2016 — arXiv:1511.01844.
-- **[Measurement]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023 — arXiv:2203.06026.
-- **[Survey/Audit]** George Stein et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023.
+- **[Foundational]** Jonathan Ho, Tim Salimans. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models; [arXiv:2207.12598](https://arxiv.org/abs/2207.12598).
+- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021 — [arXiv:2105.05233](https://arxiv.org/abs/2105.05233).
+- **[Foundational]** Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021 — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456).
+- **[Theory SOTA]** Arwen Bradley, Preetum Nakkiran. *Classifier-Free Guidance is a Predictor-Corrector.* 2024 — [arXiv:2408.09000](https://arxiv.org/abs/2408.09000).
+- **[Theory SOTA]** Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, Jianfeng Lu. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2698)
+- **[Theory]** Yuchen Wu, Minshuo Chen, Zihao Li, Mengdi Wang, Yuting Wei. *Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models.* ICML 2024 — [arXiv:2403.01639](https://arxiv.org/abs/2403.01639)
+- **[SOTA]** Tero Karras, Miika Aittala, Tuomas Kynkäänniemi, Jaakko Lehtinen, Timo Aila, Samuli Laine. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024 — [arXiv:2406.02507](https://arxiv.org/abs/2406.02507).
+- **[SOTA]** Tuomas Kynkäänniemi, Miika Aittala, Tero Karras, Samuli Laine, Timo Aila, Jaakko Lehtinen. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024 — [arXiv:2404.07724](https://arxiv.org/abs/2404.07724).
+- **[Measurement]** Lucas Theis, Aäron van den Oord, Matthias Bethge. *A note on the evaluation of generative models.* ICLR 2016 — [arXiv:1511.01844](https://arxiv.org/abs/1511.01844).
+- **[Measurement]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023 — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026).
+- **[Survey/Audit]** George Stein et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-0165)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
 
 ## 10. Worked Example
 

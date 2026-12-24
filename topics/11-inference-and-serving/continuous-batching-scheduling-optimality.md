@@ -4,10 +4,11 @@ title: "Continuous Batching Scheduling Optimality"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuous Batching Scheduling Optimality
@@ -116,18 +117,18 @@ Secondary number: $G_{\text{oracle-SRPT}} / G_{\text{offline}}$ — the price of
 ## 9. Key References
 
 - **[Foundational]** Yu, Jeong, Kim, Kim, Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
-- **[SOTA]** Zhong, Liu, Chen, Hu, Zhu, Liu, Jin, Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024. — arXiv:2401.09670
-- **[SOTA]** Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — arXiv:2311.18677
-- **[SOTA]** Sheng, Cao, Li, Zhu, Li, Zhuo, Gonzalez, Stoica. *Fairness in Serving Large Language Models.* OSDI, 2024. — arXiv:2401.00588
-- **[Systems]** Sun, Huang, Zhao, Chen, Cheng, Zhang, Lin, Chen, Jin. *Llumnix: Dynamic Scheduling for Large Language Model Serving.* OSDI, 2024. — arXiv:2406.03243
-- **[Tooling]** Agrawal, Kedia, Mohan, Panwar, Kwatra, Gulavani, Ramjee, Tumanov. *Vidur: A Large-Scale Simulation Framework for LLM Inference.* MLSys, 2024. — arXiv:2405.05465
-- **[Theory]** Motwani, Phillips, Torng. *Nonclairvoyant Scheduling.* Theoretical Computer Science, 1994.
-- **[Theory]** Kalyanasundaram, Pruhs. *Speed is as Powerful as Clairvoyance.* Journal of the ACM, 2000.
-- **[Theory]** Leonardi, Raz. *Approximating Total Flow Time on Parallel Machines.* STOC, 1997.
-- **[Related]** Liu, Li, Cheng, Ray, Huang, Zhang, Du, Yao, Lu, Ananthanarayanan, Maire, Hoffmann, Holtzman, Jiang. *Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services.* 2024. — arXiv:2404.16283
-- **[Survey]** Miao, Oliaro, Cheng, Zhang, et al. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems.* 2023. — arXiv:2312.15234
+- **[Foundational]** Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[SOTA]** Zhong, Liu, Chen, Hu, Zhu, Liu, Jin, Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024. — [arXiv:2401.09670](https://arxiv.org/abs/2401.09670)
+- **[SOTA]** Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — [arXiv:2311.18677](https://arxiv.org/abs/2311.18677)
+- **[SOTA]** Sheng, Cao, Li, Zhu, Li, Zhuo, Gonzalez, Stoica. *Fairness in Serving Large Language Models.* OSDI, 2024. — [arXiv:2401.00588](https://arxiv.org/abs/2401.00588)
+- **[Systems]** Sun, Huang, Zhao, Chen, Cheng, Zhang, Lin, Chen, Jin. *Llumnix: Dynamic Scheduling for Large Language Model Serving.* OSDI, 2024. — [arXiv:2406.03243](https://arxiv.org/abs/2406.03243)
+- **[Tooling]** Agrawal, Kedia, Mohan, Panwar, Kwatra, Gulavani, Ramjee, Tumanov. *Vidur: A Large-Scale Simulation Framework for LLM Inference.* MLSys, 2024. — [arXiv:2405.05465](https://arxiv.org/abs/2405.05465)
+- **[Theory]** Motwani, Phillips, Torng. *Nonclairvoyant Scheduling.* Theoretical Computer Science, 1994 — [DOI](https://doi.org/10.1016/0304-3975(94)90151-1)
+- **[Theory]** Kalyanasundaram, Pruhs. *Speed is as Powerful as Clairvoyance.* Journal of the ACM, 2000 — [DOI](https://doi.org/10.1145/347476.347479)
+- **[Theory]** Leonardi, Raz. *Approximating Total Flow Time on Parallel Machines.* STOC, 1997 — [DOI](https://doi.org/10.1145/258533.258562)
+- **[Related]** Liu, Li, Cheng, Ray, Huang, Zhang, Du, Yao, Lu, Ananthanarayanan, Maire, Hoffmann, Holtzman, Jiang. *Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services.* 2024. — [arXiv:2404.16283](https://arxiv.org/abs/2404.16283)
+- **[Survey]** Miao, Oliaro, Cheng, Zhang, et al. *Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems.* 2023. — [arXiv:2312.15234](https://arxiv.org/abs/2312.15234) — [DOI](https://doi.org/10.1145/3754448)
 
 ## 10. Worked Example
 

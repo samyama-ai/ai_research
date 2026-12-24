@@ -4,10 +4,11 @@ title: "Length Generalization of Learned Reasoning Procedures"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Length Generalization of Learned Reasoning Procedures
@@ -102,6 +103,8 @@ Non-identifiability: infinitely many functions agree with the training data on $
 - **RL-trained reasoners and inference-time scaling**: whether long RL-shaped traces extrapolate in depth. Open labs publish benchmark numbers, not $\rho$.
 - **Theory of learned extrapolation**: min-degree bias, RASP-L, circuit-complexity-of-CoT lines (Merrill, Sabharwal, Abbe, Hahn).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the collapse of reasoning models at large $m$ survive removal of the output-budget confound?
@@ -114,20 +117,22 @@ Non-identifiability: infinitely many functions agree with the training data on $
 
 ## 9. Key References
 
-- **[Foundational]** Anil, Wu, Andreassen, Lewkowycz, Misra, Ramasesh, Slone, Gur-Ari, Dyer, Neyshabur. *Exploring Length Generalization in Large Language Models.* NeurIPS 2022. — arXiv:2207.04901
-- **[Foundational]** Delétang, Ruoss, Grau-Moya, Genewein, Wenliang, Catt, Cundy, Hutter, Legg, Veness, Ortega. *Neural Networks and the Chomsky Hierarchy.* ICLR 2023. — arXiv:2207.02098
-- **[SOTA/theory]** Zhou, Bradley, Littwin, Razin, Saremi, Susskind, Bengio, Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR 2024. — arXiv:2310.16028
-- **[SOTA]** McLeish, Bansal, Stein, Jain, Kirchenbauer, Bartoldson, Kailkhura, Bhatele, Geiping, Schwarzschild, Goldstein. *Transformers Can Do Arithmetic with the Right Embeddings.* NeurIPS 2024. — arXiv:2405.17399
-- **[SOTA]** Zhou, Alon, Chen, Wang, Agarwal, Zhou. *Transformers Can Achieve Length Generalization But Not Robustly.* 2024. — arXiv:2402.09371
-- **[Method]** Ruoss, Delétang, Genewein, Grau-Moya, Csordás, Bennani, Legg, Veness. *Randomized Positional Encodings Boost Length Generalization of Transformers.* ACL 2023. — arXiv:2305.16843
-- **[Method]** Kazemnejad, Padhi, Natesan Ramamurthy, Das, Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS 2023. — arXiv:2305.19466
-- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024. — arXiv:2310.07923
-- **[Theory]** Li, Hopkins, Bau, Viégas, Pfister, Wattenberg — *see instead:* Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — arXiv:2402.12875
-- **[Theory]** Abbe, Bengio, Lotfi, Rizk. *Generalization on the Unseen, Logic Reasoning and Degree Curriculum.* ICML 2023. — arXiv:2301.13105
-- **[Empirical]** Dziri, Lu, Sclar, et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS 2023. — arXiv:2305.18654
-- **[Empirical]** Saparov, Pang, Padmakumar, Joshi, Kazemi, Kim, He. *Testing the General Deductive Reasoning Capacity of Large Language Models Using OOD Examples.* NeurIPS 2023. — arXiv:2305.15269
-- **[Empirical]** Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, Farajtabar. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* 2024. — arXiv:2410.05229
-- **[Contested]** Shojaee, Mirzadeh, Alizadeh, Horton, Bengio, Farajtabar. *The Illusion of Thinking.* Apple, 2025. — see also the published comment disputing the token-budget confound.
+- **[Foundational]** Anil, Wu, Andreassen, Lewkowycz, Misra, Ramasesh, Slone, Gur-Ari, Dyer, Neyshabur. *Exploring Length Generalization in Large Language Models.* NeurIPS 2022. — [arXiv:2207.04901](https://arxiv.org/abs/2207.04901)
+- **[Foundational]** Delétang, Ruoss, Grau-Moya, Genewein, Wenliang, Catt, Cundy, Hutter, Legg, Veness, Ortega. *Neural Networks and the Chomsky Hierarchy.* ICLR 2023. — [arXiv:2207.02098](https://arxiv.org/abs/2207.02098)
+- **[SOTA/theory]** Zhou, Bradley, Littwin, Razin, Saremi, Susskind, Bengio, Nakkiran. *What Algorithms can Transformers Learn? A Study in Length Generalization.* ICLR 2024. — [arXiv:2310.16028](https://arxiv.org/abs/2310.16028)
+- **[SOTA]** McLeish, Bansal, Stein, Jain, Kirchenbauer, Bartoldson, Kailkhura, Bhatele, Geiping, Schwarzschild, Goldstein. *Transformers Can Do Arithmetic with the Right Embeddings.* NeurIPS 2024. — [arXiv:2405.17399](https://arxiv.org/abs/2405.17399) — [DOI](https://doi.org/10.52202/079017-3430)
+- **[SOTA]** Zhou, Alon, Chen, Wang, Agarwal, Zhou. *Transformers Can Achieve Length Generalization But Not Robustly.* 2024. — [arXiv:2402.09371](https://arxiv.org/abs/2402.09371)
+- **[Method]** Ruoss, Delétang, Genewein, Grau-Moya, Csordás, Bennani, Legg, Veness. *Randomized Positional Encodings Boost Length Generalization of Transformers.* ACL 2023. — [arXiv:2305.16843](https://arxiv.org/abs/2305.16843)
+- **[Method]** Kazemnejad, Padhi, Natesan Ramamurthy, Das, Reddy. *The Impact of Positional Encoding on Length Generalization in Transformers.* NeurIPS 2023. — [arXiv:2305.19466](https://arxiv.org/abs/2305.19466) — [DOI](https://doi.org/10.52202/075280-1082)
+- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Li, Hopkins, Bau, Viégas, Pfister, Wattenberg — *see instead:* Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory]** Abbe, Bengio, Lotfi, Rizk. *Generalization on the Unseen, Logic Reasoning and Degree Curriculum.* ICML 2023. — [arXiv:2301.13105](https://arxiv.org/abs/2301.13105)
+- **[Empirical]** Dziri, Lu, Sclar, et al. *Faith and Fate: Limits of Transformers on Compositionality.* NeurIPS 2023. — [arXiv:2305.18654](https://arxiv.org/abs/2305.18654) — [DOI](https://doi.org/10.52202/075280-3081)
+- **[Empirical]** Saparov, Pang, Padmakumar, Joshi, Kazemi, Kim, He. *Testing the General Deductive Reasoning Capacity of Large Language Models Using OOD Examples.* NeurIPS 2023. — [arXiv:2305.15269](https://arxiv.org/abs/2305.15269) — [DOI](https://doi.org/10.52202/075280-0136)
+- **[Empirical]** Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, Farajtabar. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* 2024. — [arXiv:2410.05229](https://arxiv.org/abs/2410.05229)
+- **[Contested]** Shojaee, Mirzadeh, Alizadeh, Horton, Bengio, Farajtabar. *The Illusion of Thinking.* Apple, 2025. — see also the published comment disputing the token-budget confound — [DOI](https://doi.org/10.70777/si.v2i6.15919)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
 
 ## 10. Worked Example
 

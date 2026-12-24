@@ -4,10 +4,11 @@ title: "Latent Recurrent Depth as a Substitute for Chain of Thought"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent Recurrent Depth as a Substitute for Chain of Thought
@@ -96,19 +97,19 @@ Third: **cost.** Deciding the question needs paired pretraining runs at $\ge$7B 
 
 ## 9. Key References
 
-- **[Foundational]** Dehghani, Gouws, Vinyals, Uszkoreit, Kaiser. *Universal Transformers.* ICLR, 2019. — arXiv:1807.03819
-- **[Foundational]** Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[SOTA]** Geiping, McLeish, Jain, Kirchenbauer, Singh, Bartoldson, Kailkhura, Bhatele, Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[SOTA]** Saunshi, Dikkala, Li, Kumar, Reddi. *Reasoning with Latent Thoughts: On the Power of Looped Transformers.* ICLR, 2025. — arXiv:2502.17416
-- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Theory]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Theory]** Giannou, Rajput, Sohn, Lee, Lee, Papailiopoulos. *Looped Transformers as Programmable Computers.* ICML, 2023. — arXiv:2301.13196
-- **[Empirical]** Pfau, Merrill, Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[Empirical]** Goyal, Ji, Rawat, Menon, Kumar, Nagarajan. *Think before you speak: Training Language Models With Pause Tokens.* ICLR, 2024. — arXiv:2310.02226
-- **[Empirical]** Hao, Sukhbaatar, Su, Li, Hu, Weston, Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — arXiv:2412.06769
-- **[Empirical]** Csordás, Irie, Schmidhuber, Potts, Manning. *MoEUT: Mixture-of-Experts Universal Transformers.* NeurIPS, 2024. — arXiv:2405.16039
-- **[Position]** Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — arXiv:2507.11473
+- **[Foundational]** Dehghani, Gouws, Vinyals, Uszkoreit, Kaiser. *Universal Transformers.* ICLR, 2019. — [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)
+- **[Foundational]** Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[SOTA]** Geiping, McLeish, Jain, Kirchenbauer, Singh, Bartoldson, Kailkhura, Bhatele, Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Saunshi, Dikkala, Li, Kumar, Reddi. *Reasoning with Latent Thoughts: On the Power of Looped Transformers.* ICLR, 2025. — [arXiv:2502.17416](https://arxiv.org/abs/2502.17416)
+- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Giannou, Rajput, Sohn, Lee, Lee, Papailiopoulos. *Looped Transformers as Programmable Computers.* ICML, 2023. — [arXiv:2301.13196](https://arxiv.org/abs/2301.13196)
+- **[Empirical]** Pfau, Merrill, Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Empirical]** Goyal, Ji, Rawat, Menon, Kumar, Nagarajan. *Think before you speak: Training Language Models With Pause Tokens.* ICLR, 2024. — [arXiv:2310.02226](https://arxiv.org/abs/2310.02226)
+- **[Empirical]** Hao, Sukhbaatar, Su, Li, Hu, Weston, Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* 2024. — [arXiv:2412.06769](https://arxiv.org/abs/2412.06769)
+- **[Empirical]** Csordás, Irie, Schmidhuber, Potts, Manning. *MoEUT: Mixture-of-Experts Universal Transformers.* NeurIPS, 2024. — [arXiv:2405.16039](https://arxiv.org/abs/2405.16039) — [DOI](https://doi.org/10.52202/079017-0897)
+- **[Position]** Korbak et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* 2025. — [arXiv:2507.11473](https://arxiv.org/abs/2507.11473)
 
 ## 10. Worked Example
 

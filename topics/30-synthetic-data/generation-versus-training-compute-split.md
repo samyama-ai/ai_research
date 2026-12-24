@@ -4,10 +4,11 @@ title: "Compute-Optimal Allocation Between Generation and Training"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Allocation Between Generation and Training
@@ -87,6 +88,8 @@ Secondary: generation FLOPs and training FLOPs are not the same currency in prac
 - Data-constrained scaling laws extended to mixed real/synthetic corpora; open-data groups (HuggingFace, AI2, EleutherAI) are the plausible venue for the full grid because they publish negative arms.
 - Model-collapse theory: bounding student error under accumulation rather than replacement.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Total budget $C = 3\times10^{21}$ FLOPs per arm, student $N_t = 1.4$B, task = MATH + GSM8K + HumanEval. Generators: 2B, 9B, 27B from one family.
@@ -101,17 +104,19 @@ Secondary: generation FLOPs and training FLOPs are not the same currency in prac
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[SOTA]** Bansal, Hu, Singh, et al. *Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling.* ICLR 2025. — arXiv:2408.16737
-- **[SOTA]** Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** Brown et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[Related]** Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — arXiv:2312.06585
-- **[Related]** Zelikman et al. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — arXiv:2203.14465
-- **[Related]** Gunasekar et al. *Textbooks Are All You Need.* 2023. — arXiv:2306.11644
-- **[Related]** Shumailov et al. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Related]** Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Bansal, Hu, Singh, et al. *Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling.* ICLR 2025. — [arXiv:2408.16737](https://arxiv.org/abs/2408.16737)
+- **[SOTA]** Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Brown et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Related]** Singh et al. *Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models.* TMLR 2024. — [arXiv:2312.06585](https://arxiv.org/abs/2312.06585)
+- **[Related]** Zelikman et al. *STaR: Bootstrapping Reasoning With Reasoning.* NeurIPS 2022. — [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) — [DOI](https://doi.org/10.52202/068431-1126)
+- **[Related]** Gunasekar et al. *Textbooks Are All You Need.* 2023. — [arXiv:2306.11644](https://arxiv.org/abs/2306.11644)
+- **[Related]** Shumailov et al. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Related]** Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

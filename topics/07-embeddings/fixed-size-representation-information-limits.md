@@ -4,10 +4,11 @@ title: "Information-Theoretic Limits of Fixed-Size Text Representations"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Information-Theoretic Limits of Fixed-Size Text Representations
@@ -99,19 +100,19 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 
 ## 9. Key References
 
-- **[Foundational]** Claude E. Shannon. *Prediction and Entropy of Printed English.* Bell System Technical Journal, 1951.
-- **[Foundational]** William B. Johnson, Joram Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984.
-- **[Foundational]** Naftali Tishby, Fernando Pereira, William Bialek. *The Information Bottleneck Method.* Allerton, 1999. — arXiv:physics/0004057
-- **[Theory SOTA]** Kasper Green Larsen, Jelani Nelson. *Optimality of the Johnson-Lindenstrauss Lemma.* FOCS, 2017. — arXiv:1609.02094
-- **[Theory SOTA]** Noga Alon, Bo'az Klartag. *Optimal Compression of Approximate Inner Products and Dimension Reduction.* FOCS, 2017.
-- **[SOTA]** Orion Weller, Michael Boratko, Iftekhar Naim, Jinhyuk Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — arXiv:2508.21038
-- **[SOTA]** Aditya Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — arXiv:2205.13147
-- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — arXiv:2310.06816
-- **[Empirical]** Nils Reimers, Iryna Gurevych. *The Curse of Dense Low-Dimensional Information Retrieval for Large Index Sizes.* ACL, 2021.
-- **[Empirical]** Omar Khattab, Matei Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — arXiv:2004.12832
-- **[Empirical]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP, 2019. — arXiv:1909.00512
-- **[Empirical]** Grégoire Delétang et al. *Language Modeling Is Compression.* ICLR, 2024. — arXiv:2309.10668
-- **[Survey]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
+- **[Foundational]** Claude E. Shannon. *Prediction and Entropy of Printed English.* Bell System Technical Journal, 1951 — [DOI](https://doi.org/10.1002/j.1538-7305.1951.tb01366.x)
+- **[Foundational]** William B. Johnson, Joram Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984 — [DOI](https://doi.org/10.1090/conm/026/737400)
+- **[Foundational]** Naftali Tishby, Fernando Pereira, William Bialek. *The Information Bottleneck Method.* Allerton, 1999. — [arXiv:physics/0004057](https://arxiv.org/abs/physics/0004057)
+- **[Theory SOTA]** Kasper Green Larsen, Jelani Nelson. *Optimality of the Johnson-Lindenstrauss Lemma.* FOCS, 2017. — [arXiv:1609.02094](https://arxiv.org/abs/1609.02094) — [DOI](https://doi.org/10.1109/focs.2017.64)
+- **[Theory SOTA]** Noga Alon, Bo'az Klartag. *Optimal Compression of Approximate Inner Products and Dimension Reduction.* FOCS, 2017 — [DOI](https://doi.org/10.1109/focs.2017.65)
+- **[SOTA]** Orion Weller, Michael Boratko, Iftekhar Naim, Jinhyuk Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[SOTA]** Aditya Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — [arXiv:2205.13147](https://arxiv.org/abs/2205.13147) — [DOI](https://doi.org/10.52202/068431-2192)
+- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — [arXiv:2310.06816](https://arxiv.org/abs/2310.06816) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.765)
+- **[Empirical]** Nils Reimers, Iryna Gurevych. *The Curse of Dense Low-Dimensional Information Retrieval for Large Index Sizes.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-short.77)
+- **[Empirical]** Omar Khattab, Matei Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — [arXiv:2004.12832](https://arxiv.org/abs/2004.12832)
+- **[Empirical]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP, 2019. — [arXiv:1909.00512](https://arxiv.org/abs/1909.00512) — [DOI](https://doi.org/10.18653/v1/d19-1006)
+- **[Empirical]** Grégoire Delétang et al. *Language Modeling Is Compression.* ICLR, 2024. — [arXiv:2309.10668](https://arxiv.org/abs/2309.10668)
+- **[Survey]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
 
 ## 10. Worked Example
 

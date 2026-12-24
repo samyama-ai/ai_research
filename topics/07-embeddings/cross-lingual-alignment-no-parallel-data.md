@@ -4,10 +4,11 @@ title: "Cross-Lingual Representation Alignment Without Parallel Data"
 topic: 07-embeddings
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Representation Alignment Without Parallel Data
@@ -115,21 +116,21 @@ Compounding it: the field cannot tell a good alignment from a bad one without a 
 
 ## 9. Key References
 
-- **[Foundational]** Tomas Mikolov, Quoc V. Le, Ilya Sutskever. *Exploiting Similarities among Languages for Machine Translation.* arXiv, 2013. — arXiv:1309.4168
-- **[Foundational]** Chao Xing, Dong Wang, Chao Liu, Yiye Lin. *Normalized Word Embedding and Orthogonal Transform for Bilingual Word Translation.* NAACL-HLT, 2015.
-- **[SOTA]** Alexis Conneau, Guillaume Lample, Marc'Aurelio Ranzato, Ludovic Denoyer, Hervé Jégou. *Word Translation Without Parallel Data.* ICLR, 2018. — arXiv:1710.04087
-- **[SOTA]** Mikel Artetxe, Gorka Labaka, Eneko Agirre. *A Robust Self-Learning Method for Fully Unsupervised Cross-Lingual Mappings of Word Embeddings.* ACL, 2018.
-- **[SOTA]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, Veselin Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020. — arXiv:1911.02116
-- **[Critique]** Anders Søgaard, Sebastian Ruder, Ivan Vulić. *On the Limitations of Unsupervised Bilingual Dictionary Induction.* ACL, 2018.
-- **[Critique]** Ivan Vulić, Goran Glavaš, Roi Reichart, Anna Korhonen. *Do We Really Need Fully Unsupervised Cross-Lingual Embeddings?* EMNLP-IJCNLP, 2019.
-- **[Critique]** Goran Glavaš, Robert Litschko, Sebastian Ruder, Ivan Vulić. *How to (Properly) Evaluate Cross-Lingual Word Embeddings: On Strong Baselines, Comparative Analyses, and Some Misconceptions.* ACL, 2019.
-- **[Evidence]** Ivan Vulić, Sebastian Ruder, Anders Søgaard. *Are All Good Word Vector Spaces Isomorphic?* EMNLP, 2020.
-- **[Method]** Edouard Grave, Armand Joulin, Quentin Berthet. *Unsupervised Alignment of Embeddings with Wasserstein Procrustes.* AISTATS, 2019.
-- **[Method]** David Alvarez-Melis, Tommi Jaakkola. *Gromov-Wasserstein Alignment of Word Embedding Spaces.* EMNLP, 2018.
-- **[Method]** Kelly Marchisio, Neha Verma, Kevin Duh, Philipp Koehn. *IsoVec: Controlling the Relative Isomorphism of Word Embedding Spaces.* EMNLP, 2022.
-- **[Analysis]** Mikel Artetxe, Sebastian Ruder, Dani Yogatama. *On the Cross-lingual Transferability of Monolingual Representations.* ACL, 2020.
-- **[Analysis]** Karthikeyan K, Zihan Wang, Stephen Mayhew, Dan Roth. *Cross-Lingual Ability of Multilingual BERT: An Empirical Study.* ICLR, 2020.
-- **[Survey]** Sebastian Ruder, Ivan Vulić, Anders Søgaard. *A Survey of Cross-lingual Word Embedding Models.* Journal of Artificial Intelligence Research, 2019.
+- **[Foundational]** Tomas Mikolov, Quoc V. Le, Ilya Sutskever. *Exploiting Similarities among Languages for Machine Translation.* arXiv, 2013. — [arXiv:1309.4168](https://arxiv.org/abs/1309.4168)
+- **[Foundational]** Chao Xing, Dong Wang, Chao Liu, Yiye Lin. *Normalized Word Embedding and Orthogonal Transform for Bilingual Word Translation.* NAACL-HLT, 2015 — [DOI](https://doi.org/10.3115/v1/n15-1104)
+- **[SOTA]** Alexis Conneau, Guillaume Lample, Marc'Aurelio Ranzato, Ludovic Denoyer, Hervé Jégou. *Word Translation Without Parallel Data.* ICLR, 2018. — [arXiv:1710.04087](https://arxiv.org/abs/1710.04087)
+- **[SOTA]** Mikel Artetxe, Gorka Labaka, Eneko Agirre. *A Robust Self-Learning Method for Fully Unsupervised Cross-Lingual Mappings of Word Embeddings.* ACL, 2018 — [DOI](https://doi.org/10.18653/v1/p18-1073)
+- **[SOTA]** Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, Veselin Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Critique]** Anders Søgaard, Sebastian Ruder, Ivan Vulić. *On the Limitations of Unsupervised Bilingual Dictionary Induction.* ACL, 2018 — [DOI](https://doi.org/10.18653/v1/p18-1072)
+- **[Critique]** Ivan Vulić, Goran Glavaš, Roi Reichart, Anna Korhonen. *Do We Really Need Fully Unsupervised Cross-Lingual Embeddings?* EMNLP-IJCNLP, 2019 — [DOI](https://doi.org/10.18653/v1/d19-1449)
+- **[Critique]** Goran Glavaš, Robert Litschko, Sebastian Ruder, Ivan Vulić. *How to (Properly) Evaluate Cross-Lingual Word Embeddings: On Strong Baselines, Comparative Analyses, and Some Misconceptions.* ACL, 2019 — [DOI](https://doi.org/10.18653/v1/p19-1070)
+- **[Evidence]** Ivan Vulić, Sebastian Ruder, Anders Søgaard. *Are All Good Word Vector Spaces Isomorphic?* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.257)
+- **[Method]** Edouard Grave, Armand Joulin, Quentin Berthet. *Unsupervised Alignment of Embeddings with Wasserstein Procrustes.* AISTATS, 2019 — [arXiv:1805.11222](https://arxiv.org/abs/1805.11222)
+- **[Method]** David Alvarez-Melis, Tommi Jaakkola. *Gromov-Wasserstein Alignment of Word Embedding Spaces.* EMNLP, 2018 — [DOI](https://doi.org/10.18653/v1/d18-1214)
+- **[Method]** Kelly Marchisio, Neha Verma, Kevin Duh, Philipp Koehn. *IsoVec: Controlling the Relative Isomorphism of Word Embedding Spaces.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.404)
+- **[Analysis]** Mikel Artetxe, Sebastian Ruder, Dani Yogatama. *On the Cross-lingual Transferability of Monolingual Representations.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.421)
+- **[Analysis]** Karthikeyan K, Zihan Wang, Stephen Mayhew, Dan Roth. *Cross-Lingual Ability of Multilingual BERT: An Empirical Study.* ICLR, 2020 — [arXiv:1912.07840](https://arxiv.org/abs/1912.07840)
+- **[Survey]** Sebastian Ruder, Ivan Vulić, Anders Søgaard. *A Survey of Cross-lingual Word Embedding Models.* Journal of Artificial Intelligence Research, 2019 — [DOI](https://doi.org/10.17863/cam.30462)
 
 ## 10. Worked Example
 

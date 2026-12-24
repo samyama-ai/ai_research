@@ -4,10 +4,11 @@ title: "Long-Document Embedding Without Chunking"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Document Embedding Without Chunking
@@ -94,6 +95,8 @@ Secondary: the compute cost of training. Long-document contrastive learning need
 - **Capacity-aware retrieval** — following LIMIT, work on when to spend more dimensions vs. more vectors (Google DeepMind). *(frontier — verify)*
 - **Benchmark construction for cross-position relevance** — several groups are building multi-hop-within-document retrieval sets. This is the bottleneck item and the least crowded.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a whole-document embedding ever beat chunk-and-max when relevance provably requires two spans separated by more than one chunk?
@@ -109,20 +112,22 @@ Secondary: the compute cost of training. Long-document contrastive learning need
 
 ## 9. Key References
 
-- **[Foundational]** Iz Beltagy, Matthew E. Peters, Arman Cohan. *Longformer: The Long-Document Transformer.* arXiv preprint, 2020. — arXiv:2004.05150
-- **[Foundational]** Manzil Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS, 2020. — arXiv:2007.14062
-- **[Foundational]** Omar Khattab, Matei Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — arXiv:2004.12832
-- **[SOTA]** Jon Saad-Falcon et al. *Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT.* ICML, 2024. — arXiv:2402.07440
-- **[SOTA]** Dawei Zhu et al. *LongEmbed: Extending Embedding Models for Long Context Retrieval.* EMNLP, 2024. — arXiv:2404.12096
-- **[SOTA]** Michael Günther et al. *Jina Embeddings 2: 8192-Token General-Purpose Text Embeddings for Long Documents.* arXiv preprint, 2023. — arXiv:2310.19923
-- **[SOTA]** Michael Günther et al. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models.* arXiv preprint, 2024. — arXiv:2409.04701
-- **[SOTA]** Zach Nussbaum et al. *Nomic Embed: Training a Reproducible Long Context Text Embedder.* arXiv preprint, 2024. — arXiv:2402.01613
-- **[Limits]** Orion Weller et al. *On the Theoretical Limitations of Embedding-Based Retrieval.* Google DeepMind, 2025. (LIMIT benchmark.)
-- **[Analysis]** João Coelho et al. *Dwell in the Beginning: How Language Models Embed Long Documents for Dense Retrieval.* ACL, 2024. — arXiv:2404.04163
-- **[Analysis]** Nelson F. Liu et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Analysis]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Survey/Benchmark]** Nandan Thakur et al. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Survey/Benchmark]** Niklas Muennighoff et al. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
+- **[Foundational]** Iz Beltagy, Matthew E. Peters, Arman Cohan. *Longformer: The Long-Document Transformer.* arXiv preprint, 2020. — [arXiv:2004.05150](https://arxiv.org/abs/2004.05150)
+- **[Foundational]** Manzil Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS, 2020. — [arXiv:2007.14062](https://arxiv.org/abs/2007.14062)
+- **[Foundational]** Omar Khattab, Matei Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — [arXiv:2004.12832](https://arxiv.org/abs/2004.12832)
+- **[SOTA]** Jon Saad-Falcon et al. *Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT.* ICML, 2024. — [arXiv:2402.07440](https://arxiv.org/abs/2402.07440)
+- **[SOTA]** Dawei Zhu et al. *LongEmbed: Extending Embedding Models for Long Context Retrieval.* EMNLP, 2024. — [arXiv:2404.12096](https://arxiv.org/abs/2404.12096) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.47)
+- **[SOTA]** Michael Günther et al. *Jina Embeddings 2: 8192-Token General-Purpose Text Embeddings for Long Documents.* arXiv preprint, 2023. — [arXiv:2310.19923](https://arxiv.org/abs/2310.19923) — [DOI](https://doi.org/10.4230/lipics.esem.2026.88)
+- **[SOTA]** Michael Günther et al. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models.* arXiv preprint, 2024. — [arXiv:2409.04701](https://arxiv.org/abs/2409.04701)
+- **[SOTA]** Zach Nussbaum et al. *Nomic Embed: Training a Reproducible Long Context Text Embedder.* arXiv preprint, 2024. — [arXiv:2402.01613](https://arxiv.org/abs/2402.01613)
+- **[Limits]** Orion Weller et al. *On the Theoretical Limitations of Embedding-Based Retrieval.* Google DeepMind, 2025. (LIMIT benchmark.) — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[Analysis]** João Coelho et al. *Dwell in the Beginning: How Language Models Embed Long Documents for Dense Retrieval.* ACL, 2024. — [arXiv:2404.04163](https://arxiv.org/abs/2404.04163) — [DOI](https://doi.org/10.18653/v1/2024.acl-short.35)
+- **[Analysis]** Nelson F. Liu et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Analysis]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Survey/Benchmark]** Nandan Thakur et al. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Survey/Benchmark]** Niklas Muennighoff et al. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

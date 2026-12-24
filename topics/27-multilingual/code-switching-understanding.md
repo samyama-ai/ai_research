@@ -4,10 +4,11 @@ title: "Code-Switched Text Understanding"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Code-Switched Text Understanding
@@ -96,6 +97,8 @@ Compute is *not* the bottleneck. Data design is.
 - **Synthetic CS generation beyond the Equivalence Constraint**, using LLMs as the generator with linguistic constraints as filters. Evaluation of naturalness remains human-only. *(frontier — verify.)*
 - **CS speech and speech-LLMs**: SEAME and Indic CS ASR with foundation speech models; mixed error rate remains the reported metric. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kuwanto et al. (2026) on *Linguistics Theory Meets LLM: Code-Switched Text Generation via Equivalence Constrained Large Language Models* ([DOI](https://doi.org/10.18653/v1/2026.cdl-1.1)); and Marchisio et al. (2024) on *Understanding and Mitigating Language Confusion in LLMs* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.380)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is there a code-switching penalty after domain and orthography are controlled?
@@ -116,20 +119,22 @@ Secondary: regress per-item $\Delta$ on CMI. A slope indistinguishable from zero
 ## 9. Key References
 
 - **[Foundational]** Shana Poplack. *Sometimes I'll start a sentence in Spanish y termino en español: toward a typology of code-switching.* Linguistics, 1980.
-- **[Foundational]** David Sankoff, Shana Poplack. *A Formal Grammar for Code-Switching.* Papers in Linguistics, 1981.
-- **[Foundational]** Carol Myers-Scotton. *Duelling Languages: Grammatical Structure in Codeswitching.* Oxford University Press, 1993.
-- **[Foundational]** Thamar Solorio, Yang Liu. *Learning to Predict Code-Switching Points.* EMNLP, 2008.
-- **[Data]** Kalika Bali, Jatin Sharma, Monojit Choudhury, Yogarshi Vyas. *"I am borrowing ya mixing?" An Analysis of English-Hindi Code Mixing in Facebook.* CALCS workshop, EMNLP, 2014.
-- **[Data]** Dau-Cheng Lyu, Tien-Ping Tan, Eng Siong Chng, Haizhou Li. *SEAME: a Mandarin-English code-switching speech corpus in South-East Asia.* Interspeech, 2010.
-- **[Metrics]** Björn Gambäck, Amitava Das. *Comparing the Level of Code-Switching in Corpora.* LREC, 2016.
-- **[Metrics]** Gualberto Guzmán, Joseph Ricard, Jacqueline Serigos, Barbara Bullock, Almeida Jacqueline Toribio. *Metrics for Modeling Code-Switching Across Corpora.* Interspeech, 2017.
-- **[Benchmark]** Gustavo Aguilar, Sudipta Kar, Thamar Solorio. *LinCE: A Centralized Benchmark for Linguistic Code-switching Evaluation.* LREC, 2020.
-- **[Benchmark]** Simran Khanuja, Sandipan Dandapat, Anirudh Srinivasan, Sunayana Sitaram, Monojit Choudhury. *GLUECoS: An Evaluation Benchmark for Code-Switched NLP.* ACL, 2020.
-- **[Method]** Adithya Pratapa, Gayatri Bhat, Monojit Choudhury, Sunayana Sitaram, Sandipan Dandapat, Kalika Bali. *Language Modeling for Code-Mixing: The Role of Linguistic Theory based Synthetic Data.* ACL, 2018.
-- **[SOTA]** Ruochen Zhang, Samuel Cahyawijaya, Jan Christian Blaise Cruz, Genta Indra Winata, Alham Fikri Aji. *Multilingual Large Language Models Are Not (Yet) Code-Switchers.* EMNLP, 2023.
-- **[Survey]** A. Seza Doğruöz, Sunayana Sitaram, Barbara E. Bullock, Almeida Jacqueline Toribio. *A Survey of Code-switching: Linguistic and Social Perspectives for Language Technologies.* ACL, 2021.
-- **[Survey]** Genta Indra Winata, Alham Fikri Aji, Zheng Xin Yong, Thamar Solorio. *The Decades Progress on Code-Switching Research in NLP: A Systematic Survey on Trends and Challenges.* Findings of ACL, 2023.
-- **[Shared task]** Giovanni Molina et al. *Overview for the Second Shared Task on Language Identification in Code-Switched Data.* CALCS workshop, EMNLP, 2016.
+- **[Foundational]** David Sankoff, Shana Poplack. *A Formal Grammar for Code-Switching.* Papers in Linguistics, 1981 — [DOI](https://doi.org/10.1080/08351818109370523)
+- **[Foundational]** Carol Myers-Scotton. *Duelling Languages: Grammatical Structure in Codeswitching.* Oxford University Press, 1993 — [DOI](https://doi.org/10.1093/oso/9780198240594.001.0001)
+- **[Foundational]** Thamar Solorio, Yang Liu. *Learning to Predict Code-Switching Points.* EMNLP, 2008 — [DOI](https://doi.org/10.3115/1613715.1613841)
+- **[Data]** Kalika Bali, Jatin Sharma, Monojit Choudhury, Yogarshi Vyas. *"I am borrowing ya mixing?" An Analysis of English-Hindi Code Mixing in Facebook.* CALCS workshop, EMNLP, 2014 — [DOI](https://doi.org/10.3115/v1/w14-3914)
+- **[Data]** Dau-Cheng Lyu, Tien-Ping Tan, Eng Siong Chng, Haizhou Li. *SEAME: a Mandarin-English code-switching speech corpus in South-East Asia.* Interspeech, 2010 — [DOI](https://doi.org/10.21437/interspeech.2010-563)
+- **[Metrics]** Björn Gambäck, Amitava Das. *Comparing the Level of Code-Switching in Corpora.* LREC, 2016 — [DOI](https://doi.org/10.63317/44kz259k9ivu)
+- **[Metrics]** Gualberto Guzmán, Joseph Ricard, Jacqueline Serigos, Barbara Bullock, Almeida Jacqueline Toribio. *Metrics for Modeling Code-Switching Across Corpora.* Interspeech, 2017 — [DOI](https://doi.org/10.21437/interspeech.2017-1429)
+- **[Benchmark]** Gustavo Aguilar, Sudipta Kar, Thamar Solorio. *LinCE: A Centralized Benchmark for Linguistic Code-switching Evaluation.* LREC, 2020 — [arXiv:2005.04322](https://arxiv.org/abs/2005.04322)
+- **[Benchmark]** Simran Khanuja, Sandipan Dandapat, Anirudh Srinivasan, Sunayana Sitaram, Monojit Choudhury. *GLUECoS: An Evaluation Benchmark for Code-Switched NLP.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.329)
+- **[Method]** Adithya Pratapa, Gayatri Bhat, Monojit Choudhury, Sunayana Sitaram, Sandipan Dandapat, Kalika Bali. *Language Modeling for Code-Mixing: The Role of Linguistic Theory based Synthetic Data.* ACL, 2018 — [DOI](https://doi.org/10.18653/v1/p18-1143)
+- **[SOTA]** Ruochen Zhang, Samuel Cahyawijaya, Jan Christian Blaise Cruz, Genta Indra Winata, Alham Fikri Aji. *Multilingual Large Language Models Are Not (Yet) Code-Switchers.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.774)
+- **[Survey]** A. Seza Doğruöz, Sunayana Sitaram, Barbara E. Bullock, Almeida Jacqueline Toribio. *A Survey of Code-switching: Linguistic and Social Perspectives for Language Technologies.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.131)
+- **[Survey]** Genta Indra Winata, Alham Fikri Aji, Zheng Xin Yong, Thamar Solorio. *The Decades Progress on Code-Switching Research in NLP: A Systematic Survey on Trends and Challenges.* Findings of ACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.185)
+- **[Shared task]** Giovanni Molina et al. *Overview for the Second Shared Task on Language Identification in Code-Switched Data.* CALCS workshop, EMNLP, 2016 — [DOI](https://doi.org/10.18653/v1/w16-5805)
+- **[SOTA]** Garry Kuwanto, Chaitanya Agarwal, et al.. *Linguistics Theory Meets LLM: Code-Switched Text Generation via Equivalence Constrained Large Language Models.* 2026. — [DOI](https://doi.org/10.18653/v1/2026.cdl-1.1)
+- **[SOTA]** Kelly Marchisio, Wei-Yin Ko, et al.. *Understanding and Mitigating Language Confusion in LLMs.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.380)
 
 ## 10. Worked Example
 

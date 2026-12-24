@@ -4,10 +4,11 @@ title: "Distillation of Adversarial Robustness"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation of Adversarial Robustness
@@ -92,6 +93,8 @@ Secondary: **absent ground truth.** $R_{\mathrm{rob}}$ is not computable at thes
 - Robustness transfer to ViT and hybrid students; groups at EPFL/Tübingen (Croce, Hein lineage) maintain the evaluation infrastructure (RobustBench) that any such claim must pass.
 - Robust fine-tuning of foundation-model backbones as an alternative to distillation — if a robust CLIP-scale backbone fine-tunes robustly, the distillation route becomes economically uninteresting.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mohamed et al. (2025) on *ARMOR: A multi-layered adaptive defense framework for robust deep learning systems against evolving adversarial threats* ([DOI](https://doi.org/10.1016/j.csi.2025.104117)); and Mohamed et al. (2024) on *Comparing the Performance of Deep Denoising Sparse Autoencoder with Other Defense Methods Against Adversarial Attacks for Arabic letters* ([DOI](https://doi.org/10.5455/jjee.204-1687363297)).
+
 ## 8. Concrete Next Experiment
 
 **The teacher-necessity ablation, at CIFAR-10 scale, with a matched-compute control.**
@@ -107,21 +110,23 @@ Secondary: **absent ground truth.** $R_{\mathrm{rob}}$ is not computable at thes
 
 ## 9. Key References
 
-- **[Foundational]** Papernot, McDaniel, Wu, Jha, Swami. *Distillation as a Defense to Adversarial Perturbations against Deep Neural Networks.* IEEE S&P, 2016. — arXiv:1511.04508
-- **[Foundational]** Carlini, Wagner. *Towards Evaluating the Robustness of Neural Networks.* IEEE S&P, 2017. — arXiv:1608.04644
-- **[Foundational]** Madry, Makelov, Schmidt, Tsipras, Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. — arXiv:1706.06083
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Method]** Goldblum, Fowl, Feizi, Goldstein. *Adversarially Robust Distillation.* AAAI, 2020. — arXiv:1905.09747
-- **[SOTA]** Zi, Zhu, Ma, Wang, Xia. *Revisiting Adversarial Robustness Distillation: Robust Soft Labels Make Student Better.* ICCV, 2021.
-- **[SOTA]** Zhu, Yao, Han, Liu, Zhou, Niu, Tsang, Yang. *Reliable Adversarial Distillation with Unreliable Teachers.* ICLR, 2022.
-- **[SOTA]** Huang, Chen, Li, Wang, Zhang, Wang. *Boosting Accuracy and Robustness of Student Models via Adaptive Adversarial Distillation.* CVPR, 2023.
-- **[Evaluation]** Croce, Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — arXiv:2003.01690
-- **[Evaluation]** Croce, Andriushchenko, Sehwag, Debenedetti, Flammarion, Chiang, Mittal, Hein. *RobustBench: a standardized adversarial robustness benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2010.09670
-- **[Evaluation]** Tramèr, Carlini, Brendel, Madry. *On Adaptive Attacks to Adversarial Example Defenses.* NeurIPS, 2020. — arXiv:2002.08347
-- **[Context]** Zhang, Yu, Jiao, Xing, El Ghaoui, Jordan. *Theoretically Principled Trade-off between Robustness and Accuracy.* ICML, 2019. — arXiv:1901.08573
-- **[Context]** Schmidt, Santurkar, Tsipras, Talwar, Mądry. *Adversarially Robust Generalization Requires More Data.* NeurIPS, 2018. — arXiv:1804.11285
-- **[Context]** Wang, Pang, Du, Lin, Liu, Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML, 2023. — arXiv:2302.04638
-- **[Context]** Ilyas, Santurkar, Tsipras, Engstrom, Tran, Mądry. *Adversarial Examples Are Not Bugs, They Are Features.* NeurIPS, 2019. — arXiv:1905.02175
+- **[Foundational]** Papernot, McDaniel, Wu, Jha, Swami. *Distillation as a Defense to Adversarial Perturbations against Deep Neural Networks.* IEEE S&P, 2016. — [arXiv:1511.04508](https://arxiv.org/abs/1511.04508) — [DOI](https://doi.org/10.1109/sp.2016.41)
+- **[Foundational]** Carlini, Wagner. *Towards Evaluating the Robustness of Neural Networks.* IEEE S&P, 2017. — [arXiv:1608.04644](https://arxiv.org/abs/1608.04644) — [DOI](https://doi.org/10.1109/sp.2017.49)
+- **[Foundational]** Madry, Makelov, Schmidt, Tsipras, Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. — [arXiv:1706.06083](https://arxiv.org/abs/1706.06083)
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Method]** Goldblum, Fowl, Feizi, Goldstein. *Adversarially Robust Distillation.* AAAI, 2020. — [arXiv:1905.09747](https://arxiv.org/abs/1905.09747) — [DOI](https://doi.org/10.1609/aaai.v34i04.5816)
+- **[SOTA]** Zi, Zhu, Ma, Wang, Xia. *Revisiting Adversarial Robustness Distillation: Robust Soft Labels Make Student Better.* ICCV, 2021 — [DOI](https://doi.org/10.1109/iccv48922.2021.01613)
+- **[SOTA]** Zhu, Yao, Han, Liu, Zhou, Niu, Tsang, Yang. *Reliable Adversarial Distillation with Unreliable Teachers.* ICLR, 2022 — [arXiv:2106.04928](https://arxiv.org/abs/2106.04928)
+- **[SOTA]** Huang, Chen, Li, Wang, Zhang, Wang. *Boosting Accuracy and Robustness of Student Models via Adaptive Adversarial Distillation.* CVPR, 2023 — [DOI](https://doi.org/10.1109/cvpr52729.2023.02363)
+- **[Evaluation]** Croce, Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML, 2020. — [arXiv:2003.01690](https://arxiv.org/abs/2003.01690)
+- **[Evaluation]** Croce, Andriushchenko, Sehwag, Debenedetti, Flammarion, Chiang, Mittal, Hein. *RobustBench: a standardized adversarial robustness benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2010.09670](https://arxiv.org/abs/2010.09670)
+- **[Evaluation]** Tramèr, Carlini, Brendel, Madry. *On Adaptive Attacks to Adversarial Example Defenses.* NeurIPS, 2020. — [arXiv:2002.08347](https://arxiv.org/abs/2002.08347)
+- **[Context]** Zhang, Yu, Jiao, Xing, El Ghaoui, Jordan. *Theoretically Principled Trade-off between Robustness and Accuracy.* ICML, 2019. — [arXiv:1901.08573](https://arxiv.org/abs/1901.08573)
+- **[Context]** Schmidt, Santurkar, Tsipras, Talwar, Mądry. *Adversarially Robust Generalization Requires More Data.* NeurIPS, 2018. — [arXiv:1804.11285](https://arxiv.org/abs/1804.11285)
+- **[Context]** Wang, Pang, Du, Lin, Liu, Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML, 2023. — [arXiv:2302.04638](https://arxiv.org/abs/2302.04638)
+- **[Context]** Ilyas, Santurkar, Tsipras, Engstrom, Tran, Mądry. *Adversarial Examples Are Not Bugs, They Are Features.* NeurIPS, 2019. — [arXiv:1905.02175](https://arxiv.org/abs/1905.02175)
+- **[SOTA]** Mahmoud Elshabrawy Mohamed, Fayaz AlJuaid. *ARMOR: A multi-layered adaptive defense framework for robust deep learning systems against evolving adversarial threats.* 2025. — [DOI](https://doi.org/10.1016/j.csi.2025.104117)
+- **[SOTA]** Mahmoud Elshabrawy Mohamed, Mohamed Bilal. *Comparing the Performance of Deep Denoising Sparse Autoencoder with Other Defense Methods Against Adversarial Attacks for Arabic letters.* 2024. — [DOI](https://doi.org/10.5455/jjee.204-1687363297)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Expansion Ratio of Feedforward Blocks"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expansion Ratio of Feedforward Blocks
@@ -92,6 +93,8 @@ Third, **the metric that decides it is not the metric people optimise**. Labs ch
 - **Hardware co-design.** Selecting $d_{\text{ff}}$ for tile alignment and TP degree first, loss second — normal practice at every frontier lab, and the reason published ratios cluster at ugly numbers like 14336 and 18944.
 - **Interpretability-driven capacity work.** Superposition and sparse-autoencoder results (Anthropic, Google DeepMind) suggest FFN width sets the number of representable features; nobody has yet turned a feature-count measurement into an $r$ recommendation. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Five models at $N \approx 1.3$B non-embedding params, $D = 26$B tokens (20 tokens/param), $L = 4096$, SwiGLU, identical data order per seed, 3 seeds each — 15 runs, roughly $15 \times 6ND \approx 3\times10^{21}$ FLOPs, about 2–3 days on 64 H100s.
@@ -104,16 +107,18 @@ Third, **the metric that decides it is not the metric people optimise**. Labs ch
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[Foundational]** Shazeer. *GLU Variants Improve Transformer.* arXiv, 2020. — arXiv:2002.05202
-- **[SOTA]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* arXiv, 2020. — arXiv:2001.08361
-- **[SOTA]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Tay, Dehghani, Abnar, Chung, Fedus, Rao, Narang, Tran, Yogatama, Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP, 2023. — arXiv:2207.10551
-- **[Mechanism]** Geva, Schuster, Berant, Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP, 2021. — arXiv:2012.14913
-- **[Mechanism]** Allen-Zhu, Li. *Physics of Language Models 3.3: Knowledge Capacity Scaling Laws.* arXiv, 2024. — arXiv:2404.05405
+- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Shazeer. *GLU Variants Improve Transformer.* arXiv, 2020. — [arXiv:2002.05202](https://arxiv.org/abs/2002.05202)
+- **[SOTA]** Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei. *Scaling Laws for Neural Language Models.* arXiv, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[SOTA]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Tay, Dehghani, Abnar, Chung, Fedus, Rao, Narang, Tran, Yogatama, Metzler. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP, 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[Mechanism]** Geva, Schuster, Berant, Levy. *Transformer Feed-Forward Layers Are Key-Value Memories.* EMNLP, 2021. — [arXiv:2012.14913](https://arxiv.org/abs/2012.14913) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.446)
+- **[Mechanism]** Allen-Zhu, Li. *Physics of Language Models 3.3: Knowledge Capacity Scaling Laws.* arXiv, 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
 - **[Related]** Levine, Wies, Sharir, Bata, Shashua. *Limits to Depth Efficiency of Self-Attention.* NeurIPS, 2020.
-- **[Related]** Liu et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML, 2024. — arXiv:2402.14905
-- **[Related]** Tay, Dehghani, Rao, Fedus, Abnar, Chung, Narang, Yogatama, Vaswani, Metzler. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR, 2022. — arXiv:2109.10686
+- **[Related]** Liu et al. *MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases.* ICML, 2024. — [arXiv:2402.14905](https://arxiv.org/abs/2402.14905)
+- **[Related]** Tay, Dehghani, Rao, Fedus, Abnar, Chung, Narang, Yogatama, Vaswani, Metzler. *Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers.* ICLR, 2022. — [arXiv:2109.10686](https://arxiv.org/abs/2109.10686)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

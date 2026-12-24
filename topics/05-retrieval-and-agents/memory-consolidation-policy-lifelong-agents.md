@@ -4,10 +4,11 @@ title: "Memory Consolidation Policy for Lifelong Agents"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memory Consolidation Policy for Lifelong Agents
@@ -98,6 +99,8 @@ Compute is a secondary cost: a $10^5$-episode run with per-episode consolidation
 - **Budgeted memory benchmarks.** Several 2025 suites add incremental multi-turn protocols; none that I can verify enforce a token budget as a scored constraint. *(frontier — verify.)*
 - **CoALA** (Sumers, Yao, Narasimhan & Griffiths, TMLR 2024) remains the standard framing that separates episodic / semantic / procedural memory for language agents.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Budgeted Consolidation Benchmark, single-variable.**
@@ -112,19 +115,20 @@ Compute is a secondary cost: a $10^5$-episode run with per-episode consolidation
 ## 9. Key References
 
 - **[Foundational]** McClelland, McNaughton & O'Reilly. *Why there are complementary learning systems in the hippocampus and neocortex.* Psychological Review, 1995.
-- **[Foundational]** Sleator & Tarjan. *Amortized efficiency of list update and paging rules.* CACM, 1985.
-- **[Foundational]** Nemhauser, Wolsey & Fisher. *An analysis of approximations for maximizing submodular set functions—I.* Mathematical Programming, 1978.
-- **[Theory]** Knoblauch, Husain & Diethe. *Optimal Continual Learning has Perfect Memory and is NP-hard.* ICML 2020.
-- **[Theory]** Badanidiyuru, Mirzasoleiman, Karbasi & Krause. *Streaming Submodular Maximization: Massive Data Summarization on the Fly.* KDD 2014.
-- **[Foundational]** Lopez-Paz & Ranzato. *Gradient Episodic Memory for Continual Learning.* NeurIPS 2017. — arXiv:1706.08840
-- **[SOTA]** Packer et al. *MemGPT: Towards LLMs as Operating Systems.* 2023. — arXiv:2310.08560
-- **[SOTA]** Park, O'Brien, Cai, Morris, Liang & Bernstein. *Generative Agents: Interactive Simulacra of Human Behavior.* UIST 2023. — arXiv:2304.03442
-- **[SOTA]** Gutiérrez, Shu, Gu, Yasunaga & Su. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* NeurIPS 2024. — arXiv:2405.14831
-- **[SOTA]** Chhikara et al. *Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory.* 2025. — arXiv:2504.19413
-- **[Benchmark]** Maharana, Lee, Tulyakov, Bansal, Barbieri & Fang. *Evaluating Very Long-Term Conversational Memory of LLM Agents.* ACL 2024. — arXiv:2402.17753
-- **[Benchmark]** Wu et al. *LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory.* ICLR 2025. — arXiv:2410.10813
-- **[Survey]** Sumers, Yao, Narasimhan & Griffiths. *Cognitive Architectures for Language Agents.* TMLR 2024. — arXiv:2309.02427
-- **[Survey]** Zhang et al. *A Survey on the Memory Mechanism of Large Language Model based Agents.* 2024. — arXiv:2404.13501
+- **[Foundational]** Sleator & Tarjan. *Amortized efficiency of list update and paging rules.* CACM, 1985 — [DOI](https://doi.org/10.1145/2786.2793)
+- **[Foundational]** Nemhauser, Wolsey & Fisher. *An analysis of approximations for maximizing submodular set functions—I.* Mathematical Programming, 1978 — [DOI](https://doi.org/10.1007/bf01588971)
+- **[Theory]** Knoblauch, Husain & Diethe. *Optimal Continual Learning has Perfect Memory and is NP-hard.* ICML 2020 — [arXiv:2006.05188](https://arxiv.org/abs/2006.05188)
+- **[Theory]** Badanidiyuru, Mirzasoleiman, Karbasi & Krause. *Streaming Submodular Maximization: Massive Data Summarization on the Fly.* KDD 2014 — [DOI](https://doi.org/10.1145/2623330.2623637)
+- **[Foundational]** Lopez-Paz & Ranzato. *Gradient Episodic Memory for Continual Learning.* NeurIPS 2017. — [arXiv:1706.08840](https://arxiv.org/abs/1706.08840)
+- **[SOTA]** Packer et al. *MemGPT: Towards LLMs as Operating Systems.* 2023. — [arXiv:2310.08560](https://arxiv.org/abs/2310.08560)
+- **[SOTA]** Park, O'Brien, Cai, Morris, Liang & Bernstein. *Generative Agents: Interactive Simulacra of Human Behavior.* UIST 2023. — [arXiv:2304.03442](https://arxiv.org/abs/2304.03442) — [DOI](https://doi.org/10.1145/3586183.3606763)
+- **[SOTA]** Gutiérrez, Shu, Gu, Yasunaga & Su. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* NeurIPS 2024. — [arXiv:2405.14831](https://arxiv.org/abs/2405.14831) — [DOI](https://doi.org/10.52202/079017-1902)
+- **[SOTA]** Chhikara et al. *Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory.* 2025. — [arXiv:2504.19413](https://arxiv.org/abs/2504.19413)
+- **[Benchmark]** Maharana, Lee, Tulyakov, Bansal, Barbieri & Fang. *Evaluating Very Long-Term Conversational Memory of LLM Agents.* ACL 2024. — [arXiv:2402.17753](https://arxiv.org/abs/2402.17753)
+- **[Benchmark]** Wu et al. *LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory.* ICLR 2025. — [arXiv:2410.10813](https://arxiv.org/abs/2410.10813)
+- **[Survey]** Sumers, Yao, Narasimhan & Griffiths. *Cognitive Architectures for Language Agents.* TMLR 2024. — [arXiv:2309.02427](https://arxiv.org/abs/2309.02427)
+- **[Survey]** Zhang et al. *A Survey on the Memory Mechanism of Large Language Model based Agents.* 2024. — [arXiv:2404.13501](https://arxiv.org/abs/2404.13501) — [DOI](https://doi.org/10.1145/3748302)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

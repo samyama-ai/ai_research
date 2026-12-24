@@ -4,10 +4,11 @@ title: "Curvature Selection for Mixed-Geometry Embeddings"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Curvature Selection for Mixed-Geometry Embeddings
@@ -89,6 +90,8 @@ Compute is *not* the obstruction: full grid search over signatures at $d=100$, $
 - **Hyperbolic components in large vision-language and LLM embedding stacks**, motivated by hierarchy in image–text data. Whether measured gains exceed tuning variance at production dimension is the open point. *(frontier — verify.)*
 - **Discrete curvature for GNN rewiring** is the healthiest sub-line, because it has a falsifiable target (over-squashing) rather than a distortion number.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mettes et al. (2024) on *Hyperbolic Deep Learning in Computer Vision: A Survey* ([DOI](https://doi.org/10.1007/s11263-024-02043-5)); and Cao et al. (2024) on *Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces* ([DOI](https://doi.org/10.1145/3643806)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any curvature estimator predict the exhaustive-search-optimal signature better than a constant baseline?
@@ -101,16 +104,18 @@ Compute is *not* the obstruction: full grid search over signatures at $d=100$, $
 
 ## 9. Key References
 
-- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Poincaré Embeddings for Learning Hierarchical Representations.* NeurIPS, 2017. — arXiv:1705.08039
-- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Learning Continuous Hierarchies in the Lorentz Model of Hyperbolic Geometry.* ICML, 2018.
-- **[Foundational]** Rik Sarkar. *Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane.* Graph Drawing, 2011.
-- **[Foundational]** Frederic Sala, Christopher De Sa, Albert Gu, Christopher Ré. *Representation Tradeoffs for Hyperbolic Embeddings.* ICML, 2018.
+- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Poincaré Embeddings for Learning Hierarchical Representations.* NeurIPS, 2017. — [arXiv:1705.08039](https://arxiv.org/abs/1705.08039)
+- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Learning Continuous Hierarchies in the Lorentz Model of Hyperbolic Geometry.* ICML, 2018 — [arXiv:1806.03417](https://arxiv.org/abs/1806.03417)
+- **[Foundational]** Rik Sarkar. *Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane.* Graph Drawing, 2011 — [DOI](https://doi.org/10.1007/978-3-642-25878-7_34)
+- **[Foundational]** Frederic Sala, Christopher De Sa, Albert Gu, Christopher Ré. *Representation Tradeoffs for Hyperbolic Embeddings.* ICML, 2018 — [arXiv:1804.03329](https://arxiv.org/abs/1804.03329)
 - **[SOTA]** Albert Gu, Frederic Sala, Beliz Gunel, Christopher Ré. *Learning Mixed-Curvature Representations in Product Spaces.* ICLR, 2019.
-- **[SOTA]** Ondrej Skopek, Octavian-Eugen Ganea, Gary Bécigneul. *Mixed-curvature Variational Autoencoders.* ICLR, 2020.
-- **[SOTA]** Gregor Bachmann, Gary Bécigneul, Octavian-Eugen Ganea. *Constant Curvature Graph Convolutional Networks.* ICML, 2020.
-- **[SOTA]** Ines Chami, Adva Wolf, Da-Cheng Juan, Frederic Sala, Sujith Ravi, Christopher Ré. *Low-Dimensional Hyperbolic Knowledge Graph Embeddings.* ACL, 2020.
-- **[Related]** Jake Topping, Francesco Di Giovanni, Benjamin Chamberlain, Xiaowen Dong, Michael Bronstein. *Understanding Over-Squashing and Bottlenecks on Graphs via Curvature.* ICLR, 2022.
-- **[Survey]** Wei Peng, Tuomas Varanka, Abdelrahman Mostafa, Henglin Shi, Guoying Zhao. *Hyperbolic Deep Neural Networks: A Survey.* IEEE TPAMI, 2022.
+- **[SOTA]** Ondrej Skopek, Octavian-Eugen Ganea, Gary Bécigneul. *Mixed-curvature Variational Autoencoders.* ICLR, 2020 — [DOI](https://doi.org/10.3929/ethz-b-000372387)
+- **[SOTA]** Gregor Bachmann, Gary Bécigneul, Octavian-Eugen Ganea. *Constant Curvature Graph Convolutional Networks.* ICML, 2020 — [DOI](https://doi.org/10.3929/ethz-b-000393914)
+- **[SOTA]** Ines Chami, Adva Wolf, Da-Cheng Juan, Frederic Sala, Sujith Ravi, Christopher Ré. *Low-Dimensional Hyperbolic Knowledge Graph Embeddings.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.617)
+- **[Related]** Jake Topping, Francesco Di Giovanni, Benjamin Chamberlain, Xiaowen Dong, Michael Bronstein. *Understanding Over-Squashing and Bottlenecks on Graphs via Curvature.* ICLR, 2022 — [arXiv:2111.14522](https://arxiv.org/abs/2111.14522)
+- **[Survey]** Wei Peng, Tuomas Varanka, Abdelrahman Mostafa, Henglin Shi, Guoying Zhao. *Hyperbolic Deep Neural Networks: A Survey.* IEEE TPAMI, 2022 — [DOI](https://doi.org/10.1109/tpami.2021.3136921)
+- **[SOTA]** Pascal Mettes, Mina Ghadimi Atigh, et al.. *Hyperbolic Deep Learning in Computer Vision: A Survey.* 2024. — [DOI](https://doi.org/10.1007/s11263-024-02043-5)
+- **[SOTA]** Jiahang Cao, Jinyuan Fang, et al.. *Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces.* 2024. — [DOI](https://doi.org/10.1145/3643806)
 
 ## 10. Worked Example
 

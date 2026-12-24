@@ -4,10 +4,11 @@ title: "Elastic Batch Size Without Hyperparameter Re-Tuning"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Elastic Batch Size Without Hyperparameter Re-Tuning
@@ -118,18 +119,18 @@ Nine runs total. Measure and log $\hat B_{\text{noise}}(t)$ in every arm.
 
 ## 9. Key References
 
-- **[Foundational]** McCandlish, Kaplan, Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* arXiv, 2018. — arXiv:1812.06162
-- **[Foundational]** Goyal, Dollár, Girshick, Noordhuis, Wesolowski, Kyrola, Tulloch, Jia, He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* arXiv, 2017. — arXiv:1706.02677
-- **[Foundational]** Shallue, Lee, Antognini, Sohl-Dickstein, Frostig, Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — arXiv:1811.03600
-- **[SOTA]** Zhang, Morwani, Vyas, Wu, Zou, Ghosh, Ghosh, Kakade. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025.
-- **[SOTA]** Malladi, Lyu, Panigrahi, Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — arXiv:2205.10287
-- **[SOTA]** Qiao, Choe, Subramanya, Neiswanger, Ho, Zhang, Ganger, Xing. *Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning.* OSDI, 2021.
-- **[SOTA]** You, Li, Reddi, Hseu, Kumar, Bhojanapalli, Song, Demmel, Keutzer, Hsieh. *Large Batch Optimization for Deep Learning: Training BERT in 76 Minutes.* ICLR, 2020. — arXiv:1904.00962
-- **[Related]** Smith, Kindermans, Ying, Le. *Don't Decay the Learning Rate, Increase the Batch Size.* ICLR, 2018. — arXiv:1711.00489
-- **[Related]** Zhang, Li, Nado, Martens, Sachdeva, Dahl, Shallue, Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS, 2019.
-- **[Related]** Yang, Hu, Babuschkin, Sidor, Liu, Farhi, Ryder, Pachocki, Chen, Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021 / arXiv, 2022. — arXiv:2203.03466
-- **[Related]** Hilton, Cobbe, Schulman. *Batch Size Invariance for Policy Optimization.* NeurIPS, 2022. — arXiv:2110.00641
-- **[Related]** Everett, Xiao, Wortsman, Alemi, Novak, Liu, Gur, Sohl-Dickstein, Kaelbling, Lee, Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
+- **[Foundational]** McCandlish, Kaplan, Amodei, OpenAI Dota Team. *An Empirical Model of Large-Batch Training.* arXiv, 2018. — [arXiv:1812.06162](https://arxiv.org/abs/1812.06162)
+- **[Foundational]** Goyal, Dollár, Girshick, Noordhuis, Wesolowski, Kyrola, Tulloch, Jia, He. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* arXiv, 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
+- **[Foundational]** Shallue, Lee, Antognini, Sohl-Dickstein, Frostig, Dahl. *Measuring the Effects of Data Parallelism on Neural Network Training.* JMLR 20(112), 2019. — [arXiv:1811.03600](https://arxiv.org/abs/1811.03600)
+- **[SOTA]** Zhang, Morwani, Vyas, Wu, Zou, Ghosh, Ghosh, Kakade. *How Does Critical Batch Size Scale in Pre-training?* ICLR, 2025 — [arXiv:2410.21676](https://arxiv.org/abs/2410.21676)
+- **[SOTA]** Malladi, Lyu, Panigrahi, Arora. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms.* NeurIPS, 2022. — [arXiv:2205.10287](https://arxiv.org/abs/2205.10287) — [DOI](https://doi.org/10.52202/068431-0559)
+- **[SOTA]** Qiao, Choe, Subramanya, Neiswanger, Ho, Zhang, Ganger, Xing. *Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning.* OSDI, 2021 — [arXiv:2008.12260](https://arxiv.org/abs/2008.12260)
+- **[SOTA]** You, Li, Reddi, Hseu, Kumar, Bhojanapalli, Song, Demmel, Keutzer, Hsieh. *Large Batch Optimization for Deep Learning: Training BERT in 76 Minutes.* ICLR, 2020. — [arXiv:1904.00962](https://arxiv.org/abs/1904.00962)
+- **[Related]** Smith, Kindermans, Ying, Le. *Don't Decay the Learning Rate, Increase the Batch Size.* ICLR, 2018. — [arXiv:1711.00489](https://arxiv.org/abs/1711.00489)
+- **[Related]** Zhang, Li, Nado, Martens, Sachdeva, Dahl, Shallue, Grosse. *Which Algorithmic Choices Matter at Which Batch Sizes? Insights from a Noisy Quadratic Model.* NeurIPS, 2019 — [arXiv:1907.04164](https://arxiv.org/abs/1907.04164)
+- **[Related]** Yang, Hu, Babuschkin, Sidor, Liu, Farhi, Ryder, Pachocki, Chen, Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021 / arXiv, 2022. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Related]** Hilton, Cobbe, Schulman. *Batch Size Invariance for Policy Optimization.* NeurIPS, 2022. — [arXiv:2110.00641](https://arxiv.org/abs/2110.00641)
+- **[Related]** Everett, Xiao, Wortsman, Alemi, Novak, Liu, Gur, Sohl-Dickstein, Kaelbling, Lee, Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
 
 ## 10. Worked Example
 

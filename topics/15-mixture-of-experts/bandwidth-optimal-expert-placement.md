@@ -4,10 +4,11 @@ title: "Memory-Bandwidth-Optimal Expert Placement"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memory-Bandwidth-Optimal Expert Placement
@@ -95,6 +96,8 @@ The obstruction is **confounded measurement plus an absent optimum**.
 - **Prediction of next-layer routing** from hidden states, to convert a demand fetch into a prefetch. *(frontier — verify)* Reported hit rates of 70–90% appear in several 2024–2025 preprints; independent replication at $>50$B scale is thin.
 - **Formalization as QAP/partitioning with published lower bounds.** Largely absent from the ML literature; the HPC task-mapping community has the tooling but not the MoE traces.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Mixtral 8x7B (46.7B, $E{=}8$, $k{=}2$, $L{=}32$) on one A100 80GB with host DRAM over PCIe 4.0 — a regime where the model does not fit and placement is forced to matter. $10^6$ decode tokens sampled from three workloads (web text, code, multilingual).
@@ -109,22 +112,24 @@ The obstruction is **confounded measurement plus an absent optimum**.
 
 ## 9. Key References
 
-- **[Foundational]** Lepikhin, Lee, Xu, Chen, Firat, Huang, Krikun, Shazeer, Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — arXiv:2101.03961
-- **[SOTA]** Hwang, Cui, Xiong, Yang, Liu, Xu, Wang, Wang, Zhou, Zhu, Chen, Yang. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — arXiv:2206.03382
-- **[SOTA]** He, Zhai, Antunes, Wang, Luo, Shi, Li. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022.
-- **[SOTA]** Li, Jiang, Zhu, Che, Shi, Chen, Ma, Wang, Xu, Zhang, Zhu. *Accelerating Distributed MoE Training and Inference with Lina.* USENIX ATC, 2023.
-- **[SOTA]** Hwang, Wei, Sanjabi, Kim, Yun, et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA, 2024. — arXiv:2308.12066
-- **[SOTA]** Gale, Narayanan, Young, Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — arXiv:2211.15841
-- **[SOTA]** Rajbhandari, Li, Yao, Zhang, Aminabadi, Awan, Rasley, He. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — arXiv:2201.05596
-- **[Empirical]** Jiang, Sablayrolles, Roux, et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Empirical]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[Empirical]** Eliseev, Mazur. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* 2023. — arXiv:2312.17238
-- **[Empirical]** Kamahori, Gu, Zhu, Kasikci. *Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models.* 2024. — arXiv:2402.07033
-- **[Method]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- **[Theory]** Garey, Johnson, Stockmeyer. *Some Simplified NP-Complete Graph Problems.* Theoretical Computer Science 1(3), 1976.
-- **[Model]** Williams, Waterman, Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009.
-- **[Survey]** Cai, Jiang, Wang, Tang, Kim, Huang. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
+- **[Foundational]** Lepikhin, Lee, Xu, Chen, Firat, Huang, Krikun, Shazeer, Chen. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23(120), 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Hwang, Cui, Xiong, Yang, Liu, Xu, Wang, Wang, Zhou, Zhu, Chen, Yang. *Tutel: Adaptive Mixture-of-Experts at Scale.* MLSys, 2023. — [arXiv:2206.03382](https://arxiv.org/abs/2206.03382)
+- **[SOTA]** He, Zhai, Antunes, Wang, Luo, Shi, Li. *FasterMoE: Modeling and Optimizing Training of Large-Scale Dynamic Pre-Trained Models.* PPoPP, 2022 — [DOI](https://doi.org/10.1145/3503221.3508418)
+- **[SOTA]** Li, Jiang, Zhu, Che, Shi, Chen, Ma, Wang, Xu, Zhang, Zhu. *Accelerating Distributed MoE Training and Inference with Lina.* USENIX ATC, 2023 — [arXiv:2210.17223](https://arxiv.org/abs/2210.17223)
+- **[SOTA]** Hwang, Wei, Sanjabi, Kim, Yun, et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA, 2024. — [arXiv:2308.12066](https://arxiv.org/abs/2308.12066)
+- **[SOTA]** Gale, Narayanan, Young, Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys, 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[SOTA]** Rajbhandari, Li, Yao, Zhang, Aminabadi, Awan, Rasley, He. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — [arXiv:2201.05596](https://arxiv.org/abs/2201.05596)
+- **[Empirical]** Jiang, Sablayrolles, Roux, et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Empirical]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[Empirical]** Eliseev, Mazur. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* 2023. — [arXiv:2312.17238](https://arxiv.org/abs/2312.17238)
+- **[Empirical]** Kamahori, Gu, Zhu, Kasikci. *Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models.* 2024. — [arXiv:2402.07033](https://arxiv.org/abs/2402.07033)
+- **[Method]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[Theory]** Garey, Johnson, Stockmeyer. *Some Simplified NP-Complete Graph Problems.* Theoretical Computer Science 1(3), 1976 — [DOI](https://doi.org/10.1016/0304-3975(76)90059-1)
+- **[Model]** Williams, Waterman, Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[Survey]** Cai, Jiang, Wang, Tang, Kim, Huang. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

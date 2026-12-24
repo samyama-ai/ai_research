@@ -4,10 +4,11 @@ title: "Repository Context Selection Under a Fixed Token Budget"
 topic: 26-code-generation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Repository Context Selection Under a Fixed Token Budget
@@ -91,6 +92,8 @@ Underneath, the ground truth is missing: $S^\star$ is defined by the model's own
 - **Agentic localization vs. static pipelines**: the Agentless-style rebuttal is being re-run on newer models; whether the gap closed is *(frontier — verify)*.
 - **Industrial**: Cursor, GitHub Copilot Workspace, and Sourcegraph all ship proprietary selectors with internal A/B numbers that are not public. This is the largest body of evidence and it is unavailable.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2026) on *A Survey on Large Language Models for Code Generation* ([DOI](https://doi.org/10.1145/3747588)); and Hou et al. (2024) on *Large Language Models for Software Engineering: A Systematic Literature Review* ([DOI](https://doi.org/10.1145/3695988)).
+
 ## 8. Concrete Next Experiment
 
 **The budget-matched selection grid.**
@@ -102,18 +105,20 @@ Underneath, the ground truth is missing: $S^\star$ is defined by the model's own
 
 ## 9. Key References
 
-- **[Foundational]** Nemhauser, Wolsey, Fisher. *An analysis of approximations for maximizing submodular set functions—I.* Mathematical Programming, 1978.
-- **[Foundational]** Feige. *A threshold of $\ln n$ for approximating set cover.* JACM, 1998.
-- **[SOTA]** Zhang, Chen, Zhang, Xu, Lou, Shi, Duan, Chen. *RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation.* EMNLP 2023.
-- **[SOTA]** Ding et al. *CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion.* NeurIPS 2023 Datasets & Benchmarks.
-- **[SOTA]** Cheng, Wu, Hu. *Dataflow-Guided Retrieval Augmentation for Repository-Level Code Completion.* ACL 2024.
-- **[SOTA]** Shrivastava, Larochelle, Tarlow. *Repository-Level Prompt Generation for Large Language Models of Code.* ICML 2023.
-- **[Benchmark]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR 2024.
-- **[Benchmark]** Liu, Xu, Zhang, McAuley et al. *RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems.* ICLR 2024.
-- **[Benchmark]** Bogomolov et al. *Long Code Arena: a Set of Benchmarks for Long-Context Code Models.* 2024.
-- **[SOTA]** Xia, Deng, Dunn, Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024.
-- **[Foundational]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024.
-- **[SOTA]** Bairi et al. *CodePlan: Repository-Level Coding using LLMs and Planning.* FSE 2024.
+- **[Foundational]** Nemhauser, Wolsey, Fisher. *An analysis of approximations for maximizing submodular set functions—I.* Mathematical Programming, 1978 — [DOI](https://doi.org/10.1007/bf01588971)
+- **[Foundational]** Feige. *A threshold of $\ln n$ for approximating set cover.* JACM, 1998 — [DOI](https://doi.org/10.1145/285055.285059)
+- **[SOTA]** Zhang, Chen, Zhang, Xu, Lou, Shi, Duan, Chen. *RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation.* EMNLP 2023 — [arXiv:2303.12570](https://arxiv.org/abs/2303.12570)
+- **[SOTA]** Ding et al. *CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion.* NeurIPS 2023 Datasets & Benchmarks — [DOI](https://doi.org/10.52202/075280-2023)
+- **[SOTA]** Cheng, Wu, Hu. *Dataflow-Guided Retrieval Augmentation for Repository-Level Code Completion.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.431)
+- **[SOTA]** Shrivastava, Larochelle, Tarlow. *Repository-Level Prompt Generation for Large Language Models of Code.* ICML 2023 — [arXiv:2206.12839](https://arxiv.org/abs/2206.12839)
+- **[Benchmark]** Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR 2024 — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Benchmark]** Liu, Xu, Zhang, McAuley et al. *RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems.* ICLR 2024 — [arXiv:2306.03091](https://arxiv.org/abs/2306.03091)
+- **[Benchmark]** Bogomolov et al. *Long Code Arena: a Set of Benchmarks for Long-Context Code Models.* 2024 — [arXiv:2406.11612](https://arxiv.org/abs/2406.11612)
+- **[SOTA]** Xia, Deng, Dunn, Zhang. *Agentless: Demystifying LLM-based Software Engineering Agents.* 2024 — [arXiv:2407.01489](https://arxiv.org/abs/2407.01489)
+- **[Foundational]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Bairi et al. *CodePlan: Repository-Level Coding using LLMs and Planning.* FSE 2024 — [DOI](https://doi.org/10.1145/3643757)
+- **[SOTA]** Juyong Jiang, Fan Wang, et al.. *A Survey on Large Language Models for Code Generation.* 2026. — [DOI](https://doi.org/10.1145/3747588)
+- **[SOTA]** Xinyi Hou, Yanjie Zhao, et al.. *Large Language Models for Software Engineering: A Systematic Literature Review.* 2024. — [DOI](https://doi.org/10.1145/3695988)
 
 ## 10. Worked Example
 

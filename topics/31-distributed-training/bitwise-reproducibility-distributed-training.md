@@ -4,10 +4,11 @@ title: "Determinism and Bitwise Reproducibility in Distributed Training"
 topic: 31-distributed-training
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Determinism and Bitwise Reproducibility in Distributed Training
@@ -88,6 +89,8 @@ Second obstruction: **confounded measurement of the benefit**. Because nondeterm
 - **Reproducible BLAS revival.** ReproBLAS/ExBLAS-style order-independent reduction has not been ported into NCCL. A NCCL-level reproducible all-reduce is the missing artifact *(frontier — verify)*.
 - **Reproducibility in RL and post-training**, where run-to-run variance is far larger and determinism has correspondingly more debugging value (Nagarajan, Warnell and Stone, 2018, is the reference point).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yuan et al. (2025) on *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference* ([DOI](https://doi.org/10.52202/085713-5653)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** What is the end-to-end throughput cost of $\mathcal{C}_3$ bitwise reproducibility for transformer pretraining?
@@ -104,17 +107,18 @@ Second obstruction: **confounded measurement of the benefit**. Because nondeterm
 
 ## 9. Key References
 
-- **[Foundational]** J. Demmel, H. D. Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH-21), 2013.
-- **[Foundational]** P. Ahrens, J. Demmel, H. D. Nguyen. *Algorithms for Efficient Reproducible Floating Point Summation.* ACM Transactions on Mathematical Software, 2020.
-- **[Foundational]** N. J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993.
-- **[SOTA]** C. Summers, M. J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML 2021. — arXiv:2103.04514
-- **[SOTA]** D. Zhuang, X. Zhang, S. Song, S. Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys 2022. — arXiv:2106.11872
-- **[SOTA]** H. He et al. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab, Connectionism blog, 2025.
-- **[Empirical]** H. V. Pham, S. Qian, J. Wang, T. Lutellier, J. Rosenthal, L. Tan, Y. Yu, N. Nagappan. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE 2020.
-- **[Empirical]** P. Nagarajan, G. Warnell, P. Stone. *Deterministic Implementations for Reproducibility in Deep Reinforcement Learning.* 2018. — arXiv:1809.05676
-- **[Context]** P. Micikevicius et al. *Mixed Precision Training.* ICLR 2018. — arXiv:1710.03740
-- **[Context]** P. Goyal et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — arXiv:1706.02677
+- **[Foundational]** J. Demmel, H. D. Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH-21), 2013 — [DOI](https://doi.org/10.1109/arith.2013.9)
+- **[Foundational]** P. Ahrens, J. Demmel, H. D. Nguyen. *Algorithms for Efficient Reproducible Floating Point Summation.* ACM Transactions on Mathematical Software, 2020 — [DOI](https://doi.org/10.1145/3389360)
+- **[Foundational]** N. J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993 — [DOI](https://doi.org/10.1137/0914050)
+- **[SOTA]** C. Summers, M. J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML 2021. — [arXiv:2103.04514](https://arxiv.org/abs/2103.04514)
+- **[SOTA]** D. Zhuang, X. Zhang, S. Song, S. Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys 2022. — [arXiv:2106.11872](https://arxiv.org/abs/2106.11872)
+- **[SOTA]** H. He et al. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab, Connectionism blog, 2025 — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[Empirical]** H. V. Pham, S. Qian, J. Wang, T. Lutellier, J. Rosenthal, L. Tan, Y. Yu, N. Nagappan. *Problems and Opportunities in Training Deep Learning Software Systems: An Analysis of Variance.* ASE 2020 — [DOI](https://doi.org/10.1145/3324884.3416545)
+- **[Empirical]** P. Nagarajan, G. Warnell, P. Stone. *Deterministic Implementations for Reproducibility in Deep Reinforcement Learning.* 2018. — [arXiv:1809.05676](https://arxiv.org/abs/1809.05676)
+- **[Context]** P. Micikevicius et al. *Mixed Precision Training.* ICLR 2018. — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740)
+- **[Context]** P. Goyal et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
 - **[Docs]** PyTorch. *Reproducibility.* Official documentation; and NVIDIA `framework-determinism` (D. Riach), GTC 2019 talk *Determinism in Deep Learning*.
+- **[SOTA]** Jiayi Yuan, Hao Jie Li, et al.. *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference.* 2025. — [DOI](https://doi.org/10.52202/085713-5653)
 
 ## 10. Worked Example
 

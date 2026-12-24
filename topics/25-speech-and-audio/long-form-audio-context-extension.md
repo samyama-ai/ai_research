@@ -4,10 +4,11 @@ title: "Long-Form Audio Context Extension Without Degradation"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Form Audio Context Extension Without Degradation
@@ -98,6 +99,8 @@ Compute is a secondary obstruction: an $N = 90{,}000$-token prefill costs ~$400\
 - **Hybrid attention–SSM audio backbones.** Active in academia and at frontier labs. *(frontier — verify: no matched-FLOPs hour-scale audio comparison is public.)*
 - **Native-audio frontier models.** Gemini, GPT-4o-class, and Qwen-Omni successors accept long audio; degradation curves are not published. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **"Fixed-Needle, Variable-Haystack" audio sweep.**
@@ -110,19 +113,21 @@ Compute is a secondary obstruction: an $N = 90{,}000$-token prefill costs ~$400\
 
 ## 9. Key References
 
-- **[Foundational]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — arXiv:2212.04356
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[SOTA]** Sreyan Ghosh, Zhifeng Kong, Sonal Kumar, S. Sakshi, Jaehyeon Kim, Wei Ping, Rafael Valle, Dinesh Manocha, Bryan Catanzaro. *Audio Flamingo 2: An Audio-Language Model with Long-Audio Understanding and Expert Reasoning Abilities.* ICML, 2025. — arXiv:2503.03983
-- **[SOTA]** Gemini Team, Google. *Gemini 1.5: Unlocking Multimodal Understanding Across Millions of Tokens of Context.* Technical report, 2024. — arXiv:2403.05530
-- **[SOTA]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — arXiv:2309.00071
-- **[Method]** Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — arXiv:2306.15595
-- **[Method]** Max Bain, Jaesung Huh, Tengda Han, Andrew Zisserman. *WhisperX: Time-Accurate Speech Transcription of Long-Form Audio.* Interspeech, 2023. — arXiv:2303.00747
-- **[Method]** Alexandre Défossez, Laurent Mazaré, Manu Orsini, Amélie Royer, Patrick Pérez, Hervé Jégou, Edouard Grave, Neil Zeghidour. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* 2024. — arXiv:2410.00037
-- **[Method]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Benchmark]** Miguel Del Rio, Natalie Delworth, Ryan Westerman, Michelle Huang, Nishchal Bhandari, Joseph Palakapilly, Quinten McNamara, Joshua Dong, Piotr Żelasko, Miguel Jetté. *Earnings-21: A Practical Benchmark for ASR in the Wild.* Interspeech, 2021. — arXiv:2104.11348
-- **[Benchmark]** S. Sakshi, Utkarsh Tyagi, Sonal Kumar, Ashish Seth, Ramaneswaran Selvakumar, Oriol Nieto, Ramani Duraiswami, Sreyan Ghosh, Dinesh Manocha. *MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark.* ICLR, 2025. — arXiv:2410.19168
-- **[Related]** Changli Tang, Wenyi Yu, Guangzhi Sun, Xianzhao Chen, Tian Tan, Wei Li, Lu Lu, Zejun Ma, Chao Zhang. *SALMONN: Towards Generic Hearing Abilities for Large Language Models.* ICLR, 2024. — arXiv:2310.13289
-- **[Related]** Allison Koenecke, Anna Seo Gyeong Choi, Katelyn X. Mei, Hilke Schellmann, Mona Sloane. *Careless Whisper: Speech-to-Text Hallucination Harms.* ACM FAccT, 2024.
+- **[Foundational]** Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023. — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Sreyan Ghosh, Zhifeng Kong, Sonal Kumar, S. Sakshi, Jaehyeon Kim, Wei Ping, Rafael Valle, Dinesh Manocha, Bryan Catanzaro. *Audio Flamingo 2: An Audio-Language Model with Long-Audio Understanding and Expert Reasoning Abilities.* ICML, 2025. — [arXiv:2503.03983](https://arxiv.org/abs/2503.03983)
+- **[SOTA]** Gemini Team, Google. *Gemini 1.5: Unlocking Multimodal Understanding Across Millions of Tokens of Context.* Technical report, 2024. — [arXiv:2403.05530](https://arxiv.org/abs/2403.05530)
+- **[SOTA]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[Method]** Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — [arXiv:2306.15595](https://arxiv.org/abs/2306.15595)
+- **[Method]** Max Bain, Jaesung Huh, Tengda Han, Andrew Zisserman. *WhisperX: Time-Accurate Speech Transcription of Long-Form Audio.* Interspeech, 2023. — [arXiv:2303.00747](https://arxiv.org/abs/2303.00747) — [DOI](https://doi.org/10.21437/interspeech.2023-78)
+- **[Method]** Alexandre Défossez, Laurent Mazaré, Manu Orsini, Amélie Royer, Patrick Pérez, Hervé Jégou, Edouard Grave, Neil Zeghidour. *Moshi: A Speech-Text Foundation Model for Real-Time Dialogue.* 2024. — [arXiv:2410.00037](https://arxiv.org/abs/2410.00037)
+- **[Method]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Benchmark]** Miguel Del Rio, Natalie Delworth, Ryan Westerman, Michelle Huang, Nishchal Bhandari, Joseph Palakapilly, Quinten McNamara, Joshua Dong, Piotr Żelasko, Miguel Jetté. *Earnings-21: A Practical Benchmark for ASR in the Wild.* Interspeech, 2021. — [arXiv:2104.11348](https://arxiv.org/abs/2104.11348) — [DOI](https://doi.org/10.21437/interspeech.2021-1915)
+- **[Benchmark]** S. Sakshi, Utkarsh Tyagi, Sonal Kumar, Ashish Seth, Ramaneswaran Selvakumar, Oriol Nieto, Ramani Duraiswami, Sreyan Ghosh, Dinesh Manocha. *MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark.* ICLR, 2025. — [arXiv:2410.19168](https://arxiv.org/abs/2410.19168)
+- **[Related]** Changli Tang, Wenyi Yu, Guangzhi Sun, Xianzhao Chen, Tian Tan, Wei Li, Lu Lu, Zejun Ma, Chao Zhang. *SALMONN: Towards Generic Hearing Abilities for Large Language Models.* ICLR, 2024. — [arXiv:2310.13289](https://arxiv.org/abs/2310.13289)
+- **[Related]** Allison Koenecke, Anna Seo Gyeong Choi, Katelyn X. Mei, Hilke Schellmann, Mona Sloane. *Careless Whisper: Speech-to-Text Hallucination Harms.* ACM FAccT, 2024 — [DOI](https://doi.org/10.1145/3630106.3658996)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Hardware Lottery Measurement for Novel Architectures"
 topic: 32-hardware-and-kernels
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hardware Lottery Measurement for Novel Architectures
@@ -99,6 +100,8 @@ $\Delta(a) > 0$ means $a$ is a lottery loser: it looks worse than it would under
 - **Hybrid SSM–attention models** (Jamba, Zamba, Nemotron-H lines) are commercial evidence that a formerly-losing family became viable once kernels existed. *(frontier — verify.)*
 - **Non-GPU silicon** (Cerebras wafer-scale, Groq/Etched-style dataflow parts) provides genuinely different $h$, and is the only route to a real second observation of the same architecture under a different stack. *(frontier — verify which architectures have been trained comparably on two substrates.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zheng et al. (2024) on *SGLang: Efficient Execution of Structured Language Model Programs* ([DOI](https://doi.org/10.52202/079017-2000)).
+
 ## 8. Concrete Next Experiment
 
 **Retrospective $\rho$-prediction study.** Decide whether the realization ratio measured at publication time predicts later ranking movement.
@@ -109,17 +112,19 @@ $\Delta(a) > 0$ means $a$ is a lottery loser: it looks worse than it would under
 
 ## 9. Key References
 
-- **[Foundational]** Sara Hooker. *The Hardware Lottery.* Communications of the ACM 64(12), 2021. — arXiv:2009.06489
-- **[Foundational]** Samuel Williams, Andrew Waterman, David Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009.
-- **[SOTA]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS 2022. — arXiv:2205.14135
-- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[SOTA]** Mostafa Dehghani, Anurag Arnab, Lucas Beyer, Ashish Vaswani, Yi Tay. *The Efficiency Misnomer.* ICLR 2022. — arXiv:2110.12894
-- **[SOTA]** Yi Tay et al. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — arXiv:2207.10551
-- **[Empirical]** Davis Blalock, Jose Javier Gonzalez Ortiz, Jonathan Frankle, John Guttag. *What Is the State of Neural Network Pruning?* MLSys 2020. — arXiv:2003.03033
-- **[Empirical]** Andrei Ivanov, Nikoli Dryden, Tal Ben-Nun, Shigang Li, Torsten Hoefler. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys 2021. — arXiv:2007.00072
-- **[Systems]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL 2019.
-- **[Systems]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 24(240), 2023. — arXiv:2204.02311
-- **[Survey]** John Hennessy, David Patterson. *A New Golden Age for Computer Architecture.* CACM 62(2), 2019.
+- **[Foundational]** Sara Hooker. *The Hardware Lottery.* Communications of the ACM 64(12), 2021. — [arXiv:2009.06489](https://arxiv.org/abs/2009.06489) — [DOI](https://doi.org/10.1145/3467017)
+- **[Foundational]** Samuel Williams, Andrew Waterman, David Patterson. *Roofline: An Insightful Visual Performance Model for Multicore Architectures.* CACM 52(4), 2009 — [DOI](https://doi.org/10.1145/1498765.1498785)
+- **[SOTA]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Mostafa Dehghani, Anurag Arnab, Lucas Beyer, Ashish Vaswani, Yi Tay. *The Efficiency Misnomer.* ICLR 2022. — [arXiv:2110.12894](https://arxiv.org/abs/2110.12894)
+- **[SOTA]** Yi Tay et al. *Scaling Laws vs Model Architectures: How Does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[Empirical]** Davis Blalock, Jose Javier Gonzalez Ortiz, Jonathan Frankle, John Guttag. *What Is the State of Neural Network Pruning?* MLSys 2020. — [arXiv:2003.03033](https://arxiv.org/abs/2003.03033)
+- **[Empirical]** Andrei Ivanov, Nikoli Dryden, Tal Ben-Nun, Shigang Li, Torsten Hoefler. *Data Movement Is All You Need: A Case Study on Optimizing Transformers.* MLSys 2021. — [arXiv:2007.00072](https://arxiv.org/abs/2007.00072)
+- **[Systems]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL 2019 — [DOI](https://doi.org/10.1145/3315508.3329973)
+- **[Systems]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 24(240), 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[Survey]** John Hennessy, David Patterson. *A New Golden Age for Computer Architecture.* CACM 62(2), 2019 — [DOI](https://doi.org/10.1145/3282307)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lianmin Zheng, Liangsheng Yin, et al.. *SGLang: Efficient Execution of Structured Language Model Programs.* 2024. — [DOI](https://doi.org/10.52202/079017-2000)
 
 ## 10. Worked Example
 

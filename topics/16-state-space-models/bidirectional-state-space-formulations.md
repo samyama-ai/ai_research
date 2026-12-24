@@ -4,10 +4,11 @@ title: "Bidirectional and Non-Causal State-Space Formulations"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bidirectional and Non-Causal State-Space Formulations
@@ -91,6 +92,8 @@ Secondary: selective SSMs make the forward and backward operators non-transposes
 - **Diffusion/masked-LM decoders.** Non-causal SSM backbones for discrete diffusion language models, where the whole sequence is visible by construction. *(frontier — verify)*
 - **Negative results.** MambaOut-style deletion studies. Under-supplied relative to positive claims.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ruan et al. (2025) on *VM-UNet: Vision Mamba UNet for Medical Image Segmentation* ([DOI](https://doi.org/10.1145/3767748)); and Guo et al. (2024) on *MambaIR: A Simple Baseline for Image Restoration with State-Space Model* ([DOI](https://doi.org/10.1007/978-3-031-72649-1_13)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is there a compute-matched gain from per-layer non-causality in a masked encoder?
@@ -109,18 +112,20 @@ Layer counts adjusted so all four match on total training FLOPs, not on depth.
 
 ## 9. Key References
 
-- **[Foundational]** M. Schuster, K. Paliwal. *Bidirectional Recurrent Neural Networks.* IEEE Transactions on Signal Processing, 1997.
-- **[Foundational]** A. Gu, K. Goel, C. Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** A. Gu, T. Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[SOTA / theory]** T. Dao, A. Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** S. Hwang, A. Lahoti, T. Dao, A. Gu. *Hydra: Bidirectional State Space Models Through Generalized Matrix Mixers.* NeurIPS 2024. — arXiv:2407.09941
-- **[SOTA]** L. Zhu, B. Liao, Q. Zhang, X. Wang, W. Liu, X. Wang. *Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model.* ICML 2024. — arXiv:2401.09417
-- **[SOTA]** Y. Liu et al. *VMamba: Visual State Space Model.* NeurIPS 2024. — arXiv:2401.10166
-- **[SOTA]** Y. Schiff, C.-H. Kao, A. Gokaslan, T. Dao, A. Gu, V. Kuleshov. *Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling.* ICML 2024. — arXiv:2403.03234
-- **[Limits]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Limits]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Negative result]** W. Yu, X. Wang. *MambaOut: Do We Really Need Mamba for Vision?* CVPR 2025. — arXiv:2405.07992
-- **[Alternative design]** A. Hatamizadeh, J. Kautz. *MambaVision: A Hybrid Mamba-Transformer Vision Backbone.* CVPR 2025. — arXiv:2407.08083
+- **[Foundational]** M. Schuster, K. Paliwal. *Bidirectional Recurrent Neural Networks.* IEEE Transactions on Signal Processing, 1997 — [DOI](https://doi.org/10.1109/78.650093)
+- **[Foundational]** A. Gu, K. Goel, C. Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** A. Gu, T. Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA / theory]** T. Dao, A. Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** S. Hwang, A. Lahoti, T. Dao, A. Gu. *Hydra: Bidirectional State Space Models Through Generalized Matrix Mixers.* NeurIPS 2024. — [arXiv:2407.09941](https://arxiv.org/abs/2407.09941) — [DOI](https://doi.org/10.52202/079017-3520)
+- **[SOTA]** L. Zhu, B. Liao, Q. Zhang, X. Wang, W. Liu, X. Wang. *Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model.* ICML 2024. — [arXiv:2401.09417](https://arxiv.org/abs/2401.09417)
+- **[SOTA]** Y. Liu et al. *VMamba: Visual State Space Model.* NeurIPS 2024. — [arXiv:2401.10166](https://arxiv.org/abs/2401.10166) — [DOI](https://doi.org/10.52202/079017-3273)
+- **[SOTA]** Y. Schiff, C.-H. Kao, A. Gokaslan, T. Dao, A. Gu, V. Kuleshov. *Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling.* ICML 2024. — [arXiv:2403.03234](https://arxiv.org/abs/2403.03234)
+- **[Limits]** W. Merrill, J. Petty, A. Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Limits]** S. Jelassi, D. Brandfonbrener, S. Kakade, E. Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Negative result]** W. Yu, X. Wang. *MambaOut: Do We Really Need Mamba for Vision?* CVPR 2025. — [arXiv:2405.07992](https://arxiv.org/abs/2405.07992) — [DOI](https://doi.org/10.1109/cvpr52734.2025.00423)
+- **[Alternative design]** A. Hatamizadeh, J. Kautz. *MambaVision: A Hybrid Mamba-Transformer Vision Backbone.* CVPR 2025. — [arXiv:2407.08083](https://arxiv.org/abs/2407.08083) — [DOI](https://doi.org/10.1109/cvpr52734.2025.02352)
+- **[SOTA]** Jiacheng Ruan, Jincheng Li, Suncheng Xiang. *VM-UNet: Vision Mamba UNet for Medical Image Segmentation.* 2025. — [DOI](https://doi.org/10.1145/3767748)
+- **[SOTA]** Hang Guo, Jinmin Li, et al.. *MambaIR: A Simple Baseline for Image Restoration with State-Space Model.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-72649-1_13)
 
 ## 10. Worked Example
 

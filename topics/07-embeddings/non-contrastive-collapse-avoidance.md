@@ -4,10 +4,11 @@ title: "Why Non-Contrastive Methods Avoid Collapse"
 topic: 07-embeddings
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Why Non-Contrastive Methods Avoid Collapse
@@ -96,6 +97,8 @@ Assumptions the theory rests on, and their status:
 - **Rank as a first-class objective.** RankMe (Garrido et al., ICML 2023) used as an unsupervised model-selection criterion; KoLeo in DINOv2 as an explicit rank/uniformity term. *(frontier — verify)* Whether explicit rank terms are now standard because they are needed, or because they cheaply insure against a rare failure, is not settled in print.
 - **Scaling.** *(frontier — verify)* Whether collapse pressure grows or shrinks with model size at 1B+ parameters — anecdotally instabilities increase, but no controlled study exists.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** is there a *single* necessary component, or is anti-collapse a redundant multi-mechanism property?
@@ -109,21 +112,22 @@ Cost: ~4,800 GPU-hours, about $15k of spot compute. This is the cheapest experim
 
 ## 9. Key References
 
-- **[Foundational]** Jean-Bastien Grill, Florian Strub, Florent Altché, et al. *Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning.* NeurIPS 2020. — arXiv:2006.07733
-- **[Foundational]** Xinlei Chen, Kaiming He. *Exploring Simple Siamese Representation Learning.* CVPR 2021. — arXiv:2011.10566
-- **[SOTA — theory]** Yuandong Tian, Xinlei Chen, Surya Ganguli. *Understanding Self-Supervised Learning Dynamics without Contrastive Pairs.* ICML 2021. — arXiv:2102.06810
-- **[SOTA — theory]** Liu Ziyin, Ekdeep Singh Lubana, Masahito Ueda, Hidenori Tanaka. *What shapes the loss landscape of self-supervised learning?* ICLR 2023. — arXiv:2210.00638
-- **[SOTA — theory]** Manu Srinath Halvagal, Axel Laborieux, Friedemann Zenke. *Implicit variance regularization in non-contrastive SSL.* NeurIPS 2023. — arXiv:2212.04858
-- **[SOTA — theory]** James B. Simon, Maksis Knutins, Liu Ziyin, Daniel Geisz, Abraham J. Fetterman, Joshua Albrecht. *On the Stepwise Nature of Self-Supervised Learning.* ICML 2023. — arXiv:2303.15438
-- **[Method]** Jure Zbontar, Li Jing, Ishan Misra, Yann LeCun, Stéphane Deny. *Barlow Twins: Self-Supervised Learning via Redundancy Reduction.* ICML 2021. — arXiv:2103.03230
-- **[Method]** Adrien Bardes, Jean Ponce, Yann LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR 2022. — arXiv:2105.04906
-- **[Method]** Mathilde Caron, Hugo Touvron, Ishan Misra, et al. *Emerging Properties in Self-Supervised Vision Transformers.* ICCV 2021. — arXiv:2104.14294
-- **[Measurement]** Quentin Garrido, Randall Balestriero, Laurent Najman, Yann LeCun. *RankMe: Assessing the Downstream Performance of Pretrained Self-Supervised Representations by Their Rank.* ICML 2023. — arXiv:2210.02885
-- **[Analysis]** Quentin Garrido, Yubei Chen, Adrien Bardes, Laurent Najman, Yann LeCun. *On the Duality between Contrastive and Non-Contrastive Self-Supervised Learning.* ICLR 2023. — arXiv:2206.02574
-- **[Analysis]** Pierre H. Richemond, Jean-Bastien Grill, Florent Altché, et al. *BYOL works even without batch statistics.* NeurIPS 2020 SSL Workshop. — arXiv:2010.10241
-- **[Analysis]** Alexander C. Li, Alexei A. Efros, Deepak Pathak. *Understanding Collapse in Non-Contrastive Siamese Representation Learning.* ECCV 2022. — arXiv:2209.15007
-- **[Analysis]** Randall Balestriero, Yann LeCun. *Contrastive and Non-Contrastive Self-Supervised Learning Recover Global and Local Spectral Embedding Methods.* NeurIPS 2022. — arXiv:2205.11508
-- **[Survey]** Randall Balestriero, Mark Ibrahim, Vlad Sobal, et al. *A Cookbook of Self-Supervised Learning.* 2023. — arXiv:2304.12210
+- **[Foundational]** Jean-Bastien Grill, Florian Strub, Florent Altché, et al. *Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning.* NeurIPS 2020. — [arXiv:2006.07733](https://arxiv.org/abs/2006.07733)
+- **[Foundational]** Xinlei Chen, Kaiming He. *Exploring Simple Siamese Representation Learning.* CVPR 2021. — [arXiv:2011.10566](https://arxiv.org/abs/2011.10566)
+- **[SOTA — theory]** Yuandong Tian, Xinlei Chen, Surya Ganguli. *Understanding Self-Supervised Learning Dynamics without Contrastive Pairs.* ICML 2021. — [arXiv:2102.06810](https://arxiv.org/abs/2102.06810)
+- **[SOTA — theory]** Liu Ziyin, Ekdeep Singh Lubana, Masahito Ueda, Hidenori Tanaka. *What shapes the loss landscape of self-supervised learning?* ICLR 2023. — [arXiv:2210.00638](https://arxiv.org/abs/2210.00638)
+- **[SOTA — theory]** Manu Srinath Halvagal, Axel Laborieux, Friedemann Zenke. *Implicit variance regularization in non-contrastive SSL.* NeurIPS 2023. — [arXiv:2212.04858](https://arxiv.org/abs/2212.04858) — [DOI](https://doi.org/10.52202/075280-2768)
+- **[SOTA — theory]** James B. Simon, Maksis Knutins, Liu Ziyin, Daniel Geisz, Abraham J. Fetterman, Joshua Albrecht. *On the Stepwise Nature of Self-Supervised Learning.* ICML 2023. — [arXiv:2303.15438](https://arxiv.org/abs/2303.15438)
+- **[Method]** Jure Zbontar, Li Jing, Ishan Misra, Yann LeCun, Stéphane Deny. *Barlow Twins: Self-Supervised Learning via Redundancy Reduction.* ICML 2021. — [arXiv:2103.03230](https://arxiv.org/abs/2103.03230)
+- **[Method]** Adrien Bardes, Jean Ponce, Yann LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR 2022. — [arXiv:2105.04906](https://arxiv.org/abs/2105.04906)
+- **[Method]** Mathilde Caron, Hugo Touvron, Ishan Misra, et al. *Emerging Properties in Self-Supervised Vision Transformers.* ICCV 2021. — [arXiv:2104.14294](https://arxiv.org/abs/2104.14294) — [DOI](https://doi.org/10.1109/iccv48922.2021.00951)
+- **[Measurement]** Quentin Garrido, Randall Balestriero, Laurent Najman, Yann LeCun. *RankMe: Assessing the Downstream Performance of Pretrained Self-Supervised Representations by Their Rank.* ICML 2023. — [arXiv:2210.02885](https://arxiv.org/abs/2210.02885)
+- **[Analysis]** Quentin Garrido, Yubei Chen, Adrien Bardes, Laurent Najman, Yann LeCun. *On the Duality between Contrastive and Non-Contrastive Self-Supervised Learning.* ICLR 2023. — [arXiv:2206.02574](https://arxiv.org/abs/2206.02574)
+- **[Analysis]** Pierre H. Richemond, Jean-Bastien Grill, Florent Altché, et al. *BYOL works even without batch statistics.* NeurIPS 2020 SSL Workshop. — [arXiv:2010.10241](https://arxiv.org/abs/2010.10241)
+- **[Analysis]** Alexander C. Li, Alexei A. Efros, Deepak Pathak. *Understanding Collapse in Non-Contrastive Siamese Representation Learning.* ECCV 2022. — [arXiv:2209.15007](https://arxiv.org/abs/2209.15007) — [DOI](https://doi.org/10.1007/978-3-031-19821-2_28)
+- **[Analysis]** Randall Balestriero, Yann LeCun. *Contrastive and Non-Contrastive Self-Supervised Learning Recover Global and Local Spectral Embedding Methods.* NeurIPS 2022. — [arXiv:2205.11508](https://arxiv.org/abs/2205.11508) — [DOI](https://doi.org/10.52202/068431-1934)
+- **[Survey]** Randall Balestriero, Mark Ibrahim, Vlad Sobal, et al. *A Cookbook of Self-Supervised Learning.* 2023. — [arXiv:2304.12210](https://arxiv.org/abs/2304.12210)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
 
 ## 10. Worked Example
 

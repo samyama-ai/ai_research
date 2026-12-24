@@ -4,10 +4,11 @@ title: "Long-Context Degradation Across Languages"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Degradation Across Languages
@@ -90,6 +91,8 @@ Third: **non-identifiability of cause**. A gap can arise from (a) fertility, (b)
 - **Long-context data curation for non-English.** Multilingual long-document mining for continued pretraining, at Cohere (Aya line), Alibaba (Qwen), and EleutherAI-adjacent groups *(frontier — verify)*.
 - **Positional-encoding audits.** Per-language attention-entropy and RoPE-frequency probes; largely unpublished internal work *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **"Fertility-controlled parallel haystack."**
@@ -101,17 +104,18 @@ Third: **non-identifiability of cause**. A gap can arise from (a) fertility, (b)
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Yushi Bai et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — arXiv:2308.14508
-- **[SOTA]** Xinrong Zhang et al. *$\infty$Bench: Extending Long Context Evaluation Beyond 100K Tokens.* ACL, 2024.
-- **[Foundational]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Foundational]** Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David R. Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — arXiv:2305.13707
-- **[Foundational]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021.
-- **[SOTA]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — arXiv:2309.00071
-- **[SOTA]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024.
-- **[Survey]** Amey Hengle, Prasoon Bajpai, Soham Dan, Tanmoy Chakraborty. *Multilingual Needle in a Haystack: Investigating Long-Context Behavior of Multilingual Large Language Models.* 2024.
-- **[Foundational]** Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, Yunfeng Liu. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024. — arXiv:2104.09864
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Yushi Bai et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — [arXiv:2308.14508](https://arxiv.org/abs/2308.14508)
+- **[SOTA]** Xinrong Zhang et al. *$\infty$Bench: Extending Long Context Evaluation Beyond 100K Tokens.* ACL, 2024 — [arXiv:2402.13718](https://arxiv.org/abs/2402.13718)
+- **[Foundational]** Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Foundational]** Orevaoghene Ahia, Sachin Kumar, Hila Gonen, Jungo Kasai, David R. Mortensen, Noah A. Smith, Yulia Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Foundational]** Phillip Rust, Jonas Pfeiffer, Ivan Vulić, Sebastian Ruder, Iryna Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021 — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- **[SOTA]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[SOTA]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Survey]** Amey Hengle, Prasoon Bajpai, Soham Dan, Tanmoy Chakraborty. *Multilingual Needle in a Haystack: Investigating Long-Context Behavior of Multilingual Large Language Models.* 2024 — [arXiv:2408.10151](https://arxiv.org/abs/2408.10151)
+- **[Foundational]** Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, Yunfeng Liu. *RoFormer: Enhanced Transformer with Rotary Position Embedding.* Neurocomputing, 2024. — [arXiv:2104.09864](https://arxiv.org/abs/2104.09864) — [DOI](https://doi.org/10.1016/j.neucom.2023.127063)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

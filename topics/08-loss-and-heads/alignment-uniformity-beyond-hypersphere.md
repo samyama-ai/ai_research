@@ -4,10 +4,11 @@ title: "Alignment-Uniformity Decomposition Beyond Hypersphere Embeddings"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alignment-Uniformity Decomposition Beyond Hypersphere Embeddings
@@ -90,6 +91,8 @@ Two secondary obstructions compound it: (i) **non-identifiability of curvature a
 - **Non-contrastive spread surrogates** — VICReg/Barlow-Twins-style covariance regularizers, which sidestep the measure question entirely by targeting second moments; the open item is whether these have a variational characterization analogous to Cohn–Kumar.
 - **Energy-on-manifolds mathematics** — the Borodachov–Hardin–Saff program on Riesz energies over rectifiable sets is the correct tool and is largely uncited by the ML community. *(frontier — verify)* ML-side adoption.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does an isometry-invariant, finite spread statistic on $\mathbb{H}^d$ predict downstream accuracy the way $\mathcal{L}_{\text{unif}}$ does on $S^{d-1}$?
@@ -112,20 +115,21 @@ Sweep $\tau \in \{0.01, 0.03, 0.07\}$ and curvature $c \in \{0.1, 0.5, 1.0\}$ *j
 
 ## 9. Key References
 
-- **[Foundational]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — arXiv:2005.10242
-- **[Foundational]** Henry Cohn, Abhinav Kumar. *Universally optimal distribution of points on spheres.* Journal of the American Mathematical Society 20(1), 2007.
-- **[Foundational]** Sergiy Borodachov, Douglas Hardin, Edward Saff. *Discrete Energy on Rectifiable Sets.* Springer Monographs in Mathematics, 2019.
-- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Poincaré Embeddings for Learning Hierarchical Representations.* NeurIPS, 2017. — arXiv:1705.08039
-- **[SOTA]** Karan Desai, Maximilian Nickel, Tanmay Rajpurohit, Justin Johnson, Ramakrishna Vedantam. *Hyperbolic Image-Text Representations.* ICML, 2023. — arXiv:2304.09172
-- **[SOTA]** Aleksandr Ermolov, Leyla Mirvakhabova, Valentin Khrulkov, Nicu Sebe, Ivan Oseledets. *Hyperbolic Vision Transformers: Combining Improvements in Metric Learning.* CVPR, 2022. — arXiv:2203.10833
-- **[SOTA]** Tianyu Gao, Xingcheng Yao, Danqi Chen. *SimCSE: Simple Contrastive Learning of Sentence Embeddings.* EMNLP, 2021. — arXiv:2104.08821
-- **[Theory]** Jeff Z. HaoChen, Colin Wei, Adrien Gaidon, Tengyu Ma. *Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss.* NeurIPS, 2021. — arXiv:2106.04156
-- **[Theory]** Nikunj Saunshi, Jordan Ash, Surbhi Goel, Dipendra Misra, Cyril Zhang, Sanjeev Arora, Sham Kakade, Akshay Krishnamurthy. *Understanding Contrastive Learning Requires Incorporating Inductive Biases.* ICML, 2022. — arXiv:2202.14037
-- **[Theory]** Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML, 2021. — arXiv:2102.08850
-- **[Related]** Li Jing, Pascal Vincent, Yann LeCun, Yuandong Tian. *Understanding Dimensional Collapse in Contrastive Self-supervised Learning.* ICLR, 2022. — arXiv:2110.09348
-- **[Related]** Adrien Bardes, Jean Ponce, Yann LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR, 2022. — arXiv:2105.04906
+- **[Foundational]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Foundational]** Henry Cohn, Abhinav Kumar. *Universally optimal distribution of points on spheres.* Journal of the American Mathematical Society 20(1), 2007 — [DOI](https://doi.org/10.1090/s0894-0347-06-00546-7)
+- **[Foundational]** Sergiy Borodachov, Douglas Hardin, Edward Saff. *Discrete Energy on Rectifiable Sets.* Springer Monographs in Mathematics, 2019 — [DOI](https://doi.org/10.1007/978-0-387-84808-2)
+- **[Foundational]** Maximilian Nickel, Douwe Kiela. *Poincaré Embeddings for Learning Hierarchical Representations.* NeurIPS, 2017. — [arXiv:1705.08039](https://arxiv.org/abs/1705.08039)
+- **[SOTA]** Karan Desai, Maximilian Nickel, Tanmay Rajpurohit, Justin Johnson, Ramakrishna Vedantam. *Hyperbolic Image-Text Representations.* ICML, 2023. — [arXiv:2304.09172](https://arxiv.org/abs/2304.09172)
+- **[SOTA]** Aleksandr Ermolov, Leyla Mirvakhabova, Valentin Khrulkov, Nicu Sebe, Ivan Oseledets. *Hyperbolic Vision Transformers: Combining Improvements in Metric Learning.* CVPR, 2022. — [arXiv:2203.10833](https://arxiv.org/abs/2203.10833)
+- **[SOTA]** Tianyu Gao, Xingcheng Yao, Danqi Chen. *SimCSE: Simple Contrastive Learning of Sentence Embeddings.* EMNLP, 2021. — [arXiv:2104.08821](https://arxiv.org/abs/2104.08821) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.552)
+- **[Theory]** Jeff Z. HaoChen, Colin Wei, Adrien Gaidon, Tengyu Ma. *Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss.* NeurIPS, 2021. — [arXiv:2106.04156](https://arxiv.org/abs/2106.04156)
+- **[Theory]** Nikunj Saunshi, Jordan Ash, Surbhi Goel, Dipendra Misra, Cyril Zhang, Sanjeev Arora, Sham Kakade, Akshay Krishnamurthy. *Understanding Contrastive Learning Requires Incorporating Inductive Biases.* ICML, 2022. — [arXiv:2202.14037](https://arxiv.org/abs/2202.14037)
+- **[Theory]** Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML, 2021. — [arXiv:2102.08850](https://arxiv.org/abs/2102.08850)
+- **[Related]** Li Jing, Pascal Vincent, Yann LeCun, Yuandong Tian. *Understanding Dimensional Collapse in Contrastive Self-supervised Learning.* ICLR, 2022. — [arXiv:2110.09348](https://arxiv.org/abs/2110.09348)
+- **[Related]** Adrien Bardes, Jean Ponce, Yann LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR, 2022. — [arXiv:2105.04906](https://arxiv.org/abs/2105.04906)
 - **[Related]** Albert Gu, Frederic Sala, Beliz Gunel, Christopher Ré. *Learning Mixed-Curvature Representations in Product Spaces.* ICLR, 2019.
-- **[Survey]** Pascal Mettes, Mina Ghadimi Atigh, Martin Keller-Ressel, Jeffrey Gu, Serena Yeung. *Hyperbolic Deep Learning in Computer Vision: A Survey.* IJCV, 2024. — arXiv:2305.06611
+- **[Survey]** Pascal Mettes, Mina Ghadimi Atigh, Martin Keller-Ressel, Jeffrey Gu, Serena Yeung. *Hyperbolic Deep Learning in Computer Vision: A Survey.* IJCV, 2024. — [arXiv:2305.06611](https://arxiv.org/abs/2305.06611) — [DOI](https://doi.org/10.1007/s11263-024-02043-5)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
 
 ## 10. Worked Example
 

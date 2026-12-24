@@ -4,10 +4,11 @@ title: "Recurrent Models and Chain-of-Thought Compute Equivalence"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Recurrent Models and Chain-of-Thought Compute Equivalence
@@ -91,6 +92,8 @@ The binding obstruction is **confounded measurement compounded by non-identifiab
 - **Latent CoT.** Coconut (Hao et al., 2024) and recurrent-depth (Geiping et al., 2025) replace discrete tokens with continuous state, which changes the formal question: a real-vector "token" has unbounded nominal capacity, so the $\mathrm{TC}^0$ arguments do not transfer.
 - **Log-depth expressivity.** Merrill & Sabharwal's log-depth Transformer results (2025) suggest depth and CoT are partly interchangeable; the SSM analogue is unwritten *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hao et al. (2025) on *Training Large Language Models to Reason in a Continuous Latent Space* ([DOI](https://doi.org/10.52202/087201-0388)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** does CoT compensate for fixed state at matched decode FLOPs?
@@ -103,18 +106,20 @@ The binding obstruction is **confounded measurement compounded by non-identifiab
 
 ## 9. Key References
 
-- **[Foundational]** Merrill, W., Sabharwal, A. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024. — arXiv:2310.07923
-- **[Foundational]** Merrill, W., Petty, J., Sabharwal, A. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Foundational]** Li, Z., Liu, H., Zhou, D., Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — arXiv:2402.12875
-- **[Foundational]** Feng, G., Zhang, B., Gu, Y., Ye, H., He, D., Wang, L. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS 2023. — arXiv:2305.15408
-- **[SOTA]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Grazzi, R., Siems, J., Franke, J. K. H., Zela, A., Hutter, F., Pontil, M. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025. — arXiv:2411.12537
-- **[SOTA]** Waleffe, R., et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — arXiv:2406.07887
-- **[SOTA]** Jelassi, S., Brandfonbrener, D., Kakade, S., Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[SOTA]** Sarrof, Y., Veitsman, Y., Hahn, M. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024.
-- **[SOTA]** Geiping, J., et al. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[Survey]** Deletang, G., et al. *Neural Networks and the Chomsky Hierarchy.* ICLR 2023. — arXiv:2207.02098
-- **[Survey]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
+- **[Foundational]** Merrill, W., Sabharwal, A. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Foundational]** Merrill, W., Petty, J., Sabharwal, A. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Foundational]** Li, Z., Liu, H., Zhou, D., Ma, T. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Foundational]** Feng, G., Zhang, B., Gu, Y., Ye, H., He, D., Wang, L. *Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective.* NeurIPS 2023. — [arXiv:2305.15408](https://arxiv.org/abs/2305.15408) — [DOI](https://doi.org/10.52202/075280-3100)
+- **[SOTA]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Grazzi, R., Siems, J., Franke, J. K. H., Zela, A., Hutter, F., Pontil, M. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[SOTA]** Waleffe, R., et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA]** Jelassi, S., Brandfonbrener, D., Kakade, S., Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA]** Sarrof, Y., Veitsman, Y., Hahn, M. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1304)
+- **[SOTA]** Geiping, J., et al. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[Survey]** Deletang, G., et al. *Neural Networks and the Chomsky Hierarchy.* ICLR 2023. — [arXiv:2207.02098](https://arxiv.org/abs/2207.02098)
+- **[Survey]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, et al.. *Training Large Language Models to Reason in a Continuous Latent Space.* 2025. — [DOI](https://doi.org/10.52202/087201-0388)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

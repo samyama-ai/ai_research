@@ -4,10 +4,11 @@ title: "Bradley-Terry Misspecification and Intransitive Preferences"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bradley-Terry Misspecification and Intransitive Preferences
@@ -84,6 +85,8 @@ Secondary: the evaluation does not measure what it names. AlpacaEval and Arena-H
 - **Evaluation repair.** Length-controlled AlpacaEval, style-controlled arena rankings, and Nash-averaging-style evaluation (Balduzzi et al., NeurIPS 2018) as replacements for Elo.
 - **Measurement.** Instrumented annotation collection designed to close triads per annotator *(frontier — verify; not, to my knowledge, published at scale)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Two arms, one number each.**
@@ -98,22 +101,24 @@ Secondary: the evaluation does not measure what it names. AlpacaEval and Arena-H
 
 ## 9. Key References
 
-- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952.
-- **[Foundational]** A. Tversky. *Intransitivity of Preferences.* Psychological Review, 1969.
-- **[Foundational]** K. O. May. *Intransitivity, Utility, and the Aggregation of Preference Patterns.* Econometrica, 1954.
-- **[Foundational]** P. Christiano, J. Leike, T. Brown, M. Martic, S. Legg, D. Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — arXiv:1706.03741
-- **[Foundational]** M. Dudík, K. Hofmann, R. E. Schapire, A. Slivkins, M. Zoghi. *Contextual Dueling Bandits.* COLT, 2015. — arXiv:1502.06362
-- **[SOTA]** M. G. Azar, M. Rowland, B. Piot, D. Guo, D. Calandriello, M. Valko, R. Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — arXiv:2310.12036
-- **[SOTA]** R. Munos et al. *Nash Learning from Human Feedback.* ICML, 2024. — arXiv:2312.00886
-- **[SOTA]** G. Swamy, C. Dann, R. Kidambi, Z. S. Wu, A. Agarwal. *A Minimaximalist Approach to Reinforcement Learning from Human Feedback.* ICML, 2024. — arXiv:2401.04056
-- **[SOTA]** C. Rosset, C.-A. Cheng, A. Mitra, M. Santacroce, A. Awadallah, T. Xie. *Direct Nash Optimization: Teaching Language Models to Self-Improve with General Preferences.* 2024. — arXiv:2404.03715
-- **[SOTA]** Y. Wu, Z. Sun, H. Yuan, K. Ji, Y. Yang, Q. Gu. *Self-Play Preference Optimization for Language Model Alignment.* 2024. — arXiv:2405.00675
-- **[SOTA]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023. — arXiv:2301.11270
-- **[Analysis]** Q. Bertrand, W. M. Czarnecki, G. Gidel. *On the Limitations of the Elo Rating System.* AISTATS, 2023. — arXiv:2206.12301
-- **[Analysis]** D. Balduzzi, K. Tuyls, J. Pérolat, T. Graepel. *Re-evaluating Evaluation.* NeurIPS, 2018. — arXiv:1806.02643
-- **[Analysis]** T. Hosking, P. Blunsom, M. Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024. — arXiv:2309.16349
-- **[Benchmark]** W.-L. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024. — arXiv:2403.04132
-- **[Survey]** S. Casper et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
+- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952 — [DOI](https://doi.org/10.2307/2334029)
+- **[Foundational]** A. Tversky. *Intransitivity of Preferences.* Psychological Review, 1969 — [DOI](https://doi.org/10.1037/h0026750)
+- **[Foundational]** K. O. May. *Intransitivity, Utility, and the Aggregation of Preference Patterns.* Econometrica, 1954 — [DOI](https://doi.org/10.2307/1909827)
+- **[Foundational]** P. Christiano, J. Leike, T. Brown, M. Martic, S. Legg, D. Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS, 2017. — [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
+- **[Foundational]** M. Dudík, K. Hofmann, R. E. Schapire, A. Slivkins, M. Zoghi. *Contextual Dueling Bandits.* COLT, 2015. — [arXiv:1502.06362](https://arxiv.org/abs/1502.06362)
+- **[SOTA]** M. G. Azar, M. Rowland, B. Piot, D. Guo, D. Calandriello, M. Valko, R. Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS, 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[SOTA]** R. Munos et al. *Nash Learning from Human Feedback.* ICML, 2024. — [arXiv:2312.00886](https://arxiv.org/abs/2312.00886)
+- **[SOTA]** G. Swamy, C. Dann, R. Kidambi, Z. S. Wu, A. Agarwal. *A Minimaximalist Approach to Reinforcement Learning from Human Feedback.* ICML, 2024. — [arXiv:2401.04056](https://arxiv.org/abs/2401.04056)
+- **[SOTA]** C. Rosset, C.-A. Cheng, A. Mitra, M. Santacroce, A. Awadallah, T. Xie. *Direct Nash Optimization: Teaching Language Models to Self-Improve with General Preferences.* 2024. — [arXiv:2404.03715](https://arxiv.org/abs/2404.03715)
+- **[SOTA]** Y. Wu, Z. Sun, H. Yuan, K. Ji, Y. Yang, Q. Gu. *Self-Play Preference Optimization for Language Model Alignment.* 2024. — [arXiv:2405.00675](https://arxiv.org/abs/2405.00675)
+- **[SOTA]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML, 2023. — [arXiv:2301.11270](https://arxiv.org/abs/2301.11270)
+- **[Analysis]** Q. Bertrand, W. M. Czarnecki, G. Gidel. *On the Limitations of the Elo Rating System.* AISTATS, 2023. — [arXiv:2206.12301](https://arxiv.org/abs/2206.12301)
+- **[Analysis]** D. Balduzzi, K. Tuyls, J. Pérolat, T. Graepel. *Re-evaluating Evaluation.* NeurIPS, 2018. — [arXiv:1806.02643](https://arxiv.org/abs/1806.02643)
+- **[Analysis]** T. Hosking, P. Blunsom, M. Bartolo. *Human Feedback is not Gold Standard.* ICLR, 2024. — [arXiv:2309.16349](https://arxiv.org/abs/2309.16349)
+- **[Benchmark]** W.-L. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024. — [arXiv:2403.04132](https://arxiv.org/abs/2403.04132) — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
+- **[Survey]** S. Casper et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

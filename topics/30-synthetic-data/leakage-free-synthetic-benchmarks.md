@@ -4,10 +4,11 @@ title: "Synthetic Benchmarks Free of Train-Test Leakage by Construction"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Synthetic Benchmarks Free of Train-Test Leakage by Construction
@@ -115,21 +116,21 @@ $$\Delta_{\text{leak}} = \mathrm{acc}(M_\theta) - \mathrm{acc}(M_{\theta_0}).$$
 
 ## 9. Key References
 
-- **[Foundational]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — arXiv:2202.07646
+- **[Foundational]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
 - **[Foundational]** Selman, Mitchell, Levesque. *Hard and Easy Distributions of SAT Problems.* AAAI 1992. — the original hardness-controlled synthetic benchmark.
-- **[SOTA]** Zhang, Da, Lee, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS 2024. — arXiv:2405.00332
-- **[SOTA]** Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, Farajtabar. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR 2025. — arXiv:2410.05229
-- **[SOTA]** Jain, Han, Gu, Li, Yan, Zhang, Wang, Solar-Lezama, Sen, Stoica. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR 2025. — arXiv:2403.07974
-- **[SOTA]** White, Dooley, Roberts, et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — arXiv:2406.19314
-- **[SOTA]** Zhu, Chen, Wang, et al. *DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks.* ICLR 2024. — arXiv:2309.17167
-- **[Method]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[Method]** Yang, Chiang, Zheng, Gonzalez, Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[Method]** Duan, Suri, Mireshghallah, et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — arXiv:2402.07841
-- **[Method]** Dekoninck, Müller, Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS 2024. — arXiv:2405.16281
-- **[Related]** Wu, Zhang, Zhang, et al. *Reasoning or Reciting? Exploring the Capabilities and Limitations of Language Models Through Counterfactual Tasks.* NAACL 2024. — arXiv:2307.02477
-- **[Related]** Srivastava, Anand, et al. *Functional Benchmarks for Robust Evaluation of Reasoning Performance, and the Reasoning Gap.* 2024. — arXiv:2402.19450
-- **[Related]** Delétang, Ruoss, Grau-Moya, et al. *Neural Networks and the Chomsky Hierarchy.* ICLR 2023. — arXiv:2207.02098
-- **[Survey]** Chollet. *On the Measure of Intelligence.* 2019. — arXiv:1911.01547
+- **[SOTA]** Zhang, Da, Lee, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, Farajtabar. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR 2025. — [arXiv:2410.05229](https://arxiv.org/abs/2410.05229)
+- **[SOTA]** Jain, Han, Gu, Li, Yan, Zhang, Wang, Solar-Lezama, Sen, Stoica. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[SOTA]** White, Dooley, Roberts, et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[SOTA]** Zhu, Chen, Wang, et al. *DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks.* ICLR 2024. — [arXiv:2309.17167](https://arxiv.org/abs/2309.17167)
+- **[Method]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[Method]** Yang, Chiang, Zheng, Gonzalez, Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[Method]** Duan, Suri, Mireshghallah, et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Method]** Dekoninck, Müller, Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS 2024. — [arXiv:2405.16281](https://arxiv.org/abs/2405.16281)
+- **[Related]** Wu, Zhang, Zhang, et al. *Reasoning or Reciting? Exploring the Capabilities and Limitations of Language Models Through Counterfactual Tasks.* NAACL 2024. — [arXiv:2307.02477](https://arxiv.org/abs/2307.02477)
+- **[Related]** Srivastava, Anand, et al. *Functional Benchmarks for Robust Evaluation of Reasoning Performance, and the Reasoning Gap.* 2024. — [arXiv:2402.19450](https://arxiv.org/abs/2402.19450)
+- **[Related]** Delétang, Ruoss, Grau-Moya, et al. *Neural Networks and the Chomsky Hierarchy.* ICLR 2023. — [arXiv:2207.02098](https://arxiv.org/abs/2207.02098)
+- **[Survey]** Chollet. *On the Measure of Intelligence.* 2019. — [arXiv:1911.01547](https://arxiv.org/abs/1911.01547)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Memorization Under Parameter-Efficient Finetuning"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memorization Under Parameter-Efficient Finetuning
@@ -92,6 +93,8 @@ To this add **matched utility**: comparing at equal task metric requires a sweep
 - **Finetuning-stage memorization measurement.** Zeng et al. (ACL 2024) study memorization across finetuning tasks and find it is task-dependent (summarization memorizes more than classification), which cuts against any single PEFT-level answer.
 - **Adapter leakage as an artifact-supply-chain problem.** Public LoRA hubs distribute adapters trained on private data; whether an $\sim 8$ MB adapter file leaks its training set is an unresolved question with immediate deployment consequences *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-2-7B (or Pythia-6.9B, for a public, indexed pretraining corpus — preferable, since it lets assumption (1) be checked directly). Finetuning set: 50k examples of a clinical-note-style or email-style corpus, deduplicated, plus 512 synthetic canaries of $H = 160$ bits each, injected at duplication counts $n \in \{1,4,16,64,256\}$.
@@ -107,21 +110,23 @@ To this add **matched utility**: comparing at equal task metric requires a sweep
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas Carlini, Florian Tramèr, Eric Wallace, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[SOTA]** Fatemehsadat Mireshghallah, Archit Uniyal, Tianhao Wang, David Evans, Taylor Berg-Kirkpatrick. *An Empirical Analysis of Memorization in Fine-tuned Autoregressive Language Models.* EMNLP, 2022.
-- **[SOTA]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[SOTA]** Da Yu, Saurabh Naik, Arturs Backurs, et al. *Differentially Private Fine-tuning of Language Models.* ICLR, 2022. — arXiv:2110.06500
-- **[SOTA]** Xuechen Li, Florian Tramèr, Percy Liang, Tatsunori Hashimoto. *Large Language Models Can Be Strong Differentially Private Learners.* ICLR, 2022. — arXiv:2110.05679
-- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — arXiv:2305.14314
-- Kushal Tirumala, Aram Markosyan, Luke Zettlemoyer, Armen Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — arXiv:2205.10770
-- Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- Michael Duan, Anshuman Suri, Niloofar Mireshghallah, et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- Shenglai Zeng, Yaxin Li, Jie Ren, et al. *Exploring Memorization in Fine-tuned Language Models.* ACL, 2024.
-- Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
+- **[Foundational]** Nicholas Carlini, Florian Tramèr, Eric Wallace, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[Foundational]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** Fatemehsadat Mireshghallah, Archit Uniyal, Tianhao Wang, David Evans, Taylor Berg-Kirkpatrick. *An Empirical Analysis of Memorization in Fine-tuned Autoregressive Language Models.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.119)
+- **[SOTA]** Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Da Yu, Saurabh Naik, Arturs Backurs, et al. *Differentially Private Fine-tuning of Language Models.* ICLR, 2022. — [arXiv:2110.06500](https://arxiv.org/abs/2110.06500) — [DOI](https://doi.org/10.29012/jpc.880)
+- **[SOTA]** Xuechen Li, Florian Tramèr, Percy Liang, Tatsunori Hashimoto. *Large Language Models Can Be Strong Differentially Private Learners.* ICLR, 2022. — [arXiv:2110.05679](https://arxiv.org/abs/2110.05679)
+- **[SOTA]** Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS, 2023. — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- Kushal Tirumala, Aram Markosyan, Luke Zettlemoyer, Armen Aghajanyan. *Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models.* NeurIPS, 2022. — [arXiv:2205.10770](https://arxiv.org/abs/2205.10770) — [DOI](https://doi.org/10.52202/068431-2773)
+- Nikhil Kandpal, Eric Wallace, Colin Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- Michael Duan, Anshuman Suri, Niloofar Mireshghallah, et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- Shenglai Zeng, Yaxin Li, Jie Ren, et al. *Exploring Memorization in Fine-tuned Language Models.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.216)
+- Vitaly Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[Survey]** Zeyu Han, Chao Gao, Jinyang Liu, Jeff Zhang, Sai Qian Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

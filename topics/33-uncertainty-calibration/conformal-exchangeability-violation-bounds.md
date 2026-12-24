@@ -4,10 +4,11 @@ title: "Exchangeability Violation Bounds for Conformal Prediction"
 topic: 33-uncertainty-calibration
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exchangeability Violation Bounds for Conformal Prediction
@@ -86,6 +87,8 @@ A second obstruction is **an evaluation that does not measure what it names**: p
 - **Robust/distributionally-robust conformal.** Cauchois, Gupta, Ali, Duchi (JASA 2024): guarantee coverage for every $P'$ in an $f$-divergence ball of radius $\rho$ by inflating the quantile level; shifts $\Delta$-estimation into $\rho$-elicitation.
 - **LLM-specific settings.** Conformal sets over token/answer spaces where retraining and RLHF break exchangeability between calibration and deployment. *(frontier — verify)*: no published bound handles calibration-then-finetune sequencing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2025) on *Conformal Prediction: A Data Perspective* ([DOI](https://doi.org/10.1145/3736575)); and Campos et al. (2024) on *Conformal Prediction for Natural Language Processing: A Survey* ([DOI](https://doi.org/10.1162/tacl_a_00715)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the Barber et al. (2023) bound tight enough to act on, or is it a factor of $\ge 10$ loose in the regimes people deploy in?
@@ -99,19 +102,21 @@ A second obstruction is **an evaluation that does not measure what it names**: p
 ## 9. Key References
 
 - **[Foundational]** Vovk, Gammerman, Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 (2nd ed. 2022).
-- **[Foundational/SOTA]** Barber, Candès, Ramdas, Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics 51(2), 2023. — arXiv:2202.13415
-- **[Foundational]** Tibshirani, Foygel Barber, Candès, Ramdas. *Conformal prediction under covariate shift.* NeurIPS, 2019. — arXiv:1904.06019
-- **[SOTA]** Gibbs, Candès. *Adaptive conformal inference under distribution shift.* NeurIPS, 2021. — arXiv:2106.00170
-- **[SOTA]** Gibbs, Candès. *Conformal inference for online prediction with arbitrary distribution shifts.* JMLR, 2024.
-- **[SOTA]** Bhatnagar, Wang, Xiong, Bai. *Improved online conformal prediction via strongly adaptive online learning.* ICML, 2023.
-- **[SOTA]** Angelopoulos, Candès, Tibshirani. *Conformal PID control for time series prediction.* NeurIPS, 2023.
-- **[SOTA]** Oliveira, Orenstein, Ramos, Romano. *Split conformal prediction and non-exchangeable data.* JMLR, 2024.
-- **[SOTA]** Cauchois, Gupta, Ali, Duchi. *Robust validation: confident predictions even when distributions shift.* JASA, 2024.
-- **[Limits]** Barber, Candès, Ramdas, Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021.
-- **[Applied]** Zaffran, Féron, Goude, Josse, Dieuleveut. *Adaptive conformal predictions for time series.* ICML, 2022.
-- **[Applied]** Fannjiang, Bates, Angelopoulos, Listgarten, Jordan. *Conformal prediction under feedback covariate shift for biomolecular design.* PNAS 119(43), 2022.
-- **[Survey]** Angelopoulos, Bates. *A gentle introduction to conformal prediction and distribution-free uncertainty quantification.* 2021. — arXiv:2107.07511
-- **[Survey]** Angelopoulos, Barber, Bates. *Theoretical Foundations of Conformal Prediction.* Cambridge University Press, 2025.
+- **[Foundational/SOTA]** Barber, Candès, Ramdas, Tibshirani. *Conformal prediction beyond exchangeability.* Annals of Statistics 51(2), 2023. — [arXiv:2202.13415](https://arxiv.org/abs/2202.13415) — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[Foundational]** Tibshirani, Foygel Barber, Candès, Ramdas. *Conformal prediction under covariate shift.* NeurIPS, 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[SOTA]** Gibbs, Candès. *Adaptive conformal inference under distribution shift.* NeurIPS, 2021. — [arXiv:2106.00170](https://arxiv.org/abs/2106.00170)
+- **[SOTA]** Gibbs, Candès. *Conformal inference for online prediction with arbitrary distribution shifts.* JMLR, 2024 — [arXiv:2208.08401](https://arxiv.org/abs/2208.08401)
+- **[SOTA]** Bhatnagar, Wang, Xiong, Bai. *Improved online conformal prediction via strongly adaptive online learning.* ICML, 2023 — [arXiv:2302.07869](https://arxiv.org/abs/2302.07869)
+- **[SOTA]** Angelopoulos, Candès, Tibshirani. *Conformal PID control for time series prediction.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1000)
+- **[SOTA]** Oliveira, Orenstein, Ramos, Romano. *Split conformal prediction and non-exchangeable data.* JMLR, 2024 — [arXiv:2203.15885](https://arxiv.org/abs/2203.15885)
+- **[SOTA]** Cauchois, Gupta, Ali, Duchi. *Robust validation: confident predictions even when distributions shift.* JASA, 2024 — [DOI](https://doi.org/10.1080/01621459.2023.2298037)
+- **[Limits]** Barber, Candès, Ramdas, Tibshirani. *The limits of distribution-free conditional predictive inference.* Information and Inference, 2021 — [DOI](https://doi.org/10.1093/imaiai/iaaa017)
+- **[Applied]** Zaffran, Féron, Goude, Josse, Dieuleveut. *Adaptive conformal predictions for time series.* ICML, 2022 — [arXiv:2202.07282](https://arxiv.org/abs/2202.07282)
+- **[Applied]** Fannjiang, Bates, Angelopoulos, Listgarten, Jordan. *Conformal prediction under feedback covariate shift for biomolecular design.* PNAS 119(43), 2022 — [DOI](https://doi.org/10.1073/pnas.2204569119)
+- **[Survey]** Angelopoulos, Bates. *A gentle introduction to conformal prediction and distribution-free uncertainty quantification.* 2021. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[Survey]** Angelopoulos, Barber, Bates. *Theoretical Foundations of Conformal Prediction.* Cambridge University Press, 2025 — [arXiv:2411.11824](https://arxiv.org/abs/2411.11824)
+- **[SOTA]** Xiaofan Zhou, Baiting Chen, et al.. *Conformal Prediction: A Data Perspective.* 2025. — [DOI](https://doi.org/10.1145/3736575)
+- **[SOTA]** Margarida M. Campos, António Farinhas, et al.. *Conformal Prediction for Natural Language Processing: A Survey.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00715)
 
 ## 10. Worked Example
 

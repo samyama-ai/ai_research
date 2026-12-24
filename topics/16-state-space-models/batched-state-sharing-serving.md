@@ -4,10 +4,11 @@ title: "Recurrent Models and Multi-Query Batched State Sharing"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Recurrent Models and Multi-Query Batched State Sharing
@@ -91,6 +92,8 @@ Second obstruction: **confounded measurement**. Recurrent and Transformer models
 - Attention-to-recurrence distillation (MOHAWK/*Mamba in the Llama*, Wang et al./Bick et al., 2024), which makes quality-matched arms cheap to build and thus makes the crossover experiment feasible.
 - Compressed context artifacts trained per-document (Cartridges-style, Stanford Hazy Research, 2025) — an orthogonal attack on the same workload *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Mamba-2 2.7B vs a quality-matched 2.8B Transformer (or the distilled pair from *Mamba in the Llama*), single 80GB H100. Workload: $P = 8192$-token document, $B \in \{1,4,16,64,256\}$ branches, $S = 64$ and $S = 512$ generated tokens, 200 documents from a long-doc QA set.
@@ -101,16 +104,17 @@ Second obstruction: **confounded measurement**. Recurrent and Transformer models
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Woosuk Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[SOTA]** Jordan Juravsky, Bradley Brown, Ryan Ehrlich, Daniel Y. Fu, Christopher Ré, Azalia Mirhoseini. *Hydragen: High-Throughput LLM Inference with Shared Prefixes.* 2024. — arXiv:2402.05099
-- **[SOTA]** Lianmin Zheng et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — arXiv:2312.07104
-- **[SOTA]** Rui Pan et al. *Marconi: Prefix Caching for the Era of Hybrid LLMs.* MLSys, 2025. — arXiv:2411.19379
-- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Theory]** Simran Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — arXiv:2402.18668
-- **[Systems]** Opher Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — arXiv:2403.19887
-- **[Method]** Junxiong Wang, Daniele Paliotta, Avner May, Alexander M. Rush, Tri Dao. *The Mamba in the Llama: Distilling and Accelerating Hybrid Models.* NeurIPS, 2024. — arXiv:2408.15237
+- **[Foundational]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Woosuk Kwon et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[SOTA]** Jordan Juravsky, Bradley Brown, Ryan Ehrlich, Daniel Y. Fu, Christopher Ré, Azalia Mirhoseini. *Hydragen: High-Throughput LLM Inference with Shared Prefixes.* 2024. — [arXiv:2402.05099](https://arxiv.org/abs/2402.05099)
+- **[SOTA]** Lianmin Zheng et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024. — [arXiv:2312.07104](https://arxiv.org/abs/2312.07104) — [DOI](https://doi.org/10.52202/079017-2000)
+- **[SOTA]** Rui Pan et al. *Marconi: Prefix Caching for the Era of Hybrid LLMs.* MLSys, 2025. — [arXiv:2411.19379](https://arxiv.org/abs/2411.19379)
+- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Simran Arora et al. *Simple Linear Attention Language Models Balance the Recall-Throughput Tradeoff.* ICML, 2024. — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Systems]** Opher Lieber et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — [arXiv:2403.19887](https://arxiv.org/abs/2403.19887)
+- **[Method]** Junxiong Wang, Daniele Paliotta, Avner May, Alexander M. Rush, Tri Dao. *The Mamba in the Llama: Distilling and Accelerating Hybrid Models.* NeurIPS, 2024. — [arXiv:2408.15237](https://arxiv.org/abs/2408.15237) — [DOI](https://doi.org/10.52202/079017-1996)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

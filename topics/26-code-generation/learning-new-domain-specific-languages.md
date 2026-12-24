@@ -4,10 +4,11 @@ title: "Data-Efficient Learning of New Domain-Specific Languages"
 topic: 26-code-generation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data-Efficient Learning of New Domain-Specific Languages
@@ -115,23 +116,23 @@ Secondary obstruction: cost asymmetry across arms. A fine-tuning arm costs GPU-h
 
 ## 9. Key References
 
-- **[Foundational]** E. M. Gold. *Language Identification in the Limit.* Information and Control, 1967.
-- **[Foundational]** D. Angluin. *Learning Regular Sets from Queries and Counterexamples.* Information and Computation, 1987.
-- **[Foundational]** M. Kearns, L. Valiant. *Cryptographic Limitations on Learning Boolean Formulae and Finite Automata.* Journal of the ACM, 1994.
-- **[Foundational]** S. Gulwani. *Automating String Processing in Spreadsheets Using Input-Output Examples.* POPL, 2011.
-- **[Foundational]** M. Chen et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — arXiv:2107.03374
-- **[SOTA]** K. Ellis, C. Wong, M. Nye, M. Sablé-Meyer, L. Morales, L. Hewitt, L. Cary, A. Solar-Lezama, J. B. Tenenbaum. *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning.* PLDI, 2021.
-- **[SOTA]** M. Bowers, T. X. Olausson, L. Wong, G. Grand, J. B. Tenenbaum, K. Ellis, A. Solar-Lezama. *Top-Down Synthesis for Library Learning.* POPL, 2023.
-- **[SOTA]** G. Grand, L. Wong, M. Bowers, T. X. Olausson, M. Liu, J. B. Tenenbaum, J. Andreas. *LILO: Learning Interpretable Libraries by Compressing and Documenting Code.* ICLR, 2024.
-- **[SOTA]** B. Wang, Z. Wang, X. Wang, Y. Cao, R. A. Saurous, Y. Kim. *Grammar Prompting for Domain-Specific Language Generation with Large Language Models.* NeurIPS, 2023.
-- **[SOTA]** T. Scholak, N. Schucher, D. Bahdanau. *PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models.* EMNLP, 2021.
-- **[SOTA]** G. Poesia, O. Polozov, V. Le, A. Tiwari, G. Soares, C. Meek, S. Gulwani. *Synchromesh: Reliable Code Generation from Pre-trained Language Models.* ICLR, 2022.
-- **[SOTA]** S. Zhou, U. Alon, F. F. Xu, Z. Jiang, G. Neubig. *DocPrompting: Generating Code by Retrieving the Docs.* ICLR, 2023.
-- **[SOTA]** F. Cassano, J. Gouwar, F. Lucchetti, C. Schlesinger, A. Freeman, C. J. Anderson, M. Q. Feldman, M. Greenberg, A. Jangda, A. Guha. *Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs.* OOPSLA, 2024.
-- **[SOTA]** G. Tanzer, M. Suzgun, E. Visser, D. Jurafsky, L. Melas-Kyriazi. *A Benchmark for Learning to Translate a New Language from One Grammar Book.* ICLR, 2024.
-- **[SOTA]** R. Agarwal et al. *Many-Shot In-Context Learning.* NeurIPS, 2024.
-- **[Survey]** F. Chollet. *On the Measure of Intelligence.* arXiv, 2019. — arXiv:1911.01547
-- **[Survey]** S. Gulwani, O. Polozov, R. Singh. *Program Synthesis.* Foundations and Trends in Programming Languages, 2017.
+- **[Foundational]** E. M. Gold. *Language Identification in the Limit.* Information and Control, 1967 — [DOI](https://doi.org/10.1016/s0019-9958(67)91165-5)
+- **[Foundational]** D. Angluin. *Learning Regular Sets from Queries and Counterexamples.* Information and Computation, 1987 — [DOI](https://doi.org/10.1016/0890-5401(87)90052-6)
+- **[Foundational]** M. Kearns, L. Valiant. *Cryptographic Limitations on Learning Boolean Formulae and Finite Automata.* Journal of the ACM, 1994 — [DOI](https://doi.org/10.1145/174644.174647)
+- **[Foundational]** S. Gulwani. *Automating String Processing in Spreadsheets Using Input-Output Examples.* POPL, 2011 — [DOI](https://doi.org/10.1145/1925844.1926423)
+- **[Foundational]** M. Chen et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[SOTA]** K. Ellis, C. Wong, M. Nye, M. Sablé-Meyer, L. Morales, L. Hewitt, L. Cary, A. Solar-Lezama, J. B. Tenenbaum. *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning.* PLDI, 2021 — [DOI](https://doi.org/10.1145/3453483.3454080)
+- **[SOTA]** M. Bowers, T. X. Olausson, L. Wong, G. Grand, J. B. Tenenbaum, K. Ellis, A. Solar-Lezama. *Top-Down Synthesis for Library Learning.* POPL, 2023 — [DOI](https://doi.org/10.1145/3571234)
+- **[SOTA]** G. Grand, L. Wong, M. Bowers, T. X. Olausson, M. Liu, J. B. Tenenbaum, J. Andreas. *LILO: Learning Interpretable Libraries by Compressing and Documenting Code.* ICLR, 2024 — [arXiv:2310.19791](https://arxiv.org/abs/2310.19791)
+- **[SOTA]** B. Wang, Z. Wang, X. Wang, Y. Cao, R. A. Saurous, Y. Kim. *Grammar Prompting for Domain-Specific Language Generation with Large Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2837)
+- **[SOTA]** T. Scholak, N. Schucher, D. Bahdanau. *PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.779)
+- **[SOTA]** G. Poesia, O. Polozov, V. Le, A. Tiwari, G. Soares, C. Meek, S. Gulwani. *Synchromesh: Reliable Code Generation from Pre-trained Language Models.* ICLR, 2022 — [arXiv:2201.11227](https://arxiv.org/abs/2201.11227)
+- **[SOTA]** S. Zhou, U. Alon, F. F. Xu, Z. Jiang, G. Neubig. *DocPrompting: Generating Code by Retrieving the Docs.* ICLR, 2023 — [arXiv:2207.05987](https://arxiv.org/abs/2207.05987)
+- **[SOTA]** F. Cassano, J. Gouwar, F. Lucchetti, C. Schlesinger, A. Freeman, C. J. Anderson, M. Q. Feldman, M. Greenberg, A. Jangda, A. Guha. *Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs.* OOPSLA, 2024 — [DOI](https://doi.org/10.1145/3689735)
+- **[SOTA]** G. Tanzer, M. Suzgun, E. Visser, D. Jurafsky, L. Melas-Kyriazi. *A Benchmark for Learning to Translate a New Language from One Grammar Book.* ICLR, 2024 — [arXiv:2309.16575](https://arxiv.org/abs/2309.16575)
+- **[SOTA]** R. Agarwal et al. *Many-Shot In-Context Learning.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2447)
+- **[Survey]** F. Chollet. *On the Measure of Intelligence.* arXiv, 2019. — [arXiv:1911.01547](https://arxiv.org/abs/1911.01547)
+- **[Survey]** S. Gulwani, O. Polozov, R. Singh. *Program Synthesis.* Foundations and Trends in Programming Languages, 2017 — [DOI](https://doi.org/10.1561/2500000010)
 
 ## 10. Worked Example
 

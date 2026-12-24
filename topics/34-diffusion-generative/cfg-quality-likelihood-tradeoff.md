@@ -4,10 +4,11 @@ title: "Why Classifier-Free Guidance Improves Sample Quality but Hurts Likelihoo
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Why Classifier-Free Guidance Improves Sample Quality but Hurts Likelihood
@@ -84,6 +85,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 - **Guidance-free distillation.** Training a single network to reproduce guided outputs, removing the two-forward-pass cost; open question is whether the distilled student inherits the likelihood penalty or merely the samples. *(frontier — verify.)*
 - **Metric replacement.** DINOv2- and CLIP-feature FDs, and human-preference evaluations, applied to the guidance sweep specifically.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ma et al. (2024) on *SiT: Exploring Flow and Diffusion-Based Generative Models with Scalable Interpolant Transformers* ([DOI](https://doi.org/10.1007/978-3-031-72980-5_2)); and Chen et al. (2024) on *Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion* ([DOI](https://doi.org/10.52202/079017-0759)).
+
 ## 8. Concrete Next Experiment
 
 **The guidance Pareto sweep.**
@@ -95,17 +98,19 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Ho, Tim Salimans. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models; arXiv:2207.12598.
-- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021 — arXiv:2105.05233.
-- **[SOTA]** Tero Karras, Miika Aittala, Tuomas Kynkäänniemi, Jaakko Lehtinen, Timo Aila, Samuli Laine. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024 — arXiv:2406.02507.
-- **[SOTA]** Tuomas Kynkäänniemi, Miika Aittala, Tero Karras, Samuli Laine, Timo Aila, Jaakko Lehtinen. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024 — arXiv:2404.07724.
-- **[Theory]** Arwen Bradley, Preetum Nakkiran. *Classifier-Free Guidance is a Predictor-Corrector.* 2024 — arXiv:2408.09000.
-- **[Theory]** Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, Jianfeng Lu. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024.
-- **[Method]** Seyedmorteza Sadat, Otmar Hilliges, Romann M. Weber. *Eliminating Oversaturation and Artifacts of High Guidance Scales in Diffusion Models.* ICLR 2025.
-- **[Likelihood]** Yang Song, Conor Durkan, Iain Murray, Stefano Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS 2021.
-- **[Likelihood]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023.
-- **[Metric critique]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023.
-- **[Metric critique]** George Stein et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023.
+- **[Foundational]** Jonathan Ho, Tim Salimans. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models; [arXiv:2207.12598](https://arxiv.org/abs/2207.12598).
+- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021 — [arXiv:2105.05233](https://arxiv.org/abs/2105.05233).
+- **[SOTA]** Tero Karras, Miika Aittala, Tuomas Kynkäänniemi, Jaakko Lehtinen, Timo Aila, Samuli Laine. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024 — [arXiv:2406.02507](https://arxiv.org/abs/2406.02507).
+- **[SOTA]** Tuomas Kynkäänniemi, Miika Aittala, Tero Karras, Samuli Laine, Timo Aila, Jaakko Lehtinen. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024 — [arXiv:2404.07724](https://arxiv.org/abs/2404.07724).
+- **[Theory]** Arwen Bradley, Preetum Nakkiran. *Classifier-Free Guidance is a Predictor-Corrector.* 2024 — [arXiv:2408.09000](https://arxiv.org/abs/2408.09000).
+- **[Theory]** Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, Jianfeng Lu. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-2698)
+- **[Method]** Seyedmorteza Sadat, Otmar Hilliges, Romann M. Weber. *Eliminating Oversaturation and Artifacts of High Guidance Scales in Diffusion Models.* ICLR 2025 — [arXiv:2410.02416](https://arxiv.org/abs/2410.02416)
+- **[Likelihood]** Yang Song, Conor Durkan, Iain Murray, Stefano Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS 2021 — [arXiv:2101.09258](https://arxiv.org/abs/2101.09258)
+- **[Likelihood]** Diederik P. Kingma, Ruiqi Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-2858)
+- **[Metric critique]** Tuomas Kynkäänniemi, Tero Karras, Miika Aittala, Timo Aila, Jaakko Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR 2023 — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[Metric critique]** George Stein et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-0165)
+- **[SOTA]** Nanye Ma, Mark Goldstein, et al.. *SiT: Exploring Flow and Diffusion-Based Generative Models with Scalable Interpolant Transformers.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-72980-5_2)
+- **[SOTA]** Boyuan Chen, Diego Martí Monsó, et al.. *Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion.* 2024. — [DOI](https://doi.org/10.52202/079017-0759)
 
 ## 10. Worked Example
 

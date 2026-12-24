@@ -4,10 +4,11 @@ title: "Compute-Optimal Allocation Between Context Length and Parameters"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Allocation Between Context Length and Parameters
@@ -96,6 +97,8 @@ Secondary: compute cost is quadratic in the very axis being swept, so the sweep 
 - **Data-side scaling** — synthetic long-dependency corpora to break the data–length coupling *(frontier — verify)*.
 - **Hybrid state-space/attention stacks** (Jamba, Zamba lines) shift the FLOP accounting entirely; no allocation law exists for them.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fixed budget $C = 1\times10^{22}$ FLOPs per arm (~$10^4$ H100-hours at 40% MFU). Three arms, identical data pool, identical tokenizer, identical seed set (3 seeds):
@@ -110,18 +113,20 @@ Secondary: compute cost is quadratic in the very axis being swept, so the sweep 
 
 ## 9. Key References
 
-- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[SOTA]** Wenhan Xiong, Jingyu Liu, Igor Molybog, et al. *Effective Long-Context Scaling of Foundation Models.* NAACL 2024. — arXiv:2309.16039
-- **[SOTA]** Yao Fu, Rameswar Panda, Xinyao Niu, et al. *Data Engineering for Scaling Language Models to 128K Context.* ICML 2024. — arXiv:2402.10171
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Method]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — arXiv:2309.00071
-- **[Method]** Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — arXiv:2306.15595
-- **[Measurement]** Lizhe Fang, Yifei Wang, Zhaoyang Liu, et al. *What is Wrong with Perplexity for Long-context Language Modeling?* ICLR 2025.
-- **[Measurement]** Nelson F. Liu, Kevin Lin, John Hewitt, et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Control study]** Yi Lu, Jing Nathan Yan, Songlin Yang, et al. *A Controlled Study on Long Context Extension and Generalization in LLMs.* 2024. — arXiv:2409.12181
-- **[Related law]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — arXiv:2401.00448
-- **[Frontier]** Jingyang Yuan, Huazuo Gao, Damai Dai, et al. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* 2025. — arXiv:2502.11089
+- **[Foundational]** Jared Kaplan, Sam McCandlish, Tom Henighan, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wenhan Xiong, Jingyu Liu, Igor Molybog, et al. *Effective Long-Context Scaling of Foundation Models.* NAACL 2024. — [arXiv:2309.16039](https://arxiv.org/abs/2309.16039)
+- **[SOTA]** Yao Fu, Rameswar Panda, Xinyao Niu, et al. *Data Engineering for Scaling Language Models to 128K Context.* ICML 2024. — [arXiv:2402.10171](https://arxiv.org/abs/2402.10171)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Method]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[Method]** Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — [arXiv:2306.15595](https://arxiv.org/abs/2306.15595)
+- **[Measurement]** Lizhe Fang, Yifei Wang, Zhaoyang Liu, et al. *What is Wrong with Perplexity for Long-context Language Modeling?* ICLR 2025 — [arXiv:2410.23771](https://arxiv.org/abs/2410.23771)
+- **[Measurement]** Nelson F. Liu, Kevin Lin, John Hewitt, et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Control study]** Yi Lu, Jing Nathan Yan, Songlin Yang, et al. *A Controlled Study on Long Context Extension and Generalization in LLMs.* 2024. — [arXiv:2409.12181](https://arxiv.org/abs/2409.12181)
+- **[Related law]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Frontier]** Jingyang Yuan, Huazuo Gao, Damai Dai, et al. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* 2025. — [arXiv:2502.11089](https://arxiv.org/abs/2502.11089)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

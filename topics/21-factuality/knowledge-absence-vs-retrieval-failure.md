@@ -4,10 +4,11 @@ title: "Separating Knowledge Absence from Retrieval Failure in Parametric Memory
 topic: 21-factuality
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Separating Knowledge Absence from Retrieval Failure in Parametric Memory
@@ -100,6 +101,8 @@ $$K_b(\theta, f) \;=\; \mathbb{1}\!\left[\ \exists\, a \in \mathcal{A},\ b(a) \l
 - **Training-data attribution as a presence oracle.** Influence-function and $n$-gram-index work (OLMo/Dolma-style open corpora) makes corpus-grounded presence labels feasible for the first time at 7B scale.
 - **Zero-generation knowledge estimation.** Gottesman & Geva (EMNLP 2024) estimate subject knowledgeability from hidden states of the subject alone — the closest existing thing to a $b=0$ presence estimator.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalai et al. (2026) on *Evaluating large language models for accuracy incentivizes hallucinations* ([DOI](https://doi.org/10.1038/s41586-026-10549-w)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **Design: leakage-controlled elicitation ladder on a synthetic-injection corpus.**
@@ -111,21 +114,23 @@ $$K_b(\theta, f) \;=\; \mathbb{1}\!\left[\ \exists\, a \in \mathcal{A},\ b(a) \l
 
 ## 9. Key References
 
-- **[Foundational]** Petroni, Rocktäschel, Lewis, Bakhtin, Wu, Miller, Riedel. *Language Models as Knowledge Bases?* EMNLP 2019. — arXiv:1909.01066
-- **[Foundational]** Jiang, Xu, Araki, Neubig. *How Can We Know What Language Models Know?* TACL 2020. — arXiv:1911.12543
-- **[Foundational]** Hewitt, Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP 2019. — arXiv:1909.03368
-- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.1, Knowledge Storage and Extraction.* ICML 2024. — arXiv:2309.14316
-- **[SOTA]** Berglund, Tong, Kaufmann, Balesni, Stickland, Korbak, Evans. *The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A".* ICLR 2024. — arXiv:2309.12288
-- **[SOTA]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[SOTA]** Geva, Bastings, Filippova, Globerson. *Dissecting Recall of Factual Associations in Auto-Regressive Language Models.* EMNLP 2023. — arXiv:2304.14767
-- **[SOTA]** Ferrando, Obeso, Rajamanoharan, Nanda. *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR 2025. — arXiv:2411.14257
-- **[SOTA]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024.
-- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC 2024. — arXiv:2311.14648
-- **[Empirical]** Kandpal, Deng, Roberts, Wallace, Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML 2023. — arXiv:2211.08411
-- **[Empirical]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023. — arXiv:2212.10511
-- **[Empirical]** Gekhman, Yona, Aharoni, Eyal, Feder, Reichart, Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP 2024. — arXiv:2405.05904
-- **[Empirical]** Elazar, Kassner, Ravfogel, Ravichander, Hovy, Schütze, Goldberg. *Measuring and Improving Consistency in Pretrained Language Models.* TACL 2021. — arXiv:2102.01017
-- **[Survey]** Huang, Yu, Ma, Zhong, Feng, Wang, Chen, Peng, Feng, Qin, Liu. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
+- **[Foundational]** Petroni, Rocktäschel, Lewis, Bakhtin, Wu, Miller, Riedel. *Language Models as Knowledge Bases?* EMNLP 2019. — [arXiv:1909.01066](https://arxiv.org/abs/1909.01066)
+- **[Foundational]** Jiang, Xu, Araki, Neubig. *How Can We Know What Language Models Know?* TACL 2020. — [arXiv:1911.12543](https://arxiv.org/abs/1911.12543) — [DOI](https://doi.org/10.1162/tacl_a_00324)
+- **[Foundational]** Hewitt, Liang. *Designing and Interpreting Probes with Control Tasks.* EMNLP 2019. — [arXiv:1909.03368](https://arxiv.org/abs/1909.03368)
+- **[SOTA]** Allen-Zhu, Li. *Physics of Language Models: Part 3.1, Knowledge Storage and Extraction.* ICML 2024. — [arXiv:2309.14316](https://arxiv.org/abs/2309.14316) — [DOI](https://doi.org/10.2139/ssrn.5250633)
+- **[SOTA]** Berglund, Tong, Kaufmann, Balesni, Stickland, Korbak, Evans. *The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A".* ICLR 2024. — [arXiv:2309.12288](https://arxiv.org/abs/2309.12288)
+- **[SOTA]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[SOTA]** Geva, Bastings, Filippova, Globerson. *Dissecting Recall of Factual Associations in Auto-Regressive Language Models.* EMNLP 2023. — [arXiv:2304.14767](https://arxiv.org/abs/2304.14767) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.751)
+- **[SOTA]** Ferrando, Obeso, Rajamanoharan, Nanda. *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR 2025. — [arXiv:2411.14257](https://arxiv.org/abs/2411.14257)
+- **[SOTA]** Farquhar, Kossen, Kuhn, Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Theory]** Kalai, Vempala. *Calibrated Language Models Must Hallucinate.* STOC 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Empirical]** Kandpal, Deng, Roberts, Wallace, Raffel. *Large Language Models Struggle to Learn Long-Tail Knowledge.* ICML 2023. — [arXiv:2211.08411](https://arxiv.org/abs/2211.08411)
+- **[Empirical]** Mallen, Asai, Zhong, Das, Khashabi, Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL 2023. — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[Empirical]** Gekhman, Yona, Aharoni, Eyal, Feder, Reichart, Herzig. *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?* EMNLP 2024. — [arXiv:2405.05904](https://arxiv.org/abs/2405.05904) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.444)
+- **[Empirical]** Elazar, Kassner, Ravfogel, Ravichander, Hovy, Schütze, Goldberg. *Measuring and Improving Consistency in Pretrained Language Models.* TACL 2021. — [arXiv:2102.01017](https://arxiv.org/abs/2102.01017) — [DOI](https://doi.org/10.1162/tacl_a_00410)
+- **[Survey]** Huang, Yu, Ma, Zhong, Feng, Wang, Chen, Peng, Feng, Qin, Liu. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, et al.. *Evaluating large language models for accuracy incentivizes hallucinations.* 2026. — [DOI](https://doi.org/10.1038/s41586-026-10549-w)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

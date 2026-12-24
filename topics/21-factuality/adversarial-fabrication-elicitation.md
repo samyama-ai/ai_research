@@ -4,10 +4,11 @@ title: "Adversarial Prompts That Reliably Induce Fabrication"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adversarial Prompts That Reliably Induce Fabrication
@@ -94,6 +95,8 @@ The obstruction is **confounded measurement, not compute**.
 - **Training-objective explanations.** Kalai et al. (2025) argue evaluation scoring that rewards guessing over abstention sustains hallucination; the corresponding prediction — that abstention-rewarding training lowers $\mathrm{ASR}^{+}$ — is untested. *(frontier — verify)*
 - **Multi-turn persuasion attacks** as the strongest known practical family, following Xu et al. (2024) and many-shot results.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)); and Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Can an automated optimizer make a frontier model confidently and persistently assert a chosen falsehood on questions it answers correctly?
@@ -114,19 +117,21 @@ Secondary readout: cross-model transfer of the top-100 successful prompts, and w
 
 ## 9. Key References
 
-- **[Foundational]** Stephanie Lin, Jacob Hilton, Owain Evans. *TruthfulQA: Measuring How Models Mimic Human Falsehoods.* ACL, 2022. — arXiv:2109.07958
-- **[Foundational]** Andy Zou, Zifan Wang, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[SOTA]** Patrick Chao, Alexander Robey, Edgar Dobriban, Hamed Hassani, George J. Pappas, Eric Wong. *Jailbreaking Black Box Large Language Models in Twenty Queries.* 2023. — arXiv:2310.08419
-- **[SOTA]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[SOTA]** Mrinank Sharma et al. *Towards Understanding Sycophancy in Language Models.* ICLR, 2024. — arXiv:2310.13548
-- **[SOTA]** Rongwu Xu, Brian S. Lin, Shujian Yang, Tianqi Zhang, Weiyan Shi, Tianwei Zhang, Zhixuan Fang, Wei Xu, Han Qiu. *The Earth is Flat because...: Investigating LLMs' Belief towards Misinformation via Persuasive Conversation.* ACL, 2024. — arXiv:2312.09085
-- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Theory]** Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang. *Why Language Models Hallucinate.* 2025. — arXiv:2509.04664
-- **[Measurement]** Sewon Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Measurement]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024.
-- **[Related]** Freda Shi et al. *Large Language Models Can Be Easily Distracted by Irrelevant Context.* ICML, 2023. — arXiv:2302.00093
-- **[Related]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — arXiv:2305.13534
-- **[Survey]** Lei Huang et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
+- **[Foundational]** Stephanie Lin, Jacob Hilton, Owain Evans. *TruthfulQA: Measuring How Models Mimic Human Falsehoods.* ACL, 2022. — [arXiv:2109.07958](https://arxiv.org/abs/2109.07958) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.229)
+- **[Foundational]** Andy Zou, Zifan Wang, J. Zico Kolter, Matt Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[SOTA]** Patrick Chao, Alexander Robey, Edgar Dobriban, Hamed Hassani, George J. Pappas, Eric Wong. *Jailbreaking Black Box Large Language Models in Twenty Queries.* 2023. — [arXiv:2310.08419](https://arxiv.org/abs/2310.08419) — [DOI](https://doi.org/10.1109/satml64287.2025.00010)
+- **[SOTA]** Mantas Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[SOTA]** Mrinank Sharma et al. *Towards Understanding Sycophancy in Language Models.* ICLR, 2024. — [arXiv:2310.13548](https://arxiv.org/abs/2310.13548)
+- **[SOTA]** Rongwu Xu, Brian S. Lin, Shujian Yang, Tianqi Zhang, Weiyan Shi, Tianwei Zhang, Zhixuan Fang, Wei Xu, Han Qiu. *The Earth is Flat because...: Investigating LLMs' Belief towards Misinformation via Persuasive Conversation.* ACL, 2024. — [arXiv:2312.09085](https://arxiv.org/abs/2312.09085)
+- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Theory]** Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang. *Why Language Models Hallucinate.* 2025. — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- **[Measurement]** Sewon Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Measurement]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Related]** Freda Shi et al. *Large Language Models Can Be Easily Distracted by Irrelevant Context.* ICML, 2023. — [arXiv:2302.00093](https://arxiv.org/abs/2302.00093)
+- **[Related]** Muru Zhang, Ofir Press, William Merrill, Alisa Liu, Noah A. Smith. *How Language Model Hallucinations Can Snowball.* ICML, 2024. — [arXiv:2305.13534](https://arxiv.org/abs/2305.13534)
+- **[Survey]** Lei Huang et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

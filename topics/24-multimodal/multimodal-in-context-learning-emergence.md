@@ -4,10 +4,11 @@ title: "Emergence Threshold for Multimodal In-Context Learning"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Emergence Threshold for Multimodal In-Context Learning
@@ -97,6 +98,8 @@ Second obstruction: **vision-token context cost.** At 256–729 tokens per image
 - **Token-compression for many-shot** (perceiver-resampler variants, visual token pruning) to make $n>100$ tractable on open 7B–34B models. *(frontier — verify)*
 - **Mechanistic search for cross-modal induction heads** in open interleaved models (IDEFICS-2, Qwen2-VL, InternVL-2 class). No published positive identification known to this catalog. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Train 5 VLMs at $N \in \{160\text{M}, 410\text{M}, 1.4\text{B}, 2.8\text{B}, 6.9\text{B}\}$ (Pythia-class LM backbones, frozen SigLIP encoder, Flamingo-style cross-attention), each on 100B tokens, at two interleaved fractions $\rho \in \{0.1, 0.5\}$. 10 runs; roughly 3–8k A100-hours total.
@@ -109,18 +112,20 @@ Second obstruction: **vision-token context cost.** At 256–729 tokens per image
 
 ## 9. Key References
 
-- **[Foundational]** Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS 2022. — arXiv:2204.14198
-- **[Foundational]** Tsimpoukelli et al. *Multimodal Few-Shot Learning with Frozen Language Models.* NeurIPS 2021. — arXiv:2106.13884
-- **[Foundational]** Chan et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS 2022. — arXiv:2205.05055
-- **[Foundational]** Wei et al. *Emergent Abilities of Large Language Models.* TMLR 2022. — arXiv:2206.07682
-- **[Critique]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — arXiv:2304.15004
-- **[SOTA]** Zong, Bohdal, Hospedales. *VL-ICL Bench: The Devil in the Details of Multimodal In-Context Learning.* ICLR 2025. — arXiv:2403.13164
-- **[SOTA]** Baldassini et al. *What Makes Multimodal In-Context Learning Work?* CVPR Workshops 2024. — arXiv:2404.15736
-- **[SOTA]** Jiang, Gao, Zou et al. *Many-Shot In-Context Learning in Multimodal Foundation Models.* 2024. — arXiv:2405.09798
-- **[Mechanism]** Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits, 2022. — arXiv:2209.11895
-- **[Mechanism]** Reddy. *The Mechanistic Basis of Data Dependence and Abrupt Learning in an In-Context Classification Task.* ICLR 2024. — arXiv:2312.03002
-- **[Data]** Laurençon et al. *OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents.* NeurIPS D&B 2023. — arXiv:2306.16527
-- **[Related]** Min et al. *Rethinking the Role of Demonstrations.* EMNLP 2022. — arXiv:2202.12837
+- **[Foundational]** Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[Foundational]** Tsimpoukelli et al. *Multimodal Few-Shot Learning with Frozen Language Models.* NeurIPS 2021. — [arXiv:2106.13884](https://arxiv.org/abs/2106.13884)
+- **[Foundational]** Chan et al. *Data Distributional Properties Drive Emergent In-Context Learning in Transformers.* NeurIPS 2022. — [arXiv:2205.05055](https://arxiv.org/abs/2205.05055) — [DOI](https://doi.org/10.52202/068431-1371)
+- **[Foundational]** Wei et al. *Emergent Abilities of Large Language Models.* TMLR 2022. — [arXiv:2206.07682](https://arxiv.org/abs/2206.07682)
+- **[Critique]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[SOTA]** Zong, Bohdal, Hospedales. *VL-ICL Bench: The Devil in the Details of Multimodal In-Context Learning.* ICLR 2025. — [arXiv:2403.13164](https://arxiv.org/abs/2403.13164)
+- **[SOTA]** Baldassini et al. *What Makes Multimodal In-Context Learning Work?* CVPR Workshops 2024. — [arXiv:2404.15736](https://arxiv.org/abs/2404.15736) — [DOI](https://doi.org/10.1109/cvprw63382.2024.00161)
+- **[SOTA]** Jiang, Gao, Zou et al. *Many-Shot In-Context Learning in Multimodal Foundation Models.* 2024. — [arXiv:2405.09798](https://arxiv.org/abs/2405.09798)
+- **[Mechanism]** Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Mechanism]** Reddy. *The Mechanistic Basis of Data Dependence and Abrupt Learning in an In-Context Classification Task.* ICLR 2024. — [arXiv:2312.03002](https://arxiv.org/abs/2312.03002)
+- **[Data]** Laurençon et al. *OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents.* NeurIPS D&B 2023. — [arXiv:2306.16527](https://arxiv.org/abs/2306.16527) — [DOI](https://doi.org/10.52202/075280-3138)
+- **[Related]** Min et al. *Rethinking the Role of Demonstrations.* EMNLP 2022. — [arXiv:2202.12837](https://arxiv.org/abs/2202.12837) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.759)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Detecting Data Poisoning Below the Poison Rate Floor"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Data Poisoning Below the Poison Rate Floor
@@ -94,6 +95,8 @@ Third, a measurement failure: published detectors are evaluated at rates $10^4$�
 - **Latent-space auditing.** Probing for behaviours conditioned on rare inputs (interpretability groups at Anthropic, Redwood Research, academic labs), targeting the model rather than the corpus. Goldwasser et al. bounds what this can guarantee in the worst case.
 - **Low-degree-polynomial lower bounds** applied to planted-subpopulation detection — the natural tool for proving a statistical–computational gap here; not yet instantiated for this model *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is $\rho = k_{\text{det}}/k_{\text{atk}} \leq 1$, and how does $\rho$ scale with corpus size?
@@ -106,21 +109,22 @@ Third, a measurement failure: published detectors are evaluated at rates $10^4$�
 
 ## 9. Key References
 
-- **[Foundational]** Biggio, Nelson, Laskov. *Poisoning Attacks against Support Vector Machines.* ICML, 2012. — arXiv:1206.6389
-- **[Foundational]** Gu, Dolan-Gavitt, Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — arXiv:1708.06733
-- **[Foundational]** Tran, Li, Madry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — arXiv:1811.00636
-- **[SOTA]** Carlini, Jagielski, Choquette-Choo, Paleka, Pearce, Anderson, Terzis, Thomas, Tramèr. *Poisoning Web-Scale Training Datasets is Practical.* IEEE Symposium on Security and Privacy, 2024. — arXiv:2302.10149
-- **[SOTA]** Anthropic, UK AI Security Institute, Alan Turing Institute. *Poisoning attacks on LLMs require a near-constant number of poison samples.* 2025.
-- **[SOTA]** Hayase, Kong, Somani, Oh. *SPECTRE: Defending Against Backdoor Attacks Using Robust Statistics.* ICML, 2021. — arXiv:2104.11315
-- **[Theory]** Goldwasser, Kim, Vaikuntanathan, Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — arXiv:2204.06974
-- **[Theory]** Diakonikolas, Kamath, Kane, Li, Moitra, Stewart. *Robust Estimators in High Dimensions without the Computational Intractability.* FOCS, 2016. — arXiv:1604.06443
-- **[Theory]** Diakonikolas, Kamath, Kane, Li, Steinhardt, Stewart. *Sever: A Robust Meta-Algorithm for Stochastic Optimization.* ICML, 2019. — arXiv:1803.02815
-- **[Theory]** Baik, Ben Arous, Péché. *Phase transition of the largest eigenvalue for nonnull complex sample covariance matrices.* Annals of Probability, 2005.
-- **[Defence]** Levine, Feizi. *Deep Partition Aggregation: Provable Defenses against General Poisoning Attacks.* ICLR, 2021.
-- **[Empirical]** Schwarzschild, Goldblum, Gupta, Dickerson, Goldstein. *Just How Toxic is Data Poisoning? A Unified Benchmark for Backdoor and Data Poisoning Attacks.* ICML, 2021. — arXiv:2006.12557
-- **[Empirical]** Wan, Wallace, Shen, Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — arXiv:2305.00944
-- **[Empirical]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[Survey]** Cinà, Grosse, Demontis, Vascon, Zellinger, Moser, Oprea, Biggio, Pelillo, Roli. *Wild Patterns Reloaded: A Survey of Machine Learning Security against Training Data Poisoning.* ACM Computing Surveys, 2023. — arXiv:2205.01992
+- **[Foundational]** Biggio, Nelson, Laskov. *Poisoning Attacks against Support Vector Machines.* ICML, 2012. — [arXiv:1206.6389](https://arxiv.org/abs/1206.6389)
+- **[Foundational]** Gu, Dolan-Gavitt, Garg. *BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain.* 2017. — [arXiv:1708.06733](https://arxiv.org/abs/1708.06733)
+- **[Foundational]** Tran, Li, Madry. *Spectral Signatures in Backdoor Attacks.* NeurIPS, 2018. — [arXiv:1811.00636](https://arxiv.org/abs/1811.00636)
+- **[SOTA]** Carlini, Jagielski, Choquette-Choo, Paleka, Pearce, Anderson, Terzis, Thomas, Tramèr. *Poisoning Web-Scale Training Datasets is Practical.* IEEE Symposium on Security and Privacy, 2024. — [arXiv:2302.10149](https://arxiv.org/abs/2302.10149) — [DOI](https://doi.org/10.1109/sp54263.2024.00179)
+- **[SOTA]** Anthropic, UK AI Security Institute, Alan Turing Institute. *Poisoning attacks on LLMs require a near-constant number of poison samples.* 2025 — [arXiv:2510.07192](https://arxiv.org/abs/2510.07192)
+- **[SOTA]** Hayase, Kong, Somani, Oh. *SPECTRE: Defending Against Backdoor Attacks Using Robust Statistics.* ICML, 2021. — [arXiv:2104.11315](https://arxiv.org/abs/2104.11315)
+- **[Theory]** Goldwasser, Kim, Vaikuntanathan, Zamir. *Planting Undetectable Backdoors in Machine Learning Models.* FOCS, 2022. — [arXiv:2204.06974](https://arxiv.org/abs/2204.06974)
+- **[Theory]** Diakonikolas, Kamath, Kane, Li, Moitra, Stewart. *Robust Estimators in High Dimensions without the Computational Intractability.* FOCS, 2016. — [arXiv:1604.06443](https://arxiv.org/abs/1604.06443) — [DOI](https://doi.org/10.1109/focs.2016.85)
+- **[Theory]** Diakonikolas, Kamath, Kane, Li, Steinhardt, Stewart. *Sever: A Robust Meta-Algorithm for Stochastic Optimization.* ICML, 2019. — [arXiv:1803.02815](https://arxiv.org/abs/1803.02815)
+- **[Theory]** Baik, Ben Arous, Péché. *Phase transition of the largest eigenvalue for nonnull complex sample covariance matrices.* Annals of Probability, 2005 — [DOI](https://doi.org/10.1214/009117905000000233)
+- **[Defence]** Levine, Feizi. *Deep Partition Aggregation: Provable Defenses against General Poisoning Attacks.* ICLR, 2021 — [arXiv:2006.14768](https://arxiv.org/abs/2006.14768)
+- **[Empirical]** Schwarzschild, Goldblum, Gupta, Dickerson, Goldstein. *Just How Toxic is Data Poisoning? A Unified Benchmark for Backdoor and Data Poisoning Attacks.* ICML, 2021. — [arXiv:2006.12557](https://arxiv.org/abs/2006.12557)
+- **[Empirical]** Wan, Wallace, Shen, Klein. *Poisoning Language Models During Instruction Tuning.* ICML, 2023. — [arXiv:2305.00944](https://arxiv.org/abs/2305.00944)
+- **[Empirical]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[Survey]** Cinà, Grosse, Demontis, Vascon, Zellinger, Moser, Oprea, Biggio, Pelillo, Roli. *Wild Patterns Reloaded: A Survey of Machine Learning Security against Training Data Poisoning.* ACM Computing Surveys, 2023. — [arXiv:2205.01992](https://arxiv.org/abs/2205.01992) — [DOI](https://doi.org/10.1145/3585385)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

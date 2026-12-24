@@ -4,10 +4,11 @@ title: "Provable Robustness of Attention to Adversarial Context Insertion"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Robustness of Attention to Adversarial Context Insertion
@@ -91,6 +92,8 @@ Third: **evaluation that does not measure what it names**. "Attack success rate"
 - **Certified wrappers for insertion.** Extending erase-and-check from suffixes to arbitrary-position insertions (Maryland and follow-ups). Cost is the blocker.
 - **Benchmarks.** AgentDojo, InjecAgent, and successors (ETH Zürich, Illinois). *(frontier — verify which are actively maintained.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does bounding attention mass on the untrusted span certify anything, or is it vacuous?
@@ -107,20 +110,21 @@ Third: **evaluation that does not measure what it names**. "Attack success rate"
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[Foundational]** Kim, Papamakarios, Mnih. *The Lipschitz Constant of Self-Attention.* ICML, 2021. — arXiv:2006.04710
-- **[Theory]** Hahn. *Theoretical Limitations of Self-Attention in Neural Sequence Models.* TACL, 2020. — arXiv:1906.06755
-- **[SOTA — verification]** Shi, Zhang, Chang, Huang, Hsieh. *Robustness Verification for Transformers.* ICLR, 2020. — arXiv:2002.06622
-- **[SOTA — verification]** Bonaert, Dimitrov, Baader, Vechev. *Fast and Precise Certification of Transformers.* PLDI, 2021.
-- **[SOTA — certified wrapper]** Kumar, Agarwal, Srinivas, Feizi, Lakkaraju. *Certifying LLM Safety against Adversarial Prompting.* 2023. — arXiv:2309.02705
-- **[Attack]** Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec @ CCS, 2023. — arXiv:2302.12173
-- **[Attack]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Defense]** Wallace, Xiao, Leike, Weng, Heidecke, Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — arXiv:2404.13208
-- **[Defense]** Chen, Piet, Sitawarin, Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025. — arXiv:2402.06363
-- **[Defense]** Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, Tramèr. *Defeating Prompt Injections by Design.* 2025. — arXiv:2503.18813
-- **[Benchmark]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.13352
-- **[Empirical]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — arXiv:2404.09932
+- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Kim, Papamakarios, Mnih. *The Lipschitz Constant of Self-Attention.* ICML, 2021. — [arXiv:2006.04710](https://arxiv.org/abs/2006.04710)
+- **[Theory]** Hahn. *Theoretical Limitations of Self-Attention in Neural Sequence Models.* TACL, 2020. — [arXiv:1906.06755](https://arxiv.org/abs/1906.06755) — [DOI](https://doi.org/10.1162/tacl_a_00306)
+- **[SOTA — verification]** Shi, Zhang, Chang, Huang, Hsieh. *Robustness Verification for Transformers.* ICLR, 2020. — [arXiv:2002.06622](https://arxiv.org/abs/2002.06622)
+- **[SOTA — verification]** Bonaert, Dimitrov, Baader, Vechev. *Fast and Precise Certification of Transformers.* PLDI, 2021 — [DOI](https://doi.org/10.1145/3453483.3454056)
+- **[SOTA — certified wrapper]** Kumar, Agarwal, Srinivas, Feizi, Lakkaraju. *Certifying LLM Safety against Adversarial Prompting.* 2023. — [arXiv:2309.02705](https://arxiv.org/abs/2309.02705)
+- **[Attack]** Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.* AISec @ CCS, 2023. — [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+- **[Attack]** Zou, Wang, Carlini, Nasr, Kolter, Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Defense]** Wallace, Xiao, Leike, Weng, Heidecke, Beutel. *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions.* 2024. — [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
+- **[Defense]** Chen, Piet, Sitawarin, Wagner. *StruQ: Defending Against Prompt Injection with Structured Queries.* USENIX Security, 2025. — [arXiv:2402.06363](https://arxiv.org/abs/2402.06363)
+- **[Defense]** Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, Tramèr. *Defeating Prompt Injections by Design.* 2025. — [arXiv:2503.18813](https://arxiv.org/abs/2503.18813)
+- **[Benchmark]** Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, Tramèr. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.13352](https://arxiv.org/abs/2406.13352)
+- **[Empirical]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Survey]** Anwar et al. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* TMLR, 2024. — [arXiv:2404.09932](https://arxiv.org/abs/2404.09932) — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
 
 ## 10. Worked Example
 

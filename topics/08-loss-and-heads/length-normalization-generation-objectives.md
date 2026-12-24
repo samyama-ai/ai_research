@@ -4,10 +4,11 @@ title: "Sequence Length Normalization in Generation Objectives"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sequence Length Normalization in Generation Objectives
@@ -92,6 +93,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 - **Decoding beyond MAP.** MBR decoding (Eikema & Aziz 2020) sidesteps normalization by scoring against samples rather than maximizing log-probability; adoption in LLM inference is growing but cost-limited.
 - **Tokenizer-invariant objectives.** Byte-level and patch-level models make $|y|$ vocabulary-dependent in a way that breaks transferred constants; no published rule maps $\alpha$ across tokenizers *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the $1/|o_i|$ normalizer in GRPO change accuracy, or only length?
@@ -110,20 +113,22 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** Sountsov & Sarawagi. *Length bias in Encoder Decoder Models and a Case for Global Conditioning.* EMNLP 2016. — arXiv:1606.03402
-- **[Foundational]** Wu et al. *Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation.* 2016. — arXiv:1609.08144
-- **[Foundational]** Koehn & Knowles. *Six Challenges for Neural Machine Translation.* Workshop on NMT, 2017. — arXiv:1706.03872
-- **[SOTA, theory]** Murray & Chiang. *Correcting Length Bias in Neural Machine Translation.* WMT 2018. — arXiv:1808.10006
-- **[SOTA, theory]** Stahlberg & Byrne. *On NMT Search Errors and Model Errors: Cat Got Your Tongue?* EMNLP 2019. — arXiv:1908.10090
-- **[Theory]** Meister, Cotterell, Vieira. *If Beam Search Is the Answer, What Was the Question?* EMNLP 2020. — arXiv:2010.02650
-- **[Related]** Eikema & Aziz. *Is MAP Decoding All You Need? The Inadequacy of the Mode in Neural Machine Translation.* COLING 2020. — arXiv:2005.10283
-- **[Related]** Welleck et al. *Consistency of a Recurrent Language Model with Respect to Incomplete Decoding.* EMNLP 2020. — arXiv:2002.02492
-- **[SOTA, RLHF]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* 2023. — arXiv:2310.03716
-- **[SOTA, RLHF]** Park, Rafailov, Ermon, Finn. *Disentangling Length from Quality in Direct Preference Optimization.* Findings of ACL 2024. — arXiv:2403.19159
-- **[SOTA, RLHF]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS 2024. — arXiv:2405.14734
-- **[SOTA, RL]** Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783
-- **[SOTA, RL]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[Eval]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — arXiv:2404.04475
+- **[Foundational]** Sountsov & Sarawagi. *Length bias in Encoder Decoder Models and a Case for Global Conditioning.* EMNLP 2016. — [arXiv:1606.03402](https://arxiv.org/abs/1606.03402) — [DOI](https://doi.org/10.18653/v1/d16-1158)
+- **[Foundational]** Wu et al. *Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation.* 2016. — [arXiv:1609.08144](https://arxiv.org/abs/1609.08144)
+- **[Foundational]** Koehn & Knowles. *Six Challenges for Neural Machine Translation.* Workshop on NMT, 2017. — [arXiv:1706.03872](https://arxiv.org/abs/1706.03872) — [DOI](https://doi.org/10.18653/v1/w17-3204)
+- **[SOTA, theory]** Murray & Chiang. *Correcting Length Bias in Neural Machine Translation.* WMT 2018. — [arXiv:1808.10006](https://arxiv.org/abs/1808.10006) — [DOI](https://doi.org/10.18653/v1/w18-6322)
+- **[SOTA, theory]** Stahlberg & Byrne. *On NMT Search Errors and Model Errors: Cat Got Your Tongue?* EMNLP 2019. — [arXiv:1908.10090](https://arxiv.org/abs/1908.10090) — [DOI](https://doi.org/10.17863/cam.43277)
+- **[Theory]** Meister, Cotterell, Vieira. *If Beam Search Is the Answer, What Was the Question?* EMNLP 2020. — [arXiv:2010.02650](https://arxiv.org/abs/2010.02650) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.170)
+- **[Related]** Eikema & Aziz. *Is MAP Decoding All You Need? The Inadequacy of the Mode in Neural Machine Translation.* COLING 2020. — [arXiv:2005.10283](https://arxiv.org/abs/2005.10283) — [DOI](https://doi.org/10.18653/v1/2020.coling-main.398)
+- **[Related]** Welleck et al. *Consistency of a Recurrent Language Model with Respect to Incomplete Decoding.* EMNLP 2020. — [arXiv:2002.02492](https://arxiv.org/abs/2002.02492) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.448)
+- **[SOTA, RLHF]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* 2023. — [arXiv:2310.03716](https://arxiv.org/abs/2310.03716)
+- **[SOTA, RLHF]** Park, Rafailov, Ermon, Finn. *Disentangling Length from Quality in Direct Preference Optimization.* Findings of ACL 2024. — [arXiv:2403.19159](https://arxiv.org/abs/2403.19159) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.297)
+- **[SOTA, RLHF]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS 2024. — [arXiv:2405.14734](https://arxiv.org/abs/2405.14734)
+- **[SOTA, RL]** Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783)
+- **[SOTA, RL]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[Eval]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

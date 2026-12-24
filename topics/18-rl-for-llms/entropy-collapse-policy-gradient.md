@@ -4,10 +4,11 @@ title: "Entropy Collapse in Policy Gradient Fine-Tuning"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Entropy Collapse in Policy Gradient Fine-Tuning
@@ -90,6 +91,8 @@ Compounding it: pass@$k$ at $k \geq 128$ is the natural discriminator, and it co
 - **Diversity-aware objectives** — pass@$k$-as-reward and determinantal/coverage rewards; early results, no independent reproduction *(frontier — verify)*.
 - **Theory** — extensions of the softmax-PG convergence literature to clipped surrogate objectives with group baselines; no published theorem covering the LLM setting.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** is the entropy floor causal for the reward ceiling, or merely correlated with it?
@@ -101,16 +104,17 @@ Compounding it: pass@$k$ at $k \geq 128$ is the natural discriminator, and it co
 
 ## 9. Key References
 
-- **[Foundational]** Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, Irving. *Fine-Tuning Language Models from Human Preferences.* arXiv, 2019. — arXiv:1909.08593
-- **[Foundational]** Ouyang, Wu, Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Foundational]** Mei, Xiao, Szepesvári, Schuurmans. *On the Global Convergence Rates of Softmax Policy Gradient Methods.* ICML, 2020. — arXiv:2005.06392
-- **[Foundational]** Agarwal, Kakade, Lee, Mahajan. *On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift.* JMLR 22, 2021. — arXiv:1908.00261
-- **[Foundational]** Shao, Wang, Zhu, et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* arXiv, 2024 (GRPO). — arXiv:2402.03300
-- **[SOTA]** Cui, Zhang, Zhang, et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* arXiv, 2025 (Clip-Cov, KL-Cov, $R = -a e^{H} + b$). — arXiv:2505.22617
-- **[SOTA]** Yu, Zhang, Wang, et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* arXiv, 2025 (clip-higher). — arXiv:2503.14476
-- **[SOTA]** Wang, Yu, He, et al. *Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning.* arXiv, 2025. — arXiv:2506.01939
-- **[Counterpoint]** Yue, Chen, Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv, 2025. — arXiv:2504.13837
-- **[Related]** Haarnoja, Zhou, Abbeel, Levine. *Soft Actor-Critic: Off-Policy Maximum Entropy Deep RL with a Stochastic Actor.* ICML, 2018. — arXiv:1801.01290
+- **[Foundational]** Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, Irving. *Fine-Tuning Language Models from Human Preferences.* arXiv, 2019. — [arXiv:1909.08593](https://arxiv.org/abs/1909.08593)
+- **[Foundational]** Ouyang, Wu, Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** Mei, Xiao, Szepesvári, Schuurmans. *On the Global Convergence Rates of Softmax Policy Gradient Methods.* ICML, 2020. — [arXiv:2005.06392](https://arxiv.org/abs/2005.06392)
+- **[Foundational]** Agarwal, Kakade, Lee, Mahajan. *On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift.* JMLR 22, 2021. — [arXiv:1908.00261](https://arxiv.org/abs/1908.00261)
+- **[Foundational]** Shao, Wang, Zhu, et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* arXiv, 2024 (GRPO). — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[SOTA]** Cui, Zhang, Zhang, et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* arXiv, 2025 (Clip-Cov, KL-Cov, $R = -a e^{H} + b$). — [arXiv:2505.22617](https://arxiv.org/abs/2505.22617)
+- **[SOTA]** Yu, Zhang, Wang, et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* arXiv, 2025 (clip-higher). — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Wang, Yu, He, et al. *Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning.* arXiv, 2025. — [arXiv:2506.01939](https://arxiv.org/abs/2506.01939) — [DOI](https://doi.org/10.52202/085713-3850)
+- **[Counterpoint]** Yue, Chen, Lu, et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv, 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Related]** Haarnoja, Zhou, Abbeel, Levine. *Soft Actor-Critic: Off-Policy Maximum Entropy Deep RL with a Stochastic Actor.* ICML, 2018. — [arXiv:1801.01290](https://arxiv.org/abs/1801.01290)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

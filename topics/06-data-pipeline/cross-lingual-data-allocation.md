@@ -4,10 +4,11 @@ title: "Cross-Lingual Data Allocation Under Transfer"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Data Allocation Under Transfer
@@ -105,6 +106,8 @@ The obstruction is **non-identifiability under a compute-constrained design**, c
 - **Massively multilingual open corpora** — MADLAD-400 (Kudugunta et al., NeurIPS 2023 Datasets, arXiv:2309.04662), HPLT, FineWeb2 — which make the pool sizes $n_\ell$ auditable for the first time.
 - **Curriculum over allocation:** anneal from uniform to proportional, or reserve low-resource data for a late high-quality phase. Widely used in industrial runs, rarely ablated in public.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Team et al. (2024) on *Scaling neural machine translation to 200 languages* ([DOI](https://doi.org/10.1038/s41586-024-07335-x)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** do mixture weights fit at 300M transfer to 3B when $L = 24$?
@@ -116,15 +119,16 @@ The obstruction is **non-identifiability under a compute-constrained design**, c
 
 ## 9. Key References
 
-- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Foundational]** Arivazhagan, Bapna, Firat, Lepikhin, Johnson, Krikun, Chen, Cao, Foster, Cherry, Macherey, Chen, Wu. *Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges.* 2019. — arXiv:1907.05019
-- **[SOTA]** Xie, Pham, Dong, Du, Liu, Lu, Liang, Le, Ma, Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
-- **[SOTA]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** Fernandes, Ghorbani, Garcia, Freitag, Firat. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023.
-- **[SOTA]** Liu, Zeng, He, Pang, Lin. *RegMix: Data Mixture as Regression for Language Model Pre-training.* 2024. — arXiv:2407.01492
-- **[Data]** Kudugunta, Caswell, Zhang, Garcia, Xin, Kusupati, Stella, Bapna, Firat. *MADLAD-400: A Multilingual And Document-Level Large Audited Dataset.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2309.04662
-- **[Survey/Audit]** Kreutzer, Caswell, Wang, Wahab, van Esch, et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022.
-- **[Context]** Blasi, Anastasopoulos, Neubig. *Systematic Inequalities in Language Technology Performance across the World's Languages.* ACL 2022.
+- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Foundational]** Arivazhagan, Bapna, Firat, Lepikhin, Johnson, Krikun, Chen, Cao, Foster, Cherry, Macherey, Chen, Wu. *Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges.* 2019. — [arXiv:1907.05019](https://arxiv.org/abs/1907.05019)
+- **[SOTA]** Xie, Pham, Dong, Du, Liu, Lu, Liang, Le, Ma, Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Fernandes, Ghorbani, Garcia, Freitag, Firat. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023 — [arXiv:2302.09650](https://arxiv.org/abs/2302.09650)
+- **[SOTA]** Liu, Zeng, He, Pang, Lin. *RegMix: Data Mixture as Regression for Language Model Pre-training.* 2024. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[Data]** Kudugunta, Caswell, Zhang, Garcia, Xin, Kusupati, Stella, Bapna, Firat. *MADLAD-400: A Multilingual And Document-Level Large Audited Dataset.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2309.04662](https://arxiv.org/abs/2309.04662) — [DOI](https://doi.org/10.52202/075280-2940)
+- **[Survey/Audit]** Kreutzer, Caswell, Wang, Wahab, van Esch, et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022 — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[Context]** Blasi, Anastasopoulos, Neubig. *Systematic Inequalities in Language Technology Performance across the World's Languages.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.376)
+- **[SOTA]** NLLB Team, Marta R. Costa‐jussà, et al.. *Scaling neural machine translation to 200 languages.* 2024. — [DOI](https://doi.org/10.1038/s41586-024-07335-x)
 
 ## 10. Worked Example
 

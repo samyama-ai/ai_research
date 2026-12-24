@@ -4,10 +4,11 @@ title: "Latent Pivot Language in Multilingual Transformers"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent Pivot Language in Multilingual Transformers
@@ -113,17 +114,17 @@ where $\lambda^\ast$ is the dominant language, estimated across arms (a)–(c) a
 ## 9. Key References
 
 - **[Foundational]** nostalgebraist. *interpreting GPT: the logit lens.* LessWrong, 2020.
-- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Foundational]** K, Wang, Mayhew, Roth. *Cross-Lingual Ability of Multilingual BERT: An Empirical Study.* ICLR 2020. — arXiv:1912.07840
-- **[SOTA]** Wendler, Veselovsky, Monea, West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — arXiv:2402.10588
-- **[SOTA]** Dumas, Wendler, Veselovsky, Monea, West. *Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations.* 2024/2025.
-- **[SOTA]** Schut, Gal, Farquhar. *Do Multilingual LLMs Think in English?* 2025. — arXiv:2502.15603
-- **[Method]** Belrose, Furman, Smith, Halawi, Ostrovsky, McKinney, Biderman, Steinhardt. *Eliciting Latent Predictions from Transformers with the Tuned Lens.* 2023. — arXiv:2303.08112
-- **[Mechanism]** Tang, Wang, Xu, Zhao, et al. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024. — arXiv:2402.16438
-- **[Mechanism]** Kojima, Okimura, Iwasawa, Yanaka, Matsuo. *On the Multilingual Ability of Decoder-based Pre-trained Language Models: Finding and Controlling Language-Specific Neurons.* NAACL 2024.
-- **[Mechanism]** Zhang, Peng, Liu, et al. *Unveiling Linguistic Regions in Large Language Models.* ACL 2024.
-- **[Related]** Wu, Yin, Li, Andreas, et al. *The Semantic Hub Hypothesis: Language Models Share Semantic Representations Across Languages and Modalities.* 2024. — arXiv:2411.04986
-- **[Survey]** Zhao, Zhang, Huang, et al. *How do Large Language Models Handle Multilingualism?* 2024. — arXiv:2402.18815
+- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Foundational]** K, Wang, Mayhew, Roth. *Cross-Lingual Ability of Multilingual BERT: An Empirical Study.* ICLR 2020. — [arXiv:1912.07840](https://arxiv.org/abs/1912.07840)
+- **[SOTA]** Wendler, Veselovsky, Monea, West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[SOTA]** Dumas, Wendler, Veselovsky, Monea, West. *Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations.* 2024/2025 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1536)
+- **[SOTA]** Schut, Gal, Farquhar. *Do Multilingual LLMs Think in English?* 2025. — [arXiv:2502.15603](https://arxiv.org/abs/2502.15603)
+- **[Method]** Belrose, Furman, Smith, Halawi, Ostrovsky, McKinney, Biderman, Steinhardt. *Eliciting Latent Predictions from Transformers with the Tuned Lens.* 2023. — [arXiv:2303.08112](https://arxiv.org/abs/2303.08112)
+- **[Mechanism]** Tang, Wang, Xu, Zhao, et al. *Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models.* ACL 2024. — [arXiv:2402.16438](https://arxiv.org/abs/2402.16438)
+- **[Mechanism]** Kojima, Okimura, Iwasawa, Yanaka, Matsuo. *On the Multilingual Ability of Decoder-based Pre-trained Language Models: Finding and Controlling Language-Specific Neurons.* NAACL 2024 — [arXiv:2404.02431](https://arxiv.org/abs/2404.02431)
+- **[Mechanism]** Zhang, Peng, Liu, et al. *Unveiling Linguistic Regions in Large Language Models.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.338)
+- **[Related]** Wu, Yin, Li, Andreas, et al. *The Semantic Hub Hypothesis: Language Models Share Semantic Representations Across Languages and Modalities.* 2024. — [arXiv:2411.04986](https://arxiv.org/abs/2411.04986)
+- **[Survey]** Zhao, Zhang, Huang, et al. *How do Large Language Models Handle Multilingualism?* 2024. — [arXiv:2402.18815](https://arxiv.org/abs/2402.18815) — [DOI](https://doi.org/10.52202/079017-0489)
 
 ## 10. Worked Example
 

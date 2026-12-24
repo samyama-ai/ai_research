@@ -4,10 +4,11 @@ title: "Expert Count Versus Data Requirement Scaling"
 topic: 15-mixture-of-experts
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expert Count Versus Data Requirement Scaling
@@ -87,6 +88,8 @@ Secondary: cost asymmetry. Testing $\partial E^\star/\partial D$ needs $\ge 4 \t
 - Data-constrained MoE: repetition schedules and expert dropout for multi-epoch corpora *(frontier — verify)*.
 - Mechanistic work on when routers commit to specialization during training, and whether that commitment time scales with $D$ *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Fix $N_{\text{act}} = 1.0$B (embeddings excluded) and granularity $G = 8$, top-$k$ chosen so $N_{\text{act}}$ is constant. Sweep $E \in \{8, 32, 128, 512\}$ (varying $N_{\text{tot}}$ from ~3B to ~90B) $\times$ unique-token budget $D \in \{20\text{B}, 60\text{B}, 180\text{B}, 540\text{B}\}$ on a deduplicated common corpus, single epoch. 16 runs, ~$1.2\times10^{20}$ FLOP each at the largest $D$; total under $10^{21}$ FLOP — under 5,000 H100-days.
@@ -102,17 +105,18 @@ Secondary readout: per-arm repeated-data decay, by rerunning the $D = 20$B colum
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Clark, de las Casas, Guy, Mensch, Paganini, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
-- **[SOTA]** Krajewski, Ludziejewski, Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — arXiv:2402.07871
-- **[SOTA]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — arXiv:2101.03961
-- **[Data axis]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Theory]** Chen, Deng, Wu, Gu, Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022.
-- **[Empirical]** Jelassi, Mohri, Brandfonbrener, et al. *Mixture of Parrots: Experts improve memorization more than reasoning.* 2024. — arXiv:2410.19034
-- **[Systems]** Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Open artifact]** Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Survey]** Cai, Jiang, Wang, et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025.
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Clark, de las Casas, Guy, Mensch, Paganini, et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[SOTA]** Krajewski, Ludziejewski, Adamczewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* ICML, 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[SOTA]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Data axis]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Theory]** Chen, Deng, Wu, Gu, Li. *Towards Understanding the Mixture-of-Experts Layer in Deep Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1675)
+- **[Empirical]** Jelassi, Mohri, Brandfonbrener, et al. *Mixture of Parrots: Experts improve memorization more than reasoning.* 2024. — [arXiv:2410.19034](https://arxiv.org/abs/2410.19034)
+- **[Systems]** Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Open artifact]** Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Survey]** Cai, Jiang, Wang, et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025 — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

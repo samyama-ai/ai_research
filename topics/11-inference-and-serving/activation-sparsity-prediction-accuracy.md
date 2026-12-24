@@ -4,10 +4,11 @@ title: "Serving-Time Sparsity Prediction Accuracy"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Serving-Time Sparsity Prediction Accuracy
@@ -100,6 +101,8 @@ Third: **retraining confound.** The highest sparsity numbers come from models re
 - **Predictor design** — ShadowLLM (EMNLP 2024): one global predictor from the prompt rather than per-layer predictors. HiRE (Google): high-recall approximate top-$k$ over the softmax/FFN.
 - *(frontier — verify)* Sparsity prediction fused with speculative decoding, where the draft model's activations double as the predictor, and sparsity applied to MoE routers rather than dense FFNs.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qu et al. (2025) on *Mobile Edge Intelligence for Large Language Models: A Contemporary Survey* ([DOI](https://doi.org/10.1109/comst.2025.3527641)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the gap between sparse and dense serving caused by *predictor error* or by the *sparsity budget itself*?
@@ -122,16 +125,17 @@ Cost: roughly 2,000 A100-hours. Nobody has published it.
 
 ## 9. Key References
 
-- **[Foundational]** Zonglin Li, Chong You, Srinadh Bhojanapalli, et al. *The Lazy Neuron Phenomenon: On Emergence of Activation Sparsity in Transformers.* ICLR 2023. — arXiv:2210.06313
-- **[Foundational/SOTA]** Zichang Liu, Jue Wang, Tri Dao, et al. *Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time.* ICML 2023. — arXiv:2310.17157
-- **[SOTA]** Iman Mirzadeh, Keivan Alizadeh, Sachin Mehta, et al. *ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models.* ICLR 2024. — arXiv:2310.04564
-- **[SOTA]** Je-Yong Lee, Donghyun Lee, Genghan Zhang, et al. *CATS: Context-Aware Thresholding for Sparsity in Large Language Models.* COLM 2024. — arXiv:2404.08763
-- **[SOTA]** James Liu, Pragaash Ponnusamy, Tianle Cai, et al. *Training-Free Activation Sparsity in Large Language Models.* 2024. — arXiv:2408.14690
-- **[Systems SOTA]** Yixin Song, Zeyu Mi, Haotong Xie, Haibo Chen. *PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU.* SOSP 2024. — arXiv:2312.12456
-- **[Systems]** Keivan Alizadeh, Iman Mirzadeh, Dmitry Belenko, et al. *LLM in a flash: Efficient Large Language Model Inference with Limited Memory.* ACL 2024. — arXiv:2312.11514
-- **[Scaling]** Yuqi Luo, Chenyang Song, Xu Han, et al. *Sparsing Law: Towards Large Language Models with Greater Activation Sparsity.* 2024. — arXiv:2411.02335
-- **[Predictor design]** Yash Akhauri, Ahmed F. AbouElhamayed, Jordan Dotzel, et al. *ShadowLLM: Predictor-based Contextual Sparsity for Large Language Models.* EMNLP 2024. — arXiv:2406.16635
-- **[Related]** Zhenyu Zhang, Ying Sheng, Tianyi Zhou, et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
+- **[Foundational]** Zonglin Li, Chong You, Srinadh Bhojanapalli, et al. *The Lazy Neuron Phenomenon: On Emergence of Activation Sparsity in Transformers.* ICLR 2023. — [arXiv:2210.06313](https://arxiv.org/abs/2210.06313)
+- **[Foundational/SOTA]** Zichang Liu, Jue Wang, Tri Dao, et al. *Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time.* ICML 2023. — [arXiv:2310.17157](https://arxiv.org/abs/2310.17157)
+- **[SOTA]** Iman Mirzadeh, Keivan Alizadeh, Sachin Mehta, et al. *ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models.* ICLR 2024. — [arXiv:2310.04564](https://arxiv.org/abs/2310.04564)
+- **[SOTA]** Je-Yong Lee, Donghyun Lee, Genghan Zhang, et al. *CATS: Context-Aware Thresholding for Sparsity in Large Language Models.* COLM 2024. — [arXiv:2404.08763](https://arxiv.org/abs/2404.08763)
+- **[SOTA]** James Liu, Pragaash Ponnusamy, Tianle Cai, et al. *Training-Free Activation Sparsity in Large Language Models.* 2024. — [arXiv:2408.14690](https://arxiv.org/abs/2408.14690)
+- **[Systems SOTA]** Yixin Song, Zeyu Mi, Haotong Xie, Haibo Chen. *PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU.* SOSP 2024. — [arXiv:2312.12456](https://arxiv.org/abs/2312.12456) — [DOI](https://doi.org/10.1145/3694715.3695964)
+- **[Systems]** Keivan Alizadeh, Iman Mirzadeh, Dmitry Belenko, et al. *LLM in a flash: Efficient Large Language Model Inference with Limited Memory.* ACL 2024. — [arXiv:2312.11514](https://arxiv.org/abs/2312.11514)
+- **[Scaling]** Yuqi Luo, Chenyang Song, Xu Han, et al. *Sparsing Law: Towards Large Language Models with Greater Activation Sparsity.* 2024. — [arXiv:2411.02335](https://arxiv.org/abs/2411.02335)
+- **[Predictor design]** Yash Akhauri, Ahmed F. AbouElhamayed, Jordan Dotzel, et al. *ShadowLLM: Predictor-based Contextual Sparsity for Large Language Models.* EMNLP 2024. — [arXiv:2406.16635](https://arxiv.org/abs/2406.16635)
+- **[Related]** Zhenyu Zhang, Ying Sheng, Tianyi Zhou, et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[SOTA]** Guanqiao Qu, Qiyuan Chen, et al.. *Mobile Edge Intelligence for Large Language Models: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1109/comst.2025.3527641)
 
 ## 10. Worked Example
 

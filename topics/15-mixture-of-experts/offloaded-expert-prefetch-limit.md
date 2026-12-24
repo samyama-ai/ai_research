@@ -4,10 +4,11 @@ title: "Offloaded-Expert Prefetch Accuracy Limit"
 topic: 15-mixture-of-experts
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Offloaded-Expert Prefetch Accuracy Limit
@@ -83,6 +84,8 @@ The obstruction is a **lead-time deficit combined with a confounded metric**, no
 - **Edge/quantized offload** — EdgeMoE (Yi et al., 2023) and successors quantize experts to shrink $W$, converting the prediction problem into a bandwidth problem. Cutting fp16→4-bit divides $T$ by ~4 and is the single most reliable lever.
 - *(frontier — verify)* Learned prefetchers trained with a router-distillation objective, and prefetch-aware routing regularizers that trade a small perplexity increase for expert-sequence predictability. Individual preprints exist; no independent reproduction of the accuracy claims.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Mixtral-8x7B (46.7 B params, 32 layers, 8 experts, top-2), one A100-40GB or RTX 4090, experts in host DRAM, fp16 and 4-bit arms. 10k decode steps from 500 prompts spanning $\ge$4 domains (code, chat, math, retrieval). Batch sizes $B \in \{1, 8, 32\}$. One node, under a day.
@@ -97,18 +100,20 @@ The obstruction is a **lead-time deficit combined with a confounded metric**, no
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Dmitry Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[SOTA]** Ranggi Hwang et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA, 2024. — arXiv:2308.12066
-- **[SOTA]** Artyom Eliseev, Denis Mazur. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* 2023. — arXiv:2312.17238
-- **[SOTA]** Keisuke Kamahori et al. *Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models.* 2024. — arXiv:2402.07033
+- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Dmitry Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Albert Q. Jiang et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[SOTA]** Ranggi Hwang et al. *Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference.* ISCA, 2024. — [arXiv:2308.12066](https://arxiv.org/abs/2308.12066)
+- **[SOTA]** Artyom Eliseev, Denis Mazur. *Fast Inference of Mixture-of-Experts Language Models with Offloading.* 2023. — [arXiv:2312.17238](https://arxiv.org/abs/2312.17238)
+- **[SOTA]** Keisuke Kamahori et al. *Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models.* 2024. — [arXiv:2402.07033](https://arxiv.org/abs/2402.07033)
 - **[Systems]** Leyang Xue, Yao Fu, Zhan Lu, Luo Mai, Mahesh Marina. *MoE-Infinity: offloading-efficient MoE model serving.* 2024. (arXiv preprint; identifier omitted — verify before citing.)
-- **[Systems]** Samyam Rajbhandari et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — arXiv:2201.05596
-- **[Systems]** Ying Sheng et al. *FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU.* ICML, 2023. — arXiv:2303.06865
-- **[Systems]** Rongjie Yi et al. *EdgeMoE: Fast On-Device Inference of MoE-based Large Language Models.* 2023. — arXiv:2308.14352
+- **[Systems]** Samyam Rajbhandari et al. *DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale.* ICML, 2022. — [arXiv:2201.05596](https://arxiv.org/abs/2201.05596)
+- **[Systems]** Ying Sheng et al. *FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU.* ICML, 2023. — [arXiv:2303.06865](https://arxiv.org/abs/2303.06865)
+- **[Systems]** Rongjie Yi et al. *EdgeMoE: Fast On-Device Inference of MoE-based Large Language Models.* 2023. — [arXiv:2308.14352](https://arxiv.org/abs/2308.14352) — [DOI](https://doi.org/10.1109/tmc.2025.3546466)
 - **[Survey]** Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun Kim, Jiayi Huang. *A Survey on Mixture of Experts.* 2024. (arXiv preprint; identifier omitted — verify before citing.)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

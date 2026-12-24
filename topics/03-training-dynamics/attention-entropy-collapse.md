@@ -4,10 +4,11 @@ title: "Attention Entropy Collapse Control"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Entropy Collapse Control
@@ -109,15 +110,15 @@ Third: **no ground truth for "pathological"**. Sink heads are low-entropy and us
 
 ## 9. Key References
 
-- **[Foundational]** Zhai, Likhomanenko, Littwin, Busbridge, Ramapuram, Zhang, Gu, Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — arXiv:2303.06296
-- **[SOTA]** Wortsman, Liu, Xiao, Everett, Alemi, Adlam, Co-Reyes, Gur, Kumar, Novak, Pennington, Sohl-Dickstein, Xu, Lee, Gilmer, Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — arXiv:2309.14322
-- **[Foundational]** Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML 2023. — arXiv:2302.05442
-- **[Foundational]** Henry, Dachapally, Pawar, Chen. *Query-Key Normalization for Transformers.* Findings of EMNLP 2020. — arXiv:2010.04245
-- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[SOTA]** Gu, Pagliardini, Song, Jaggi et al. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — arXiv:2410.10781
-- **[Foundational]** Xiong, Yang, He, Zheng, Zheng, Xing, Zhang, Lan, Wang, Liu. *On Layer Normalization in the Transformer Architecture.* ICML 2020. — arXiv:2002.04745
-- **[Theory]** Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — arXiv:2304.09871
-- **[Survey]** Clark, Khandelwal, Levy, Manning. *What Does BERT Look At? An Analysis of BERT's Attention.* BlackboxNLP @ ACL 2019. — arXiv:1906.04341
+- **[Foundational]** Zhai, Likhomanenko, Littwin, Busbridge, Ramapuram, Zhang, Gu, Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[SOTA]** Wortsman, Liu, Xiao, Everett, Alemi, Adlam, Co-Reyes, Gur, Kumar, Novak, Pennington, Sohl-Dickstein, Xu, Lee, Gilmer, Kornblith. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Foundational]** Dehghani et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML 2023. — [arXiv:2302.05442](https://arxiv.org/abs/2302.05442)
+- **[Foundational]** Henry, Dachapally, Pawar, Chen. *Query-Key Normalization for Transformers.* Findings of EMNLP 2020. — [arXiv:2010.04245](https://arxiv.org/abs/2010.04245) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.379)
+- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Gu, Pagliardini, Song, Jaggi et al. *When Attention Sink Emerges in Language Models: An Empirical View.* ICLR 2025. — [arXiv:2410.10781](https://arxiv.org/abs/2410.10781)
+- **[Foundational]** Xiong, Yang, He, Zheng, Zheng, Xing, Zhang, Lan, Wang, Liu. *On Layer Normalization in the Transformer Architecture.* ICML 2020. — [arXiv:2002.04745](https://arxiv.org/abs/2002.04745)
+- **[Theory]** Molybog et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- **[Survey]** Clark, Khandelwal, Levy, Manning. *What Does BERT Look At? An Analysis of BERT's Attention.* BlackboxNLP @ ACL 2019. — [arXiv:1906.04341](https://arxiv.org/abs/1906.04341) — [DOI](https://doi.org/10.18653/v1/w19-4828)
 
 ## 10. Worked Example
 

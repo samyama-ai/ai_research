@@ -4,10 +4,11 @@ title: "Non-Stationary Environment Drift in Agent Benchmarks"
 topic: 05-retrieval-and-agents
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Non-Stationary Environment Drift in Agent Benchmarks
@@ -103,18 +104,18 @@ Two aggravators, not the obstruction itself: rollout variance at the τ-bench sc
 
 ## 9. Key References
 
-- **[Foundational]** Omar Besbes, Yonatan Gur, Assaf Zeevi. *Stochastic Multi-Armed-Bandit Problem with Non-stationary Rewards.* NeurIPS, 2014.
-- **[Foundational]** Angeliki Lazaridou et al. *Mind the Gap: Assessing Temporal Generalization in Neural Language Models.* NeurIPS, 2021. — arXiv:2102.01951
-- **[Foundational]** Adam Liska et al. *StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models.* ICML, 2022. — arXiv:2205.11388
-- **[SOTA]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — arXiv:2307.13854
-- **[SOTA]** Naman Jain et al. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR, 2025. — arXiv:2403.07974
-- **[SOTA]** Shunyu Yao et al. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[SOTA]** Carlos de Chezelles et al. *The BrowserGym Ecosystem for Web Agent Research.* 2024. — arXiv:2412.05467
-- **[Methods]** Sayash Kapoor et al. *AI Agents That Matter.* 2024. — arXiv:2407.01502
-- **[Methods]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
-- **[Methods]** Carlos E. Jimenez et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Survey]** Yuxuan Zhu et al. *Establishing Best Practices for Building Rigorous Agentic Benchmarks.* 2025.
-- **[Context]** Jinsook Lee / Reza Aleithan et al. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. (verify author list before citing)
+- **[Foundational]** Omar Besbes, Yonatan Gur, Assaf Zeevi. *Stochastic Multi-Armed-Bandit Problem with Non-stationary Rewards.* NeurIPS, 2014 — [DOI](https://doi.org/10.13140/rg.2.1.2862.3844)
+- **[Foundational]** Angeliki Lazaridou et al. *Mind the Gap: Assessing Temporal Generalization in Neural Language Models.* NeurIPS, 2021. — [arXiv:2102.01951](https://arxiv.org/abs/2102.01951)
+- **[Foundational]** Adam Liska et al. *StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models.* ICML, 2022. — [arXiv:2205.11388](https://arxiv.org/abs/2205.11388)
+- **[SOTA]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[SOTA]** Naman Jain et al. *LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.* ICLR, 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[SOTA]** Shunyu Yao et al. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[SOTA]** Carlos de Chezelles et al. *The BrowserGym Ecosystem for Web Agent Research.* 2024. — [arXiv:2412.05467](https://arxiv.org/abs/2412.05467)
+- **[Methods]** Sayash Kapoor et al. *AI Agents That Matter.* 2024. — [arXiv:2407.01502](https://arxiv.org/abs/2407.01502)
+- **[Methods]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Methods]** Carlos E. Jimenez et al. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Survey]** Yuxuan Zhu et al. *Establishing Best Practices for Building Rigorous Agentic Benchmarks.* 2025 — [DOI](https://doi.org/10.48448/rpbw-5d41)
+- **[Context]** Jinsook Lee / Reza Aleithan et al. *SWE-Bench+: Enhanced Coding Benchmark for LLMs.* 2024. (verify author list before citing) — [arXiv:2410.06992](https://arxiv.org/abs/2410.06992)
 
 ## 10. Worked Example
 

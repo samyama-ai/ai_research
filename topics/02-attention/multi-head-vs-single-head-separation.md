@@ -4,10 +4,11 @@ title: "Provable Benefit of Multi-Head over Single-Head Attention"
 topic: 02-attention
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Benefit of Multi-Head over Single-Head Attention
@@ -85,6 +86,8 @@ Secondary: the theory lower bounds are for *representation*, the experiments mea
 - Training-dynamics analyses of multi-head softmax attention in in-context regression (Yale/Wharton, Thrampoulidis group at UBC on optimization and generalization of multi-head attention, TMLR 2024).
 - Systems-side head-budget work: GQA, latent-attention KV compression, and per-head sparsity in long-context decoders — these change the effective $H$ for keys/values and are quietly the largest empirical experiment on the question *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Decoder-only transformers, $d = 1024$, 24 layers, ~350M non-embedding parameters, 7B tokens of a fixed public corpus, context $N = 4096$.
@@ -97,19 +100,20 @@ Secondary: the theory lower bounds are for *representation*, the experiments mea
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — arXiv:1905.09418
-- **[SOTA — theory]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — arXiv:2306.02896
-- **[SOTA — theory]** Amsel, Yehudai, Bruna. *On the Benefits of Rank in Attention Layers.* NeurIPS, 2024.
-- **[SOTA — theory]** Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML, 2020. — arXiv:2002.07028
-- **[SOTA — dynamics]** Chen, Sheen, Wang, Yang. *Training Dynamics of Multi-Head Softmax Attention for In-Context Learning: Emergence, Convergence, and Optimality.* COLT, 2024.
-- **[SOTA — dynamics]** Deora, Ghaderi, Hassani, Thrampoulidis. *On the Optimization and Generalization of Multi-Head Attention.* TMLR, 2024.
-- **[Related]** Cui, Ren, He, Tang, Xing. *Superiority of Multi-Head Attention in In-Context Linear Regression.* Preprint, 2024.
-- **[Systems]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — arXiv:2305.13245
-- **[Systems]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* Preprint, 2019. — arXiv:1911.02150
-- **[Variant]** Cordonnier, Loukas, Jaggi. *Multi-Head Attention: Collaborate Instead of Concatenate.* Preprint, 2020. — arXiv:2006.16362
-- **[Survey]** Lin, Wang, Liu, Qiu. *A Survey of Transformers.* AI Open, 2022. — arXiv:2106.04554
+- **[Foundational]** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[SOTA — theory]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[SOTA — theory]** Amsel, Yehudai, Bruna. *On the Benefits of Rank in Attention Layers.* NeurIPS, 2024 — [arXiv:2407.16153](https://arxiv.org/abs/2407.16153)
+- **[SOTA — theory]** Bhojanapalli, Yun, Rawat, Reddi, Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML, 2020. — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- **[SOTA — dynamics]** Chen, Sheen, Wang, Yang. *Training Dynamics of Multi-Head Softmax Attention for In-Context Learning: Emergence, Convergence, and Optimality.* COLT, 2024 — [arXiv:2402.19442](https://arxiv.org/abs/2402.19442)
+- **[SOTA — dynamics]** Deora, Ghaderi, Hassani, Thrampoulidis. *On the Optimization and Generalization of Multi-Head Attention.* TMLR, 2024 — [arXiv:2310.12680](https://arxiv.org/abs/2310.12680)
+- **[Related]** Cui, Ren, He, Tang, Xing. *Superiority of Multi-Head Attention in In-Context Linear Regression.* Preprint, 2024 — [arXiv:2401.17426](https://arxiv.org/abs/2401.17426)
+- **[Systems]** Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP, 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[Systems]** Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* Preprint, 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Variant]** Cordonnier, Loukas, Jaggi. *Multi-Head Attention: Collaborate Instead of Concatenate.* Preprint, 2020. — [arXiv:2006.16362](https://arxiv.org/abs/2006.16362)
+- **[Survey]** Lin, Wang, Liu, Qiu. *A Survey of Transformers.* AI Open, 2022. — [arXiv:2106.04554](https://arxiv.org/abs/2106.04554) — [DOI](https://doi.org/10.1016/j.aiopen.2022.10.001)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

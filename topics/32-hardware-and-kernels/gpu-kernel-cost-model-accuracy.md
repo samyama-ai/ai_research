@@ -4,10 +4,11 @@ title: "Cost Model Accuracy for GPU Kernel Autotuning"
 topic: 32-hardware-and-kernels
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cost Model Accuracy for GPU Kernel Autotuning
@@ -125,20 +126,20 @@ reported with a confidence interval built from Arm 0's session-to-session disper
 
 ## 9. Key References
 
-- **[Foundational]** Tianqi Chen, Lianmin Zheng, Eddie Yan, Ziheng Jiang, Thierry Moreau, Luis Ceze, Carlos Guestrin, Arvind Krishnamurthy. *Learning to Optimize Tensor Programs.* NeurIPS, 2018. — arXiv:1805.08166
-- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — arXiv:1802.04799
-- **[SOTA]** Lianmin Zheng, Chengfan Jia, Minmin Sun, Zhao Wu, Cody Hao Yu, et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — arXiv:2006.06762
+- **[Foundational]** Tianqi Chen, Lianmin Zheng, Eddie Yan, Ziheng Jiang, Thierry Moreau, Luis Ceze, Carlos Guestrin, Arvind Krishnamurthy. *Learning to Optimize Tensor Programs.* NeurIPS, 2018. — [arXiv:1805.08166](https://arxiv.org/abs/1805.08166)
+- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — [arXiv:1802.04799](https://arxiv.org/abs/1802.04799)
+- **[SOTA]** Lianmin Zheng, Chengfan Jia, Minmin Sun, Zhao Wu, Cody Hao Yu, et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — [arXiv:2006.06762](https://arxiv.org/abs/2006.06762)
 - **[SOTA]** Lianmin Zheng, Ruochen Liu, Junru Shao, Tianqi Chen, Joseph E. Gonzalez, Ion Stoica, Ameer Haj-Ali. *TenSet: A Large-scale Program Performance Dataset for Learned Tensor Compilers.* NeurIPS Datasets & Benchmarks, 2021.
-- **[SOTA]** Yi Zhai et al. *TLP: A Deep Learning-based Cost Model for Tensor Program Tuning.* ASPLOS, 2023.
+- **[SOTA]** Yi Zhai et al. *TLP: A Deep Learning-based Cost Model for Tensor Program Tuning.* ASPLOS, 2023 — [DOI](https://doi.org/10.1145/3575693.3575737)
 - **[SOTA]** Hongyu Zhu, Ruofan Wu, Yijia Diao, Shanbin Ke, et al. *ROLLER: Fast and Efficient Tensor Compilation for Deep Learning.* OSDI, 2022.
-- **[SOTA]** Andrew Adams, Karima Ma, Luke Anderson, Riyadh Baghdadi, et al. *Learning to Optimize Halide with Tree Search and Random Programs.* ACM Transactions on Graphics (SIGGRAPH), 2019.
-- **[Measurement]** Charith Mendis, Alex Renda, Saman Amarasinghe, Michael Carbin. *Ithemal: Accurate, Portable and Fast Basic Block Throughput Estimation using Deep Neural Networks.* ICML, 2019. — arXiv:1808.07412
-- **[Measurement]** Yishen Chen, Ajay Brahmakshatriya, Charith Mendis, Alex Renda, et al. *BHive: A Benchmark Suite and Measurement Framework for Validating x86-64 Basic Block Performance Models.* IISWC, 2019.
-- **[Measurement]** Mahmoud Khairy, Zhesheng Shen, Tor M. Aamodt, Timothy G. Rogers. *Accel-Sim: An Extensible Simulation Framework for Validated GPU Modeling.* ISCA, 2020.
-- **[Adjacent]** Sam Kaufman, Phitchaya Mangpo Phothilimthana, Yanqi Zhou, Charith Mendis, Sudip Roy, Amit Sabne, Mike Burrows. *A Learned Performance Model for Tensor Processing Units.* MLSys, 2021. — arXiv:2008.01040
-- **[Adjacent]** Phitchaya Mangpo Phothilimthana et al. *TpuGraphs: A Performance Prediction Dataset on Large Tensor Computational Graphs.* NeurIPS Datasets & Benchmarks, 2023.
-- **[Frontier]** Anne Ouyang, Simon Guo, Simran Arora, Alex L. Zhang, William Hu, Christopher Ré, Azalia Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* 2025. — arXiv:2502.10517
-- **[Survey]** Junru Shao, Xiyou Zhou, Siyuan Feng, Bohan Hou, Ruihang Lai, Hongyi Jin, et al. *Tensor Program Optimization with Probabilistic Programs.* NeurIPS, 2022. (MetaSchedule; contains the clearest statement of the search/model decomposition.)
+- **[SOTA]** Andrew Adams, Karima Ma, Luke Anderson, Riyadh Baghdadi, et al. *Learning to Optimize Halide with Tree Search and Random Programs.* ACM Transactions on Graphics (SIGGRAPH), 2019 — [DOI](https://doi.org/10.1145/3306346.3322967)
+- **[Measurement]** Charith Mendis, Alex Renda, Saman Amarasinghe, Michael Carbin. *Ithemal: Accurate, Portable and Fast Basic Block Throughput Estimation using Deep Neural Networks.* ICML, 2019. — [arXiv:1808.07412](https://arxiv.org/abs/1808.07412)
+- **[Measurement]** Yishen Chen, Ajay Brahmakshatriya, Charith Mendis, Alex Renda, et al. *BHive: A Benchmark Suite and Measurement Framework for Validating x86-64 Basic Block Performance Models.* IISWC, 2019 — [DOI](https://doi.org/10.1109/iiswc47752.2019.9042166)
+- **[Measurement]** Mahmoud Khairy, Zhesheng Shen, Tor M. Aamodt, Timothy G. Rogers. *Accel-Sim: An Extensible Simulation Framework for Validated GPU Modeling.* ISCA, 2020 — [DOI](https://doi.org/10.1109/isca45697.2020.00047)
+- **[Adjacent]** Sam Kaufman, Phitchaya Mangpo Phothilimthana, Yanqi Zhou, Charith Mendis, Sudip Roy, Amit Sabne, Mike Burrows. *A Learned Performance Model for Tensor Processing Units.* MLSys, 2021. — [arXiv:2008.01040](https://arxiv.org/abs/2008.01040)
+- **[Adjacent]** Phitchaya Mangpo Phothilimthana et al. *TpuGraphs: A Performance Prediction Dataset on Large Tensor Computational Graphs.* NeurIPS Datasets & Benchmarks, 2023 — [DOI](https://doi.org/10.52202/075280-3083)
+- **[Frontier]** Anne Ouyang, Simon Guo, Simran Arora, Alex L. Zhang, William Hu, Christopher Ré, Azalia Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* 2025. — [arXiv:2502.10517](https://arxiv.org/abs/2502.10517)
+- **[Survey]** Junru Shao, Xiyou Zhou, Siyuan Feng, Bohan Hou, Ruihang Lai, Hongyi Jin, et al. *Tensor Program Optimization with Probabilistic Programs.* NeurIPS, 2022. (MetaSchedule; contains the clearest statement of the search/model decomposition.) — [DOI](https://doi.org/10.52202/068431-2593)
 
 ## 10. Worked Example
 

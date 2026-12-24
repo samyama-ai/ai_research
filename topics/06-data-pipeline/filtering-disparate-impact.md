@@ -4,10 +4,11 @@ title: "Filtering's Disparate Impact Across Dialects and Groups"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Filtering's Disparate Impact Across Dialects and Groups
@@ -87,6 +88,8 @@ Second obstruction: **the evaluation does not measure what it names.** "Quality 
 - Multilingual curation (CulturaX, HPLT, Common Corpus) is re-examining language ID thresholds after the Kreutzer audit; per-language retention curves are being published *(frontier — verify)*.
 - Reweighting rather than filtering (DoReMi-style group-distributionally-robust domain weights, Xie et al., NeurIPS 2023) is the most plausible mitigation route: keep the document, change its sampling weight. Applied to dialect groups, this is untested.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gallegos et al. (2024) on *Bias and Fairness in Large Language Models: A Survey* ([DOI](https://doi.org/10.1162/coli_a_00524)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One Common Crawl snapshot, ~$3\times10^{11}$ raw tokens. Two 1.4B-parameter decoder models, Chinchilla-optimal $\approx 28$B tokens each, ~$4\times10^3$ A100-hours per run. Total under 10k GPU-hours including a 400M pilot.
@@ -101,17 +104,19 @@ Second obstruction: **the evaluation does not measure what it names.** "Quality 
 
 ## 9. Key References
 
-- **[Foundational]** Jesse Dodge, Maarten Sap, Ana Marasović, William Agnew, Gabriel Ilharco, Dirk Groeneveld, Margaret Mitchell, Matt Gardner. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP 2021. — arXiv:2104.08758
-- **[Foundational]** Su Lin Blodgett, Lisa Green, Brendan O'Connor. *Demographic Dialectal Variation in Social Media: A Case Study of African-American English.* EMNLP 2016. — arXiv:1608.08868
-- **[Foundational]** Maarten Sap, Dallas Card, Saadia Gabriel, Yejin Choi, Noah A. Smith. *The Risk of Racial Bias in Hate Speech Detection.* ACL 2019.
-- **[SOTA]** Suchin Gururangan, Dallas Card, Sarah K. Dreier, Emily K. Gade, Leroy Z. Wang, Zeyu Wang, Luke Zettlemoyer, Noah A. Smith. *Whose Language Counts as High Quality? Measuring Language Ideologies in Text Data Selection.* EMNLP 2022. — arXiv:2201.10474
-- **[SOTA]** Johannes Welbl, Amelia Glaese, Jonathan Uesato, Sumanth Dathathri, John Mellor, Lisa Anne Hendricks, Kirsty Anderson, Pushmeet Kohli, Ben Coppin, Po-Sen Huang. *Challenges in Detoxifying Language Models.* Findings of EMNLP 2021. — arXiv:2109.07445
-- **[SOTA]** Albert Xu, Eshaan Pathak, Eric Wallace, Suchin Gururangan, Maarten Sap, Dan Klein. *Detoxifying Language Models Risks Marginalizing Minority Voices.* NAACL 2021. — arXiv:2104.06390
-- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro von Werra, Thomas Wolf. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks 2024. — arXiv:2406.17557
-- **[SOTA]** Caleb Ziems, William Held, Jingfeng Yang, Jwala Dhamala, Rahul Gupta, Diyi Yang. *Multi-VALUE: A Framework for Cross-Dialectal English NLP.* ACL 2023. — arXiv:2212.08011
-- **[Survey]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022. — arXiv:2103.12028
-- **[Survey]** Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell. *On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?* FAccT 2021.
-- **[Context]** Colin Raffel et al. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR 21(140), 2020. — arXiv:1910.10683
+- **[Foundational]** Jesse Dodge, Maarten Sap, Ana Marasović, William Agnew, Gabriel Ilharco, Dirk Groeneveld, Margaret Mitchell, Matt Gardner. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP 2021. — [arXiv:2104.08758](https://arxiv.org/abs/2104.08758) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.98)
+- **[Foundational]** Su Lin Blodgett, Lisa Green, Brendan O'Connor. *Demographic Dialectal Variation in Social Media: A Case Study of African-American English.* EMNLP 2016. — [arXiv:1608.08868](https://arxiv.org/abs/1608.08868) — [DOI](https://doi.org/10.18653/v1/d16-1120)
+- **[Foundational]** Maarten Sap, Dallas Card, Saadia Gabriel, Yejin Choi, Noah A. Smith. *The Risk of Racial Bias in Hate Speech Detection.* ACL 2019 — [DOI](https://doi.org/10.18653/v1/p19-1163)
+- **[SOTA]** Suchin Gururangan, Dallas Card, Sarah K. Dreier, Emily K. Gade, Leroy Z. Wang, Zeyu Wang, Luke Zettlemoyer, Noah A. Smith. *Whose Language Counts as High Quality? Measuring Language Ideologies in Text Data Selection.* EMNLP 2022. — [arXiv:2201.10474](https://arxiv.org/abs/2201.10474)
+- **[SOTA]** Johannes Welbl, Amelia Glaese, Jonathan Uesato, Sumanth Dathathri, John Mellor, Lisa Anne Hendricks, Kirsty Anderson, Pushmeet Kohli, Ben Coppin, Po-Sen Huang. *Challenges in Detoxifying Language Models.* Findings of EMNLP 2021. — [arXiv:2109.07445](https://arxiv.org/abs/2109.07445) — [DOI](https://doi.org/10.18653/v1/2021.findings-emnlp.210)
+- **[SOTA]** Albert Xu, Eshaan Pathak, Eric Wallace, Suchin Gururangan, Maarten Sap, Dan Klein. *Detoxifying Language Models Risks Marginalizing Minority Voices.* NAACL 2021. — [arXiv:2104.06390](https://arxiv.org/abs/2104.06390)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro von Werra, Thomas Wolf. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks 2024. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** Caleb Ziems, William Held, Jingfeng Yang, Jwala Dhamala, Rahul Gupta, Diyi Yang. *Multi-VALUE: A Framework for Cross-Dialectal English NLP.* ACL 2023. — [arXiv:2212.08011](https://arxiv.org/abs/2212.08011) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.44)
+- **[Survey]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022. — [arXiv:2103.12028](https://arxiv.org/abs/2103.12028) — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[Survey]** Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell. *On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?* FAccT 2021 — [DOI](https://doi.org/10.1145/3442188.3445922)
+- **[Context]** Colin Raffel et al. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer.* JMLR 21(140), 2020. — [arXiv:1910.10683](https://arxiv.org/abs/1910.10683)
+- **[SOTA]** Isabel O. Gallegos, Ryan A. Rossi, et al.. *Bias and Fairness in Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1162/coli_a_00524)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

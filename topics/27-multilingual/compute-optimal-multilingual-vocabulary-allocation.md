@@ -4,10 +4,11 @@ title: "Compute-Optimal Vocabulary Allocation Across Unequal-Resource Languages"
 topic: 27-multilingual
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Vocabulary Allocation Across Unequal-Resource Languages
@@ -97,17 +98,17 @@ The allocation is separately non-identifiable: subwords are shared across langua
 
 ## 9. Key References
 
-- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[SOTA / theory]** Tao, Liu, Zhu, Zhang, Yang, Lin, Kan. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — arXiv:2407.13623
-- **[SOTA / allocation]** Zheng, Dong, Huang, Wang, Chi, Wei, Wang, Ma, Wei. *Allocating Large Vocabulary Capacity for Cross-lingual Language Model Pre-training.* EMNLP 2021. — arXiv:2109.07306
-- **[SOTA / scale]** Liang, Bhosale, Artetxe, Li, Goyal, Mihaylov, Ott, Shleifer, Kalyan, Sridhar, Wang, Zettlemoyer. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP 2023. — arXiv:2301.10472
-- **[Measurement]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — arXiv:2305.15425
-- **[Measurement]** Ahia, Kumar, Gonen, Kasai, Mortensen, Smith, Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023. — arXiv:2305.13707
-- **[Method]** Limisiewicz, Blevins, Gonen, Ahia, Zettlemoyer. *MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling.* ACL 2024. — arXiv:2403.10691
-- **[Ablation]** Ali, Fischer, Chelli, et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — arXiv:2310.08754
-- **[Caution]** Goldman, Kaddour, Schmidt, et al. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL 2024.
-- **[Foundational]** Chung, Garrette, Tan, Riesa. *Improving Multilingual Models with Language-Clustered Vocabularies.* EMNLP 2020.
-- **[Context]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
+- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[SOTA / theory]** Tao, Liu, Zhu, Zhang, Yang, Lin, Kan. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[SOTA / allocation]** Zheng, Dong, Huang, Wang, Chi, Wei, Wang, Ma, Wei. *Allocating Large Vocabulary Capacity for Cross-lingual Language Model Pre-training.* EMNLP 2021. — [arXiv:2109.07306](https://arxiv.org/abs/2109.07306) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.257)
+- **[SOTA / scale]** Liang, Bhosale, Artetxe, Li, Goyal, Mihaylov, Ott, Shleifer, Kalyan, Sridhar, Wang, Zettlemoyer. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP 2023. — [arXiv:2301.10472](https://arxiv.org/abs/2301.10472) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.813)
+- **[Measurement]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Measurement]** Ahia, Kumar, Gonen, Kasai, Mortensen, Smith, Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Method]** Limisiewicz, Blevins, Gonen, Ahia, Zettlemoyer. *MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling.* ACL 2024. — [arXiv:2403.10691](https://arxiv.org/abs/2403.10691) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.804)
+- **[Ablation]** Ali, Fischer, Chelli, et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[Caution]** Goldman, Kaddour, Schmidt, et al. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- **[Foundational]** Chung, Garrette, Tan, Riesa. *Improving Multilingual Models with Language-Clustered Vocabularies.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.367)
+- **[Context]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
 
 ## 10. Worked Example
 

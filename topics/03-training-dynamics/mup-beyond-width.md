@@ -4,10 +4,11 @@ title: "Maximal Update Parametrization Beyond Width"
 topic: 03-training-dynamics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Maximal Update Parametrization Beyond Width
@@ -111,18 +112,18 @@ Three specific obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Greg Yang, Edward J. Hu. *Tensor Programs IV: Feature Learning in Infinite-Width Neural Networks.* ICML, 2021. — arXiv:2011.14522
-- **[Foundational]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — arXiv:2310.02244
-- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
+- **[Foundational]** Greg Yang, Edward J. Hu. *Tensor Programs IV: Feature Learning in Infinite-Width Neural Networks.* ICML, 2021. — [arXiv:2011.14522](https://arxiv.org/abs/2011.14522)
+- **[Foundational]** Greg Yang, Edward J. Hu, Igor Babuschkin, Szymon Sidor, Xiaodong Liu, David Farhi, Nick Ryder, Jakub Pachocki, Weizhu Chen, Jianfeng Gao. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA]** Greg Yang, Dingli Yu, Chen Zhu, Soufiane Hayou. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks.* ICLR, 2024. — [arXiv:2310.02244](https://arxiv.org/abs/2310.02244)
+- **[SOTA]** Katie Everett, Lechao Xiao, Mitchell Wortsman, Alexander A. Alemi, Roman Novak, Peter J. Liu, Izzeddin Gur, Jascha Sohl-Dickstein, Leslie Pack Kaelbling, Jaehoon Lee, Jeffrey Pennington. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
 - **[Theory]** Greg Yang, Etai Littwin. *Tensor Programs IVb: Adaptive Optimization in the ∞-Width Limit.* ICLR, 2023.
-- **[Theory]** Soufiane Hayou, Greg Yang. *Width and Depth Limits Commute in Residual Networks.* ICML, 2023.
+- **[Theory]** Soufiane Hayou, Greg Yang. *Width and Depth Limits Commute in Residual Networks.* ICML, 2023 — [arXiv:2302.00453](https://arxiv.org/abs/2302.00453)
 - **[Mechanism]** Lorenzo Noci, Alexandru Meterez, Thomas Hofmann, Antonio Orvieto. *Why Do Learning Rates Transfer? Reconciling Optimization and Scaling Limits for Deep Learning.* ICML, 2024.
-- **[Empirical]** Mitchell Wortsman et al. *Small-Scale Proxies for Large-Scale Transformer Training Instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Empirical]** Lucas Lingle. *A Large-Scale Exploration of μ-Transfer.* 2024. — arXiv:2404.05728
-- **[Numerics]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-μP: The Unit-Scaled Maximal Update Parametrization.* 2024. — arXiv:2407.17465
-- **[Theory/adjacent]** Blake Bordelon, Cengiz Pehlevan. *Self-Consistent Dynamical Field Theory of Kernel Evolution in Wide Neural Networks.* NeurIPS, 2022.
-- **[Survey]** Blake Bordelon, Alexander Atanasov, Cengiz Pehlevan. *A Dynamical Model of Neural Scaling Laws.* ICML, 2024.
+- **[Empirical]** Mitchell Wortsman et al. *Small-Scale Proxies for Large-Scale Transformer Training Instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Empirical]** Lucas Lingle. *A Large-Scale Exploration of μ-Transfer.* 2024. — [arXiv:2404.05728](https://arxiv.org/abs/2404.05728)
+- **[Numerics]** Charlie Blake, Constantin Eichenberg, Josef Dean, Lukas Balles, Luke Y. Prince, Björn Deiseroth, Andres Felipe Cruz-Salinas, Carlo Luschi, Samuel Weinbach, Douglas Orr. *u-μP: The Unit-Scaled Maximal Update Parametrization.* 2024. — [arXiv:2407.17465](https://arxiv.org/abs/2407.17465)
+- **[Theory/adjacent]** Blake Bordelon, Cengiz Pehlevan. *Self-Consistent Dynamical Field Theory of Kernel Evolution in Wide Neural Networks.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2336)
+- **[Survey]** Blake Bordelon, Alexander Atanasov, Cengiz Pehlevan. *A Dynamical Model of Neural Scaling Laws.* ICML, 2024 — [arXiv:2402.01092](https://arxiv.org/abs/2402.01092)
 
 ## 10. Worked Example
 

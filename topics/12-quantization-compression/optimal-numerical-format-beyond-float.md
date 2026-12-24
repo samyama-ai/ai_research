@@ -4,10 +4,11 @@ title: "Optimal Numerical Format Beyond Floating Point"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Numerical Format Beyond Floating Point
@@ -93,6 +94,8 @@ Second obstruction: **cost of the deciding experiment**. Deciding the training-f
 - **Sub-4-bit native training.** Follow-ons to BitNet and to FP8 training at frontier scale; MXFP4/NVFP4 *training* recipes are the live frontier *(frontier — verify: public, reproduced MXFP4 pretraining at $\ge$70B is not established)*.
 - **Log-domain and hybrid arithmetic.** LNS-style multiplier-free designs remain a niche with strong energy claims and weak accuracy ablations.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does codebook shape matter at all, once block scaling is held fixed?
@@ -111,22 +114,23 @@ Cost: roughly 6 GPU-months on H100-class hardware. This is affordable and has no
 
 ## 9. Key References
 
-- **[Foundational]** J. Max. *Quantizing for minimum distortion.* IRE Transactions on Information Theory, 1960.
-- **[Foundational]** S. P. Lloyd. *Least squares quantization in PCM.* IEEE Transactions on Information Theory, 1982.
-- **[Foundational]** R. M. Gray, D. L. Neuhoff. *Quantization.* IEEE Transactions on Information Theory, 44(6), 1998.
-- **[Foundational]** J. H. Conway, N. J. A. Sloane. *Sphere Packings, Lattices and Groups.* Springer, 3rd ed., 1999.
-- **[Foundational]** P. Micikevicius et al. *Mixed Precision Training.* ICLR 2018 — arXiv:1710.03740
-- **[SOTA]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* 2022 — arXiv:2209.05433
-- **[SOTA]** B. Darvish Rouhani et al. *Microscaling Data Formats for Deep Learning.* 2023 — arXiv:2310.10537
-- **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024 — arXiv:2402.04396
-- **[SOTA]** A. Tseng, Q. Sun, D. Hou, C. De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS 2024 — arXiv:2406.11235
-- **[SOTA]** T. Dettmers, A. Pagnoni, A. Holtzman, L. Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023 — arXiv:2305.14314
-- **[Key empirical]** T. Dettmers, L. Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML 2023 — arXiv:2212.09720
-- **[Key empirical]** T. Kumar et al. *Scaling Laws for Precision.* ICLR 2025 — arXiv:2411.04330
-- **[Key empirical]** M. van Baalen et al. *FP8 versus INT8 for efficient deep learning inference.* 2023 — arXiv:2303.17951
-- **[Alternative format]** J. Gustafson, I. Yonemoto. *Beating Floating Point at its Own Game: Posit Arithmetic.* Supercomputing Frontiers and Innovations, 4(2), 2017.
-- **[Critique]** F. de Dinechin, L. Forget, J.-M. Muller, Y. Uguen. *Posits: the good, the bad and the ugly.* CoNGA 2019.
-- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* In *Low-Power Computer Vision*, Chapman & Hall/CRC, 2022 — arXiv:2103.13630
+- **[Foundational]** J. Max. *Quantizing for minimum distortion.* IRE Transactions on Information Theory, 1960 — [DOI](https://doi.org/10.1109/tit.1960.1057548)
+- **[Foundational]** S. P. Lloyd. *Least squares quantization in PCM.* IEEE Transactions on Information Theory, 1982 — [DOI](https://doi.org/10.1109/tit.1982.1056489)
+- **[Foundational]** R. M. Gray, D. L. Neuhoff. *Quantization.* IEEE Transactions on Information Theory, 44(6), 1998 — [DOI](https://doi.org/10.1109/18.720541)
+- **[Foundational]** J. H. Conway, N. J. A. Sloane. *Sphere Packings, Lattices and Groups.* Springer, 3rd ed., 1999 — [DOI](https://doi.org/10.1007/978-1-4757-6568-7)
+- **[Foundational]** P. Micikevicius et al. *Mixed Precision Training.* ICLR 2018 — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740)
+- **[SOTA]** P. Micikevicius et al. *FP8 Formats for Deep Learning.* 2022 — [arXiv:2209.05433](https://arxiv.org/abs/2209.05433)
+- **[SOTA]** B. Darvish Rouhani et al. *Microscaling Data Formats for Deep Learning.* 2023 — [arXiv:2310.10537](https://arxiv.org/abs/2310.10537)
+- **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024 — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[SOTA]** A. Tseng, Q. Sun, D. Hou, C. De Sa. *QTIP: Quantization with Trellises and Incoherence Processing.* NeurIPS 2024 — [arXiv:2406.11235](https://arxiv.org/abs/2406.11235) — [DOI](https://doi.org/10.52202/079017-1904)
+- **[SOTA]** T. Dettmers, A. Pagnoni, A. Holtzman, L. Zettlemoyer. *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023 — [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) — [DOI](https://doi.org/10.52202/075280-0441)
+- **[Key empirical]** T. Dettmers, L. Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML 2023 — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[Key empirical]** T. Kumar et al. *Scaling Laws for Precision.* ICLR 2025 — [arXiv:2411.04330](https://arxiv.org/abs/2411.04330)
+- **[Key empirical]** M. van Baalen et al. *FP8 versus INT8 for efficient deep learning inference.* 2023 — [arXiv:2303.17951](https://arxiv.org/abs/2303.17951)
+- **[Alternative format]** J. Gustafson, I. Yonemoto. *Beating Floating Point at its Own Game: Posit Arithmetic.* Supercomputing Frontiers and Innovations, 4(2), 2017 — [DOI](https://doi.org/10.14529/jsfi170206)
+- **[Critique]** F. de Dinechin, L. Forget, J.-M. Muller, Y. Uguen. *Posits: the good, the bad and the ugly.* CoNGA 2019 — [DOI](https://doi.org/10.1145/3316279.3316285)
+- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* In *Low-Power Computer Vision*, Chapman & Hall/CRC, 2022 — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

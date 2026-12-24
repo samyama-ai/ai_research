@@ -4,10 +4,11 @@ title: "Measuring Agentic Task Success Beyond Binary Completion"
 topic: 19-evaluation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measuring Agentic Task Success Beyond Binary Completion
@@ -101,6 +102,8 @@ Compute cost is *not* the obstruction here — the rollouts already exist. Annot
 - **Long-horizon time-based scoring** — expressing capability as the human time-length of tasks an agent completes at 50% reliability (METR, 2025) — is the most serious attempt at an external anchor, but it anchors *task difficulty*, not *partial progress within a failed task*.
 - **Item response theory for evals** (tinyBenchmarks, Polo et al., ICML 2024) gives a latent-ability estimate from binary responses; extending IRT to graded responses over agent trajectories is unexplored *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any existing partial-credit metric predict residual human effort better than chance?
@@ -120,17 +123,18 @@ Compute cost is *not* the obstruction here — the rollouts already exist. Annot
 ## 9. Key References
 
 - **[Foundational]** Andrew Y. Ng, Daishi Harada, Stuart Russell. *Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping.* ICML, 1999.
-- **[Foundational]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Foundational]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — arXiv:2307.13854
-- **[SOTA]** Chang Ma, Junlei Zhang, Zhihao Zhu, Cheng Yang, Yujiu Yang, Yaohui Jin, Zhenzhong Lan, Lingpeng Kong, Junxian He. *AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2401.13178
-- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[SOTA]** Tianbao Xie et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — arXiv:2404.07972
-- **[SOTA]** Mingchen Zhuge, Changsheng Zhao, Dylan Ashley, Wenyi Wang, Dmitrii Khizbullin, Yunyang Xiong, Zechun Liu, Ernie Chang, Raghuraman Krishnamoorthi, Yuandong Tian, Yangyang Shi, Vikas Chandra, Jürgen Schmidhuber. *Agent-as-a-Judge: Evaluate Agents with Agents.* 2024. — arXiv:2410.10934
-- **[Survey/Position]** Sayash Kapoor, Benedikt Stroebl, Zachary S. Siegel, Nitya Nadgir, Arvind Narayanan. *AI Agents That Matter.* 2024. — arXiv:2407.01502
-- **[Method]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
-- **[Method]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML, 2024. — arXiv:2402.14992
-- **[Context]** Grégoire Mialon, Clémentine Fourrier, Craig Swift, Thomas Wolf, Yann LeCun, Thomas Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — arXiv:2311.12983
+- **[Foundational]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Foundational]** Shuyan Zhou et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[SOTA]** Chang Ma, Junlei Zhang, Zhihao Zhu, Cheng Yang, Yujiu Yang, Yaohui Jin, Zhenzhong Lan, Lingpeng Kong, Junxian He. *AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2401.13178](https://arxiv.org/abs/2401.13178) — [DOI](https://doi.org/10.52202/079017-2365)
+- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[SOTA]** Tianbao Xie et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) — [DOI](https://doi.org/10.52202/079017-1650)
+- **[SOTA]** Mingchen Zhuge, Changsheng Zhao, Dylan Ashley, Wenyi Wang, Dmitrii Khizbullin, Yunyang Xiong, Zechun Liu, Ernie Chang, Raghuraman Krishnamoorthi, Yuandong Tian, Yangyang Shi, Vikas Chandra, Jürgen Schmidhuber. *Agent-as-a-Judge: Evaluate Agents with Agents.* 2024. — [arXiv:2410.10934](https://arxiv.org/abs/2410.10934)
+- **[Survey/Position]** Sayash Kapoor, Benedikt Stroebl, Zachary S. Siegel, Nitya Nadgir, Arvind Narayanan. *AI Agents That Matter.* 2024. — [arXiv:2407.01502](https://arxiv.org/abs/2407.01502)
+- **[Method]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Method]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, Mikhail Yurochkin. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML, 2024. — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
+- **[Context]** Grégoire Mialon, Clémentine Fourrier, Craig Swift, Thomas Wolf, Yann LeCun, Thomas Scialom. *GAIA: A Benchmark for General AI Assistants.* ICLR, 2024. — [arXiv:2311.12983](https://arxiv.org/abs/2311.12983)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

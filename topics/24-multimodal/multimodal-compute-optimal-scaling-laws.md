@@ -4,10 +4,11 @@ title: "Compute-Optimal Scaling Laws for Multimodal Pretraining"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Scaling Laws for Multimodal Pretraining
@@ -102,6 +103,8 @@ Third: cost. A credible frontier fit needs the largest models to be ~10× above 
 - **Google DeepMind (Zhai, Alabdulmohsin, Beyer)** — shape scaling and encoder/decoder allocation.
 - *(frontier — verify)* Reports that compute-optimal image resolution grows sub-linearly with $C$, i.e. that spending marginal compute on more images beats higher resolution up to ~$10^{23}$ FLOPs. Circulating; no published IsoFLOP surface backs it.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The mixture-invariance IsoFLOP grid.**
@@ -117,19 +120,20 @@ Bootstrap over IsoFLOP fits, 1,000 resamples. If the 95% CI for $\rho$ lies insi
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Henighan, Kaplan, Katz, et al. *Scaling Laws for Autoregressive Generative Modeling.* 2020. — arXiv:2010.14701
-- **[SOTA]** Aghajanyan, Yu, Conneau, et al. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — arXiv:2301.03728
-- **[SOTA]** Cherti, Beaumont, Wightman, et al. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR, 2023. — arXiv:2212.07143
-- **[SOTA]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023. — arXiv:2305.13035
-- **[SOTA]** Shukor, Fini, Turrisi da Costa, Cord, Susskind, El-Nouby. *Scaling Laws for Native Multimodal Models.* 2025. — arXiv:2504.07951
-- **[Empirical]** McKinzie, Gan, Fauconnier, et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV, 2024. — arXiv:2403.09611
-- **[Empirical]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR, 2024.
-- **[Empirical]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024.
-- **[Survey]** Li, Li, Zhang, et al. *Multimodal Foundation Models: From Specialists to General-Purpose Assistants.* 2023. — arXiv:2309.10020
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Henighan, Kaplan, Katz, et al. *Scaling Laws for Autoregressive Generative Modeling.* 2020. — [arXiv:2010.14701](https://arxiv.org/abs/2010.14701)
+- **[SOTA]** Aghajanyan, Yu, Conneau, et al. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — [arXiv:2301.03728](https://arxiv.org/abs/2301.03728)
+- **[SOTA]** Cherti, Beaumont, Wightman, et al. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR, 2023. — [arXiv:2212.07143](https://arxiv.org/abs/2212.07143) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00276)
+- **[SOTA]** Alabdulmohsin, Zhai, Kolesnikov, Beyer. *Getting ViT in Shape: Scaling Laws for Compute-Optimal Model Design.* NeurIPS, 2023. — [arXiv:2305.13035](https://arxiv.org/abs/2305.13035) — [DOI](https://doi.org/10.52202/075280-0722)
+- **[SOTA]** Shukor, Fini, Turrisi da Costa, Cord, Susskind, El-Nouby. *Scaling Laws for Native Multimodal Models.* 2025. — [arXiv:2504.07951](https://arxiv.org/abs/2504.07951) — [DOI](https://doi.org/10.1109/iccv51701.2025.00009)
+- **[Empirical]** McKinzie, Gan, Fauconnier, et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV, 2024. — [arXiv:2403.09611](https://arxiv.org/abs/2403.09611)
+- **[Empirical]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[Empirical]** Muennighoff, Rush, Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Theory]** Bahri, Dyer, Kaplan, Lee, Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024 — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Survey]** Li, Li, Zhang, et al. *Multimodal Foundation Models: From Specialists to General-Purpose Assistants.* 2023. — [arXiv:2309.10020](https://arxiv.org/abs/2309.10020)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Distillation Data Selection Criterion"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation Data Selection Criterion
@@ -99,6 +100,8 @@ Four named obstructions:
 - **Diversity-first submodular selection** as a replacement for pointwise scores (facility-location objectives over teacher-embedding space).
 - **Synthetic-pool curriculum**: since $\mathcal{U}$ is increasingly generated rather than found, selection merges with generation-policy design (Orca-style explanation traces; phi-style curated synthetic corpora). Groups active: DeepMind (GKD line), CMU/Princeton (LESS, DSIR lineage), MIT (datamodels), KAIST (DistiLLM) *(frontier — verify current affiliations)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any published criterion beat random selection when compute, not example count, is held fixed?
@@ -112,24 +115,26 @@ Cost estimate: ~5 arms × 3 seeds × ~700 H100-hours ≈ $10^4$ GPU-hours plus t
 
 ## 9. Key References
 
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Kim, Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — arXiv:1606.07947
-- **[Foundational]** Beyer, Zhai, Royer, Markeeva, Anil, Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[Established negative]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Established]** Cho, Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — arXiv:1910.01348
-- **[SOTA — selection]** Xie, Santurkar, Ma, Liang. *Data Selection for Language Models via Importance Resampling.* NeurIPS, 2023. — arXiv:2302.03169
-- **[SOTA — selection]** Xia, Malladi, Gururangan, Arora, Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML, 2024. — arXiv:2402.04333
-- **[SOTA — on-policy]** Agarwal, Vieillard, Zhou, Stanczyk, Ramos, Geist, Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — arXiv:2306.13649
-- **[SOTA — on-policy]** Gu, Dong, Wei, Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — arXiv:2306.08543
-- **[SOTA — on-policy]** Ko, Kim, Kim, Yun. *DistiLLM: Towards Streamlined Distillation for Large Language Models.* ICML, 2024. — arXiv:2402.03898
-- **[Claimed]** Chen, Li, Yan, Wang, Gunaratna, Yadav, Tang, Srinivasan, Zhou, Huang, Jin. *AlpaGasus: Training a Better Alpaca with Fewer Data.* ICLR, 2024. — arXiv:2307.08701
-- **[Claimed]** Liu, Zeng, He, Jiang, He. *What Makes Good Data for Alignment? A Comprehensive Study of Automatic Data Selection in Instruction Tuning (DEITA).* ICLR, 2024. — arXiv:2312.15685
-- **[Context]** Zhou et al. *LIMA: Less Is More for Alignment.* NeurIPS, 2023. — arXiv:2305.11206
-- **[Method — influence]** Koh, Liang. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — arXiv:1703.04730
-- **[Caution]** Basu, Pope, Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021. — arXiv:2006.14651
-- **[Method]** Ilyas, Park, Engstrom, Leclerc, Madry. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — arXiv:2202.00622
-- **[Survey]** Gou, Yu, Maybank, Tao. *Knowledge Distillation: A Survey.* IJCV, 2021. — arXiv:2006.05525
-- **[Survey]** Xu et al. *A Survey on Knowledge Distillation of Large Language Models.* 2024. — arXiv:2402.13116
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Kim, Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Foundational]** Beyer, Zhai, Royer, Markeeva, Anil, Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[Established negative]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Established]** Cho, Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — [arXiv:1910.01348](https://arxiv.org/abs/1910.01348) — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[SOTA — selection]** Xie, Santurkar, Ma, Liang. *Data Selection for Language Models via Importance Resampling.* NeurIPS, 2023. — [arXiv:2302.03169](https://arxiv.org/abs/2302.03169) — [DOI](https://doi.org/10.52202/075280-1482)
+- **[SOTA — selection]** Xia, Malladi, Gururangan, Arora, Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML, 2024. — [arXiv:2402.04333](https://arxiv.org/abs/2402.04333)
+- **[SOTA — on-policy]** Agarwal, Vieillard, Zhou, Stanczyk, Ramos, Geist, Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[SOTA — on-policy]** Gu, Dong, Wei, Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[SOTA — on-policy]** Ko, Kim, Kim, Yun. *DistiLLM: Towards Streamlined Distillation for Large Language Models.* ICML, 2024. — [arXiv:2402.03898](https://arxiv.org/abs/2402.03898)
+- **[Claimed]** Chen, Li, Yan, Wang, Gunaratna, Yadav, Tang, Srinivasan, Zhou, Huang, Jin. *AlpaGasus: Training a Better Alpaca with Fewer Data.* ICLR, 2024. — [arXiv:2307.08701](https://arxiv.org/abs/2307.08701)
+- **[Claimed]** Liu, Zeng, He, Jiang, He. *What Makes Good Data for Alignment? A Comprehensive Study of Automatic Data Selection in Instruction Tuning (DEITA).* ICLR, 2024. — [arXiv:2312.15685](https://arxiv.org/abs/2312.15685)
+- **[Context]** Zhou et al. *LIMA: Less Is More for Alignment.* NeurIPS, 2023. — [arXiv:2305.11206](https://arxiv.org/abs/2305.11206) — [DOI](https://doi.org/10.52202/075280-2400)
+- **[Method — influence]** Koh, Liang. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[Caution]** Basu, Pope, Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021. — [arXiv:2006.14651](https://arxiv.org/abs/2006.14651)
+- **[Method]** Ilyas, Park, Engstrom, Leclerc, Madry. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[Survey]** Gou, Yu, Maybank, Tao. *Knowledge Distillation: A Survey.* IJCV, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
+- **[Survey]** Xu et al. *A Survey on Knowledge Distillation of Large Language Models.* 2024. — [arXiv:2402.13116](https://arxiv.org/abs/2402.13116)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Causal Faithfulness Metrics for Explanations"
 topic: 20-interpretability
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Causal Faithfulness Metrics for Explanations
@@ -90,6 +91,8 @@ $$\mathrm{IIA}(\phi) = \Pr_{x,x'}\Big[\, f_{\phi^{-1}(\Pi) \leftarrow h(x')}(x) 
 - **CoT faithfulness under RL training** — whether outcome-based RL makes verbalised reasoning less load-bearing; measured by paraphrase, truncation and hint-insertion tests. *(frontier — verify)*
 - **Planted-mechanism benchmarks** — small transformers trained on tasks with a known algorithm, used as ground truth for metric validation. Still small-scale.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Do faithfulness metrics rank explanations correctly when the true mechanism is known?
@@ -104,21 +107,23 @@ $$\mathrm{IIA}(\phi) = \Pr_{x,x'}\Big[\, f_{\phi^{-1}(\Pi) \leftarrow h(x')}(x) 
 
 ## 9. Key References
 
-- **[Foundational]** Adebayo, Gilmer, Muelly, Goodfellow, Hardt, Kim. *Sanity Checks for Saliency Maps.* NeurIPS 2018. — arXiv:1810.03292
-- **[Foundational]** Hooker, Erhan, Kindermans, Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS 2019. — arXiv:1806.10758
-- **[Foundational]** Jacovi, Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL 2020. — arXiv:2004.03685
+- **[Foundational]** Adebayo, Gilmer, Muelly, Goodfellow, Hardt, Kim. *Sanity Checks for Saliency Maps.* NeurIPS 2018. — [arXiv:1810.03292](https://arxiv.org/abs/1810.03292)
+- **[Foundational]** Hooker, Erhan, Kindermans, Kim. *A Benchmark for Interpretability Methods in Deep Neural Networks.* NeurIPS 2019. — [arXiv:1806.10758](https://arxiv.org/abs/1806.10758)
+- **[Foundational]** Jacovi, Goldberg. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL 2020. — [arXiv:2004.03685](https://arxiv.org/abs/2004.03685) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
 - **[Foundational]** Vig, Gehrmann, Belinkov, Qian, Nevo, Singer, Shieber. *Investigating Gender Bias in Language Models Using Causal Mediation Analysis.* NeurIPS 2020.
-- **[SOTA]** Geiger, Lu, Icard, Potts. *Causal Abstractions of Neural Networks.* NeurIPS 2021.
-- **[SOTA]** Geiger, Wu, Potts, Icard, Goodman. *Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations.* CLeaR 2024.
-- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023.
-- **[SOTA]** Zhang, Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR 2024.
-- **[SOTA]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR 2024.
-- **[SOTA]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024.
-- **[Empirical]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS 2023.
-- **[Empirical]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023.
-- **[Benchmark]** DeYoung, Jain, Rajani, Lehman, Xiong, Socher, Wallace. *ERASER: A Benchmark to Evaluate Rationalized NLP Models.* ACL 2020.
+- **[SOTA]** Geiger, Lu, Icard, Potts. *Causal Abstractions of Neural Networks.* NeurIPS 2021 — [arXiv:2106.02997](https://arxiv.org/abs/2106.02997)
+- **[SOTA]** Geiger, Wu, Potts, Icard, Goodman. *Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations.* CLeaR 2024 — [arXiv:2303.02536](https://arxiv.org/abs/2303.02536)
+- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023 — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Zhang, Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR 2024 — [arXiv:2309.16042](https://arxiv.org/abs/2309.16042)
+- **[SOTA]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR 2024 — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[SOTA]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024 — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Empirical]** Turpin, Michael, Perez, Bowman. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Empirical]** Lanham et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023 — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[Benchmark]** DeYoung, Jain, Rajani, Lehman, Xiong, Socher, Wallace. *ERASER: A Benchmark to Evaluate Rationalized NLP Models.* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.408)
 - **[Survey]** Mueller, Geiger, Wiegreffe, et al. *The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpretability.* 2024.
 - **[Survey]** Räuker, Ho, Casper, Hadfield-Menell. *Toward Transparent AI: A Survey on Interpreting the Inner Workings of Neural Networks.* IEEE SaTML 2023.
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

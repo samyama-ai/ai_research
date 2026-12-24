@@ -4,10 +4,11 @@ title: "Credit Assignment for Long Chains of Thought"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Credit Assignment for Long Chains of Thought
@@ -99,6 +100,8 @@ Compounding it: the ground truth does not exist. A step that looks wrong may tri
 - **Monitorability as a constraint**: Baker et al. (OpenAI, arXiv:2503.11926) show that optimising against a CoT monitor drives obfuscated hacking — a direct argument against dense CoT-level rewards.
 - **Long-horizon/agentic RL**, where traces span tool calls and $T > 10^5$; here outcome-only credit visibly degrades and step-level attribution is being revisited.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does per-step credit beat uniform sequence-level credit at matched compute, on long traces?
@@ -114,25 +117,27 @@ Compounding it: the ground truth does not exist. A step that looks wrong may tri
 
 ## 9. Key References
 
-- **[Foundational]** Sutton, R., Precup, D., Singh, S. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999.
-- **[Foundational]** Schulman, J., Moritz, P., Levine, S., Jordan, M., Abbeel, P. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR 2016. — arXiv:1506.02438
-- **[Foundational]** Arjona-Medina, J. et al. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS 2019. — arXiv:1806.07857
-- **[Foundational]** Harutyunyan, A. et al. *Hindsight Credit Assignment.* NeurIPS 2019. — arXiv:1912.02503
-- **[Foundational]** Mesnard, T. et al. *Counterfactual Credit Assignment in Model-Free Reinforcement Learning.* ICML 2021. — arXiv:2011.09464
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
-- **[SOTA]** Yu, Q. et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[SOTA]** Setlur, A., Nagpal, C., Fisch, A., Geng, X., Eisenstein, J., Agarwal, R., Agarwal, A., Berant, J., Kumar, A. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — arXiv:2410.08146
-- **[SOTA]** Kazemnejad, A. et al. *VinePPO: Refining Credit Assignment in RL Training of LLMs.* ICML 2025. — arXiv:2410.01679
-- **[Method]** Lightman, H. et al. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- **[Method]** Uesato, J. et al. *Solving math word problems with process- and outcome-based feedback.* 2022. — arXiv:2211.14275
-- **[Method]** Wang, P. et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL 2024. — arXiv:2312.08935
-- **[Method]** Shao, Z. et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024 (GRPO). — arXiv:2402.03300
-- **[Method]** Ahmadian, A. et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL 2024. — arXiv:2402.14740
-- **[Analysis]** Yue, Y. et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[Analysis]** Zhang, Z. et al. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — arXiv:2501.07301
-- **[Analysis]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[Analysis]** Baker, B. et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* 2025. — arXiv:2503.11926
-- **[Theory]** Laidlaw, C., Russell, S., Dragan, A. *Bridging RL Theory and Practice with the Effective Horizon.* NeurIPS 2023. — arXiv:2304.09853
+- **[Foundational]** Sutton, R., Precup, D., Singh, S. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999 — [DOI](https://doi.org/10.1016/s0004-3702(99)00052-1)
+- **[Foundational]** Schulman, J., Moritz, P., Levine, S., Jordan, M., Abbeel, P. *High-Dimensional Continuous Control Using Generalized Advantage Estimation.* ICLR 2016. — [arXiv:1506.02438](https://arxiv.org/abs/1506.02438)
+- **[Foundational]** Arjona-Medina, J. et al. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS 2019. — [arXiv:1806.07857](https://arxiv.org/abs/1806.07857)
+- **[Foundational]** Harutyunyan, A. et al. *Hindsight Credit Assignment.* NeurIPS 2019. — [arXiv:1912.02503](https://arxiv.org/abs/1912.02503)
+- **[Foundational]** Mesnard, T. et al. *Counterfactual Credit Assignment in Model-Free Reinforcement Learning.* ICML 2021. — [arXiv:2011.09464](https://arxiv.org/abs/2011.09464)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Yu, Q. et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Setlur, A., Nagpal, C., Fisch, A., Geng, X., Eisenstein, J., Agarwal, R., Agarwal, A., Berant, J., Kumar, A. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[SOTA]** Kazemnejad, A. et al. *VinePPO: Refining Credit Assignment in RL Training of LLMs.* ICML 2025. — [arXiv:2410.01679](https://arxiv.org/abs/2410.01679)
+- **[Method]** Lightman, H. et al. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Method]** Uesato, J. et al. *Solving math word problems with process- and outcome-based feedback.* 2022. — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[Method]** Wang, P. et al. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[Method]** Shao, Z. et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024 (GRPO). — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[Method]** Ahmadian, A. et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740)
+- **[Analysis]** Yue, Y. et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Analysis]** Zhang, Z. et al. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — [arXiv:2501.07301](https://arxiv.org/abs/2501.07301) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.547)
+- **[Analysis]** Gao, L., Schulman, J., Hilton, J. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Analysis]** Baker, B. et al. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[Theory]** Laidlaw, C., Russell, S., Dragan, A. *Bridging RL Theory and Practice with the Effective Horizon.* NeurIPS 2023. — [arXiv:2304.09853](https://arxiv.org/abs/2304.09853)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

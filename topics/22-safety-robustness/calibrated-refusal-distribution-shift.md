@@ -4,10 +4,11 @@ title: "Calibrated Refusal Under Distribution Shift"
 topic: 22-safety-robustness
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibrated Refusal Under Distribution Shift
@@ -87,6 +88,8 @@ The specific obstruction is **non-identifiability of the label under shift, comp
 - Refusal-direction and representation-level analysis of why refusal fails off-distribution *(frontier — verify)*; several 2024–2025 preprints report a low-dimensional refusal direction in residual space, with ablations of varying quality.
 - Frontier-lab robustness work (Anthropic, OpenAI, GDM) reports jailbreak-resistance metrics in system cards; per-coverage selective-risk certificates are not reported by any lab as of this writing.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)); and Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a selector calibrated in-distribution hold its selective-risk target under a graded shift, and does any method beat a fixed-threshold control?
@@ -98,25 +101,27 @@ The specific obstruction is **non-identifiability of the label under shift, comp
 
 ## 9. Key References
 
-- **[Foundational]** C. K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970.
+- **[Foundational]** C. K. Chow. *On Optimum Recognition Error and Reject Tradeoff.* IEEE Transactions on Information Theory, 1970 — [DOI](https://doi.org/10.1109/tit.1970.1054406)
 - **[Foundational]** R. El-Yaniv, Y. Wiener. *On the Foundations of Noise-free Selective Classification.* JMLR, 2010.
-- **[Foundational]** Y. Geifman, R. El-Yaniv. *Selective Classification for Deep Neural Networks.* NeurIPS, 2017. — arXiv:1705.08500
-- **[Foundational]** V. Vovk, A. Gammerman, G. Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[SOTA — theory]** R. J. Tibshirani, R. Foygel Barber, E. Candès, A. Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — arXiv:1904.06019
-- **[SOTA — theory]** R. Foygel Barber, E. Candès, A. Ramdas, R. J. Tibshirani. *Conformal Prediction Beyond Exchangeability.* Annals of Statistics, 2023. — arXiv:2202.13415
-- **[SOTA — theory]** I. Gibbs, E. Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — arXiv:2106.00170
-- **[SOTA — empirical]** A. Kamath, R. Jia, P. Liang. *Selective Question Answering under Domain Shift.* ACL, 2020. — arXiv:2006.09462
-- **[SOTA — empirical]** S. Farquhar, J. Kossen, L. Kuhn, Y. Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature, 2024.
-- **[SOTA — empirical]** L. Kuhn, Y. Gal, S. Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — arXiv:2302.09664
-- **[Evidence]** Y. Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Evidence]** S. Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Evidence]** A. Wei, N. Haghtalab, J. Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS, 2023. — arXiv:2307.02483
-- **[Evidence]** A. Zou, Z. Wang, N. Carlini, M. Nasr, J. Z. Kolter, M. Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — arXiv:2307.15043
-- **[Benchmark]** P. Röttger, H. R. Kirk, B. Vidgen, G. Attanasio, F. Bianchi, D. Hovy. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models.* NAACL, 2024. — arXiv:2308.01263
-- **[Benchmark]** J. Cui, W.-L. Chiang, I. Stoica, C.-J. Hsieh. *OR-Bench: An Over-Refusal Benchmark for Large Language Models.* 2024. — arXiv:2405.20947
-- **[Benchmark]** M. Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — arXiv:2402.04249
-- **[Survey]** A. N. Angelopoulos, S. Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — arXiv:2107.07511
-- **[Survey]** F. Brahman et al. *The Art of Saying No: Contextual Noncompliance in Language Models.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2407.12043
+- **[Foundational]** Y. Geifman, R. El-Yaniv. *Selective Classification for Deep Neural Networks.* NeurIPS, 2017. — [arXiv:1705.08500](https://arxiv.org/abs/1705.08500)
+- **[Foundational]** V. Vovk, A. Gammerman, G. Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[SOTA — theory]** R. J. Tibshirani, R. Foygel Barber, E. Candès, A. Ramdas. *Conformal Prediction Under Covariate Shift.* NeurIPS, 2019. — [arXiv:1904.06019](https://arxiv.org/abs/1904.06019)
+- **[SOTA — theory]** R. Foygel Barber, E. Candès, A. Ramdas, R. J. Tibshirani. *Conformal Prediction Beyond Exchangeability.* Annals of Statistics, 2023. — [arXiv:2202.13415](https://arxiv.org/abs/2202.13415) — [DOI](https://doi.org/10.1214/23-aos2276)
+- **[SOTA — theory]** I. Gibbs, E. Candès. *Adaptive Conformal Inference Under Distribution Shift.* NeurIPS, 2021. — [arXiv:2106.00170](https://arxiv.org/abs/2106.00170)
+- **[SOTA — empirical]** A. Kamath, R. Jia, P. Liang. *Selective Question Answering under Domain Shift.* ACL, 2020. — [arXiv:2006.09462](https://arxiv.org/abs/2006.09462) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.503)
+- **[SOTA — empirical]** S. Farquhar, J. Kossen, L. Kuhn, Y. Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[SOTA — empirical]** L. Kuhn, Y. Gal, S. Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — [arXiv:2302.09664](https://arxiv.org/abs/2302.09664)
+- **[Evidence]** Y. Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Evidence]** S. Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Evidence]** A. Wei, N. Haghtalab, J. Steinhardt. *Jailbroken: How Does LLM Safety Training Fail?* NeurIPS, 2023. — [arXiv:2307.02483](https://arxiv.org/abs/2307.02483) — [DOI](https://doi.org/10.52202/075280-3508)
+- **[Evidence]** A. Zou, Z. Wang, N. Carlini, M. Nasr, J. Z. Kolter, M. Fredrikson. *Universal and Transferable Adversarial Attacks on Aligned Language Models.* 2023. — [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
+- **[Benchmark]** P. Röttger, H. R. Kirk, B. Vidgen, G. Attanasio, F. Bianchi, D. Hovy. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models.* NAACL, 2024. — [arXiv:2308.01263](https://arxiv.org/abs/2308.01263)
+- **[Benchmark]** J. Cui, W.-L. Chiang, I. Stoica, C.-J. Hsieh. *OR-Bench: An Over-Refusal Benchmark for Large Language Models.* 2024. — [arXiv:2405.20947](https://arxiv.org/abs/2405.20947)
+- **[Benchmark]** M. Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML, 2024. — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- **[Survey]** A. N. Angelopoulos, S. Bates. *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification.* 2021. — [arXiv:2107.07511](https://arxiv.org/abs/2107.07511)
+- **[Survey]** F. Brahman et al. *The Art of Saying No: Contextual Noncompliance in Language Models.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2407.12043](https://arxiv.org/abs/2407.12043)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
 
 ## 10. Worked Example
 

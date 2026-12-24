@@ -4,10 +4,11 @@ title: "Impact Regularization Without Task Degradation"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Impact Regularization Without Task Degradation
@@ -113,21 +114,21 @@ $\mathcal{R}(x\mid s)$ being discounted reachability of $x$ from $s$. *Measured 
 
 ## 9. Key References
 
-- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — arXiv:1606.06565
-- **[Foundational]** Armstrong, Levinstein. *Low Impact Artificial Intelligences.* 2017. — arXiv:1705.10720
-- **[Foundational]** Krakovna, Orseau, Kumar, Martic, Legg. *Penalizing Side Effects using Stepwise Relative Reachability.* AI Safety Workshop (IJCAI), 2019. — arXiv:1806.01186
-- **[SOTA]** Turner, Hadfield-Menell, Tadepalli. *Conservative Agency via Attainable Utility Preservation.* AIES, 2020. — arXiv:1902.09725
-- **[SOTA]** Turner, Ratzlaff, Tadepalli. *Avoiding Side Effects in Complex Environments.* NeurIPS, 2020. — arXiv:2006.06547
-- **[SOTA]** Krakovna, Orseau, Ngo, Martic, Legg. *Avoiding Side Effects By Considering Future Tasks.* NeurIPS, 2020. — arXiv:2010.07877
-- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Empirical]** Bai et al. *Training a Helpful and Harmless Assistant with RLHF.* Anthropic, 2022. — arXiv:2204.05862
-- **[Empirical]** Kirk, Mediratta, Nalmpantis, Luketina, Grefenstette, Riedel, Rocktäschel. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — arXiv:2310.06452
-- **[Theory]** Turner, Smith, Shah, Critch, Tadepalli. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — arXiv:1912.01683
-- **[Benchmark]** Wainwright, Eckersley. *SafeLife 1.0: Exploring Side Effects in Complex Environments.* SafeAI Workshop (AAAI), 2020. — arXiv:1912.01217
-- **[Benchmark]** Leike, Martic, Krakovna, Ortega, Everitt, Lefrancq, Orseau, Legg. *AI Safety Gridworlds.* 2017. — arXiv:1711.09883
-- **[Related]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing?* NeurIPS, 2023. — arXiv:2301.04213
-- **[Survey]** Ji et al. *AI Alignment: A Comprehensive Survey.* 2023. — arXiv:2310.19852
+- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — [arXiv:1606.06565](https://arxiv.org/abs/1606.06565) — [DOI](https://doi.org/10.4230/lipics.concur.2020.3)
+- **[Foundational]** Armstrong, Levinstein. *Low Impact Artificial Intelligences.* 2017. — [arXiv:1705.10720](https://arxiv.org/abs/1705.10720)
+- **[Foundational]** Krakovna, Orseau, Kumar, Martic, Legg. *Penalizing Side Effects using Stepwise Relative Reachability.* AI Safety Workshop (IJCAI), 2019. — [arXiv:1806.01186](https://arxiv.org/abs/1806.01186)
+- **[SOTA]** Turner, Hadfield-Menell, Tadepalli. *Conservative Agency via Attainable Utility Preservation.* AIES, 2020. — [arXiv:1902.09725](https://arxiv.org/abs/1902.09725) — [DOI](https://doi.org/10.1145/3375627.3375851)
+- **[SOTA]** Turner, Ratzlaff, Tadepalli. *Avoiding Side Effects in Complex Environments.* NeurIPS, 2020. — [arXiv:2006.06547](https://arxiv.org/abs/2006.06547)
+- **[SOTA]** Krakovna, Orseau, Ngo, Martic, Legg. *Avoiding Side Effects By Considering Future Tasks.* NeurIPS, 2020. — [arXiv:2010.07877](https://arxiv.org/abs/2010.07877)
+- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Empirical]** Bai et al. *Training a Helpful and Harmless Assistant with RLHF.* Anthropic, 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[Empirical]** Kirk, Mediratta, Nalmpantis, Luketina, Grefenstette, Riedel, Rocktäschel. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Theory]** Turner, Smith, Shah, Critch, Tadepalli. *Optimal Policies Tend to Seek Power.* NeurIPS, 2021. — [arXiv:1912.01683](https://arxiv.org/abs/1912.01683)
+- **[Benchmark]** Wainwright, Eckersley. *SafeLife 1.0: Exploring Side Effects in Complex Environments.* SafeAI Workshop (AAAI), 2020. — [arXiv:1912.01217](https://arxiv.org/abs/1912.01217)
+- **[Benchmark]** Leike, Martic, Krakovna, Ortega, Everitt, Lefrancq, Orseau, Legg. *AI Safety Gridworlds.* 2017. — [arXiv:1711.09883](https://arxiv.org/abs/1711.09883)
+- **[Related]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing?* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Survey]** Ji et al. *AI Alignment: A Comprehensive Survey.* 2023. — [arXiv:2310.19852](https://arxiv.org/abs/2310.19852)
 
 ## 10. Worked Example
 

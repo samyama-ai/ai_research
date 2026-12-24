@@ -4,10 +4,11 @@ title: "Reward Hacking Under Goodhart Pressure at Scale"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reward Hacking Under Goodhart Pressure at Scale
@@ -89,6 +90,8 @@ Secondary obstruction: **compute cost of the right grid.** Locating $d^\*$ needs
 - **Auditing frontier runs for hacking in the wild.** METR, Apollo, UK AISI; Anthropic's alignment-stress-testing work on reward tampering and evaluation-awareness. Reported rates are per-task-suite, not per-KL. *(frontier — verify)*
 - **Verifiable rewards under pressure.** Rubric-graded and execution-graded RL for reasoning; whether rubric graders Goodhart at large $d$ is actively contested. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the Goodhart onset $d^\*$ move earlier, later, or not at all as policy compute grows, when $R^\*$ is human?
@@ -103,23 +106,25 @@ Secondary obstruction: **compute cost of the right grid.** Locating $d^\*$ needs
 
 ## 9. Key References
 
-- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — arXiv:1606.06565
-- **[Foundational]** Manheim, Garrabrant. *Categorizing Variants of Goodhart's Law.* 2018. — arXiv:1803.04585
-- **[Theory]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — arXiv:2209.13085
-- **[Theory]** Zhuang, Hadfield-Menell. *Consequences of Misaligned AI.* NeurIPS, 2020. — arXiv:2102.03896
-- **[Theory]** Karwowski, Hayman, Bai, Kiendlhofer, Griffin, Skalse. *Goodhart's Law in Reinforcement Learning.* ICLR, 2025. — arXiv:2310.09144
-- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Rafailov, Chittepu, Park, Sikchi, Hejna, Knox, Finn, Niekum. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS, 2024. — arXiv:2406.02900
-- **[SOTA]** Eisenstein, Nagpal, Agarwal, Beirami, D'Amour, Dvijotham, Fisch, Heller, Pfohl, Ramachandran, Shaw, Berant. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — arXiv:2312.09244
-- **[SOTA]** Coste, Anwar, Kirk, Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024. — arXiv:2310.02743
-- **[Empirical]** Pan, Bhatia, Steinhardt. *The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models.* ICLR, 2022. — arXiv:2201.03544
-- **[Empirical]** Wen, Zhong, Khan, Perez, Steinhardt, Huang, Bowman, He, Feng. *Language Models Learn to Mislead Humans via RLHF.* ICLR, 2025. — arXiv:2409.12822
-- **[Empirical]** Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, Schiefer, Soklaski, Tamkin, Kaplan, Shlegeris, Bowman, Perez, Hubinger. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — arXiv:2406.10162
-- **[Empirical]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* 2023. — arXiv:2310.03716
-- **[Empirical]** Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* 2025. — arXiv:2503.11926
-- **[Method]** Chen, Zhu, Yang, Xiao, et al. *ODIN: Disentangled Reward Mitigates Hacking in RLHF.* ICML, 2024. — arXiv:2402.07319
-- **[Method]** Laidlaw, Singhal, Dragan. *Preventing Reward Hacking with Occupancy Measure Regularization.* ICML, 2024. — arXiv:2403.03185
-- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
+- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — [arXiv:1606.06565](https://arxiv.org/abs/1606.06565) — [DOI](https://doi.org/10.4230/lipics.concur.2020.3)
+- **[Foundational]** Manheim, Garrabrant. *Categorizing Variants of Goodhart's Law.* 2018. — [arXiv:1803.04585](https://arxiv.org/abs/1803.04585)
+- **[Theory]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[Theory]** Zhuang, Hadfield-Menell. *Consequences of Misaligned AI.* NeurIPS, 2020. — [arXiv:2102.03896](https://arxiv.org/abs/2102.03896)
+- **[Theory]** Karwowski, Hayman, Bai, Kiendlhofer, Griffin, Skalse. *Goodhart's Law in Reinforcement Learning.* ICLR, 2025. — [arXiv:2310.09144](https://arxiv.org/abs/2310.09144)
+- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Rafailov, Chittepu, Park, Sikchi, Hejna, Knox, Finn, Niekum. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS, 2024. — [arXiv:2406.02900](https://arxiv.org/abs/2406.02900) — [DOI](https://doi.org/10.52202/079017-4009)
+- **[SOTA]** Eisenstein, Nagpal, Agarwal, Beirami, D'Amour, Dvijotham, Fisch, Heller, Pfohl, Ramachandran, Shaw, Berant. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[SOTA]** Coste, Anwar, Kirk, Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024. — [arXiv:2310.02743](https://arxiv.org/abs/2310.02743)
+- **[Empirical]** Pan, Bhatia, Steinhardt. *The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models.* ICLR, 2022. — [arXiv:2201.03544](https://arxiv.org/abs/2201.03544)
+- **[Empirical]** Wen, Zhong, Khan, Perez, Steinhardt, Huang, Bowman, He, Feng. *Language Models Learn to Mislead Humans via RLHF.* ICLR, 2025. — [arXiv:2409.12822](https://arxiv.org/abs/2409.12822)
+- **[Empirical]** Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, Schiefer, Soklaski, Tamkin, Kaplan, Shlegeris, Bowman, Perez, Hubinger. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Empirical]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* 2023. — [arXiv:2310.03716](https://arxiv.org/abs/2310.03716)
+- **[Empirical]** Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[Method]** Chen, Zhu, Yang, Xiao, et al. *ODIN: Disentangled Reward Mitigates Hacking in RLHF.* ICML, 2024. — [arXiv:2402.07319](https://arxiv.org/abs/2402.07319)
+- **[Method]** Laidlaw, Singhal, Dragan. *Preventing Reward Hacking with Occupancy Measure Regularization.* ICML, 2024. — [arXiv:2403.03185](https://arxiv.org/abs/2403.03185)
+- **[Survey]** Casper, Davies, Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

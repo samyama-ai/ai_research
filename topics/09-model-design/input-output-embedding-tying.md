@@ -4,10 +4,11 @@ title: "Weight Tying Between Input and Output Embeddings"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Weight Tying Between Input and Output Embeddings
@@ -89,6 +90,8 @@ Assumptions the tying argument rests on, and their status:
 - **Small-model regime.** On-device model families (1–4B, large vocabulary) keep tying for memory, and the interesting open question has shifted to whether quantizing an untied head recovers the memory while keeping the loss advantage *(frontier — verify)*.
 - **Geometry.** Continued work on anisotropy and the "stolen probabilities" norm effect, with tying named as one cause but not isolated as such.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Pan et al. (2024) on *Unifying Large Language Models and Knowledge Graphs: A Roadmap* ([DOI](https://doi.org/10.1109/tkde.2024.3352100)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four decoder LMs at $N \in \{300\text{M}, 1\text{B}\}$ non-embedding parameters, crossed with $V \in \{32\text{k}, 256\text{k}\}$, each trained on $D = 100$B tokens of one fixed corpus, one fixed tokenizer per $V$. Eight configurations $\times$ two arms = 16 runs; roughly 300–600 A100-days total.
@@ -101,18 +104,20 @@ Assumptions the tying argument rests on, and their status:
 
 ## 9. Key References
 
-- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL, 2017. — arXiv:1608.05859
-- **[Foundational]** Hakan Inan, Khashayar Khosravi, Richard Socher. *Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling.* ICLR, 2017. — arXiv:1611.01462
-- **[Foundational]** Ashish Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[SOTA]** Hyung Won Chung, Thibault Fevry, Henry Tsai, Melvin Johnson, Sebastian Ruder. *Rethinking Embedding Coupling in Pre-trained Language Models.* ICLR, 2021.
-- **[Theory]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — arXiv:1711.03953
-- **[Theory]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR, 2019.
+- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL, 2017. — [arXiv:1608.05859](https://arxiv.org/abs/1608.05859) — [DOI](https://doi.org/10.18653/v1/e17-2025)
+- **[Foundational]** Hakan Inan, Khashayar Khosravi, Richard Socher. *Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling.* ICLR, 2017. — [arXiv:1611.01462](https://arxiv.org/abs/1611.01462)
+- **[Foundational]** Ashish Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[SOTA]** Hyung Won Chung, Thibault Fevry, Henry Tsai, Melvin Johnson, Sebastian Ruder. *Rethinking Embedding Coupling in Pre-trained Language Models.* ICLR, 2021 — [arXiv:2010.12821](https://arxiv.org/abs/2010.12821)
+- **[Theory]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — [arXiv:1711.03953](https://arxiv.org/abs/1711.03953)
+- **[Theory]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR, 2019 — [arXiv:1907.12009](https://arxiv.org/abs/1907.12009)
 - **[Empirical]** David Demeter, Gregory Kimmel, Doug Downey. *Stolen Probabilities: The Effects of Norms on Language Model Word Prediction.* ACL, 2020.
-- **[Related]** Zhenzhong Lan, Mingda Chen, Sebastian Goodman, Kevin Gimpel, Piyush Sharma, Radu Soricut. *ALBERT: A Lite BERT for Self-Supervised Learning of Language Representations.* ICLR, 2020. — arXiv:1909.11942
-- **[Related]** Alexei Baevski, Michael Auli. *Adaptive Input Representations for Neural Language Modeling.* ICLR, 2019. — arXiv:1809.10853
-- **[Related]** Greg Yang, Edward J. Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[Related]** Chaofan Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024.
-- **[Related]** Hugo Touvron et al. *LLaMA: Open and Efficient Foundation Language Models.* 2023. — arXiv:2302.13971 (unties, without ablation)
+- **[Related]** Zhenzhong Lan, Mingda Chen, Sebastian Goodman, Kevin Gimpel, Piyush Sharma, Radu Soricut. *ALBERT: A Lite BERT for Self-Supervised Learning of Language Representations.* ICLR, 2020. — [arXiv:1909.11942](https://arxiv.org/abs/1909.11942)
+- **[Related]** Alexei Baevski, Michael Auli. *Adaptive Input Representations for Neural Language Modeling.* ICLR, 2019. — [arXiv:1809.10853](https://arxiv.org/abs/1809.10853)
+- **[Related]** Greg Yang, Edward J. Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Related]** Chaofan Tao et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3626)
+- **[Related]** Hugo Touvron et al. *LLaMA: Open and Efficient Foundation Language Models.* 2023. — [arXiv:2302.13971](https://arxiv.org/abs/2302.13971) (unties, without ablation)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Shirui Pan, Linhao Luo, et al.. *Unifying Large Language Models and Knowledge Graphs: A Roadmap.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3352100)
 
 ## 10. Worked Example
 

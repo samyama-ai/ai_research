@@ -4,10 +4,11 @@ title: "Developmental Interpretability of Training Phase Changes"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Developmental Interpretability of Training Phase Changes
@@ -97,6 +98,8 @@ Compute is a secondary cost, not the binding constraint: $\hat\lambda$ at one ch
 - **Grokking / phase-transition theory** (academic groups incl. MIT, Northeastern, Tel Aviv) — quantization and multi-task-decomposition accounts of why capability curves look discrete (Michaud et al., NeurIPS 2023).
 - Emerging *(frontier — verify)*: negative-control benchmarks for developmental detectors, and per-datapoint loss-trajectory clustering as a cheaper alternative to LLC.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any developmental detector have a false-positive rate below 20% on a run with no structural change?
@@ -114,19 +117,21 @@ Compute is a secondary cost, not the binding constraint: $\hat\lambda$ at one ch
 
 ## 9. Key References
 
-- **[Foundational]** Sumio Watanabe. *Algebraic Geometry and Statistical Learning Theory.* Cambridge University Press, 2009.
-- **[Foundational]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[Foundational]** Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR 2023. — arXiv:2301.05217
-- **[Foundational]** Alethea Power, Yuri Burda, Harri Edwards, Igor Babuschkin, Vedant Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* 2022. — arXiv:2201.02177
-- **[SOTA]** Edmund Lau, Zach Furman, George Wang, Daniel Murfet, Susan Wei. *The Local Learning Coefficient: A Singularity-Aware Complexity Measure.* 2023. — arXiv:2308.12108
-- **[SOTA]** Jesse Hoogland, George Wang, Matthew Farrugia-Roberts, Liam Carroll, Susan Wei, Daniel Murfet. *The Developmental Landscape of In-Context Learning.* 2024. — arXiv:2402.02364
-- **[SOTA]** George Wang, Jesse Hoogland, Stan van Wingerden, Zach Furman, Daniel Murfet. *Differentiation and Specialization of Attention Heads via the Refined Local Learning Coefficient.* ICLR 2025. — arXiv:2410.02984
-- **[SOTA]** Zhongtian Chen, Edmund Lau, Jake Mendel, Susan Wei, Daniel Murfet. *Dynamical versus Bayesian Phase Transitions in a Toy Model of Superposition.* 2023. — arXiv:2310.06301
-- **[SOTA]** Curt Tigges, Michael Hanna, Qinan Yu, Stella Biderman. *LLM Circuit Analyses Are Consistent Across Training and Scale.* NeurIPS 2024. — arXiv:2407.10827
-- **[Empirical]** Angelica Chen, Ravid Shwartz-Ziv, Kyunghyun Cho, Matthew L. Leavitt, Naomi Saphra. *Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs.* ICLR 2024. — arXiv:2309.07311
-- **[Empirical]** Stella Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — arXiv:2304.01373
-- **[Counterpoint]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — arXiv:2304.15004
-- **[Survey]** Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023. — arXiv:2303.13506
+- **[Foundational]** Sumio Watanabe. *Algebraic Geometry and Statistical Learning Theory.* Cambridge University Press, 2009 — [DOI](https://doi.org/10.1017/cbo9780511800474)
+- **[Foundational]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Foundational]** Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR 2023. — [arXiv:2301.05217](https://arxiv.org/abs/2301.05217)
+- **[Foundational]** Alethea Power, Yuri Burda, Harri Edwards, Igor Babuschkin, Vedant Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* 2022. — [arXiv:2201.02177](https://arxiv.org/abs/2201.02177)
+- **[SOTA]** Edmund Lau, Zach Furman, George Wang, Daniel Murfet, Susan Wei. *The Local Learning Coefficient: A Singularity-Aware Complexity Measure.* 2023. — [arXiv:2308.12108](https://arxiv.org/abs/2308.12108)
+- **[SOTA]** Jesse Hoogland, George Wang, Matthew Farrugia-Roberts, Liam Carroll, Susan Wei, Daniel Murfet. *The Developmental Landscape of In-Context Learning.* 2024. — [arXiv:2402.02364](https://arxiv.org/abs/2402.02364)
+- **[SOTA]** George Wang, Jesse Hoogland, Stan van Wingerden, Zach Furman, Daniel Murfet. *Differentiation and Specialization of Attention Heads via the Refined Local Learning Coefficient.* ICLR 2025. — [arXiv:2410.02984](https://arxiv.org/abs/2410.02984)
+- **[SOTA]** Zhongtian Chen, Edmund Lau, Jake Mendel, Susan Wei, Daniel Murfet. *Dynamical versus Bayesian Phase Transitions in a Toy Model of Superposition.* 2023. — [arXiv:2310.06301](https://arxiv.org/abs/2310.06301)
+- **[SOTA]** Curt Tigges, Michael Hanna, Qinan Yu, Stella Biderman. *LLM Circuit Analyses Are Consistent Across Training and Scale.* NeurIPS 2024. — [arXiv:2407.10827](https://arxiv.org/abs/2407.10827) — [DOI](https://doi.org/10.52202/079017-1287)
+- **[Empirical]** Angelica Chen, Ravid Shwartz-Ziv, Kyunghyun Cho, Matthew L. Leavitt, Naomi Saphra. *Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs.* ICLR 2024. — [arXiv:2309.07311](https://arxiv.org/abs/2309.07311)
+- **[Empirical]** Stella Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Counterpoint]** Rylan Schaeffer, Brando Miranda, Sanmi Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Survey]** Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

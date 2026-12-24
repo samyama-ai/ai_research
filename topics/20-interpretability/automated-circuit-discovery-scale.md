@@ -4,10 +4,11 @@ title: "Automated Circuit Discovery at Frontier Scale"
 topic: 20-interpretability
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automated Circuit Discovery at Frontier Scale
@@ -94,6 +95,8 @@ a first-order estimate of the true ablation effect $\Delta_e = m(M) - m(M_{E\set
 - **Apollo Research / Goodfire** — parameter-space decomposition as an alternative to activation-space circuits, aiming at ablation-free identifiability *(frontier — verify)*.
 - **EleutherAI / open replication efforts** — reproducing attribution-graph pipelines on open weights (Gemma-2, Llama-3.1) *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does attribution-based circuit discovery survive an ablation-distribution shift at scale?
@@ -110,18 +113,19 @@ where $\mathcal{D}'$ is a *different* counterfactual family (e.g. corrupt the su
 ## 9. Key References
 
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, 2021.
-- **[Foundational]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — arXiv:2211.00593
-- **[Foundational]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — arXiv:2304.14997
-- **[SOTA]** Syed, Rager, Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* BlackboxNLP @ EMNLP 2024. — arXiv:2310.10348
-- **[SOTA]** Hanna, Pezzelle, Belinkov. *Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms.* COLM 2024.
-- **[SOTA]** Bhaskar, Wettig, Friedman, Chen. *Finding Transformer Circuits with Edge Pruning.* NeurIPS 2024.
-- **[SOTA]** Marks, Rager, Michaud, Belinkov, Bau, Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* ICLR 2025. — arXiv:2403.19647
-- **[SOTA]** Dunefsky, Chlenski, Nanda. *Transcoders Find Interpretable LLM Feature Circuits.* NeurIPS 2024. — arXiv:2406.11944
+- **[Foundational]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[Foundational]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Syed, Rager, Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* BlackboxNLP @ EMNLP 2024. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[SOTA]** Hanna, Pezzelle, Belinkov. *Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms.* COLM 2024 — [arXiv:2403.17806](https://arxiv.org/abs/2403.17806)
+- **[SOTA]** Bhaskar, Wettig, Friedman, Chen. *Finding Transformer Circuits with Edge Pruning.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-0587)
+- **[SOTA]** Marks, Rager, Michaud, Belinkov, Bau, Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* ICLR 2025. — [arXiv:2403.19647](https://arxiv.org/abs/2403.19647)
+- **[SOTA]** Dunefsky, Chlenski, Nanda. *Transcoders Find Interpretable LLM Feature Circuits.* NeurIPS 2024. — [arXiv:2406.11944](https://arxiv.org/abs/2406.11944) — [DOI](https://doi.org/10.52202/079017-0768)
 - **[SOTA]** Ameisen, Lindsey, Pearce, et al. *Circuit Tracing: Revealing Computational Graphs in Language Models.* Transformer Circuits Thread, 2025.
 - **[SOTA]** Lindsey, Gurnee, Ameisen, et al. *On the Biology of a Large Language Model.* Transformer Circuits Thread, 2025.
-- **[Critique]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024.
-- **[Benchmark]** Mueller et al. *MIB: A Mechanistic Interpretability Benchmark.* ICML 2025.
-- **[Survey]** Heimersheim, Nanda. *How to Use and Interpret Activation Patching.* 2024. — arXiv:2404.15255
+- **[Critique]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024 — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Benchmark]** Mueller et al. *MIB: A Mechanistic Interpretability Benchmark.* ICML 2025 — [arXiv:2504.13151](https://arxiv.org/abs/2504.13151)
+- **[Survey]** Heimersheim, Nanda. *How to Use and Interpret Activation Patching.* 2024. — [arXiv:2404.15255](https://arxiv.org/abs/2404.15255)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

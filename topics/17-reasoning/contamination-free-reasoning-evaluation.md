@@ -4,10 +4,11 @@ title: "Contamination-Free Measurement of Reasoning Gains"
 topic: 17-reasoning
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contamination-Free Measurement of Reasoning Gains
@@ -117,16 +118,16 @@ Add the moving target: benchmark-driven data curation means contamination need n
 
 ## 9. Key References
 
-- **[Foundational]** Sara Magar, Roy Schwartz. *Data Contamination: From Memorization to Exploitation.* ACL 2022.
-- **[Foundational]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[SOTA]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — arXiv:2405.00332
-- **[SOTA]** Jasper Dekoninck, Mark Niklas Müller, Martin Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS 2024.
-- **[SOTA]** Iman Mirzadeh, Keivan Alizadeh, Hooman Shahrokhi, Oncel Tuzel, Samy Bengio, Mehrdad Farajtabar. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR 2025. — arXiv:2410.05229
-- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — arXiv:2406.19314
-- **[SOTA]** Naman Jain, King Han, Alex Gu, Wen-Ding Li, Fanjia Yan, Tianjun Zhang, Sida Wang, Armando Solar-Lezama, Koushik Sen, Ion Stoica. *LiveCodeBench: Holistic and Contamination-Free Evaluation of Large Language Models for Code.* ICLR 2025.
-- **[Negative result]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024.
-- **[Empirical]** Simone Balloccu, Patrícia Schmidtová, Mateusz Lango, Ondřej Dušek. *Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs.* EACL 2024.
-- **[Survey]** Cheng Xu, Shuhao Guan, Derek Greene, M-Tahar Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
+- **[Foundational]** Sara Magar, Roy Schwartz. *Data Contamination: From Memorization to Exploitation.* ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-short.18)
+- **[Foundational]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Jasper Dekoninck, Mark Niklas Müller, Martin Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS 2024 — [arXiv:2405.16281](https://arxiv.org/abs/2405.16281)
+- **[SOTA]** Iman Mirzadeh, Keivan Alizadeh, Hooman Shahrokhi, Oncel Tuzel, Samy Bengio, Mehrdad Farajtabar. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR 2025. — [arXiv:2410.05229](https://arxiv.org/abs/2410.05229)
+- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[SOTA]** Naman Jain, King Han, Alex Gu, Wen-Ding Li, Fanjia Yan, Tianjun Zhang, Sida Wang, Armando Solar-Lezama, Koushik Sen, Ion Stoica. *LiveCodeBench: Holistic and Contamination-Free Evaluation of Large Language Models for Code.* ICLR 2025 — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[Negative result]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024 — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Empirical]** Simone Balloccu, Patrícia Schmidtová, Mateusz Lango, Ondřej Dušek. *Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs.* EACL 2024 — [arXiv:2402.03927](https://arxiv.org/abs/2402.03927)
+- **[Survey]** Cheng Xu, Shuhao Guan, Derek Greene, M-Tahar Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
 
 ## 10. Worked Example
 

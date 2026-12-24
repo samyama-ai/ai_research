@@ -4,10 +4,11 @@ title: "Optimal Chunked Prefill Chunk Size"
 topic: 11-inference-and-serving
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Chunked Prefill Chunk Size
@@ -96,6 +97,8 @@ Secondary: **absent ground truth for output length.** The optimal chunk admissio
 - **Simulation-driven configuration search** (Vidur and successors) to replace physical sweeps.
 - **SLO-aware adaptive scheduling** *(frontier — verify)*: schedulers that shrink $C$ when decode SLO headroom is thin and grow it when the queue is prefill-dominated. Present in production serving stacks; not, to our knowledge, ablated in a peer-reviewed head-to-head against best-fixed-$C$.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-3.1-8B on 1×H100-80GB and Llama-3.1-70B (TP=4) on 4×H100. Two traces: (a) ShareGPT-like chat, median prompt $\approx 250$ tokens; (b) long-context RAG, prompts sampled log-uniformly in $[4\mathrm{k}, 64\mathrm{k}]$. Sweep $C \in \{256, 512, 1024, 2048, 4096, 8192, 16384\}$. Run each cell at 8 arrival rates spanning 40–110% of saturation, 20 min each. $\approx 900$ GPU-hours.
@@ -109,15 +112,16 @@ holds in every cell — then $C$ is a nuisance parameter and tuning it is not wo
 ## 9. Key References
 
 - **[Foundational]** Gyeong-In Yu, Joo Seong Jeong, Geon-Woo Kim, Soojeong Kim, Byung-Gon Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI, 2022.
-- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Foundational]** Amey Agrawal, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Ramachandran Ramjee. *SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills.* 2023. — arXiv:2308.16369
-- **[SOTA]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — arXiv:2403.02310
+- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Foundational]** Amey Agrawal, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Ramachandran Ramjee. *SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills.* 2023. — [arXiv:2308.16369](https://arxiv.org/abs/2308.16369)
+- **[SOTA]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav S. Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI, 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
 - **[SOTA]** Aditya K. Kamath, Ramya Prabhu, Jayashree Mohan, Simon Peter, Ramachandran Ramjee, Ashish Panwar. *POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference.* ASPLOS, 2025.
-- **[Contrast]** Yinmin Zhong, Shengyu Liu, Junda Chen, Jianbo Hu, Yibo Zhu, Xuanzhe Liu, Xin Jin, Hao Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024. — arXiv:2401.09670
-- **[Contrast]** Pratyush Patel, Esha Choukse, Chaojie Zhang, Aashaka Shah, Íñigo Goiri, Saeed Maleki, Ricardo Bianchini. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — arXiv:2311.18677
-- **[Systems]** Connor Holmes et al. *DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference.* 2024. — arXiv:2401.08671
-- **[Methods]** Amey Agrawal, Nitin Kedia, Anmol Agarwal, Jayashree Mohan, Nipun Kwatra, Souvik Kundu, Ramachandran Ramjee, Alexey Tumanov. *Etalon / Metron: Holistic Performance Evaluation Framework for LLM Inference Systems.* 2024. — arXiv:2407.07000
-- **[Methods]** Amey Agrawal et al. *Vidur: A Large-Scale Simulation Framework for LLM Inference.* MLSys, 2024. — arXiv:2405.05465
+- **[Contrast]** Yinmin Zhong, Shengyu Liu, Junda Chen, Jianbo Hu, Yibo Zhu, Xuanzhe Liu, Xin Jin, Hao Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI, 2024. — [arXiv:2401.09670](https://arxiv.org/abs/2401.09670)
+- **[Contrast]** Pratyush Patel, Esha Choukse, Chaojie Zhang, Aashaka Shah, Íñigo Goiri, Saeed Maleki, Ricardo Bianchini. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* ISCA, 2024. — [arXiv:2311.18677](https://arxiv.org/abs/2311.18677)
+- **[Systems]** Connor Holmes et al. *DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference.* 2024. — [arXiv:2401.08671](https://arxiv.org/abs/2401.08671)
+- **[Methods]** Amey Agrawal, Nitin Kedia, Anmol Agarwal, Jayashree Mohan, Nipun Kwatra, Souvik Kundu, Ramachandran Ramjee, Alexey Tumanov. *Etalon / Metron: Holistic Performance Evaluation Framework for LLM Inference Systems.* 2024. — [arXiv:2407.07000](https://arxiv.org/abs/2407.07000)
+- **[Methods]** Amey Agrawal et al. *Vidur: A Large-Scale Simulation Framework for LLM Inference.* MLSys, 2024. — [arXiv:2405.05465](https://arxiv.org/abs/2405.05465)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
 
 ## 10. Worked Example
 

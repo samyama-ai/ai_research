@@ -4,10 +4,11 @@ title: "Adapter Robustness to Distribution Shift"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adapter Robustness to Distribution Shift
@@ -109,17 +110,17 @@ Non-identifiability: PEFT differs from FFT along at least four axes simultaneous
 
 ## 9. Key References
 
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — arXiv:1902.00751
-- **[Foundational]** Kumar, Raghunathan, Jones, Ma, Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — arXiv:2202.10054
-- **[SOTA]** Wortsman, Ilharco, Kim, Li, Kornblith, Roelofs, Gontijo-Lopes, Hajishirzi, Farhadi, Namkoong, Schmidt. *Robust Fine-Tuning of Zero-Shot Models.* CVPR, 2022. — arXiv:2109.01903
-- **[SOTA]** Lee, Chen, Tajwar, Kumar, Yao, Liang, Finn. *Surgical Fine-Tuning Improves Adaptation to Distribution Shifts.* ICLR, 2023. — arXiv:2210.11466
-- **[Measurement]** Taori, Dave, Shankar, Carlini, Recht, Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — arXiv:2007.00644
-- **[Measurement]** Miller, Taori, Raghunathan, Sagawa, Koh, Shankar, Liang, Carmon, Schmidt. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — arXiv:2107.04649
-- **[Benchmark]** Koh et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts.* ICML, 2021. — arXiv:2012.07421
-- **[Empirical]** Biderman, Ortiz, Portes, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR, 2024.
-- **[Analysis]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024.
-- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024.
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Houlsby, Giurgiu, Jastrzebski, Morrone, de Laroussilhe, Gesmundo, Attariyan, Gelly. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Kumar, Raghunathan, Jones, Ma, Liang. *Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution.* ICLR, 2022. — [arXiv:2202.10054](https://arxiv.org/abs/2202.10054)
+- **[SOTA]** Wortsman, Ilharco, Kim, Li, Kornblith, Roelofs, Gontijo-Lopes, Hajishirzi, Farhadi, Namkoong, Schmidt. *Robust Fine-Tuning of Zero-Shot Models.* CVPR, 2022. — [arXiv:2109.01903](https://arxiv.org/abs/2109.01903) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00780)
+- **[SOTA]** Lee, Chen, Tajwar, Kumar, Yao, Liang, Finn. *Surgical Fine-Tuning Improves Adaptation to Distribution Shifts.* ICLR, 2023. — [arXiv:2210.11466](https://arxiv.org/abs/2210.11466)
+- **[Measurement]** Taori, Dave, Shankar, Carlini, Recht, Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — [arXiv:2007.00644](https://arxiv.org/abs/2007.00644)
+- **[Measurement]** Miller, Taori, Raghunathan, Sagawa, Koh, Shankar, Liang, Carmon, Schmidt. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — [arXiv:2107.04649](https://arxiv.org/abs/2107.04649)
+- **[Benchmark]** Koh et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts.* ICML, 2021. — [arXiv:2012.07421](https://arxiv.org/abs/2012.07421)
+- **[Empirical]** Biderman, Ortiz, Portes, Paul, Greengard, Jennings, King, Havens, Chiley, Frankle, Blakeney, Cunningham. *LoRA Learns Less and Forgets Less.* TMLR, 2024 — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Analysis]** Shuttleworth, Andreas, Torralba, Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024 — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Survey]** Han, Gao, Liu, Zhang, Zhang. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024 — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
 
 ## 10. Worked Example
 

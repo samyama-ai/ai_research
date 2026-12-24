@@ -4,10 +4,11 @@ title: "Agentic Environment Synthesis for Tool-Use Training"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Agentic Environment Synthesis for Tool-Use Training
@@ -96,6 +97,8 @@ The specific obstruction is **absent ground truth in the verifier, compounded by
 - Open-ended/UED transplanted to LLM agents — descendants of POET and OMNI-EPIC (Faldor et al., 2024), where an LLM proposes environments and a code interpreter runs them *(frontier — verify)*.
 - Reliability-first evaluation — Sierra's τ-bench and τ²-bench line, pushing pass^k as the reported statistic.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Debenedetti et al. (2024) on *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents* ([DOI](https://doi.org/10.52202/079017-2636)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does synthetic environment count buy held-out tool-use skill, once verifier quality is controlled?
@@ -108,19 +111,21 @@ The specific obstruction is **absent ground truth in the verifier, compounded by
 
 ## 9. Key References
 
-- **[Foundational]** Yuchen Lin et al. — see instead: Yao, Shunyu; Zhao, Jeffrey; Yu, Dian; Du, Nan; Shafran, Izhak; Narasimhan, Karthik; Cao, Yuan. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — arXiv:2210.03629
-- **[Foundational]** Dennis, Michael; Jaques, Natasha; Vinitsky, Eugene; Bayen, Alexandre; Russell, Stuart; Critch, Andrew; Levine, Sergey. *Emergent Complexity and Zero-shot Transfer via Unsupervised Environment Design.* NeurIPS, 2020. — arXiv:2012.02096
-- **[Foundational]** Wang, Rui; Lehman, Joel; Clune, Jeff; Stanley, Kenneth O. *Paired Open-Ended Trailblazer (POET).* 2019. — arXiv:1901.01753
-- **[SOTA]** Liu, Zuxin; Hoang, Thai; Zhang, Jianguo; et al. *APIGen: Automated Pipeline for Generating Verifiable and Diverse Function-Calling Datasets.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.18518
-- **[SOTA]** Qin, Yujia; Liang, Shihao; Ye, Yining; et al. *ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs.* ICLR, 2024. — arXiv:2307.16789
-- **[SOTA]** Liu, Weiwen; Huang, Xu; Zeng, Xingshan; et al. *ToolACE: Winning the Points of LLM Function Calling.* 2024. — arXiv:2409.00920
-- **[Benchmark]** Trivedi, Harsh; Khot, Tushar; Hartmann, Mareike; et al. *AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents.* ACL, 2024.
-- **[Benchmark]** Yao, Shunyu; Shinn, Noah; Razavi, Pedram; Narasimhan, Karthik. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[Benchmark]** Zhou, Shuyan; Xu, Frank F.; Zhu, Hao; et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — arXiv:2307.13854
-- **[Benchmark]** Xie, Tianbao; Zhang, Danyang; Chen, Jixuan; et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — arXiv:2404.07972
-- **[Method]** Mitra, Arindam; Del Corro, Luciano; Zheng, Guoqing; et al. *AgentInstruct: Toward Generative Teaching with Agentic Flows.* 2024. — arXiv:2407.03502
-- **[Method]** Wang, Yizhong; Kordi, Yeganeh; Mishra, Swaroop; et al. *Self-Instruct: Aligning Language Models with Self-Generated Instructions.* ACL, 2023. — arXiv:2212.10560
-- **[Survey]** Xi, Zhiheng; Chen, Wenxiang; Guo, Xin; et al. *The Rise and Potential of Large Language Model Based Agents: A Survey.* 2023. — arXiv:2309.07864
+- **[Foundational]** Yuchen Lin et al. — see instead: Yao, Shunyu; Zhao, Jeffrey; Yu, Dian; Du, Nan; Shafran, Izhak; Narasimhan, Karthik; Cao, Yuan. *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR, 2023. — [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- **[Foundational]** Dennis, Michael; Jaques, Natasha; Vinitsky, Eugene; Bayen, Alexandre; Russell, Stuart; Critch, Andrew; Levine, Sergey. *Emergent Complexity and Zero-shot Transfer via Unsupervised Environment Design.* NeurIPS, 2020. — [arXiv:2012.02096](https://arxiv.org/abs/2012.02096)
+- **[Foundational]** Wang, Rui; Lehman, Joel; Clune, Jeff; Stanley, Kenneth O. *Paired Open-Ended Trailblazer (POET).* 2019. — [arXiv:1901.01753](https://arxiv.org/abs/1901.01753)
+- **[SOTA]** Liu, Zuxin; Hoang, Thai; Zhang, Jianguo; et al. *APIGen: Automated Pipeline for Generating Verifiable and Diverse Function-Calling Datasets.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.18518](https://arxiv.org/abs/2406.18518) — [DOI](https://doi.org/10.52202/079017-1725)
+- **[SOTA]** Qin, Yujia; Liang, Shihao; Ye, Yining; et al. *ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs.* ICLR, 2024. — [arXiv:2307.16789](https://arxiv.org/abs/2307.16789)
+- **[SOTA]** Liu, Weiwen; Huang, Xu; Zeng, Xingshan; et al. *ToolACE: Winning the Points of LLM Function Calling.* 2024. — [arXiv:2409.00920](https://arxiv.org/abs/2409.00920)
+- **[Benchmark]** Trivedi, Harsh; Khot, Tushar; Hartmann, Mareike; et al. *AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.850)
+- **[Benchmark]** Yao, Shunyu; Shinn, Noah; Razavi, Pedram; Narasimhan, Karthik. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Benchmark]** Zhou, Shuyan; Xu, Frank F.; Zhu, Hao; et al. *WebArena: A Realistic Web Environment for Building Autonomous Agents.* ICLR, 2024. — [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+- **[Benchmark]** Xie, Tianbao; Zhang, Danyang; Chen, Jixuan; et al. *OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.* NeurIPS, 2024. — [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) — [DOI](https://doi.org/10.52202/079017-1650)
+- **[Method]** Mitra, Arindam; Del Corro, Luciano; Zheng, Guoqing; et al. *AgentInstruct: Toward Generative Teaching with Agentic Flows.* 2024. — [arXiv:2407.03502](https://arxiv.org/abs/2407.03502)
+- **[Method]** Wang, Yizhong; Kordi, Yeganeh; Mishra, Swaroop; et al. *Self-Instruct: Aligning Language Models with Self-Generated Instructions.* ACL, 2023. — [arXiv:2212.10560](https://arxiv.org/abs/2212.10560)
+- **[Survey]** Xi, Zhiheng; Chen, Wenxiang; Guo, Xin; et al. *The Rise and Potential of Large Language Model Based Agents: A Survey.* 2023. — [arXiv:2309.07864](https://arxiv.org/abs/2309.07864) — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Edoardo Debenedetti, Jie Zhang, et al.. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* 2024. — [DOI](https://doi.org/10.52202/079017-2636)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Certified Robustness Under Semantic Transformations"
 topic: 22-safety-robustness
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Certified Robustness Under Semantic Transformations
@@ -90,6 +91,8 @@ Second obstruction: **the radius budget is arithmetically tiny relative to the p
 - **Certification for generative and VLM pipelines** — semantic invariance of captions/answers rather than labels; largely position papers so far, with no accepted certified metric. *(frontier — verify)*
 - **Survey anchor:** Li et al., *SoK: Certified Robustness for Deep Neural Networks*, IEEE S&P 2023.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Vassilev (2025) on *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations* ([DOI](https://doi.org/10.6028/nist.ai.100-2e2025)); and Qi et al. (2024) on *Visual Adversarial Examples Jailbreak Aligned Large Language Models* ([DOI](https://doi.org/10.1609/aaai.v38i19.30150)).
+
 ## 8. Concrete Next Experiment
 
 **Audit the interpolation-error constant.**
@@ -101,17 +104,19 @@ Second obstruction: **the radius budget is arithmetically tiny relative to the p
 
 ## 9. Key References
 
-- **[Foundational]** Jeremy Cohen, Elan Rosenfeld, J. Zico Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — arXiv:1902.02918
-- **[Foundational]** Mislav Balunović, Maximilian Baader, Gagandeep Singh, Timon Gehr, Martin Vechev. *Certifying Geometric Robustness of Neural Networks.* NeurIPS, 2019.
-- **[Foundational]** Gagandeep Singh, Timon Gehr, Markus Püschel, Martin Vechev. *An Abstract Domain for Certifying Neural Networks.* POPL, 2019.
-- **[SOTA]** Linyi Li, Maurice Weber, Xiaojun Xu, Luka Rimanic, Bhavya Kailkhura, Tao Xie, Ce Zhang, Bo Li. *TSS: Transformation-Specific Smoothing for Robustness Certification.* ACM CCS, 2021. — arXiv:2002.12398
-- **[SOTA]** Marc Fischer, Maximilian Baader, Martin Vechev. *Certified Defense to Image Transformations via Randomized Smoothing.* NeurIPS, 2020.
-- **[SOTA]** Zhongkai Hao, Chengyang Ying, Yinpeng Dong, Hang Su, Jian Song, Jun Zhu. *GSmooth: Certified Robustness against Semantic Transformations via Generalized Randomized Smoothing.* ICML, 2022.
-- **[SOTA]** Motasem Alfarra, Adel Bibi, Naeemullah Khan, Philip H. S. Torr, Bernard Ghanem. *DeformRS: Certifying Input Deformations with Randomized Smoothing.* AAAI, 2022.
-- **[SOTA]** Nicholas Carlini, Florian Tramèr, Krishnamurthy Dvijotham, Leslie Rice, Mingjie Sun, J. Zico Kolter. *(Certified!!) Adversarial Robustness for Free!* ICLR, 2023.
-- **[Context]** Logan Engstrom, Brandon Tran, Dimitris Tsipras, Ludwig Schmidt, Aleksander Mądry. *Exploring the Landscape of Spatial Robustness.* ICML, 2019.
-- **[Context]** Jeet Mohapatra, Tsui-Wei Weng, Pin-Yu Chen, Sijia Liu, Luca Daniel. *Towards Verifying Robustness of Neural Networks Against A Family of Semantic Perturbations.* CVPR, 2020.
-- **[Survey]** Linyi Li, Tao Xie, Bo Li. *SoK: Certified Robustness for Deep Neural Networks.* IEEE Symposium on Security and Privacy, 2023.
+- **[Foundational]** Jeremy Cohen, Elan Rosenfeld, J. Zico Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — [arXiv:1902.02918](https://arxiv.org/abs/1902.02918)
+- **[Foundational]** Mislav Balunović, Maximilian Baader, Gagandeep Singh, Timon Gehr, Martin Vechev. *Certifying Geometric Robustness of Neural Networks.* NeurIPS, 2019 — [DOI](https://doi.org/10.3929/ethz-b-000395340)
+- **[Foundational]** Gagandeep Singh, Timon Gehr, Markus Püschel, Martin Vechev. *An Abstract Domain for Certifying Neural Networks.* POPL, 2019 — [DOI](https://doi.org/10.1145/3290354)
+- **[SOTA]** Linyi Li, Maurice Weber, Xiaojun Xu, Luka Rimanic, Bhavya Kailkhura, Tao Xie, Ce Zhang, Bo Li. *TSS: Transformation-Specific Smoothing for Robustness Certification.* ACM CCS, 2021. — [arXiv:2002.12398](https://arxiv.org/abs/2002.12398) — [DOI](https://doi.org/10.1145/3460120.3485258)
+- **[SOTA]** Marc Fischer, Maximilian Baader, Martin Vechev. *Certified Defense to Image Transformations via Randomized Smoothing.* NeurIPS, 2020 — [DOI](https://doi.org/10.3929/ethz-b-000465427)
+- **[SOTA]** Zhongkai Hao, Chengyang Ying, Yinpeng Dong, Hang Su, Jian Song, Jun Zhu. *GSmooth: Certified Robustness against Semantic Transformations via Generalized Randomized Smoothing.* ICML, 2022 — [arXiv:2206.04310](https://arxiv.org/abs/2206.04310)
+- **[SOTA]** Motasem Alfarra, Adel Bibi, Naeemullah Khan, Philip H. S. Torr, Bernard Ghanem. *DeformRS: Certifying Input Deformations with Randomized Smoothing.* AAAI, 2022 — [DOI](https://doi.org/10.1609/aaai.v36i6.20546)
+- **[SOTA]** Nicholas Carlini, Florian Tramèr, Krishnamurthy Dvijotham, Leslie Rice, Mingjie Sun, J. Zico Kolter. *(Certified!!) Adversarial Robustness for Free!* ICLR, 2023 — [arXiv:2206.10550](https://arxiv.org/abs/2206.10550)
+- **[Context]** Logan Engstrom, Brandon Tran, Dimitris Tsipras, Ludwig Schmidt, Aleksander Mądry. *Exploring the Landscape of Spatial Robustness.* ICML, 2019 — [arXiv:1712.02779](https://arxiv.org/abs/1712.02779)
+- **[Context]** Jeet Mohapatra, Tsui-Wei Weng, Pin-Yu Chen, Sijia Liu, Luca Daniel. *Towards Verifying Robustness of Neural Networks Against A Family of Semantic Perturbations.* CVPR, 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.00032)
+- **[Survey]** Linyi Li, Tao Xie, Bo Li. *SoK: Certified Robustness for Deep Neural Networks.* IEEE Symposium on Security and Privacy, 2023 — [DOI](https://doi.org/10.1109/sp46215.2023.10179303)
+- **[SOTA]** Apostol Vassilev. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations.* 2025. — [DOI](https://doi.org/10.6028/nist.ai.100-2e2025)
+- **[SOTA]** Xiangyu Qi, Kaixuan Huang, et al.. *Visual Adversarial Examples Jailbreak Aligned Large Language Models.* 2024. — [DOI](https://doi.org/10.1609/aaai.v38i19.30150)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Embedding Dimensionality Lower Bounds for Retrieval Tasks"
 topic: 05-retrieval-and-agents
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Embedding Dimensionality Lower Bounds for Retrieval Tasks
@@ -109,17 +110,17 @@ If $\rho(k)$ is roughly constant across the four $k$ values (say within 2×), th
 
 ## 9. Key References
 
-- **[Foundational]** N. Alon, P. Frankl, V. Rödl. *Geometrical realization of set systems and probabilistic communication complexity.* FOCS, 1985.
-- **[Foundational]** J. Forster. *A linear lower bound on the unbounded error probabilistic communication complexity.* Journal of Computer and System Sciences, 2002 (conf. CCC 2001).
-- **[Foundational]** S. Ben-David, N. Eiron, H. U. Simon. *Limitations of learning via embeddings in Euclidean half spaces.* Journal of Machine Learning Research, 2002.
-- **[Foundational]** W. B. Johnson, J. Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984.
-- **[Theory SOTA]** K. G. Larsen, J. Nelson. *Optimality of the Johnson–Lindenstrauss Lemma.* FOCS, 2017. — arXiv:1609.02094
-- **[Theory SOTA]** N. Alon, S. Moran, A. Yehudayoff. *Sign rank versus VC dimension.* COLT, 2016. — arXiv:1503.07648
-- **[SOTA]** O. Weller, M. Boratko, I. Naim, J. Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — arXiv:2508.21038
-- **[SOTA]** A. Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — arXiv:2205.13147
-- **[SOTA]** O. Khattab, M. Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — arXiv:2004.12832
-- **[Survey]** N. Thakur, N. Reimers, A. Rücklé, A. Srivastava, I. Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Survey]** N. Muennighoff, N. Tazi, L. Magne, N. Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
+- **[Foundational]** N. Alon, P. Frankl, V. Rödl. *Geometrical realization of set systems and probabilistic communication complexity.* FOCS, 1985 — [DOI](https://doi.org/10.1109/sfcs.1985.30)
+- **[Foundational]** J. Forster. *A linear lower bound on the unbounded error probabilistic communication complexity.* Journal of Computer and System Sciences, 2002 (conf. CCC 2001) — [DOI](https://doi.org/10.1016/s0022-0000(02)00019-3)
+- **[Foundational]** S. Ben-David, N. Eiron, H. U. Simon. *Limitations of learning via embeddings in Euclidean half spaces.* Journal of Machine Learning Research, 2002 — [DOI](https://doi.org/10.1007/3-540-44581-1_25)
+- **[Foundational]** W. B. Johnson, J. Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984 — [DOI](https://doi.org/10.1090/conm/026/737400)
+- **[Theory SOTA]** K. G. Larsen, J. Nelson. *Optimality of the Johnson–Lindenstrauss Lemma.* FOCS, 2017. — [arXiv:1609.02094](https://arxiv.org/abs/1609.02094) — [DOI](https://doi.org/10.1109/focs.2017.64)
+- **[Theory SOTA]** N. Alon, S. Moran, A. Yehudayoff. *Sign rank versus VC dimension.* COLT, 2016. — [arXiv:1503.07648](https://arxiv.org/abs/1503.07648)
+- **[SOTA]** O. Weller, M. Boratko, I. Naim, J. Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[SOTA]** A. Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — [arXiv:2205.13147](https://arxiv.org/abs/2205.13147) — [DOI](https://doi.org/10.52202/068431-2192)
+- **[SOTA]** O. Khattab, M. Zaharia. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* SIGIR, 2020. — [arXiv:2004.12832](https://arxiv.org/abs/2004.12832)
+- **[Survey]** N. Thakur, N. Reimers, A. Rücklé, A. Srivastava, I. Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Survey]** N. Muennighoff, N. Tazi, L. Magne, N. Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
 
 ## 10. Worked Example
 

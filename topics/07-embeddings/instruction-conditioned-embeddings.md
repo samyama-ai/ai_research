@@ -4,10 +4,11 @@ title: "Instruction Conditioning versus Task-Specific Embedding Models"
 topic: 07-embeddings
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Instruction Conditioning versus Task-Specific Embedding Models
@@ -95,6 +96,8 @@ Assumptions known to be violated in practice: (i) instructions are i.i.d. sample
 - **Instruction-following IR benchmarks** — InstructIR (Oh et al., 2024), MAIR, ExcluIR — expanding counterfactual coverage; still English-heavy and small.
 - **Task-vector / adapter routing** as the explicit control arm: per-task LoRA over a frozen backbone, which makes routing-vs-semantics a design choice rather than a confound *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xiao et al. (2024) on *C-Pack: Packed Resources For General Chinese Embeddings* ([DOI](https://doi.org/10.1145/3626772.3657878)); and Zhu et al. (2025) on *Large Language Models for Information Retrieval: A Survey* ([DOI](https://doi.org/10.1145/3748304)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One backbone at 0.5B and one at 7B. $|\mathcal{T}|=16$ retrieval tasks spanning BEIR + FollowIR's three TREC collections. Fixed token budget $B=2\times10^9$ training tokens *per arm*.
@@ -114,16 +117,18 @@ on the 4 held-out tasks, in nDCG@10. If $\Delta_{\text{sem}} \le 1.0$ point, ins
 
 ## 9. Key References
 
-- **[Foundational]** Hongjin Su, Weijia Shi, Jungo Kasai, Yizhong Wang, Yushi Hu, Mari Ostendorf, Wen-tau Yih, Noah A. Smith, Luke Zettlemoyer, Tao Yu. *One Embedder, Any Task: Instruction-Finetuned Text Embeddings.* Findings of ACL, 2023. — arXiv:2212.09741
-- **[Foundational]** Akari Asai, Timo Schick, Patrick Lewis, Xilun Chen, Gautier Izacard, Sebastian Riedel, Hannaneh Hajishirzi, Wen-tau Yih. *Task-aware Retrieval with Instructions.* Findings of ACL, 2023. — arXiv:2211.09260
-- **[SOTA]** Orion Weller, Benjamin Chang, Sean MacAvaney, Kyle Lo, Arman Cohan, Benjamin Van Durme, Dawn Lawrie, Luca Soldaini. *FollowIR: Evaluating and Teaching Information Retrieval Models to Follow Instructions.* NAACL, 2025. — arXiv:2403.15246
-- **[SOTA]** Orion Weller, Benjamin Van Durme, Dawn Lawrie, Ashwin Paranjape, Yuhao Zhang, Jack Hessel. *Promptriever: Instruction-Trained Retrievers Can Be Prompted Like Language Models.* ICLR, 2025. — arXiv:2409.11136
-- **[SOTA]** Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang, Rangan Majumder, Furu Wei. *Improving Text Embeddings with Large Language Models.* ACL, 2024. — arXiv:2401.00368
-- **[Theory]** Orion Weller, Michael Boratko, Iftekhar Naim, Jinhyuk Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. (LIMIT benchmark; rank/sign-rank bounds on realizable top-$k$ sets.)
-- **[Survey/Benchmark]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
-- **[Survey/Benchmark]** Kenneth Enevoldsen et al. *MMTEB: Massive Multilingual Text Embedding Benchmark.* ICLR, 2025.
-- **[Context]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2104.08663
-- **[Context]** Kexin Wang, Nandan Thakur, Nils Reimers, Iryna Gurevych. *GPL: Generative Pseudo Labeling for Unsupervised Domain Adaptation of Dense Retrieval.* NAACL, 2022. — arXiv:2112.07577
+- **[Foundational]** Hongjin Su, Weijia Shi, Jungo Kasai, Yizhong Wang, Yushi Hu, Mari Ostendorf, Wen-tau Yih, Noah A. Smith, Luke Zettlemoyer, Tao Yu. *One Embedder, Any Task: Instruction-Finetuned Text Embeddings.* Findings of ACL, 2023. — [arXiv:2212.09741](https://arxiv.org/abs/2212.09741)
+- **[Foundational]** Akari Asai, Timo Schick, Patrick Lewis, Xilun Chen, Gautier Izacard, Sebastian Riedel, Hannaneh Hajishirzi, Wen-tau Yih. *Task-aware Retrieval with Instructions.* Findings of ACL, 2023. — [arXiv:2211.09260](https://arxiv.org/abs/2211.09260) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.225)
+- **[SOTA]** Orion Weller, Benjamin Chang, Sean MacAvaney, Kyle Lo, Arman Cohan, Benjamin Van Durme, Dawn Lawrie, Luca Soldaini. *FollowIR: Evaluating and Teaching Information Retrieval Models to Follow Instructions.* NAACL, 2025. — [arXiv:2403.15246](https://arxiv.org/abs/2403.15246)
+- **[SOTA]** Orion Weller, Benjamin Van Durme, Dawn Lawrie, Ashwin Paranjape, Yuhao Zhang, Jack Hessel. *Promptriever: Instruction-Trained Retrievers Can Be Prompted Like Language Models.* ICLR, 2025. — [arXiv:2409.11136](https://arxiv.org/abs/2409.11136)
+- **[SOTA]** Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang, Rangan Majumder, Furu Wei. *Improving Text Embeddings with Large Language Models.* ACL, 2024. — [arXiv:2401.00368](https://arxiv.org/abs/2401.00368) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.642)
+- **[Theory]** Orion Weller, Michael Boratko, Iftekhar Naim, Jinhyuk Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. (LIMIT benchmark; rank/sign-rank bounds on realizable top-$k$ sets.) — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[Survey/Benchmark]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[Survey/Benchmark]** Kenneth Enevoldsen et al. *MMTEB: Massive Multilingual Text Embedding Benchmark.* ICLR, 2025 — [arXiv:2502.13595](https://arxiv.org/abs/2502.13595)
+- **[Context]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[Context]** Kexin Wang, Nandan Thakur, Nils Reimers, Iryna Gurevych. *GPL: Generative Pseudo Labeling for Unsupervised Domain Adaptation of Dense Retrieval.* NAACL, 2022. — [arXiv:2112.07577](https://arxiv.org/abs/2112.07577)
+- **[SOTA]** Shitao Xiao, Zheng Liu, et al.. *C-Pack: Packed Resources For General Chinese Embeddings.* 2024. — [DOI](https://doi.org/10.1145/3626772.3657878)
+- **[SOTA]** Yutao Zhu, Huaying Yuan, et al.. *Large Language Models for Information Retrieval: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3748304)
 
 ## 10. Worked Example
 

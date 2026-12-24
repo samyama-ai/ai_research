@@ -4,10 +4,11 @@ title: "Multi-Token Prediction and the Right Prediction Unit"
 topic: 01-tokenization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Token Prediction and the Right Prediction Unit
@@ -94,6 +95,8 @@ The scale threshold makes the cheap version of the experiment actively misleadin
 - **Diffusion and any-order LMs** as the extreme of the same axis: predicting arbitrary token subsets rather than a prefix-extending block.
 - **Theory.** Rajaraman, Jiao, Ramchandran (*Toward a Theory of Tokenization in LLMs*, 2024, arXiv:2404.08335) give the closest formal handle on how the unit changes learnability; it does not yet cover multi-step objectives.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Li et al. (2024) on *SnapKV: LLM Knows What You are Looking for Before Generation* ([DOI](https://doi.org/10.52202/079017-0722)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed training FLOPs, does $n>1$ improve held-out bits-per-byte and fixed-decoder downstream accuracy on general text, or only decoding throughput?
@@ -112,19 +115,21 @@ The scale threshold makes the cheap version of the experiment actively misleadin
 
 ## 9. Key References
 
-- **[Foundational]** Stern, Shazeer, Uszkoreit. *Blockwise Parallel Decoding for Deep Autoregressive Models.* NeurIPS, 2018. — arXiv:1811.03115
-- **[Foundational]** Qi et al. *ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training.* Findings of EMNLP, 2020. — arXiv:2001.04063
-- **[SOTA]** Gloeckle, Idrissi, Rozière, Lopez-Paz, Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML, 2024. — arXiv:2404.19737
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — arXiv:2412.19437
-- **[SOTA]** Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- **[SOTA]** Cai et al. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML, 2024. — arXiv:2401.10774
-- **[SOTA]** Li, Wei, Zhang, Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty.* ICML, 2024. — arXiv:2401.15077
-- **[Theory]** Bachmann, Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML, 2024. — arXiv:2403.06963
-- **[Theory]** Rajaraman, Jiao, Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — arXiv:2404.08335
-- **[Unit]** Yu et al. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
-- **[Unit]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[Unit]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — arXiv:2507.07955
-- **[Related]** Kitouni et al. *The Factorization Curse: Which Tokens You Predict Underlie the Reversal Curse and More.* NeurIPS, 2024.
+- **[Foundational]** Stern, Shazeer, Uszkoreit. *Blockwise Parallel Decoding for Deep Autoregressive Models.* NeurIPS, 2018. — [arXiv:1811.03115](https://arxiv.org/abs/1811.03115)
+- **[Foundational]** Qi et al. *ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training.* Findings of EMNLP, 2020. — [arXiv:2001.04063](https://arxiv.org/abs/2001.04063) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.217)
+- **[SOTA]** Gloeckle, Idrissi, Rozière, Lopez-Paz, Synnaeve. *Better & Faster Large Language Models via Multi-token Prediction.* ICML, 2024. — [arXiv:2404.19737](https://arxiv.org/abs/2404.19737)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V3 Technical Report.* 2024. — [arXiv:2412.19437](https://arxiv.org/abs/2412.19437)
+- **[SOTA]** Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[SOTA]** Cai et al. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML, 2024. — [arXiv:2401.10774](https://arxiv.org/abs/2401.10774)
+- **[SOTA]** Li, Wei, Zhang, Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty.* ICML, 2024. — [arXiv:2401.15077](https://arxiv.org/abs/2401.15077)
+- **[Theory]** Bachmann, Nagarajan. *The Pitfalls of Next-Token Prediction.* ICML, 2024. — [arXiv:2403.06963](https://arxiv.org/abs/2403.06963)
+- **[Theory]** Rajaraman, Jiao, Ramchandran. *Toward a Theory of Tokenization in LLMs.* 2024. — [arXiv:2404.08335](https://arxiv.org/abs/2404.08335)
+- **[Unit]** Yu et al. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[Unit]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Unit]** Hwang, Wang, Gu. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.* 2025. — [arXiv:2507.07955](https://arxiv.org/abs/2507.07955)
+- **[Related]** Kitouni et al. *The Factorization Curse: Which Tokens You Predict Underlie the Reversal Curse and More.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3568)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yuhong Li, Yingbing Huang, et al.. *SnapKV: LLM Knows What You are Looking for Before Generation.* 2024. — [DOI](https://doi.org/10.52202/079017-0722)
 
 ## 10. Worked Example
 

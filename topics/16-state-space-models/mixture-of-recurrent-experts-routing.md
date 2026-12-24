@@ -4,10 +4,11 @@ title: "Sparse Mixture of Recurrent Experts Routing Stability"
 topic: 16-state-space-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sparse Mixture of Recurrent Experts Routing Stability
@@ -85,6 +86,8 @@ Second obstruction: **cost asymmetry**. The variant that is cheap to measure (a,
 - Very-high-$E$ routing (PEER, "Mixture of a Million Experts", He 2024) makes $\bar g_e$ enormous, pushing $\rho_e \to 0$; whether recurrence survives there is unasked.
 - Segment-level / chunk-level routing, where a whole chunk of $C$ tokens goes to one expert (analogous to Mixture-of-Depths block routing, Raposo et al. 2024), is the obvious fix and is not systematically evaluated for SSMs. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two 1.3B-parameter Mamba-2 models, 100B tokens of FineWeb-Edu, 4096-token sequences, identical data order and optimizer. Roughly 2–3k A100-hours per arm.
@@ -102,22 +105,24 @@ Report alongside: $\Phi$, $\Phi_{\delta}$ at $\delta = 1000$ steps, and the $\rh
 
 ## 9. Key References
 
-- **[Foundational]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[Foundational]** Fedus, W., Zoph, B., Shazeer, N. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[Foundational]** Lepikhin, D., et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[SOTA]** Zoph, B., et al. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[SOTA]** Dai, D., et al. *StableMoE: Stable Routing Strategy for Mixture of Experts.* ACL, 2022. — arXiv:2204.08396
-- **[SOTA]** Lieber, O., et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — arXiv:2403.19887
-- **[SOTA]** Anthony, Q., et al. *BlackMamba: Mixture of Experts for State-Space Models.* 2024. — arXiv:2402.01771
-- **[SOTA]** Pióro, M., et al. *MoE-Mamba: Efficient Selective State Space Models with Mixture of Experts.* 2024. — arXiv:2401.04081
-- **[SOTA]** Glorioso, P., et al. *Zamba: A Compact 7B SSM Hybrid Model.* 2024. — arXiv:2405.16712
-- **[SOTA]** Wang, L., et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — arXiv:2408.15664
-- **[Theory]** Clark, A., et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — arXiv:2202.01169
-- **[Theory]** Chi, Z., et al. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS, 2022. — arXiv:2204.09179
-- **[Related]** Zhou, Y., et al. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- **[Related]** Raposo, D., et al. *Mixture-of-Depths: Dynamically Allocating Compute in Transformer-Based Language Models.* 2024. — arXiv:2404.02258
-- **[Survey]** Cai, W., et al. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
+- **[Foundational]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Foundational]** Fedus, W., Zoph, B., Shazeer, N. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Foundational]** Lepikhin, D., et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[SOTA]** Zoph, B., et al. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[SOTA]** Dai, D., et al. *StableMoE: Stable Routing Strategy for Mixture of Experts.* ACL, 2022. — [arXiv:2204.08396](https://arxiv.org/abs/2204.08396) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.489)
+- **[SOTA]** Lieber, O., et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — [arXiv:2403.19887](https://arxiv.org/abs/2403.19887)
+- **[SOTA]** Anthony, Q., et al. *BlackMamba: Mixture of Experts for State-Space Models.* 2024. — [arXiv:2402.01771](https://arxiv.org/abs/2402.01771)
+- **[SOTA]** Pióro, M., et al. *MoE-Mamba: Efficient Selective State Space Models with Mixture of Experts.* 2024. — [arXiv:2401.04081](https://arxiv.org/abs/2401.04081)
+- **[SOTA]** Glorioso, P., et al. *Zamba: A Compact 7B SSM Hybrid Model.* 2024. — [arXiv:2405.16712](https://arxiv.org/abs/2405.16712)
+- **[SOTA]** Wang, L., et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — [arXiv:2408.15664](https://arxiv.org/abs/2408.15664)
+- **[Theory]** Clark, A., et al. *Unified Scaling Laws for Routed Language Models.* ICML, 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Theory]** Chi, Z., et al. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS, 2022. — [arXiv:2204.09179](https://arxiv.org/abs/2204.09179)
+- **[Related]** Zhou, Y., et al. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[Related]** Raposo, D., et al. *Mixture-of-Depths: Dynamically Allocating Compute in Transformer-Based Language Models.* 2024. — [arXiv:2404.02258](https://arxiv.org/abs/2404.02258)
+- **[Survey]** Cai, W., et al. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

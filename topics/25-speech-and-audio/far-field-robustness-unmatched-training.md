@@ -4,10 +4,11 @@ title: "Far-Field Robustness Without Matched Multichannel Training Data"
 topic: 25-speech-and-audio
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Far-Field Robustness Without Matched Multichannel Training Data
@@ -112,16 +113,16 @@ Compounding it: matched-data control arms are expensive enough that papers skip 
 
 ## 9. Key References
 
-- **[Foundational]** J. B. Allen, D. A. Berkley. *Image method for efficiently simulating small-room acoustics.* Journal of the Acoustical Society of America, 1979.
-- **[Foundational]** T. Ko, V. Peddinti, D. Povey, M. L. Seltzer, S. Khudanpur. *A study on data augmentation of reverberant speech for robust speech recognition.* ICASSP, 2017.
-- **[Foundational]** J. Carletta et al. *The AMI Meeting Corpus: A Pre-announcement.* MLMI, 2005.
-- **[SOTA]** S. Watanabe, M. Mandel, J. Barker, E. Vincent et al. *CHiME-6 Challenge: Tackling Multispeaker Speech Recognition for Unsegmented Recordings.* CHiME Workshop, 2020.
-- **[SOTA]** C. Boeddeker, J. Heitkaemper, J. Schmalenstroeer, L. Drude, J. Heymann, R. Haeb-Umbach. *Front-End Processing for the CHiME-5 Dinner Party Scenario.* CHiME Workshop, 2018.
-- **[SOTA]** S. Chen et al. *WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing.* IEEE Journal of Selected Topics in Signal Processing, 2022.
-- **[SOTA]** A. Radford, J. W. Kim, T. Xu, G. Brockman, C. McLeavey, I. Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023.
-- **[Dataset]** M. Maciejewski, G. Wichern, E. McQuinn, J. Le Roux. *WHAMR!: Noisy and Reverberant Single-Channel Speech Separation.* ICASSP, 2020.
-- **[Dataset]** C. Richey et al. *Voices Obscured in Complex Environmental Settings (VOiCES) corpus.* Interspeech, 2018.
-- **[Survey/Challenge]** S. Cornell, M. Wiesner, S. Watanabe, J. Barker et al. *The CHiME-7 DASR Challenge: Distant Meeting Transcription with Multiple Devices in Diverse Scenarios.* CHiME Workshop, 2023.
+- **[Foundational]** J. B. Allen, D. A. Berkley. *Image method for efficiently simulating small-room acoustics.* Journal of the Acoustical Society of America, 1979 — [DOI](https://doi.org/10.1121/1.382599)
+- **[Foundational]** T. Ko, V. Peddinti, D. Povey, M. L. Seltzer, S. Khudanpur. *A study on data augmentation of reverberant speech for robust speech recognition.* ICASSP, 2017 — [DOI](https://doi.org/10.1109/icassp.2017.7953152)
+- **[Foundational]** J. Carletta et al. *The AMI Meeting Corpus: A Pre-announcement.* MLMI, 2005 — [DOI](https://doi.org/10.1007/11677482_3)
+- **[SOTA]** S. Watanabe, M. Mandel, J. Barker, E. Vincent et al. *CHiME-6 Challenge: Tackling Multispeaker Speech Recognition for Unsegmented Recordings.* CHiME Workshop, 2020 — [DOI](https://doi.org/10.21437/chime.2020-1)
+- **[SOTA]** C. Boeddeker, J. Heitkaemper, J. Schmalenstroeer, L. Drude, J. Heymann, R. Haeb-Umbach. *Front-End Processing for the CHiME-5 Dinner Party Scenario.* CHiME Workshop, 2018 — [DOI](https://doi.org/10.21437/chime.2018-8)
+- **[SOTA]** S. Chen et al. *WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing.* IEEE Journal of Selected Topics in Signal Processing, 2022 — [DOI](https://doi.org/10.1109/jstsp.2022.3188113)
+- **[SOTA]** A. Radford, J. W. Kim, T. Xu, G. Brockman, C. McLeavey, I. Sutskever. *Robust Speech Recognition via Large-Scale Weak Supervision.* ICML, 2023 — [arXiv:2212.04356](https://arxiv.org/abs/2212.04356)
+- **[Dataset]** M. Maciejewski, G. Wichern, E. McQuinn, J. Le Roux. *WHAMR!: Noisy and Reverberant Single-Channel Speech Separation.* ICASSP, 2020 — [DOI](https://doi.org/10.1109/icassp40776.2020.9053327)
+- **[Dataset]** C. Richey et al. *Voices Obscured in Complex Environmental Settings (VOiCES) corpus.* Interspeech, 2018 — [DOI](https://doi.org/10.21437/interspeech.2018-1454)
+- **[Survey/Challenge]** S. Cornell, M. Wiesner, S. Watanabe, J. Barker et al. *The CHiME-7 DASR Challenge: Distant Meeting Transcription with Multiple Devices in Diverse Scenarios.* CHiME Workshop, 2023 — [DOI](https://doi.org/10.21437/chime.2023-1)
 - **[Challenge]** A. Vinnikov et al. *NOTSOFAR-1 Challenge: New Datasets, Baselines, and Tasks for Distant Meeting Transcription.* Interspeech, 2024.
 
 ## 10. Worked Example

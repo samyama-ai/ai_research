@@ -4,10 +4,11 @@ title: "Calibration Versus Accuracy Tradeoff Under Fixed Compute"
 topic: 33-uncertainty-calibration
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Versus Accuracy Tradeoff Under Fixed Compute
@@ -106,17 +107,17 @@ where $\lambda$ indexes the loss (label smoothing strength, focal $\gamma$, temp
 
 ## 9. Key References
 
-- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Morris H. DeGroot, Stephen E. Fienberg. *The Comparison and Evaluation of Forecasters.* The Statistician, 1983.
-- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[SOTA]** Matthias Minderer, Josip Djolonga, Rob Romijnders, Frances Hubis, Xiaohua Zhai, Neil Houlsby, Dustin Tran, Mario Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — arXiv:2106.07998
-- **[SOTA]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[SOTA]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — arXiv:2211.16886
-- **[Empirical]** Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Empirical]** Juozas Vaicenavicius, David Widmann, Carl Andersson, Fredrik Lindsten, Jacob Roll, Thomas B. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019. — arXiv:1902.06977
-- **[Scaling]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Survey]** Jeremy Nixon, Michael W. Dusenberry, Linchuan Zhang, Ghassen Jerfel, Dustin Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019. — arXiv:1904.01685
+- **[Foundational]** Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Morris H. DeGroot, Stephen E. Fienberg. *The Comparison and Evaluation of Forecasters.* The Statistician, 1983 — [DOI](https://doi.org/10.2307/2987588)
+- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[SOTA]** Matthias Minderer, Josip Djolonga, Rob Romijnders, Frances Hubis, Xiaohua Zhai, Neil Houlsby, Dustin Tran, Mario Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[SOTA]** Ananya Kumar, Percy Liang, Tengyu Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[SOTA]** Jarosław Błasiok, Parikshit Gopalan, Lunjia Hu, Preetum Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[Empirical]** Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary Nado, D. Sculley, Sebastian Nowozin, Joshua V. Dillon, Balaji Lakshminarayanan, Jasper Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Empirical]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Empirical]** Juozas Vaicenavicius, David Widmann, Carl Andersson, Fredrik Lindsten, Jacob Roll, Thomas B. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019. — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Scaling]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Survey]** Jeremy Nixon, Michael W. Dusenberry, Linchuan Zhang, Ghassen Jerfel, Dustin Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019. — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "External Validity of Benchmark Scores for Deployment Outcomes"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # External Validity of Benchmark Scores for Deployment Outcomes
@@ -114,24 +115,24 @@ The obstruction is **non-identifiability of $\rho_{B\to U}$ under selection on t
 
 ## 9. Key References
 
-- **[Foundational]** Lee J. Cronbach, Paul E. Meehl. *Construct Validity in Psychological Tests.* Psychological Bulletin, 1955.
+- **[Foundational]** Lee J. Cronbach, Paul E. Meehl. *Construct Validity in Psychological Tests.* Psychological Bulletin, 1955 — [DOI](https://doi.org/10.1037/h0040957)
 - **[Foundational]** Donald T. Campbell, Julian C. Stanley. *Experimental and Quasi-Experimental Designs for Research.* Rand McNally, 1963.
-- **[Foundational]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — arXiv:1902.10811
-- **[Established]** Rohan Taori, Achal Dave, Vaishaal Shankar, Nicholas Carlini, Benjamin Recht, Ludwig Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — arXiv:2007.00644
-- **[Established]** John P. Miller et al. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — arXiv:2107.04649
-- **[Established]** Pang Wei Koh et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts.* ICML, 2021. — arXiv:2012.07421
-- **[Critique]** Inioluwa Deborah Raji, Emily M. Bender, Amandalynne Paullada, Emily Denton, Alex Hanna. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2111.15366
-- **[Critique]** Samuel R. Bowman, George E. Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — arXiv:2104.02145
-- **[Critique]** Mostafa Dehghani et al. *The Benchmark Lottery.* 2021. — arXiv:2107.07002
-- **[SOTA — measurement]** Percy Liang et al. *Holistic Evaluation of Language Models (HELM).* TMLR, 2023. — arXiv:2211.09110
-- **[SOTA — benchmark]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[SOTA — human preference]** Wei-Lin Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024. — arXiv:2403.04132
-- **[SOTA — deployment outcome]** Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.* 2025.
-- **[Contamination]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024.
-- **[Selection effects]** Shivalika Singh et al. *The Leaderboard Illusion.* 2025.
+- **[Foundational]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — [arXiv:1902.10811](https://arxiv.org/abs/1902.10811)
+- **[Established]** Rohan Taori, Achal Dave, Vaishaal Shankar, Nicholas Carlini, Benjamin Recht, Ludwig Schmidt. *Measuring Robustness to Natural Distribution Shifts in Image Classification.* NeurIPS, 2020. — [arXiv:2007.00644](https://arxiv.org/abs/2007.00644)
+- **[Established]** John P. Miller et al. *Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization.* ICML, 2021. — [arXiv:2107.04649](https://arxiv.org/abs/2107.04649)
+- **[Established]** Pang Wei Koh et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts.* ICML, 2021. — [arXiv:2012.07421](https://arxiv.org/abs/2012.07421)
+- **[Critique]** Inioluwa Deborah Raji, Emily M. Bender, Amandalynne Paullada, Emily Denton, Alex Hanna. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2111.15366](https://arxiv.org/abs/2111.15366)
+- **[Critique]** Samuel R. Bowman, George E. Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — [arXiv:2104.02145](https://arxiv.org/abs/2104.02145) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.385)
+- **[Critique]** Mostafa Dehghani et al. *The Benchmark Lottery.* 2021. — [arXiv:2107.07002](https://arxiv.org/abs/2107.07002)
+- **[SOTA — measurement]** Percy Liang et al. *Holistic Evaluation of Language Models (HELM).* TMLR, 2023. — [arXiv:2211.09110](https://arxiv.org/abs/2211.09110)
+- **[SOTA — benchmark]** Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[SOTA — human preference]** Wei-Lin Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML, 2024. — [arXiv:2403.04132](https://arxiv.org/abs/2403.04132) — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
+- **[SOTA — deployment outcome]** Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.* 2025 — [arXiv:2507.09089](https://arxiv.org/abs/2507.09089)
+- **[Contamination]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024 — [DOI](https://doi.org/10.52202/079017-1485)
+- **[Selection effects]** Shivalika Singh et al. *The Leaderboard Illusion.* 2025 — [DOI](https://doi.org/10.52202/085713-2620)
 - **[Survey/Meta]** Thomas Liao, Rohan Taori, Inioluwa Deborah Raji, Ludwig Schmidt. *Are We Learning Yet? A Meta Review of Evaluation Failures Across Machine Learning.* NeurIPS Datasets & Benchmarks, 2021.
-- **[Survey]** Anka Reuel et al. *BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Method]** Yangjun Ruan, Chris J. Maddison, Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024.
+- **[Survey]** Anka Reuel et al. *BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-0685)
+- **[Method]** Yangjun Ruan, Chris J. Maddison, Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024 — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
 
 ## 10. Worked Example
 

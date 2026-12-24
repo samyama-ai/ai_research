@@ -4,10 +4,11 @@ title: "Emergent Capability Discontinuity"
 topic: 03-training-dynamics
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Emergent Capability Discontinuity
@@ -107,6 +108,8 @@ Absent ground truth compounds all four: there is no independent oracle saying wh
 - **Predicting capability from small-scale finetuning** (Snell, Levine et al., Berkeley) — "emergence laws" fit to finetuned small models.
 - **Evaluation-science pushback.** Growing insistence on error bars and item-level scoring in benchmark reporting (Miller, 2024, "Adding Error Bars to Evals").
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Under a fixed recipe, does any task curve depart from the best smooth fit by more than seed noise, under *every* continuous scoring rule?
@@ -125,21 +128,22 @@ If $\max_s Z_T < 3$ for all 20 natural tasks while the parity control gives $Z >
 
 ## 9. Key References
 
-- **[Foundational]** J. Wei, Y. Tay, R. Bommasani, C. Raffel, B. Zoph, S. Borgeaud, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — arXiv:2206.07682
-- **[SOTA]** R. Schaeffer, B. Miranda, S. Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Theory]** B. Barak, B. L. Edelman, S. Goel, S. Kakade, E. Malach, C. Zhang. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS, 2022. — arXiv:2207.08799
-- **[Theory]** E. J. Michaud, Z. Liu, U. Vaintrob, M. Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — arXiv:2303.13506
-- **[SOTA]** Y. Ruan, C. J. Maddison, T. Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** S. Hu, X. Liu, X. Han, X. Zhang, C. He, W. Zhao, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — arXiv:2310.03262
-- **[Method]** Z. Du, A. Zeng, Y. Dong, J. Tang. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* NeurIPS, 2024. — arXiv:2403.15796
-- **[Mechanism]** C. Olsson, N. Nanda, N. Elhage, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022.
-- **[Mechanism]** N. Nanda, L. Chan, T. Lieberum, J. Smith, J. Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR, 2023. — arXiv:2301.05217
-- **[Mechanism]** A. Power, Y. Burda, H. Edwards, I. Babuschkin, V. Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* 2022. — arXiv:2201.02177
-- **[Survey]** A. Srivastava et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — arXiv:2206.04615
-- **[Foundational]** D. Ganguli, D. Hernandez, L. Lovitt, et al. *Predictability and Surprise in Large Generative Models.* ACM FAccT, 2022. — arXiv:2202.07785
-- **[Scaling]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Fitting]** E. Caballero, K. Gupta, I. Rish, D. Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — arXiv:2210.14891
-- **[Method]** C. Snell, E. Wallace, D. Klein, S. Levine. *Predicting Emergent Capabilities by Finetuning.* 2024. — arXiv:2411.16035
+- **[Foundational]** J. Wei, Y. Tay, R. Bommasani, C. Raffel, B. Zoph, S. Borgeaud, et al. *Emergent Abilities of Large Language Models.* TMLR, 2022. — [arXiv:2206.07682](https://arxiv.org/abs/2206.07682)
+- **[SOTA]** R. Schaeffer, B. Miranda, S. Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Theory]** B. Barak, B. L. Edelman, S. Goel, S. Kakade, E. Malach, C. Zhang. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS, 2022. — [arXiv:2207.08799](https://arxiv.org/abs/2207.08799) — [DOI](https://doi.org/10.52202/068431-1581)
+- **[Theory]** E. J. Michaud, Z. Liu, U. Vaintrob, M. Tegmark. *The Quantization Model of Neural Scaling.* NeurIPS, 2023. — [arXiv:2303.13506](https://arxiv.org/abs/2303.13506)
+- **[SOTA]** Y. Ruan, C. J. Maddison, T. Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** S. Hu, X. Liu, X. Han, X. Zhang, C. He, W. Zhao, et al. *Predicting Emergent Abilities with Infinite Resolution Evaluation.* ICLR, 2024. — [arXiv:2310.03262](https://arxiv.org/abs/2310.03262)
+- **[Method]** Z. Du, A. Zeng, Y. Dong, J. Tang. *Understanding Emergent Abilities of Language Models from the Loss Perspective.* NeurIPS, 2024. — [arXiv:2403.15796](https://arxiv.org/abs/2403.15796) — [DOI](https://doi.org/10.52202/079017-1683)
+- **[Mechanism]** C. Olsson, N. Nanda, N. Elhage, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Mechanism]** N. Nanda, L. Chan, T. Lieberum, J. Smith, J. Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR, 2023. — [arXiv:2301.05217](https://arxiv.org/abs/2301.05217)
+- **[Mechanism]** A. Power, Y. Burda, H. Edwards, I. Babuschkin, V. Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* 2022. — [arXiv:2201.02177](https://arxiv.org/abs/2201.02177)
+- **[Survey]** A. Srivastava et al. *Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models.* TMLR, 2023. — [arXiv:2206.04615](https://arxiv.org/abs/2206.04615)
+- **[Foundational]** D. Ganguli, D. Hernandez, L. Lovitt, et al. *Predictability and Surprise in Large Generative Models.* ACM FAccT, 2022. — [arXiv:2202.07785](https://arxiv.org/abs/2202.07785) — [DOI](https://doi.org/10.1145/3531146.3533229)
+- **[Scaling]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Fitting]** E. Caballero, K. Gupta, I. Rish, D. Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- **[Method]** C. Snell, E. Wallace, D. Klein, S. Levine. *Predicting Emergent Capabilities by Finetuning.* 2024. — [arXiv:2411.16035](https://arxiv.org/abs/2411.16035)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

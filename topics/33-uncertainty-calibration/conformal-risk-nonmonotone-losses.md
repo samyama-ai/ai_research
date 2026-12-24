@@ -4,10 +4,11 @@ title: "Conformal Risk Control for Non-Monotone Losses"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Risk Control for Non-Monotone Losses
@@ -96,6 +97,8 @@ This is not a compute problem — the grids are small and evaluation is one forw
 - **Structure-restricted risk curves.** Assuming $R$ unimodal or has $\le k$ sign changes should give $\log k$ rather than $\log m$ penalties; the shape-constrained inference literature has the tools, and no conformal paper has applied them at the time of writing *(frontier — verify)*.
 - **LLM applications forcing the issue.** Prompt Risk Control (Zollo, Morrill, Deng, Snell, Pitassi, Zemel, *ICLR* 2024) selects prompts under non-monotone risk and uses LTT machinery — the applied driver for making this cheaper.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Campos et al. (2024) on *Conformal Prediction for Natural Language Processing: A Survey* ([DOI](https://doi.org/10.1162/tacl_a_00715)); and Zhou et al. (2025) on *Conformal Prediction: A Data Perspective* ([DOI](https://doi.org/10.1145/3736575)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does shape-constrained calibration beat Bonferroni-LTT on genuinely non-monotone risk, at a fixed validity level?
@@ -106,17 +109,19 @@ This is not a compute problem — the grids are small and evaluation is one forw
 
 ## 9. Key References
 
-- **[Foundational]** Vovk, Gammerman, Shafer. *Algorithmic Learning in a Random World.* Springer, 2005.
-- **[Foundational]** Bates, Angelopoulos, Lei, Malik, Jordan. *Distribution-Free, Risk-Controlling Prediction Sets.* Journal of the ACM, 2021. — arXiv:2101.02703
-- **[SOTA]** Angelopoulos, Bates, Fisch, Lei, Schuster. *Conformal Risk Control.* ICLR, 2024. — arXiv:2208.02814
-- **[SOTA]** Angelopoulos, Bates, Candès, Jordan, Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — arXiv:2110.01052
-- **[SOTA]** Laufer-Goldshtein, Fisch, Barzilay, Jaakkola. *Efficiently Controlling Multiple Risks with Pareto Testing.* ICLR, 2023.
-- **[Related]** Snell, Zollo, Deng, Pitassi, Zemel. *Quantile Risk Control: A Flexible Framework for Bounding the Probability of High-Loss Predictions.* ICLR, 2023.
-- **[Related]** Deng, Zollo, Snell, Pitassi, Zemel. *Distribution-Free Statistical Dispersion Control for Societal Applications.* NeurIPS, 2023.
-- **[Related]** Zollo, Morrill, Deng, Snell, Pitassi, Zemel. *Prompt Risk Control: A Rigorous Framework for Responsible Deployment of Large Language Models.* ICLR, 2024.
-- **[Tooling]** Waudby-Smith, Ramdas. *Estimating means of bounded random variables by betting.* Journal of the Royal Statistical Society Series B, 2024.
-- **[Survey]** Angelopoulos, Barber, Bates. *Theoretical Foundations of Conformal Prediction.* Cambridge University Press, 2025. — arXiv:2411.11824
+- **[Foundational]** Vovk, Gammerman, Shafer. *Algorithmic Learning in a Random World.* Springer, 2005 — [DOI](https://doi.org/10.1007/b106715)
+- **[Foundational]** Bates, Angelopoulos, Lei, Malik, Jordan. *Distribution-Free, Risk-Controlling Prediction Sets.* Journal of the ACM, 2021. — [arXiv:2101.02703](https://arxiv.org/abs/2101.02703) — [DOI](https://doi.org/10.1145/3478535)
+- **[SOTA]** Angelopoulos, Bates, Fisch, Lei, Schuster. *Conformal Risk Control.* ICLR, 2024. — [arXiv:2208.02814](https://arxiv.org/abs/2208.02814)
+- **[SOTA]** Angelopoulos, Bates, Candès, Jordan, Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — [arXiv:2110.01052](https://arxiv.org/abs/2110.01052) — [DOI](https://doi.org/10.1214/24-aoas1998)
+- **[SOTA]** Laufer-Goldshtein, Fisch, Barzilay, Jaakkola. *Efficiently Controlling Multiple Risks with Pareto Testing.* ICLR, 2023 — [arXiv:2210.07913](https://arxiv.org/abs/2210.07913)
+- **[Related]** Snell, Zollo, Deng, Pitassi, Zemel. *Quantile Risk Control: A Flexible Framework for Bounding the Probability of High-Loss Predictions.* ICLR, 2023 — [arXiv:2212.13629](https://arxiv.org/abs/2212.13629)
+- **[Related]** Deng, Zollo, Snell, Pitassi, Zemel. *Distribution-Free Statistical Dispersion Control for Societal Applications.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1753)
+- **[Related]** Zollo, Morrill, Deng, Snell, Pitassi, Zemel. *Prompt Risk Control: A Rigorous Framework for Responsible Deployment of Large Language Models.* ICLR, 2024 — [arXiv:2311.13628](https://arxiv.org/abs/2311.13628)
+- **[Tooling]** Waudby-Smith, Ramdas. *Estimating means of bounded random variables by betting.* Journal of the Royal Statistical Society Series B, 2024 — [DOI](https://doi.org/10.1093/jrsssb/qkad009)
+- **[Survey]** Angelopoulos, Barber, Bates. *Theoretical Foundations of Conformal Prediction.* Cambridge University Press, 2025. — [arXiv:2411.11824](https://arxiv.org/abs/2411.11824)
 - **[Tooling]** Bentkus. *On Hoeffding's inequalities.* Annals of Probability, 2004.
+- **[SOTA]** Margarida M. Campos, António Farinhas, et al.. *Conformal Prediction for Natural Language Processing: A Survey.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00715)
+- **[SOTA]** Xiaofan Zhou, Baiting Chen, et al.. *Conformal Prediction: A Data Perspective.* 2025. — [DOI](https://doi.org/10.1145/3736575)
 
 ## 10. Worked Example
 

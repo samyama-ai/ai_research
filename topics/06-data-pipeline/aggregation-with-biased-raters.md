@@ -4,10 +4,11 @@ title: "Annotation Aggregation With Systematically Biased Raters"
 topic: 06-data-pipeline
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Annotation Aggregation With Systematically Biased Raters
@@ -93,6 +94,8 @@ Under assumption 3 failing, the aggregate converges to $\arg\max_k (\bar{C} + \D
 - **Preference data.** RLHF preference pools have the same structure — pool bias becomes a reward-model bias, then a policy bias. Length and sycophancy preferences are the documented cases. *(frontier — verify)* Work on group-robust or distributionally-robust reward aggregation is active but the matched-budget ablation against plain Bradley–Terry is mostly missing.
 - **LLM raters as bias amplifiers or as cheap volume.** *(frontier — verify)* Hybrid human/LLM aggregation with explicit correlation terms between the model rater and the human pool is being tried; no established identifiability result.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gallegos et al. (2024) on *Bias and Fairness in Large Language Models: A Survey* ([DOI](https://doi.org/10.1162/coli_a_00524)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any bias-aware aggregator beat majority vote against an *externally adjudicated* target at matched labelling budget?
@@ -111,25 +114,26 @@ Budget-match by subsampling: every arm may use at most 30,000 crowd labels; repo
 
 ## 9. Key References
 
-- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society: Series C, 1979.
-- **[Foundational]** R. Snow, B. O'Connor, D. Jurafsky, A. Y. Ng. *Cheap and Fast — But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks.* EMNLP, 2008.
-- **[SOTA – theory]** Y. Zhang, X. Chen, D. Zhou, M. I. Jordan. *Spectral Methods Meet EM: A Provably Optimal Algorithm for Crowdsourcing.* NeurIPS, 2014. — arXiv:1406.3824
-- **[SOTA – theory]** C. Gao, D. Zhou. *Minimax Optimal Convergence Rates for Estimating Ground Truth from Crowdsourced Labels.* 2013. — arXiv:1310.5764
-- **[SOTA – theory]** D. R. Karger, S. Oh, D. Shah. *Budget-Optimal Task Allocation for Reliable Crowdsourcing Systems.* Operations Research, 2014.
+- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society: Series C, 1979 — [DOI](https://doi.org/10.2307/2346806)
+- **[Foundational]** R. Snow, B. O'Connor, D. Jurafsky, A. Y. Ng. *Cheap and Fast — But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks.* EMNLP, 2008 — [DOI](https://doi.org/10.3115/1613715.1613751)
+- **[SOTA – theory]** Y. Zhang, X. Chen, D. Zhou, M. I. Jordan. *Spectral Methods Meet EM: A Provably Optimal Algorithm for Crowdsourcing.* NeurIPS, 2014. — [arXiv:1406.3824](https://arxiv.org/abs/1406.3824)
+- **[SOTA – theory]** C. Gao, D. Zhou. *Minimax Optimal Convergence Rates for Estimating Ground Truth from Crowdsourced Labels.* 2013. — [arXiv:1310.5764](https://arxiv.org/abs/1310.5764)
+- **[SOTA – theory]** D. R. Karger, S. Oh, D. Shah. *Budget-Optimal Task Allocation for Reliable Crowdsourcing Systems.* Operations Research, 2014 — [DOI](https://doi.org/10.1287/opre.2013.1235)
 - **[SOTA – method]** D. Hovy, T. Berg-Kirkpatrick, A. Vaswani, E. Hovy. *Learning Whom to Trust with MACE.* NAACL-HLT, 2013.
 - **[SOTA – method]** J. Whitehill, P. Ruvolo, T. Wu, J. Bergsma, J. Movellan. *Whose Vote Should Count More: Optimal Integration of Labels from Labelers of Unknown Expertise.* NIPS, 2009.
-- **[SOTA – method]** V. C. Raykar et al. *Learning From Crowds.* JMLR, 2010.
-- **[Bias evidence]** M. Sap, D. Card, S. Gabriel, Y. Choi, N. A. Smith. *The Risk of Racial Bias in Hate Speech Detection.* ACL, 2019.
-- **[Bias evidence]** M. Sap, S. Swayamdipta, L. Vianna, X. Zhou, Y. Choi, N. A. Smith. *Annotators with Attitudes: How Annotator Beliefs And Identities Bias Toxic Language Detection.* NAACL, 2022.
-- **[Disagreement]** E. Pavlick, T. Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019.
-- **[Disagreement]** Y. Nie, X. Zhou, M. Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020.
-- **[Perspectivist]** A. M. Davani, M. Díaz, V. Prabhakaran. *Dealing with Disagreements: Looking Beyond the Majority Vote in Subjective Annotations.* TACL, 2022.
-- **[Perspectivist]** M. L. Gordon, M. S. Lam, J. S. Park, K. Patel, J. Hancock, T. Hashimoto, M. S. Bernstein. *Jury Learning: Integrating Dissenting Voices into Machine Learning Models.* CHI, 2022.
-- **[Perspectivist]** E. Fleisig, R. Abebe, D. Klein. *When the Majority is Wrong: Modeling Annotator Disagreement for Subjective Tasks.* EMNLP, 2023.
-- **[Survey/position]** B. Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022.
-- **[Survey/position]** L. Aroyo, C. Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine, 2015.
-- **[Applied]** R. Passonneau, B. Carpenter. *The Benefits of a Model of Annotation.* TACL, 2014.
-- **[Model raters]** L. Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
+- **[SOTA – method]** V. C. Raykar et al. *Learning From Crowds.* JMLR, 2010 — [DOI](https://doi.org/10.5555/1756006.1859894)
+- **[Bias evidence]** M. Sap, D. Card, S. Gabriel, Y. Choi, N. A. Smith. *The Risk of Racial Bias in Hate Speech Detection.* ACL, 2019 — [DOI](https://doi.org/10.18653/v1/p19-1163)
+- **[Bias evidence]** M. Sap, S. Swayamdipta, L. Vianna, X. Zhou, Y. Choi, N. A. Smith. *Annotators with Attitudes: How Annotator Beliefs And Identities Bias Toxic Language Detection.* NAACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.431)
+- **[Disagreement]** E. Pavlick, T. Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019 — [DOI](https://doi.org/10.1162/tacl_a_00293)
+- **[Disagreement]** Y. Nie, X. Zhou, M. Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.734)
+- **[Perspectivist]** A. M. Davani, M. Díaz, V. Prabhakaran. *Dealing with Disagreements: Looking Beyond the Majority Vote in Subjective Annotations.* TACL, 2022 — [DOI](https://doi.org/10.1162/tacl_a_00449)
+- **[Perspectivist]** M. L. Gordon, M. S. Lam, J. S. Park, K. Patel, J. Hancock, T. Hashimoto, M. S. Bernstein. *Jury Learning: Integrating Dissenting Voices into Machine Learning Models.* CHI, 2022 — [DOI](https://doi.org/10.1145/3491102.3502004)
+- **[Perspectivist]** E. Fleisig, R. Abebe, D. Klein. *When the Majority is Wrong: Modeling Annotator Disagreement for Subjective Tasks.* EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.415)
+- **[Survey/position]** B. Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.731)
+- **[Survey/position]** L. Aroyo, C. Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine, 2015 — [DOI](https://doi.org/10.1609/aimag.v36i1.2564)
+- **[Applied]** R. Passonneau, B. Carpenter. *The Benefits of a Model of Annotation.* TACL, 2014 — [DOI](https://doi.org/10.1162/tacl_a_00185)
+- **[Model raters]** L. Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[SOTA]** Isabel O. Gallegos, Ryan A. Rossi, et al.. *Bias and Fairness in Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1162/coli_a_00524)
 
 ## 10. Worked Example
 

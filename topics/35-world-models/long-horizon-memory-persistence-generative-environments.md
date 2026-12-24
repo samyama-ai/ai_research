@@ -4,10 +4,11 @@ title: "Long-Horizon Memory Persistence in Generative Environments"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Horizon Memory Persistence in Generative Environments
@@ -88,6 +89,8 @@ Second, **absent ground truth**: unlike a game engine, the generative environmen
 - **Driving world models** (Wayve GAIA-1; NVIDIA Cosmos) — shorter horizons but real pose ground truth from vehicle odometry, which makes them the best available testbed for calibrated persistence measurement.
 - **Agent-side memory** — Dreamer-lineage work on hierarchical latent state, and Memory Maze as the standing benchmark.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion* ([DOI](https://doi.org/10.52202/085713-5576)).
+
 ## 8. Concrete Next Experiment
 
 **The revisit-and-edit probe with an amnesic control.**
@@ -100,16 +103,17 @@ Second, **absent ground truth**: unlike a game engine, the generative environmen
 
 ## 9. Key References
 
-- **[Foundational]** David Ha, Jürgen Schmidhuber. *World Models.* NeurIPS, 2018. — arXiv:1803.10122
-- **[Foundational]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering Diverse Domains through World Models (DreamerV3).* Nature, 2025. — arXiv:2301.04104
-- **[SOTA]** Jake Bruce et al. *Genie: Generative Interactive Environments.* ICML, 2024. — arXiv:2402.15391
-- **[SOTA]** Dani Valevski, Yaniv Leviathan, Moab Arar, Shlomi Fruchter. *Diffusion Models Are Real-Time Game Engines (GameNGen).* ICLR, 2025. — arXiv:2408.14837
-- **[SOTA]** Boyuan Chen et al. *Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion.* NeurIPS, 2024. — arXiv:2407.01392
-- **[SOTA]** Zeqi Xiao et al. *WorldMem: Long-term Consistent World Simulation with Memory.* Preprint, 2025. (identifier omitted — verify before citing)
-- **[Benchmark]** Jurgis Pasukonis, Timothy Lillicrap, Danijar Hafner. *Evaluating Long-Term Memory in 3D Mazes (Memory Maze).* ICLR, 2023. — arXiv:2210.13383
-- **[Evidence]** Bingyi Kang et al. *How Far is Video Generation from World Model: A Physical Law Perspective.* Preprint, 2024. — arXiv:2411.02385
-- **[Metric]** Richard Zhang, Phillip Isola, Alexei A. Efros, Eli Shechtman, Oliver Wang. *The Unreasonable Effectiveness of Deep Features as a Perceptual Metric (LPIPS).* CVPR, 2018. — arXiv:1801.03924
-- **[Systems]** Anthony Hu et al. *GAIA-1: A Generative World Model for Autonomous Driving.* Preprint, 2023. — arXiv:2309.17080
+- **[Foundational]** David Ha, Jürgen Schmidhuber. *World Models.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
+- **[Foundational]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering Diverse Domains through World Models (DreamerV3).* Nature, 2025. — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- **[SOTA]** Jake Bruce et al. *Genie: Generative Interactive Environments.* ICML, 2024. — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
+- **[SOTA]** Dani Valevski, Yaniv Leviathan, Moab Arar, Shlomi Fruchter. *Diffusion Models Are Real-Time Game Engines (GameNGen).* ICLR, 2025. — [arXiv:2408.14837](https://arxiv.org/abs/2408.14837)
+- **[SOTA]** Boyuan Chen et al. *Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion.* NeurIPS, 2024. — [arXiv:2407.01392](https://arxiv.org/abs/2407.01392) — [DOI](https://doi.org/10.52202/079017-0759)
+- **[SOTA]** Zeqi Xiao et al. *WorldMem: Long-term Consistent World Simulation with Memory.* Preprint, 2025. (identifier omitted — verify before citing) — [DOI](https://doi.org/10.52202/085713-1659)
+- **[Benchmark]** Jurgis Pasukonis, Timothy Lillicrap, Danijar Hafner. *Evaluating Long-Term Memory in 3D Mazes (Memory Maze).* ICLR, 2023. — [arXiv:2210.13383](https://arxiv.org/abs/2210.13383)
+- **[Evidence]** Bingyi Kang et al. *How Far is Video Generation from World Model: A Physical Law Perspective.* Preprint, 2024. — [arXiv:2411.02385](https://arxiv.org/abs/2411.02385)
+- **[Metric]** Richard Zhang, Phillip Isola, Alexei A. Efros, Eli Shechtman, Oliver Wang. *The Unreasonable Effectiveness of Deep Features as a Perceptual Metric (LPIPS).* CVPR, 2018. — [arXiv:1801.03924](https://arxiv.org/abs/1801.03924) — [DOI](https://doi.org/10.1109/cvpr.2018.00068)
+- **[Systems]** Anthony Hu et al. *GAIA-1: A Generative World Model for Autonomous Driving.* Preprint, 2023. — [arXiv:2309.17080](https://arxiv.org/abs/2309.17080)
+- **[SOTA]** Xun Huang, Zhengqi Li, et al.. *Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion.* 2025. — [DOI](https://doi.org/10.52202/085713-5576)
 
 ## 10. Worked Example
 

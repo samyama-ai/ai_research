@@ -4,10 +4,11 @@ title: "Optimal Contrastive Temperature and Batch Size Coupling"
 topic: 24-multimodal
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Contrastive Temperature and Batch Size Coupling
@@ -84,6 +85,8 @@ Second obstruction: **cost**. A defensible $\alpha$ needs a $4\times4$ grid ($B 
 - **Gradient-bias correction at scale.** Whether SogCLR-style corrections hold at LAION-2B and ViT-L is untested publicly. *(frontier — verify)*
 - **Temperature schedules** (Kukleva et al. line, Oxford VGG) applied to multimodal rather than unimodal SSL.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *Vision-Language Models for Vision Tasks: A Survey* ([DOI](https://doi.org/10.1109/tpami.2024.3369699)); and Zhang et al. (2024) on *A Multimodal Biomedical Foundation Model Trained from Fifteen Million Image–Text Pairs* ([DOI](https://doi.org/10.1056/aioa2400640)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** ViT-B/32 + 12-layer text encoder, DataComp-1B or LAION-400M subset, **fixed 3B samples seen** for every arm (not fixed epochs, not fixed steps). ~$3\times10^3$ A100-hours per arm at this budget.
@@ -96,20 +99,22 @@ Second obstruction: **cost**. A defensible $\alpha$ needs a $4\times4$ grid ($B 
 
 ## 9. Key References
 
-- **[Foundational]** van den Oord, Li, Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — arXiv:1807.03748
-- **[Foundational]** Poole, Ozair, van den Oord, Alemi, Tucker. *On Variational Bounds of Mutual Information.* ICML 2019. — arXiv:1905.06922
-- **[Foundational]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — arXiv:2002.05709
-- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020
-- **[Theory]** Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020. — arXiv:2005.10242
-- **[Theory]** Wang, Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR 2021. — arXiv:2012.09740
-- **[Theory]** Yuan, Wang, Xu, Jin, Yang. *Provable Stochastic Optimization for Global Contrastive Learning: Small Batch Does Not Harm Performance.* ICML 2022. — arXiv:2202.12387
-- **[SOTA]** Zhai, Mustafa, Kolesnikov, Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV 2023. — arXiv:2303.15343
-- **[SOTA]** Qiu, Hu, Yuan, Zhou, Yang. *Not All Semantics Are Created Equal: Contrastive Self-Supervised Learning with Automatic Temperature Individualization.* ICML 2023. — arXiv:2305.11965
-- **[SOTA]** Kukleva, Böhle, Schiele, Kuehne, Rupprecht. *Temperature Schedules for Self-Supervised Contrastive Methods on Long-Tail Data.* ICLR 2023. — arXiv:2303.13664
-- **[Scaling]** Cherti et al. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR 2023. — arXiv:2212.07143
-- **[Related]** Goyal et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — arXiv:1706.02677
-- **[Related]** Robinson, Chuang, Sra, Jegelka. *Contrastive Learning with Hard Negative Samples.* ICLR 2021. — arXiv:2010.04592
-- **[Survey]** Balestriero et al. *A Cookbook of Self-Supervised Learning.* 2023. — arXiv:2304.12210
+- **[Foundational]** van den Oord, Li, Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — [arXiv:1807.03748](https://arxiv.org/abs/1807.03748)
+- **[Foundational]** Poole, Ozair, van den Oord, Alemi, Tucker. *On Variational Bounds of Mutual Information.* ICML 2019. — [arXiv:1905.06922](https://arxiv.org/abs/1905.06922)
+- **[Foundational]** Chen, Kornblith, Norouzi, Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — [arXiv:2002.05709](https://arxiv.org/abs/2002.05709)
+- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Theory]** Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Theory]** Wang, Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR 2021. — [arXiv:2012.09740](https://arxiv.org/abs/2012.09740)
+- **[Theory]** Yuan, Wang, Xu, Jin, Yang. *Provable Stochastic Optimization for Global Contrastive Learning: Small Batch Does Not Harm Performance.* ICML 2022. — [arXiv:2202.12387](https://arxiv.org/abs/2202.12387)
+- **[SOTA]** Zhai, Mustafa, Kolesnikov, Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV 2023. — [arXiv:2303.15343](https://arxiv.org/abs/2303.15343) — [DOI](https://doi.org/10.1109/iccv51070.2023.01100)
+- **[SOTA]** Qiu, Hu, Yuan, Zhou, Yang. *Not All Semantics Are Created Equal: Contrastive Self-Supervised Learning with Automatic Temperature Individualization.* ICML 2023. — [arXiv:2305.11965](https://arxiv.org/abs/2305.11965)
+- **[SOTA]** Kukleva, Böhle, Schiele, Kuehne, Rupprecht. *Temperature Schedules for Self-Supervised Contrastive Methods on Long-Tail Data.* ICLR 2023. — [arXiv:2303.13664](https://arxiv.org/abs/2303.13664)
+- **[Scaling]** Cherti et al. *Reproducible Scaling Laws for Contrastive Language-Image Learning.* CVPR 2023. — [arXiv:2212.07143](https://arxiv.org/abs/2212.07143) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00276)
+- **[Related]** Goyal et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
+- **[Related]** Robinson, Chuang, Sra, Jegelka. *Contrastive Learning with Hard Negative Samples.* ICLR 2021. — [arXiv:2010.04592](https://arxiv.org/abs/2010.04592)
+- **[Survey]** Balestriero et al. *A Cookbook of Self-Supervised Learning.* 2023. — [arXiv:2304.12210](https://arxiv.org/abs/2304.12210)
+- **[SOTA]** Jingyi Zhang, Jiaxing Huang, et al.. *Vision-Language Models for Vision Tasks: A Survey.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3369699)
+- **[SOTA]** Sheng Zhang, Yanbo Xu, et al.. *A Multimodal Biomedical Foundation Model Trained from Fifteen Million Image–Text Pairs.* 2024. — [DOI](https://doi.org/10.1056/aioa2400640)
 
 ## 10. Worked Example
 

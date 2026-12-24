@@ -4,10 +4,11 @@ title: "Long-Video Temporal Reasoning Without Frame Subsampling"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Video Temporal Reasoning Without Frame Subsampling
@@ -88,6 +89,8 @@ Compute is a secondary but real barrier: native-rate attention over an hour of v
 - **Temporally certified benchmarks**: benchmarks built by construction so that the answer provably depends on sub-second structure (counterfactual pairs, synthetic event grammars). Vinoground and TemporalBench are the closest published instances.
 - **Native-fps training** with time-aware position encodings (Qwen2.5-VL's absolute-time mRoPE variant) *(frontier — verify the ablation isolating the encoding from the extra frames)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hsieh et al. (2024) on *RULER: What’s the Real Context Size of Your Long-Context Language Models?* ([DOI](https://doi.org/10.52202/087200-0102)).
+
 ## 8. Concrete Next Experiment
 
 **The frame-budget isoquant sweep.**
@@ -99,19 +102,20 @@ Compute is a secondary but real barrier: native-rate attention over an hour of v
 
 ## 9. Key References
 
-- **[Foundational]** Buch, Eyzaguirre, Gaidon, Wu, Fei-Fei, Niebles. *Revisiting the "Video" in Video-Language Understanding.* CVPR, 2022.
-- **[Foundational]** Lei, Berg, Bansal. *Revealing Single Frame Bias for Video-and-Language Learning.* ACL, 2023. — arXiv:2206.03428
-- **[Foundational]** Mangalam, Akshulakov, Malik. *EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2308.09126
-- **[SOTA]** Liu, Zaharia, Abbeel. *Ring Attention with Blockwise Transformers for Near-Infinite Context.* ICLR, 2024. — arXiv:2310.01889
-- **[SOTA]** Liu, Yan, Hashimoto, Abbeel et al. *World Model on Million-Length Video and Language with Blockwise RingAttention.* 2024. — arXiv:2402.08268
-- **[SOTA]** Gemini Team, Google. *Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context.* Technical report, 2024. — arXiv:2403.05530
-- **[Benchmark]** Fu et al. *Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis.* CVPR, 2025. — arXiv:2405.21075
-- **[Benchmark]** Wu et al. *LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2407.15754
-- **[Benchmark]** Cai et al. *TemporalBench: Benchmarking Fine-grained Temporal Understanding for Multimodal Video Models.* 2024.
-- **[Benchmark]** Zhang et al. *Vinoground: Scrutinizing LMMs over Dense Temporal Reasoning with Short Videos.* CVPR, 2025.
-- **[Method]** Bolya, Fu, Dai, Zhang, Feichtenhofer, Hoffman. *Token Merging: Your ViT But Faster.* ICLR, 2023. — arXiv:2210.09461
-- **[Method]** He, Fan, Ma, Zhu et al. *MA-LMM: Memory-Augmented Large Multimodal Model for Long-Term Video Understanding.* CVPR, 2024.
-- **[Method]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* 2023. — arXiv:2312.00752
+- **[Foundational]** Buch, Eyzaguirre, Gaidon, Wu, Fei-Fei, Niebles. *Revisiting the "Video" in Video-Language Understanding.* CVPR, 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.00293)
+- **[Foundational]** Lei, Berg, Bansal. *Revealing Single Frame Bias for Video-and-Language Learning.* ACL, 2023. — [arXiv:2206.03428](https://arxiv.org/abs/2206.03428) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.29)
+- **[Foundational]** Mangalam, Akshulakov, Malik. *EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2308.09126](https://arxiv.org/abs/2308.09126) — [DOI](https://doi.org/10.52202/075280-2004)
+- **[SOTA]** Liu, Zaharia, Abbeel. *Ring Attention with Blockwise Transformers for Near-Infinite Context.* ICLR, 2024. — [arXiv:2310.01889](https://arxiv.org/abs/2310.01889)
+- **[SOTA]** Liu, Yan, Hashimoto, Abbeel et al. *World Model on Million-Length Video and Language with Blockwise RingAttention.* 2024. — [arXiv:2402.08268](https://arxiv.org/abs/2402.08268)
+- **[SOTA]** Gemini Team, Google. *Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context.* Technical report, 2024. — [arXiv:2403.05530](https://arxiv.org/abs/2403.05530)
+- **[Benchmark]** Fu et al. *Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis.* CVPR, 2025. — [arXiv:2405.21075](https://arxiv.org/abs/2405.21075) — [DOI](https://doi.org/10.1109/cvpr52734.2025.02245)
+- **[Benchmark]** Wu et al. *LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2407.15754](https://arxiv.org/abs/2407.15754) — [DOI](https://doi.org/10.52202/079017-0907)
+- **[Benchmark]** Cai et al. *TemporalBench: Benchmarking Fine-grained Temporal Understanding for Multimodal Video Models.* 2024 — [arXiv:2410.10818](https://arxiv.org/abs/2410.10818)
+- **[Benchmark]** Zhang et al. *Vinoground: Scrutinizing LMMs over Dense Temporal Reasoning with Short Videos.* CVPR, 2025 — [arXiv:2410.02763](https://arxiv.org/abs/2410.02763)
+- **[Method]** Bolya, Fu, Dai, Zhang, Feichtenhofer, Hoffman. *Token Merging: Your ViT But Faster.* ICLR, 2023. — [arXiv:2210.09461](https://arxiv.org/abs/2210.09461)
+- **[Method]** He, Fan, Ma, Zhu et al. *MA-LMM: Memory-Augmented Large Multimodal Model for Long-Term Video Understanding.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.01282)
+- **[Method]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* 2023. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, et al.. *RULER: What’s the Real Context Size of Your Long-Context Language Models?.* 2024. — [DOI](https://doi.org/10.52202/087200-0102)
 
 ## 10. Worked Example
 

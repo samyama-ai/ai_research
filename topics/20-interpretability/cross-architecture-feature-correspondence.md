@@ -4,10 +4,11 @@ title: "Cross-Architecture Feature Correspondence"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Architecture Feature Correspondence
@@ -101,6 +102,8 @@ Third: **cost.** Matching $10^6 \times 10^6$ latents requires either approximate
 - **Representational similarity, formalised** — Klabunde et al.'s survey and the "representational alignment" community (Sucholutsky et al., 2023) push toward measures with statistical tests rather than single scalars.
 - **Open problems framing** — Sharkey et al. (2025) list cross-model universality as unresolved.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Planted-correspondence benchmark, then causal certification.**
@@ -114,20 +117,22 @@ Cost estimate: $\sim$3 model trainings, 3 SAE trainings, and $\approx 10^6$ inte
 
 ## 9. Key References
 
-- **[Foundational]** Karel Lenc, Andrea Vedaldi. *Understanding Image Representations by Measuring Their Equivariance and Equivalence.* CVPR, 2015.
-- **[Foundational]** Yixuan Li, Jason Yosinski, Jeff Clune, Hod Lipson, John Hopcroft. *Convergent Learning: Do Different Neural Networks Learn the Same Representations?* ICLR, 2016. — arXiv:1511.07543
-- **[Foundational]** Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter. *Zoom In: An Introduction to Circuits.* Distill, 2020.
-- **[SOTA]** Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — arXiv:1905.00414
-- **[SOTA]** Yamini Bansal, Preetum Nakkiran, Boaz Barak. *Revisiting Model Stitching to Compare Neural Representations.* NeurIPS, 2021. — arXiv:2106.07682
-- **[SOTA]** Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, Lee Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — arXiv:2309.08600
-- **[SOTA]** Luca Moschella, Valentino Maiorca, Marco Fumero, Antonio Norelli, Francesco Locatello, Emanuele Rodolà. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR, 2023. — arXiv:2209.15430
+- **[Foundational]** Karel Lenc, Andrea Vedaldi. *Understanding Image Representations by Measuring Their Equivariance and Equivalence.* CVPR, 2015 — [DOI](https://doi.org/10.1109/cvpr.2015.7298701)
+- **[Foundational]** Yixuan Li, Jason Yosinski, Jeff Clune, Hod Lipson, John Hopcroft. *Convergent Learning: Do Different Neural Networks Learn the Same Representations?* ICLR, 2016. — [arXiv:1511.07543](https://arxiv.org/abs/1511.07543)
+- **[Foundational]** Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter. *Zoom In: An Introduction to Circuits.* Distill, 2020 — [DOI](https://doi.org/10.23915/distill.00024.001)
+- **[SOTA]** Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — [arXiv:1905.00414](https://arxiv.org/abs/1905.00414)
+- **[SOTA]** Yamini Bansal, Preetum Nakkiran, Boaz Barak. *Revisiting Model Stitching to Compare Neural Representations.* NeurIPS, 2021. — [arXiv:2106.07682](https://arxiv.org/abs/2106.07682)
+- **[SOTA]** Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, Lee Sharkey. *Sparse Autoencoders Find Highly Interpretable Features in Language Models.* ICLR, 2024. — [arXiv:2309.08600](https://arxiv.org/abs/2309.08600)
+- **[SOTA]** Luca Moschella, Valentino Maiorca, Marco Fumero, Antonio Norelli, Francesco Locatello, Emanuele Rodolà. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR, 2023. — [arXiv:2209.15430](https://arxiv.org/abs/2209.15430)
 - **[SOTA]** Jack Lindsey, Adly Templeton, Jonathan Marcus, Thomas Conerly, Joshua Batson, Chris Olah. *Sparse Crosscoders for Cross-Layer Features and Model Diffing.* Transformer Circuits Thread, 2024.
-- **[SOTA]** Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola. *The Platonic Representation Hypothesis.* ICML, 2024. — arXiv:2405.07987
-- **[Empirical]** Wes Gurnee, Theo Horsley, Zifan Carl Guo, Tara Rezaei Kheirkhah, Qinyi Sun, Will Hathaway, Neel Nanda, Dimitris Bertsimas. *Universal Neurons in GPT2 Language Models.* TMLR, 2024. — arXiv:2401.12181
-- **[Critique]** Frances Ding, Jean-Stanislas Denain, Jacob Steinhardt. *Grounding Representation Similarity with Statistical Testing.* NeurIPS, 2021. — arXiv:2108.01661
-- **[Critique]** MohammadReza Davari, Stefan Horoi, Amine Natik, Guillaume Lajoie, Guy Wolf, Eugene Belilovsky. *Reliability of CKA as a Similarity Measure in Deep Learning.* ICLR, 2023.
-- **[Survey]** Max Klabunde, Tobias Schumacher, Markus Strohmaier, Florian Lemmerich. *Similarity of Neural Network Models: A Survey of Functional and Representational Measures.* ACM Computing Surveys, 2025.
-- **[Survey]** Lee Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
+- **[SOTA]** Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola. *The Platonic Representation Hypothesis.* ICML, 2024. — [arXiv:2405.07987](https://arxiv.org/abs/2405.07987)
+- **[Empirical]** Wes Gurnee, Theo Horsley, Zifan Carl Guo, Tara Rezaei Kheirkhah, Qinyi Sun, Will Hathaway, Neel Nanda, Dimitris Bertsimas. *Universal Neurons in GPT2 Language Models.* TMLR, 2024. — [arXiv:2401.12181](https://arxiv.org/abs/2401.12181)
+- **[Critique]** Frances Ding, Jean-Stanislas Denain, Jacob Steinhardt. *Grounding Representation Similarity with Statistical Testing.* NeurIPS, 2021. — [arXiv:2108.01661](https://arxiv.org/abs/2108.01661)
+- **[Critique]** MohammadReza Davari, Stefan Horoi, Amine Natik, Guillaume Lajoie, Guy Wolf, Eugene Belilovsky. *Reliability of CKA as a Similarity Measure in Deep Learning.* ICLR, 2023 — [arXiv:2210.16156](https://arxiv.org/abs/2210.16156)
+- **[Survey]** Max Klabunde, Tobias Schumacher, Markus Strohmaier, Florian Lemmerich. *Similarity of Neural Network Models: A Survey of Functional and Representational Measures.* ACM Computing Surveys, 2025 — [arXiv:2305.06329](https://arxiv.org/abs/2305.06329)
+- **[Survey]** Lee Sharkey et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

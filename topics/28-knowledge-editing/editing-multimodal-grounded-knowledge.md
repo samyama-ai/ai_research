@@ -4,10 +4,11 @@ title: "Editing Multimodal Grounded Knowledge"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Multimodal Grounded Knowledge
@@ -93,6 +94,8 @@ Third: **absent ground truth for locality.** "Unrelated image" is undefined. Sam
 - **Lifelong multimodal editing** — sequential edits at $n \ge 10^3$ with memory-based routers; Zhejiang NLP (EasyEdit maintainers) is the main source of tooling. *(frontier — verify)*
 - **Editing in unified any-to-any models** (image generation and understanding in one backbone) — whether an edit propagates to generated images. Essentially unstudied. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Gutiérrez et al. (2024) on *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models* ([DOI](https://doi.org/10.52202/079017-1902)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the multimodal generality gap $\Delta$ an editing failure or a recognition failure?
@@ -110,18 +113,20 @@ Third: **absent ground truth for locality.** "Unrelated image" is undefined. Sam
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — arXiv:2110.11309
-- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn. *Memory-Based Model Editing at Scale.* ICML 2022.
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[SOTA / benchmark]** Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang. *Can We Edit Multimodal Large Language Models?* EMNLP 2023. — arXiv:2310.08475
-- **[SOTA / benchmark]** Han Huang et al. *VLKEB: A Large Vision-Language Model Knowledge Editing Benchmark.* NeurIPS 2024 Datasets and Benchmarks Track.
-- **[SOTA / benchmark]** *MMKE-Bench: A Multimodal Editing Benchmark for Diverse Visual Knowledge.* ICLR 2025.
-- **[SOTA]** Kaihang Pan et al. *Towards Unified Multimodal Editing with Enhanced Knowledge Collaboration.* NeurIPS 2024.
-- **[Analysis]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Analysis]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — arXiv:2307.12976
-- **[Analysis]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale Leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024.
-- **[Survey]** Ningyu Zhang et al. *A Comprehensive Study of Knowledge Editing for Large Language Models.* 2024. — arXiv:2401.01286
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[Foundational]** Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn. *Memory-Based Model Editing at Scale.* ICML 2022 — [arXiv:2206.06520](https://arxiv.org/abs/2206.06520)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA / benchmark]** Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang. *Can We Edit Multimodal Large Language Models?* EMNLP 2023. — [arXiv:2310.08475](https://arxiv.org/abs/2310.08475) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.856)
+- **[SOTA / benchmark]** Han Huang et al. *VLKEB: A Large Vision-Language Model Knowledge Editing Benchmark.* NeurIPS 2024 Datasets and Benchmarks Track — [DOI](https://doi.org/10.52202/079017-0294)
+- **[SOTA / benchmark]** *MMKE-Bench: A Multimodal Editing Benchmark for Diverse Visual Knowledge.* ICLR 2025 — [arXiv:2502.19870](https://arxiv.org/abs/2502.19870)
+- **[SOTA]** Kaihang Pan et al. *Towards Unified Multimodal Editing with Enhanced Knowledge Collaboration.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3500)
+- **[Analysis]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Analysis]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Analysis]** Akshat Gupta, Anurag Rao, Gopala Anumanchipalli. *Model Editing at Scale Leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Survey]** Ningyu Zhang et al. *A Comprehensive Study of Knowledge Editing for Large Language Models.* 2024. — [arXiv:2401.01286](https://arxiv.org/abs/2401.01286)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Bernal Gutiérrez, Yiheng Shu, et al.. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-1902)
 
 ## 10. Worked Example
 

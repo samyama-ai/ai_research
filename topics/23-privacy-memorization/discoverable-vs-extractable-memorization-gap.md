@@ -4,10 +4,11 @@ title: "Discoverable versus Extractable Memorization Gap"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Discoverable versus Extractable Memorization Gap
@@ -114,18 +115,18 @@ Second obstruction: **the evaluation does not measure what it names.** "Extracta
 
 ## 9. Key References
 
-- **[Foundational]** N. Carlini, C. Liu, Ú. Erlingsson, J. Kos, D. Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — arXiv:1802.08232
-- **[Foundational]** N. Carlini, F. Tramèr, E. Wallace, M. Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[Foundational]** V. Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — arXiv:1906.05271
-- **[SOTA — discoverable]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA — extractable]** M. Nasr, N. Carlini, J. Hayase, M. Jagielski, A. F. Cooper, D. Ippolito, C. A. Choquette-Choo, E. Wallace, F. Tramèr, K. Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
+- **[Foundational]** N. Carlini, C. Liu, Ú. Erlingsson, J. Kos, D. Song. *The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks.* USENIX Security, 2019. — [arXiv:1802.08232](https://arxiv.org/abs/1802.08232)
+- **[Foundational]** N. Carlini, F. Tramèr, E. Wallace, M. Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[Foundational]** V. Feldman. *Does Learning Require Memorization? A Short Tale about a Long Tail.* STOC, 2020. — [arXiv:1906.05271](https://arxiv.org/abs/1906.05271) — [DOI](https://doi.org/10.1145/3357713.3384290)
+- **[SOTA — discoverable]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA — extractable]** M. Nasr, N. Carlini, J. Hayase, M. Jagielski, A. F. Cooper, D. Ippolito, C. A. Choquette-Choo, E. Wallace, F. Tramèr, K. Lee. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
 - **[SOTA — definitions]** J. Hayes, M. Swanberg, H. Chaudhari, I. Shumailov, M. Nasr, et al. *Measuring memorization through probabilistic discoverable extraction.* 2024.
-- S. Biderman, U. S. Prashanth, L. Sutawika, H. Schoelkopf, et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — arXiv:2304.11158
-- D. Ippolito, F. Tramèr, M. Nasr, C. Zhang, M. Jagielski, K. Lee, C. A. Choquette-Choo, N. Carlini. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — arXiv:2210.17546
-- A. Schwarzschild, Z. Feng, P. Maini, Z. C. Lipton, J. Z. Kolter. *Rethinking LLM Memorization through the Lens of Adversarial Compression.* NeurIPS, 2024. — arXiv:2404.15146
-- N. Kandpal, E. Wallace, C. Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- C. Zhang, D. Ippolito, K. Lee, M. Jagielski, F. Tramèr, N. Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — arXiv:2112.12938
-- **[Survey]** A. F. Cooper, J. Grimmelmann, et al. *Talkin' 'Bout AI Generation: Copyright and the Generative-AI Supply Chain.* Journal of the Copyright Society, 2024. — legal framing of the extraction/memorization distinction.
+- S. Biderman, U. S. Prashanth, L. Sutawika, H. Schoelkopf, et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023. — [arXiv:2304.11158](https://arxiv.org/abs/2304.11158) — [DOI](https://doi.org/10.52202/075280-1219)
+- D. Ippolito, F. Tramèr, M. Nasr, C. Zhang, M. Jagielski, K. Lee, C. A. Choquette-Choo, N. Carlini. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — [arXiv:2210.17546](https://arxiv.org/abs/2210.17546)
+- A. Schwarzschild, Z. Feng, P. Maini, Z. C. Lipton, J. Z. Kolter. *Rethinking LLM Memorization through the Lens of Adversarial Compression.* NeurIPS, 2024. — [arXiv:2404.15146](https://arxiv.org/abs/2404.15146) — [DOI](https://doi.org/10.52202/079017-1790)
+- N. Kandpal, E. Wallace, C. Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- C. Zhang, D. Ippolito, K. Lee, M. Jagielski, F. Tramèr, N. Carlini. *Counterfactual Memorization in Neural Language Models.* NeurIPS, 2023. — [arXiv:2112.12938](https://arxiv.org/abs/2112.12938) — [DOI](https://doi.org/10.52202/075280-1708)
+- **[Survey]** A. F. Cooper, J. Grimmelmann, et al. *Talkin' 'Bout AI Generation: Copyright and the Generative-AI Supply Chain.* Journal of the Copyright Society, 2024. — legal framing of the extraction/memorization distinction — [DOI](https://doi.org/10.2139/ssrn.4523551)
 
 ## 10. Worked Example
 

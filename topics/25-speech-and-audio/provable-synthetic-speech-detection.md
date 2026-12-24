@@ -4,10 +4,11 @@ title: "Provable Detection of Synthetic Speech"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Detection of Synthetic Speech
@@ -94,6 +95,8 @@ The binding obstruction is **an evaluation that does not measure what it names**
 - **Cryptographic watermarking ported to continuous signals** — instantiating pseudorandom error-correcting codes over neural-codec token streams. Plausible and largely unattempted *(frontier — verify)*.
 - **Conformal and distribution-free calibration** applied to spoof scores, to convert a score into a valid p-value under exchangeability — which the in-the-wild shift violates.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)); and Peng et al. (2024) on *VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.673)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does either detection path deliver a *validated* TPR at FPR $=10^{-3}$ under an adaptive, quality-constrained attack?
@@ -105,19 +108,21 @@ The binding obstruction is **an evaluation that does not measure what it names**
 
 ## 9. Key References
 
-- **[Foundational]** Todisco, Wang, Vestman, Sahidullah, Delgado, Nautsch, Yamagishi, Evans, Kinnunen, Lee. *ASVspoof 2019: Future Horizons in Spoofed and Fake Audio Detection.* Interspeech, 2019. — arXiv:1904.05441
-- **[Foundational]** Yamagishi, Wang, Todisco, Sahidullah, Patino, Nautsch, et al. *ASVspoof 2021: Accelerating Progress in Spoofed and Deepfake Speech Detection.* ASVspoof Workshop, 2021. — arXiv:2109.00537
-- **[SOTA]** Jung, Heo, Tak, Shim, Chung, Lee, Yu, Evans. *AASIST: Audio Anti-Spoofing Using Integrated Spectro-Temporal Graph Attention Networks.* ICASSP, 2022. — arXiv:2110.01200
-- **[SOTA]** Tak, Todisco, Wang, Jung, Yamagishi, Evans. *Automatic Speaker Verification Spoofing and Deepfake Detection Using Wav2vec 2.0 and Data Augmentation.* Odyssey, 2022.
-- **[SOTA]** San Roman, Fernandez, Elsahar, Défossez, Furon, Tran. *Proactive Detection of Voice Cloning with Localized Watermarking.* ICML, 2024. — arXiv:2401.17264
-- **[SOTA]** Chen, Wu, Liu, Ren, Tan, et al. *WavMark: Watermarking for Audio Generation.* 2023. — arXiv:2308.12770
-- **[Theory]** Zhang, Edelman, Francati, Venturi, Ateniese, Barak. *Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models.* ICML, 2024. — arXiv:2311.04378
-- **[Theory]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text Be Reliably Detected?* 2023. — arXiv:2303.11156
-- **[Theory]** Christ, Gunn. *Pseudorandom Error-Correcting Codes.* CRYPTO, 2024. — arXiv:2402.09370
-- **[Theory]** Christ, Gunn, Zamir. *Undetectable Watermarks for Language Models.* COLT, 2024. — arXiv:2306.09194
-- **[Empirical]** Müller, Czempin, Diekmann, Froghyar, Böttinger. *Does Audio Deepfake Detection Generalize?* Interspeech, 2022. — arXiv:2203.16263
-- **[Benchmark]** Liu, Hu, Zhang, Jia, Gong, et al. *AudioMarkBench: Benchmarking Robustness of Audio Watermarking.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.06979
-- **[Survey]** Yi, Tao, Fu, Wang, et al. *Audio Deepfake Detection: A Survey.* 2023. — arXiv:2308.14970
+- **[Foundational]** Todisco, Wang, Vestman, Sahidullah, Delgado, Nautsch, Yamagishi, Evans, Kinnunen, Lee. *ASVspoof 2019: Future Horizons in Spoofed and Fake Audio Detection.* Interspeech, 2019. — [arXiv:1904.05441](https://arxiv.org/abs/1904.05441)
+- **[Foundational]** Yamagishi, Wang, Todisco, Sahidullah, Patino, Nautsch, et al. *ASVspoof 2021: Accelerating Progress in Spoofed and Deepfake Speech Detection.* ASVspoof Workshop, 2021. — [arXiv:2109.00537](https://arxiv.org/abs/2109.00537) — [DOI](https://doi.org/10.21437/asvspoof.2021-8)
+- **[SOTA]** Jung, Heo, Tak, Shim, Chung, Lee, Yu, Evans. *AASIST: Audio Anti-Spoofing Using Integrated Spectro-Temporal Graph Attention Networks.* ICASSP, 2022. — [arXiv:2110.01200](https://arxiv.org/abs/2110.01200)
+- **[SOTA]** Tak, Todisco, Wang, Jung, Yamagishi, Evans. *Automatic Speaker Verification Spoofing and Deepfake Detection Using Wav2vec 2.0 and Data Augmentation.* Odyssey, 2022 — [DOI](https://doi.org/10.21437/odyssey.2022-16)
+- **[SOTA]** San Roman, Fernandez, Elsahar, Défossez, Furon, Tran. *Proactive Detection of Voice Cloning with Localized Watermarking.* ICML, 2024. — [arXiv:2401.17264](https://arxiv.org/abs/2401.17264)
+- **[SOTA]** Chen, Wu, Liu, Ren, Tan, et al. *WavMark: Watermarking for Audio Generation.* 2023. — [arXiv:2308.12770](https://arxiv.org/abs/2308.12770)
+- **[Theory]** Zhang, Edelman, Francati, Venturi, Ateniese, Barak. *Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models.* ICML, 2024. — [arXiv:2311.04378](https://arxiv.org/abs/2311.04378)
+- **[Theory]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text Be Reliably Detected?* 2023. — [arXiv:2303.11156](https://arxiv.org/abs/2303.11156)
+- **[Theory]** Christ, Gunn. *Pseudorandom Error-Correcting Codes.* CRYPTO, 2024. — [arXiv:2402.09370](https://arxiv.org/abs/2402.09370) — [DOI](https://doi.org/10.1007/978-3-031-68391-6_10)
+- **[Theory]** Christ, Gunn, Zamir. *Undetectable Watermarks for Language Models.* COLT, 2024. — [arXiv:2306.09194](https://arxiv.org/abs/2306.09194)
+- **[Empirical]** Müller, Czempin, Diekmann, Froghyar, Böttinger. *Does Audio Deepfake Detection Generalize?* Interspeech, 2022. — [arXiv:2203.16263](https://arxiv.org/abs/2203.16263) — [DOI](https://doi.org/10.21437/interspeech.2022-108)
+- **[Benchmark]** Liu, Hu, Zhang, Jia, Gong, et al. *AudioMarkBench: Benchmarking Robustness of Audio Watermarking.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.06979](https://arxiv.org/abs/2406.06979) — [DOI](https://doi.org/10.52202/079017-1656)
+- **[Survey]** Yi, Tao, Fu, Wang, et al. *Audio Deepfake Detection: A Survey.* 2023. — [arXiv:2308.14970](https://arxiv.org/abs/2308.14970)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
+- **[SOTA]** Puyuan Peng, Po-Yao Huang, et al.. *VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.673)
 
 ## 10. Worked Example
 

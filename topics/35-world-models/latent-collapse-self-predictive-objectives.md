@@ -4,10 +4,11 @@ title: "Latent Space Collapse Under Self-Predictive Objectives"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent Space Collapse Under Self-Predictive Objectives
@@ -83,6 +84,8 @@ Second obstruction: **non-identifiability of the mechanism.** Stop-gradient, EMA
 - **Plasticity/rank interventions.** Periodic resets, layer norm, and regenerative regularisation applied to world-model encoders specifically *(frontier — verify)*.
 - **V-JEPA-line video world models** (Meta AI) — anti-collapse evidence remains empirical probes, not proofs.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is dimensional collapse causal for control performance, or epiphenomenal?
@@ -103,20 +106,21 @@ Second obstruction: **non-identifiability of the mechanism.** Stop-gradient, EMA
 
 ## 9. Key References
 
-- **[Foundational]** Grill, Strub, Altché, Tallec, Richemond, et al. *Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning.* NeurIPS, 2020. — arXiv:2006.07733
-- **[Foundational]** Chen, He. *Exploring Simple Siamese Representation Learning.* CVPR, 2021. — arXiv:2011.10566
-- **[Theory SOTA]** Tian, Chen, Ganguli. *Understanding Self-Supervised Learning Dynamics without Contrastive Pairs.* ICML, 2021. — arXiv:2102.06810
-- **[Theory SOTA]** Tang, Guo, Richemond, Pires, Chandak, Munos, et al. *Understanding Self-Predictive Learning for Reinforcement Learning.* ICML, 2023. — arXiv:2212.03319
-- **[SOTA]** Ni, Eysenbach, Seyedsalehi, Ma, Gehring, Mahajan, Bacon. *Bridging State and History Representations: Understanding Self-Predictive RL.* ICLR, 2024. — arXiv:2401.08898
-- **[SOTA]** Schwarzer, Anand, Goel, Hjelm, Courville, Bachman. *Data-Efficient Reinforcement Learning with Self-Predictive Representations.* ICLR, 2021. — arXiv:2007.05929
-- **[SOTA]** Hansen, Su, Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — arXiv:2310.16828
-- **[SOTA]** Bardes, Ponce, LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR, 2022. — arXiv:2105.04906
-- **[Analysis]** Jing, Vincent, LeCun, Tian. *Understanding Dimensional Collapse in Contrastive Self-Supervised Learning.* ICLR, 2022. — arXiv:2110.09348
-- **[Analysis]** Kumar, Agarwal, Ghosh, Levine. *Implicit Under-Parameterization Inhibits Data-Efficient Deep Reinforcement Learning.* ICLR, 2021. — arXiv:2010.14498
-- **[Analysis]** Lyle, Rowland, Dabney. *Understanding and Preventing Capacity Loss in Reinforcement Learning.* ICLR, 2022. — arXiv:2204.09560
-- **[Analysis]** Richemond, Grill, Altché, Tallec, et al. *BYOL Works Even Without Batch Statistics.* NeurIPS SSL Workshop, 2020. — arXiv:2010.10241
+- **[Foundational]** Grill, Strub, Altché, Tallec, Richemond, et al. *Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning.* NeurIPS, 2020. — [arXiv:2006.07733](https://arxiv.org/abs/2006.07733)
+- **[Foundational]** Chen, He. *Exploring Simple Siamese Representation Learning.* CVPR, 2021. — [arXiv:2011.10566](https://arxiv.org/abs/2011.10566)
+- **[Theory SOTA]** Tian, Chen, Ganguli. *Understanding Self-Supervised Learning Dynamics without Contrastive Pairs.* ICML, 2021. — [arXiv:2102.06810](https://arxiv.org/abs/2102.06810)
+- **[Theory SOTA]** Tang, Guo, Richemond, Pires, Chandak, Munos, et al. *Understanding Self-Predictive Learning for Reinforcement Learning.* ICML, 2023. — [arXiv:2212.03319](https://arxiv.org/abs/2212.03319)
+- **[SOTA]** Ni, Eysenbach, Seyedsalehi, Ma, Gehring, Mahajan, Bacon. *Bridging State and History Representations: Understanding Self-Predictive RL.* ICLR, 2024. — [arXiv:2401.08898](https://arxiv.org/abs/2401.08898)
+- **[SOTA]** Schwarzer, Anand, Goel, Hjelm, Courville, Bachman. *Data-Efficient Reinforcement Learning with Self-Predictive Representations.* ICLR, 2021. — [arXiv:2007.05929](https://arxiv.org/abs/2007.05929)
+- **[SOTA]** Hansen, Su, Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
+- **[SOTA]** Bardes, Ponce, LeCun. *VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning.* ICLR, 2022. — [arXiv:2105.04906](https://arxiv.org/abs/2105.04906)
+- **[Analysis]** Jing, Vincent, LeCun, Tian. *Understanding Dimensional Collapse in Contrastive Self-Supervised Learning.* ICLR, 2022. — [arXiv:2110.09348](https://arxiv.org/abs/2110.09348)
+- **[Analysis]** Kumar, Agarwal, Ghosh, Levine. *Implicit Under-Parameterization Inhibits Data-Efficient Deep Reinforcement Learning.* ICLR, 2021. — [arXiv:2010.14498](https://arxiv.org/abs/2010.14498)
+- **[Analysis]** Lyle, Rowland, Dabney. *Understanding and Preventing Capacity Loss in Reinforcement Learning.* ICLR, 2022. — [arXiv:2204.09560](https://arxiv.org/abs/2204.09560)
+- **[Analysis]** Richemond, Grill, Altché, Tallec, et al. *BYOL Works Even Without Batch Statistics.* NeurIPS SSL Workshop, 2020. — [arXiv:2010.10241](https://arxiv.org/abs/2010.10241)
 - **[Position]** LeCun. *A Path Towards Autonomous Machine Intelligence.* OpenReview, 2022.
-- **[Survey]** Balestriero, Ibrahim, Sobal, Morcos, et al. *A Cookbook of Self-Supervised Learning.* 2023. — arXiv:2304.12210
+- **[Survey]** Balestriero, Ibrahim, Sobal, Morcos, et al. *A Cookbook of Self-Supervised Learning.* 2023. — [arXiv:2304.12210](https://arxiv.org/abs/2304.12210)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Cross-Tokenizer Distillation and Logit Alignment"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Tokenizer Distillation and Logit Alignment
@@ -107,6 +108,8 @@ Confounded control: every cross-tokenizer method consumes teacher forward passes
 - **Model merging across vocabularies** — FuseChat-style pipelines in open-source labs, mostly evaluated by leaderboard score.
 - **Speculative decoding with mismatched drafters** — an industrial driver: a shared-vocabulary constraint currently blocks reusing small models across families.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any cross-tokenizer logit loss beat sequence-level KD at matched total FLOPs?
@@ -126,21 +129,22 @@ Confounded control: every cross-tokenizer method consumes teacher forward passes
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — arXiv:1606.07947
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[Measurement]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP, 2021.
-- **[SOTA]** Nicolas Boizard, Kevin El Haddad, Céline Hudelot, Pierre Colombo. *Towards Cross-Tokenizer Distillation: the Universal Logit Distillation Loss for LLMs.* 2024.
-- **[SOTA]** Songming Zhang et al. *Dual-Space Knowledge Distillation for Large Language Models.* EMNLP, 2024.
-- **[SOTA]** Benjamin Minixhofer, Edoardo Ponti, Ivan Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS, 2024. — arXiv:2405.07883
-- **[SOTA]** Benjamin Minixhofer, Ivan Vulić, Edoardo Ponti. *Cross-Tokenizer Distillation via Approximate Likelihood Matching.* 2025.
-- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — arXiv:2306.08543
-- **[SOTA]** Rishabh Agarwal et al. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes.* ICLR, 2024. — arXiv:2306.13649
-- **[Related]** Fanqi Wan et al. *Knowledge Fusion of Large Language Models.* ICLR, 2024.
-- **[Related]** Benjamin Minixhofer, Fabian Paischer, Navid Rekabsaz. *WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer.* NAACL, 2022. — arXiv:2112.06598
-- **[Related]** Artidoro Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024.
-- **[Survey]** Xiaohan Xu et al. *A Survey on Knowledge Distillation of Large Language Models.* 2024.
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Yoon Kim, Alexander M. Rush. *Sequence-Level Knowledge Distillation.* EMNLP, 2016. — [arXiv:1606.07947](https://arxiv.org/abs/1606.07947) — [DOI](https://doi.org/10.18653/v1/d16-1139)
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Measurement]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.161)
+- **[SOTA]** Nicolas Boizard, Kevin El Haddad, Céline Hudelot, Pierre Colombo. *Towards Cross-Tokenizer Distillation: the Universal Logit Distillation Loss for LLMs.* 2024 — [arXiv:2402.12030](https://arxiv.org/abs/2402.12030)
+- **[SOTA]** Songming Zhang et al. *Dual-Space Knowledge Distillation for Large Language Models.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1010)
+- **[SOTA]** Benjamin Minixhofer, Edoardo Ponti, Ivan Vulić. *Zero-Shot Tokenizer Transfer.* NeurIPS, 2024. — [arXiv:2405.07883](https://arxiv.org/abs/2405.07883) — [DOI](https://doi.org/10.52202/079017-1484)
+- **[SOTA]** Benjamin Minixhofer, Ivan Vulić, Edoardo Ponti. *Cross-Tokenizer Distillation via Approximate Likelihood Matching.* 2025 — [DOI](https://doi.org/10.52202/085713-2653)
+- **[SOTA]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[SOTA]** Rishabh Agarwal et al. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes.* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[Related]** Fanqi Wan et al. *Knowledge Fusion of Large Language Models.* ICLR, 2024 — [arXiv:2401.10491](https://arxiv.org/abs/2401.10491)
+- **[Related]** Benjamin Minixhofer, Fabian Paischer, Navid Rekabsaz. *WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer.* NAACL, 2022. — [arXiv:2112.06598](https://arxiv.org/abs/2112.06598) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.293)
+- **[Related]** Artidoro Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* Meta AI, 2024 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Survey]** Xiaohan Xu et al. *A Survey on Knowledge Distillation of Large Language Models.* 2024 — [arXiv:2402.13116](https://arxiv.org/abs/2402.13116)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

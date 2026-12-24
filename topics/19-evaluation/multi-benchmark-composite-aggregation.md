@@ -4,10 +4,11 @@ title: "Aggregation Rules for Multi-Benchmark Composite Scores"
 topic: 19-evaluation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Aggregation Rules for Multi-Benchmark Composite Scores
@@ -123,20 +124,20 @@ The obstruction is **absent ground truth compounded by non-identifiability**, no
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth J. Arrow. *Social Choice and Individual Values.* Wiley, 1951.
+- **[Foundational]** Kenneth J. Arrow. *Social Choice and Individual Values.* Wiley, 1951 — [DOI](https://doi.org/10.2307/2549613)
 - **[Foundational]** John Kemeny. *Mathematics without Numbers.* Daedalus, 1959.
-- **[Foundational]** John Bartholdi, Craig Tovey & Michael Trick. *Voting schemes for which it can be difficult to tell who won the election.* Social Choice and Welfare, 1989.
-- **[Foundational]** Cynthia Dwork, Ravi Kumar, Moni Naor & D. Sivakumar. *Rank Aggregation Methods for the Web.* WWW, 2001.
-- **[SOTA]** Percy Liang et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — arXiv:2211.09110
-- **[SOTA]** Pierre Colombo, Nathan Noiry, Ekhine Irurozki & Stephan Clémençon. *What are the best systems? New perspectives on NLP Benchmarking.* NeurIPS, 2022. — arXiv:2202.03799
-- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu & Mikhail Yurochkin. *tinyBenchmarks: evaluating LLMs with fewer examples.* ICML, 2024. — arXiv:2402.14992
-- **[SOTA]** Yangjun Ruan, Chris J. Maddison & Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
-- **[Critique]** Mostafa Dehghani, Yi Tay, Alexey Gritsenko, Zhe Zhao, Neil Houlsby, Fernando Diaz, Donald Metzler & Oriol Vinyals. *The Benchmark Lottery.* 2021. — arXiv:2107.07002
-- **[Critique]** Kawin Ethayarajh & Dan Jurafsky. *Utility is in the Eye of the User: A Critique of NLP Leaderboards.* EMNLP, 2020. — arXiv:2009.13888
-- **[Critique]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — arXiv:2402.01781
-- **[Critique]** Ryan Burnell et al. *Rethink reporting of evaluation results in AI.* Science, 2023.
-- **[Survey]** Stella Biderman et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — arXiv:2405.14782
+- **[Foundational]** John Bartholdi, Craig Tovey & Michael Trick. *Voting schemes for which it can be difficult to tell who won the election.* Social Choice and Welfare, 1989 — [DOI](https://doi.org/10.1007/bf00303169)
+- **[Foundational]** Cynthia Dwork, Ravi Kumar, Moni Naor & D. Sivakumar. *Rank Aggregation Methods for the Web.* WWW, 2001 — [DOI](https://doi.org/10.1145/371920.372165)
+- **[SOTA]** Percy Liang et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — [arXiv:2211.09110](https://arxiv.org/abs/2211.09110)
+- **[SOTA]** Pierre Colombo, Nathan Noiry, Ekhine Irurozki & Stephan Clémençon. *What are the best systems? New perspectives on NLP Benchmarking.* NeurIPS, 2022. — [arXiv:2202.03799](https://arxiv.org/abs/2202.03799)
+- **[SOTA]** Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu & Mikhail Yurochkin. *tinyBenchmarks: evaluating LLMs with fewer examples.* ICML, 2024. — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
+- **[SOTA]** Yangjun Ruan, Chris J. Maddison & Tatsunori Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Critique]** Mostafa Dehghani, Yi Tay, Alexey Gritsenko, Zhe Zhao, Neil Houlsby, Fernando Diaz, Donald Metzler & Oriol Vinyals. *The Benchmark Lottery.* 2021. — [arXiv:2107.07002](https://arxiv.org/abs/2107.07002)
+- **[Critique]** Kawin Ethayarajh & Dan Jurafsky. *Utility is in the Eye of the User: A Critique of NLP Leaderboards.* EMNLP, 2020. — [arXiv:2009.13888](https://arxiv.org/abs/2009.13888) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.393)
+- **[Critique]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — [arXiv:2402.01781](https://arxiv.org/abs/2402.01781)
+- **[Critique]** Ryan Burnell et al. *Rethink reporting of evaluation results in AI.* Science, 2023 — [DOI](https://doi.org/10.1126/science.adf6369)
+- **[Survey]** Stella Biderman et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — [arXiv:2405.14782](https://arxiv.org/abs/2405.14782)
 
 ## 10. Worked Example
 

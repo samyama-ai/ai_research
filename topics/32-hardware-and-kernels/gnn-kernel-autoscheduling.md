@@ -4,10 +4,11 @@ title: "Compiler Autoscheduling for Irregular Graph Neural Network Kernels"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compiler Autoscheduling for Irregular Graph Neural Network Kernels
@@ -102,21 +103,21 @@ Third: distribution. SuiteSparse is dominated by scientific meshes ($\bar k \app
 
 ## 9. Key References
 
-- **[Foundational]** Fredrik Kjolstad, Shoaib Kamil, Stephen Chou, David Lugato, Saman Amarasinghe. *The Tensor Algebra Compiler.* OOPSLA 2017.
-- **[Foundational]** Ryan Senanayake, Changwan Hong, Ziheng Wang, Amalee Wilson, Stephen Chou, Shoaib Kamil, Saman Amarasinghe, Fredrik Kjolstad. *A Sparse Iteration Space Transformation Framework for Sparse Tensor Algebra.* OOPSLA 2020.
-- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI 2018.
-- **[Foundational]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI 2020.
-- **[SOTA]** Jaeyeon Won, Charith Mendis, Joel Emer, Saman Amarasinghe. *WACO: Learning Workload-Aware Co-optimization of the Format and Schedule of a Sparse Tensor Program.* ASPLOS 2023.
-- **[SOTA]** Zihao Ye, Ruihang Lai, Junru Shao, Tianqi Chen, Luis Ceze. *SparseTIR: Composable Abstractions for Sparse Compilation in Deep Learning.* ASPLOS 2023.
-- **[SOTA]** Peter Ahrens, Fredrik Kjolstad, Saman Amarasinghe. *Autoscheduling for Sparse Tensor Algebra with an Asymptotic Cost Model.* PLDI 2022.
-- **[SOTA]** Yuke Wang, Boyuan Feng, Zheng Wang, Guyue Huang, Yufei Ding. *TC-GNN: Bridging Sparse GNN Computation and Dense Tensor Cores on GPUs.* USENIX ATC 2023.
-- **[Systems]** Yuwei Hu et al. *FeatGraph: A Flexible and Efficient Backend for Graph Neural Network Systems.* SC 2020.
-- **[Systems]** Guyue Huang, Guohao Dai, Yu Wang, Huazhong Yang. *GE-SpMM: General-Purpose Sparse Matrix-Matrix Multiplication on GPUs for Graph Neural Networks.* SC 2020.
+- **[Foundational]** Fredrik Kjolstad, Shoaib Kamil, Stephen Chou, David Lugato, Saman Amarasinghe. *The Tensor Algebra Compiler.* OOPSLA 2017 — [DOI](https://doi.org/10.1145/3133901)
+- **[Foundational]** Ryan Senanayake, Changwan Hong, Ziheng Wang, Amalee Wilson, Stephen Chou, Shoaib Kamil, Saman Amarasinghe, Fredrik Kjolstad. *A Sparse Iteration Space Transformation Framework for Sparse Tensor Algebra.* OOPSLA 2020 — [DOI](https://doi.org/10.1145/3428226)
+- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI 2018 — [arXiv:1802.04799](https://arxiv.org/abs/1802.04799)
+- **[Foundational]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI 2020 — [arXiv:2006.06762](https://arxiv.org/abs/2006.06762)
+- **[SOTA]** Jaeyeon Won, Charith Mendis, Joel Emer, Saman Amarasinghe. *WACO: Learning Workload-Aware Co-optimization of the Format and Schedule of a Sparse Tensor Program.* ASPLOS 2023 — [DOI](https://doi.org/10.1145/3575693.3575742)
+- **[SOTA]** Zihao Ye, Ruihang Lai, Junru Shao, Tianqi Chen, Luis Ceze. *SparseTIR: Composable Abstractions for Sparse Compilation in Deep Learning.* ASPLOS 2023 — [DOI](https://doi.org/10.1145/3582016.3582047)
+- **[SOTA]** Peter Ahrens, Fredrik Kjolstad, Saman Amarasinghe. *Autoscheduling for Sparse Tensor Algebra with an Asymptotic Cost Model.* PLDI 2022 — [DOI](https://doi.org/10.1145/3519939.3523442)
+- **[SOTA]** Yuke Wang, Boyuan Feng, Zheng Wang, Guyue Huang, Yufei Ding. *TC-GNN: Bridging Sparse GNN Computation and Dense Tensor Cores on GPUs.* USENIX ATC 2023 — [arXiv:2112.02052](https://arxiv.org/abs/2112.02052)
+- **[Systems]** Yuwei Hu et al. *FeatGraph: A Flexible and Efficient Backend for Graph Neural Network Systems.* SC 2020 — [DOI](https://doi.org/10.1109/sc41405.2020.00075)
+- **[Systems]** Guyue Huang, Guohao Dai, Yu Wang, Huazhong Yang. *GE-SpMM: General-Purpose Sparse Matrix-Matrix Multiplication on GPUs for Graph Neural Networks.* SC 2020 — [DOI](https://doi.org/10.1109/sc41405.2020.00076)
 - **[Systems]** Zhiqiang Xie, Minjie Wang, Zihao Ye, Zheng Zhang, Rui Fan. *Graphiler: Optimizing Graph Neural Networks with Message Passing Data Flow Graph.* MLSys 2022.
-- **[Systems]** Duane Merrill, Michael Garland. *Merge-Based Parallel Sparse Matrix-Vector Multiplication.* SC 2016.
-- **[Systems]** Junya Arai, Hiroaki Shiokawa, Takeshi Yamamuro, Makoto Onizuka, Sotetsu Iwamura. *Rabbit Order: Just-in-Time Parallel Reordering for Fast Graph Analysis.* IPDPS 2016.
-- **[Dataset]** Timothy A. Davis, Yifan Hu. *The University of Florida Sparse Matrix Collection.* ACM TOMS, 2011.
-- **[Dataset]** Weihua Hu et al. *Open Graph Benchmark: Datasets for Machine Learning on Graphs.* NeurIPS 2020.
+- **[Systems]** Duane Merrill, Michael Garland. *Merge-Based Parallel Sparse Matrix-Vector Multiplication.* SC 2016 — [DOI](https://doi.org/10.1109/sc.2016.57)
+- **[Systems]** Junya Arai, Hiroaki Shiokawa, Takeshi Yamamuro, Makoto Onizuka, Sotetsu Iwamura. *Rabbit Order: Just-in-Time Parallel Reordering for Fast Graph Analysis.* IPDPS 2016 — [DOI](https://doi.org/10.1109/ipdps.2016.110)
+- **[Dataset]** Timothy A. Davis, Yifan Hu. *The University of Florida Sparse Matrix Collection.* ACM TOMS, 2011 — [DOI](https://doi.org/10.1145/2049662.2049663)
+- **[Dataset]** Weihua Hu et al. *Open Graph Benchmark: Datasets for Machine Learning on Graphs.* NeurIPS 2020 — [arXiv:2005.00687](https://arxiv.org/abs/2005.00687)
 - **[Survey]** Lianmin Zheng et al. *TenSet: A Large-Scale Program Performance Dataset for Learned Tensor Compilers.* NeurIPS 2021 Datasets and Benchmarks.
 
 ## 10. Worked Example

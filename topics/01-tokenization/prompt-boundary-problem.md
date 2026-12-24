@@ -4,10 +4,11 @@ title: "Prompt Boundary Problem in Autoregressive Completion"
 topic: 01-tokenization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prompt Boundary Problem in Autoregressive Completion
@@ -115,17 +116,17 @@ Third, **cover-set blowup is domain-specific**: on the strings where $\delta$ is
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP, 2021. — arXiv:2109.02550
-- **[SOTA]** Buu Phan, Brandon Amos, Itai Gat, Marton Havasi, Matthew Muckley, Karen Ullrich. *Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles.* ICLR, 2025. — arXiv:2410.09303
-- **[SOTA]** Tim Vieira, Ben LeBrun, Mario Giulianelli, Juan Luis Gastaldi, Brian DuSell, John Terilla, Timothy J. O'Donnell, Ryan Cotterell. *From Language Models over Tokens to Language Models over Characters.* 2024. — arXiv:2412.03719
-- **[SOTA]** Ben Athiwaratkun, Shiqi Wang, Mingyue Shang, Yuchen Tian, Zijian Wang, Sanjay Krishna Gouda, Sujan Kumar Gonugondla, Sanjay Krishna, et al. *Token Alignment via Character Matching for Subword Completion.* Findings of ACL, 2024. — arXiv:2403.08688
-- **[Analysis]** Nadezhda Chirkova, Germán Kruszewski, Jos Rozen, Marc Dymetman. *Should you marginalize over possible tokenizations?* ACL, 2023. — arXiv:2306.17757
-- **[Analysis]** Renato Lui Geh, Honghua Zhang, Kareem Ahmed, Benjie Wang, Guy Van den Broeck. *Where is the signal in tokenization space?* EMNLP, 2024. — arXiv:2408.08541
-- **[Analysis]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL, 2024. — arXiv:2403.01289
-- **[Analysis]** Aaditya K. Singh, DJ Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — arXiv:2402.14903
-- **[Related]** Mohammad Bavarian, Heewoo Jun, Nikolas Tezak, John Schulman, Christine McLeavey, Jerry Tworek, Mark Chen. *Efficient Training of Language Models to Fill in the Middle.* 2022. — arXiv:2207.14255
-- **[Related]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP, 2021. — [arXiv:2109.02550](https://arxiv.org/abs/2109.02550) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.161)
+- **[SOTA]** Buu Phan, Brandon Amos, Itai Gat, Marton Havasi, Matthew Muckley, Karen Ullrich. *Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles.* ICLR, 2025. — [arXiv:2410.09303](https://arxiv.org/abs/2410.09303)
+- **[SOTA]** Tim Vieira, Ben LeBrun, Mario Giulianelli, Juan Luis Gastaldi, Brian DuSell, John Terilla, Timothy J. O'Donnell, Ryan Cotterell. *From Language Models over Tokens to Language Models over Characters.* 2024. — [arXiv:2412.03719](https://arxiv.org/abs/2412.03719)
+- **[SOTA]** Ben Athiwaratkun, Shiqi Wang, Mingyue Shang, Yuchen Tian, Zijian Wang, Sanjay Krishna Gouda, Sujan Kumar Gonugondla, Sanjay Krishna, et al. *Token Alignment via Character Matching for Subword Completion.* Findings of ACL, 2024. — [arXiv:2403.08688](https://arxiv.org/abs/2403.08688)
+- **[Analysis]** Nadezhda Chirkova, Germán Kruszewski, Jos Rozen, Marc Dymetman. *Should you marginalize over possible tokenizations?* ACL, 2023. — [arXiv:2306.17757](https://arxiv.org/abs/2306.17757) — [DOI](https://doi.org/10.18653/v1/2023.acl-short.1)
+- **[Analysis]** Renato Lui Geh, Honghua Zhang, Kareem Ahmed, Benjie Wang, Guy Van den Broeck. *Where is the signal in tokenization space?* EMNLP, 2024. — [arXiv:2408.08541](https://arxiv.org/abs/2408.08541) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.230)
+- **[Analysis]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL, 2024. — [arXiv:2403.01289](https://arxiv.org/abs/2403.01289) — [DOI](https://doi.org/10.18653/v1/2024.acl-short.73)
+- **[Analysis]** Aaditya K. Singh, DJ Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — [arXiv:2402.14903](https://arxiv.org/abs/2402.14903)
+- **[Related]** Mohammad Bavarian, Heewoo Jun, Nikolas Tezak, John Schulman, Christine McLeavey, Jerry Tworek, Mark Chen. *Efficient Training of Language Models to Fill in the Middle.* 2022. — [arXiv:2207.14255](https://arxiv.org/abs/2207.14255)
+- **[Related]** Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
 - **[Practitioner]** Scott Lundberg. *The Art of Prompt Design: Prompt Boundaries and Token Healing.* Technical write-up / `guidance` documentation, 2023. (No peer-reviewed venue.)
 
 ## 10. Worked Example

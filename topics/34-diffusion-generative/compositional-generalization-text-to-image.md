@@ -4,10 +4,11 @@ title: "Compositional Generalization in Text-to-Image Models"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositional Generalization in Text-to-Image Models
@@ -89,6 +90,8 @@ The obstruction is **circular measurement plus uncertifiable support**, not comp
 - **Interpretability of binding.** Locating where attribute–object binding happens in cross-attention and MMDiT joint attention (follow-ups to Attend-and-Excite and to concept-space work from Tanaka/Lubana/Tanaka-adjacent groups). *(frontier — verify)*
 - **Controlled-support pretraining** on procedurally generated scenes (CLEVR-descendants, synthetic 3D renderers) where $\mathcal{S}$ is exactly known.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Flow-GRPO: Training Flow Matching Models via Online RL* ([DOI](https://doi.org/10.52202/085713-1362)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the compositionality gap a data-support artifact or an architectural limit?
@@ -101,19 +104,20 @@ The obstruction is **circular measurement plus uncertifiable support**, not comp
 
 ## 9. Key References
 
-- **[Foundational]** Liu, Li, Du, Tenenbaum, Torralba. *Compositional Visual Generation with Composable Diffusion Models.* ECCV, 2022. — arXiv:2206.01714
-- **[Foundational]** Thrush, Jiang, Bartolo, Singh, Williams, Kiela, Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR, 2022. — arXiv:2204.03162
-- **[Theory]** Wiedemer, Mayilvahanan, Bethge, Brendel. *Compositional Generalization from First Principles.* NeurIPS, 2023. — arXiv:2307.05596
-- **[Theory]** Lachapelle, Mahajan, Mitliagkas, Lacoste-Julien. *Additive Decoders for Latent Variables Identification and Cartesian-Product Extrapolation.* NeurIPS, 2023. — arXiv:2307.02598
-- **[Theory/Empirical]** Okawa, Lubana, Dick, Tanaka. *Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task.* NeurIPS, 2023. — arXiv:2310.09336
-- **[Benchmark]** Huang, Sun, Xie, Li, Liu. *T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation.* NeurIPS, 2023. — arXiv:2307.06350
-- **[Benchmark]** Ghosh, Hajishirzi, Schmidt. *GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2310.11513
-- **[Evaluation]** Lin, Yin, Ping, Zhou, et al. *Evaluating Text-to-Visual Generation with Image-to-Text Generation (VQAScore).* ECCV, 2024. — arXiv:2404.01291
-- **[Method]** Chefer, Alaluf, Vinker, Wolf, Cohen-Or. *Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models.* SIGGRAPH, 2023. — arXiv:2301.13826
-- **[Method]** Rassin, Hirsch, Glickman, Ravfogel, Goldberg, Chechik. *Linguistic Binding in Diffusion Models: Enhancing Attribute Correspondence through Attention Map Alignment.* NeurIPS, 2023. — arXiv:2306.08877
-- **[SOTA]** Esser, Kulal, Blattmann, et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (Stable Diffusion 3).* ICML, 2024. — arXiv:2403.03206
+- **[Foundational]** Liu, Li, Du, Tenenbaum, Torralba. *Compositional Visual Generation with Composable Diffusion Models.* ECCV, 2022. — [arXiv:2206.01714](https://arxiv.org/abs/2206.01714) — [DOI](https://doi.org/10.1007/978-3-031-19790-1_26)
+- **[Foundational]** Thrush, Jiang, Bartolo, Singh, Williams, Kiela, Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR, 2022. — [arXiv:2204.03162](https://arxiv.org/abs/2204.03162) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[Theory]** Wiedemer, Mayilvahanan, Bethge, Brendel. *Compositional Generalization from First Principles.* NeurIPS, 2023. — [arXiv:2307.05596](https://arxiv.org/abs/2307.05596) — [DOI](https://doi.org/10.52202/075280-0304)
+- **[Theory]** Lachapelle, Mahajan, Mitliagkas, Lacoste-Julien. *Additive Decoders for Latent Variables Identification and Cartesian-Product Extrapolation.* NeurIPS, 2023. — [arXiv:2307.02598](https://arxiv.org/abs/2307.02598) — [DOI](https://doi.org/10.52202/075280-1092)
+- **[Theory/Empirical]** Okawa, Lubana, Dick, Tanaka. *Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task.* NeurIPS, 2023. — [arXiv:2310.09336](https://arxiv.org/abs/2310.09336)
+- **[Benchmark]** Huang, Sun, Xie, Li, Liu. *T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation.* NeurIPS, 2023. — [arXiv:2307.06350](https://arxiv.org/abs/2307.06350) — [DOI](https://doi.org/10.1109/tpami.2025.3531907)
+- **[Benchmark]** Ghosh, Hajishirzi, Schmidt. *GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2310.11513](https://arxiv.org/abs/2310.11513) — [DOI](https://doi.org/10.52202/075280-2270)
+- **[Evaluation]** Lin, Yin, Ping, Zhou, et al. *Evaluating Text-to-Visual Generation with Image-to-Text Generation (VQAScore).* ECCV, 2024. — [arXiv:2404.01291](https://arxiv.org/abs/2404.01291) — [DOI](https://doi.org/10.1007/978-3-031-72673-6_20)
+- **[Method]** Chefer, Alaluf, Vinker, Wolf, Cohen-Or. *Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models.* SIGGRAPH, 2023. — [arXiv:2301.13826](https://arxiv.org/abs/2301.13826) — [DOI](https://doi.org/10.1145/3592116)
+- **[Method]** Rassin, Hirsch, Glickman, Ravfogel, Goldberg, Chechik. *Linguistic Binding in Diffusion Models: Enhancing Attribute Correspondence through Attention Map Alignment.* NeurIPS, 2023. — [arXiv:2306.08877](https://arxiv.org/abs/2306.08877) — [DOI](https://doi.org/10.52202/075280-0157)
+- **[SOTA]** Esser, Kulal, Blattmann, et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (Stable Diffusion 3).* ICML, 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
 - **[SOTA]** Betker, Goh, Jing, et al. *Improving Image Generation with Better Captions (DALL·E 3).* OpenAI technical report, 2023.
-- **[Analysis]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023. — arXiv:2210.01936
+- **[Analysis]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023. — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[SOTA]** Jie Liu, Gongye Liu, et al.. *Flow-GRPO: Training Flow Matching Models via Online RL.* 2025. — [DOI](https://doi.org/10.52202/085713-1362)
 
 ## 10. Worked Example
 

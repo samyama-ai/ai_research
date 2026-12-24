@@ -4,10 +4,11 @@ title: "Capability Elicitation Gap in Evaluation"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Capability Elicitation Gap in Evaluation
@@ -108,18 +109,18 @@ Two amplifiers: (a) the strategic case, where $M$'s behaviour depends on whether
 
 ## 9. Key References
 
-- **[Foundational]** J. Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — arXiv:2201.11903
-- **[Foundational]** X. Wang et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
-- **[SOTA]** B. Brown, J. Juravsky, R. Ehrlich, R. Clark, Q. V. Le, C. Ré, A. Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** R. Greenblatt, F. Roger, D. Krasheninnikov, D. Krueger. *Stress-Testing Capability Elicitation With Password-Locked Models.* NeurIPS, 2024. — arXiv:2405.19550
-- **[SOTA]** T. van der Weij, F. Hofstätter, O. Jaffe, S. F. Brown, F. R. Ward. *AI Sandbagging: Language Models can Strategically Underperform on Evaluations.* 2024. — arXiv:2406.07358
-- **[SOTA]** M. Phuong et al. *Evaluating Frontier Models for Dangerous Capabilities.* Google DeepMind, 2024. — arXiv:2403.13793
-- **[SOTA]** H. Sclar, Y. Choi, Y. Tsvetkov, A. Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — arXiv:2310.11324
-- **[Related]** E. Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — arXiv:2401.05566
-- **[Related]** R. Greenblatt, B. Shlegeris, K. Sachan, F. Roger. *AI Control: Improving Safety Despite Intentional Subversion.* ICML, 2024. — arXiv:2312.06942
-- **[Related]** H. Wijk et al. *RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents against Human Experts.* METR, 2024. — arXiv:2411.15114
-- **[Survey]** J. Clymer, N. Gabrieli, D. Krueger, T. Larsen. *Safety Cases: How to Justify the Safety of Advanced AI Systems.* 2024. — arXiv:2403.10462
-- **[Survey]** Y. Chang et al. *A Survey on Evaluation of Large Language Models.* ACM TIST, 2024.
+- **[Foundational]** J. Wei et al. *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.* NeurIPS, 2022. — [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- **[Foundational]** X. Wang et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** B. Brown, J. Juravsky, R. Ehrlich, R. Clark, Q. V. Le, C. Ré, A. Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** R. Greenblatt, F. Roger, D. Krasheninnikov, D. Krueger. *Stress-Testing Capability Elicitation With Password-Locked Models.* NeurIPS, 2024. — [arXiv:2405.19550](https://arxiv.org/abs/2405.19550) — [DOI](https://doi.org/10.52202/079017-2209)
+- **[SOTA]** T. van der Weij, F. Hofstätter, O. Jaffe, S. F. Brown, F. R. Ward. *AI Sandbagging: Language Models can Strategically Underperform on Evaluations.* 2024. — [arXiv:2406.07358](https://arxiv.org/abs/2406.07358)
+- **[SOTA]** M. Phuong et al. *Evaluating Frontier Models for Dangerous Capabilities.* Google DeepMind, 2024. — [arXiv:2403.13793](https://arxiv.org/abs/2403.13793)
+- **[SOTA]** H. Sclar, Y. Choi, Y. Tsvetkov, A. Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[Related]** E. Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* Anthropic, 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[Related]** R. Greenblatt, B. Shlegeris, K. Sachan, F. Roger. *AI Control: Improving Safety Despite Intentional Subversion.* ICML, 2024. — [arXiv:2312.06942](https://arxiv.org/abs/2312.06942)
+- **[Related]** H. Wijk et al. *RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents against Human Experts.* METR, 2024. — [arXiv:2411.15114](https://arxiv.org/abs/2411.15114)
+- **[Survey]** J. Clymer, N. Gabrieli, D. Krueger, T. Larsen. *Safety Cases: How to Justify the Safety of Advanced AI Systems.* 2024. — [arXiv:2403.10462](https://arxiv.org/abs/2403.10462)
+- **[Survey]** Y. Chang et al. *A Survey on Evaluation of Large Language Models.* ACM TIST, 2024 — [DOI](https://doi.org/10.1145/3641289)
 
 ## 10. Worked Example
 

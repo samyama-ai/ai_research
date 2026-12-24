@@ -4,10 +4,11 @@ title: "Detecting Machine-Generated Text in Web Crawls"
 topic: 06-data-pipeline
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Machine-Generated Text in Web Crawls
@@ -91,6 +92,8 @@ The blocker: to convert an observed positive rate into a prevalence you need $\m
 - **Curation-effect studies.** FineWeb/HuggingFace, DataComp-LM, and Allen AI (OLMo/Dolma) publish filter ablations; none isolates a machine-generated-text filter as an arm. *(frontier — verify.)*
 - **Synthetic-data scaling laws.** Dohmatob et al. (*A Tale of Tails*, ICML 2024; *Strong Model Collapse*, 2024) — quantifying how a synthetic fraction distorts scaling exponents.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wu et al. (2025) on *A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future Directions* ([DOI](https://doi.org/10.1162/coli_a_00549)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does removing detector-flagged text from a pretraining corpus improve downstream loss, and what is the crawl's true $\pi$?
@@ -107,23 +110,24 @@ The blocker: to convert an observed positive rate into a prevalence you need $\m
 
 ## 9. Key References
 
-- **[Foundational]** Gehrmann, Strobelt, Rush. *GLTR: Statistical Detection and Visualization of Generated Text.* ACL (demo), 2019. — arXiv:1906.04043
-- **[Foundational]** Mitchell, Lee, Khazatsky, Manning, Finn. *DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature.* ICML, 2023. — arXiv:2301.11305
-- **[Theory]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text Be Reliably Detected?* TMLR, 2025 (first posted 2023). — arXiv:2303.11156
-- **[Theory]** Chakraborty, Bedi, Zhu, An, Manocha, Huang. *On the Possibilities of AI-Generated Text Detection.* 2023. — arXiv:2304.04736
+- **[Foundational]** Gehrmann, Strobelt, Rush. *GLTR: Statistical Detection and Visualization of Generated Text.* ACL (demo), 2019. — [arXiv:1906.04043](https://arxiv.org/abs/1906.04043) — [DOI](https://doi.org/10.18653/v1/p19-3019)
+- **[Foundational]** Mitchell, Lee, Khazatsky, Manning, Finn. *DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature.* ICML, 2023. — [arXiv:2301.11305](https://arxiv.org/abs/2301.11305)
+- **[Theory]** Sadasivan, Kumar, Balasubramanian, Wang, Feizi. *Can AI-Generated Text Be Reliably Detected?* TMLR, 2025 (first posted 2023). — [arXiv:2303.11156](https://arxiv.org/abs/2303.11156)
+- **[Theory]** Chakraborty, Bedi, Zhu, An, Manocha, Huang. *On the Possibilities of AI-Generated Text Detection.* 2023. — [arXiv:2304.04736](https://arxiv.org/abs/2304.04736)
 - **[Theory]** Zhang, Edelman, Francati, Venturi, Ateniese, Barak. *Watermarks in the Sand: Impossibility of Strong Watermarking for Language Models.* ICLR, 2024.
-- **[SOTA]** Hans, Schwarzschild, Cherepanova, Kazemi, Saha, Goldblum, Geiping, Goldstein. *Spotting LLMs With Binoculars: Zero-Shot Detection of Machine-Generated Text.* ICML, 2024. — arXiv:2401.12070
-- **[SOTA]** Bao, Zhao, Teng, Yang, Zhang. *Fast-DetectGPT: Efficient Zero-Shot Detection of Machine-Generated Text via Conditional Probability Curvature.* ICLR, 2024.
-- **[Benchmark]** Dugan, Hwang, Trhlík, Ludan, Zhu, Xu, Ippolito, Callison-Burch. *RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors.* ACL, 2024.
-- **[Benchmark]** Li, Li, Liu, Wang, Zhang, et al. *MAGE: Machine-Generated Text Detection in the Wild.* ACL, 2024.
-- **[Watermarking]** Kirchenbauer, Geiping, Wen, Katz, Miers, Goldstein. *A Watermark for Large Language Models.* ICML, 2023.
-- **[Watermarking]** Dathathri, See, Ghaisas, et al. *Scalable Watermarking for Identifying Large Language Model Outputs.* Nature, 2024.
-- **[Prevalence]** Liang, Zhang, Cao, Wang, Ding, et al. *Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews.* ICML, 2024.
-- **[Prevalence]** Thompson, Dhaliwal, Frisch, Domhan, Federico. *A Shocking Amount of the Web is Machine Translated: Insights from Multi-Way Parallelism.* Findings of ACL, 2024. — arXiv:2401.05749
-- **[Bias]** Liang, Yuksekgonul, Mao, Wu, Zou. *GPT Detectors Are Biased Against Non-Native English Writers.* Patterns, 2023.
-- **[Consequence]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI Models Collapse When Trained on Recursively Generated Data.* Nature 631, 2024.
-- **[Consequence]** Gerstgrasser, Schaeffer, Dey, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024.
+- **[SOTA]** Hans, Schwarzschild, Cherepanova, Kazemi, Saha, Goldblum, Geiping, Goldstein. *Spotting LLMs With Binoculars: Zero-Shot Detection of Machine-Generated Text.* ICML, 2024. — [arXiv:2401.12070](https://arxiv.org/abs/2401.12070)
+- **[SOTA]** Bao, Zhao, Teng, Yang, Zhang. *Fast-DetectGPT: Efficient Zero-Shot Detection of Machine-Generated Text via Conditional Probability Curvature.* ICLR, 2024 — [arXiv:2310.05130](https://arxiv.org/abs/2310.05130)
+- **[Benchmark]** Dugan, Hwang, Trhlík, Ludan, Zhu, Xu, Ippolito, Callison-Burch. *RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors.* ACL, 2024 — [arXiv:2405.07940](https://arxiv.org/abs/2405.07940)
+- **[Benchmark]** Li, Li, Liu, Wang, Zhang, et al. *MAGE: Machine-Generated Text Detection in the Wild.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.3)
+- **[Watermarking]** Kirchenbauer, Geiping, Wen, Katz, Miers, Goldstein. *A Watermark for Large Language Models.* ICML, 2023 — [arXiv:2301.10226](https://arxiv.org/abs/2301.10226)
+- **[Watermarking]** Dathathri, See, Ghaisas, et al. *Scalable Watermarking for Identifying Large Language Model Outputs.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-08025-4)
+- **[Prevalence]** Liang, Zhang, Cao, Wang, Ding, et al. *Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews.* ICML, 2024 — [arXiv:2403.07183](https://arxiv.org/abs/2403.07183)
+- **[Prevalence]** Thompson, Dhaliwal, Frisch, Domhan, Federico. *A Shocking Amount of the Web is Machine Translated: Insights from Multi-Way Parallelism.* Findings of ACL, 2024. — [arXiv:2401.05749](https://arxiv.org/abs/2401.05749) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.103)
+- **[Bias]** Liang, Yuksekgonul, Mao, Wu, Zou. *GPT Detectors Are Biased Against Non-Native English Writers.* Patterns, 2023 — [arXiv:2304.02819](https://arxiv.org/abs/2304.02819)
+- **[Consequence]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI Models Collapse When Trained on Recursively Generated Data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Consequence]** Gerstgrasser, Schaeffer, Dey, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024 — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
 - **[Survey]** Wu, Yang, Zhan, Yuan, Cui, Wong. *A Survey on LLM-Generated Text Detection.* Computational Linguistics, 2025.
+- **[SOTA]** Junchao Wu, Shu Yang, et al.. *A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future Directions.* 2025. — [DOI](https://doi.org/10.1162/coli_a_00549)
 
 ## 10. Worked Example
 

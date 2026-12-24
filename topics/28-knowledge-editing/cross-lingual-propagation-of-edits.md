@@ -4,10 +4,11 @@ title: "Cross-Lingual Propagation of Edits"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Propagation of Edits
@@ -107,17 +108,17 @@ Compute is not the obstruction: BLOOMZ-7B-scale editing sweeps are a few GPU-day
 
 ## 9. Key References
 
-- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[SOTA]** Jiaan Wang, Yunlong Liang, Zengkui Sun, Yuxuan Cao, Jiarong Xu, Fandong Meng. *Cross-Lingual Knowledge Editing in Large Language Models.* ACL, 2024. — arXiv:2309.08952
-- **[SOTA]** Himanshu Beniwal, Kowsik Nandagopan D, Mayank Singh. *Cross-Lingual Editing in Multilingual Language Models.* Findings of EACL, 2024.
-- **[SOTA]** Zihao Wei et al. *MLaKE: Multilingual Knowledge Editing Benchmark for Large Language Models.* NAACL, 2025.
-- **[Mechanism]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL, 2024. — arXiv:2402.10588
-- **[Mechanism]** Yiran Zhao et al. *How do Large Language Models Handle Multilingualism?* NeurIPS, 2024. — arXiv:2402.18815
-- **[Mechanism]** Yuheng Chen, Pengfei Cao, Yubo Chen, Kang Liu, Jun Zhao. *Journey to the Center of the Knowledge Neurons: Discoveries of Language-Independent Knowledge Neurons and Degenerate Knowledge Neurons.* AAAI, 2024.
-- **[Critique]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — arXiv:2307.12976
-- **[Survey]** Ningyu Zhang et al. *A Comprehensive Study of Knowledge Editing for Large Language Models.* 2024. — arXiv:2401.01286
+- **[Foundational]** Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Jiaan Wang, Yunlong Liang, Zengkui Sun, Yuxuan Cao, Jiarong Xu, Fandong Meng. *Cross-Lingual Knowledge Editing in Large Language Models.* ACL, 2024. — [arXiv:2309.08952](https://arxiv.org/abs/2309.08952)
+- **[SOTA]** Himanshu Beniwal, Kowsik Nandagopan D, Mayank Singh. *Cross-Lingual Editing in Multilingual Language Models.* Findings of EACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-eacl.140)
+- **[SOTA]** Zihao Wei et al. *MLaKE: Multilingual Knowledge Editing Benchmark for Large Language Models.* NAACL, 2025 — [arXiv:2404.04990](https://arxiv.org/abs/2404.04990)
+- **[Mechanism]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL, 2024. — [arXiv:2402.10588](https://arxiv.org/abs/2402.10588) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Mechanism]** Yiran Zhao et al. *How do Large Language Models Handle Multilingualism?* NeurIPS, 2024. — [arXiv:2402.18815](https://arxiv.org/abs/2402.18815) — [DOI](https://doi.org/10.52202/079017-0489)
+- **[Mechanism]** Yuheng Chen, Pengfei Cao, Yubo Chen, Kang Liu, Jun Zhao. *Journey to the Center of the Knowledge Neurons: Discoveries of Language-Independent Knowledge Neurons and Degenerate Knowledge Neurons.* AAAI, 2024 — [DOI](https://doi.org/10.1609/aaai.v38i16.29735)
+- **[Critique]** Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Critique]** Roi Cohen, Eden Biran, Ori Yoran, Amir Globerson, Mor Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Survey]** Ningyu Zhang et al. *A Comprehensive Study of Knowledge Editing for Large Language Models.* 2024. — [arXiv:2401.01286](https://arxiv.org/abs/2401.01286)
 
 ## 10. Worked Example
 

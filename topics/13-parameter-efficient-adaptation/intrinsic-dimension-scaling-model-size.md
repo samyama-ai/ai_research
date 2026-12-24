@@ -4,10 +4,11 @@ title: "Intrinsic Dimension Scaling with Model Size"
 topic: 13-parameter-efficient-adaptation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Intrinsic Dimension Scaling with Model Size
@@ -95,6 +96,8 @@ with $P$ a fixed random projection with (approximately) orthonormal columns, gen
 - **LoRA-vs-full-FT equivalence** — Databricks/Columbia lines (Biderman et al. 2024; Shuttleworth et al. 2024) argue rank sufficiency is task-dependent and that instruction-tuning-like tasks are the easy case.
 - **Data-side ID estimators** — TwoNN (Facco et al., *Scientific Reports* 2017) and Ansuini et al. (NeurIPS 2019) on representation ID; occasionally proposed as a cheap proxy for parameter-space $d_{90}$, with no established link.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pythia at $\{160\text{M}, 410\text{M}, 1.0\text{B}, 1.4\text{B}, 2.8\text{B}, 6.9\text{B}\}$ — six sizes, identical data in identical order, all at 300B tokens. Tasks: MNLI (392k), BoolQ, and a held-out code-completion task (non-saturated, so the threshold is meaningful). Fastfood projection, $d \in \{2^4, \dots, 2^{16}\}$, binary search, 3 seeds.
@@ -107,17 +110,18 @@ with $P$ a fixed random projection with (approximately) orthonormal columns, gen
 
 ## 9. Key References
 
-- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR 2018. — arXiv:1804.08838
-- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — arXiv:2012.13255
-- **[SOTA]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — arXiv:2106.09685
-- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — arXiv:2405.09673
-- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — arXiv:2410.21228
-- **[Method]** Qingru Zhang, Minshuo Chen, Alexander Bukharin, Pengcheng He, Yu Cheng, Weizhu Chen, Tuo Zhao. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR 2023. — arXiv:2303.10512
+- **[Foundational]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR 2018. — [arXiv:1804.08838](https://arxiv.org/abs/1804.08838)
+- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[SOTA]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Reece Shuttleworth, Jacob Andreas, Antonio Torralba, Pratyusha Sharma. *LoRA vs Full Fine-tuning: An Illusion of Equivalence.* 2024. — [arXiv:2410.21228](https://arxiv.org/abs/2410.21228) — [DOI](https://doi.org/10.52202/085713-5808)
+- **[Method]** Qingru Zhang, Minshuo Chen, Alexander Bukharin, Pengcheng He, Yu Cheng, Weizhu Chen, Tuo Zhao. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR 2023. — [arXiv:2303.10512](https://arxiv.org/abs/2303.10512)
 - **[Method]** Quoc Le, Tamás Sarlós, Alex Smola. *Fastfood — Approximating Kernel Expansions in Loglinear Time.* ICML 2013.
-- **[Related]** Phillip Pope, Chen Zhu, Ahmed Abdelkader, Micah Goldblum, Tom Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR 2021. — arXiv:2104.08894
-- **[Related]** Elena Facco, Maria d'Errico, Alex Rodriguez, Alessandro Laio. *Estimating the intrinsic dimension of datasets by a minimal neighborhood information.* Scientific Reports 7, 2017.
-- **[Infrastructure]** Stella Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — arXiv:2304.01373
-- **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — arXiv:2303.15647
+- **[Related]** Phillip Pope, Chen Zhu, Ahmed Abdelkader, Micah Goldblum, Tom Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR 2021. — [arXiv:2104.08894](https://arxiv.org/abs/2104.08894)
+- **[Related]** Elena Facco, Maria d'Errico, Alex Rodriguez, Alessandro Laio. *Estimating the intrinsic dimension of datasets by a minimal neighborhood information.* Scientific Reports 7, 2017 — [DOI](https://doi.org/10.1038/s41598-017-11873-y)
+- **[Infrastructure]** Stella Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Survey]** Vladislav Lialin, Vijeta Deshpande, Anna Rumshisky. *Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning.* 2023. — [arXiv:2303.15647](https://arxiv.org/abs/2303.15647)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

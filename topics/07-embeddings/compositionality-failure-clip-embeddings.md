@@ -4,10 +4,11 @@ title: "Compositionality Failures in Contrastive Vision-Language Embeddings"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositionality Failures in Contrastive Vision-Language Embeddings
@@ -105,17 +106,17 @@ Second obstruction: **absent ground truth on the image side**. Attribute–objec
 
 ## 9. Key References
 
-- **[Foundational]** Radford, Kim, Hallacy, Ramesh, Goh, Agarwal, Sastry, Askell, Mishkin, Clark, Krueger, Sutskever. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020
-- **[Foundational]** Thrush, Jiang, Bartolo, Singh, Williams, Kiela, Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR 2022. — arXiv:2204.03162
-- **[Foundational]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR 2023. — arXiv:2210.01936
-- **[SOTA]** Hsieh, Zhang, Ma, Kembhavi, Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2306.14610
-- **[SOTA]** Doveh, Arbelle, Harary, Herzig, Kim, Cascante-Bonilla, Alfassy, Panda, Giryes, Feris, Ullman, Karlinsky. *Dense and Aligned Captions (DAC) Promote Compositional Reasoning in VL Models.* NeurIPS 2023.
-- **[Analysis]** Diwan, Berry, Choi, Harwath, Mahowald. *Why is Winoground Hard? Investigating Failures in Visuo-Linguistic Compositionality.* EMNLP 2022. — arXiv:2211.00768
-- **[Analysis]** Campbell, Rane, Giallanza, de Sabbata, Ghods, Joshi, Ku, Frankland, Griffiths, Cohen, Webb. *Understanding the Limits of Vision Language Models Through the Lens of the Binding Problem.* NeurIPS 2024.
-- **[Theory]** Nakada, Gulluk, Deng, Ji, Zou, Zhang. *Understanding Multimodal Contrastive Learning and Incorporating Unpaired Data.* AISTATS 2023. — arXiv:2302.06232
-- **[Theory]** Trager, Perera, Zancato, Achille, Bhatia, Soatto. *Linear Spaces of Meanings: Compositional Structures in Vision-Language Models.* ICCV 2023. — arXiv:2302.14383
-- **[Survey/Benchmark]** Ma, Hoang, Krishna, Bisk, et al. *CREPE: Can Vision-Language Foundation Models Reason Compositionally?* CVPR 2023. — arXiv:2212.07796
-- **[Benchmark]** Parcalabescu, Cafagna, Muradjan, Frank, Calixto, Gatt. *VALSE: A Task-Independent Benchmark for Vision and Language Models Centered on Linguistic Phenomena.* ACL 2022. — arXiv:2112.07566
+- **[Foundational]** Radford, Kim, Hallacy, Ramesh, Goh, Agarwal, Sastry, Askell, Mishkin, Clark, Krueger, Sutskever. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Foundational]** Thrush, Jiang, Bartolo, Singh, Williams, Kiela, Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR 2022. — [arXiv:2204.03162](https://arxiv.org/abs/2204.03162) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[Foundational]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR 2023. — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[SOTA]** Hsieh, Zhang, Ma, Kembhavi, Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2306.14610](https://arxiv.org/abs/2306.14610) — [DOI](https://doi.org/10.52202/075280-1355)
+- **[SOTA]** Doveh, Arbelle, Harary, Herzig, Kim, Cascante-Bonilla, Alfassy, Panda, Giryes, Feris, Ullman, Karlinsky. *Dense and Aligned Captions (DAC) Promote Compositional Reasoning in VL Models.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-3327)
+- **[Analysis]** Diwan, Berry, Choi, Harwath, Mahowald. *Why is Winoground Hard? Investigating Failures in Visuo-Linguistic Compositionality.* EMNLP 2022. — [arXiv:2211.00768](https://arxiv.org/abs/2211.00768) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.143)
+- **[Analysis]** Campbell, Rane, Giallanza, de Sabbata, Ghods, Joshi, Ku, Frankland, Griffiths, Cohen, Webb. *Understanding the Limits of Vision Language Models Through the Lens of the Binding Problem.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3604)
+- **[Theory]** Nakada, Gulluk, Deng, Ji, Zou, Zhang. *Understanding Multimodal Contrastive Learning and Incorporating Unpaired Data.* AISTATS 2023. — [arXiv:2302.06232](https://arxiv.org/abs/2302.06232)
+- **[Theory]** Trager, Perera, Zancato, Achille, Bhatia, Soatto. *Linear Spaces of Meanings: Compositional Structures in Vision-Language Models.* ICCV 2023. — [arXiv:2302.14383](https://arxiv.org/abs/2302.14383) — [DOI](https://doi.org/10.1109/iccv51070.2023.01412)
+- **[Survey/Benchmark]** Ma, Hoang, Krishna, Bisk, et al. *CREPE: Can Vision-Language Foundation Models Reason Compositionally?* CVPR 2023. — [arXiv:2212.07796](https://arxiv.org/abs/2212.07796) — [DOI](https://doi.org/10.1109/cvpr52729.2023.01050)
+- **[Benchmark]** Parcalabescu, Cafagna, Muradjan, Frank, Calixto, Gatt. *VALSE: A Task-Independent Benchmark for Vision and Language Models Centered on Linguistic Phenomena.* ACL 2022. — [arXiv:2112.07566](https://arxiv.org/abs/2112.07566) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.567)
 
 ## 10. Worked Example
 

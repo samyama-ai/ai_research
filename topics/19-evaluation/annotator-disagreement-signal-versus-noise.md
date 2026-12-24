@@ -4,10 +4,11 @@ title: "Inter-Annotator Disagreement as Signal Versus Noise"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inter-Annotator Disagreement as Signal Versus Noise
@@ -93,6 +94,8 @@ Third: **entropy estimation bias at small $m$.** At the $m=3$–$5$ typical of b
 - **LLM annotators and disagreement collapse** — evidence that LLM label distributions are systematically lower-entropy than human ones, so replacing crowds with models erases the signal being studied. *(frontier — verify: the effect is repeatedly reported but the sampling-temperature confound is rarely controlled.)*
 - **Annotation-error detection** at benchmark scale (Cleanlab lineage; MMLU/GPQA audits) — separating error from ambiguity is the explicit goal, and the two are still conflated in most audit protocols.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kirk et al. (2024) on *The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models* ([DOI](https://doi.org/10.52202/079017-3342)); and Hashemi et al. (2024) on *LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.745)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** What fraction of observed disagreement is within-annotator instability rather than item ambiguity or between-annotator bias?
@@ -107,21 +110,23 @@ the share of total observed disagreement attributable to *item-driven* within-an
 
 ## 9. Key References
 
-- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society C, 1979.
-- **[Foundational]** R. Artstein, M. Poesio. *Inter-Coder Agreement for Computational Linguistics.* Computational Linguistics 34(4), 2008.
-- **[Foundational]** D. Reidsma, J. Carletta. *Reliability Measurement Without Limits.* Computational Linguistics 34(3), 2008.
-- **[Foundational]** L. Aroyo, C. Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine 36(1), 2015.
-- **[SOTA]** E. Pavlick, T. Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL 7, 2019.
-- **[SOTA]** Y. Nie, X. Zhou, M. Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP 2020.
-- **[SOTA]** A. M. Davani, M. Díaz, V. Prabhakaran. *Dealing with Disagreements: Looking Beyond the Majority Vote in Subjective Annotation.* TACL 10, 2022.
-- **[SOTA]** J. Peterson, R. Battleday, T. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV 2019.
-- **[SOTA]** J. Baan, W. Aziz, B. Plank, R. Fernández. *Stop Measuring Calibration When Humans Disagree.* EMNLP 2022.
-- **[SOTA]** C. Northcutt, A. Athalye, J. Mueller. *Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks.* NeurIPS Datasets and Benchmarks, 2021.
-- **[Survey]** A. Uma, T. Fornaciari, D. Hovy, S. Paun, B. Plank, M. Poesio. *Learning from Disagreement: A Survey.* JAIR 72, 2021.
-- **[Survey]** B. Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP 2022.
-- **[Context]** P. Röttger, B. Vidgen, D. Hovy, J. Pierrehumbert. *Two Contrasting Data Annotation Paradigms for Subjective NLP Tasks.* NAACL 2022.
-- **[Context]** M. Sap, S. Swayamdipta, L. Vianna, X. Zhou, Y. Choi, N. A. Smith. *Annotators with Attitudes: How Annotator Beliefs and Identities Bias Toxic Language Detection.* NAACL 2022.
-- **[Context]** M. L. Gordon, M. S. Lam, J. S. Park, K. Patel, J. Hancock, T. Hashimoto, M. S. Bernstein. *Jury Learning: Integrating Dissenting Voices into Machine Learning Models.* CHI 2022.
+- **[Foundational]** A. P. Dawid, A. M. Skene. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* Journal of the Royal Statistical Society C, 1979 — [DOI](https://doi.org/10.2307/2346806)
+- **[Foundational]** R. Artstein, M. Poesio. *Inter-Coder Agreement for Computational Linguistics.* Computational Linguistics 34(4), 2008 — [DOI](https://doi.org/10.1162/coli.07-034-r2)
+- **[Foundational]** D. Reidsma, J. Carletta. *Reliability Measurement Without Limits.* Computational Linguistics 34(3), 2008 — [DOI](https://doi.org/10.1162/coli.2008.34.3.319)
+- **[Foundational]** L. Aroyo, C. Welty. *Truth Is a Lie: Crowd Truth and the Seven Myths of Human Annotation.* AI Magazine 36(1), 2015 — [DOI](https://doi.org/10.1609/aimag.v36i1.2564)
+- **[SOTA]** E. Pavlick, T. Kwiatkowski. *Inherent Disagreements in Human Textual Inferences.* TACL 7, 2019 — [DOI](https://doi.org/10.1162/tacl_a_00293)
+- **[SOTA]** Y. Nie, X. Zhou, M. Bansal. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.734)
+- **[SOTA]** A. M. Davani, M. Díaz, V. Prabhakaran. *Dealing with Disagreements: Looking Beyond the Majority Vote in Subjective Annotation.* TACL 10, 2022 — [DOI](https://doi.org/10.1162/tacl_a_00449)
+- **[SOTA]** J. Peterson, R. Battleday, T. Griffiths, O. Russakovsky. *Human Uncertainty Makes Classification More Robust.* ICCV 2019 — [DOI](https://doi.org/10.1109/iccv.2019.00971)
+- **[SOTA]** J. Baan, W. Aziz, B. Plank, R. Fernández. *Stop Measuring Calibration When Humans Disagree.* EMNLP 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.124)
+- **[SOTA]** C. Northcutt, A. Athalye, J. Mueller. *Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks.* NeurIPS Datasets and Benchmarks, 2021 — [arXiv:2103.14749](https://arxiv.org/abs/2103.14749)
+- **[Survey]** A. Uma, T. Fornaciari, D. Hovy, S. Paun, B. Plank, M. Poesio. *Learning from Disagreement: A Survey.* JAIR 72, 2021 — [DOI](https://doi.org/10.1613/jair.1.12752)
+- **[Survey]** B. Plank. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.731)
+- **[Context]** P. Röttger, B. Vidgen, D. Hovy, J. Pierrehumbert. *Two Contrasting Data Annotation Paradigms for Subjective NLP Tasks.* NAACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.13)
+- **[Context]** M. Sap, S. Swayamdipta, L. Vianna, X. Zhou, Y. Choi, N. A. Smith. *Annotators with Attitudes: How Annotator Beliefs and Identities Bias Toxic Language Detection.* NAACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.431)
+- **[Context]** M. L. Gordon, M. S. Lam, J. S. Park, K. Patel, J. Hancock, T. Hashimoto, M. S. Bernstein. *Jury Learning: Integrating Dissenting Voices into Machine Learning Models.* CHI 2022 — [DOI](https://doi.org/10.1145/3491102.3502004)
+- **[SOTA]** Hannah Rose Kirk, Alexander Whitefield, et al.. *The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models.* 2024. — [DOI](https://doi.org/10.52202/079017-3342)
+- **[SOTA]** Helia Hashemi, Jason M. Eisner, et al.. *LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.745)
 
 ## 10. Worked Example
 

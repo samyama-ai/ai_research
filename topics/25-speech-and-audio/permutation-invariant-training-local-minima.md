@@ -4,10 +4,11 @@ title: "Permutation-Invariant Training Local Minima"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Permutation-Invariant Training Local Minima
@@ -93,6 +94,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 - **Discrete-optimization view.** Sinkhorn / optimal-transport relaxations of PIT with annealed temperature, motivated explicitly by landscape smoothing. Tachibana's line; scattered follow-ups.
 - Groups: Mitsubishi Electric Research Labs (Le Roux, Wang), Paderborn (Haeb-Umbach), NTT (Delcroix, Nakatani), CMU (Watanabe), Tel Aviv (Wolf, Nachmani), SpeechBrain (Subakan, Ravanelli).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Saijo et al. (2024) on *TF-Locoformer: Transformer with Local Modeling by Convolution for Speech Separation and Enhancement* ([DOI](https://doi.org/10.1109/iwaenc61483.2024.10694313)); and Quan et al. (2024) on *Multichannel Long-Term Streaming Neural Speech Enhancement for Static and Moving Speakers* ([DOI](https://doi.org/10.1109/lsp.2024.3418714)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the WSJ0-3mix deficit an assignment-search failure or a capacity/task failure?
@@ -111,18 +114,20 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** D. Yu, M. Kolbæk, Z.-H. Tan, J. Jensen. *Permutation Invariant Training of Deep Models for Speaker-Independent Multi-talker Speech Separation.* ICASSP, 2017. — arXiv:1607.00325
-- **[Foundational]** M. Kolbæk, D. Yu, Z.-H. Tan, J. Jensen. *Multitalker Speech Separation with Utterance-level Permutation Invariant Training of Deep Recurrent Neural Networks.* IEEE/ACM TASLP, 2017. — arXiv:1703.06284
-- **[Foundational]** J. R. Hershey, Z. Chen, J. Le Roux, S. Watanabe. *Deep Clustering: Discriminative Embeddings for Segmentation and Separation.* ICASSP, 2016. — arXiv:1508.04306
-- **[SOTA]** Z.-Q. Wang, S. Cornell, S. Choi, Y. Lee, B.-Y. Kim, S. Watanabe. *TF-GridNet: Integrating Full- and Sub-band Modeling for Speech Separation.* IEEE/ACM TASLP, 2023.
-- **[SOTA]** C. Subakan, M. Ravanelli, S. Cornell, M. Bronzi, J. Zhong. *Attention Is All You Need in Speech Separation.* ICASSP, 2021. — arXiv:2010.13154
-- **[Method]** Y. Luo, N. Mesgarani. *Conv-TasNet: Surpassing Ideal Time–Frequency Magnitude Masking for Speech Separation.* IEEE/ACM TASLP, 2019. — arXiv:1809.07454
-- **[Method]** H. Tachibana. *Towards Listening to 10 People Simultaneously: An Efficient Permutation Invariant Training of Audio Source Separation Using Sinkhorn's Algorithm.* ICASSP, 2021.
-- **[Method]** S. Dovrat, E. Nachmani, L. Wolf. *Many-Speakers Single Channel Speech Separation with Optimal Permutation Training.* Interspeech, 2021.
-- **[Method]** T. von Neumann, K. Kinoshita, C. Boeddeker, M. Delcroix, R. Haeb-Umbach. *Graph-PIT: Generalized Permutation Invariant Training for Continuous Separation of Arbitrary Numbers of Speakers.* Interspeech, 2021.
-- **[Method]** M. Yousefi, S. Khorram, J. H. L. Hansen. *Probabilistic Permutation Invariant Training for Speech Separation.* Interspeech, 2019.
-- **[Method]** Z.-Q. Wang, J. Le Roux, J. R. Hershey. *Alternative Objective Functions for Deep Clustering.* ICASSP, 2018.
-- **[Bound]** S. Lutati, E. Nachmani, L. Wolf. *SepIt: Approaching a Single Channel Speech Separation Bound.* Interspeech, 2022.
+- **[Foundational]** D. Yu, M. Kolbæk, Z.-H. Tan, J. Jensen. *Permutation Invariant Training of Deep Models for Speaker-Independent Multi-talker Speech Separation.* ICASSP, 2017. — [arXiv:1607.00325](https://arxiv.org/abs/1607.00325) — [DOI](https://doi.org/10.1109/icassp.2017.7952154)
+- **[Foundational]** M. Kolbæk, D. Yu, Z.-H. Tan, J. Jensen. *Multitalker Speech Separation with Utterance-level Permutation Invariant Training of Deep Recurrent Neural Networks.* IEEE/ACM TASLP, 2017. — [arXiv:1703.06284](https://arxiv.org/abs/1703.06284) — [DOI](https://doi.org/10.1109/taslp.2017.2726762)
+- **[Foundational]** J. R. Hershey, Z. Chen, J. Le Roux, S. Watanabe. *Deep Clustering: Discriminative Embeddings for Segmentation and Separation.* ICASSP, 2016. — [arXiv:1508.04306](https://arxiv.org/abs/1508.04306) — [DOI](https://doi.org/10.1109/icassp.2016.7471631)
+- **[SOTA]** Z.-Q. Wang, S. Cornell, S. Choi, Y. Lee, B.-Y. Kim, S. Watanabe. *TF-GridNet: Integrating Full- and Sub-band Modeling for Speech Separation.* IEEE/ACM TASLP, 2023 — [DOI](https://doi.org/10.1109/taslp.2023.3304482)
+- **[SOTA]** C. Subakan, M. Ravanelli, S. Cornell, M. Bronzi, J. Zhong. *Attention Is All You Need in Speech Separation.* ICASSP, 2021. — [arXiv:2010.13154](https://arxiv.org/abs/2010.13154)
+- **[Method]** Y. Luo, N. Mesgarani. *Conv-TasNet: Surpassing Ideal Time–Frequency Magnitude Masking for Speech Separation.* IEEE/ACM TASLP, 2019. — [arXiv:1809.07454](https://arxiv.org/abs/1809.07454) — [DOI](https://doi.org/10.1109/taslp.2019.2915167)
+- **[Method]** H. Tachibana. *Towards Listening to 10 People Simultaneously: An Efficient Permutation Invariant Training of Audio Source Separation Using Sinkhorn's Algorithm.* ICASSP, 2021 — [DOI](https://doi.org/10.1109/icassp39728.2021.9414508)
+- **[Method]** S. Dovrat, E. Nachmani, L. Wolf. *Many-Speakers Single Channel Speech Separation with Optimal Permutation Training.* Interspeech, 2021 — [DOI](https://doi.org/10.21437/interspeech.2021-493)
+- **[Method]** T. von Neumann, K. Kinoshita, C. Boeddeker, M. Delcroix, R. Haeb-Umbach. *Graph-PIT: Generalized Permutation Invariant Training for Continuous Separation of Arbitrary Numbers of Speakers.* Interspeech, 2021 — [DOI](https://doi.org/10.21437/interspeech.2021-1177)
+- **[Method]** M. Yousefi, S. Khorram, J. H. L. Hansen. *Probabilistic Permutation Invariant Training for Speech Separation.* Interspeech, 2019 — [DOI](https://doi.org/10.21437/interspeech.2019-1827)
+- **[Method]** Z.-Q. Wang, J. Le Roux, J. R. Hershey. *Alternative Objective Functions for Deep Clustering.* ICASSP, 2018 — [DOI](https://doi.org/10.1109/icassp.2018.8462507)
+- **[Bound]** S. Lutati, E. Nachmani, L. Wolf. *SepIt: Approaching a Single Channel Speech Separation Bound.* Interspeech, 2022 — [DOI](https://doi.org/10.21437/interspeech.2022-149)
+- **[SOTA]** Kohei Saijo, Gordon Wichern, et al.. *TF-Locoformer: Transformer with Local Modeling by Convolution for Speech Separation and Enhancement.* 2024. — [DOI](https://doi.org/10.1109/iwaenc61483.2024.10694313)
+- **[SOTA]** Changsheng Quan, Xiaofei Li. *Multichannel Long-Term Streaming Neural Speech Enhancement for Static and Moving Speakers.* 2024. — [DOI](https://doi.org/10.1109/lsp.2024.3418714)
 
 ## 10. Worked Example
 

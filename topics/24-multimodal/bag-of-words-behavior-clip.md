@@ -4,10 +4,11 @@ title: "Bag-of-Words Behavior in CLIP-Style Objectives"
 topic: 24-multimodal
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bag-of-Words Behavior in CLIP-Style Objectives
@@ -110,17 +111,17 @@ The obstruction is **confounded measurement compounded by non-identifiability**.
 
 ## 9. Key References
 
-- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020
-- **[Foundational]** Thrush et al. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR 2022. — arXiv:2204.03162
-- **[Foundational]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave like Bags-of-Words, and What to Do About It?* ICLR 2023. — arXiv:2210.01936
-- **[SOTA]** Hsieh, Zhang, Ma, Kembhavi, Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2306.14610
-- **[SOTA]** Kamath, Hessel, Chang. *Text Encoders Bottleneck Compositionality in Contrastive Vision-Language Models.* EMNLP 2023. — arXiv:2305.14897
-- **[SOTA]** Tschannen, Kumar, Steiner, Zhai, Houlsby, Beyer. *Image Captioners Are Scalable Vision Learners Too.* NeurIPS 2023. — arXiv:2306.07915
-- **[Analysis]** Diwan, Berry, Choi, Harwath, Mahowald. *Why is Winoground Hard? Investigating Failures in Visuolinguistic Compositionality.* EMNLP 2022. — arXiv:2211.00768
-- **[Analysis]** Trager, Perera, Zancato, Achille, Bhatia, Soatto. *Linear Spaces of Meanings: Compositional Structures in Vision-Language Models.* ICCV 2023. — arXiv:2302.14383
-- **[Analysis]** Lewis, Yu, Merullo, Pavlick. *Does CLIP Bind Concepts? Probing Compositionality in Large Image Models.* EACL 2024.
-- **[Method]** Doveh et al. *Teaching Structured Vision & Language Concepts to Vision & Language Models.* CVPR 2023. — arXiv:2211.11733
-- **[Method]** Ma et al. *CREPE: Can Vision-Language Foundation Models Reason Compositionally?* CVPR 2023. — arXiv:2212.07796
+- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Foundational]** Thrush et al. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR 2022. — [arXiv:2204.03162](https://arxiv.org/abs/2204.03162) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[Foundational]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave like Bags-of-Words, and What to Do About It?* ICLR 2023. — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[SOTA]** Hsieh, Zhang, Ma, Kembhavi, Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2306.14610](https://arxiv.org/abs/2306.14610) — [DOI](https://doi.org/10.52202/075280-1355)
+- **[SOTA]** Kamath, Hessel, Chang. *Text Encoders Bottleneck Compositionality in Contrastive Vision-Language Models.* EMNLP 2023. — [arXiv:2305.14897](https://arxiv.org/abs/2305.14897) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.301)
+- **[SOTA]** Tschannen, Kumar, Steiner, Zhai, Houlsby, Beyer. *Image Captioners Are Scalable Vision Learners Too.* NeurIPS 2023. — [arXiv:2306.07915](https://arxiv.org/abs/2306.07915) — [DOI](https://doi.org/10.52202/075280-2029)
+- **[Analysis]** Diwan, Berry, Choi, Harwath, Mahowald. *Why is Winoground Hard? Investigating Failures in Visuolinguistic Compositionality.* EMNLP 2022. — [arXiv:2211.00768](https://arxiv.org/abs/2211.00768) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.143)
+- **[Analysis]** Trager, Perera, Zancato, Achille, Bhatia, Soatto. *Linear Spaces of Meanings: Compositional Structures in Vision-Language Models.* ICCV 2023. — [arXiv:2302.14383](https://arxiv.org/abs/2302.14383) — [DOI](https://doi.org/10.1109/iccv51070.2023.01412)
+- **[Analysis]** Lewis, Yu, Merullo, Pavlick. *Does CLIP Bind Concepts? Probing Compositionality in Large Image Models.* EACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-eacl.101)
+- **[Method]** Doveh et al. *Teaching Structured Vision & Language Concepts to Vision & Language Models.* CVPR 2023. — [arXiv:2211.11733](https://arxiv.org/abs/2211.11733) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00261)
+- **[Method]** Ma et al. *CREPE: Can Vision-Language Foundation Models Reason Compositionally?* CVPR 2023. — [arXiv:2212.07796](https://arxiv.org/abs/2212.07796) — [DOI](https://doi.org/10.1109/cvpr52729.2023.01050)
 
 ## 10. Worked Example
 

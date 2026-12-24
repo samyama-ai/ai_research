@@ -4,10 +4,11 @@ title: "Calibration of Diffusion Model Likelihoods"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration of Diffusion Model Likelihoods
@@ -93,6 +94,8 @@ Compute is a secondary cost, not the obstruction: a tight-tolerance ODE likeliho
 - **Sampler-consistent densities** — computing the exact density of the discrete sampler rather than the continuous ODE. *(frontier — verify.)*
 - **Conformal wrappers** around generative scores, which sidestep calibration of $\log p_\theta$ by calibrating only a decision threshold on held-out data. This works and is under-used, but yields set-valued guarantees, not a calibrated density.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wallace et al. (2024) on *Diffusion Model Alignment Using Direct Preference Optimization* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00786)); and Ma et al. (2024) on *SiT: Exploring Flow and Diffusion-Based Generative Models with Scalable Interpolant Transformers* ([DOI](https://doi.org/10.1007/978-3-031-72980-5_2)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the ODE likelihood of a SOTA diffusion model self-consistent — is $\Delta = \mathbb{E}_{p_{\text{data}}}[\log p_\theta] - \mathbb{E}_{p_\theta}[\log p_\theta]$ zero?
@@ -107,19 +110,21 @@ $\Delta = 0$ is necessary, not sufficient: it is a difference of cross-entropies
 
 ## 9. Key References
 
-- **[Foundational]** Song, Sohl-Dickstein, Kingma, Kumar, Ermon, Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — arXiv:2011.13456
-- **[Foundational]** Song, Durkan, Murray, Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS 2021. — arXiv:2101.09258
-- **[Foundational]** Theis, van den Oord, Bethge. *A Note on the Evaluation of Generative Models.* ICLR 2016. — arXiv:1511.01844
-- **[SOTA]** Kingma, Salimans, Poole, Ho. *Variational Diffusion Models.* NeurIPS 2021. — arXiv:2107.00630
-- **[SOTA]** Kingma, Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023.
-- **[SOTA]** Zheng, Lu, Bao, Chen, Li, Zhu. *Improved Techniques for Maximum Likelihood Estimation for Diffusion ODEs.* ICML 2023.
-- **[Key negative result]** Nalisnick, Matsukawa, Teh, Görür, Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR 2019. — arXiv:1810.09136
-- **[Key negative result]** Nalisnick, Matsukawa, Teh, Lakshminarayanan. *Detecting Out-of-Distribution Inputs to Deep Generative Models Using Typicality.* 2019. — arXiv:1906.02994
-- **[Theory]** Le Lan, Dinh. *Perfect Density Models Cannot Guarantee Anomaly Detection.* Entropy, 2021.
+- **[Foundational]** Song, Sohl-Dickstein, Kingma, Kumar, Ermon, Poole. *Score-Based Generative Modeling through Stochastic Differential Equations.* ICLR 2021. — [arXiv:2011.13456](https://arxiv.org/abs/2011.13456)
+- **[Foundational]** Song, Durkan, Murray, Ermon. *Maximum Likelihood Training of Score-Based Diffusion Models.* NeurIPS 2021. — [arXiv:2101.09258](https://arxiv.org/abs/2101.09258)
+- **[Foundational]** Theis, van den Oord, Bethge. *A Note on the Evaluation of Generative Models.* ICLR 2016. — [arXiv:1511.01844](https://arxiv.org/abs/1511.01844)
+- **[SOTA]** Kingma, Salimans, Poole, Ho. *Variational Diffusion Models.* NeurIPS 2021. — [arXiv:2107.00630](https://arxiv.org/abs/2107.00630)
+- **[SOTA]** Kingma, Gao. *Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-2858)
+- **[SOTA]** Zheng, Lu, Bao, Chen, Li, Zhu. *Improved Techniques for Maximum Likelihood Estimation for Diffusion ODEs.* ICML 2023 — [arXiv:2305.03935](https://arxiv.org/abs/2305.03935)
+- **[Key negative result]** Nalisnick, Matsukawa, Teh, Görür, Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR 2019. — [arXiv:1810.09136](https://arxiv.org/abs/1810.09136)
+- **[Key negative result]** Nalisnick, Matsukawa, Teh, Lakshminarayanan. *Detecting Out-of-Distribution Inputs to Deep Generative Models Using Typicality.* 2019. — [arXiv:1906.02994](https://arxiv.org/abs/1906.02994)
+- **[Theory]** Le Lan, Dinh. *Perfect Density Models Cannot Guarantee Anomaly Detection.* Entropy, 2021 — [DOI](https://doi.org/10.3390/e23121690)
 - **[Theory]** Chen, Chewi, Li, Li, Salim, Zhang. *Sampling is as Easy as Learning the Score.* ICLR 2023.
-- **[Correction method]** Serrà, Álvarez, Gómez, Slizovskaia, Núñez, Luque. *Input Complexity and Out-of-Distribution Detection with Likelihood-Based Generative Models.* ICLR 2020.
-- **[Survey]** Loaiza-Ganem, Ross, Hosseinzadeh, Caterini, Cresswell. *Deep Generative Models through the Lens of the Manifold Hypothesis: A Survey and New Connections.* TMLR, 2024.
-- **[Background]** Gneiting, Balabdaoui, Raftery. *Probabilistic Forecasts, Calibration and Sharpness.* JRSS-B, 2007.
+- **[Correction method]** Serrà, Álvarez, Gómez, Slizovskaia, Núñez, Luque. *Input Complexity and Out-of-Distribution Detection with Likelihood-Based Generative Models.* ICLR 2020 — [arXiv:1909.11480](https://arxiv.org/abs/1909.11480)
+- **[Survey]** Loaiza-Ganem, Ross, Hosseinzadeh, Caterini, Cresswell. *Deep Generative Models through the Lens of the Manifold Hypothesis: A Survey and New Connections.* TMLR, 2024 — [arXiv:2404.02954](https://arxiv.org/abs/2404.02954)
+- **[Background]** Gneiting, Balabdaoui, Raftery. *Probabilistic Forecasts, Calibration and Sharpness.* JRSS-B, 2007 — [DOI](https://doi.org/10.1111/j.1467-9868.2007.00587.x)
+- **[SOTA]** Bram Wallace, Meihua Dang, et al.. *Diffusion Model Alignment Using Direct Preference Optimization.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00786)
+- **[SOTA]** Nanye Ma, Mark Goldstein, et al.. *SiT: Exploring Flow and Diffusion-Based Generative Models with Scalable Interpolant Transformers.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-72980-5_2)
 
 ## 10. Worked Example
 

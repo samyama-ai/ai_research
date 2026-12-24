@@ -4,10 +4,11 @@ title: "Alignment Tax Quantification Across Capabilities"
 topic: 04-alignment
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alignment Tax Quantification Across Capabilities
@@ -96,6 +97,8 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 - **Elicitation-aware evaluation** — UK AI Safety Institute and METR argue capability claims must be made under best-effort elicitation. Applying that standard symmetrically to *both* arms of a tax measurement is the obvious next step and is not yet standard practice *(frontier — verify)*.
 - **Shallow-alignment repair** — deepening safety beyond the first tokens (Qi et al. 2025) implies the measured tax may shrink or grow once alignment is made deep; unmeasured.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **Matched-harness, matched-$\kappa$ tax curve at two scales.**
@@ -107,16 +110,18 @@ The obstruction is **confounded measurement compounded by non-identifiability**,
 
 ## 9. Key References
 
-- **[Foundational]** Amanda Askell, Yuntao Bai, Anna Chen, et al. *A General Language Assistant as a Laboratory for Alignment.* arXiv preprint, 2021. — arXiv:2112.00861
-- **[Foundational]** Long Ouyang, Jeff Wu, Xu Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Foundational]** Yuntao Bai, Andy Jones, Kamal Ndousse, et al. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.* arXiv preprint, 2022. — arXiv:2204.05862
-- **[SOTA]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — arXiv:2310.06452
-- **[SOTA]** Yong Lin, Hangyu Lin, Wei Xiong, et al. *Mitigating the Alignment Tax of RLHF.* EMNLP, 2024. — arXiv:2309.06256
-- **[Related]** Xiangyu Qi, Yi Zeng, Tinghao Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — arXiv:2310.03693
-- **[Related]** Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — arXiv:2406.05946
-- **[Related]** Tiansheng Huang, Sihao Hu, Fatih Ilhan, et al. *Safety Tax: Safety Alignment Makes Your Large Reasoning Models Less Reasonable.* arXiv preprint, 2025.
-- **[Related]** Yuntao Bai, Saurav Kadavath, Sandipan Kundu, et al. *Constitutional AI: Harmlessness from AI Feedback.* arXiv preprint, 2022. — arXiv:2212.08073
+- **[Foundational]** Amanda Askell, Yuntao Bai, Anna Chen, et al. *A General Language Assistant as a Laboratory for Alignment.* arXiv preprint, 2021. — [arXiv:2112.00861](https://arxiv.org/abs/2112.00861)
+- **[Foundational]** Long Ouyang, Jeff Wu, Xu Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** Yuntao Bai, Andy Jones, Kamal Ndousse, et al. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.* arXiv preprint, 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[SOTA]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, et al. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[SOTA]** Yong Lin, Hangyu Lin, Wei Xiong, et al. *Mitigating the Alignment Tax of RLHF.* EMNLP, 2024. — [arXiv:2309.06256](https://arxiv.org/abs/2309.06256)
+- **[Related]** Xiangyu Qi, Yi Zeng, Tinghao Xie, et al. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR, 2024. — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[Related]** Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, et al. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR, 2025. — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- **[Related]** Tiansheng Huang, Sihao Hu, Fatih Ilhan, et al. *Safety Tax: Safety Alignment Makes Your Large Reasoning Models Less Reasonable.* arXiv preprint, 2025 — [arXiv:2503.00555](https://arxiv.org/abs/2503.00555)
+- **[Related]** Yuntao Bai, Saurav Kadavath, Sandipan Kundu, et al. *Constitutional AI: Harmlessness from AI Feedback.* arXiv preprint, 2022. — [arXiv:2212.08073](https://arxiv.org/abs/2212.08073) — [DOI](https://doi.org/10.4230/lipics.esem.2026.75)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

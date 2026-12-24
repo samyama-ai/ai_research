@@ -4,10 +4,11 @@ title: "Hallucination Under Long Context and Position Effects"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hallucination Under Long Context and Position Effects
@@ -99,6 +100,8 @@ Mechanistic side quantity: for head $h$ at layer $\ell$, the attention mass on t
 - **Attribution-first generation.** ALCE-style citation-constrained decoding (Gao et al., EMNLP 2023) as a mitigation: force each claim to name a span, so unsupported claims become detectable rather than requiring a judge.
 - **Hybrid attention and state-space long-context models** as an architectural control arm: they have different dispersion behaviour, so measuring $\Delta_{\text{pos}}$ across architecture families is now possible *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Design.** Fully crossed length × depth, content held constant.
@@ -111,18 +114,19 @@ $R > 0.5$: position is the dominant mechanism, and positional remedies (interpol
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Foundational]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* ICLR, 2025. — arXiv:2404.15574
-- **[SOTA]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024.
-- **[Theory]** Petar Veličković, Christos Perivolaropoulos, Federico Barbero, Razvan Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — arXiv:2410.01104
-- **[Theory]** Xinyi Wu, Yifei Wang, Stefanie Jegelka, Ali Jadbabaie. *On the Emergence of Position Bias in Transformers.* ICML, 2025.
-- **[Method]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — arXiv:2309.00071
-- **[Method]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Empirical]** Florin Cuconasu et al. *The Power of Noise: Redefining Retrieval for RAG Systems.* SIGIR, 2024.
-- **[Survey]** Yikun Han et al. / see also Bai et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — arXiv:2308.14508
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Foundational]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu. *Retrieval Head Mechanistically Explains Long-Context Factuality.* ICLR, 2025. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[SOTA]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Theory]** Petar Veličković, Christos Perivolaropoulos, Federico Barbero, Razvan Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — [arXiv:2410.01104](https://arxiv.org/abs/2410.01104)
+- **[Theory]** Xinyi Wu, Yifei Wang, Stefanie Jegelka, Ali Jadbabaie. *On the Emergence of Position Bias in Transformers.* ICML, 2025 — [arXiv:2502.01951](https://arxiv.org/abs/2502.01951)
+- **[Method]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[Method]** Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Empirical]** Florin Cuconasu et al. *The Power of Noise: Redefining Retrieval for RAG Systems.* SIGIR, 2024 — [DOI](https://doi.org/10.1145/3626772.3657834)
+- **[Survey]** Yikun Han et al. / see also Bai et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — [arXiv:2308.14508](https://arxiv.org/abs/2308.14508)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

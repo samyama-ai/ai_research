@@ -4,10 +4,11 @@ title: "Long-Context Reward Modeling and Preference Data"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Reward Modeling and Preference Data
@@ -104,21 +105,21 @@ Two obstructions, both specific.
 
 ## 9. Key References
 
-- **[Foundational]** Stiennon, Ouyang, Wu, et al. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[Foundational]** Ouyang, Wu, Jiang, et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — arXiv:2203.02155
-- **[Foundational]** Wu, Ouyang, Ziegler, et al. *Recursively Summarizing Books with Human Feedback.* Preprint, 2021. — arXiv:2109.10862
-- **[Foundational]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Lambert, Pyatkin, Morrison, et al. *RewardBench: Evaluating Reward Models for Language Modeling.* Preprint, 2024. — arXiv:2403.13787
-- **[SOTA]** Zhang, Bai, Lv, et al. *LongReward: Improving Long-context Large Language Models with AI Feedback.* Preprint, 2024.
-- **[SOTA]** Bai, Lv, Zhang, et al. *LongAlign: A Recipe for Long Context Alignment of Large Language Models.* Findings of EMNLP, 2024. — arXiv:2401.18058
-- **[SOTA]** Hsieh, Sun, Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Karpinska, Thai, Lo, et al. *One Thousand and One Pairs: A "Novel" Challenge for Long-Context Language Models.* EMNLP, 2024.
-- **[Evidence]** Liu, Lin, Hewitt, et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Evidence]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM, 2024. — arXiv:2310.03716
-- **[Evidence]** Krishna, Bransom, Kuehl, et al. *LongEval: Guidelines for Human Evaluation of Faithfulness in Long-form Summarization.* EACL, 2023.
-- **[Method]** Wu, Hu, Shi, et al. *Fine-Grained Human Feedback Gives Better Rewards for Language Model Training.* NeurIPS, 2023. — arXiv:2306.01693
-- **[Method]** Min, Krishna, Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Survey/Benchmark]** Bai, Lv, Zhang, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — arXiv:2308.14508
+- **[Foundational]** Stiennon, Ouyang, Wu, et al. *Learning to Summarize from Human Feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[Foundational]** Ouyang, Wu, Jiang, et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS, 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** Wu, Ouyang, Ziegler, et al. *Recursively Summarizing Books with Human Feedback.* Preprint, 2021. — [arXiv:2109.10862](https://arxiv.org/abs/2109.10862)
+- **[Foundational]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Lambert, Pyatkin, Morrison, et al. *RewardBench: Evaluating Reward Models for Language Modeling.* Preprint, 2024. — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
+- **[SOTA]** Zhang, Bai, Lv, et al. *LongReward: Improving Long-context Large Language Models with AI Feedback.* Preprint, 2024 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.187)
+- **[SOTA]** Bai, Lv, Zhang, et al. *LongAlign: A Recipe for Long Context Alignment of Large Language Models.* Findings of EMNLP, 2024. — [arXiv:2401.18058](https://arxiv.org/abs/2401.18058) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.74)
+- **[SOTA]** Hsieh, Sun, Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Karpinska, Thai, Lo, et al. *One Thousand and One Pairs: A "Novel" Challenge for Long-Context Language Models.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Evidence]** Liu, Lin, Hewitt, et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Evidence]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM, 2024. — [arXiv:2310.03716](https://arxiv.org/abs/2310.03716)
+- **[Evidence]** Krishna, Bransom, Kuehl, et al. *LongEval: Guidelines for Human Evaluation of Faithfulness in Long-form Summarization.* EACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.121)
+- **[Method]** Wu, Hu, Shi, et al. *Fine-Grained Human Feedback Gives Better Rewards for Language Model Training.* NeurIPS, 2023. — [arXiv:2306.01693](https://arxiv.org/abs/2306.01693)
+- **[Method]** Min, Krishna, Lyu, et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Survey/Benchmark]** Bai, Lv, Zhang, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — [arXiv:2308.14508](https://arxiv.org/abs/2308.14508)
 
 ## 10. Worked Example
 

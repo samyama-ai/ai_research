@@ -4,10 +4,11 @@ title: "Compute-Optimal Granularity of Experts"
 topic: 15-mixture-of-experts
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Granularity of Experts
@@ -93,6 +94,8 @@ Secondary: the fitted laws are monotone in $G$ by functional form, so they canno
 - **Ultra-fine granularity with $E \geq 512$** and near-zero-compute routing *(frontier — verify)*; motivated by inference-time expert offload, where small experts fetch cheaply from CPU memory.
 - **Hardware-aware co-design**: choosing $d_e$ to match tensor-core tile sizes (multiples of 128 on Hopper/Blackwell) rather than to satisfy a scaling law *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Six pretraining runs, each 3B active / 24B total parameters, 300B tokens (~$5\times10^{21}$ FLOPs each), fixed 64×H100 mesh, identical data order, identical optimizer and LR schedule.
@@ -107,16 +110,17 @@ The question is decided by $\arg\min_G \Delta(G)$ under equal wall-clock $T_{\te
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — arXiv:2101.03961
-- **[SOTA]** Krajewski, Ludziejewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — arXiv:2402.07871
-- **[SOTA]** Abnar, Shah, Busbridge, et al. *Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models.* 2025. — arXiv:2501.12370
-- **[SOTA]** Ludziejewski, Krajewski, et al. *Joint MoE Scaling Laws: Mixture of Experts Can Be Memory Efficient.* 2025. — arXiv:2502.05172
-- **[SOTA]** Dai, Deng, Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — arXiv:2401.06066
-- **[Survey/Scaling]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[Systems]** Gale, Narayanan, Young, Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys 2023. — arXiv:2211.15841
-- **[Empirical]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Baseline]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Krajewski, Ludziejewski, et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[SOTA]** Abnar, Shah, Busbridge, et al. *Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models.* 2025. — [arXiv:2501.12370](https://arxiv.org/abs/2501.12370)
+- **[SOTA]** Ludziejewski, Krajewski, et al. *Joint MoE Scaling Laws: Mixture of Experts Can Be Memory Efficient.* 2025. — [arXiv:2502.05172](https://arxiv.org/abs/2502.05172)
+- **[SOTA]** Dai, Deng, Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Survey/Scaling]** Clark, de las Casas, Guy, et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Systems]** Gale, Narayanan, Young, Zaharia. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts.* MLSys 2023. — [arXiv:2211.15841](https://arxiv.org/abs/2211.15841)
+- **[Empirical]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Baseline]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

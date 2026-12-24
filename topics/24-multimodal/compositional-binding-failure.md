@@ -4,10 +4,11 @@ title: "Compositional Binding Failure in Vision-Language Models"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositional Binding Failure in Vision-Language Models
@@ -104,15 +105,15 @@ Second: **non-identifiability of the locus**. Given a failing dual-encoder, "the
 
 ## 9. Key References
 
-- **[Foundational]** Thrush, Jiang, Bartolo, Singh, Williams, Kiela, Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR, 2022. — arXiv:2204.03162
-- **[Foundational]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023. — arXiv:2210.01936
-- **[SOTA]** Hsieh, Zhang, Ma, Kembhavi, Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.14610
-- **[Critique]** Diwan, Berry, Choi, Harwath, Mahowald. *Why is Winoground Hard? Investigating Failures in Visuolinguistic Compositionality.* EMNLP, 2022. — arXiv:2211.00768
-- **[SOTA]** Tong, Liu, Zhai, Ma, LeCun, Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — arXiv:2401.06209
-- **[Benchmark]** Ma, Hong, Yoder, Huang, Bansal, Kembhavi, Krishna. *CREPE: Can Vision-Language Foundation Models Reason Compositionally?* CVPR, 2023. — arXiv:2212.07796
-- **[Benchmark]** Parcalabescu, Cafagna, Muradjan, Frank, Calixto, Gatt. *VALSE: A Task-Independent Benchmark for Vision and Language Models Centered on Linguistic Phenomena.* ACL, 2022. — arXiv:2112.07566
-- **[Mechanistic]** Feng, Steinhardt. *How do Language Models Bind Entities in Context?* ICLR, 2024. — arXiv:2310.17191
-- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020
+- **[Foundational]** Thrush, Jiang, Bartolo, Singh, Williams, Kiela, Ross. *Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality.* CVPR, 2022. — [arXiv:2204.03162](https://arxiv.org/abs/2204.03162) — [DOI](https://doi.org/10.1109/cvpr52688.2022.00517)
+- **[Foundational]** Yuksekgonul, Bianchi, Kalluri, Jurafsky, Zou. *When and Why Vision-Language Models Behave Like Bags-of-Words, and What to Do About It?* ICLR, 2023. — [arXiv:2210.01936](https://arxiv.org/abs/2210.01936)
+- **[SOTA]** Hsieh, Zhang, Ma, Kembhavi, Krishna. *SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.14610](https://arxiv.org/abs/2306.14610) — [DOI](https://doi.org/10.52202/075280-1355)
+- **[Critique]** Diwan, Berry, Choi, Harwath, Mahowald. *Why is Winoground Hard? Investigating Failures in Visuolinguistic Compositionality.* EMNLP, 2022. — [arXiv:2211.00768](https://arxiv.org/abs/2211.00768) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.143)
+- **[SOTA]** Tong, Liu, Zhai, Ma, LeCun, Xie. *Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs.* CVPR, 2024. — [arXiv:2401.06209](https://arxiv.org/abs/2401.06209) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00914)
+- **[Benchmark]** Ma, Hong, Yoder, Huang, Bansal, Kembhavi, Krishna. *CREPE: Can Vision-Language Foundation Models Reason Compositionally?* CVPR, 2023. — [arXiv:2212.07796](https://arxiv.org/abs/2212.07796) — [DOI](https://doi.org/10.1109/cvpr52729.2023.01050)
+- **[Benchmark]** Parcalabescu, Cafagna, Muradjan, Frank, Calixto, Gatt. *VALSE: A Task-Independent Benchmark for Vision and Language Models Centered on Linguistic Phenomena.* ACL, 2022. — [arXiv:2112.07566](https://arxiv.org/abs/2112.07566) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.567)
+- **[Mechanistic]** Feng, Steinhardt. *How do Language Models Bind Entities in Context?* ICLR, 2024. — [arXiv:2310.17191](https://arxiv.org/abs/2310.17191)
+- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
 
 ## 10. Worked Example
 

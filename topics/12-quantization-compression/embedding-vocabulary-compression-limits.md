@@ -4,10 +4,11 @@ title: "Embedding and Vocabulary Compression Limits"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Embedding and Vocabulary Compression Limits
@@ -103,6 +104,8 @@ Secondary obstructions: (a) **non-identifiability** — $E$ and the first block,
 - **Quantization-aware embedding handling.** AQLM/QuIP#-lineage codebook methods being extended to embedding tables *(frontier — verify)*; most released kernels still leave `tok_embeddings` at 8-bit or higher.
 - **Multilingual tail fidelity.** Groups working on low-resource languages report tokenizer-induced degradation as a first-order effect; this is the community most likely to produce the missing stratified metric.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the embedding rate floor $R^\star$ depend on model scale, and does perplexity hide it?
@@ -123,22 +126,23 @@ If $\rho \le 2$ at all three scales, perplexity is an adequate proxy and the fie
 
 ## 9. Key References
 
-- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL, 2017. — arXiv:1608.05859
-- **[Foundational]** Hakan Inan, Khashayar Khosravi, Richard Socher. *Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling.* ICLR, 2017. — arXiv:1611.01462
-- **[Foundational]** Édouard Grave, Armand Joulin, Moustapha Cissé, David Grangier, Hervé Jégou. *Efficient softmax approximation for GPUs.* ICML, 2017. — arXiv:1609.04309
-- **[Foundational]** Alexei Baevski, Michael Auli. *Adaptive Input Representations for Neural Language Modeling.* ICLR, 2019. — arXiv:1809.10853
-- **[Foundational]** Raphael Shu, Hideki Nakayama. *Compressing Word Embeddings via Deep Compositional Code Learning.* ICLR, 2018. — arXiv:1711.01068
-- **[Foundational]** Zhenzhong Lan, Mingda Chen, Sebastian Goodman, Kevin Gimpel, Piyush Sharma, Radu Soricut. *ALBERT: A Lite BERT for Self-supervised Learning of Language Representations.* ICLR, 2020. — arXiv:1909.11942
-- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[SOTA]** Aditya Kusupati, Gantavya Bhatt, Aniket Rege, et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — arXiv:2205.13147
-- **[SOTA]** Mehdi Ali, Michael Fromm, Klaudia Thellmann, et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL / NeurIPS D&B, 2024. — arXiv:2310.08754
-- **[SOTA]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — arXiv:2208.07339
-- **[SOTA]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — arXiv:2212.09720
-- **[SOTA]** Ikuya Yamada, Akari Asai, Hannaneh Hajishirzi. *Efficient Passage Retrieval with Hashing for Open-domain Question Answering.* ACL, 2021. — arXiv:2106.00882
-- **[Theory]** Kasper Green Larsen, Jelani Nelson. *Optimality of the Johnson-Lindenstrauss Lemma.* FOCS, 2017. — arXiv:1609.02094
-- **[Theory]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR, 2019. — arXiv:1907.12009
-- **[Survey]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — arXiv:2210.07316
-- **[Related]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — arXiv:2305.07185
+- **[Foundational]** Ofir Press, Lior Wolf. *Using the Output Embedding to Improve Language Models.* EACL, 2017. — [arXiv:1608.05859](https://arxiv.org/abs/1608.05859) — [DOI](https://doi.org/10.18653/v1/e17-2025)
+- **[Foundational]** Hakan Inan, Khashayar Khosravi, Richard Socher. *Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling.* ICLR, 2017. — [arXiv:1611.01462](https://arxiv.org/abs/1611.01462)
+- **[Foundational]** Édouard Grave, Armand Joulin, Moustapha Cissé, David Grangier, Hervé Jégou. *Efficient softmax approximation for GPUs.* ICML, 2017. — [arXiv:1609.04309](https://arxiv.org/abs/1609.04309)
+- **[Foundational]** Alexei Baevski, Michael Auli. *Adaptive Input Representations for Neural Language Modeling.* ICLR, 2019. — [arXiv:1809.10853](https://arxiv.org/abs/1809.10853)
+- **[Foundational]** Raphael Shu, Hideki Nakayama. *Compressing Word Embeddings via Deep Compositional Code Learning.* ICLR, 2018. — [arXiv:1711.01068](https://arxiv.org/abs/1711.01068)
+- **[Foundational]** Zhenzhong Lan, Mingda Chen, Sebastian Goodman, Kevin Gimpel, Piyush Sharma, Radu Soricut. *ALBERT: A Lite BERT for Self-supervised Learning of Language Representations.* ICLR, 2020. — [arXiv:1909.11942](https://arxiv.org/abs/1909.11942)
+- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[SOTA]** Aditya Kusupati, Gantavya Bhatt, Aniket Rege, et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — [arXiv:2205.13147](https://arxiv.org/abs/2205.13147) — [DOI](https://doi.org/10.52202/068431-2192)
+- **[SOTA]** Mehdi Ali, Michael Fromm, Klaudia Thellmann, et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL / NeurIPS D&B, 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[SOTA]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS, 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[SOTA]** Tim Dettmers, Luke Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML, 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- **[SOTA]** Ikuya Yamada, Akari Asai, Hannaneh Hajishirzi. *Efficient Passage Retrieval with Hashing for Open-domain Question Answering.* ACL, 2021. — [arXiv:2106.00882](https://arxiv.org/abs/2106.00882)
+- **[Theory]** Kasper Green Larsen, Jelani Nelson. *Optimality of the Johnson-Lindenstrauss Lemma.* FOCS, 2017. — [arXiv:1609.02094](https://arxiv.org/abs/1609.02094) — [DOI](https://doi.org/10.1109/focs.2017.64)
+- **[Theory]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR, 2019. — [arXiv:1907.12009](https://arxiv.org/abs/1907.12009)
+- **[Survey]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023. — [arXiv:2210.07316](https://arxiv.org/abs/2210.07316) — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
+- **[Related]** Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS, 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

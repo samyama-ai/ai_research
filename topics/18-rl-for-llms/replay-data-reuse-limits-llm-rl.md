@@ -4,10 +4,11 @@ title: "Replay and Data Reuse Limits in LLM RL"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Replay and Data Reuse Limits in LLM RL
@@ -86,6 +87,8 @@ The second obstruction is cost asymmetry. The interesting regime is *long* RL �
 - **Scaling-law framing** — ScaleRL (Meta, 2025) fits $\text{pass rate}=A-\frac{B}{1+(C/\text{compute})^{\alpha}}$ and argues recipes should be compared by fitted asymptote $A$, which is the right frame for a $\mu$-sweep and has not yet been applied to one.
 - **Diversity-preserving objectives** — entropy floors, clip-higher, and pass@$k$-aware rewards, aimed at the metric gap in §5.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Lambert et al. (2025) on *Tulu 3: Pushing Frontiers in Open Language Model Post-Training* ([DOI](https://doi.org/10.52202/087201-0007)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Qwen3-8B-Base, RLVR on a 40k-problem verified math set, group size $n=16$, max response 8k tokens. Fixed generation budget $G=6\times10^{11}$ sampled tokens per arm (~2–3k GPU-days total for all arms on H100s; feasible for one lab).
@@ -100,24 +103,26 @@ The second obstruction is cost asymmetry. The interesting regime is *long* RL �
 
 ## 9. Key References
 
-- **[Foundational]** John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov. *Proximal Policy Optimization Algorithms.* arXiv preprint, 2017. — arXiv:1707.06347
-- **[Foundational]** Rémi Munos, Tom Stepleton, Anna Harutyunyan, Marc G. Bellemare. *Safe and Efficient Off-Policy Reinforcement Learning.* NeurIPS, 2016. — arXiv:1606.02647
-- **[Foundational]** Lasse Espeholt et al. *IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures.* ICML, 2018. — arXiv:1802.01561
-- **[Foundational]** Tom Schaul, John Quan, Ioannis Antonoglou, David Silver. *Prioritized Experience Replay.* ICLR, 2016. — arXiv:1511.05952
-- **[Foundational]** William Fedus, Prajit Ramachandran, Rishabh Agarwal, Yoshua Bengio, Hugo Larochelle, Mark Rowland, Will Dabney. *Revisiting Fundamentals of Experience Replay.* ICML, 2020. — arXiv:2007.06700
+- **[Foundational]** John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov. *Proximal Policy Optimization Algorithms.* arXiv preprint, 2017. — [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) — [DOI](https://doi.org/10.4230/oasics.dx.2024.16)
+- **[Foundational]** Rémi Munos, Tom Stepleton, Anna Harutyunyan, Marc G. Bellemare. *Safe and Efficient Off-Policy Reinforcement Learning.* NeurIPS, 2016. — [arXiv:1606.02647](https://arxiv.org/abs/1606.02647)
+- **[Foundational]** Lasse Espeholt et al. *IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures.* ICML, 2018. — [arXiv:1802.01561](https://arxiv.org/abs/1802.01561)
+- **[Foundational]** Tom Schaul, John Quan, Ioannis Antonoglou, David Silver. *Prioritized Experience Replay.* ICLR, 2016. — [arXiv:1511.05952](https://arxiv.org/abs/1511.05952)
+- **[Foundational]** William Fedus, Prajit Ramachandran, Rishabh Agarwal, Yoshua Bengio, Hugo Larochelle, Mark Rowland, Will Dabney. *Revisiting Fundamentals of Experience Replay.* ICML, 2020. — [arXiv:2007.06700](https://arxiv.org/abs/2007.06700)
 - **[Foundational]** Pierluca D'Oro, Max Schwarzer, Evgenii Nikishin, Pierre-Luc Bacon, Marc G. Bellemare, Aaron Courville. *Sample-Efficient Reinforcement Learning by Breaking the Replay Ratio Barrier.* ICLR, 2023.
-- **[Foundational]** Evgenii Nikishin, Max Schwarzer, Pierluca D'Oro, Pierre-Luc Bacon, Aaron Courville. *The Primacy Bias in Deep Reinforcement Learning.* ICML, 2022. — arXiv:2205.07802
-- **[SOTA]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* arXiv preprint, 2024 (GRPO). — arXiv:2402.03300
-- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* arXiv preprint, 2025. — arXiv:2503.14476
-- **[SOTA]** Chujie Zheng et al. *Group Sequence Policy Optimization.* arXiv preprint, 2025. — arXiv:2507.18071
-- **[SOTA]** Michael Noukhovitch, Shengyi Huang, Sophie Xhonneux, Arian Hosseini, Rishabh Agarwal, Aaron Courville. *Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models.* ICLR, 2025. — arXiv:2410.18252
-- **[SOTA]** Wei Fu et al. *AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning.* arXiv preprint, 2025. — arXiv:2505.24298
-- **[SOTA]** Devvrit Khatri et al. *The Art of Scaling Reinforcement Learning Compute for LLMs.* arXiv preprint, 2025. — arXiv:2510.13786
-- **[Evidence]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, Teven Le Scao, Aleksandra Piktus, Nouamane Tazi, Sampo Pyysalo, Thomas Wolf, Colin Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Evidence]** Yuxiao Tang et al. *Understanding the Performance Gap Between Online and Offline Alignment Algorithms.* arXiv preprint, 2024. — arXiv:2405.08448
-- **[Evidence]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv preprint, 2025. — arXiv:2504.13837
-- **[Evidence]** Mingjie Liu et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* arXiv preprint, 2025. — arXiv:2505.24864
-- **[Survey]** Nicolas Le Roux et al. *Tapered Off-Policy REINFORCE: Stable and Efficient Reinforcement Learning for LLMs.* arXiv preprint, 2025. — arXiv:2503.14286
+- **[Foundational]** Evgenii Nikishin, Max Schwarzer, Pierluca D'Oro, Pierre-Luc Bacon, Aaron Courville. *The Primacy Bias in Deep Reinforcement Learning.* ICML, 2022. — [arXiv:2205.07802](https://arxiv.org/abs/2205.07802)
+- **[SOTA]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* arXiv preprint, 2024 (GRPO). — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* arXiv preprint, 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Chujie Zheng et al. *Group Sequence Policy Optimization.* arXiv preprint, 2025. — [arXiv:2507.18071](https://arxiv.org/abs/2507.18071)
+- **[SOTA]** Michael Noukhovitch, Shengyi Huang, Sophie Xhonneux, Arian Hosseini, Rishabh Agarwal, Aaron Courville. *Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models.* ICLR, 2025. — [arXiv:2410.18252](https://arxiv.org/abs/2410.18252)
+- **[SOTA]** Wei Fu et al. *AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning.* arXiv preprint, 2025. — [arXiv:2505.24298](https://arxiv.org/abs/2505.24298) — [DOI](https://doi.org/10.52202/085713-1218)
+- **[SOTA]** Devvrit Khatri et al. *The Art of Scaling Reinforcement Learning Compute for LLMs.* arXiv preprint, 2025. — [arXiv:2510.13786](https://arxiv.org/abs/2510.13786)
+- **[Evidence]** Niklas Muennighoff, Alexander M. Rush, Boaz Barak, Teven Le Scao, Aleksandra Piktus, Nouamane Tazi, Sampo Pyysalo, Thomas Wolf, Colin Raffel. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Evidence]** Yuxiao Tang et al. *Understanding the Performance Gap Between Online and Offline Alignment Algorithms.* arXiv preprint, 2024. — [arXiv:2405.08448](https://arxiv.org/abs/2405.08448)
+- **[Evidence]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv preprint, 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[Evidence]** Mingjie Liu et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* arXiv preprint, 2025. — [arXiv:2505.24864](https://arxiv.org/abs/2505.24864) — [DOI](https://doi.org/10.52202/085713-0608)
+- **[Survey]** Nicolas Le Roux et al. *Tapered Off-Policy REINFORCE: Stable and Efficient Reinforcement Learning for LLMs.* arXiv preprint, 2025. — [arXiv:2503.14286](https://arxiv.org/abs/2503.14286)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Nathan O. Lambert, Jacob Morrison, et al.. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2025. — [DOI](https://doi.org/10.52202/087201-0007)
 
 ## 10. Worked Example
 

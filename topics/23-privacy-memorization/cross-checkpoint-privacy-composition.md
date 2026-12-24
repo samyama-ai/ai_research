@@ -4,10 +4,11 @@ title: "Composition of Privacy Across Model Families and Checkpoints"
 topic: 23-privacy-memorization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Composition of Privacy Across Model Families and Checkpoints
@@ -92,6 +93,8 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 - **Open-checkpoint ecosystems** (EleutherAI Pythia, AI2 OLMo) supply the substrate; several groups are reported to be running cross-checkpoint MIA sweeps *(frontier — verify)*.
 - **Regulatory pressure** on model-release policy is pulling for a per-release privacy budget that does not currently exist.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nguyên et al. (2025) on *A Survey of Machine Unlearning* ([DOI](https://doi.org/10.1145/3749987)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Pythia-6.9B-deduped, all 154 public checkpoints, The Pile. Sample 20,000 sequences of 128 tokens from the training set (members) and 20,000 from Pile-val held-out (non-members), filtered so member and non-member pools are matched on 13-gram overlap rate and on perplexity under an *independently trained* model (OLMo-7B, trained on Dolma, not The Pile). Compute per-sequence loss at every checkpoint: $154 \times 40{,}000$ forward passes $\approx$ 400 A100-hours.
@@ -107,21 +110,22 @@ The specific obstruction is **confounded measurement compounded by non-identifia
 
 ## 9. Key References
 
-- **[Foundational]** Cynthia Dwork, Guy Rothblum, Salil Vadhan. *Boosting and Differential Privacy.* FOCS, 2010.
-- **[Foundational]** Peter Kairouz, Sewoong Oh, Pramod Viswanath. *The Composition Theorem for Differential Privacy.* ICML, 2015. — arXiv:1311.0776
-- **[Foundational]** Martín Abadi, Andy Chu, Ian Goodfellow, H. Brendan McMahan, Ilya Mironov, Kunal Talwar, Li Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- **[Foundational]** Vitaly Feldman, Ilya Mironov, Kunal Talwar, Abhradeep Thakurta. *Privacy Amplification by Iteration.* FOCS, 2018. — arXiv:1808.06651
-- **[SOTA]** Jason Altschuler, Kunal Talwar. *Privacy of Noisy Stochastic Gradient Descent: More Iterations without More Privacy Loss.* NeurIPS, 2022.
-- **[SOTA]** Santiago Zanella-Béguelin, Lukas Wutschitz, Shruti Tople, Victor Rühle, Andrew Paverd, Olga Ohrimenko, Boris Köpf, Marc Brockschmidt. *Analyzing Information Leakage of Updates to Natural Language Models.* ACM CCS, 2020.
-- **[SOTA]** Ahmed Salem, Apratim Bhattacharya, Michael Backes, Mario Fritz, Yang Zhang. *Updates-Leak: Data Set Inference and Reconstruction Attacks in Online Learning.* USENIX Security, 2020.
-- **[SOTA]** Matthew Jagielski et al. *How to Combine Membership-Inference Attacks on Multiple Updated Machine Learning Models.* PoPETs, 2023.
-- **[SOTA]** Thomas Steinke, Milad Nasr, Matthew Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023 (best paper).
-- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022.
+- **[Foundational]** Cynthia Dwork, Guy Rothblum, Salil Vadhan. *Boosting and Differential Privacy.* FOCS, 2010 — [DOI](https://doi.org/10.1109/focs.2010.12)
+- **[Foundational]** Peter Kairouz, Sewoong Oh, Pramod Viswanath. *The Composition Theorem for Differential Privacy.* ICML, 2015. — [arXiv:1311.0776](https://arxiv.org/abs/1311.0776) — [DOI](https://doi.org/10.1109/tit.2017.2685505)
+- **[Foundational]** Martín Abadi, Andy Chu, Ian Goodfellow, H. Brendan McMahan, Ilya Mironov, Kunal Talwar, Li Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[Foundational]** Vitaly Feldman, Ilya Mironov, Kunal Talwar, Abhradeep Thakurta. *Privacy Amplification by Iteration.* FOCS, 2018. — [arXiv:1808.06651](https://arxiv.org/abs/1808.06651) — [DOI](https://doi.org/10.1109/focs.2018.00056)
+- **[SOTA]** Jason Altschuler, Kunal Talwar. *Privacy of Noisy Stochastic Gradient Descent: More Iterations without More Privacy Loss.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0274)
+- **[SOTA]** Santiago Zanella-Béguelin, Lukas Wutschitz, Shruti Tople, Victor Rühle, Andrew Paverd, Olga Ohrimenko, Boris Köpf, Marc Brockschmidt. *Analyzing Information Leakage of Updates to Natural Language Models.* ACM CCS, 2020 — [DOI](https://doi.org/10.1145/3372297.3417880)
+- **[SOTA]** Ahmed Salem, Apratim Bhattacharya, Michael Backes, Mario Fritz, Yang Zhang. *Updates-Leak: Data Set Inference and Reconstruction Attacks in Online Learning.* USENIX Security, 2020 — [DOI](https://doi.org/10.22028/d291-47370)
+- **[SOTA]** Matthew Jagielski et al. *How to Combine Membership-Inference Attacks on Multiple Updated Machine Learning Models.* PoPETs, 2023 — [DOI](https://doi.org/10.56553/popets-2023-0078)
+- **[SOTA]** Thomas Steinke, Milad Nasr, Matthew Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023 (best paper) — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[SOTA]** Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022 — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
 - **[Empirical]** Stella Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023.
-- **[Empirical]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023.
-- **[Empirical]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023.
-- **[Empirical]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024.
-- **[Empirical]** Pratyush Maini, Hengrui Jia, Nicolas Papernot, Adam Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024.
+- **[Empirical]** Stella Biderman et al. *Emergent and Predictable Memorization in Large Language Models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1219)
+- **[Empirical]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023 — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Empirical]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024 — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Empirical]** Pratyush Maini, Hengrui Jia, Nicolas Papernot, Adam Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3941)
+- **[SOTA]** Thành Tâm Nguyên, Thanh Trung Huynh, et al.. *A Survey of Machine Unlearning.* 2025. — [DOI](https://doi.org/10.1145/3749987)
 
 ## 10. Worked Example
 

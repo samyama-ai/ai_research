@@ -4,10 +4,11 @@ title: "Contamination-Free Multimodal Evaluation"
 topic: 24-multimodal
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contamination-Free Multimodal Evaluation
@@ -111,20 +112,20 @@ Secondary readout: the ROC of each proxy detector (perceptual hash, CLIP-$\tau$,
 
 ## 9. Key References
 
-- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020 (§5 overlap analysis)
-- **[Foundational]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[SOTA]** Chen et al. *Are We on the Right Way for Evaluating Large Vision-Language Models?* NeurIPS 2024 (MMStar). — arXiv:2403.20330
-- **[SOTA]** Yue et al. *MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark.* 2024. — arXiv:2409.02813
-- **[SOTA]** Yue et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR 2024. — arXiv:2311.16502
-- **[Evidence]** Udandarao et al. *No "Zero-Shot" Without Exponential Data: Pretraining Concept Frequency Determines Multimodal Model Performance.* NeurIPS 2024. — arXiv:2404.04125
-- **[Evidence]** Mayilvahanan, Wiedemer, Rusak, Bethge, Brendel. *Does CLIP's Generalization Performance Mainly Stem from High Train-Test Similarity?* ICLR 2024. — arXiv:2310.09562
-- **[Evidence]** Duan et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — arXiv:2402.07841
-- **[Evidence]** Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS 2024 (GSM1k). — arXiv:2405.00332
-- **[Method]** White et al. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark.* ICLR 2025. — arXiv:2406.19314
-- **[Method]** Zhu et al. *DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks.* ICLR 2024. — arXiv:2309.17167
-- **[Method]** Somepalli, Singla, Goldblum, Geiping, Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR 2023. — arXiv:2212.03860
-- **[Corpus]** Schuhmann et al. *LAION-5B: An Open Large-Scale Dataset for Training Next Generation Image-Text Models.* NeurIPS 2022 Datasets & Benchmarks. — arXiv:2210.08402
-- **[Survey]** Xu, Wang, Ye et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
+- **[Foundational]** Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020) (§5 overlap analysis)
+- **[Foundational]** Oren, Meister, Chatterji, Ladhak, Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Chen et al. *Are We on the Right Way for Evaluating Large Vision-Language Models?* NeurIPS 2024 (MMStar). — [arXiv:2403.20330](https://arxiv.org/abs/2403.20330) — [DOI](https://doi.org/10.52202/079017-0850)
+- **[SOTA]** Yue et al. *MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark.* 2024. — [arXiv:2409.02813](https://arxiv.org/abs/2409.02813)
+- **[SOTA]** Yue et al. *MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.* CVPR 2024. — [arXiv:2311.16502](https://arxiv.org/abs/2311.16502) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00913)
+- **[Evidence]** Udandarao et al. *No "Zero-Shot" Without Exponential Data: Pretraining Concept Frequency Determines Multimodal Model Performance.* NeurIPS 2024. — [arXiv:2404.04125](https://arxiv.org/abs/2404.04125) — [DOI](https://doi.org/10.52202/079017-1973)
+- **[Evidence]** Mayilvahanan, Wiedemer, Rusak, Bethge, Brendel. *Does CLIP's Generalization Performance Mainly Stem from High Train-Test Similarity?* ICLR 2024. — [arXiv:2310.09562](https://arxiv.org/abs/2310.09562)
+- **[Evidence]** Duan et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Evidence]** Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS 2024 (GSM1k). — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[Method]** White et al. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark.* ICLR 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[Method]** Zhu et al. *DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks.* ICLR 2024. — [arXiv:2309.17167](https://arxiv.org/abs/2309.17167)
+- **[Method]** Somepalli, Singla, Goldblum, Geiping, Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR 2023. — [arXiv:2212.03860](https://arxiv.org/abs/2212.03860) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00586)
+- **[Corpus]** Schuhmann et al. *LAION-5B: An Open Large-Scale Dataset for Training Next Generation Image-Text Models.* NeurIPS 2022 Datasets & Benchmarks. — [arXiv:2210.08402](https://arxiv.org/abs/2210.08402)
+- **[Survey]** Xu, Wang, Ye et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
 
 ## 10. Worked Example
 

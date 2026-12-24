@@ -4,10 +4,11 @@ title: "Expressivity Gap Between Diagonal and Dense Linear Recurrences"
 topic: 16-state-space-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expressivity Gap Between Diagonal and Dense Linear Recurrences
@@ -94,6 +95,8 @@ Compounding it: the tasks that *do* separate the classes (parity, $S_5$) are syn
 - **Continuous-time/signature theory.** Cirone, Salvi and collaborators, treating selectivity as a controlled differential equation.
 - **Hybridization** — attention layers inserted into diagonal-SSM stacks (Jamba, Zamba, Nemotron-H) sidestep the gap rather than close it; whether the attention layers are doing the state tracking is untested *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does transition-matrix structure change downstream capability once perplexity is matched?
@@ -105,17 +108,19 @@ Compounding it: the tasks that *do* separate the classes (parity, $S_5$) are syn
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Ankit Gupta, Albert Gu, Jonathan Berant. *Diagonal State Spaces are as Effective as Structured State Spaces.* NeurIPS 2022. — arXiv:2203.14343
-- **[Foundational]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS 2022. — arXiv:2206.11893
-- **[Foundational]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — arXiv:2303.06349
-- **[SOTA]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[SOTA]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024. — arXiv:2405.17394
-- **[SOTA]** Riccardo Grazzi, Julien Siems, Simon Schrodi, Thomas Brox, Frank Hutter, et al. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025. — arXiv:2411.12537
-- **[SOTA]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — arXiv:2406.06484
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[Theory]** Nicola Muca Cirone, Antonio Orvieto, Benjamin Walker, Cristopher Salvi, Terry Lyons. *Theoretical Foundations of Deep Selective State-Space Models.* NeurIPS 2024. — arXiv:2402.19047
-- **[Survey]** Bingbing Liu et al. *A Survey on Visual Mamba.* Applied Sciences, 2024. (Architecture-side survey; no formal-expressivity coverage.)
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Ankit Gupta, Albert Gu, Jonathan Berant. *Diagonal State Spaces are as Effective as Structured State Spaces.* NeurIPS 2022. — [arXiv:2203.14343](https://arxiv.org/abs/2203.14343) — [DOI](https://doi.org/10.52202/068431-1670)
+- **[Foundational]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS 2022. — [arXiv:2206.11893](https://arxiv.org/abs/2206.11893) — [DOI](https://doi.org/10.52202/068431-2607)
+- **[Foundational]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[SOTA]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024. — [arXiv:2405.17394](https://arxiv.org/abs/2405.17394) — [DOI](https://doi.org/10.52202/079017-1304)
+- **[SOTA]** Riccardo Grazzi, Julien Siems, Simon Schrodi, Thomas Brox, Frank Hutter, et al. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yu Zhang, Yikang Shen, Yoon Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Theory]** Nicola Muca Cirone, Antonio Orvieto, Benjamin Walker, Cristopher Salvi, Terry Lyons. *Theoretical Foundations of Deep Selective State-Space Models.* NeurIPS 2024. — [arXiv:2402.19047](https://arxiv.org/abs/2402.19047) — [DOI](https://doi.org/10.52202/079017-4041)
+- **[Survey]** Bingbing Liu et al. *A Survey on Visual Mamba.* Applied Sciences, 2024. (Architecture-side survey; no formal-expressivity coverage.) — [DOI](https://doi.org/10.3390/app14135683)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

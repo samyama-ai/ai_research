@@ -4,10 +4,11 @@ title: "Embedding Geometry of Hierarchies in Euclidean Space"
 topic: 07-embeddings
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Embedding Geometry of Hierarchies in Euclidean Space
@@ -99,6 +100,8 @@ $\mathbb{H}^d$ differs from $\mathbb{R}^d$ mainly by the exponential map $r \map
 - **Critiques of the tree premise.** Sonthalia & Gilbert (NeurIPS 2020) showed hyperbolic embeddings can be recovered as low-dimensional structure without an explicit tree, weakening the "hierarchy ⇒ hyperbolic" inference.
 - **Precision-aware embedding.** Fixed-point and higher-precision arithmetic for deep-tree hyperbolic embeddings *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mettes et al. (2024) on *Hyperbolic Deep Learning in Computer Vision: A Survey* ([DOI](https://doi.org/10.1007/s11263-024-02043-5)); and Cao et al. (2024) on *Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces* ([DOI](https://doi.org/10.1145/3643806)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the Euclidean deficit at low $d$ geometric or optimisational?
@@ -118,22 +121,24 @@ $\mathbb{H}^d$ differs from $\mathbb{R}^d$ mainly by the exponential map $r \map
 
 ## 9. Key References
 
-- **[Foundational]** J. Bourgain. *On Lipschitz embedding of finite metric spaces in Hilbert space.* Israel Journal of Mathematics 52, 1985.
-- **[Foundational]** J. Bourgain. *The metrical interpretation of superreflexivity in Banach spaces.* Israel Journal of Mathematics 56, 1986.
-- **[Foundational]** N. Linial, E. London, Y. Rabinovich. *The geometry of graphs and some of its algorithmic applications.* Combinatorica 15(2), 1995.
-- **[Foundational]** J. Matoušek. *On embedding trees into uniformly convex Banach spaces.* Israel Journal of Mathematics 114, 1999.
-- **[Foundational]** A. Gupta. *Embedding tree metrics into low-dimensional Euclidean spaces.* Discrete & Computational Geometry 24, 2000 (STOC 1999).
-- **[Foundational]** R. Sarkar. *Low distortion Delaunay embedding of trees in hyperbolic plane.* Graph Drawing, 2011.
-- **[SOTA]** M. Nickel, D. Kiela. *Poincaré embeddings for learning hierarchical representations.* NeurIPS 2017. — arXiv:1705.08039
-- **[SOTA]** F. Sala, C. De Sa, A. Gu, C. Ré. *Representation tradeoffs for hyperbolic embeddings.* ICML 2018. — arXiv:1804.03329
-- **[SOTA]** O. Ganea, G. Bécigneul, T. Hofmann. *Hyperbolic entailment cones for learning hierarchical embeddings.* ICML 2018. — arXiv:1804.01882
-- **[SOTA]** M. Nickel, D. Kiela. *Learning continuous hierarchies in the Lorentz model of hyperbolic geometry.* ICML 2018. — arXiv:1806.03417
+- **[Foundational]** J. Bourgain. *On Lipschitz embedding of finite metric spaces in Hilbert space.* Israel Journal of Mathematics 52, 1985 — [DOI](https://doi.org/10.1007/bf02776078)
+- **[Foundational]** J. Bourgain. *The metrical interpretation of superreflexivity in Banach spaces.* Israel Journal of Mathematics 56, 1986 — [DOI](https://doi.org/10.1007/bf02766125)
+- **[Foundational]** N. Linial, E. London, Y. Rabinovich. *The geometry of graphs and some of its algorithmic applications.* Combinatorica 15(2), 1995 — [DOI](https://doi.org/10.1007/bf01200757)
+- **[Foundational]** J. Matoušek. *On embedding trees into uniformly convex Banach spaces.* Israel Journal of Mathematics 114, 1999 — [DOI](https://doi.org/10.1007/bf02785579)
+- **[Foundational]** A. Gupta. *Embedding tree metrics into low-dimensional Euclidean spaces.* Discrete & Computational Geometry 24, 2000 (STOC 1999) — [DOI](https://doi.org/10.1007/s004540010020)
+- **[Foundational]** R. Sarkar. *Low distortion Delaunay embedding of trees in hyperbolic plane.* Graph Drawing, 2011 — [DOI](https://doi.org/10.1007/978-3-642-25878-7_34)
+- **[SOTA]** M. Nickel, D. Kiela. *Poincaré embeddings for learning hierarchical representations.* NeurIPS 2017. — [arXiv:1705.08039](https://arxiv.org/abs/1705.08039)
+- **[SOTA]** F. Sala, C. De Sa, A. Gu, C. Ré. *Representation tradeoffs for hyperbolic embeddings.* ICML 2018. — [arXiv:1804.03329](https://arxiv.org/abs/1804.03329)
+- **[SOTA]** O. Ganea, G. Bécigneul, T. Hofmann. *Hyperbolic entailment cones for learning hierarchical embeddings.* ICML 2018. — [arXiv:1804.01882](https://arxiv.org/abs/1804.01882)
+- **[SOTA]** M. Nickel, D. Kiela. *Learning continuous hierarchies in the Lorentz model of hyperbolic geometry.* ICML 2018. — [arXiv:1806.03417](https://arxiv.org/abs/1806.03417)
 - **[SOTA]** A. Gu, F. Sala, B. Gunel, C. Ré. *Learning mixed-curvature representations in product spaces.* ICLR 2019.
-- **[SOTA]** I. Chami, R. Ying, C. Ré, J. Leskovec. *Hyperbolic graph convolutional neural networks.* NeurIPS 2019. — arXiv:1910.12933
-- **[SOTA]** K. Park, Y. J. Choe, Y. Jiang, V. Veitch. *The geometry of categorical and hierarchical concepts in large language models.* 2024. — arXiv:2406.01506
-- **[Contrarian]** R. Sonthalia, A. C. Gilbert. *Tree! I am no Tree! I am a low dimensional hyperbolic embedding.* NeurIPS 2020.
-- **[Survey]** P. Indyk, J. Matoušek. *Low-distortion embeddings of finite metric spaces.* Handbook of Discrete and Computational Geometry, 2nd ed., 2004.
-- **[Survey]** W. Peng, T. Varanka, A. Mostafa, H. Shi, G. Zhao. *Hyperbolic deep neural networks: a survey.* IEEE TPAMI 44(12), 2022.
+- **[SOTA]** I. Chami, R. Ying, C. Ré, J. Leskovec. *Hyperbolic graph convolutional neural networks.* NeurIPS 2019. — [arXiv:1910.12933](https://arxiv.org/abs/1910.12933)
+- **[SOTA]** K. Park, Y. J. Choe, Y. Jiang, V. Veitch. *The geometry of categorical and hierarchical concepts in large language models.* 2024. — [arXiv:2406.01506](https://arxiv.org/abs/2406.01506)
+- **[Contrarian]** R. Sonthalia, A. C. Gilbert. *Tree! I am no Tree! I am a low dimensional hyperbolic embedding.* NeurIPS 2020 — [arXiv:2005.03847](https://arxiv.org/abs/2005.03847)
+- **[Survey]** P. Indyk, J. Matoušek. *Low-distortion embeddings of finite metric spaces.* Handbook of Discrete and Computational Geometry, 2nd ed., 2004 — [DOI](https://doi.org/10.1201/9781315119601-8)
+- **[Survey]** W. Peng, T. Varanka, A. Mostafa, H. Shi, G. Zhao. *Hyperbolic deep neural networks: a survey.* IEEE TPAMI 44(12), 2022 — [DOI](https://doi.org/10.1109/tpami.2021.3136921)
+- **[SOTA]** Pascal Mettes, Mina Ghadimi Atigh, et al.. *Hyperbolic Deep Learning in Computer Vision: A Survey.* 2024. — [DOI](https://doi.org/10.1007/s11263-024-02043-5)
+- **[SOTA]** Jiahang Cao, Jinyuan Fang, et al.. *Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces.* 2024. — [DOI](https://doi.org/10.1145/3643806)
 
 ## 10. Worked Example
 

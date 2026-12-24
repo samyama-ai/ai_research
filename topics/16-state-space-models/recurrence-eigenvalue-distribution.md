@@ -4,10 +4,11 @@ title: "Optimal Eigenvalue Distribution on the Unit Disk"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Eigenvalue Distribution on the Unit Disk
@@ -92,6 +93,8 @@ Second: the standard evaluation does not measure what it names. LRA Path-X is th
 - **Stable reparameterizations and the curse of memory** — Li, Wang and collaborators (NUS); Zucchet & Orvieto on gradient pathologies near $|\lambda|=1$.
 - **Spectral probing of open checkpoints** (Mamba, Falcon-Mamba, Jamba, RWKV-7). Reported informally; no standardized importance-weighted estimator *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the spectral *law*, holding support and parameter count fixed, change language-model loss by more than seed noise?
@@ -111,18 +114,20 @@ Second: the standard evaluation does not measure what it names. LRA Path-X is th
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Ankit Gupta, Albert Gu, Jonathan Berant. *Diagonal State Spaces are as Effective as Structured State Spaces.* NeurIPS 2022. — arXiv:2203.14343
-- **[Foundational]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS 2022. — arXiv:2206.11893
-- **[SOTA]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — arXiv:2303.06349
-- **[SOTA]** Jimmy T. H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR 2023. — arXiv:2208.04933
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Riccardo Grazzi, Julien Siems, Jörg K. H. Franke, Arber Zela, Frank Hutter, Massimiliano Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025.
-- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Theory]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024.
-- **[Theory]** Shida Wang, Qianxiao Li. *StableSSM: Alleviating the Curse of Memory in State-space Models through Stable Reparameterization.* ICML 2024.
-- **[Critique]** Ido Amos, Jonathan Berant, Ankit Gupta. *Never Train from Scratch: Fair Comparison of Long-Sequence Models Requires Data-Driven Priors.* ICLR 2024.
-- **[Survey]** Yi Tay, Mostafa Dehghani, Samira Abnar, Yikang Shen, Dara Bahri, Philip Pham, Jinfeng Rao, Liu Yang, Sebastian Ruder, Donald Metzler. *Long Range Arena: A Benchmark for Efficient Transformers.* ICLR 2021. — arXiv:2011.04006
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Ankit Gupta, Albert Gu, Jonathan Berant. *Diagonal State Spaces are as Effective as Structured State Spaces.* NeurIPS 2022. — [arXiv:2203.14343](https://arxiv.org/abs/2203.14343) — [DOI](https://doi.org/10.52202/068431-1670)
+- **[Foundational]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS 2022. — [arXiv:2206.11893](https://arxiv.org/abs/2206.11893) — [DOI](https://doi.org/10.52202/068431-2607)
+- **[SOTA]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[SOTA]** Jimmy T. H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR 2023. — [arXiv:2208.04933](https://arxiv.org/abs/2208.04933)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Riccardo Grazzi, Julien Siems, Jörg K. H. Franke, Arber Zela, Frank Hutter, Massimiliano Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR 2025 — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Yash Sarrof, Yana Veitsman, Michael Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1304)
+- **[Theory]** Shida Wang, Qianxiao Li. *StableSSM: Alleviating the Curse of Memory in State-space Models through Stable Reparameterization.* ICML 2024 — [arXiv:2311.14495](https://arxiv.org/abs/2311.14495)
+- **[Critique]** Ido Amos, Jonathan Berant, Ankit Gupta. *Never Train from Scratch: Fair Comparison of Long-Sequence Models Requires Data-Driven Priors.* ICLR 2024 — [arXiv:2310.02980](https://arxiv.org/abs/2310.02980)
+- **[Survey]** Yi Tay, Mostafa Dehghani, Samira Abnar, Yikang Shen, Dara Bahri, Philip Pham, Jinfeng Rao, Liu Yang, Sebastian Ruder, Donald Metzler. *Long Range Arena: A Benchmark for Efficient Transformers.* ICLR 2021. — [arXiv:2011.04006](https://arxiv.org/abs/2011.04006)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
 
 ## 10. Worked Example
 

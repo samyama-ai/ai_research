@@ -4,10 +4,11 @@ title: "Continuous-Discrete Hybrid Modeling of Mixed-Type Data"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuous-Discrete Hybrid Modeling of Mixed-Type Data
@@ -96,6 +97,8 @@ The second obstruction: the loss-weight $\lambda$, the schedule, and the sampler
 - **Protein and small-molecule co-design.** MIT (Jaakkola/Barzilay), EPFL (Frossard), Amsterdam (Welling/Hoogeboom lineage), Stanford (Ermon) are the active groups.
 - **Any-modality masked models.** Extending masking-based discrete diffusion to continuous blocks via per-block "mask" tokens, so one schedule governs both. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nie et al. (2025) on *Large Language Diffusion Models* ([DOI](https://doi.org/10.52202/085713-1689)); and Cao et al. (2024) on *A Survey on Generative Diffusion Models* ([DOI](https://doi.org/10.1109/tkde.2024.3361474)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the relative continuous/discrete schedule matter, beyond seed noise, at fixed architecture and fixed $\lambda$?
@@ -112,22 +115,24 @@ with $\hat{\sigma}_{\text{seed}}$ estimated from the 3 seeds at $\tau=1$ (expect
 
 ## 9. Key References
 
-- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Austin, Johnson, Ho, Tarlow, van den Berg. *Structured Denoising Diffusion Models in Discrete State-Spaces.* NeurIPS, 2021. — arXiv:2107.03006
-- **[Foundational]** Campbell, Benton, De Bortoli, Rainforth, Deligiannidis, Doucet. *A Continuous Time Framework for Discrete Denoising Models.* NeurIPS, 2022. — arXiv:2205.14987
-- **[Foundational]** Hoogeboom, Nielsen, Jaini, Forré, Welling. *Argmax Flows and Multinomial Diffusion: Learning Categorical Distributions.* NeurIPS, 2021. — arXiv:2102.05379
-- **[SOTA]** Hoogeboom, Satorras, Vignac, Welling. *Equivariant Diffusion for Molecule Generation in 3D.* ICML, 2022. — arXiv:2203.17003
-- **[SOTA]** Vignac, Osman, Toni, Frossard. *MiDi: Mixed Graph and 3D Denoising Diffusion for Molecule Generation.* ECML PKDD, 2023. — arXiv:2302.09048
-- **[SOTA]** Campbell, Yim, Barzilay, Rainforth, Jaakkola. *Generative Flows on Discrete State-Spaces: Enabling Multimodal Flows with Applications to Protein Co-Design.* ICML, 2024. — arXiv:2402.04997
-- **[SOTA]** Lou, Meng, Ermon. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution.* ICML, 2024. — arXiv:2310.16834
-- **[SOTA]** Sahoo, Arriola, Schiff, Gokaslan, Marroquin, Chiu, Rush, Kuleshov. *Simple and Effective Masked Diffusion Language Models.* NeurIPS, 2024. — arXiv:2406.07524
-- **[SOTA]** Shi, Han, Wang, Doucet, Titsias. *Simplified and Generalized Masked Diffusion for Discrete Data.* NeurIPS, 2024. — arXiv:2406.04329
-- **[SOTA]** Gat, Remez, Shaul, Kreuk, Chen, Synnaeve, Adi, Lipman. *Discrete Flow Matching.* NeurIPS, 2024. — arXiv:2407.15595
-- **[Applied]** Kotelnikov, Baranchuk, Rubachev, Babenko. *TabDDPM: Modelling Tabular Data with Diffusion Models.* ICML, 2023. — arXiv:2209.15421
-- **[Applied]** Zhang, Zhou, Yao, Chu, Han. *Mixed-Type Tabular Data Synthesis with Score-based Diffusion in Latent Space.* ICLR, 2024. — arXiv:2310.09656
-- **[Applied]** Vignac, Krawczuk, Siraudin, Wang, Cevher, Frossard. *DiGress: Discrete Denoising Diffusion for Graph Generation.* ICLR, 2023. — arXiv:2209.14734
-- **[Applied]** Chen, Zhang, Hinton. *Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning.* ICLR, 2023. — arXiv:2208.04202
-- **[Survey]** Yang, Zhang, Song, Hong, Xu, Zhao, Zhang, Cui, Yang. *Diffusion Models: A Comprehensive Survey of Methods and Applications.* ACM Computing Surveys, 2023. — arXiv:2209.00796
+- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Austin, Johnson, Ho, Tarlow, van den Berg. *Structured Denoising Diffusion Models in Discrete State-Spaces.* NeurIPS, 2021. — [arXiv:2107.03006](https://arxiv.org/abs/2107.03006)
+- **[Foundational]** Campbell, Benton, De Bortoli, Rainforth, Deligiannidis, Doucet. *A Continuous Time Framework for Discrete Denoising Models.* NeurIPS, 2022. — [arXiv:2205.14987](https://arxiv.org/abs/2205.14987)
+- **[Foundational]** Hoogeboom, Nielsen, Jaini, Forré, Welling. *Argmax Flows and Multinomial Diffusion: Learning Categorical Distributions.* NeurIPS, 2021. — [arXiv:2102.05379](https://arxiv.org/abs/2102.05379)
+- **[SOTA]** Hoogeboom, Satorras, Vignac, Welling. *Equivariant Diffusion for Molecule Generation in 3D.* ICML, 2022. — [arXiv:2203.17003](https://arxiv.org/abs/2203.17003)
+- **[SOTA]** Vignac, Osman, Toni, Frossard. *MiDi: Mixed Graph and 3D Denoising Diffusion for Molecule Generation.* ECML PKDD, 2023. — [arXiv:2302.09048](https://arxiv.org/abs/2302.09048) — [DOI](https://doi.org/10.1007/978-3-031-43415-0_33)
+- **[SOTA]** Campbell, Yim, Barzilay, Rainforth, Jaakkola. *Generative Flows on Discrete State-Spaces: Enabling Multimodal Flows with Applications to Protein Co-Design.* ICML, 2024. — [arXiv:2402.04997](https://arxiv.org/abs/2402.04997)
+- **[SOTA]** Lou, Meng, Ermon. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution.* ICML, 2024. — [arXiv:2310.16834](https://arxiv.org/abs/2310.16834)
+- **[SOTA]** Sahoo, Arriola, Schiff, Gokaslan, Marroquin, Chiu, Rush, Kuleshov. *Simple and Effective Masked Diffusion Language Models.* NeurIPS, 2024. — [arXiv:2406.07524](https://arxiv.org/abs/2406.07524) — [DOI](https://doi.org/10.52202/079017-4135)
+- **[SOTA]** Shi, Han, Wang, Doucet, Titsias. *Simplified and Generalized Masked Diffusion for Discrete Data.* NeurIPS, 2024. — [arXiv:2406.04329](https://arxiv.org/abs/2406.04329) — [DOI](https://doi.org/10.52202/079017-3277)
+- **[SOTA]** Gat, Remez, Shaul, Kreuk, Chen, Synnaeve, Adi, Lipman. *Discrete Flow Matching.* NeurIPS, 2024. — [arXiv:2407.15595](https://arxiv.org/abs/2407.15595) — [DOI](https://doi.org/10.52202/079017-4239)
+- **[Applied]** Kotelnikov, Baranchuk, Rubachev, Babenko. *TabDDPM: Modelling Tabular Data with Diffusion Models.* ICML, 2023. — [arXiv:2209.15421](https://arxiv.org/abs/2209.15421)
+- **[Applied]** Zhang, Zhou, Yao, Chu, Han. *Mixed-Type Tabular Data Synthesis with Score-based Diffusion in Latent Space.* ICLR, 2024. — [arXiv:2310.09656](https://arxiv.org/abs/2310.09656)
+- **[Applied]** Vignac, Krawczuk, Siraudin, Wang, Cevher, Frossard. *DiGress: Discrete Denoising Diffusion for Graph Generation.* ICLR, 2023. — [arXiv:2209.14734](https://arxiv.org/abs/2209.14734)
+- **[Applied]** Chen, Zhang, Hinton. *Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning.* ICLR, 2023. — [arXiv:2208.04202](https://arxiv.org/abs/2208.04202)
+- **[Survey]** Yang, Zhang, Song, Hong, Xu, Zhao, Zhang, Cui, Yang. *Diffusion Models: A Comprehensive Survey of Methods and Applications.* ACM Computing Surveys, 2023. — [arXiv:2209.00796](https://arxiv.org/abs/2209.00796) — [DOI](https://doi.org/10.1145/3626235)
+- **[SOTA]** Shen Nie, Fengqi Zhu, et al.. *Large Language Diffusion Models.* 2025. — [DOI](https://doi.org/10.52202/085713-1689)
+- **[SOTA]** Hanqun Cao, Cheng Tan, et al.. *A Survey on Generative Diffusion Models.* 2024. — [DOI](https://doi.org/10.1109/tkde.2024.3361474)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Modality-Specific Sparsity in Multimodal Mixture-of-Experts"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Modality-Specific Sparsity in Multimodal Mixture-of-Experts
@@ -90,6 +91,8 @@ Secondary: expert permutation symmetry means two runs from different seeds produ
 - **Router interpretability** — extending Mixtral-style assignment analysis to vision-language streams, including positional and OCR-token effects. *(frontier — verify)*
 - **Upcycling** — converting dense VLMs into MoEs by expert cloning, which sets a strong specialization prior at initialization and is cheap enough to run the controls this problem needs.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2024) on *A survey on multimodal large language models* ([DOI](https://doi.org/10.1093/nsr/nwae403)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Decoder-only multimodal MoE: 24 layers, $E = 8$, top-$k = 2$, ~2.8B total / ~0.8B activated parameters. 60B tokens of interleaved image–text. ~64 H100-days per arm; four arms.
@@ -108,17 +111,18 @@ All arms matched on activated FLOPs/token, total parameters, data order, and see
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — arXiv:2101.03961
-- **[Foundational]** Dmitry Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — arXiv:2006.16668
-- **[SOTA]** Basil Mustafa, Carlos Riquelme, Joan Puigcerver, Rodolphe Jenatton, Neil Houlsby. *Multimodal Contrastive Learning with LIMoE: the Language-Image Mixture of Experts.* NeurIPS, 2022. — arXiv:2206.02770
-- **[SOTA]** Hangbo Bao, Wenhui Wang, Li Dong, Qiang Liu, Owais Khan Mohammed, Kriti Aggarwal, Subhojit Som, Furu Wei. *VLMo: Unified Vision-Language Pre-Training with Mixture-of-Modality-Experts.* NeurIPS, 2022. — arXiv:2111.02358
-- **[SOTA]** Carlos Riquelme et al. *Scaling Vision with Sparse Mixture of Experts.* NeurIPS, 2021. — arXiv:2106.05974
-- **[SOTA]** Yanqi Zhou et al. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — arXiv:2202.09368
-- **[SOTA]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Empirical]** Albert Q. Jiang et al. *Mixtral of Experts.* Preprint, 2024. — arXiv:2401.04088
-- **[Empirical]** Bin Lin et al. *MoE-LLaVA: Mixture of Experts for Large Vision-Language Models.* Preprint, 2024. — arXiv:2401.15947
-- **[Survey]** Tianlin Liu, Mathieu Blondel, Carlos Riquelme, Joan Puigcerver. *Routers in Vision Mixture of Experts: An Empirical Study.* TMLR, 2024.
+- **[Foundational]** Noam Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Foundational]** Dmitry Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR, 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[SOTA]** Basil Mustafa, Carlos Riquelme, Joan Puigcerver, Rodolphe Jenatton, Neil Houlsby. *Multimodal Contrastive Learning with LIMoE: the Language-Image Mixture of Experts.* NeurIPS, 2022. — [arXiv:2206.02770](https://arxiv.org/abs/2206.02770) — [DOI](https://doi.org/10.52202/068431-0695)
+- **[SOTA]** Hangbo Bao, Wenhui Wang, Li Dong, Qiang Liu, Owais Khan Mohammed, Kriti Aggarwal, Subhojit Som, Furu Wei. *VLMo: Unified Vision-Language Pre-Training with Mixture-of-Modality-Experts.* NeurIPS, 2022. — [arXiv:2111.02358](https://arxiv.org/abs/2111.02358) — [DOI](https://doi.org/10.52202/068431-2384)
+- **[SOTA]** Carlos Riquelme et al. *Scaling Vision with Sparse Mixture of Experts.* NeurIPS, 2021. — [arXiv:2106.05974](https://arxiv.org/abs/2106.05974)
+- **[SOTA]** Yanqi Zhou et al. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS, 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[SOTA]** Damai Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Empirical]** Albert Q. Jiang et al. *Mixtral of Experts.* Preprint, 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Empirical]** Bin Lin et al. *MoE-LLaVA: Mixture of Experts for Large Vision-Language Models.* Preprint, 2024. — [arXiv:2401.15947](https://arxiv.org/abs/2401.15947) — [DOI](https://doi.org/10.1109/tmm.2026.3654458)
+- **[Survey]** Tianlin Liu, Mathieu Blondel, Carlos Riquelme, Joan Puigcerver. *Routers in Vision Mixture of Experts: An Empirical Study.* TMLR, 2024 — [arXiv:2401.15969](https://arxiv.org/abs/2401.15969)
+- **[SOTA]** Shukang Yin, Chaoyou Fu, et al.. *A survey on multimodal large language models.* 2024. — [DOI](https://doi.org/10.1093/nsr/nwae403)
 
 ## 10. Worked Example
 

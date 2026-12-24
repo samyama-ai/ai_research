@@ -4,10 +4,11 @@ title: "Mode Coverage Guarantees for Instruction Data Synthesis"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mode Coverage Guarantees for Instruction Data Synthesis
@@ -94,6 +95,8 @@ Compute is not the binding constraint; the measurement is.
 - **Unseen-species estimators applied to text.** Early work adapting Chao1 and Efron–Thisted to token and cluster counts in pretraining corpora. *(frontier — verify)*
 - **Collapse-avoidance via accumulation** (Stanford, Constructor, Meta lines following Gerstgrasser et al. and Dohmatob et al.) — now the consensus mitigation, but silent on coverage of modes never generated once.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does measured mode coverage predict downstream per-cell accuracy better than average per-example quality score?
@@ -111,20 +114,21 @@ Cost estimate: ~2.5K GPU-hours on A100-80GB, dominated by 20 LoRA runs plus judg
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Kordi, Mishra, Liu, Smith, Khashabi, Hajishirzi. *Self-Instruct: Aligning Language Models with Self-Generated Instructions.* ACL 2023. — arXiv:2212.10560
-- **[Foundational]** Good. *The population frequencies of species and the estimation of population parameters.* Biometrika, 1953.
+- **[Foundational]** Wang, Kordi, Mishra, Liu, Smith, Khashabi, Hajishirzi. *Self-Instruct: Aligning Language Models with Self-Generated Instructions.* ACL 2023. — [arXiv:2212.10560](https://arxiv.org/abs/2212.10560)
+- **[Foundational]** Good. *The population frequencies of species and the estimation of population parameters.* Biometrika, 1953 — [DOI](https://doi.org/10.1093/biomet/40.3-4.237)
 - **[Theory]** Valiant, Valiant. *Estimating the unseen: an $n/\log n$-sample estimator for entropy and support size.* STOC 2011.
-- **[Theory]** Orlitsky, Suresh, Wu. *Optimal prediction of the number of unseen species.* PNAS, 2016.
-- **[SOTA]** Liu, Zeng, He, Jiang, He. *What Makes Good Data for Alignment? A Comprehensive Study of Automatic Data Selection in Instruction Tuning* (DEITA). ICLR 2024. — arXiv:2312.15685
-- **[SOTA]** Lu, Yuan, Lin, Lin, Liu, Zhou, Zhou. *#InsTag: Instruction Tagging for Analyzing Supervised Fine-tuning of Large Language Models.* ICLR 2024. — arXiv:2308.07074
-- **[SOTA]** Xu, Jiang, Niu, Deng, Poon, Wang. *Magpie: Alignment Data Synthesis from Scratch by Prompting Aligned LLMs with Nothing.* 2024. — arXiv:2406.08464
-- **[SOTA]** Xu, Sun, Zheng, Geng, Zhao, Feng, Tao, Jiang. *WizardLM: Empowering Large Language Models to Follow Complex Instructions.* ICLR 2024. — arXiv:2304.12244
-- **[Empirical]** Zhou, Liu, Xu, Iyer, Sun, Mao, Ma, Efrat, Yu, Yu, Zhang, Ghosh, Lewis, Zettlemoyer, Levy. *LIMA: Less Is More for Alignment.* NeurIPS 2023. — arXiv:2305.11206
-- **[Empirical]** Chen, Li, Yan, Wang, Gunaratna, Yadav, Tang, Srinivasan, Zhou, Huang, Jin. *AlpaGasus: Training a Better Alpaca with Fewer Data.* ICLR 2024. — arXiv:2307.08701
-- **[Collapse]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024.
-- **[Collapse]** Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[Collapse]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024.
-- **[Survey]** Lambert et al. *Tülu 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — arXiv:2411.15124
+- **[Theory]** Orlitsky, Suresh, Wu. *Optimal prediction of the number of unseen species.* PNAS, 2016 — [DOI](https://doi.org/10.1073/pnas.1607774113)
+- **[SOTA]** Liu, Zeng, He, Jiang, He. *What Makes Good Data for Alignment? A Comprehensive Study of Automatic Data Selection in Instruction Tuning* (DEITA). ICLR 2024. — [arXiv:2312.15685](https://arxiv.org/abs/2312.15685)
+- **[SOTA]** Lu, Yuan, Lin, Lin, Liu, Zhou, Zhou. *#InsTag: Instruction Tagging for Analyzing Supervised Fine-tuning of Large Language Models.* ICLR 2024. — [arXiv:2308.07074](https://arxiv.org/abs/2308.07074)
+- **[SOTA]** Xu, Jiang, Niu, Deng, Poon, Wang. *Magpie: Alignment Data Synthesis from Scratch by Prompting Aligned LLMs with Nothing.* 2024. — [arXiv:2406.08464](https://arxiv.org/abs/2406.08464)
+- **[SOTA]** Xu, Sun, Zheng, Geng, Zhao, Feng, Tao, Jiang. *WizardLM: Empowering Large Language Models to Follow Complex Instructions.* ICLR 2024. — [arXiv:2304.12244](https://arxiv.org/abs/2304.12244)
+- **[Empirical]** Zhou, Liu, Xu, Iyer, Sun, Mao, Ma, Efrat, Yu, Yu, Zhang, Ghosh, Lewis, Zettlemoyer, Levy. *LIMA: Less Is More for Alignment.* NeurIPS 2023. — [arXiv:2305.11206](https://arxiv.org/abs/2305.11206) — [DOI](https://doi.org/10.52202/075280-2400)
+- **[Empirical]** Chen, Li, Yan, Wang, Gunaratna, Yadav, Tang, Srinivasan, Zhou, Huang, Jin. *AlpaGasus: Training a Better Alpaca with Fewer Data.* ICLR 2024. — [arXiv:2307.08701](https://arxiv.org/abs/2307.08701)
+- **[Collapse]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Collapse]** Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Collapse]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024 — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[Survey]** Lambert et al. *Tülu 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — [arXiv:2411.15124](https://arxiv.org/abs/2411.15124)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

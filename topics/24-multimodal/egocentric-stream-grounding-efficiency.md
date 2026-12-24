@@ -4,10 +4,11 @@ title: "Sample-Efficient Grounding from Egocentric Streams"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample-Efficient Grounding from Egocentric Streams
@@ -105,17 +106,17 @@ The binding obstruction is **confounded measurement compounded by initialization
 
 ## 9. Key References
 
-- **[Foundational]** Grauman, K. et al. *Ego4D: Around the World in 3,000 Hours of Egocentric Video.* CVPR, 2022. — arXiv:2110.07058
-- **[Foundational]** Sullivan, J., Mei, M., Perfors, A., Wojcik, E., Frank, M. C. *SAYCam: A large, longitudinal audiovisual dataset recorded from the infant's perspective.* Open Mind, 2021.
-- **[SOTA]** Vong, W. K., Wang, W., Orhan, A. E., Lake, B. M. *Grounded language acquisition through the eyes and ears of a single child.* Science, 383(6682), 2024.
-- **[SOTA]** Lin, K. Q. et al. *Egocentric Video-Language Pretraining.* NeurIPS, 2022. — arXiv:2206.01670
-- **[SOTA]** Zhao, Y. et al. *Learning Video Representations from Large Language Models (LaViLa).* CVPR, 2023. — arXiv:2212.04501
-- **[Established]** Orhan, A. E., Gupta, V. V., Lake, B. M. *Self-supervised learning through the eyes of a child.* NeurIPS, 2020. — arXiv:2007.16189
-- **[Benchmark]** Mangalam, K., Akshulakov, R., Malik, J. *EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2308.09126
-- **[Benchmark]** Damen, D. et al. *Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100.* IJCV, 2022. — arXiv:2006.13256
-- **[Theory]** Arora, S., Khandeparkar, H., Khodak, M., Plevrakis, O., Saunshi, N. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — arXiv:1902.09229
-- **[Theory]** Tosh, C., Krishnamurthy, A., Hsu, D. *Contrastive learning, multi-view redundancy, and linear models.* ALT, 2021.
-- **[Survey]** Radford, A. et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — arXiv:2103.00020 (the $\sim$400M-pair reference point the efficiency claim is measured against)
+- **[Foundational]** Grauman, K. et al. *Ego4D: Around the World in 3,000 Hours of Egocentric Video.* CVPR, 2022. — [arXiv:2110.07058](https://arxiv.org/abs/2110.07058) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01842)
+- **[Foundational]** Sullivan, J., Mei, M., Perfors, A., Wojcik, E., Frank, M. C. *SAYCam: A large, longitudinal audiovisual dataset recorded from the infant's perspective.* Open Mind, 2021 — [DOI](https://doi.org/10.1162/opmi_a_00039)
+- **[SOTA]** Vong, W. K., Wang, W., Orhan, A. E., Lake, B. M. *Grounded language acquisition through the eyes and ears of a single child.* Science, 383(6682), 2024 — [DOI](https://doi.org/10.1126/science.adi1374)
+- **[SOTA]** Lin, K. Q. et al. *Egocentric Video-Language Pretraining.* NeurIPS, 2022. — [arXiv:2206.01670](https://arxiv.org/abs/2206.01670) — [DOI](https://doi.org/10.52202/068431-0550)
+- **[SOTA]** Zhao, Y. et al. *Learning Video Representations from Large Language Models (LaViLa).* CVPR, 2023. — [arXiv:2212.04501](https://arxiv.org/abs/2212.04501) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00637)
+- **[Established]** Orhan, A. E., Gupta, V. V., Lake, B. M. *Self-supervised learning through the eyes of a child.* NeurIPS, 2020. — [arXiv:2007.16189](https://arxiv.org/abs/2007.16189)
+- **[Benchmark]** Mangalam, K., Akshulakov, R., Malik, J. *EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2308.09126](https://arxiv.org/abs/2308.09126) — [DOI](https://doi.org/10.52202/075280-2004)
+- **[Benchmark]** Damen, D. et al. *Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100.* IJCV, 2022. — [arXiv:2006.13256](https://arxiv.org/abs/2006.13256) — [DOI](https://doi.org/10.5523/bris.2g1n6qdydwa9u22shpxqzp0t8m)
+- **[Theory]** Arora, S., Khandeparkar, H., Khodak, M., Plevrakis, O., Saunshi, N. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — [arXiv:1902.09229](https://arxiv.org/abs/1902.09229)
+- **[Theory]** Tosh, C., Krishnamurthy, A., Hsu, D. *Contrastive learning, multi-view redundancy, and linear models.* ALT, 2021 — [arXiv:2008.10150](https://arxiv.org/abs/2008.10150)
+- **[Survey]** Radford, A. et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML, 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020) (the $\sim$400M-pair reference point the efficiency claim is measured against)
 
 ## 10. Worked Example
 

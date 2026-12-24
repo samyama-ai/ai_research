@@ -4,10 +4,11 @@ title: "Distillation for Diffusion Model Step Reduction"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation for Diffusion Model Step Reduction
@@ -83,6 +84,8 @@ The specific obstruction is **confounded measurement compounded by an absent gro
 - Distribution-matching variants without adversarial terms: Score identity Distillation (Zhou et al., ICML 2024), SwiftBrush (Nguyen & Tran, CVPR 2024).
 - Step distillation for video and for autoregressive-diffusion hybrids, where the temporal dimension multiplies the NFE cost and the diversity metric is even less defined *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Geng et al. (2025) on *Mean Flows for One-step Generative Modeling* ([DOI](https://doi.org/10.52202/085713-2534)); and Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at $K{=}1$, does adversarial-free distillation lose teacher mass, and how much?
@@ -93,18 +96,20 @@ The specific obstruction is **confounded measurement compounded by an absent gro
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Tim Salimans, Jonathan Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR, 2022. — arXiv:2202.00512
-- **[Foundational]** Yang Song, Prafulla Dhariwal, Mark Chen, Ilya Sutskever. *Consistency Models.* ICML, 2023. — arXiv:2303.01469
-- **[SOTA]** Cheng Lu, Yang Song. *Simplifying, Stabilizing and Scaling Continuous-Time Consistency Models.* ICLR, 2025. — arXiv:2410.11081
-- **[SOTA]** Tianwei Yin, Michaël Gharbi, Taesung Park, Richard Zhang, Eli Shechtman, Frédo Durand, William T. Freeman. *Improved Distribution Matching Distillation for Fast Image Synthesis.* NeurIPS, 2024. — arXiv:2405.14867
-- **[SOTA]** Axel Sauer, Dominik Lorenz, Andreas Blattmann, Robin Rombach. *Adversarial Diffusion Distillation.* ECCV, 2024. — arXiv:2311.17042
-- Chenlin Meng, Robin Rombach, Ruiqi Gao, Diederik P. Kingma, Stefano Ermon, Jonathan Ho, Tim Salimans. *On Distillation of Guided Diffusion Models.* CVPR, 2023.
-- Dongjun Kim et al. *Consistency Trajectory Models: Learning Probability Flow ODE Trajectory of Diffusion.* ICLR, 2024.
-- Kevin Frans, Danijar Hafner, Sergey Levine, Pieter Abbeel. *One Step Diffusion via Shortcut Models.* ICLR, 2025.
-- Antoine Salmona, Valentin de Bortoli, Julie Delon, Agnès Desolneux. *Can Push-forward Generative Models Fit Multimodal Distributions?* NeurIPS, 2022.
-- Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS, 2019.
-- **[Survey]** Weijian Luo. *A Comprehensive Survey on Knowledge Distillation of Diffusion Models.* Preprint, 2023.
+- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Tim Salimans, Jonathan Ho. *Progressive Distillation for Fast Sampling of Diffusion Models.* ICLR, 2022. — [arXiv:2202.00512](https://arxiv.org/abs/2202.00512)
+- **[Foundational]** Yang Song, Prafulla Dhariwal, Mark Chen, Ilya Sutskever. *Consistency Models.* ICML, 2023. — [arXiv:2303.01469](https://arxiv.org/abs/2303.01469)
+- **[SOTA]** Cheng Lu, Yang Song. *Simplifying, Stabilizing and Scaling Continuous-Time Consistency Models.* ICLR, 2025. — [arXiv:2410.11081](https://arxiv.org/abs/2410.11081)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, Taesung Park, Richard Zhang, Eli Shechtman, Frédo Durand, William T. Freeman. *Improved Distribution Matching Distillation for Fast Image Synthesis.* NeurIPS, 2024. — [arXiv:2405.14867](https://arxiv.org/abs/2405.14867) — [DOI](https://doi.org/10.52202/079017-1505)
+- **[SOTA]** Axel Sauer, Dominik Lorenz, Andreas Blattmann, Robin Rombach. *Adversarial Diffusion Distillation.* ECCV, 2024. — [arXiv:2311.17042](https://arxiv.org/abs/2311.17042) — [DOI](https://doi.org/10.1007/978-3-031-73016-0_6)
+- Chenlin Meng, Robin Rombach, Ruiqi Gao, Diederik P. Kingma, Stefano Ermon, Jonathan Ho, Tim Salimans. *On Distillation of Guided Diffusion Models.* CVPR, 2023 — [arXiv:2210.03142](https://arxiv.org/abs/2210.03142)
+- Dongjun Kim et al. *Consistency Trajectory Models: Learning Probability Flow ODE Trajectory of Diffusion.* ICLR, 2024 — [arXiv:2310.02279](https://arxiv.org/abs/2310.02279)
+- Kevin Frans, Danijar Hafner, Sergey Levine, Pieter Abbeel. *One Step Diffusion via Shortcut Models.* ICLR, 2025 — [arXiv:2410.12557](https://arxiv.org/abs/2410.12557)
+- Antoine Salmona, Valentin de Bortoli, Julie Delon, Agnès Desolneux. *Can Push-forward Generative Models Fit Multimodal Distributions?* NeurIPS, 2022 — [arXiv:2206.14476](https://arxiv.org/abs/2206.14476)
+- Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS, 2019 — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
+- **[Survey]** Weijian Luo. *A Comprehensive Survey on Knowledge Distillation of Diffusion Models.* Preprint, 2023 — [arXiv:2304.04262](https://arxiv.org/abs/2304.04262)
+- **[SOTA]** Zhengyang Geng, Mingyang Deng, et al.. *Mean Flows for One-step Generative Modeling.* 2025. — [DOI](https://doi.org/10.52202/085713-2534)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
 
 ## 10. Worked Example
 

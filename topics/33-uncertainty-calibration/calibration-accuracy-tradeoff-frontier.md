@@ -4,10 +4,11 @@ title: "Calibration Versus Accuracy Trade-off Frontier"
 topic: 33-uncertainty-calibration
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Versus Accuracy Trade-off Frontier
@@ -91,6 +92,8 @@ The specific obstruction is **the estimator's noise floor exceeds the effect siz
 - **LLM verbalized confidence.** Whether token-probability calibration and stated-confidence calibration lie on the same frontier; several 2024–2025 papers report they do not *(frontier — verify)*.
 - **Post-RLHF recalibration.** Ongoing at the major labs; public numbers remain limited to the GPT-4 report figure.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambert et al. (2024) on *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis* ([DOI](https://doi.org/10.1016/j.artmed.2024.102830)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the RLHF calibration loss survive recalibration, i.e. is the frontier slope nonzero?
@@ -102,18 +105,19 @@ The specific obstruction is **the estimator's noise floor exceeds the effect siz
 
 ## 9. Key References
 
-- **[Foundational]** Guo, Pleiss, Sun & Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Foundational]** Bröcker. *Reliability, sufficiency, and the decomposition of proper scores.* Quarterly Journal of the Royal Meteorological Society, 2009.
-- **[SOTA/theory]** Błasiok, Gopalan, Hu & Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — arXiv:2211.16886
-- **[SOTA/theory]** Błasiok, Gopalan, Hu & Nakkiran. *When Does Optimizing a Proper Loss Yield Calibration?* NeurIPS, 2023.
-- **[SOTA/estimation]** Kumar, Liang & Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[Empirical]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran & Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — arXiv:2106.07998
-- **[Empirical]** Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Estimator bias]** Roelofs, Cain, Shlens & Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS, 2022.
-- **[Estimator bias]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll & Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019.
+- **[Foundational]** Guo, Pleiss, Sun & Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Foundational]** Bröcker. *Reliability, sufficiency, and the decomposition of proper scores.* Quarterly Journal of the Royal Meteorological Society, 2009 — [DOI](https://doi.org/10.1002/qj.456)
+- **[SOTA/theory]** Błasiok, Gopalan, Hu & Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA/theory]** Błasiok, Gopalan, Hu & Nakkiran. *When Does Optimizing a Proper Loss Yield Calibration?* NeurIPS, 2023 — [arXiv:2305.18764](https://arxiv.org/abs/2305.18764)
+- **[SOTA/estimation]** Kumar, Liang & Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Empirical]** Minderer, Djolonga, Romijnders, Hubis, Zhai, Houlsby, Tran & Lucic. *Revisiting the Calibration of Modern Neural Networks.* NeurIPS, 2021. — [arXiv:2106.07998](https://arxiv.org/abs/2106.07998)
+- **[Empirical]** Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Estimator bias]** Roelofs, Cain, Shlens & Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS, 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[Estimator bias]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll & Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
 - **[Beyond ECE]** Hébert-Johnson, Kim, Reingold & Rothblum. *Multicalibration: Calibration for the (Computationally-Identifiable) Masses.* ICML, 2018.
-- **[Beyond ECE]** Perez-Lebel, Le Morvan & Varoquaux. *Beyond Calibration: Estimating the Grouping Loss of Modern Neural Networks.* ICLR, 2023.
-- **[Survey/methods]** Kull, Perello-Nieto, Kängsepp, Silva Filho, Song & Flach. *Beyond Temperature Scaling: Obtaining Well-Calibrated Multiclass Probabilities with Dirichlet Calibration.* NeurIPS, 2019.
+- **[Beyond ECE]** Perez-Lebel, Le Morvan & Varoquaux. *Beyond Calibration: Estimating the Grouping Loss of Modern Neural Networks.* ICLR, 2023 — [arXiv:2210.16315](https://arxiv.org/abs/2210.16315)
+- **[Survey/methods]** Kull, Perello-Nieto, Kängsepp, Silva Filho, Song & Flach. *Beyond Temperature Scaling: Obtaining Well-Calibrated Multiclass Probabilities with Dirichlet Calibration.* NeurIPS, 2019 — [arXiv:1910.12656](https://arxiv.org/abs/1910.12656)
+- **[SOTA]** Benjamin Lambert, Florence Forbes, et al.. *Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis.* 2024. — [DOI](https://doi.org/10.1016/j.artmed.2024.102830)
 
 ## 10. Worked Example
 

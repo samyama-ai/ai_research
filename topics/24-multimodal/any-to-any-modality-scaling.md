@@ -4,10 +4,11 @@ title: "Any-to-Any Modality Scaling Beyond Two Modalities"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Any-to-Any Modality Scaling Beyond Two Modalities
@@ -96,6 +97,8 @@ Three named obstructions.
 - **Modality-count scaling laws.** Extending Aghajanyan-style fits to simultaneous $M \ge 6$. EPFL/Apple (the 4M line), Allen AI (Unified-IO line). *(frontier — verify)*
 - **Incremental modality grafting.** Adding a modality post-hoc via adapters or continued pretraining with replay; the metric of interest is forgetting on the pre-existing directions.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *MM-LLMs: Recent Advances in MultiModal Large Language Models* ([DOI](https://doi.org/10.18653/v1/2024.findings-acl.738)).
+
 ## 8. Concrete Next Experiment
 
 **The modality-count sweep with specialist controls.**
@@ -107,17 +110,18 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Armen Aghajanyan, Lili Yu, Alexis Conneau, Wei-Ning Hsu, Karen Hambardzumyan, Susan Zhang, Stephen Roller, Naman Goyal, Omer Levy, Luke Zettlemoyer. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — arXiv:2301.03728
-- **[Foundational]** Rohit Girdhar, Alaaeldin El-Nouby, Zhuang Liu, Mannat Singh, Kalyan Vasudev Alwala, Armand Joulin, Ishan Misra. *ImageBind: One Embedding Space To Bind Them All.* CVPR, 2023. — arXiv:2305.05665
-- **[Foundational]** Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — arXiv:2203.02053
-- **[SOTA]** Roman Bachmann, Oğuzhan Fatih Kar, David Mizrahi, Ali Garjani, Mingfei Gao, David Griffiths, Jiaming Hu, Afshin Dehghan, Amir Zamir. *4M-21: An Any-to-Any Vision Model for Tens of Tasks and Modalities.* NeurIPS, 2024. — arXiv:2406.09406
-- **[SOTA]** David Mizrahi, Roman Bachmann, Oğuzhan Fatih Kar, Teresa Yeo, Mingfei Gao, Afshin Dehghan, Amir Zamir. *4M: Massively Multimodal Masked Modeling.* NeurIPS, 2023. — arXiv:2312.06647
-- **[SOTA]** Jiasen Lu, Christopher Clark, Sangho Lee, Zichen Zhang, Savya Khosla, Ryan Marten, Derek Hoiem, Aniruddha Kembhavi. *Unified-IO 2: Scaling Autoregressive Multimodal Models with Vision, Language, Audio, and Action.* CVPR, 2024. — arXiv:2312.17172
-- **[SOTA]** Chunting Zhou, Lili Yu, Arun Babu, Kushal Tirumala, Michihiro Yasunaga, Leonid Shamis, Jacob Kahn, Xuezhe Ma, Luke Zettlemoyer, Omer Levy. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* 2024. — arXiv:2408.11039
-- **[SOTA]** Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
-- **[Method]** Zineng Tang, Ziyi Yang, Chenguang Zhu, Michael Zeng, Mohit Bansal. *Any-to-Any Generation via Composable Diffusion (CoDi).* NeurIPS, 2023. — arXiv:2305.11846
-- **[Method]** Shengqiong Wu, Hao Fei, Leigang Qu, Wei Ji, Tat-Seng Chua. *NExT-GPT: Any-to-Any Multimodal LLM.* ICML, 2024. — arXiv:2309.05519
-- **[Method]** Jun Zhan et al. *AnyGPT: Unified Multimodal LLM with Discrete Sequence Modeling.* ACL, 2024. — arXiv:2402.12226
+- **[Foundational]** Armen Aghajanyan, Lili Yu, Alexis Conneau, Wei-Ning Hsu, Karen Hambardzumyan, Susan Zhang, Stephen Roller, Naman Goyal, Omer Levy, Luke Zettlemoyer. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — [arXiv:2301.03728](https://arxiv.org/abs/2301.03728)
+- **[Foundational]** Rohit Girdhar, Alaaeldin El-Nouby, Zhuang Liu, Mannat Singh, Kalyan Vasudev Alwala, Armand Joulin, Ishan Misra. *ImageBind: One Embedding Space To Bind Them All.* CVPR, 2023. — [arXiv:2305.05665](https://arxiv.org/abs/2305.05665) — [DOI](https://doi.org/10.1109/cvpr52729.2023.01457)
+- **[Foundational]** Weixin Liang, Yuhui Zhang, Yongchan Kwon, Serena Yeung, James Zou. *Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning.* NeurIPS, 2022. — [arXiv:2203.02053](https://arxiv.org/abs/2203.02053)
+- **[SOTA]** Roman Bachmann, Oğuzhan Fatih Kar, David Mizrahi, Ali Garjani, Mingfei Gao, David Griffiths, Jiaming Hu, Afshin Dehghan, Amir Zamir. *4M-21: An Any-to-Any Vision Model for Tens of Tasks and Modalities.* NeurIPS, 2024. — [arXiv:2406.09406](https://arxiv.org/abs/2406.09406) — [DOI](https://doi.org/10.52202/079017-1977)
+- **[SOTA]** David Mizrahi, Roman Bachmann, Oğuzhan Fatih Kar, Teresa Yeo, Mingfei Gao, Afshin Dehghan, Amir Zamir. *4M: Massively Multimodal Masked Modeling.* NeurIPS, 2023. — [arXiv:2312.06647](https://arxiv.org/abs/2312.06647) — [DOI](https://doi.org/10.52202/075280-2544)
+- **[SOTA]** Jiasen Lu, Christopher Clark, Sangho Lee, Zichen Zhang, Savya Khosla, Ryan Marten, Derek Hoiem, Aniruddha Kembhavi. *Unified-IO 2: Scaling Autoregressive Multimodal Models with Vision, Language, Audio, and Action.* CVPR, 2024. — [arXiv:2312.17172](https://arxiv.org/abs/2312.17172) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02497)
+- **[SOTA]** Chunting Zhou, Lili Yu, Arun Babu, Kushal Tirumala, Michihiro Yasunaga, Leonid Shamis, Jacob Kahn, Xuezhe Ma, Luke Zettlemoyer, Omer Levy. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* 2024. — [arXiv:2408.11039](https://arxiv.org/abs/2408.11039)
+- **[SOTA]** Chameleon Team (Meta AI). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[Method]** Zineng Tang, Ziyi Yang, Chenguang Zhu, Michael Zeng, Mohit Bansal. *Any-to-Any Generation via Composable Diffusion (CoDi).* NeurIPS, 2023. — [arXiv:2305.11846](https://arxiv.org/abs/2305.11846) — [DOI](https://doi.org/10.52202/075280-0707)
+- **[Method]** Shengqiong Wu, Hao Fei, Leigang Qu, Wei Ji, Tat-Seng Chua. *NExT-GPT: Any-to-Any Multimodal LLM.* ICML, 2024. — [arXiv:2309.05519](https://arxiv.org/abs/2309.05519)
+- **[Method]** Jun Zhan et al. *AnyGPT: Unified Multimodal LLM with Discrete Sequence Modeling.* ACL, 2024. — [arXiv:2402.12226](https://arxiv.org/abs/2402.12226)
+- **[SOTA]** Duzhen Zhang, Yahan Yu, et al.. *MM-LLMs: Recent Advances in MultiModal Large Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.738)
 
 ## 10. Worked Example
 

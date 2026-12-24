@@ -4,10 +4,11 @@ title: "Intrinsic Dimension Estimation for High-Dimensional Neural Representatio
 topic: 07-embeddings
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Intrinsic Dimension Estimation for High-Dimensional Neural Representations
@@ -123,16 +124,16 @@ Cost: under 500 GPU-hours, dominated by activation extraction.
 ## 9. Key References
 
 - **[Foundational]** E. Levina, P. Bickel. *Maximum Likelihood Estimation of Intrinsic Dimension.* NeurIPS, 2004.
-- **[Foundational]** P. Grassberger, I. Procaccia. *Measuring the strangeness of strange attractors.* Physica D, 1983.
-- **[Foundational]** C. Fefferman, S. Mitter, H. Narayanan. *Testing the manifold hypothesis.* Journal of the AMS, 2016. — arXiv:1310.0425
-- **[SOTA]** E. Facco, M. d'Errico, A. Rodriguez, A. Laio. *Estimating the intrinsic dimension of datasets by a minimal neighborhood information.* Scientific Reports 7:12140, 2017.
-- **[SOTA]** F. Denti, D. Doimo, A. Laio, A. Mira. *The generalized ratios intrinsic dimension estimator.* Scientific Reports 12:20005, 2022.
-- **[SOTA]** A. Ansuini, A. Laio, J. H. Macke, D. Zoccolan. *Intrinsic dimension of data representations in deep neural networks.* NeurIPS, 2019. — arXiv:1905.12784
-- **[SOTA]** P. Pope, C. Zhu, A. Abdelkader, M. Goldblum, T. Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR, 2021. — arXiv:2104.08894
-- **[SOTA]** L. Valeriani, D. Doimo, F. Cuturello, A. Laio, A. Ansuini, A. Cazzaniga. *The geometry of hidden representations of large transformer models.* NeurIPS, 2023.
-- **[Related]** A. Aghajanyan, L. Zettlemoyer, S. Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[Tooling]** J. Bac, E. Mirkes, A. Gorban, I. Tyukin, A. Zinovyev. *Scikit-Dimension: A Python Package for Intrinsic Dimension Estimation.* Entropy 23(10):1368, 2021.
-- **[Survey]** F. Camastra, A. Staiano. *Intrinsic dimension estimation: Advances and open problems.* Information Sciences, 2016.
+- **[Foundational]** P. Grassberger, I. Procaccia. *Measuring the strangeness of strange attractors.* Physica D, 1983 — [DOI](https://doi.org/10.1016/0167-2789(83)90298-1)
+- **[Foundational]** C. Fefferman, S. Mitter, H. Narayanan. *Testing the manifold hypothesis.* Journal of the AMS, 2016. — [arXiv:1310.0425](https://arxiv.org/abs/1310.0425) — [DOI](https://doi.org/10.1090/jams/852)
+- **[SOTA]** E. Facco, M. d'Errico, A. Rodriguez, A. Laio. *Estimating the intrinsic dimension of datasets by a minimal neighborhood information.* Scientific Reports 7:12140, 2017 — [DOI](https://doi.org/10.1038/s41598-017-11873-y)
+- **[SOTA]** F. Denti, D. Doimo, A. Laio, A. Mira. *The generalized ratios intrinsic dimension estimator.* Scientific Reports 12:20005, 2022 — [DOI](https://doi.org/10.1038/s41598-022-20991-1)
+- **[SOTA]** A. Ansuini, A. Laio, J. H. Macke, D. Zoccolan. *Intrinsic dimension of data representations in deep neural networks.* NeurIPS, 2019. — [arXiv:1905.12784](https://arxiv.org/abs/1905.12784)
+- **[SOTA]** P. Pope, C. Zhu, A. Abdelkader, M. Goldblum, T. Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR, 2021. — [arXiv:2104.08894](https://arxiv.org/abs/2104.08894)
+- **[SOTA]** L. Valeriani, D. Doimo, F. Cuturello, A. Laio, A. Ansuini, A. Cazzaniga. *The geometry of hidden representations of large transformer models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2230)
+- **[Related]** A. Aghajanyan, L. Zettlemoyer, S. Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[Tooling]** J. Bac, E. Mirkes, A. Gorban, I. Tyukin, A. Zinovyev. *Scikit-Dimension: A Python Package for Intrinsic Dimension Estimation.* Entropy 23(10):1368, 2021 — [DOI](https://doi.org/10.3390/e23101368)
+- **[Survey]** F. Camastra, A. Staiano. *Intrinsic dimension estimation: Advances and open problems.* Information Sciences, 2016 — [DOI](https://doi.org/10.1016/j.ins.2015.08.029)
 
 ## 10. Worked Example
 

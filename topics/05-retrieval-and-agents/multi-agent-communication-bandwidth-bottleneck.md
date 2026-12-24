@@ -4,10 +4,11 @@ title: "Multi-Agent Communication Bandwidth Bottleneck"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Agent Communication Bandwidth Bottleneck
@@ -117,19 +118,19 @@ reported in accuracy points per doubling, with arm C subtracted. **If $\eta < 1$
 
 ## 9. Key References
 
-- **[Foundational]** D. Bernstein, R. Givan, N. Immerman, S. Zilberstein. *The Complexity of Decentralized Control of Markov Decision Processes.* Mathematics of Operations Research, 2002.
-- **[Foundational]** J. Tsitsiklis, M. Athans. *On the Complexity of Decentralized Decision Making and Detection Problems.* IEEE Transactions on Automatic Control, 1985.
+- **[Foundational]** D. Bernstein, R. Givan, N. Immerman, S. Zilberstein. *The Complexity of Decentralized Control of Markov Decision Processes.* Mathematics of Operations Research, 2002 — [DOI](https://doi.org/10.1287/moor.27.4.819.297)
+- **[Foundational]** J. Tsitsiklis, M. Athans. *On the Complexity of Decentralized Decision Making and Detection Problems.* IEEE Transactions on Automatic Control, 1985 — [DOI](https://doi.org/10.1109/tac.1985.1103988)
 - **[Foundational]** A. Yao. *Some Complexity Questions Related to Distributive Computing.* STOC, 1979.
-- **[Foundational]** C. Goldman, S. Zilberstein. *Decentralized Control of Cooperative Systems: Categorization and Complexity Analysis.* JAIR, 2004.
-- **[Foundational]** J. Foerster, Y. Assael, N. de Freitas, S. Whiteson. *Learning to Communicate with Deep Multi-Agent Reinforcement Learning.* NeurIPS, 2016. — arXiv:1605.06676
-- **[Foundational]** S. Sukhbaatar, A. Szlam, R. Fergus. *Learning Multiagent Communication with Backpropagation.* NeurIPS, 2016. — arXiv:1605.07736
-- **[SOTA]** T. Wang, J. Wang, C. Zheng, C. Zhang. *Learning Nearly Decomposable Value Functions via Communication Minimization.* ICLR, 2020. — arXiv:1910.05366
-- **[SOTA]** A. Das, T. Gervet, J. Romoff, D. Batra, D. Parikh, M. Rabbat, J. Pineau. *TarMAC: Targeted Multi-Agent Communication.* ICML, 2019. — arXiv:1810.11187
+- **[Foundational]** C. Goldman, S. Zilberstein. *Decentralized Control of Cooperative Systems: Categorization and Complexity Analysis.* JAIR, 2004 — [DOI](https://doi.org/10.1613/jair.1427)
+- **[Foundational]** J. Foerster, Y. Assael, N. de Freitas, S. Whiteson. *Learning to Communicate with Deep Multi-Agent Reinforcement Learning.* NeurIPS, 2016. — [arXiv:1605.06676](https://arxiv.org/abs/1605.06676)
+- **[Foundational]** S. Sukhbaatar, A. Szlam, R. Fergus. *Learning Multiagent Communication with Backpropagation.* NeurIPS, 2016. — [arXiv:1605.07736](https://arxiv.org/abs/1605.07736)
+- **[SOTA]** T. Wang, J. Wang, C. Zheng, C. Zhang. *Learning Nearly Decomposable Value Functions via Communication Minimization.* ICLR, 2020. — [arXiv:1910.05366](https://arxiv.org/abs/1910.05366)
+- **[SOTA]** A. Das, T. Gervet, J. Romoff, D. Batra, D. Parikh, M. Rabbat, J. Pineau. *TarMAC: Targeted Multi-Agent Communication.* ICML, 2019. — [arXiv:1810.11187](https://arxiv.org/abs/1810.11187)
 - **[SOTA]** Y. Zhang, Y. Yuan, et al. *Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems (AgentPrune).* ICLR, 2025.
 - **[SOTA]** M. Zhuge, W. Wang, L. Kirsch, F. Faccio, D. Khizbullin, J. Schmidhuber. *GPTSwarm: Language Agents as Optimizable Graphs.* ICML, 2024.
-- **[SOTA]** Y. Zhang, R. Sun, Y. Chen, T. Pfister, R. Zhang, S. Arik. *Chain of Agents: Large Language Models Collaborating on Long-Context Tasks.* NeurIPS, 2024.
-- **[Survey]** M. Cemri, M. Pan, S. Yang, et al. *Why Do Multi-Agent LLM Systems Fail?* 2025. — MAST failure taxonomy, UC Berkeley.
-- **[Survey]** N. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, P. Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024.
+- **[SOTA]** Y. Zhang, R. Sun, Y. Chen, T. Pfister, R. Zhang, S. Arik. *Chain of Agents: Large Language Models Collaborating on Long-Context Tasks.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4202)
+- **[Survey]** M. Cemri, M. Pan, S. Yang, et al. *Why Do Multi-Agent LLM Systems Fail?* 2025. — MAST failure taxonomy, UC Berkeley — [DOI](https://doi.org/10.52202/085713-4082)
+- **[Survey]** N. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, P. Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024 — [DOI](https://doi.org/10.1162/tacl_a_00638)
 - **[Systems]** Anthropic Engineering. *How We Built Our Multi-Agent Research System.* 2025.
 
 ## 10. Worked Example

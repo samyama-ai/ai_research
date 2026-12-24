@@ -4,10 +4,11 @@ title: "Bias Amplification Through Generative Data Loops"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bias Amplification Through Generative Data Loops
@@ -90,6 +91,8 @@ Third: **the effect competes with collapse.** In a loop that also degrades quali
 - **Measurement critique** — Elazar and collaborators: reference-distribution sensitivity, prompt-set confounds. The most decision-relevant line for this page.
 - **Provenance and detection** — synthetic-content watermarking (C2PA, SynthID) as an instrument to estimate $\lambda$ in real scrapes. Whether $\lambda$ for post-2023 CommonCrawl can be estimated to within a factor of 2 is unresolved *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Glickman et al. (2024) on *How human–AI feedback loops alter human perceptual, emotional and social judgements* ([DOI](https://doi.org/10.1038/s41562-024-02077-2)); and Solaiman et al. (2025) on *Evaluating the Social Impact of Generative AI Systems* ([DOI](https://doi.org/10.1093/oxfordhb/9780198940272.013.0025)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does amplification survive an annotator-controlled, prompt-controlled loop?
@@ -102,20 +105,22 @@ Third: **the effect competes with collapse.** In a loop that also degrades quali
 
 ## 9. Key References
 
-- **[Foundational]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI models collapse when trained on recursively generated data.* Nature 631:755–759, 2024. (Earlier version: *The Curse of Recursion*, arXiv:2305.17493)
-- **[Foundational]** S. Alemohammad, J. Casco-Rodriguez, L. Luzi, A. I. Humayun, H. Babaei, D. LeJeune, A. Siahkoohi, R. Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — arXiv:2307.01850
-- **[SOTA — fairness]** S. Wyllie, I. Shumailov, N. Papernot. *Fairness Feedback Loops: Training on Synthetic Data Amplifies Bias.* ACM FAccT 2024. — arXiv:2403.07857
-- **[SOTA — theory]** Q. Bertrand, A. J. Bose, A. Duplessis, M. Jiralerspong, G. Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — arXiv:2310.00429
-- **[SOTA — theory]** E. Dohmatob, Y. Feng, P. Yang, F. Charton, J. Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — arXiv:2402.07043
-- **[SOTA — mitigation]** M. Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — arXiv:2404.01413
-- **[SOTA — curation]** D. Ferbach, Q. Bertrand, A. J. Bose, G. Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — arXiv:2407.09499
-- **[Foundational — mechanism]** R. Taori, T. Hashimoto. *Data Feedback Loops: Model-driven Amplification of Dataset Biases.* ICML 2023. — arXiv:2209.03942
-- **[Measurement]** A. Wang, O. Russakovsky. *Directional Bias Amplification.* ICML 2021. — arXiv:2102.12594
-- **[Measurement]** J. Zhao, T. Wang, M. Yatskar, V. Ordonez, K.-W. Chang. *Men Also Like Shopping: Reducing Gender Bias Amplification using Corpus-level Constraints.* EMNLP 2017. — arXiv:1707.09457
-- **[Critique]** P. Seshadri, S. Singh, Y. Elazar. *The Bias Amplification Paradox in Text-to-Image Generation.* NAACL 2024. — arXiv:2308.00755
-- **[Survey/benchmark]** A. S. Luccioni, C. Akiki, M. Mitchell, Y. Jernite. *Stable Bias: Evaluating Societal Representations in Diffusion Models.* NeurIPS Datasets & Benchmarks 2023. — arXiv:2303.11408
-- **[Survey/benchmark]** F. Bianchi et al. *Easily Accessible Text-to-Image Generation Amplifies Demographic Stereotypes at Large.* ACM FAccT 2023. — arXiv:2211.03759
-- **[Measurement]** M. Hall, L. van der Maaten, L. Gustafson, M. Jones, A. Adcock. *A Systematic Study of Bias Amplification.* arXiv:2201.11706, 2022.
+- **[Foundational]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI models collapse when trained on recursively generated data.* Nature 631:755–759, 2024. (Earlier version: *The Curse of Recursion*, [arXiv:2305.17493](https://arxiv.org/abs/2305.17493))
+- **[Foundational]** S. Alemohammad, J. Casco-Rodriguez, L. Luzi, A. I. Humayun, H. Babaei, D. LeJeune, A. Siahkoohi, R. Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024. — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850)
+- **[SOTA — fairness]** S. Wyllie, I. Shumailov, N. Papernot. *Fairness Feedback Loops: Training on Synthetic Data Amplifies Bias.* ACM FAccT 2024. — [arXiv:2403.07857](https://arxiv.org/abs/2403.07857) — [DOI](https://doi.org/10.1145/3630106.3659029)
+- **[SOTA — theory]** Q. Bertrand, A. J. Bose, A. Duplessis, M. Jiralerspong, G. Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024. — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429)
+- **[SOTA — theory]** E. Dohmatob, Y. Feng, P. Yang, F. Charton, J. Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[SOTA — mitigation]** M. Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA — curation]** D. Ferbach, Q. Bertrand, A. J. Bose, G. Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024. — [arXiv:2407.09499](https://arxiv.org/abs/2407.09499) — [DOI](https://doi.org/10.52202/079017-3256)
+- **[Foundational — mechanism]** R. Taori, T. Hashimoto. *Data Feedback Loops: Model-driven Amplification of Dataset Biases.* ICML 2023. — [arXiv:2209.03942](https://arxiv.org/abs/2209.03942)
+- **[Measurement]** A. Wang, O. Russakovsky. *Directional Bias Amplification.* ICML 2021. — [arXiv:2102.12594](https://arxiv.org/abs/2102.12594)
+- **[Measurement]** J. Zhao, T. Wang, M. Yatskar, V. Ordonez, K.-W. Chang. *Men Also Like Shopping: Reducing Gender Bias Amplification using Corpus-level Constraints.* EMNLP 2017. — [arXiv:1707.09457](https://arxiv.org/abs/1707.09457) — [DOI](https://doi.org/10.18653/v1/d17-1323)
+- **[Critique]** P. Seshadri, S. Singh, Y. Elazar. *The Bias Amplification Paradox in Text-to-Image Generation.* NAACL 2024. — [arXiv:2308.00755](https://arxiv.org/abs/2308.00755)
+- **[Survey/benchmark]** A. S. Luccioni, C. Akiki, M. Mitchell, Y. Jernite. *Stable Bias: Evaluating Societal Representations in Diffusion Models.* NeurIPS Datasets & Benchmarks 2023. — [arXiv:2303.11408](https://arxiv.org/abs/2303.11408)
+- **[Survey/benchmark]** F. Bianchi et al. *Easily Accessible Text-to-Image Generation Amplifies Demographic Stereotypes at Large.* ACM FAccT 2023. — [arXiv:2211.03759](https://arxiv.org/abs/2211.03759) — [DOI](https://doi.org/10.1145/3593013.3594095)
+- **[Measurement]** M. Hall, L. van der Maaten, L. Gustafson, M. Jones, A. Adcock. *A Systematic Study of Bias Amplification.* [arXiv:2201.11706](https://arxiv.org/abs/2201.11706), 2022.
+- **[SOTA]** Moshe Glickman, Tali Sharot. *How human–AI feedback loops alter human perceptual, emotional and social judgements.* 2024. — [DOI](https://doi.org/10.1038/s41562-024-02077-2)
+- **[SOTA]** Irene Solaiman, Zeerak Talat, et al.. *Evaluating the Social Impact of Generative AI Systems.* 2025. — [DOI](https://doi.org/10.1093/oxfordhb/9780198940272.013.0025)
 
 ## 10. Worked Example
 

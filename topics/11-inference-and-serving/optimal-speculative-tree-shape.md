@@ -4,10 +4,11 @@ title: "Optimal Speculative Tree Shape"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Speculative Tree Shape
@@ -91,6 +92,8 @@ Three named obstructions, in order of severity.
 - **Learned schedulers** that predict, from the current hidden state, how many tokens are worth drafting. *(frontier — verify)*
 - **Long-context regimes**, where the target pass is dominated by KV-cache reads and large trees are again cheap — the one setting where the batch-1 conclusions may survive.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Li et al. (2024) on *SnapKV: LLM Knows What You are Looking for Before Generation* ([DOI](https://doi.org/10.52202/079017-0722)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how much throughput is left on the table by using a single static tree shape, at real serving batch sizes?
@@ -103,18 +106,20 @@ Three named obstructions, in order of severity.
 
 ## 9. Key References
 
-- **[Foundational]** Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML 2023. — arXiv:2211.17192
-- **[Foundational]** Chen, Borgeaud, Irving, Lespiau, Sifre, Jumper. *Accelerating Large Language Model Decoding with Speculative Sampling.* 2023. — arXiv:2302.01318
-- **[Foundational]** Miao et al. *SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification.* ASPLOS 2024. — arXiv:2305.09781
-- **[SOTA — theory]** Chen, May, Svirschevski, Huang, Ryabinin, Jia, Chen. *Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding.* NeurIPS 2024. — arXiv:2402.12374
-- **[SOTA — systems]** Li, Wei, Zhang, Zhang. *EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees.* EMNLP 2024. — arXiv:2406.16858
-- **[SOTA — systems]** Li, Wei, Zhang, Zhang. *EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test.* 2025. — arXiv:2503.01840
-- **[Verifier]** Sun, Suresh, Ro, Beirami, Jain, Yu. *SpecTr: Fast Speculative Decoding via Optimal Transport.* NeurIPS 2023. — arXiv:2310.15141
+- **[Foundational]** Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- **[Foundational]** Chen, Borgeaud, Irving, Lespiau, Sifre, Jumper. *Accelerating Large Language Model Decoding with Speculative Sampling.* 2023. — [arXiv:2302.01318](https://arxiv.org/abs/2302.01318)
+- **[Foundational]** Miao et al. *SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification.* ASPLOS 2024. — [arXiv:2305.09781](https://arxiv.org/abs/2305.09781) — [DOI](https://doi.org/10.1145/3620666.3651335)
+- **[SOTA — theory]** Chen, May, Svirschevski, Huang, Ryabinin, Jia, Chen. *Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding.* NeurIPS 2024. — [arXiv:2402.12374](https://arxiv.org/abs/2402.12374)
+- **[SOTA — systems]** Li, Wei, Zhang, Zhang. *EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees.* EMNLP 2024. — [arXiv:2406.16858](https://arxiv.org/abs/2406.16858) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.422)
+- **[SOTA — systems]** Li, Wei, Zhang, Zhang. *EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test.* 2025. — [arXiv:2503.01840](https://arxiv.org/abs/2503.01840) — [DOI](https://doi.org/10.52202/085713-4562)
+- **[Verifier]** Sun, Suresh, Ro, Beirami, Jain, Yu. *SpecTr: Fast Speculative Decoding via Optimal Transport.* NeurIPS 2023. — [arXiv:2310.15141](https://arxiv.org/abs/2310.15141) — [DOI](https://doi.org/10.52202/075280-1314)
 - **[Verifier]** Sun, Ro, Beirami, Suresh. *Optimal Block-Level Draft Verification for Accelerating Speculative Decoding.* 2024.
-- **[Regime]** Svirschevski, May, Chen, Chen, Jia, Ryabinin. *SpecExec: Massively Parallel Speculative Decoding for Interactive LLM Inference on Consumer Devices.* NeurIPS 2024. — arXiv:2406.02532
-- **[Batching]** Yan, Agarwal, Venkataraman. *Decoding Speculative Decoding.* NAACL 2025.
-- **[Heads]** Cai, Li, Geng, Peng, Lee, Chen, Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML 2024. — arXiv:2401.10774
-- **[Survey]** Xia et al. *Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding.* Findings of ACL 2024. — arXiv:2401.07851
+- **[Regime]** Svirschevski, May, Chen, Chen, Jia, Ryabinin. *SpecExec: Massively Parallel Speculative Decoding for Interactive LLM Inference on Consumer Devices.* NeurIPS 2024. — [arXiv:2406.02532](https://arxiv.org/abs/2406.02532) — [DOI](https://doi.org/10.52202/079017-0522)
+- **[Batching]** Yan, Agarwal, Venkataraman. *Decoding Speculative Decoding.* NAACL 2025 — [arXiv:2402.01528](https://arxiv.org/abs/2402.01528)
+- **[Heads]** Cai, Li, Geng, Peng, Lee, Chen, Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.* ICML 2024. — [arXiv:2401.10774](https://arxiv.org/abs/2401.10774)
+- **[Survey]** Xia et al. *Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding.* Findings of ACL 2024. — [arXiv:2401.07851](https://arxiv.org/abs/2401.07851) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.456)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yuhong Li, Yingbing Huang, et al.. *SnapKV: LLM Knows What You are Looking for Before Generation.* 2024. — [DOI](https://doi.org/10.52202/079017-0722)
 
 ## 10. Worked Example
 

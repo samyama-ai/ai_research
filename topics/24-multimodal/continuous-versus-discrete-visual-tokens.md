@@ -4,10 +4,11 @@ title: "Continuous versus Discrete Visual Tokenization"
 topic: 24-multimodal
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuous versus Discrete Visual Tokenization
@@ -97,6 +98,8 @@ A second obstruction: the headline metric. FID rewards distribution match, not f
 - **Semantic-aligned tokenizers** distilling CLIP/DINO features into the codebook so one vocabulary serves both tasks *(frontier — verify)*.
 - Largely absent: any group publishing the compute-matched scaling sweep. The incentive is to ship a model, not to settle the axis.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *VBench: Comprehensive Benchmark Suite for Video Generative Models* ([DOI](https://doi.org/10.1109/cvpr52733.2024.02060)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four compute points per arm: $3\times10^{19}$, $10^{20}$, $3\times10^{20}$, $10^{21}$ FLOPs (roughly 0.3B–3B params, Chinchilla-optimal tokens), 2 seeds each. Total ~$1.1\times10^{22}$ FLOPs including a 5-point learning-rate sweep at the smallest scale only. Feasible on ~256 H100s in under three weeks.
@@ -110,18 +113,19 @@ A second obstruction: the headline metric. FID rewards distribution match, not f
 
 ## 9. Key References
 
-- **[Foundational]** van den Oord, Vinyals, Kavukcuoglu. *Neural Discrete Representation Learning.* NeurIPS 2017. — arXiv:1711.00937
-- **[Foundational]** Esser, Rombach, Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR 2021. — arXiv:2012.09841
-- **[Theory]** Blau, Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML 2019. — arXiv:1901.07821
-- **[SOTA]** Mentzer, Minnen, Agustsson, Tschannen. *Finite Scalar Quantization: VQ-VAE Made Simple.* ICLR 2024. — arXiv:2309.15505
-- **[SOTA]** Yu, Lezama, Gundavarapu, et al. *Language Model Beats Diffusion — Tokenizer is Key to Visual Generation.* ICLR 2024. — arXiv:2310.05737
-- **[SOTA]** Li, Tian, Li, Deng, He. *Autoregressive Image Generation without Vector Quantization.* NeurIPS 2024. — arXiv:2406.11838
-- **[SOTA]** Tian, Jiang, Yuan, Peng, Wang. *Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction.* NeurIPS 2024. — arXiv:2404.02905
-- **[SOTA]** Zhou, Wang, Aghajanyan, et al. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* 2024. — arXiv:2408.11039
-- **[Systems]** Chameleon Team (Meta FAIR). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — arXiv:2405.09818
-- **[Systems]** Wang, Zhang, Zhang, et al. *Emu3: Next-Token Prediction is All You Need.* 2024. — arXiv:2409.18869
-- **[Systems]** Yu, Weber, Deng, Shen, Cremers, Chen. *An Image is Worth 32 Tokens for Reconstruction and Generation.* NeurIPS 2024. — arXiv:2406.07550
-- **[Evaluation]** Tong, Brown, Wu, et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS 2024. — arXiv:2406.16860
+- **[Foundational]** van den Oord, Vinyals, Kavukcuoglu. *Neural Discrete Representation Learning.* NeurIPS 2017. — [arXiv:1711.00937](https://arxiv.org/abs/1711.00937)
+- **[Foundational]** Esser, Rombach, Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR 2021. — [arXiv:2012.09841](https://arxiv.org/abs/2012.09841) — [DOI](https://doi.org/10.1109/cvpr46437.2021.01268)
+- **[Theory]** Blau, Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML 2019. — [arXiv:1901.07821](https://arxiv.org/abs/1901.07821)
+- **[SOTA]** Mentzer, Minnen, Agustsson, Tschannen. *Finite Scalar Quantization: VQ-VAE Made Simple.* ICLR 2024. — [arXiv:2309.15505](https://arxiv.org/abs/2309.15505)
+- **[SOTA]** Yu, Lezama, Gundavarapu, et al. *Language Model Beats Diffusion — Tokenizer is Key to Visual Generation.* ICLR 2024. — [arXiv:2310.05737](https://arxiv.org/abs/2310.05737)
+- **[SOTA]** Li, Tian, Li, Deng, He. *Autoregressive Image Generation without Vector Quantization.* NeurIPS 2024. — [arXiv:2406.11838](https://arxiv.org/abs/2406.11838) — [DOI](https://doi.org/10.52202/079017-1797)
+- **[SOTA]** Tian, Jiang, Yuan, Peng, Wang. *Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction.* NeurIPS 2024. — [arXiv:2404.02905](https://arxiv.org/abs/2404.02905) — [DOI](https://doi.org/10.52202/079017-2694)
+- **[SOTA]** Zhou, Wang, Aghajanyan, et al. *Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model.* 2024. — [arXiv:2408.11039](https://arxiv.org/abs/2408.11039)
+- **[Systems]** Chameleon Team (Meta FAIR). *Chameleon: Mixed-Modal Early-Fusion Foundation Models.* 2024. — [arXiv:2405.09818](https://arxiv.org/abs/2405.09818)
+- **[Systems]** Wang, Zhang, Zhang, et al. *Emu3: Next-Token Prediction is All You Need.* 2024. — [arXiv:2409.18869](https://arxiv.org/abs/2409.18869)
+- **[Systems]** Yu, Weber, Deng, Shen, Cremers, Chen. *An Image is Worth 32 Tokens for Reconstruction and Generation.* NeurIPS 2024. — [arXiv:2406.07550](https://arxiv.org/abs/2406.07550) — [DOI](https://doi.org/10.52202/079017-4096)
+- **[Evaluation]** Tong, Brown, Wu, et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS 2024. — [arXiv:2406.16860](https://arxiv.org/abs/2406.16860) — [DOI](https://doi.org/10.52202/079017-2771)
+- **[SOTA]** Ziqi Huang, Yinan He, et al.. *VBench: Comprehensive Benchmark Suite for Video Generative Models.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.02060)
 
 ## 10. Worked Example
 

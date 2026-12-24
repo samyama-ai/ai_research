@@ -4,10 +4,11 @@ title: "Theoretical Limits of Closed-Form Editors"
 topic: 28-knowledge-editing
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Theoretical Limits of Closed-Form Editors
@@ -88,6 +89,8 @@ Two named obstructions.
 - **Non-parametric alternatives.** GRACE (Hartvigsen et al., NeurIPS 2023) sidesteps the bound with an external discrete key-value codebook — capacity becomes memory, not rank. This is the honest baseline any capacity claim should beat.
 - **Berkeley (Anumanchipalli group)** on editing-implementation correctness and unified frameworks (EMMET); **Technion/Google (Geva, Globerson)** on ripple effects and where facts actually live.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhang et al. (2025) on *A Survey on the Memory Mechanism of Large Language Model-based Agents* ([DOI](https://doi.org/10.1145/3748302)).
+
 ## 8. Concrete Next Experiment
 
 **Capacity curve with key geometry as the controlled variable.**
@@ -101,21 +104,23 @@ Two named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** T. Kohonen. *Correlation Matrix Memories.* IEEE Transactions on Computers, 1972.
-- **[Foundational]** J. A. Anderson. *A simple neural network generating an interactive memory.* Mathematical Biosciences, 1972.
-- **[Foundational]** K. Meng, D. Bau, A. Andonian, Y. Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — arXiv:2202.05262
-- **[SOTA]** K. Meng, A. Sharma, A. Andonian, Y. Belinkov, D. Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — arXiv:2210.07229
-- **[SOTA]** J. Fang, H. Jiang, K. Wang, Y. Ge, X. Sun, Q. Xiong, T.-S. Chua. *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.* ICLR 2025.
-- **[Method]** E. Mitchell, C. Lin, A. Bosselut, C. Finn, C. D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — arXiv:2110.11309
-- **[Method]** N. De Cao, W. Aziz, I. Titov. *Editing Factual Knowledge in Language Models.* EMNLP 2021. — arXiv:2104.08164
-- **[Method]** T. Hartvigsen, S. Sankaranarayanan, H. Palangi, Y. Kim, M. Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023.
-- **[Limits]** A. Gupta, A. Rao, G. Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024.
-- **[Limits]** A. Gupta, G. Anumanchipalli. *Rebuilding ROME: Resolving Model Collapse during Sequential Model Editing.* Findings of EMNLP 2024.
-- **[Limits]** P. Hase, M. Bansal, B. Kim, A. Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — arXiv:2301.04213
-- **[Limits]** R. Cohen, E. Biran, O. Yoran, A. Globerson, M. Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024.
-- **[Limits]** J.-C. Gu, H.-X. Xu, J.-Y. Ma, P. Lu, Z.-H. Ling, K.-W. Chang, N. Peng. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP 2024.
-- **[Limits]** J. Hoelscher-Obermaier, J. Persson, E. Kran, I. Konstas, F. Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023.
-- **[Survey]** Y. Yao, P. Wang, B. Tian, S. Cheng, Z. Li, S. Deng, H. Chen, N. Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023.
+- **[Foundational]** T. Kohonen. *Correlation Matrix Memories.* IEEE Transactions on Computers, 1972 — [DOI](https://doi.org/10.1109/tc.1972.5008975)
+- **[Foundational]** J. A. Anderson. *A simple neural network generating an interactive memory.* Mathematical Biosciences, 1972 — [DOI](https://doi.org/10.1016/0025-5564(72)90075-2)
+- **[Foundational]** K. Meng, D. Bau, A. Andonian, Y. Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[SOTA]** K. Meng, A. Sharma, A. Andonian, Y. Belinkov, D. Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** J. Fang, H. Jiang, K. Wang, Y. Ge, X. Sun, Q. Xiong, T.-S. Chua. *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.* ICLR 2025 — [arXiv:2410.02355](https://arxiv.org/abs/2410.02355)
+- **[Method]** E. Mitchell, C. Lin, A. Bosselut, C. Finn, C. D. Manning. *Fast Model Editing at Scale.* ICLR 2022. — [arXiv:2110.11309](https://arxiv.org/abs/2110.11309)
+- **[Method]** N. De Cao, W. Aziz, I. Titov. *Editing Factual Knowledge in Language Models.* EMNLP 2021. — [arXiv:2104.08164](https://arxiv.org/abs/2104.08164) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.522)
+- **[Method]** T. Hartvigsen, S. Sankaranarayanan, H. Palangi, Y. Kim, M. Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-2079)
+- **[Limits]** A. Gupta, A. Rao, G. Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* Findings of ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Limits]** A. Gupta, G. Anumanchipalli. *Rebuilding ROME: Resolving Model Collapse during Sequential Model Editing.* Findings of EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1210)
+- **[Limits]** P. Hase, M. Bansal, B. Kim, A. Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Limits]** R. Cohen, E. Biran, O. Yoran, A. Globerson, M. Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024 — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Limits]** J.-C. Gu, H.-X. Xu, J.-Y. Ma, P. Lu, Z.-H. Ling, K.-W. Chang, N. Peng. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.934)
+- **[Limits]** J. Hoelscher-Obermaier, J. Persson, E. Kran, I. Konstas, F. Barez. *Detecting Edit Failures in Large Language Models: An Improved Specificity Benchmark.* Findings of ACL 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.733)
+- **[Survey]** Y. Yao, P. Wang, B. Tian, S. Cheng, Z. Li, S. Deng, H. Chen, N. Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Zeyu Zhang, Quanyu Dai, et al.. *A Survey on the Memory Mechanism of Large Language Model-based Agents.* 2025. — [DOI](https://doi.org/10.1145/3748302)
 
 ## 10. Worked Example
 

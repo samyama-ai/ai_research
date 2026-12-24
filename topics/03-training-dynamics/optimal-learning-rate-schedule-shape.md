@@ -4,10 +4,11 @@ title: "Optimal Learning Rate Schedule Shape"
 topic: 03-training-dynamics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Learning Rate Schedule Shape
@@ -108,19 +109,19 @@ $$\theta_{t+1} = \theta_t - \eta_t\big(\hat m_t/(\sqrt{\hat v_t}+\epsilon) + \la
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Loshchilov & Hutter. *SGDR: Stochastic Gradient Descent with Warm Restarts.* ICLR 2017. — arXiv:1608.03983
-- **[Theory]** Zamani & Glineur. *Exact convergence rate of the last iterate in subgradient methods.* 2023. — arXiv:2307.11134
-- **[Theory]** Defazio, Cutkosky, Mehta, Mishchenko. *When, Why and How Much? Adaptive Learning Rate Scheduling by Refinement.* 2023. — arXiv:2310.07831
-- **[SOTA]** Hägele, Bakouch, Kosson, Allal, von Werra, Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — arXiv:2405.18392
-- **[SOTA]** Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM 2024. — arXiv:2404.06395
-- **[SOTA]** Bergsma, Dey, Gosal, Gray, Soboleva, Hestness. *Straight to Zero: Why Linearly Decaying the Learning Rate to Zero Works Best for LLMs.* ICLR 2025. — arXiv:2502.15938
-- **[SOTA]** Defazio, Yang, Mehta, Mishchenko, Khaled, Cutkosky. *The Road Less Scheduled.* NeurIPS 2024. — arXiv:2405.15682
-- **[SOTA]** Luo, Wen, Hu, Sun, Liu, Sun, Lyu, Chen. *A Multi-Power Law for Loss Curve Prediction Across Learning Rate Schedules.* ICML 2025. — arXiv:2503.12811
-- **[Analysis]** Wen, Li, Liu, He, Xie. *Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective.* 2024. — arXiv:2410.05192
-- **[Analysis]** Schaipp, Hägele, Taylor, Simsekli, Bach. *The Surprising Agreement Between Convex Optimization Theory and Learning-Rate Scheduling for Large Model Training.* ICML 2025. — arXiv:2501.18965
-- **[Analysis]** Kosson, Messmer, Jaggi. *Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training.* NeurIPS 2024. — arXiv:2410.23922
-- **[Related]** Bergsma, Dey, et al. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025. — arXiv:2505.13738
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Loshchilov & Hutter. *SGDR: Stochastic Gradient Descent with Warm Restarts.* ICLR 2017. — [arXiv:1608.03983](https://arxiv.org/abs/1608.03983)
+- **[Theory]** Zamani & Glineur. *Exact convergence rate of the last iterate in subgradient methods.* 2023. — [arXiv:2307.11134](https://arxiv.org/abs/2307.11134) — [DOI](https://doi.org/10.1137/24m1717762)
+- **[Theory]** Defazio, Cutkosky, Mehta, Mishchenko. *When, Why and How Much? Adaptive Learning Rate Scheduling by Refinement.* 2023. — [arXiv:2310.07831](https://arxiv.org/abs/2310.07831)
+- **[SOTA]** Hägele, Bakouch, Kosson, Allal, von Werra, Jaggi. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[SOTA]** Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM 2024. — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395)
+- **[SOTA]** Bergsma, Dey, Gosal, Gray, Soboleva, Hestness. *Straight to Zero: Why Linearly Decaying the Learning Rate to Zero Works Best for LLMs.* ICLR 2025. — [arXiv:2502.15938](https://arxiv.org/abs/2502.15938)
+- **[SOTA]** Defazio, Yang, Mehta, Mishchenko, Khaled, Cutkosky. *The Road Less Scheduled.* NeurIPS 2024. — [arXiv:2405.15682](https://arxiv.org/abs/2405.15682) — [DOI](https://doi.org/10.52202/079017-0320)
+- **[SOTA]** Luo, Wen, Hu, Sun, Liu, Sun, Lyu, Chen. *A Multi-Power Law for Loss Curve Prediction Across Learning Rate Schedules.* ICML 2025. — [arXiv:2503.12811](https://arxiv.org/abs/2503.12811)
+- **[Analysis]** Wen, Li, Liu, He, Xie. *Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective.* 2024. — [arXiv:2410.05192](https://arxiv.org/abs/2410.05192)
+- **[Analysis]** Schaipp, Hägele, Taylor, Simsekli, Bach. *The Surprising Agreement Between Convex Optimization Theory and Learning-Rate Scheduling for Large Model Training.* ICML 2025. — [arXiv:2501.18965](https://arxiv.org/abs/2501.18965)
+- **[Analysis]** Kosson, Messmer, Jaggi. *Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training.* NeurIPS 2024. — [arXiv:2410.23922](https://arxiv.org/abs/2410.23922) — [DOI](https://doi.org/10.52202/079017-0096)
+- **[Related]** Bergsma, Dey, et al. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training.* 2025. — [arXiv:2505.13738](https://arxiv.org/abs/2505.13738) — [DOI](https://doi.org/10.52202/085713-4171)
 
 ## 10. Worked Example
 

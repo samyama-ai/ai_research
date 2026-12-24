@@ -4,10 +4,11 @@ title: "Bayesian Neural Network Posterior Approximation Quality Metrics"
 topic: 33-uncertainty-calibration
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bayesian Neural Network Posterior Approximation Quality Metrics
@@ -88,6 +89,8 @@ Three concrete obstructions, none of which is "importance".
 - **Laplace as the practical default.** `laplace-torch` (Daxberger et al., NeurIPS 2021) made last-layer and KFAC Laplace cheap; the open question is which of its predictive approximations (probit, linearized, MC) is closest to the true predictive, not just best-scoring.
 - **Position and agenda work.** Papamarkou et al., *Position: Bayesian Deep Learning is Needed in the Age of Large-Scale AI* (ICML 2024), argues explicitly for inference diagnostics as a prerequisite; Papamarkou et al. (*Statistical Science*, 2022) catalogs the MCMC obstacles.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Generalized Out-of-Distribution Detection: A Survey* ([DOI](https://doi.org/10.1007/s11263-024-02117-4)); and Goli et al. (2024) on *Bayes' Rays: Uncertainty Quantification for Neural Radiance Fields* ([DOI](https://doi.org/10.1109/cvpr52733.2024.01896)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any reference-free diagnostic order approximation methods the same way as distance to the true posterior predictive?
@@ -101,21 +104,23 @@ Three concrete obstructions, none of which is "importance".
 
 ## 9. Key References
 
-- **[Foundational]** Radford M. Neal. *Bayesian Learning for Neural Networks.* PhD thesis, University of Toronto, 1995 (Springer, 1996).
+- **[Foundational]** Radford M. Neal. *Bayesian Learning for Neural Networks.* PhD thesis, University of Toronto, 1995 (Springer, 1996) — [DOI](https://doi.org/10.1007/978-1-4612-0745-0)
 - **[Foundational]** Max Welling, Yee Whye Teh. *Bayesian Learning via Stochastic Gradient Langevin Dynamics.* ICML, 2011.
-- **[Foundational]** Charles Blundell, Julien Cornebise, Koray Kavukcuoglu, Daan Wierstra. *Weight Uncertainty in Neural Networks.* ICML, 2015. — arXiv:1505.05424
-- **[SOTA]** Pavel Izmailov, Sharad Vikram, Matthew D. Hoffman, Andrew Gordon Wilson. *What Are Bayesian Neural Network Posteriors Really Like?* ICML, 2021. — arXiv:2104.14421
-- **[SOTA]** Florian Wenzel et al. *How Good is the Bayes Posterior in Deep Neural Networks Really?* ICML, 2020. — arXiv:2002.02405
-- **[SOTA]** Jackson Gorham, Lester Mackey. *Measuring Sample Quality with Kernels.* ICML, 2017. — arXiv:1703.01717
-- **[SOTA]** Andrew Y. K. Foong, David R. Burt, Yingzhen Li, Richard E. Turner. *On the Expressiveness of Approximate Inference in Bayesian Neural Networks.* NeurIPS, 2020.
-- **[SOTA]** Sebastian Farquhar, Lewis Smith, Yarin Gal. *Liberty or Depth: Deep Bayesian Neural Nets Do Not Need Complex Weight Posterior Approximations.* NeurIPS, 2020.
-- **[SOTA]** Erik Daxberger, Agustinus Kristiadi, Alexander Immer, Runa Eschenhagen, Matthias Bauer, Philipp Hennig. *Laplace Redux — Effortless Bayesian Deep Learning.* NeurIPS, 2021.
-- **[Method]** Sean Talts, Michael Betancourt, Daniel Simpson, Aki Vehtari, Andrew Gelman. *Validating Bayesian Inference Algorithms with Simulation-Based Calibration.* 2018. — arXiv:1804.06788
+- **[Foundational]** Charles Blundell, Julien Cornebise, Koray Kavukcuoglu, Daan Wierstra. *Weight Uncertainty in Neural Networks.* ICML, 2015. — [arXiv:1505.05424](https://arxiv.org/abs/1505.05424)
+- **[SOTA]** Pavel Izmailov, Sharad Vikram, Matthew D. Hoffman, Andrew Gordon Wilson. *What Are Bayesian Neural Network Posteriors Really Like?* ICML, 2021. — [arXiv:2104.14421](https://arxiv.org/abs/2104.14421)
+- **[SOTA]** Florian Wenzel et al. *How Good is the Bayes Posterior in Deep Neural Networks Really?* ICML, 2020. — [arXiv:2002.02405](https://arxiv.org/abs/2002.02405)
+- **[SOTA]** Jackson Gorham, Lester Mackey. *Measuring Sample Quality with Kernels.* ICML, 2017. — [arXiv:1703.01717](https://arxiv.org/abs/1703.01717)
+- **[SOTA]** Andrew Y. K. Foong, David R. Burt, Yingzhen Li, Richard E. Turner. *On the Expressiveness of Approximate Inference in Bayesian Neural Networks.* NeurIPS, 2020 — [arXiv:1909.00719](https://arxiv.org/abs/1909.00719)
+- **[SOTA]** Sebastian Farquhar, Lewis Smith, Yarin Gal. *Liberty or Depth: Deep Bayesian Neural Nets Do Not Need Complex Weight Posterior Approximations.* NeurIPS, 2020 — [arXiv:2002.03704](https://arxiv.org/abs/2002.03704)
+- **[SOTA]** Erik Daxberger, Agustinus Kristiadi, Alexander Immer, Runa Eschenhagen, Matthias Bauer, Philipp Hennig. *Laplace Redux — Effortless Bayesian Deep Learning.* NeurIPS, 2021 — [arXiv:2106.14806](https://arxiv.org/abs/2106.14806)
+- **[Method]** Sean Talts, Michael Betancourt, Daniel Simpson, Aki Vehtari, Andrew Gelman. *Validating Bayesian Inference Algorithms with Simulation-Based Calibration.* 2018. — [arXiv:1804.06788](https://arxiv.org/abs/1804.06788)
 - **[Method]** Aki Vehtari, Andrew Gelman, Daniel Simpson, Bob Carpenter, Paul-Christian Bürkner. *Rank-Normalization, Folding, and Localization: An Improved $\hat{R}$ for Assessing Convergence of MCMC.* Bayesian Analysis, 2021.
-- **[Empirical]** Yaniv Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Empirical]** Lorenzo Noci, Kevin Roth, Gregor Bachmann, Sebastian Nowozin, Thomas Hofmann. *Disentangling the Roles of Curation, Data-Augmentation and the Prior in the Cold Posterior Effect.* NeurIPS, 2021.
-- **[Survey]** Theodore Papamarkou, Jacob Hinkle, M. Todd Young, David Womble. *Challenges in Markov Chain Monte Carlo for Bayesian Neural Networks.* Statistical Science, 2022.
+- **[Empirical]** Yaniv Ovadia et al. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Empirical]** Lorenzo Noci, Kevin Roth, Gregor Bachmann, Sebastian Nowozin, Thomas Hofmann. *Disentangling the Roles of Curation, Data-Augmentation and the Prior in the Cold Posterior Effect.* NeurIPS, 2021 — [arXiv:2106.06596](https://arxiv.org/abs/2106.06596)
+- **[Survey]** Theodore Papamarkou, Jacob Hinkle, M. Todd Young, David Womble. *Challenges in Markov Chain Monte Carlo for Bayesian Neural Networks.* Statistical Science, 2022 — [DOI](https://doi.org/10.1214/21-sts840)
 - **[Survey]** Theodore Papamarkou et al. *Position: Bayesian Deep Learning is Needed in the Age of Large-Scale AI.* ICML, 2024.
+- **[SOTA]** Jingkang Yang, Kaiyang Zhou, et al.. *Generalized Out-of-Distribution Detection: A Survey.* 2024. — [DOI](https://doi.org/10.1007/s11263-024-02117-4)
+- **[SOTA]** Lily Goli, Cody Reading, et al.. *Bayes' Rays: Uncertainty Quantification for Neural Radiance Fields.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.01896)
 
 ## 10. Worked Example
 

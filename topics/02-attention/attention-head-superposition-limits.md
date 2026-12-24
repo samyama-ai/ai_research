@@ -4,10 +4,11 @@ title: "Superposition Limits in Attention Head Feature Coding"
 topic: 02-attention
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Superposition Limits in Attention Head Feature Coding
@@ -78,6 +79,8 @@ $$o_t^h = \sum_{t'} \alpha_{tt'} W_{OV}^{h\top} x_{t'}, \qquad \alpha = \mathrm{
 - Attention-head taxonomies: Zheng et al., *Attention Heads of Large Language Models: A Survey* (2024, arXiv:2409.03752) collates head roles across models — descriptive, not capacity-theoretic.
 - Transcoder/cross-layer approaches that replace per-component dictionaries with circuit-level ones, which would sidestep the head-local coding assumption. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does head width $d_h$ bind feature coding, or is head polysemanticity independent of width?
@@ -95,18 +98,19 @@ measured at fixed loss-recovered and fixed dictionary-to-$d_h$ ratio. **$\beta \
 ## 9. Key References
 
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, 2021.
-- **[Foundational]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, 2022. — arXiv:2209.10652
-- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — arXiv:2209.11895
-- **[Theory]** Scherlis, Sachan, Jermyn, Benton, Shlegeris. *Polysemanticity and Capacity in Neural Networks.* 2022. — arXiv:2210.01892
-- **[Theory]** Vaintrob, Mendel, Hänni. *Mathematical Models of Computation in Superposition.* 2024. — arXiv:2408.05451
-- **[SOTA]** Kissane, Krzyzanowski, Bloom, Conmy, Nanda. *Interpreting Attention Layer Outputs with Sparse Autoencoders.* ICML 2024 Mechanistic Interpretability Workshop. — arXiv:2406.17759
-- **[SOTA]** Lieberum, Rajamanoharan, Conmy, et al. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* BlackboxNLP 2024. — arXiv:2408.05147
-- **[SOTA]** Templeton, Conerly, Marcus, et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, 2024.
-- **[Empirical]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — arXiv:1905.10650
-- **[Empirical]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — arXiv:1905.09418
-- **[Empirical]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — arXiv:2211.00593
-- **[Empirical]** Gurnee, Nanda, Pauly, Harvey, Troitskii, Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR 2023. — arXiv:2305.01610
-- **[Survey]** Zheng, Wang, Chen, et al. *Attention Heads of Large Language Models: A Survey.* 2024. — arXiv:2409.03752
+- **[Foundational]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, 2022. — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Theory]** Scherlis, Sachan, Jermyn, Benton, Shlegeris. *Polysemanticity and Capacity in Neural Networks.* 2022. — [arXiv:2210.01892](https://arxiv.org/abs/2210.01892)
+- **[Theory]** Vaintrob, Mendel, Hänni. *Mathematical Models of Computation in Superposition.* 2024. — [arXiv:2408.05451](https://arxiv.org/abs/2408.05451)
+- **[SOTA]** Kissane, Krzyzanowski, Bloom, Conmy, Nanda. *Interpreting Attention Layer Outputs with Sparse Autoencoders.* ICML 2024 Mechanistic Interpretability Workshop. — [arXiv:2406.17759](https://arxiv.org/abs/2406.17759)
+- **[SOTA]** Lieberum, Rajamanoharan, Conmy, et al. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* BlackboxNLP 2024. — [arXiv:2408.05147](https://arxiv.org/abs/2408.05147)
+- **[SOTA]** Templeton, Conerly, Marcus, et al. *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.* Transformer Circuits Thread, 2024 — [arXiv:2605.29358](https://arxiv.org/abs/2605.29358)
+- **[Empirical]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Empirical]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[Empirical]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[Empirical]** Gurnee, Nanda, Pauly, Harvey, Troitskii, Bertsimas. *Finding Neurons in a Haystack: Case Studies with Sparse Probing.* TMLR 2023. — [arXiv:2305.01610](https://arxiv.org/abs/2305.01610)
+- **[Survey]** Zheng, Wang, Chen, et al. *Attention Heads of Large Language Models: A Survey.* 2024. — [arXiv:2409.03752](https://arxiv.org/abs/2409.03752)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

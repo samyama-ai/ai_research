@@ -4,10 +4,11 @@ title: "Completeness of Discovered Circuits"
 topic: 20-interpretability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Completeness of Discovered Circuits
@@ -105,6 +106,8 @@ Non-identifiability compounds all three: under superposition, the set of compone
 - **Robustness of metrics.** Follow-ups to Miller et al. on ablation-invariant faithfulness; proposals for optimal-ablation baselines.
 - **Synthetic ground truth.** Extensions of InterpBench to larger compiled models to give completeness methods something to be wrong about *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dunefsky et al. (2024) on *Transcoders find interpretable LLM feature circuits* ([DOI](https://doi.org/10.52202/079017-0768)); and Lieberum et al. (2024) on *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2* ([DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does sampled incompleteness underestimate true incompleteness enough to invalidate published completeness claims?
@@ -120,18 +123,20 @@ Cost estimate in §10. Secondary readout: the empirical distribution of $\mathbb
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — arXiv:2211.00593
+- **[Foundational]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small.* ICLR 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, 2021.
 - **[Foundational]** Chan, Garriga-Alonso, Goldowsky-Dill, et al. *Causal Scrubbing: A Method for Rigorously Testing Interpretability Hypotheses.* Alignment Forum, 2022.
-- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — arXiv:2304.14997
-- **[SOTA]** Syed, Rager, Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — arXiv:2310.10348
-- **[SOTA]** Marks, Rager, Michaud, Belinkov, Bau, Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* ICLR 2025. — arXiv:2403.19647
-- **[Critique]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024. — arXiv:2407.08734
-- **[Critique]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR 2024. — arXiv:2311.17030
-- **[Critique]** Zhang, Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR 2024. — arXiv:2309.16042
-- **[Benchmark]** Gupta, Jenner, et al. *InterpBench: Semi-Synthetic Transformers for Evaluating Mechanistic Interpretability Techniques.* NeurIPS 2024 Datasets & Benchmarks.
-- **[Benchmark]** Lindner, Kramár, Farquhar, Rahtz, McGrath, Mikulik. *Tracr: Compiled Transformers as a Laboratory for Interpretability.* NeurIPS 2023. — arXiv:2301.05062
-- **[Survey]** Sharkey, Chughtai, et al. *Open Problems in Mechanistic Interpretability.* 2025. — arXiv:2501.16496
+- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Syed, Rager, Conmy. *Attribution Patching Outperforms Automated Circuit Discovery.* 2023. — [arXiv:2310.10348](https://arxiv.org/abs/2310.10348) — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.25)
+- **[SOTA]** Marks, Rager, Michaud, Belinkov, Bau, Mueller. *Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models.* ICLR 2025. — [arXiv:2403.19647](https://arxiv.org/abs/2403.19647)
+- **[Critique]** Miller, Chughtai, Saunders. *Transformer Circuit Faithfulness Metrics Are Not Robust.* COLM 2024. — [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- **[Critique]** Makelov, Lange, Nanda. *Is This the Subspace You Are Looking For? An Interpretability Illusion for Subspace Activation Patching.* ICLR 2024. — [arXiv:2311.17030](https://arxiv.org/abs/2311.17030)
+- **[Critique]** Zhang, Nanda. *Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.* ICLR 2024. — [arXiv:2309.16042](https://arxiv.org/abs/2309.16042)
+- **[Benchmark]** Gupta, Jenner, et al. *InterpBench: Semi-Synthetic Transformers for Evaluating Mechanistic Interpretability Techniques.* NeurIPS 2024 Datasets & Benchmarks — [DOI](https://doi.org/10.52202/079017-2950)
+- **[Benchmark]** Lindner, Kramár, Farquhar, Rahtz, McGrath, Mikulik. *Tracr: Compiled Transformers as a Laboratory for Interpretability.* NeurIPS 2023. — [arXiv:2301.05062](https://arxiv.org/abs/2301.05062) — [DOI](https://doi.org/10.52202/075280-1649)
+- **[Survey]** Sharkey, Chughtai, et al. *Open Problems in Mechanistic Interpretability.* 2025. — [arXiv:2501.16496](https://arxiv.org/abs/2501.16496)
+- **[SOTA]** Jacob Dunefsky, Philippe Chlenski, Neel Nanda. *Transcoders find interpretable LLM feature circuits.* 2024. — [DOI](https://doi.org/10.52202/079017-0768)
+- **[SOTA]** Tom Lieberum, Senthooran Rajamanoharan, et al.. *Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.blackboxnlp-1.19)
 
 ## 10. Worked Example
 

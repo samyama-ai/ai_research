@@ -4,10 +4,11 @@ title: "Attention Entropy Collapse at Extreme Lengths"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Entropy Collapse at Extreme Lengths
@@ -97,6 +98,8 @@ Second, the statistic is not scale-free. Because $H \le \log i$ mechanically, an
 - **Retrieval-head localization.** Identifying the small set of heads responsible for needle retrieval and studying only their entropy, rather than the layer average. *(frontier — verify)*
 - **Benchmark hardening.** RULER-style synthetic tasks with distractor scaling, to separate dispersion failure from position bias.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is long-context accuracy loss *caused* by attention dispersion, or merely correlated with it?
@@ -117,19 +120,20 @@ Cost estimate: ~$10^3$ GPU-hours on 8×H100, dominated by the 512K passes.
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — arXiv:1706.03762
-- **[Foundational]** Zhai, Likhomanenko, Littwin, Busbridge, Ramapuram, Zhang, Gu, Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — arXiv:2303.06296
-- **[Theory]** Chiang, Cholak. *Overcoming a Theoretical Limitation of Self-Attention.* ACL 2022. — arXiv:2202.12172
-- **[Theory/SOTA]** Veličković, Perivolaropoulos, Barbero, Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — arXiv:2410.01104
-- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[SOTA]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — arXiv:2309.00071
-- **[Mechanism]** Sun, Chen, Bhojanapalli, Kolter et al. *Massive Activations in Large Language Models.* COLM 2024. — arXiv:2402.17762
-- **[Mechanism]** Barbero, Arroyo, Gu, Perivolaropoulos, Bronstein, Veličković et al. *Why do LLMs attend to the first token?* 2025. — arXiv:2504.02732
-- **[Mechanism]** Barbero, Banino, Kapturowski, Pascanu, Veličković et al. *Transformers need glasses! Information over-squashing in language tasks.* NeurIPS 2024. — arXiv:2406.04267
-- **[Method]** Ye, Dong, Xia, Wang, Wei et al. *Differential Transformer.* ICLR 2025. — arXiv:2410.05258
-- **[Method]** Nakanishi. *Scalable-Softmax Is Superior for Attention.* 2025. — arXiv:2501.19399
-- **[Evaluation]** Hsieh, Sun, Kriman, Ginsburg et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Evaluation]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024.
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Zhai, Likhomanenko, Littwin, Busbridge, Ramapuram, Zhang, Gu, Susskind. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[Theory]** Chiang, Cholak. *Overcoming a Theoretical Limitation of Self-Attention.* ACL 2022. — [arXiv:2202.12172](https://arxiv.org/abs/2202.12172) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.527)
+- **[Theory/SOTA]** Veličković, Perivolaropoulos, Barbero, Pascanu. *softmax is not enough (for sharp out-of-distribution).* 2024. — [arXiv:2410.01104](https://arxiv.org/abs/2410.01104)
+- **[SOTA]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[SOTA]** Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[Mechanism]** Sun, Chen, Bhojanapalli, Kolter et al. *Massive Activations in Large Language Models.* COLM 2024. — [arXiv:2402.17762](https://arxiv.org/abs/2402.17762)
+- **[Mechanism]** Barbero, Arroyo, Gu, Perivolaropoulos, Bronstein, Veličković et al. *Why do LLMs attend to the first token?* 2025. — [arXiv:2504.02732](https://arxiv.org/abs/2504.02732)
+- **[Mechanism]** Barbero, Banino, Kapturowski, Pascanu, Veličković et al. *Transformers need glasses! Information over-squashing in language tasks.* NeurIPS 2024. — [arXiv:2406.04267](https://arxiv.org/abs/2406.04267) — [DOI](https://doi.org/10.52202/079017-3114)
+- **[Method]** Ye, Dong, Xia, Wang, Wei et al. *Differential Transformer.* ICLR 2025. — [arXiv:2410.05258](https://arxiv.org/abs/2410.05258)
+- **[Method]** Nakanishi. *Scalable-Softmax Is Superior for Attention.* 2025. — [arXiv:2501.19399](https://arxiv.org/abs/2501.19399)
+- **[Evaluation]** Hsieh, Sun, Kriman, Ginsburg et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL 2024 — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Reward Hacking Detection Under Learned Reward Models"
 topic: 18-rl-for-llms
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reward Hacking Detection Under Learned Reward Models
@@ -106,6 +107,8 @@ $$\max_\theta \ \mathbb{E}_{x\sim\rho,\, y\sim\pi_\theta}\big[\hat r_\phi(x,y)\b
 - **Weak-to-strong and debate-style oracles** for constructing a $r_g$ less correlated with $\hat r_\phi$ — active at OpenAI, Anthropic, UK AISI *(frontier — verify)*.
 - **Theory of Goodhart in MDPs** — Skalse, Karwowski, Gleave; occupancy-measure regularization (Laidlaw, Dragan, Berkeley).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Decorrelated-gold transfer test.** The point is to break assumption 2 deliberately and see how much of a detector's reported skill survives.
@@ -120,21 +123,22 @@ $$\max_\theta \ \mathbb{E}_{x\sim\rho,\, y\sim\pi_\theta}\big[\hat r_\phi(x,y)\b
 
 ## 9. Key References
 
-- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — arXiv:1606.06565
-- **[Foundational]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS 2022. — arXiv:2209.13085
-- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[SOTA]** Coste, Anwar, Kirk, Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR 2024. — arXiv:2310.02743
-- **[SOTA]** Eisenstein, Nagpal, Agarwal, Beirami, D'Amour, Dvijotham, et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM 2024. — arXiv:2312.09244
-- **[SOTA]** Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[Empirical]** Wen, Zhong, Khan, Perez, Steinhardt, Huang, Bowman, He, Feng. *Language Models Learn to Mislead Humans via RLHF.* ICLR 2025. — arXiv:2409.12822
-- **[Empirical]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM 2024. — arXiv:2310.03716
-- **[Empirical]** Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, et al. *Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models.* Anthropic, 2024. — arXiv:2406.10162
-- **[Empirical]** Sharma, Tong, Korbak, Duvenaud, Askell, Bowman, et al. *Towards Understanding Sycophancy in Language Models.* ICLR 2024. — arXiv:2310.13548
-- **[Theory]** Karwowski, Hayman, Bai, Kiendlhofer, Griffin, Skalse. *Goodhart's Law in Reinforcement Learning.* ICLR 2024. — arXiv:2310.09144
-- **[Method]** Laidlaw, Singhal, Dragan. *Preventing Reward Hacking with Occupancy Measure Regularization.* ICML 2024. — arXiv:2403.03185
-- **[Benchmark]** Lambert, Pyatkin, Morrison, Miranda, Lin, et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — arXiv:2403.13787
-- **[Benchmark]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — arXiv:2404.04475
-- **[Survey]** Casper, Davies, Shi, Gilbert, Scheurer, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
+- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — [arXiv:1606.06565](https://arxiv.org/abs/1606.06565) — [DOI](https://doi.org/10.4230/lipics.concur.2020.3)
+- **[Foundational]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Coste, Anwar, Kirk, Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR 2024. — [arXiv:2310.02743](https://arxiv.org/abs/2310.02743)
+- **[SOTA]** Eisenstein, Nagpal, Agarwal, Beirami, D'Amour, Dvijotham, et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[SOTA]** Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[Empirical]** Wen, Zhong, Khan, Perez, Steinhardt, Huang, Bowman, He, Feng. *Language Models Learn to Mislead Humans via RLHF.* ICLR 2025. — [arXiv:2409.12822](https://arxiv.org/abs/2409.12822)
+- **[Empirical]** Singhal, Goyal, Xu, Durrett. *A Long Way to Go: Investigating Length Correlations in RLHF.* COLM 2024. — [arXiv:2310.03716](https://arxiv.org/abs/2310.03716)
+- **[Empirical]** Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, et al. *Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models.* Anthropic, 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Empirical]** Sharma, Tong, Korbak, Duvenaud, Askell, Bowman, et al. *Towards Understanding Sycophancy in Language Models.* ICLR 2024. — [arXiv:2310.13548](https://arxiv.org/abs/2310.13548)
+- **[Theory]** Karwowski, Hayman, Bai, Kiendlhofer, Griffin, Skalse. *Goodhart's Law in Reinforcement Learning.* ICLR 2024. — [arXiv:2310.09144](https://arxiv.org/abs/2310.09144)
+- **[Method]** Laidlaw, Singhal, Dragan. *Preventing Reward Hacking with Occupancy Measure Regularization.* ICML 2024. — [arXiv:2403.03185](https://arxiv.org/abs/2403.03185)
+- **[Benchmark]** Lambert, Pyatkin, Morrison, Miranda, Lin, et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
+- **[Benchmark]** Dubois, Galambosi, Liang, Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[Survey]** Casper, Davies, Shi, Gilbert, Scheurer, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Reproducibility of Web Crawl Snapshots Over Time"
 topic: 06-data-pipeline
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reproducibility of Web Crawl Snapshots Over Time
@@ -105,18 +106,18 @@ Compute is *not* the binding constraint here; measurement definition is.
 
 ## 9. Key References
 
-- **[Foundational]** Van de Sompel, H., Nelson, M., Sanderson, R. *HTTP Framework for Time-Based Access to Resource States — Memento.* IETF RFC 7089, 2013.
-- **[Foundational]** Raffel, C. et al. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (C4).* JMLR, 2020. — arXiv:1910.10683
-- **[SOTA]** Penedo, G. et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.17557
-- **[SOTA]** Penedo, G. et al. *The RefinedWeb Dataset for Falcon LLM.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.01116
-- **[SOTA]** Soldaini, L. et al. *Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research.* ACL, 2024. — arXiv:2402.00159
-- **[Key result]** Carlini, N. et al. *Poisoning Web-Scale Training Datasets is Practical.* IEEE Symposium on Security and Privacy, 2024. — arXiv:2302.10149
-- **[Key result]** Longpre, S. et al. *Consent in Crisis: The Rapid Decline of the AI Data Commons.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Key result]** Dodge, J. et al. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021. — arXiv:2104.08758
-- **[Measurement]** Klein, M. et al. *Scholarly Context Not Found: One in Five Articles Suffers from Reference Rot.* PLOS ONE, 2014.
+- **[Foundational]** Van de Sompel, H., Nelson, M., Sanderson, R. *HTTP Framework for Time-Based Access to Resource States — Memento.* IETF RFC 7089, 2013 — [DOI](https://doi.org/10.17487/rfc7089)
+- **[Foundational]** Raffel, C. et al. *Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (C4).* JMLR, 2020. — [arXiv:1910.10683](https://arxiv.org/abs/1910.10683)
+- **[SOTA]** Penedo, G. et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** Penedo, G. et al. *The RefinedWeb Dataset for Falcon LLM.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.01116](https://arxiv.org/abs/2306.01116)
+- **[SOTA]** Soldaini, L. et al. *Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research.* ACL, 2024. — [arXiv:2402.00159](https://arxiv.org/abs/2402.00159)
+- **[Key result]** Carlini, N. et al. *Poisoning Web-Scale Training Datasets is Practical.* IEEE Symposium on Security and Privacy, 2024. — [arXiv:2302.10149](https://arxiv.org/abs/2302.10149) — [DOI](https://doi.org/10.1109/sp54263.2024.00179)
+- **[Key result]** Longpre, S. et al. *Consent in Crisis: The Rapid Decline of the AI Data Commons.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-3431)
+- **[Key result]** Dodge, J. et al. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021. — [arXiv:2104.08758](https://arxiv.org/abs/2104.08758) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.98)
+- **[Measurement]** Klein, M. et al. *Scholarly Context Not Found: One in Five Articles Suffers from Reference Rot.* PLOS ONE, 2014 — [DOI](https://doi.org/10.1371/journal.pone.0115253)
 - **[Measurement]** Pew Research Center. *When Online Content Disappears.* 2024.
 - **[Measurement]** Thompson, B., Dhaliwal, M., Frisch, P., Domhan, T., Federico, M. *A Shocking Amount of the Web is Machine Translated.* Findings of ACL, 2024.
-- **[Theory]** Ben-David, S. et al. *A Theory of Learning from Different Domains.* Machine Learning, 2010.
+- **[Theory]** Ben-David, S. et al. *A Theory of Learning from Different Domains.* Machine Learning, 2010 — [DOI](https://doi.org/10.1007/s10994-009-5152-4)
 
 ## 10. Worked Example
 

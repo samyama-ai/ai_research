@@ -4,10 +4,11 @@ title: "Binding Problem in Distributed Representations"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Binding Problem in Distributed Representations
@@ -77,6 +78,8 @@ The obstruction is **non-identifiability compounded by a confounded measurement*
 - **Relational bottleneck architectures** — Webb, Frankland, Cohen (Princeton/UCLA): architectures that force abstraction over relations rather than content.
 - **Structural-compositionality probing** — Pavlick/Serre (Brown): subnetwork ablation as a factorization test.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes McCoy et al. (2024) on *Embers of autoregression show how large language models are shaped by the problem they are trained to solve* ([DOI](https://doi.org/10.1073/pnas.2322420121)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is entity–attribute binding in an LLM factorized (role subspace separable from filler subspace) or conjunctive?
@@ -89,19 +92,20 @@ The obstruction is **non-identifiability compounded by a confounded measurement*
 
 ## 9. Key References
 
-- **[Foundational]** Paul Smolensky. *Tensor product variable binding and the representation of symbolic structures in connectionist systems.* Artificial Intelligence 46(1–2), 1990.
-- **[Foundational]** Jerry Fodor, Zenon Pylyshyn. *Connectionism and cognitive architecture: A critical analysis.* Cognition 28, 1988.
-- **[Foundational]** Tony Plate. *Holographic Reduced Representations.* IEEE Transactions on Neural Networks 6(3), 1995.
-- **[Foundational]** Pentti Kanerva. *Hyperdimensional Computing: An Introduction to Computing in Distributed Representation with High-Dimensional Random Vectors.* Cognitive Computation 1(2), 2009.
-- **[Survey]** Klaus Greff, Sjoerd van Steenkiste, Jürgen Schmidhuber. *On the Binding Problem in Artificial Neural Networks.* 2020. — arXiv:2012.05208
-- **[Theory]** Francesco Locatello et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML 2019. — arXiv:1811.12359
-- **[Theory]** Anthony Thomas, Sanjoy Dasgupta, Tajana Rosing. *A Theoretical Perspective on Hyperdimensional Computing.* JAIR 72, 2021.
-- **[SOTA]** Francesco Locatello et al. *Object-Centric Learning with Slot Attention.* NeurIPS 2020. — arXiv:2006.15055
-- **[SOTA]** Jiahai Feng, Jacob Steinhardt. *How do Language Models Bind Entities in Context?* ICLR 2024. — arXiv:2310.17191
-- **[SOTA]** Taylor Webb et al. *Emergent Symbols through Binding in External Memory.* ICLR 2021. — arXiv:2012.14601
-- **[Context]** Nelson Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, 2022.
+- **[Foundational]** Paul Smolensky. *Tensor product variable binding and the representation of symbolic structures in connectionist systems.* Artificial Intelligence 46(1–2), 1990 — [DOI](https://doi.org/10.1016/0004-3702(90)90007-m)
+- **[Foundational]** Jerry Fodor, Zenon Pylyshyn. *Connectionism and cognitive architecture: A critical analysis.* Cognition 28, 1988 — [DOI](https://doi.org/10.1016/0010-0277(88)90031-5)
+- **[Foundational]** Tony Plate. *Holographic Reduced Representations.* IEEE Transactions on Neural Networks 6(3), 1995 — [DOI](https://doi.org/10.1109/72.377968)
+- **[Foundational]** Pentti Kanerva. *Hyperdimensional Computing: An Introduction to Computing in Distributed Representation with High-Dimensional Random Vectors.* Cognitive Computation 1(2), 2009 — [DOI](https://doi.org/10.1007/s12559-009-9009-8)
+- **[Survey]** Klaus Greff, Sjoerd van Steenkiste, Jürgen Schmidhuber. *On the Binding Problem in Artificial Neural Networks.* 2020. — [arXiv:2012.05208](https://arxiv.org/abs/2012.05208)
+- **[Theory]** Francesco Locatello et al. *Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations.* ICML 2019. — [arXiv:1811.12359](https://arxiv.org/abs/1811.12359)
+- **[Theory]** Anthony Thomas, Sanjoy Dasgupta, Tajana Rosing. *A Theoretical Perspective on Hyperdimensional Computing.* JAIR 72, 2021 — [DOI](https://doi.org/10.1613/jair.1.12664)
+- **[SOTA]** Francesco Locatello et al. *Object-Centric Learning with Slot Attention.* NeurIPS 2020. — [arXiv:2006.15055](https://arxiv.org/abs/2006.15055)
+- **[SOTA]** Jiahai Feng, Jacob Steinhardt. *How do Language Models Bind Entities in Context?* ICLR 2024. — [arXiv:2310.17191](https://arxiv.org/abs/2310.17191)
+- **[SOTA]** Taylor Webb et al. *Emergent Symbols through Binding in External Memory.* ICLR 2021. — [arXiv:2012.14601](https://arxiv.org/abs/2012.14601)
+- **[Context]** Nelson Elhage et al. *Toy Models of Superposition.* Transformer Circuits Thread, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
 - **[Context]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations?* EMNLP 2019.
-- **[Context]** Michael Lepori, Thomas Serre, Ellie Pavlick. *Break It Down: Evidence for Structural Compositionality in Neural Networks.* NeurIPS 2023.
+- **[Context]** Michael Lepori, Thomas Serre, Ellie Pavlick. *Break It Down: Evidence for Structural Compositionality in Neural Networks.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1848)
+- **[SOTA]** Richard Thomas McCoy, Shunyu Yao, et al.. *Embers of autoregression show how large language models are shaped by the problem they are trained to solve.* 2024. — [DOI](https://doi.org/10.1073/pnas.2322420121)
 
 ## 10. Worked Example
 

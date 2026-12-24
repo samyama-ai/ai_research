@@ -4,10 +4,11 @@ title: "Retrieval Augmentation Under Conflicting Evidence"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Retrieval Augmentation Under Conflicting Evidence
@@ -93,6 +94,8 @@ Two obstructions, both concrete.
 - **Provenance-conditioned generation.** Attaching timestamps, source reliability priors, and retrieval-corpus metadata to passages, then training the model to condition on them. Early and mostly proprietary *(frontier — verify)*.
 - **Abstention and conflict-reporting.** Wang et al. (COLM 2024) argue for detect-then-report-then-resolve pipelines rather than single-answer output; adoption in production RAG remains limited.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any current method beat 0.5 ACR?
@@ -109,18 +112,19 @@ Cost: roughly 30k generations per arm-model pair; single-node inference, days no
 
 ## 9. Key References
 
-- **[Foundational]** S. Longpre, K. Perisetla, A. Chen, N. Ramesh, C. DuBois, S. Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP, 2021. — arXiv:2109.05052
-- **[Foundational]** A. Mallen, A. Asai, V. Zhong, R. Das, D. Khashabi, H. Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — arXiv:2212.10511
-- **[SOTA]** W. Shi, X. Han, M. Lewis, Y. Tsvetkov, L. Zettlemoyer, S. W. Yih. *Trusting Your Evidence: Hallucinate Less with Context-aware Decoding.* NAACL, 2024. — arXiv:2305.14739
-- **[SOTA]** J. Xie, K. Zhang, J. Chen, R. Lou, Y. Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — arXiv:2305.13300
-- **[SOTA]** A. Asai, Z. Wu, Y. Wang, A. Sil, H. Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024. — arXiv:2310.11511
-- **[Method]** O. Yoran, T. Wolfson, O. Ram, J. Berant. *Making Retrieval-Augmented Language Models Robust to Irrelevant Context.* ICLR, 2024. — arXiv:2310.01558
-- **[Method]** A. Neeman, R. Aharoni, O. Honovich, L. Choshen, I. Szpektor, O. Abend. *DisentQA: Disentangling Parametric and Contextual Knowledge with Counterfactual Question Answering.* ACL, 2023. — arXiv:2211.05655
-- **[Analysis]** A. Wan, E. Wallace, D. Klein. *What Evidence Do Language Models Find Convincing?* ACL, 2024. — arXiv:2402.11782
-- **[Analysis]** K. Du, V. Hernández-Cerezo, et al. *Context versus Prior Knowledge in Language Models.* ACL, 2024.
-- **[Analysis]** E. Kortukov, A. Rubinstein, E. Nguyen, S. J. Oh. *Studying Large Language Model Behaviors Under Context-Memory Conflicts With Real Documents.* COLM, 2024. — arXiv:2404.16032
-- **[Benchmark]** H. Ming, et al. *FaithEval: Can Your Language Model Stay Faithful to Context, Even If "The Moon Is Made of Marshmallows".* ICLR, 2025. — arXiv:2410.03727
-- **[Survey]** R. Xu, Z. Qi, Z. Guo, C. Wang, H. Wang, Y. Zhang, W. Xu. *Knowledge Conflicts for LLMs: A Survey.* EMNLP, 2024. — arXiv:2403.08319
+- **[Foundational]** S. Longpre, K. Perisetla, A. Chen, N. Ramesh, C. DuBois, S. Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP, 2021. — [arXiv:2109.05052](https://arxiv.org/abs/2109.05052) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.565)
+- **[Foundational]** A. Mallen, A. Asai, V. Zhong, R. Das, D. Khashabi, H. Hajishirzi. *When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories.* ACL, 2023. — [arXiv:2212.10511](https://arxiv.org/abs/2212.10511)
+- **[SOTA]** W. Shi, X. Han, M. Lewis, Y. Tsvetkov, L. Zettlemoyer, S. W. Yih. *Trusting Your Evidence: Hallucinate Less with Context-aware Decoding.* NAACL, 2024. — [arXiv:2305.14739](https://arxiv.org/abs/2305.14739)
+- **[SOTA]** J. Xie, K. Zhang, J. Chen, R. Lou, Y. Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — [arXiv:2305.13300](https://arxiv.org/abs/2305.13300)
+- **[SOTA]** A. Asai, Z. Wu, Y. Wang, A. Sil, H. Hajishirzi. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.* ICLR, 2024. — [arXiv:2310.11511](https://arxiv.org/abs/2310.11511) — [DOI](https://doi.org/10.4230/lipics.esem.2026.1)
+- **[Method]** O. Yoran, T. Wolfson, O. Ram, J. Berant. *Making Retrieval-Augmented Language Models Robust to Irrelevant Context.* ICLR, 2024. — [arXiv:2310.01558](https://arxiv.org/abs/2310.01558)
+- **[Method]** A. Neeman, R. Aharoni, O. Honovich, L. Choshen, I. Szpektor, O. Abend. *DisentQA: Disentangling Parametric and Contextual Knowledge with Counterfactual Question Answering.* ACL, 2023. — [arXiv:2211.05655](https://arxiv.org/abs/2211.05655)
+- **[Analysis]** A. Wan, E. Wallace, D. Klein. *What Evidence Do Language Models Find Convincing?* ACL, 2024. — [arXiv:2402.11782](https://arxiv.org/abs/2402.11782) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.403)
+- **[Analysis]** K. Du, V. Hernández-Cerezo, et al. *Context versus Prior Knowledge in Language Models.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.714)
+- **[Analysis]** E. Kortukov, A. Rubinstein, E. Nguyen, S. J. Oh. *Studying Large Language Model Behaviors Under Context-Memory Conflicts With Real Documents.* COLM, 2024. — [arXiv:2404.16032](https://arxiv.org/abs/2404.16032)
+- **[Benchmark]** H. Ming, et al. *FaithEval: Can Your Language Model Stay Faithful to Context, Even If "The Moon Is Made of Marshmallows".* ICLR, 2025. — [arXiv:2410.03727](https://arxiv.org/abs/2410.03727)
+- **[Survey]** R. Xu, Z. Qi, Z. Guo, C. Wang, H. Wang, Y. Zhang, W. Xu. *Knowledge Conflicts for LLMs: A Survey.* EMNLP, 2024. — [arXiv:2403.08319](https://arxiv.org/abs/2403.08319) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.486)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

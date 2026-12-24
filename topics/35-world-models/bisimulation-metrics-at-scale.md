@@ -4,10 +4,11 @@ title: "Bisimulation Metrics at Scale"
 topic: 35-world-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bisimulation Metrics at Scale
@@ -82,6 +83,8 @@ Two structural problems compound it. **Non-identifiability:** the target $d^\pi$
 - **Robustness and anti-collapse**: norm constraints, intrinsic-reward regularisers, reward-aware sampling (Toronto/Vector, Kemertas line; RAP line).
 - **Approximate Wasserstein at scale**: entropic/Sinkhorn and sliced-Wasserstein substitutes for the Kantorovich LP, trading a bias term for $O(n\log n)$ cost *(frontier — verify for the metric-learning setting specifically)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mohan et al. (2024) on *Structure in Deep Reinforcement Learning: A Survey and Open Problems* ([DOI](https://doi.org/10.1613/jair.1.15703)); and Botteghi et al. (2025) on *Unsupervised Representation Learning in Deep Reinforcement Learning: A Review* ([DOI](https://doi.org/10.1109/mcs.2025.3534477)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a trained bisimulation encoder actually approximate $d^\pi$, or does it only learn distractor invariance?
@@ -94,19 +97,21 @@ Two structural problems compound it. **Non-identifiability:** the target $d^\pi$
 
 ## 9. Key References
 
-- **[Foundational]** Givan, Dean & Greig. *Equivalence Notions and Model Minimization in Markov Decision Processes.* Artificial Intelligence 147(1–2), 2003.
+- **[Foundational]** Givan, Dean & Greig. *Equivalence Notions and Model Minimization in Markov Decision Processes.* Artificial Intelligence 147(1–2), 2003 — [DOI](https://doi.org/10.1016/s0004-3702(02)00376-4)
 - **[Foundational]** Ferns, Panangaden & Precup. *Metrics for Finite Markov Decision Processes.* UAI, 2004.
-- **[Foundational]** Ferns, Panangaden & Precup. *Bisimulation Metrics for Continuous Markov Decision Processes.* SIAM Journal on Computing 40(6), 2011.
+- **[Foundational]** Ferns, Panangaden & Precup. *Bisimulation Metrics for Continuous Markov Decision Processes.* SIAM Journal on Computing 40(6), 2011 — [DOI](https://doi.org/10.1137/10080484x)
 - **[Theory]** Ferns & Precup. *Bisimulation Metrics are Optimal Value Functions.* UAI, 2014.
-- **[SOTA]** Castro. *Scalable Methods for Computing State Similarity in Deterministic Markov Decision Processes.* AAAI, 2020. — arXiv:1911.09291
-- **[SOTA]** Zhang, McAllister, Calandra, Gal & Levine. *Learning Invariant Representations for Reinforcement Learning without Reconstruction.* ICLR, 2021. — arXiv:2006.10742
-- **[SOTA]** Castro, Kastner, Panangaden & Rowland. *MICo: Improved Representations via Sampling-based State Similarity for Markov Decision Processes.* NeurIPS, 2021. — arXiv:2106.08229
-- **[SOTA]** Kemertas & Aumentado-Armstrong. *Towards Robust Bisimulation Metric Learning.* NeurIPS, 2021. — arXiv:2110.14096
-- **[SOTA]** Chen & Pan. *Learning Representations via a Robust Behavioral Metric for Deep Reinforcement Learning.* NeurIPS, 2022.
-- **[Theory]** Castro, Kastner, Panangaden & Rowland. *A Kernel Perspective on Behavioural Metrics for Markov Decision Processes.* TMLR, 2023.
-- **[Context]** Gelada, Kumar, Buckman, Nachum & Bellemare. *DeepMDP: Learning Continuous Latent Space Models for Representation Learning.* ICML, 2019. — arXiv:1906.02736
-- **[Benchmark]** Stone, Ramirez, Konolige & Jonschkowski. *The Distracting Control Suite — A Challenging Benchmark for Reinforcement Learning from Pixels.* 2021. — arXiv:2101.02722
-- **[Survey]** Le Lan, Bellemare & Castro. *Metrics and Continuity in Reinforcement Learning.* AAAI, 2021.
+- **[SOTA]** Castro. *Scalable Methods for Computing State Similarity in Deterministic Markov Decision Processes.* AAAI, 2020. — [arXiv:1911.09291](https://arxiv.org/abs/1911.09291) — [DOI](https://doi.org/10.1609/aaai.v34i06.6564)
+- **[SOTA]** Zhang, McAllister, Calandra, Gal & Levine. *Learning Invariant Representations for Reinforcement Learning without Reconstruction.* ICLR, 2021. — [arXiv:2006.10742](https://arxiv.org/abs/2006.10742)
+- **[SOTA]** Castro, Kastner, Panangaden & Rowland. *MICo: Improved Representations via Sampling-based State Similarity for Markov Decision Processes.* NeurIPS, 2021. — [arXiv:2106.08229](https://arxiv.org/abs/2106.08229)
+- **[SOTA]** Kemertas & Aumentado-Armstrong. *Towards Robust Bisimulation Metric Learning.* NeurIPS, 2021. — [arXiv:2110.14096](https://arxiv.org/abs/2110.14096)
+- **[SOTA]** Chen & Pan. *Learning Representations via a Robust Behavioral Metric for Deep Reinforcement Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2656)
+- **[Theory]** Castro, Kastner, Panangaden & Rowland. *A Kernel Perspective on Behavioural Metrics for Markov Decision Processes.* TMLR, 2023 — [arXiv:2310.19804](https://arxiv.org/abs/2310.19804)
+- **[Context]** Gelada, Kumar, Buckman, Nachum & Bellemare. *DeepMDP: Learning Continuous Latent Space Models for Representation Learning.* ICML, 2019. — [arXiv:1906.02736](https://arxiv.org/abs/1906.02736)
+- **[Benchmark]** Stone, Ramirez, Konolige & Jonschkowski. *The Distracting Control Suite — A Challenging Benchmark for Reinforcement Learning from Pixels.* 2021. — [arXiv:2101.02722](https://arxiv.org/abs/2101.02722)
+- **[Survey]** Le Lan, Bellemare & Castro. *Metrics and Continuity in Reinforcement Learning.* AAAI, 2021 — [DOI](https://doi.org/10.1609/aaai.v35i9.17005)
+- **[SOTA]** Aditya Mohan, Amy Zhang, Marius Lindauer. *Structure in Deep Reinforcement Learning: A Survey and Open Problems.* 2024. — [DOI](https://doi.org/10.1613/jair.1.15703)
+- **[SOTA]** Nicolò Botteghi, Mannes Poel, Christoph Brüne. *Unsupervised Representation Learning in Deep Reinforcement Learning: A Review.* 2025. — [DOI](https://doi.org/10.1109/mcs.2025.3534477)
 
 ## 10. Worked Example
 

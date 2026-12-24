@@ -4,10 +4,11 @@ title: "Model Collapse Thresholds Under Data Accumulation"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model Collapse Thresholds Under Data Accumulation
@@ -107,6 +108,8 @@ Four named obstructions.
 - **Accumulate-subsample under fixed budget** (Stanford / Kazdan et al. line) — the closest existing work to the threshold question. *(frontier — verify)*
 - **Multi-model ecosystems**: what happens when generation $t$ trains on the pooled output of $k$ different model families, which may de-correlate errors. Largely unstudied.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2025) on *Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)* ([DOI](https://doi.org/10.52202/085713-2732)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does bounded error under accumulation survive when the real-data fraction decays faster than $1/t$, at fixed compute?
@@ -119,16 +122,17 @@ Four named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024. (Earlier version: *The Curse of Recursion: Training on Generated Data Makes Models Forget*, arXiv:2305.17493.)
-- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024 — arXiv:2307.01850.
-- **[SOTA]** Gerstgrasser, Schaeffer, Dey, Rafailov, Sleight, Hughes, Korbak, Agrawal, Pai, Gromov, Roberts, Yang, Donoho, Koyejo. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024 — arXiv:2404.01413.
-- **[SOTA]** Dohmatob, Feng, Kempe. *Model Collapse Demystified: The Case of Regression.* NeurIPS 2024 — arXiv:2402.07712.
-- **[SOTA]** Dohmatob, Feng, Subramonian, Kempe. *Strong Model Collapse.* ICLR 2025 — arXiv:2410.04840.
-- **[Theory]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024 — arXiv:2310.00429.
-- **[Theory]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024 — arXiv:2407.09499.
-- **[Method]** Feng, Dohmatob, Yang, Charton, Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024 — arXiv:2406.07515.
-- **[Empirical]** Kazdan, Schaeffer, Dey, Gerstgrasser, Rafailov, Donoho, Koyejo. *Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World.* 2024 — arXiv:2410.16713.
-- **[Analysis]** Seddik, Chen, Hayou, Youssef, Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM 2024 — arXiv:2404.05090.
+- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024. (Earlier version: *The Curse of Recursion: Training on Generated Data Makes Models Forget*, [arXiv:2305.17493](https://arxiv.org/abs/2305.17493).)
+- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR 2024 — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850).
+- **[SOTA]** Gerstgrasser, Schaeffer, Dey, Rafailov, Sleight, Hughes, Korbak, Agrawal, Pai, Gromov, Roberts, Yang, Donoho, Koyejo. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM 2024 — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413).
+- **[SOTA]** Dohmatob, Feng, Kempe. *Model Collapse Demystified: The Case of Regression.* NeurIPS 2024 — [arXiv:2402.07712](https://arxiv.org/abs/2402.07712) — [DOI](https://doi.org/10.52202/079017-1490)
+- **[SOTA]** Dohmatob, Feng, Subramonian, Kempe. *Strong Model Collapse.* ICLR 2025 — [arXiv:2410.04840](https://arxiv.org/abs/2410.04840).
+- **[Theory]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR 2024 — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429).
+- **[Theory]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS 2024 — [arXiv:2407.09499](https://arxiv.org/abs/2407.09499) — [DOI](https://doi.org/10.52202/079017-3256)
+- **[Method]** Feng, Dohmatob, Yang, Charton, Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024 — [arXiv:2406.07515](https://arxiv.org/abs/2406.07515).
+- **[Empirical]** Kazdan, Schaeffer, Dey, Gerstgrasser, Rafailov, Donoho, Koyejo. *Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World.* 2024 — [arXiv:2410.16713](https://arxiv.org/abs/2410.16713).
+- **[Analysis]** Seddik, Chen, Hayou, Youssef, Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM 2024 — [arXiv:2404.05090](https://arxiv.org/abs/2404.05090).
+- **[SOTA]** Liwei Jiang, Yuanjun Chai, et al.. *Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond).* 2025. — [DOI](https://doi.org/10.52202/085713-2732)
 
 ## 10. Worked Example
 

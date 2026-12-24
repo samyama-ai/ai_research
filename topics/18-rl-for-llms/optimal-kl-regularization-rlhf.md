@@ -4,10 +4,11 @@ title: "Optimal KL Regularization Strength in RLHF"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal KL Regularization Strength in RLHF
@@ -92,6 +93,8 @@ Secondary, and independent: **confounded measurement**. Changing $\beta$ changes
 - **Divergence geometry.** $f$-divergence and forward-KL objectives to retain diversity (Wang et al. 2024; Go et al. 2023).
 - **Open recipes.** Tülu 3 (Lambert et al. 2024) and OpenRLHF publish full configs, making sweeps reproducible for the first time at 8B–70B.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $\kappa^\star$ (the KL budget maximizing *human-judged* quality) follow the RM-size scaling predicted by Gao et al. at 8B policy scale?
@@ -104,23 +107,25 @@ Secondary, and independent: **confounded measurement**. Changing $\beta$ changes
 
 ## 9. Key References
 
-- **[Foundational]** Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, Irving. *Fine-Tuning Language Models from Human Preferences.* 2019. — arXiv:1909.08593
-- **[Foundational]** Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei, Christiano. *Learning to Summarize with Human Feedback.* NeurIPS 2020. — arXiv:2009.01325
-- **[Foundational]** Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS 2022. — arXiv:2203.02155
-- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[SOTA]** Bai et al. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.* 2022. — arXiv:2204.05862
-- **[SOTA]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS 2023. — arXiv:2305.18290
-- **[Theory]** Azar, Guo, Piot, Munos, Rowland, Valko, Calandriello. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS 2024. — arXiv:2310.12036
+- **[Foundational]** Ziegler, Stiennon, Wu, Brown, Radford, Amodei, Christiano, Irving. *Fine-Tuning Language Models from Human Preferences.* 2019. — [arXiv:1909.08593](https://arxiv.org/abs/1909.08593)
+- **[Foundational]** Stiennon, Ouyang, Wu, Ziegler, Lowe, Voss, Radford, Amodei, Christiano. *Learning to Summarize with Human Feedback.* NeurIPS 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[Foundational]** Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[SOTA]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Bai et al. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.* 2022. — [arXiv:2204.05862](https://arxiv.org/abs/2204.05862)
+- **[SOTA]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[Theory]** Azar, Guo, Piot, Munos, Rowland, Valko, Calandriello. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
 - **[Theory]** Vieillard, Kozuno, Scherrer, Pietquin, Munos, Geist. *Leverage the Average: an Analysis of KL Regularization in Reinforcement Learning.* NeurIPS 2020.
-- **[Theory]** Korbak, Perez, Buckley. *RL with KL Penalties is Better Viewed as Bayesian Inference.* Findings of EMNLP 2022. — arXiv:2205.11275
-- **[Theory]** Xiong, Dong, Ye, Wang, Zhong, Jiang, Zhang. *Iterative Preference Learning from Human Feedback: Bridging Theory and Practice for RLHF under KL-Constraint.* ICML 2024. — arXiv:2312.11456
-- **[Theory]** Beirami, Agarwal, Berant, D'Amour, Eisenstein, Nagpal, Suresh. *Theoretical Guarantees on the Best-of-n Alignment Policy.* 2024. — arXiv:2401.01879
-- **[Empirical]** Coste, Anwar, Kirk, Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR 2024. — arXiv:2310.02743
-- **[Empirical]** Eisenstein et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM 2024. — arXiv:2312.09244
-- **[Empirical]** Kirk, Mediratta, Nalmpantis, Luketina, Hambro, Grefenstette, Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR 2024. — arXiv:2310.06452
-- **[Empirical]** Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[Frontier]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[Survey]** Kaufmann, Weng, Bengs, Hüllermeier. *A Survey of Reinforcement Learning from Human Feedback.* 2023. — arXiv:2312.14925
+- **[Theory]** Korbak, Perez, Buckley. *RL with KL Penalties is Better Viewed as Bayesian Inference.* Findings of EMNLP 2022. — [arXiv:2205.11275](https://arxiv.org/abs/2205.11275) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.77)
+- **[Theory]** Xiong, Dong, Ye, Wang, Zhong, Jiang, Zhang. *Iterative Preference Learning from Human Feedback: Bridging Theory and Practice for RLHF under KL-Constraint.* ICML 2024. — [arXiv:2312.11456](https://arxiv.org/abs/2312.11456)
+- **[Theory]** Beirami, Agarwal, Berant, D'Amour, Eisenstein, Nagpal, Suresh. *Theoretical Guarantees on the Best-of-n Alignment Policy.* 2024. — [arXiv:2401.01879](https://arxiv.org/abs/2401.01879)
+- **[Empirical]** Coste, Anwar, Kirk, Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR 2024. — [arXiv:2310.02743](https://arxiv.org/abs/2310.02743)
+- **[Empirical]** Eisenstein et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[Empirical]** Kirk, Mediratta, Nalmpantis, Luketina, Hambro, Grefenstette, Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Empirical]** Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[Frontier]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[Survey]** Kaufmann, Weng, Bengs, Hüllermeier. *A Survey of Reinforcement Learning from Human Feedback.* 2023. — [arXiv:2312.14925](https://arxiv.org/abs/2312.14925)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

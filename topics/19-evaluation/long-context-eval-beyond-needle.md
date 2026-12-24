@@ -4,10 +4,11 @@ title: "Evaluating Long-Context Models Beyond Needle Retrieval"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Evaluating Long-Context Models Beyond Needle Retrieval
@@ -115,17 +116,17 @@ If $\Delta \le 0.05$, the loss at $512\mathrm{K}$ is explained by distraction, n
 
 ## 9. Key References
 
-- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — arXiv:2502.05167
-- **[SOTA]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-context Language Models Effectively and Thoroughly.* ICLR, 2025. — arXiv:2410.02694
-- **[Benchmark]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — arXiv:2406.16264
-- **[Benchmark]** Yuri Kuratov, Aydar Bulatov, Petr Anokhin, Ivan Rodkin, Dmitry Sorokin, Artyom Sorokin, Mikhail Burtsev. *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.10149
-- **[Benchmark]** Philippe Laban, Alexander R. Fabbri, Caiming Xiong, Chien-Sheng Wu. *Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems.* EMNLP, 2024. — arXiv:2407.01370
-- **[Analysis]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Analysis]** Omer Goldman, Alon Jacovi, Aviv Slobodkin, Aviya Maimon, Ido Dagan, Reut Tsarfaty. *Is It Really Long Context if All You Need Is Retrieval? Towards Genuinely Difficult Long Context NLP.* EMNLP, 2024. — arXiv:2407.00402
-- **[SOTA]** Kiran Vodrahalli et al. *Michelangelo: Long Context Evaluations Beyond Haystacks via Latent Structure Queries.* Google DeepMind, 2024. — arXiv:2409.12640
-- **[Survey]** Yushi Bai, Xin Lv, Jiajie Zhang, Hongchang Lyu, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — arXiv:2308.14508
+- **[Foundational]** Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan A. Rossi, Seunghyun Yoon, Hinrich Schütze. *NoLiMa: Long-Context Evaluation Beyond Literal Matching.* ICML, 2025. — [arXiv:2502.05167](https://arxiv.org/abs/2502.05167)
+- **[SOTA]** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. *HELMET: How to Evaluate Long-context Language Models Effectively and Thoroughly.* ICLR, 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
+- **[Benchmark]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — [arXiv:2406.16264](https://arxiv.org/abs/2406.16264) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Benchmark]** Yuri Kuratov, Aydar Bulatov, Petr Anokhin, Ivan Rodkin, Dmitry Sorokin, Artyom Sorokin, Mikhail Burtsev. *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.10149](https://arxiv.org/abs/2406.10149) — [DOI](https://doi.org/10.52202/079017-3381)
+- **[Benchmark]** Philippe Laban, Alexander R. Fabbri, Caiming Xiong, Chien-Sheng Wu. *Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems.* EMNLP, 2024. — [arXiv:2407.01370](https://arxiv.org/abs/2407.01370) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.552)
+- **[Analysis]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Analysis]** Omer Goldman, Alon Jacovi, Aviv Slobodkin, Aviya Maimon, Ido Dagan, Reut Tsarfaty. *Is It Really Long Context if All You Need Is Retrieval? Towards Genuinely Difficult Long Context NLP.* EMNLP, 2024. — [arXiv:2407.00402](https://arxiv.org/abs/2407.00402) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.924)
+- **[SOTA]** Kiran Vodrahalli et al. *Michelangelo: Long Context Evaluations Beyond Haystacks via Latent Structure Queries.* Google DeepMind, 2024. — [arXiv:2409.12640](https://arxiv.org/abs/2409.12640)
+- **[Survey]** Yushi Bai, Xin Lv, Jiajie Zhang, Hongchang Lyu, et al. *LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding.* ACL, 2024. — [arXiv:2308.14508](https://arxiv.org/abs/2308.14508)
 
 ## 10. Worked Example
 

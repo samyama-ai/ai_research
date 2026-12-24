@@ -4,10 +4,11 @@ title: "Atomic Claim Decomposition Is Not Unique"
 topic: 21-factuality
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Atomic Claim Decomposition Is Not Unique
@@ -119,14 +120,14 @@ And the evaluation does not measure what it names: "factual precision" names a p
 
 ## 9. Key References
 
-- **[Foundational]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — arXiv:2305.14251
-- **[Foundational]** Eunsol Choi, Jennimaria Palomaki, Matthew Lamm, Tom Kwiatkowski, Dipanjan Das, Michael Collins. *Decontextualization: Making Sentences Stand-Alone.* TACL, 2021.
-- **[SOTA]** Jerry Wei, Chengrun Yang, Xinying Song, Yifeng Lu, Nathan Hu, Dustin Tran, Daiyi Peng, Ruibo Liu, Da Huang, Cosmo Du, Quoc V. Le. *Long-form Factuality in Large Language Models.* 2024. — arXiv:2403.18802
-- **[SOTA]** Yixiao Song, Yekyung Kim, Mohit Iyyer. *VeriScore: Evaluating the Factuality of Verifiable Claims in Long-Form Text Generation.* 2024. — arXiv:2406.19276
-- **[SOTA]** Dasha Metropolitansky, Jonathan Larson. *Towards Effective Extraction and Evaluation of Factual Claims.* Microsoft Research, 2025.
-- **[Analysis]** Miriam Wanner, Seth Ebner, Zhengping Jiang, Mark Dredze, Benjamin Van Durme. *A Closer Look at Claim Decomposition.* \*SEM 2024.
-- **[Analysis]** Anisha Gunjal, Greg Durrett. *Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification.* EMNLP Findings 2024.
-- **[Related]** Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun Tejasvi Chaganty, Yicheng Fan, Vincent Zhao, Ni Lao, Hongrae Lee, Da-Cheng Juan, Kelvin Guu. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL 2023.
+- **[Foundational]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Foundational]** Eunsol Choi, Jennimaria Palomaki, Matthew Lamm, Tom Kwiatkowski, Dipanjan Das, Michael Collins. *Decontextualization: Making Sentences Stand-Alone.* TACL, 2021 — [DOI](https://doi.org/10.1162/tacl_a_00377)
+- **[SOTA]** Jerry Wei, Chengrun Yang, Xinying Song, Yifeng Lu, Nathan Hu, Dustin Tran, Daiyi Peng, Ruibo Liu, Da Huang, Cosmo Du, Quoc V. Le. *Long-form Factuality in Large Language Models.* 2024. — [arXiv:2403.18802](https://arxiv.org/abs/2403.18802) — [DOI](https://doi.org/10.52202/079017-2567)
+- **[SOTA]** Yixiao Song, Yekyung Kim, Mohit Iyyer. *VeriScore: Evaluating the Factuality of Verifiable Claims in Long-Form Text Generation.* 2024. — [arXiv:2406.19276](https://arxiv.org/abs/2406.19276) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.552)
+- **[SOTA]** Dasha Metropolitansky, Jonathan Larson. *Towards Effective Extraction and Evaluation of Factual Claims.* Microsoft Research, 2025 — [DOI](https://doi.org/10.18653/v1/2025.acl-long.348)
+- **[Analysis]** Miriam Wanner, Seth Ebner, Zhengping Jiang, Mark Dredze, Benjamin Van Durme. *A Closer Look at Claim Decomposition.* \*SEM 2024 — [DOI](https://doi.org/10.18653/v1/2024.starsem-1.13)
+- **[Analysis]** Anisha Gunjal, Greg Durrett. *Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification.* EMNLP Findings 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.215)
+- **[Related]** Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun Tejasvi Chaganty, Yicheng Fan, Vincent Zhao, Ni Lao, Hongrae Lee, Da-Cheng Juan, Kelvin Guu. *RARR: Researching and Revising What Language Models Say, Using Language Models.* ACL 2023 — [arXiv:2210.08726](https://arxiv.org/abs/2210.08726)
 
 ## 10. Worked Example
 

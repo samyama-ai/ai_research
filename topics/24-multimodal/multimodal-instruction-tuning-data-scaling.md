@@ -4,10 +4,11 @@ title: "Instruction-Tuning Data Scaling for Multimodal Models"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Instruction-Tuning Data Scaling for Multimodal Models
@@ -96,6 +97,8 @@ Third: cost is asymmetric against the informative design. A single 7B run on 665
 - **Contamination-resistant evaluation**: MMStar-style vision-necessity filtering, and dynamic/held-out benchmark construction, is the prerequisite work for making $E(n)$ meaningful.
 - **Extending data-mixing laws to SFT** — predicting post-SFT benchmark accuracy from $\pi$ using small proxy models. *(frontier — verify)*; published mixing laws still target pretraining loss.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The $n$-sweep with a blind control.**
@@ -106,19 +109,20 @@ Third: cost is asymmetric against the informative design. A single 7B run on 665
 
 ## 9. Key References
 
-- **[Foundational]** Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee. *Visual Instruction Tuning.* NeurIPS 2023. — arXiv:2304.08485
-- **[Foundational]** Haotian Liu, Chunyuan Li, Yuheng Li, Yong Jae Lee. *Improved Baselines with Visual Instruction Tuning.* CVPR 2024. — arXiv:2310.03744
-- **[SOTA]** Shengbang Tong et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS 2024. — arXiv:2406.16860
-- **[SOTA]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What matters when building vision-language models?* NeurIPS 2024. — arXiv:2405.02246
-- **[SOTA]** Siddharth Karamcheti et al. *Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models.* ICML 2024. — arXiv:2402.07865
-- **[Method]** Wenliang Dai et al. *InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning.* NeurIPS 2023. — arXiv:2305.06500
-- **[Evaluation]** Lin Chen et al. *Are We on the Right Way for Evaluating Large Vision-Language Models?* NeurIPS 2024 Datasets & Benchmarks (MMStar). — arXiv:2403.20330
-- **[Evaluation]** Yifan Li et al. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP 2023 (POPE). — arXiv:2305.10355
-- **[Theory]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Theory]** Jiasheng Ye et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — arXiv:2403.16952
-- **[Selection]** Jaewoo Lee et al. *Concept-skill Transferability-based Data Selection for Large Vision-Language Models.* EMNLP 2024 (COINCIDE). — arXiv:2406.10995
-- **[Related]** Chunting Zhou et al. *LIMA: Less Is More for Alignment.* NeurIPS 2023. — arXiv:2305.11206
-- **[Survey]** Brandon McKinzie et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV 2024. — arXiv:2403.09611
+- **[Foundational]** Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee. *Visual Instruction Tuning.* NeurIPS 2023. — [arXiv:2304.08485](https://arxiv.org/abs/2304.08485)
+- **[Foundational]** Haotian Liu, Chunyuan Li, Yuheng Li, Yong Jae Lee. *Improved Baselines with Visual Instruction Tuning.* CVPR 2024. — [arXiv:2310.03744](https://arxiv.org/abs/2310.03744) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02484)
+- **[SOTA]** Shengbang Tong et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS 2024. — [arXiv:2406.16860](https://arxiv.org/abs/2406.16860) — [DOI](https://doi.org/10.52202/079017-2771)
+- **[SOTA]** Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh. *What matters when building vision-language models?* NeurIPS 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
+- **[SOTA]** Siddharth Karamcheti et al. *Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models.* ICML 2024. — [arXiv:2402.07865](https://arxiv.org/abs/2402.07865)
+- **[Method]** Wenliang Dai et al. *InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning.* NeurIPS 2023. — [arXiv:2305.06500](https://arxiv.org/abs/2305.06500)
+- **[Evaluation]** Lin Chen et al. *Are We on the Right Way for Evaluating Large Vision-Language Models?* NeurIPS 2024 Datasets & Benchmarks (MMStar). — [arXiv:2403.20330](https://arxiv.org/abs/2403.20330) — [DOI](https://doi.org/10.52202/079017-0850)
+- **[Evaluation]** Yifan Li et al. *Evaluating Object Hallucination in Large Vision-Language Models.* EMNLP 2023 (POPE). — [arXiv:2305.10355](https://arxiv.org/abs/2305.10355) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.20)
+- **[Theory]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Theory]** Jiasheng Ye et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[Selection]** Jaewoo Lee et al. *Concept-skill Transferability-based Data Selection for Large Vision-Language Models.* EMNLP 2024 (COINCIDE). — [arXiv:2406.10995](https://arxiv.org/abs/2406.10995) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.291)
+- **[Related]** Chunting Zhou et al. *LIMA: Less Is More for Alignment.* NeurIPS 2023. — [arXiv:2305.11206](https://arxiv.org/abs/2305.11206) — [DOI](https://doi.org/10.52202/075280-2400)
+- **[Survey]** Brandon McKinzie et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV 2024. — [arXiv:2403.09611](https://arxiv.org/abs/2403.09611)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

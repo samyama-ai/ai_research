@@ -4,10 +4,11 @@ title: "Long-Context In-Context Learning Versus Finetuning Crossover"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context In-Context Learning Versus Finetuning Crossover
@@ -90,6 +91,8 @@ Secondary: (a) the finetuning arm is a *tuned* estimator and the ICL arm is not,
 - **Contamination-controlled long-context evaluation.** RULER-style synthetic and freshly-collected suites replacing public classification sets. *(frontier — verify.)*
 - **Serving-side work** (paged attention, cross-request prefix caching) that moves $Q^\*$ without touching accuracy — and therefore changes the practical answer while the scientific one stays open.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dong et al. (2024) on *A Survey on In-context Learning* ([DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One open model with genuinely verified long context — e.g. a Llama-3.1-70B-class or Qwen-2.5-72B-class base — at 128K context, on five tasks spanning the axes that matter: extreme-label classification (Banking-77, 77 labels), low-resource MT (Bengali→English, FLORES), math reasoning (MATH, held-out split), a structured-output agentic task, and one freshly-collected uncontaminated task.
@@ -103,16 +106,18 @@ Secondary: (a) the finetuning arm is a *tuned* estimator and the ICL arm is not,
 
 ## 9. Key References
 
-- **[SOTA]** Rishabh Agarwal, Avi Singh, Lei M. Zhang, Bernd Bohnet, et al. *Many-Shot In-Context Learning.* NeurIPS 2024. — arXiv:2404.11018
-- **[SOTA]** Amanda Bertsch, Maor Ivgi, Uri Alon, Jonathan Berant, Matthew R. Gormley, Graham Neubig. *In-Context Learning with Long-Context Models: An In-Depth Exploration.* NAACL 2025. — arXiv:2405.00200
-- **[Foundational]** Haokun Liu, Derek Tam, Mohammed Muqeeth, Jay Mohta, Tenghao Huang, Mohit Bansal, Colin Raffel. *Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning.* NeurIPS 2022. — arXiv:2205.05638
-- **[Foundational]** Marius Mosbach, Tiago Pimentel, Shauli Ravfogel, Dietrich Klakow, Yanai Elazar. *Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation.* Findings of ACL 2023. — arXiv:2305.16938
-- **[SOTA]** Tianle Li, Ge Zhang, Quy Duc Do, Xiang Yue, Wenhu Chen. *Long-context LLMs Struggle with Long In-context Learning.* TMLR, 2024. — arXiv:2404.02060
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Foundational]** Sang Michael Xie, Aditi Raghunathan, Percy Liang, Tengyu Ma. *An Explanation of In-context Learning as Implicit Bayesian Inference.* ICLR 2022. — arXiv:2111.02080
-- **[Foundational]** Johannes von Oswald, Eyvind Niklasson, Ettore Randazzo, et al. *Transformers Learn In-Context by Gradient Descent.* ICML 2023. — arXiv:2212.07677
-- **[Foundational]** Yao Lu, Max Bartolo, Alastair Moore, Sebastian Riedel, Pontus Stenetorp. *Fantastically Ordered Prompts and Where to Find Them.* ACL 2022. — arXiv:2104.08786
-- **[Survey]** Jannik Kossen, Yarin Gal, Tom Rainforth. *In-Context Learning Learns Label Relationships but Is Not Conventional Learning.* ICLR 2024. — arXiv:2307.12375
+- **[SOTA]** Rishabh Agarwal, Avi Singh, Lei M. Zhang, Bernd Bohnet, et al. *Many-Shot In-Context Learning.* NeurIPS 2024. — [arXiv:2404.11018](https://arxiv.org/abs/2404.11018) — [DOI](https://doi.org/10.52202/079017-2447)
+- **[SOTA]** Amanda Bertsch, Maor Ivgi, Uri Alon, Jonathan Berant, Matthew R. Gormley, Graham Neubig. *In-Context Learning with Long-Context Models: An In-Depth Exploration.* NAACL 2025. — [arXiv:2405.00200](https://arxiv.org/abs/2405.00200)
+- **[Foundational]** Haokun Liu, Derek Tam, Mohammed Muqeeth, Jay Mohta, Tenghao Huang, Mohit Bansal, Colin Raffel. *Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning.* NeurIPS 2022. — [arXiv:2205.05638](https://arxiv.org/abs/2205.05638) — [DOI](https://doi.org/10.52202/068431-0142)
+- **[Foundational]** Marius Mosbach, Tiago Pimentel, Shauli Ravfogel, Dietrich Klakow, Yanai Elazar. *Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation.* Findings of ACL 2023. — [arXiv:2305.16938](https://arxiv.org/abs/2305.16938) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.779)
+- **[SOTA]** Tianle Li, Ge Zhang, Quy Duc Do, Xiang Yue, Wenhu Chen. *Long-context LLMs Struggle with Long In-context Learning.* TMLR, 2024. — [arXiv:2404.02060](https://arxiv.org/abs/2404.02060)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Foundational]** Sang Michael Xie, Aditi Raghunathan, Percy Liang, Tengyu Ma. *An Explanation of In-context Learning as Implicit Bayesian Inference.* ICLR 2022. — [arXiv:2111.02080](https://arxiv.org/abs/2111.02080)
+- **[Foundational]** Johannes von Oswald, Eyvind Niklasson, Ettore Randazzo, et al. *Transformers Learn In-Context by Gradient Descent.* ICML 2023. — [arXiv:2212.07677](https://arxiv.org/abs/2212.07677)
+- **[Foundational]** Yao Lu, Max Bartolo, Alastair Moore, Sebastian Riedel, Pontus Stenetorp. *Fantastically Ordered Prompts and Where to Find Them.* ACL 2022. — [arXiv:2104.08786](https://arxiv.org/abs/2104.08786) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.556)
+- **[Survey]** Jannik Kossen, Yarin Gal, Tom Rainforth. *In-Context Learning Learns Label Relationships but Is Not Conventional Learning.* ICLR 2024. — [arXiv:2307.12375](https://arxiv.org/abs/2307.12375)
+- **[SOTA]** Qingxiu Dong, Lei Li, et al.. *A Survey on In-context Learning.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

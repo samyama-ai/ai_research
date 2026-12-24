@@ -4,10 +4,11 @@ title: "Intermediate Layer Matching Layer Choice"
 topic: 29-distillation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Intermediate Layer Matching Layer Choice
@@ -97,6 +98,8 @@ Third: **the evaluation does not measure the named thing.** Papers claim "better
 - **LLM distillation.** For decoder-only students, the field has largely moved to sequence-level and on-policy objectives (GKD, Agarwal et al., ICLR 2024; MiniLLM, Gu et al., ICLR 2024) plus attention/value-relation matching (MiniLM, Wang et al., NeurIPS 2020), which sidesteps layer choice by matching only self-attention relations in *one* chosen layer — itself an unablated choice.
 - **Pruning-as-initialization.** Depth-pruned students (Sheared-LLaMA, Xia et al., ICLR 2024) induce a natural identity map from surviving layers, an implicit and untested answer to the problem.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sun et al. (2024) on *Logit Standardization in Knowledge Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.01489)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** BERT-base ($L_T=12$) $\to$ 6-layer student, distilled on the Wikipedia+BookCorpus general stage for a fixed 100k steps, then fine-tuned on MNLI, QQP, SST-2, QNLI (large GLUE tasks only — RTE/MRPC seed variance swamps the effect).
@@ -112,23 +115,24 @@ Budget: 924 distillation runs is the expensive part; reduce with a two-stage des
 
 ## 9. Key References
 
-- **[Foundational]** Romero, Ballas, Kahou, Chassang, Gatta, Bengio. *FitNets: Hints for Thin Deep Nets.* ICLR, 2015. — arXiv:1412.6550
-- **[Foundational]** Zagoruyko, Komodakis. *Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer.* ICLR, 2017. — arXiv:1612.03928
-- **[SOTA]** Tian, Krishnan, Isola. *Contrastive Representation Distillation.* ICLR, 2020. — arXiv:1910.10699
-- **[SOTA]** Chen, Liu, Zhao, Jia. *Distilling Knowledge via Knowledge Review.* CVPR, 2021. — arXiv:2104.09044
+- **[Foundational]** Romero, Ballas, Kahou, Chassang, Gatta, Bengio. *FitNets: Hints for Thin Deep Nets.* ICLR, 2015. — [arXiv:1412.6550](https://arxiv.org/abs/1412.6550)
+- **[Foundational]** Zagoruyko, Komodakis. *Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer.* ICLR, 2017. — [arXiv:1612.03928](https://arxiv.org/abs/1612.03928)
+- **[SOTA]** Tian, Krishnan, Isola. *Contrastive Representation Distillation.* ICLR, 2020. — [arXiv:1910.10699](https://arxiv.org/abs/1910.10699)
+- **[SOTA]** Chen, Liu, Zhao, Jia. *Distilling Knowledge via Knowledge Review.* CVPR, 2021. — [arXiv:2104.09044](https://arxiv.org/abs/2104.09044) — [DOI](https://doi.org/10.1109/cvpr46437.2021.00497)
 - **[SOTA]** Chen, Mei, Zhang, Wang, Feng, Chen. *Cross-Layer Distillation with Semantic Calibration (SemCKD).* AAAI, 2021.
-- **[SOTA]** Beyer, Zhai, Royer, Markeeva, Anil, Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[Method]** Sun, Cheng, Gan, Liu. *Patient Knowledge Distillation for BERT Model Compression.* EMNLP, 2019. — arXiv:1908.09355
-- **[Method]** Jiao, Yin, Shang, Jiang, Chen, Li, Wang, Liu. *TinyBERT: Distilling BERT for Natural Language Understanding.* Findings of EMNLP, 2020. — arXiv:1909.10351
-- **[Method]** Passban, Wu, Rezagholizadeh, Liu. *ALP-KD: Attention-Based Layer Projection for Knowledge Distillation.* AAAI, 2021.
-- **[Method]** Jang, Lee, Hwang, Shin. *Learning What and Where to Transfer.* ICML, 2019. — arXiv:1905.05901
-- **[Method]** Heo, Kim, Yun, Park, Kwak, Choi. *A Comprehensive Overhaul of Feature Distillation.* ICCV, 2019. — arXiv:1904.01866
-- **[Analysis]** Kornblith, Norouzi, Lee, Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — arXiv:1905.00414
-- **[Analysis]** Nguyen, Raghu, Kornblith. *Do Wide and Deep Networks Learn the Same Things?* ICLR, 2021. — arXiv:2010.15327
-- **[Analysis]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Analysis]** Mirzadeh, Farajtabar, Li, Levine, Matsukawa, Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — arXiv:1902.03393
-- **[Analysis]** Bansal, Nakkiran, Barak. *Revisiting Model Stitching to Compare Neural Representations.* NeurIPS, 2021. — arXiv:2106.07682
-- **[Survey]** Gou, Yu, Maybank, Tao. *Knowledge Distillation: A Survey.* IJCV, 2021. — arXiv:2006.05525
+- **[SOTA]** Beyer, Zhai, Royer, Markeeva, Anil, Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[Method]** Sun, Cheng, Gan, Liu. *Patient Knowledge Distillation for BERT Model Compression.* EMNLP, 2019. — [arXiv:1908.09355](https://arxiv.org/abs/1908.09355) — [DOI](https://doi.org/10.18653/v1/d19-1441)
+- **[Method]** Jiao, Yin, Shang, Jiang, Chen, Li, Wang, Liu. *TinyBERT: Distilling BERT for Natural Language Understanding.* Findings of EMNLP, 2020. — [arXiv:1909.10351](https://arxiv.org/abs/1909.10351) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.372)
+- **[Method]** Passban, Wu, Rezagholizadeh, Liu. *ALP-KD: Attention-Based Layer Projection for Knowledge Distillation.* AAAI, 2021 — [DOI](https://doi.org/10.1609/aaai.v35i15.17610)
+- **[Method]** Jang, Lee, Hwang, Shin. *Learning What and Where to Transfer.* ICML, 2019. — [arXiv:1905.05901](https://arxiv.org/abs/1905.05901)
+- **[Method]** Heo, Kim, Yun, Park, Kwak, Choi. *A Comprehensive Overhaul of Feature Distillation.* ICCV, 2019. — [arXiv:1904.01866](https://arxiv.org/abs/1904.01866) — [DOI](https://doi.org/10.1109/iccv.2019.00201)
+- **[Analysis]** Kornblith, Norouzi, Lee, Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — [arXiv:1905.00414](https://arxiv.org/abs/1905.00414)
+- **[Analysis]** Nguyen, Raghu, Kornblith. *Do Wide and Deep Networks Learn the Same Things?* ICLR, 2021. — [arXiv:2010.15327](https://arxiv.org/abs/2010.15327)
+- **[Analysis]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Analysis]** Mirzadeh, Farajtabar, Li, Levine, Matsukawa, Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — [arXiv:1902.03393](https://arxiv.org/abs/1902.03393) — [DOI](https://doi.org/10.1609/aaai.v34i04.5963)
+- **[Analysis]** Bansal, Nakkiran, Barak. *Revisiting Model Stitching to Compare Neural Representations.* NeurIPS, 2021. — [arXiv:2106.07682](https://arxiv.org/abs/2106.07682)
+- **[Survey]** Gou, Yu, Maybank, Tao. *Knowledge Distillation: A Survey.* IJCV, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
+- **[SOTA]** Shangquan Sun, Wenqi Ren, et al.. *Logit Standardization in Knowledge Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.01489)
 
 ## 10. Worked Example
 

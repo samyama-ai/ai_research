@@ -4,10 +4,11 @@ title: "Canonicality Bias in Subword Language Models"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Canonicality Bias in Subword Language Models
@@ -115,16 +116,16 @@ the fraction of the true gap the standard estimator fails to recover, reported p
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — arXiv:1804.10959
-- **[Foundational]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL, 2020. — arXiv:1910.13267
-- **[Foundational]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP, 2021.
-- **[SOTA]** Nadezhda Chirkova, Germán Kruszewski, Jos Rozen, Marc Dymetman. *Should you marginalize over possible tokenizations?* ACL (short), 2023.
-- **[SOTA]** Buu Phan, Marton Havasi, Matthew Muckley, Karen Ullrich. *Understanding and Mitigating Tokenization Bias in Language Models.* NeurIPS, 2024.
-- **[SOTA]** Tim Vieira, Ben LeBrun, Mario Giulianelli, Juan Luis Gastaldi, Brian DuSell, John Terilla, Timothy J. O'Donnell, Ryan Cotterell. *From Language Models over Tokens to Language Models over Characters.* 2024.
-- **[Theory]** Juan Luis Gastaldi, John Terilla, Luca Malagutti, Brian DuSell, Tim Vieira, Ryan Cotterell. *The Foundations of Tokenization: Statistical and Computational Concerns.* 2024.
-- **[Empirical]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020.
-- **[Empirical]** Valentin Hofmann, Hinrich Schütze, Janet B. Pierrehumbert. *An Embarrassingly Simple Method to Mitigate Undesirable Properties of Pretrained Language Model Tokenizers.* ACL, 2022.
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL, 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Ivan Provilkov, Dmitrii Emelianenko, Elena Voita. *BPE-Dropout: Simple and Effective Subword Regularization.* ACL, 2020. — [arXiv:1910.13267](https://arxiv.org/abs/1910.13267) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.170)
+- **[Foundational]** Kris Cao, Laura Rimell. *You should evaluate your language model on marginal likelihood over tokenisations.* EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.161)
+- **[SOTA]** Nadezhda Chirkova, Germán Kruszewski, Jos Rozen, Marc Dymetman. *Should you marginalize over possible tokenizations?* ACL (short), 2023 — [DOI](https://doi.org/10.18653/v1/2023.acl-short.1)
+- **[SOTA]** Buu Phan, Marton Havasi, Matthew Muckley, Karen Ullrich. *Understanding and Mitigating Tokenization Bias in Language Models.* NeurIPS, 2024 — [arXiv:2406.16829](https://arxiv.org/abs/2406.16829)
+- **[SOTA]** Tim Vieira, Ben LeBrun, Mario Giulianelli, Juan Luis Gastaldi, Brian DuSell, John Terilla, Timothy J. O'Donnell, Ryan Cotterell. *From Language Models over Tokens to Language Models over Characters.* 2024 — [arXiv:2412.03719](https://arxiv.org/abs/2412.03719)
+- **[Theory]** Juan Luis Gastaldi, John Terilla, Luca Malagutti, Brian DuSell, Tim Vieira, Ryan Cotterell. *The Foundations of Tokenization: Statistical and Computational Concerns.* 2024 — [DOI](https://doi.org/10.3929/ethz-b-000709079)
+- **[Empirical]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[Empirical]** Valentin Hofmann, Hinrich Schütze, Janet B. Pierrehumbert. *An Embarrassingly Simple Method to Mitigate Undesirable Properties of Pretrained Language Model Tokenizers.* ACL, 2022 — [DOI](https://doi.org/10.18653/v1/2022.acl-short.43)
 
 ## 10. Worked Example
 

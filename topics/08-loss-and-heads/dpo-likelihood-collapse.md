@@ -4,10 +4,11 @@ title: "DPO Objective Degeneracy and Likelihood Collapse"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # DPO Objective Degeneracy and Likelihood Collapse
@@ -81,6 +82,8 @@ $$m_\theta(x,y_w,y_l) \;=\; \beta\Big(\underbrace{\log\tfrac{\pi_\theta(y_w|x)}{
 - **On-policy replacement.** Tajwar et al. (ICML 2024) and the online-DPO/iterative-DPO line: sampling $y_l$ from $\pi_\theta$ makes the negative gradient act on mass the model actually holds, which empirically shrinks displacement. Whether it removes the degeneracy or just moves it is unsettled.
 - **Return to PPO-style RLHF** for the highest-stakes runs (Xu et al., ICML 2024), on the grounds that an explicit KL penalty on sampled text constrains $\mathcal{O}$ and the offline objective does not. *(frontier — verify)* Several frontier labs report internal preference stacks that keep an explicit SFT/NLL term throughout; this is stated in blog posts, not ablated in papers.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meng et al. (2024) on *SimPO: Simple Preference Optimization with a Reference-Free Reward* ([DOI](https://doi.org/10.52202/079017-3946)).
+
 ## 8. Concrete Next Experiment
 
 **Matched-margin causal test of the likelihood term.**
@@ -92,18 +95,19 @@ $$m_\theta(x,y_w,y_l) \;=\; \beta\Big(\underbrace{\log\tfrac{\pi_\theta(y_w|x)}{
 
 ## 9. Key References
 
-- **[Foundational]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS 2023. — arXiv:2305.18290
-- **[Foundational]** Azar, Rowland, Piot, Guo, Calandriello, Valko, Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS 2024. — arXiv:2310.12036
-- **[SOTA]** Razin, Malladi, Bhaskar, Chen, Arora, Eisenstein. *Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization.* ICLR 2025.
-- **[SOTA]** Pang, Yuan, Cho, He, Sukhbaatar, Weston. *Iterative Reasoning Preference Optimization.* NeurIPS 2024.
-- **[SOTA]** Pal, Karkhanis, Dooley, Roberts, Naidu, White. *Smaug: Fixing Failure Modes of Preference Optimisation with DPO-Positive.* 2024.
-- **[Analysis]** Ren, Sutherland. *Learning Dynamics of LLM Finetuning.* ICLR 2025.
+- **[Foundational]** Rafailov, Sharma, Mitchell, Ermon, Manning, Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[Foundational]** Azar, Rowland, Piot, Guo, Calandriello, Valko, Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[SOTA]** Razin, Malladi, Bhaskar, Chen, Arora, Eisenstein. *Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization.* ICLR 2025 — [arXiv:2410.08847](https://arxiv.org/abs/2410.08847)
+- **[SOTA]** Pang, Yuan, Cho, He, Sukhbaatar, Weston. *Iterative Reasoning Preference Optimization.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3702)
+- **[SOTA]** Pal, Karkhanis, Dooley, Roberts, Naidu, White. *Smaug: Fixing Failure Modes of Preference Optimisation with DPO-Positive.* 2024 — [arXiv:2402.13228](https://arxiv.org/abs/2402.13228)
+- **[Analysis]** Ren, Sutherland. *Learning Dynamics of LLM Finetuning.* ICLR 2025 — [arXiv:2407.10490](https://arxiv.org/abs/2407.10490)
 - **[Analysis]** Rafailov, Hejna, Park, Finn. *From $r$ to $Q^*$: Your Language Model is Secretly a Q-Function.* COLM 2024.
-- **[Analysis]** Feng, Kong, Zhou, et al. *Towards Analyzing and Understanding the Limitations of DPO: A Theoretical Perspective.* 2024.
-- **[Comparison]** Xu, Fu, Gao, et al. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML 2024.
-- **[Alternative objectives]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS 2024. — arXiv:2405.14734
-- **[Alternative objectives]** Hong, Lee, Thorne. *ORPO: Monolithic Preference Optimization without Reference Model.* EMNLP 2024. — arXiv:2403.07691
-- **[Data]** Tajwar, Singh, Sharma, et al. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML 2024.
+- **[Analysis]** Feng, Kong, Zhou, et al. *Towards Analyzing and Understanding the Limitations of DPO: A Theoretical Perspective.* 2024 — [arXiv:2404.04626](https://arxiv.org/abs/2404.04626)
+- **[Comparison]** Xu, Fu, Gao, et al. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML 2024 — [arXiv:2404.10719](https://arxiv.org/abs/2404.10719)
+- **[Alternative objectives]** Meng, Xia, Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* NeurIPS 2024. — [arXiv:2405.14734](https://arxiv.org/abs/2405.14734)
+- **[Alternative objectives]** Hong, Lee, Thorne. *ORPO: Monolithic Preference Optimization without Reference Model.* EMNLP 2024. — [arXiv:2403.07691](https://arxiv.org/abs/2403.07691) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.626)
+- **[Data]** Tajwar, Singh, Sharma, et al. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML 2024 — [arXiv:2404.14367](https://arxiv.org/abs/2404.14367)
+- **[SOTA]** Yu Meng, Mengzhou Xia, Danqi Chen. *SimPO: Simple Preference Optimization with a Reference-Free Reward.* 2024. — [DOI](https://doi.org/10.52202/079017-3946)
 
 ## 10. Worked Example
 

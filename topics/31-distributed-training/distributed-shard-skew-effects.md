@@ -4,10 +4,11 @@ title: "Duplicate and Skew Effects of Distributed Data Sharding"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Duplicate and Skew Effects of Distributed Data Sharding
@@ -93,6 +94,8 @@ Second: **the effect is small per step and integrates over $10^5$ steps.** A per
 - **Curriculum-as-artifact.** Choi et al. (NeurIPS 2023) show ordering effects under dataset imbalance in multilingual learning — evidence that unintended order from shard layout is a live confound.
 - **Memorization auditing at the shard level** — attributing extractable strings back to shard and step. Pythia's public data order makes this feasible; it is largely unexploited.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B parameters, 100B tokens (Pythia-1.4B config, ~$10^{21}$ FLOPs/arm), $R = 64$ ranks, global batch 1024 sequences of 2048 tokens, identical seed, identical corpus (deduplicated Pile), identical optimizer and LR schedule. Four arms, ~2,000 A100-hours each.
@@ -114,19 +117,21 @@ Secondary readout: whether arm C's degradation is predicted by $\overline{\kappa
 
 ## 9. Key References
 
-- **[Foundational]** Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — arXiv:2107.06499
-- **[Foundational]** Hernandez, Brown, Conerly, DasSarma, Drain, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* Anthropic, 2022. — arXiv:2205.10487
-- **[SOTA]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[SOTA]** Xie, Pham, Dong, Du, Liu, Lu, Liang, Le, Ma, Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
-- **[SOTA]** Biderman, Schoelkopf, Anthony, Bradley, O'Brien, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — arXiv:2304.01373
-- **[Theory]** Mishchenko, Khaled, Richtárik. *Random Reshuffling: Simple Analysis with Vast Improvements.* NeurIPS 2020.
-- **[Theory]** Ahn, Yun, Sra. *SGD with Shuffling: Optimal Rates without Component Convexity and Large Epoch Requirements.* NeurIPS 2020.
-- **[Theory]** Yun, Rajput, Sra. *Minibatch vs Local SGD with Shuffling: Tight Convergence Bounds and Beyond.* ICLR 2022.
-- **[Systems]** Narayanan, Shoeybi, Casper, LeGresley, Patwary, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC 2021. — arXiv:2104.04473
-- **[Systems]** Rajbhandari, Rasley, Ruwase, He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — arXiv:1910.02054
-- **[Empirical]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — arXiv:2202.07646
-- **[Survey]** Elazar, Bhagia, Magnusson, Ravichander, Schwenk, et al. *What's In My Big Data?* ICLR 2024. — arXiv:2310.20707
-- **[Corpus]** Penedo, Malartic, Hesslow, Cojocaru, Cappelli, et al. *The RefinedWeb Dataset for Falcon LLM.* NeurIPS 2023 Datasets & Benchmarks. — arXiv:2306.01116
+- **[Foundational]** Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Foundational]** Hernandez, Brown, Conerly, DasSarma, Drain, et al. *Scaling Laws and Interpretability of Learning from Repeated Data.* Anthropic, 2022. — [arXiv:2205.10487](https://arxiv.org/abs/2205.10487)
+- **[SOTA]** Muennighoff, Rush, Barak, Le Scao, Piktus, Tazi, Pyysalo, Wolf, Raffel. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[SOTA]** Xie, Pham, Dong, Du, Liu, Lu, Liang, Le, Ma, Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Biderman, Schoelkopf, Anthony, Bradley, O'Brien, et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Theory]** Mishchenko, Khaled, Richtárik. *Random Reshuffling: Simple Analysis with Vast Improvements.* NeurIPS 2020 — [arXiv:2006.05988](https://arxiv.org/abs/2006.05988)
+- **[Theory]** Ahn, Yun, Sra. *SGD with Shuffling: Optimal Rates without Component Convexity and Large Epoch Requirements.* NeurIPS 2020 — [arXiv:2006.06946](https://arxiv.org/abs/2006.06946)
+- **[Theory]** Yun, Rajput, Sra. *Minibatch vs Local SGD with Shuffling: Tight Convergence Bounds and Beyond.* ICLR 2022 — [arXiv:2110.10342](https://arxiv.org/abs/2110.10342)
+- **[Systems]** Narayanan, Shoeybi, Casper, LeGresley, Patwary, et al. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM.* SC 2021. — [arXiv:2104.04473](https://arxiv.org/abs/2104.04473) — [DOI](https://doi.org/10.1145/3458817.3476209)
+- **[Systems]** Rajbhandari, Rasley, Ruwase, He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[Empirical]** Carlini, Ippolito, Jagielski, Lee, Tramèr, Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Survey]** Elazar, Bhagia, Magnusson, Ravichander, Schwenk, et al. *What's In My Big Data?* ICLR 2024. — [arXiv:2310.20707](https://arxiv.org/abs/2310.20707)
+- **[Corpus]** Penedo, Malartic, Hesslow, Cojocaru, Cappelli, et al. *The RefinedWeb Dataset for Falcon LLM.* NeurIPS 2023 Datasets & Benchmarks. — [arXiv:2306.01116](https://arxiv.org/abs/2306.01116)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

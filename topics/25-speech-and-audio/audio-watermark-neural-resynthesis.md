@@ -4,10 +4,11 @@ title: "Audio Watermark Robustness Under Neural Re-Synthesis"
 topic: 25-speech-and-audio
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Audio Watermark Robustness Under Neural Re-Synthesis
@@ -119,17 +120,17 @@ Secondary quantity, needed for the theory variant: the per-frame HuBERT unit fli
 
 ## 9. Key References
 
-- **[Foundational]** Défossez, A., Copet, J., Synnaeve, G., Adi, Y. *High Fidelity Neural Audio Compression.* TMLR, 2023. — arXiv:2210.13438
-- **[Foundational]** Polyak, A., Adi, Y., Copet, J., Kharitonov, E., Lakhotia, K., Hsu, W.-N., Mohamed, A., Dupoux, E. *Speech Resynthesis from Discrete Disentangled Self-Supervised Representations.* Interspeech, 2021. — arXiv:2104.00355
-- **[SOTA]** San Roman, R., Fernandez, P., Elsahar, H., Défossez, A., Furon, T., Tran, T. *Proactive Detection of Voice Cloning with Localized Watermarking.* ICML, 2024. — arXiv:2401.17264
-- **[SOTA]** Chen, G., Wu, Y., Liu, S., Qin, T., Xia, Y., Wang, H. *WavMark: Watermarking for Audio Generation.* 2023. — arXiv:2308.12770
-- **[SOTA]** Liu, C., Zhang, J., Zhang, T., Yang, X., Zhang, W., Yu, N. *Detecting Voice Cloning Attacks via Timbre Watermarking.* NDSS, 2024.
-- **[SOTA]** Singh, M. K., Takahashi, N., Liao, W.-H., Mitsufuji, Y. *SilentCipher: Deep Audio Watermarking.* Interspeech, 2024.
-- **[Benchmark]** Liu, H., Guo, M., Jiang, Z., Wang, L., Gong, N. Z. *AudioMarkBench: Benchmarking Robustness of Audio Watermarking.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.06979
-- **[Theory, image domain]** Zhao, X., Zhang, K., Su, Z., Vasan, S., Grishchenko, I., Kruegel, C., Vigna, G., Wang, Y.-X., Li, L. *Invisible Image Watermarks Are Provably Removable Using Generative AI.* NeurIPS, 2024.
-- **[Theory, image domain]** Saberi, M., Sadasivan, V. S., Rezaei, K., Kumar, A., Chegini, A., Wang, W., Feizi, S. *Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks.* ICLR, 2024.
-- **[Related]** Kumar, R., Seetharaman, P., Luebs, A., Kumar, I., Kumar, K. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023.
-- **[Related]** Kong, J., Kim, J., Bae, J. *HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis.* NeurIPS, 2020.
+- **[Foundational]** Défossez, A., Copet, J., Synnaeve, G., Adi, Y. *High Fidelity Neural Audio Compression.* TMLR, 2023. — [arXiv:2210.13438](https://arxiv.org/abs/2210.13438)
+- **[Foundational]** Polyak, A., Adi, Y., Copet, J., Kharitonov, E., Lakhotia, K., Hsu, W.-N., Mohamed, A., Dupoux, E. *Speech Resynthesis from Discrete Disentangled Self-Supervised Representations.* Interspeech, 2021. — [arXiv:2104.00355](https://arxiv.org/abs/2104.00355)
+- **[SOTA]** San Roman, R., Fernandez, P., Elsahar, H., Défossez, A., Furon, T., Tran, T. *Proactive Detection of Voice Cloning with Localized Watermarking.* ICML, 2024. — [arXiv:2401.17264](https://arxiv.org/abs/2401.17264)
+- **[SOTA]** Chen, G., Wu, Y., Liu, S., Qin, T., Xia, Y., Wang, H. *WavMark: Watermarking for Audio Generation.* 2023. — [arXiv:2308.12770](https://arxiv.org/abs/2308.12770)
+- **[SOTA]** Liu, C., Zhang, J., Zhang, T., Yang, X., Zhang, W., Yu, N. *Detecting Voice Cloning Attacks via Timbre Watermarking.* NDSS, 2024 — [DOI](https://doi.org/10.14722/ndss.2024.24200)
+- **[SOTA]** Singh, M. K., Takahashi, N., Liao, W.-H., Mitsufuji, Y. *SilentCipher: Deep Audio Watermarking.* Interspeech, 2024 — [DOI](https://doi.org/10.21437/interspeech.2024-174)
+- **[Benchmark]** Liu, H., Guo, M., Jiang, Z., Wang, L., Gong, N. Z. *AudioMarkBench: Benchmarking Robustness of Audio Watermarking.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.06979](https://arxiv.org/abs/2406.06979) — [DOI](https://doi.org/10.52202/079017-1656)
+- **[Theory, image domain]** Zhao, X., Zhang, K., Su, Z., Vasan, S., Grishchenko, I., Kruegel, C., Vigna, G., Wang, Y.-X., Li, L. *Invisible Image Watermarks Are Provably Removable Using Generative AI.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-0276)
+- **[Theory, image domain]** Saberi, M., Sadasivan, V. S., Rezaei, K., Kumar, A., Chegini, A., Wang, W., Feizi, S. *Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks.* ICLR, 2024 — [arXiv:2310.00076](https://arxiv.org/abs/2310.00076)
+- **[Related]** Kumar, R., Seetharaman, P., Luebs, A., Kumar, I., Kumar, K. *High-Fidelity Audio Compression with Improved RVQGAN.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1214)
+- **[Related]** Kong, J., Kim, J., Bae, J. *HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis.* NeurIPS, 2020 — [arXiv:2010.05646](https://arxiv.org/abs/2010.05646)
 
 ## 10. Worked Example
 

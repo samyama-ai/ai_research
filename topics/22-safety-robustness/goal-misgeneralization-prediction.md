@@ -4,10 +4,11 @@ title: "Goal Misgeneralization Prediction Before Deployment"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Goal Misgeneralization Prediction Before Deployment
@@ -105,6 +106,8 @@ Compounding: $\mathrm{GM}$ is a *joint* condition on competence and misdirection
 - **Evaluation infrastructure**: UK AI Security Institute and METR-style pre-deployment evaluation, currently capability-focused rather than goal-identification-focused. *(frontier — verify.)*
 - **Distribution-shift theory**: continued work on when invariance-based objectives recover causal features, largely disjoint from the RL goal-misgeneralization literature. Bridging the two is the obvious unclaimed ground.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does *any* pre-deployment signal predict goal misgeneralization on environment families it was not fit on?
@@ -117,17 +120,19 @@ Compounding: $\mathrm{GM}$ is a *joint* condition on competence and misdirection
 
 ## 9. Key References
 
-- **[Foundational]** Langosco, Koch, Sharkey, Pfau, Krueger. *Goal Misgeneralization in Deep Reinforcement Learning.* ICML, 2022. — arXiv:2105.14111
-- **[Foundational]** Shah, Varma, Kumar, Phuong, Krakovna, Uesato, Kenton. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* 2022. — arXiv:2210.01790
-- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — arXiv:1906.01820
+- **[Foundational]** Langosco, Koch, Sharkey, Pfau, Krueger. *Goal Misgeneralization in Deep Reinforcement Learning.* ICML, 2022. — [arXiv:2105.14111](https://arxiv.org/abs/2105.14111)
+- **[Foundational]** Shah, Varma, Kumar, Phuong, Krakovna, Uesato, Kenton. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* 2022. — [arXiv:2210.01790](https://arxiv.org/abs/2210.01790)
+- **[Foundational]** Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — [arXiv:1906.01820](https://arxiv.org/abs/1906.01820)
 - **[Foundational]** Ng, Russell. *Algorithms for Inverse Reinforcement Learning.* ICML, 2000. — the non-identifiability result.
-- **[SOTA]** Marks, Treutlein, MacDiarmid, Hubinger et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — arXiv:2503.10965
-- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
-- **[SOTA]** Mini, Grietzer, Sharma, Meek, MacDiarmid, Turner. *Understanding and Controlling a Maze-Solving Policy Network.* 2023. — arXiv:2310.08043
-- **[SOTA]** Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — arXiv:2406.10162
-- **[Baseline]** Gulrajani, Lopez-Paz. *In Search of Lost Domain Generalization.* ICLR, 2021. — arXiv:2007.01434
-- **[Theory]** Rosenfeld, Ravikumar, Risteski. *The Risks of Invariant Risk Minimization.* ICLR, 2021. — arXiv:2010.05761
-- **[Survey]** Geirhos, Jacobsen, Michaelis, Zemel, Brendel, Bethge, Wichmann. *Shortcut Learning in Deep Neural Networks.* Nature Machine Intelligence 2:665–673, 2020. — arXiv:2004.07780
+- **[SOTA]** Marks, Treutlein, MacDiarmid, Hubinger et al. *Auditing Language Models for Hidden Objectives.* Anthropic, 2025. — [arXiv:2503.10965](https://arxiv.org/abs/2503.10965)
+- **[SOTA]** Hubinger et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Mini, Grietzer, Sharma, Meek, MacDiarmid, Turner. *Understanding and Controlling a Maze-Solving Policy Network.* 2023. — [arXiv:2310.08043](https://arxiv.org/abs/2310.08043)
+- **[SOTA]** Denison et al. *Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models.* 2024. — [arXiv:2406.10162](https://arxiv.org/abs/2406.10162)
+- **[Baseline]** Gulrajani, Lopez-Paz. *In Search of Lost Domain Generalization.* ICLR, 2021. — [arXiv:2007.01434](https://arxiv.org/abs/2007.01434)
+- **[Theory]** Rosenfeld, Ravikumar, Risteski. *The Risks of Invariant Risk Minimization.* ICLR, 2021. — [arXiv:2010.05761](https://arxiv.org/abs/2010.05761)
+- **[Survey]** Geirhos, Jacobsen, Michaelis, Zemel, Brendel, Bethge, Wichmann. *Shortcut Learning in Deep Neural Networks.* Nature Machine Intelligence 2:665–673, 2020. — [arXiv:2004.07780](https://arxiv.org/abs/2004.07780) — [DOI](https://doi.org/10.1038/s42256-020-00257-z)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

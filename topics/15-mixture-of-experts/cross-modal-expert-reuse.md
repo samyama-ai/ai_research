@@ -4,10 +4,11 @@ title: "Expert Reuse Across Modalities"
 topic: 15-mixture-of-experts
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expert Reuse Across Modalities
@@ -92,6 +93,8 @@ Three named obstructions.
 - **Interpretability of expert function** — probing experts as feature dictionaries rather than as routing targets; would supply the missing causal metric. Sparse-autoencoder-style analysis applied per-expert is the obvious method and, to our knowledge, unpublished for multimodal MoE *(frontier — verify)*.
 - **Modality-aware routing regularizers** — entropy, mutual-information (Mod-Squad lineage), and prior-matching losses that *target* a chosen reuse level rather than letting it emerge.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two pretraining runs, ~3B active / ~20B total parameters, $E = 32$ experts, $k = 2$, MoE every second FFN block, trained on 300B interleaved image–text tokens with a fixed 40% image / 60% text token ratio.
@@ -106,17 +109,18 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[SOTA]** Basil Mustafa, Carlos Riquelme, Joan Puigcerver, Rodolphe Jenatton, Neil Houlsby. *Multimodal Contrastive Learning with LIMoE: the Language-Image Mixture of Experts.* NeurIPS, 2022. — arXiv:2206.02770
-- **[SOTA]** Hangbo Bao, Wenhui Wang, Li Dong, Qiang Liu, Owais Khan Mohammed, Kriti Aggarwal, Subhojit Som, Songhao Piao, Furu Wei. *VLMo: Unified Vision-Language Pre-Training with Mixture-of-Modality-Experts.* NeurIPS, 2022. — arXiv:2111.02358
-- **[SOTA]** Aran Komatsuzaki, Joan Puigcerver, James Lee-Thorp, Carlos Riquelme Ruiz, Basil Mustafa, Joshua Ainslie, Yi Tay, Mostafa Dehghani, Neil Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — arXiv:2212.05055
-- **[Method]** Damai Dai, Chengqi Deng, Chenggang Zhao, R.X. Xu, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Method]** Zitian Chen, Yikang Shen, Mingyu Ding, Zhenfang Chen, Hengshuang Zhao, Erik Learned-Miller, Chuang Gan. *Mod-Squad: Designing Mixtures of Experts As Modular Multi-Task Learners.* CVPR, 2023. — arXiv:2212.08066
-- **[Method]** Jinguo Zhu, Xizhou Zhu, Wenhai Wang, Xiaohua Wang, Hongsheng Li, Xiaogang Wang, Jifeng Dai. *Uni-Perceiver-MoE: Learning Sparse Generalist Models with Conditional MoEs.* NeurIPS, 2022. — arXiv:2206.04674
-- **[Empirical]** Sheng Shen, Zhewei Yao, Chunyuan Li, Trevor Darrell, Kurt Keutzer, Yuxiong He. *Scaling Vision-Language Models with Sparse Mixture of Experts.* Findings of EMNLP, 2023. — arXiv:2303.07226
-- **[Empirical]** Bin Lin, Zhenyu Tang, Yang Ye, Jiaxi Cui, et al. *MoE-LLaVA: Mixture of Experts for Large Vision-Language Models.* 2024. — arXiv:2401.15947
-- **[Survey]** Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, William Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
+- **[Foundational]** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** William Fedus, Barret Zoph, Noam Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Basil Mustafa, Carlos Riquelme, Joan Puigcerver, Rodolphe Jenatton, Neil Houlsby. *Multimodal Contrastive Learning with LIMoE: the Language-Image Mixture of Experts.* NeurIPS, 2022. — [arXiv:2206.02770](https://arxiv.org/abs/2206.02770) — [DOI](https://doi.org/10.52202/068431-0695)
+- **[SOTA]** Hangbo Bao, Wenhui Wang, Li Dong, Qiang Liu, Owais Khan Mohammed, Kriti Aggarwal, Subhojit Som, Songhao Piao, Furu Wei. *VLMo: Unified Vision-Language Pre-Training with Mixture-of-Modality-Experts.* NeurIPS, 2022. — [arXiv:2111.02358](https://arxiv.org/abs/2111.02358) — [DOI](https://doi.org/10.52202/068431-2384)
+- **[SOTA]** Aran Komatsuzaki, Joan Puigcerver, James Lee-Thorp, Carlos Riquelme Ruiz, Basil Mustafa, Joshua Ainslie, Yi Tay, Mostafa Dehghani, Neil Houlsby. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints.* ICLR, 2023. — [arXiv:2212.05055](https://arxiv.org/abs/2212.05055)
+- **[Method]** Damai Dai, Chengqi Deng, Chenggang Zhao, R.X. Xu, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Method]** Zitian Chen, Yikang Shen, Mingyu Ding, Zhenfang Chen, Hengshuang Zhao, Erik Learned-Miller, Chuang Gan. *Mod-Squad: Designing Mixtures of Experts As Modular Multi-Task Learners.* CVPR, 2023. — [arXiv:2212.08066](https://arxiv.org/abs/2212.08066)
+- **[Method]** Jinguo Zhu, Xizhou Zhu, Wenhai Wang, Xiaohua Wang, Hongsheng Li, Xiaogang Wang, Jifeng Dai. *Uni-Perceiver-MoE: Learning Sparse Generalist Models with Conditional MoEs.* NeurIPS, 2022. — [arXiv:2206.04674](https://arxiv.org/abs/2206.04674) — [DOI](https://doi.org/10.52202/068431-0193)
+- **[Empirical]** Sheng Shen, Zhewei Yao, Chunyuan Li, Trevor Darrell, Kurt Keutzer, Yuxiong He. *Scaling Vision-Language Models with Sparse Mixture of Experts.* Findings of EMNLP, 2023. — [arXiv:2303.07226](https://arxiv.org/abs/2303.07226) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.758)
+- **[Empirical]** Bin Lin, Zhenyu Tang, Yang Ye, Jiaxi Cui, et al. *MoE-LLaVA: Mixture of Experts for Large Vision-Language Models.* 2024. — [arXiv:2401.15947](https://arxiv.org/abs/2401.15947) — [DOI](https://doi.org/10.1109/tmm.2026.3654458)
+- **[Survey]** Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, William Fedus. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
 
 ## 10. Worked Example
 

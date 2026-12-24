@@ -4,10 +4,11 @@ title: "Concept Erasure Under Adaptive Recovery"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Concept Erasure Under Adaptive Recovery
@@ -81,6 +82,8 @@ The specific obstruction is **absent ground truth combined with a supremum-value
 - **Erasure theory beyond linear readers** — EleutherAI (LEACE authors) and Ravfogel/Goldberg's group on guardedness classes.
 - **Diffusion:** attack–defense loop continues; each new erasure method is followed by an inversion attack within roughly a year.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any erasure method's recovery accuracy stay flat as the attacker's budget grows?
@@ -92,18 +95,20 @@ The specific obstruction is **absent ground truth combined with a supremum-value
 
 ## 9. Key References
 
-- **[Foundational]** Ravfogel, Elazar, Gonen, Twiton, Goldberg. *Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection.* ACL, 2020.
+- **[Foundational]** Ravfogel, Elazar, Gonen, Twiton, Goldberg. *Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.647)
 - **[Foundational]** Gonen, Goldberg. *Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings.* NAACL, 2019.
-- **[SOTA / theory]** Belrose, Schneider-Joseph, Ravfogel, Cotterell, Raff, Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS, 2023.
-- **[Theory, negative]** Ravfogel, Goldberg, Cotterell. *Log-linear Guardedness and its Implications.* ACL, 2023.
-- **[SOTA / diffusion]** Gandikota, Materzyńska, Fiotto-Kaufman, Bau. *Erasing Concepts from Diffusion Models.* ICCV, 2023.
-- **[Attack]** Pham, Marshall, Hegde, Cohen. *Circumventing Concept Erasure Methods for Text-to-Image Generative Models.* ICLR, 2024.
-- **[Attack]** Zhang et al. *To Generate or Not? Safety-Driven Unlearned Diffusion Models Are Still Easy to Generate Unsafe Images... For Now.* ECCV, 2024.
-- **[Benchmark]** Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning.* ICML, 2024.
-- **[Benchmark]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024.
-- **[Survey / evaluation]** Lynch, Guo, Ewart, Casper, Hadfield-Menell. *Eight Methods to Evaluate Robust Unlearning in LLMs.* 2024.
-- **[Attack]** Łucki, Wei, Huang, Henderson, Tramèr, Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024.
-- **[Attack]** Deeb, Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024.
+- **[SOTA / theory]** Belrose, Schneider-Joseph, Ravfogel, Cotterell, Raff, Biderman. *LEACE: Perfect Linear Concept Erasure in Closed Form.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-2884)
+- **[Theory, negative]** Ravfogel, Goldberg, Cotterell. *Log-linear Guardedness and its Implications.* ACL, 2023 — [DOI](https://doi.org/10.3929/ethz-b-000650664)
+- **[SOTA / diffusion]** Gandikota, Materzyńska, Fiotto-Kaufman, Bau. *Erasing Concepts from Diffusion Models.* ICCV, 2023 — [DOI](https://doi.org/10.1109/iccv51070.2023.00230)
+- **[Attack]** Pham, Marshall, Hegde, Cohen. *Circumventing Concept Erasure Methods for Text-to-Image Generative Models.* ICLR, 2024 — [arXiv:2308.01508](https://arxiv.org/abs/2308.01508)
+- **[Attack]** Zhang et al. *To Generate or Not? Safety-Driven Unlearned Diffusion Models Are Still Easy to Generate Unsafe Images... For Now.* ECCV, 2024 — [DOI](https://doi.org/10.1007/978-3-031-72998-0_22)
+- **[Benchmark]** Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning.* ICML, 2024 — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[Benchmark]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024 — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Survey / evaluation]** Lynch, Guo, Ewart, Casper, Hadfield-Menell. *Eight Methods to Evaluate Robust Unlearning in LLMs.* 2024 — [arXiv:2402.16835](https://arxiv.org/abs/2402.16835)
+- **[Attack]** Łucki, Wei, Huang, Henderson, Tramèr, Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024 — [DOI](https://doi.org/10.3929/ethz-b-000706957)
+- **[Attack]** Deeb, Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024 — [arXiv:2410.08827](https://arxiv.org/abs/2410.08827)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

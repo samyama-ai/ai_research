@@ -4,10 +4,11 @@ title: "Catastrophic Text Forgetting from Vision Instruction Tuning"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Text Forgetting from Vision Instruction Tuning
@@ -97,6 +98,8 @@ Third: **non-identifiability of the mechanism.** Weight drift, Fisher-weighted d
 - **Continual multimodal benchmarks.** CoIN (NeurIPS 2024 Datasets & Benchmarks) supplies a task-sequence protocol; it measures cross-task forgetting inside vision, and extending it to a text-retention axis is an open slot.
 - **Merging and task arithmetic** as a post-hoc repair: interpolate $\theta_1$ back toward $\theta_0$ and sweep the coefficient. Cheap, under-reported.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Xi et al. (2025) on *The rise and potential of large language model based agents: a survey* ([DOI](https://doi.org/10.1007/s11432-024-4222-0)).
+
 ## 8. Concrete Next Experiment
 
 **The 2×2 with a compute-matched control.**
@@ -115,19 +118,21 @@ Third: **non-identifiability of the mechanism.** Weight drift, Fisher-weighted d
 
 ## 9. Key References
 
-- **[Foundational]** Kirkpatrick, Pascanu, Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017.
-- **[Foundational]** McCloskey & Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989.
-- **[Foundational]** Alayrac, Donahue, Luc, et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS 2022. — arXiv:2204.14198
-- **[Foundational]** Liu, Li, Wu, Lee. *Visual Instruction Tuning.* NeurIPS 2023. — arXiv:2304.08485
-- **[SOTA]** Liu, Li, Li, Lee. *Improved Baselines with Visual Instruction Tuning* (LLaVA-1.5). CVPR 2024. — arXiv:2310.03744
-- **[SOTA]** Lin, Yin, Ping, et al. *VILA: On Pre-training for Visual Language Models.* CVPR 2024. — arXiv:2312.07533
-- **[SOTA]** Biderman, Ortiz, Portes, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024.
-- **[SOTA]** Zhang, Yao, Ye, et al. *Wings: Learning Multimodal LLMs without Text-only Forgetting.* NeurIPS 2024.
-- **[Empirical]** Zhai, Tong, Li, et al. *Investigating the Catastrophic Forgetting in Multimodal Large Language Models.* 2023. — arXiv:2309.10313
-- **[Empirical]** Luo, Yang, Meng, et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023.
-- **[Survey/Recipe]** Tong, Brown, Wu, et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS 2024. — arXiv:2406.16860
-- **[Survey/Recipe]** Laurençon, Tronchon, Cord, Sanh. *What matters when building vision-language models?* (Idefics2). NeurIPS 2024. — arXiv:2405.02246
+- **[Foundational]** Kirkpatrick, Pascanu, Rabinowitz, et al. *Overcoming catastrophic forgetting in neural networks.* PNAS 114(13), 2017 — [DOI](https://doi.org/10.1073/pnas.1611835114)
+- **[Foundational]** McCloskey & Cohen. *Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem.* Psychology of Learning and Motivation, 1989 — [DOI](https://doi.org/10.1016/s0079-7421(08)60536-8)
+- **[Foundational]** Alayrac, Donahue, Luc, et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[Foundational]** Liu, Li, Wu, Lee. *Visual Instruction Tuning.* NeurIPS 2023. — [arXiv:2304.08485](https://arxiv.org/abs/2304.08485)
+- **[SOTA]** Liu, Li, Li, Lee. *Improved Baselines with Visual Instruction Tuning* (LLaVA-1.5). CVPR 2024. — [arXiv:2310.03744](https://arxiv.org/abs/2310.03744) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02484)
+- **[SOTA]** Lin, Yin, Ping, et al. *VILA: On Pre-training for Visual Language Models.* CVPR 2024. — [arXiv:2312.07533](https://arxiv.org/abs/2312.07533) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02520)
+- **[SOTA]** Biderman, Ortiz, Portes, et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024 — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[SOTA]** Zhang, Yao, Ye, et al. *Wings: Learning Multimodal LLMs without Text-only Forgetting.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-1001)
+- **[Empirical]** Zhai, Tong, Li, et al. *Investigating the Catastrophic Forgetting in Multimodal Large Language Models.* 2023. — [arXiv:2309.10313](https://arxiv.org/abs/2309.10313)
+- **[Empirical]** Luo, Yang, Meng, et al. *An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning.* 2023 — [DOI](https://doi.org/10.1109/taslpro.2025.3606231)
+- **[Survey/Recipe]** Tong, Brown, Wu, et al. *Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs.* NeurIPS 2024. — [arXiv:2406.16860](https://arxiv.org/abs/2406.16860) — [DOI](https://doi.org/10.52202/079017-2771)
+- **[Survey/Recipe]** Laurençon, Tronchon, Cord, Sanh. *What matters when building vision-language models?* (Idefics2). NeurIPS 2024. — [arXiv:2405.02246](https://arxiv.org/abs/2405.02246) — [DOI](https://doi.org/10.52202/079017-2789)
 - **[Benchmark]** Chen, Zhu, Chen, et al. *CoIN: A Benchmark of Continual Instruction Tuning for Multimodal Large Language Models.* NeurIPS 2024 Datasets & Benchmarks.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiheng Xi, Wen-Xiang Chen, et al.. *The rise and potential of large language model based agents: a survey.* 2025. — [DOI](https://doi.org/10.1007/s11432-024-4222-0)
 
 ## 10. Worked Example
 

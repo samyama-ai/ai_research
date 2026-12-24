@@ -4,10 +4,11 @@ title: "Optimal Early Exit Threshold for Layer Skipping"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Early Exit Threshold for Layer Skipping
@@ -92,6 +93,8 @@ The constrained problem: $\min_\lambda \mathbb{E}[\tau]$ s.t. $R(\lambda) \le \d
 - **Depth-adaptive MoE hybrids** — treating layer skipping and expert routing as one budget-allocation problem. *(frontier — verify)*
 - **Serving-system integration.** Continuous batching stacks (vLLM/SGLang-lineage) make heterogeneous depth expensive; work on grouping tokens by predicted exit depth. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Geiping et al. (2025) on *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach* ([DOI](https://doi.org/10.52202/085713-1380)); and Qu et al. (2025) on *Mobile Edge Intelligence for Large Language Models: A Contemporary Survey* ([DOI](https://doi.org/10.1109/comst.2025.3527641)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a per-token adaptive threshold beat a tuned constant threshold at matched sequence-level risk?
@@ -110,19 +113,21 @@ All arms measured at **matched wall-clock speedup** (not matched layer count), a
 
 ## 9. Key References
 
-- **[Foundational]** Teerapittayanon, McDanel, Kung. *BranchyNet: Fast Inference via Early Exiting from Deep Neural Networks.* ICPR, 2016. — arXiv:1709.01686
-- **[Foundational]** Elbayad, Gu, Grave, Auli. *Depth-Adaptive Transformer.* ICLR, 2020. — arXiv:1910.10073
-- **[Foundational]** Schwartz, Stanovsky, Swayamdipta, Dodge, Smith. *The Right Tool for the Job: Matching Model and Instance Complexities.* ACL, 2020. — arXiv:2004.07453
-- **[SOTA]** Schuster, Fisch, Gupta, Dehghani, Bahri, Tran, Tay, Metzler. *Confident Adaptive Language Modeling.* NeurIPS, 2022. — arXiv:2207.07061
-- **[SOTA]** Elhoushi et al. *LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding.* ACL, 2024. — arXiv:2404.16710
-- **[SOTA]** Zhou, Xu, Ge, McAuley, Xu, Wei. *BERT Loses Patience: Fast and Robust Inference with Early Exit.* NeurIPS, 2020. — arXiv:2006.04152
-- Xin, Tang, Lee, Yu, Lin. *DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference.* ACL, 2020. — arXiv:2004.12993
-- Angelopoulos, Bates, Candès, Jordan, Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — arXiv:2110.01052
-- Bae, Ko, Song, Yun. *Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Synchronized Parallel Decoding.* EMNLP, 2023. — arXiv:2310.05424
-- Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — arXiv:2211.17192
-- Gromov, Tirumala, Shapourian, Glorioso, Roberts. *The Unreasonable Ineffectiveness of the Deeper Layers.* 2024. — arXiv:2403.17887
-- **[Survey]** Han, Huang, Song, Yang, Wang, Wang. *Dynamic Neural Networks: A Survey.* IEEE TPAMI, 2021. — arXiv:2102.04906
-- **[Survey]** Laskaridis, Kouris, Lane. *Adaptive Inference through Early-Exit Networks: Design, Challenges and Directions.* EMDL @ MobiSys, 2021.
+- **[Foundational]** Teerapittayanon, McDanel, Kung. *BranchyNet: Fast Inference via Early Exiting from Deep Neural Networks.* ICPR, 2016. — [arXiv:1709.01686](https://arxiv.org/abs/1709.01686)
+- **[Foundational]** Elbayad, Gu, Grave, Auli. *Depth-Adaptive Transformer.* ICLR, 2020. — [arXiv:1910.10073](https://arxiv.org/abs/1910.10073)
+- **[Foundational]** Schwartz, Stanovsky, Swayamdipta, Dodge, Smith. *The Right Tool for the Job: Matching Model and Instance Complexities.* ACL, 2020. — [arXiv:2004.07453](https://arxiv.org/abs/2004.07453) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.593)
+- **[SOTA]** Schuster, Fisch, Gupta, Dehghani, Bahri, Tran, Tay, Metzler. *Confident Adaptive Language Modeling.* NeurIPS, 2022. — [arXiv:2207.07061](https://arxiv.org/abs/2207.07061) — [DOI](https://doi.org/10.52202/068431-1269)
+- **[SOTA]** Elhoushi et al. *LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding.* ACL, 2024. — [arXiv:2404.16710](https://arxiv.org/abs/2404.16710) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.681)
+- **[SOTA]** Zhou, Xu, Ge, McAuley, Xu, Wei. *BERT Loses Patience: Fast and Robust Inference with Early Exit.* NeurIPS, 2020. — [arXiv:2006.04152](https://arxiv.org/abs/2006.04152)
+- Xin, Tang, Lee, Yu, Lin. *DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference.* ACL, 2020. — [arXiv:2004.12993](https://arxiv.org/abs/2004.12993) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.204)
+- Angelopoulos, Bates, Candès, Jordan, Lei. *Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.* 2021. — [arXiv:2110.01052](https://arxiv.org/abs/2110.01052) — [DOI](https://doi.org/10.1214/24-aoas1998)
+- Bae, Ko, Song, Yun. *Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Synchronized Parallel Decoding.* EMNLP, 2023. — [arXiv:2310.05424](https://arxiv.org/abs/2310.05424) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.362)
+- Leviathan, Kalman, Matias. *Fast Inference from Transformers via Speculative Decoding.* ICML, 2023. — [arXiv:2211.17192](https://arxiv.org/abs/2211.17192)
+- Gromov, Tirumala, Shapourian, Glorioso, Roberts. *The Unreasonable Ineffectiveness of the Deeper Layers.* 2024. — [arXiv:2403.17887](https://arxiv.org/abs/2403.17887)
+- **[Survey]** Han, Huang, Song, Yang, Wang, Wang. *Dynamic Neural Networks: A Survey.* IEEE TPAMI, 2021. — [arXiv:2102.04906](https://arxiv.org/abs/2102.04906) — [DOI](https://doi.org/10.1109/tpami.2021.3117837)
+- **[Survey]** Laskaridis, Kouris, Lane. *Adaptive Inference through Early-Exit Networks: Design, Challenges and Directions.* EMDL @ MobiSys, 2021 — [DOI](https://doi.org/10.1145/3469116.3470012)
+- **[SOTA]** Jonas Geiping, Sean McLeish, et al.. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Guanqiao Qu, Qiyuan Chen, et al.. *Mobile Edge Intelligence for Large Language Models: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1109/comst.2025.3527641)
 
 ## 10. Worked Example
 

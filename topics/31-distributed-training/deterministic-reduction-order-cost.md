@@ -4,10 +4,11 @@ title: "Deterministic Reduction Order Cost at Scale"
 topic: 31-distributed-training
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deterministic Reduction Order Cost at Scale
@@ -106,16 +107,16 @@ Absent ground truth: there is no correct $\theta_t$ to compare against. Exact-ar
 
 ## 9. Key References
 
-- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. — summation error bounds $\gamma_n$.
-- **[Foundational]** James Demmel, Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013.
-- **[SOTA]** James Demmel, Hong Diep Nguyen. *Parallel Reproducible Summation.* IEEE Transactions on Computers, 2015.
-- **[Foundational]** Rajeev Thakur, Rolf Rabenseifner, William Gropp. *Optimization of Collective Communication Operations in MPICH.* International Journal of High Performance Computing Applications, 2005.
-- **[SOTA]** Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML, 2021. — arXiv:2103.04514
-- **[SOTA]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022. — arXiv:2106.11872
-- **[Foundational]** Sharan Chetlur et al. / Paulius Micikevicius et al. *Mixed Precision Training.* ICLR, 2018. — arXiv:1710.03740 (fp32 master accumulation).
-- **[Foundational]** Priya Goyal et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* Technical report, 2017. — arXiv:1706.02677
-- **[Survey]** Tal Ben-Nun, Torsten Hoefler. *Demystifying Parallel and Distributed Deep Learning: An In-Depth Concurrency Analysis.* ACM Computing Surveys, 2019. — arXiv:1802.09941
-- **[Systems]** Samyam Rajbhandari, Jeff Rasley, Olatunji Ruwase, Yuxiong He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — arXiv:1910.02054
+- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd ed. SIAM, 2002. — summation error bounds $\gamma_n$ — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[Foundational]** James Demmel, Hong Diep Nguyen. *Fast Reproducible Floating-Point Summation.* IEEE Symposium on Computer Arithmetic (ARITH), 2013 — [DOI](https://doi.org/10.1109/arith.2013.9)
+- **[SOTA]** James Demmel, Hong Diep Nguyen. *Parallel Reproducible Summation.* IEEE Transactions on Computers, 2015 — [DOI](https://doi.org/10.1109/tc.2014.2345391)
+- **[Foundational]** Rajeev Thakur, Rolf Rabenseifner, William Gropp. *Optimization of Collective Communication Operations in MPICH.* International Journal of High Performance Computing Applications, 2005 — [DOI](https://doi.org/10.1177/1094342005051521)
+- **[SOTA]** Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization.* ICML, 2021. — [arXiv:2103.04514](https://arxiv.org/abs/2103.04514)
+- **[SOTA]** Donglin Zhuang, Xingyao Zhang, Shuaiwen Leon Song, Sara Hooker. *Randomness in Neural Network Training: Characterizing the Impact of Tooling.* MLSys, 2022. — [arXiv:2106.11872](https://arxiv.org/abs/2106.11872)
+- **[Foundational]** Sharan Chetlur et al. / Paulius Micikevicius et al. *Mixed Precision Training.* ICLR, 2018. — [arXiv:1710.03740](https://arxiv.org/abs/1710.03740) (fp32 master accumulation).
+- **[Foundational]** Priya Goyal et al. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour.* Technical report, 2017. — [arXiv:1706.02677](https://arxiv.org/abs/1706.02677)
+- **[Survey]** Tal Ben-Nun, Torsten Hoefler. *Demystifying Parallel and Distributed Deep Learning: An In-Depth Concurrency Analysis.* ACM Computing Surveys, 2019. — [arXiv:1802.09941](https://arxiv.org/abs/1802.09941)
+- **[Systems]** Samyam Rajbhandari, Jeff Rasley, Olatunji Ruwase, Yuxiong He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
 - **[Practice]** Duncan Riach. *Determinism in Deep Learning.* NVIDIA GTC talk, 2019, and the associated `NVIDIA/framework-determinism` repository.
 
 ## 10. Worked Example

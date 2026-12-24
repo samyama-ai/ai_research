@@ -4,10 +4,11 @@ title: "Curriculum Ordering of Synthetic Difficulty Levels"
 topic: 30-synthetic-data
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Curriculum Ordering of Synthetic Difficulty Levels
@@ -100,6 +101,8 @@ Plus **non-identifiability**: $\hat d_{\theta_r}$ is defined relative to a refer
 - **IRT-calibrated evaluation** (Lalor et al. EMNLP 2016; Vania et al. ACL 2021) is being revived to give difficulty a model-independent scale; groups at Allen AI and EleutherAI have released model-panel result matrices that make panel-wide $b_j$ estimation feasible. *(frontier — verify.)*
 - **Mid-training / annealing mixture search** (Allen AI OLMo, Databricks/Mosaic domain upsampling) — the industrially active line, and the one most likely to absorb this problem.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B-parameter decoder, 30B tokens, single epoch, 3 seeds. ~$1.3\times10^{21}$ FLOPs per arm; 15 arms ≈ 2 000 A100-hours. Data: 30B tokens of synthetic math + code, partitioned into $L=5$ levels by measured $\hat d_{\theta_r}$ with $\theta_r$ = a fixed 7B reference at $k=8$, $\tau=0.8$, bands at pass rate $\{[0.9,1], [0.7,0.9), [0.4,0.7), [0.1,0.4), [0,0.1)\}$.
@@ -112,20 +115,21 @@ Plus **non-identifiability**: $\hat d_{\theta_r}$ is defined relative to a refer
 
 ## 9. Key References
 
-- **[Foundational]** Bengio, Louradour, Collobert, Weston. *Curriculum Learning.* ICML, 2009.
-- **[Foundational]** Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993.
-- **[SOTA / negative result]** Wu, Dyer, Neyshabur. *When Do Curricula Work?* ICLR, 2021. — arXiv:2012.03107
-- **[SOTA]** Graves, Bellemare, Menick, Munos, Kavukcuoglu. *Automated Curriculum Learning for Neural Networks.* ICML, 2017. — arXiv:1704.03003
-- **[SOTA]** Platanios, Stretcu, Neubig, Póczos, Mitchell. *Competence-based Curriculum Learning for Neural Machine Translation.* NAACL, 2019. — arXiv:1903.09848
-- **[SOTA]** Chen, Roberts, Bhatia, Wang, Zhang, Sala, Ré. *Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models.* NeurIPS, 2023. — arXiv:2307.14430
-- **[SOTA]** Tong, Zhang, Wang, Wu, He. *DART-Math: Difficulty-Aware Rejection Tuning for Mathematical Problem-Solving.* NeurIPS, 2024. — arXiv:2407.13690
-- **[SOTA]** Setlur, Garg, Geng, Kumar, Levine et al. *RL on Incorrect Synthetic Data Scales the Efficiency of LLM Math Reasoning by Eight-Fold.* NeurIPS, 2024. — arXiv:2406.14532
-- **[SOTA]** Jiang, Grefenstette, Rocktäschel. *Prioritized Level Replay.* ICML, 2021. — arXiv:2010.03934
-- **[Context]** Gunasekar et al. *Textbooks Are All You Need.* Microsoft Research, 2023. — arXiv:2306.11644
-- **[Context]** Xu, Sun, Zheng, Geng, Zhao, Feng, Tao, Jiang. *WizardLM: Empowering Large Language Models to Follow Complex Instructions.* ICLR, 2024. — arXiv:2304.12244
-- **[Measurement]** Lalor, Wu, Yu. *Building an Evaluation Scale using Item Response Theory.* EMNLP, 2016.
-- **[Survey]** Soviany, Ionescu, Rota, Sebe. *Curriculum Learning: A Survey.* IJCV, 2022. — arXiv:2101.10382
-- **[Survey]** Portelas, Colas, Weng, Hofmann, Oudeyer. *Automatic Curriculum Learning For Deep RL: A Short Survey.* IJCAI, 2020. — arXiv:2003.04664
+- **[Foundational]** Bengio, Louradour, Collobert, Weston. *Curriculum Learning.* ICML, 2009 — [DOI](https://doi.org/10.1145/1553374.1553380)
+- **[Foundational]** Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993 — [DOI](https://doi.org/10.1016/0010-0277(93)90058-4)
+- **[SOTA / negative result]** Wu, Dyer, Neyshabur. *When Do Curricula Work?* ICLR, 2021. — [arXiv:2012.03107](https://arxiv.org/abs/2012.03107)
+- **[SOTA]** Graves, Bellemare, Menick, Munos, Kavukcuoglu. *Automated Curriculum Learning for Neural Networks.* ICML, 2017. — [arXiv:1704.03003](https://arxiv.org/abs/1704.03003)
+- **[SOTA]** Platanios, Stretcu, Neubig, Póczos, Mitchell. *Competence-based Curriculum Learning for Neural Machine Translation.* NAACL, 2019. — [arXiv:1903.09848](https://arxiv.org/abs/1903.09848)
+- **[SOTA]** Chen, Roberts, Bhatia, Wang, Zhang, Sala, Ré. *Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models.* NeurIPS, 2023. — [arXiv:2307.14430](https://arxiv.org/abs/2307.14430) — [DOI](https://doi.org/10.52202/075280-1562)
+- **[SOTA]** Tong, Zhang, Wang, Wu, He. *DART-Math: Difficulty-Aware Rejection Tuning for Mathematical Problem-Solving.* NeurIPS, 2024. — [arXiv:2407.13690](https://arxiv.org/abs/2407.13690)
+- **[SOTA]** Setlur, Garg, Geng, Kumar, Levine et al. *RL on Incorrect Synthetic Data Scales the Efficiency of LLM Math Reasoning by Eight-Fold.* NeurIPS, 2024. — [arXiv:2406.14532](https://arxiv.org/abs/2406.14532)
+- **[SOTA]** Jiang, Grefenstette, Rocktäschel. *Prioritized Level Replay.* ICML, 2021. — [arXiv:2010.03934](https://arxiv.org/abs/2010.03934)
+- **[Context]** Gunasekar et al. *Textbooks Are All You Need.* Microsoft Research, 2023. — [arXiv:2306.11644](https://arxiv.org/abs/2306.11644)
+- **[Context]** Xu, Sun, Zheng, Geng, Zhao, Feng, Tao, Jiang. *WizardLM: Empowering Large Language Models to Follow Complex Instructions.* ICLR, 2024. — [arXiv:2304.12244](https://arxiv.org/abs/2304.12244)
+- **[Measurement]** Lalor, Wu, Yu. *Building an Evaluation Scale using Item Response Theory.* EMNLP, 2016 — [DOI](https://doi.org/10.18653/v1/d16-1062)
+- **[Survey]** Soviany, Ionescu, Rota, Sebe. *Curriculum Learning: A Survey.* IJCV, 2022. — [arXiv:2101.10382](https://arxiv.org/abs/2101.10382) — [DOI](https://doi.org/10.1007/s11263-022-01611-x)
+- **[Survey]** Portelas, Colas, Weng, Hofmann, Oudeyer. *Automatic Curriculum Learning For Deep RL: A Short Survey.* IJCAI, 2020. — [arXiv:2003.04664](https://arxiv.org/abs/2003.04664) — [DOI](https://doi.org/10.24963/ijcai.2020/671)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

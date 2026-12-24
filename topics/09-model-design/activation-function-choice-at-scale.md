@@ -4,10 +4,11 @@ title: "Feedforward Activation Function Choice at Scale"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Feedforward Activation Function Choice at Scale
@@ -90,6 +91,8 @@ Three named obstructions.
 - **Activation choice as a quantization/FP8 decision** — co-design with per-channel scaling and outlier suppression; active at NVIDIA, Qualcomm AI Research, Meta *(frontier — verify)*.
 - **$\mu$P-clean architecture ablations.** Google DeepMind and EleutherAI-adjacent groups publishing scaling comparisons with per-arm tuned learning rates; activation is usually a side arm, not the headline.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the SwiGLU-over-ReLU gap have a nonzero scaling exponent difference, or is it a constant offset that a 2× data increase erases?
@@ -103,19 +106,21 @@ Three named obstructions.
 ## 9. Key References
 
 - **[Foundational]** Nair, Hinton. *Rectified Linear Units Improve Restricted Boltzmann Machines.* ICML, 2010.
-- **[Foundational]** Hendrycks, Gimpel. *Gaussian Error Linear Units (GELUs).* 2016. — arXiv:1606.08415
-- **[Foundational]** Ramachandran, Zoph, Le. *Searching for Activation Functions.* 2017. — arXiv:1710.05941
-- **[Foundational]** Dauphin, Fan, Auli, Grangier. *Language Modeling with Gated Convolutional Networks.* ICML, 2017. — arXiv:1612.08083
-- **[SOTA]** Shazeer. *GLU Variants Improve Transformer.* 2020. — arXiv:2002.05202
-- **[SOTA]** So, Mańke, Liu, Dai, Shazeer, Le. *Primer: Searching for Efficient Transformer Language Models.* NeurIPS, 2021. — arXiv:2109.08668
-- **[SOTA]** Mirzadeh, Alizadeh, Mehta, Del Mundo, Tuzel, Samei, Rastegari, Farajtabar. *ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models.* ICLR, 2024.
-- **[SOTA]** Li, Chen, Zhang, Aggarwal, et al. *The Lazy Neuron Phenomenon: On Emergence of Activation Sparsity in Transformers.* ICLR, 2023.
-- **[Method]** Yang, Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* 2022. — arXiv:2203.03466
-- **[Method]** Everett, Xiao, Wortsman, et al. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024.
-- **[Context]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Context]** Touvron et al. *LLaMA: Open and Efficient Foundation Language Models.* 2023. — arXiv:2302.13971
-- **[Context]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023.
-- **[Survey]** Dubey, Singh, Chaudhuri. *Activation functions in deep learning: A comprehensive survey and benchmark.* Neurocomputing, 2022.
+- **[Foundational]** Hendrycks, Gimpel. *Gaussian Error Linear Units (GELUs).* 2016. — [arXiv:1606.08415](https://arxiv.org/abs/1606.08415)
+- **[Foundational]** Ramachandran, Zoph, Le. *Searching for Activation Functions.* 2017. — [arXiv:1710.05941](https://arxiv.org/abs/1710.05941)
+- **[Foundational]** Dauphin, Fan, Auli, Grangier. *Language Modeling with Gated Convolutional Networks.* ICML, 2017. — [arXiv:1612.08083](https://arxiv.org/abs/1612.08083)
+- **[SOTA]** Shazeer. *GLU Variants Improve Transformer.* 2020. — [arXiv:2002.05202](https://arxiv.org/abs/2002.05202)
+- **[SOTA]** So, Mańke, Liu, Dai, Shazeer, Le. *Primer: Searching for Efficient Transformer Language Models.* NeurIPS, 2021. — [arXiv:2109.08668](https://arxiv.org/abs/2109.08668)
+- **[SOTA]** Mirzadeh, Alizadeh, Mehta, Del Mundo, Tuzel, Samei, Rastegari, Farajtabar. *ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models.* ICLR, 2024 — [arXiv:2310.04564](https://arxiv.org/abs/2310.04564)
+- **[SOTA]** Li, Chen, Zhang, Aggarwal, et al. *The Lazy Neuron Phenomenon: On Emergence of Activation Sparsity in Transformers.* ICLR, 2023 — [arXiv:2210.06313](https://arxiv.org/abs/2210.06313)
+- **[Method]** Yang, Hu et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* 2022. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Method]** Everett, Xiao, Wortsman, et al. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024 — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[Context]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Context]** Touvron et al. *LLaMA: Open and Efficient Foundation Language Models.* 2023. — [arXiv:2302.13971](https://arxiv.org/abs/2302.13971)
+- **[Context]** Bondarenko, Nagel, Blankevoort. *Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-3282)
+- **[Survey]** Dubey, Singh, Chaudhuri. *Activation functions in deep learning: A comprehensive survey and benchmark.* Neurocomputing, 2022 — [DOI](https://doi.org/10.1016/j.neucom.2022.06.111)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

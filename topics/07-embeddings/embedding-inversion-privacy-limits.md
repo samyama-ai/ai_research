@@ -4,10 +4,11 @@ title: "Embedding Inversion and the Privacy Limits of Vector Databases"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Embedding Inversion and the Privacy Limits of Vector Databases
@@ -92,6 +93,8 @@ The second term — the marginal-guessing baseline — is the control most repor
 - Quantization-aware attacks and index-structure leakage — HNSW graph edges and IVF centroids as side channels. *(frontier — verify; largely unpublished as of this writing.)*
 - DP and metric-DP embedding release with retrieval-utility accounting. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Integration of large language models and federated learning* ([DOI](https://doi.org/10.1016/j.patter.2024.101098)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is production quantization a defense, once the attacker knows about it?
@@ -103,15 +106,16 @@ The second term — the marginal-guessing baseline — is the control most repor
 
 ## 9. Key References
 
-- **[Foundational]** Congzheng Song, Ananth Raghunathan. *Information Leakage in Embedding Models.* ACM CCS, 2020.
-- **[Foundational]** Xudong Pan, Mi Zhang, Shouling Ji, Min Yang. *Privacy Risks of General-Purpose Language Models.* IEEE S&P, 2020.
-- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — arXiv:2310.06816
-- **[SOTA]** John X. Morris, Wenting Zhao, Justin T. Chiu, Vitaly Shmatikov, Alexander M. Rush. *Language Model Inversion.* ICLR, 2024.
-- **[SOTA]** Rishi Jha, Collin Zhang, Vitaly Shmatikov, John X. Morris. *Harnessing the Universal Geometry of Embeddings.* 2025.
-- **[Attack]** Yu-Hsiang Huang, Yuche Tsai, Hsiang Hsiao, Hong-Yi Lin, Shou-De Lin. *Transferable Embedding Inversion Attack: Uncovering Privacy Risks in Text Embeddings without Model Queries.* ACL, 2024.
-- **[Attack]** Yiyi Chen, Heather Lent, Johannes Bjerva. *Text Embedding Inversion Security for Multilingual Language Models.* ACL, 2024.
-- **[Defense]** Oluwaseyi Feyisetan, Borja Balle, Thomas Drake, Tom Diethe. *Privacy- and Utility-Preserving Textual Analysis via Calibrated Multivariate Perturbations.* WSDM, 2020.
-- **[Survey]** Yiyi Chen, Qiongxiu Li, Russa Biswas, Johannes Bjerva. *Against All Odds: Overcoming Typology, Script, and Language Confusion in Multilingual Embedding Inversion Attacks.* 2024. — survey-adjacent; treat coverage claims as partial.
+- **[Foundational]** Congzheng Song, Ananth Raghunathan. *Information Leakage in Embedding Models.* ACM CCS, 2020 — [DOI](https://doi.org/10.1145/3372297.3417270)
+- **[Foundational]** Xudong Pan, Mi Zhang, Shouling Ji, Min Yang. *Privacy Risks of General-Purpose Language Models.* IEEE S&P, 2020 — [DOI](https://doi.org/10.1109/sp40000.2020.00095)
+- **[SOTA]** John X. Morris, Volodymyr Kuleshov, Vitaly Shmatikov, Alexander M. Rush. *Text Embeddings Reveal (Almost) As Much As Text.* EMNLP, 2023. — [arXiv:2310.06816](https://arxiv.org/abs/2310.06816) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.765)
+- **[SOTA]** John X. Morris, Wenting Zhao, Justin T. Chiu, Vitaly Shmatikov, Alexander M. Rush. *Language Model Inversion.* ICLR, 2024 — [arXiv:2311.13647](https://arxiv.org/abs/2311.13647)
+- **[SOTA]** Rishi Jha, Collin Zhang, Vitaly Shmatikov, John X. Morris. *Harnessing the Universal Geometry of Embeddings.* 2025 — [DOI](https://doi.org/10.52202/085713-1530)
+- **[Attack]** Yu-Hsiang Huang, Yuche Tsai, Hsiang Hsiao, Hong-Yi Lin, Shou-De Lin. *Transferable Embedding Inversion Attack: Uncovering Privacy Risks in Text Embeddings without Model Queries.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.230)
+- **[Attack]** Yiyi Chen, Heather Lent, Johannes Bjerva. *Text Embedding Inversion Security for Multilingual Language Models.* ACL, 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.422)
+- **[Defense]** Oluwaseyi Feyisetan, Borja Balle, Thomas Drake, Tom Diethe. *Privacy- and Utility-Preserving Textual Analysis via Calibrated Multivariate Perturbations.* WSDM, 2020 — [DOI](https://doi.org/10.1145/3336191.3371856)
+- **[Survey]** Yiyi Chen, Qiongxiu Li, Russa Biswas, Johannes Bjerva. *Against All Odds: Overcoming Typology, Script, and Language Confusion in Multilingual Embedding Inversion Attacks.* 2024. — survey-adjacent; treat coverage claims as partial — [DOI](https://doi.org/10.1609/aaai.v39i22.34533)
+- **[SOTA]** Chaochao Chen, Xiaohua Feng, et al.. *Integration of large language models and federated learning.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.101098)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Attribution of Loss Spikes to Systems Versus Optimization Causes"
 topic: 31-distributed-training
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attribution of Loss Spikes to Systems Versus Optimization Causes
@@ -99,6 +100,8 @@ There is **no published method that outputs a cause label with measured precisio
 - **Fault-injection / SDC detection in ML training** (Meta, Google infrastructure groups; MegaScale-lineage systems work): redundant-compute checks and per-rank gradient-norm outlier fencing.
 - **Spike-aware optimizers** (SPAM and successors): treat spikes as nuisance to suppress rather than signal to attribute.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Goal:** measure whether an online classifier can separate injected systems faults from genuine optimization spikes, and establish the first labeled spike corpus.
@@ -114,21 +117,23 @@ There is **no published method that outputs a cause label with measured precisio
 
 ## 9. Key References
 
-- **[Foundational]** Chowdhery, A. et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — arXiv:2204.02311
-- **[Foundational]** Cohen, J. M., Kaur, S., Li, Y., Kolter, J. Z., Talwalkar, A. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — arXiv:2103.00065
-- **[SOTA]** Wortsman, M. et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[SOTA]** Molybog, I. et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* Preprint, 2023. — arXiv:2304.09871
-- **[SOTA]** Zhai, S. et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — arXiv:2303.06296
-- **[SOTA]** Takase, S., Kiyono, S., Kobayashi, S., Suzuki, J. *Spike No More: Stabilizing the Pre-training of Large Language Models.* Preprint, 2023. — arXiv:2312.16903
-- **[Systems]** Hochschild, P. H. et al. *Cores that don't count.* HotOS, 2021.
-- **[Systems]** Dixit, H. D., Pendharkar, S., Beadon, M. et al. *Silent Data Corruptions at Scale.* Preprint, 2021. — arXiv:2102.11245
-- **[Systems]** Jiang, Z. et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024. — arXiv:2402.15627
-- **[Empirical]** Grattafiori, A. et al. (Llama 3 team). *The Llama 3 Herd of Models.* Preprint, 2024. — arXiv:2407.21783
-- **[Empirical]** Zhang, S. et al. *OPT: Open Pre-trained Transformer Language Models.* Preprint, 2022. — arXiv:2205.01068 (see the accompanying training logbook)
-- **[Empirical]** OLMo Team. *2 OLMo 2 Furious.* Preprint, 2025. — arXiv:2501.00656
-- **[Method]** Huang, T. et al. *SPAM: Spike-Aware Adam with Momentum Reset for Stable LLM Training.* ICLR, 2025. — arXiv:2501.06842
-- **[Related]** Gilmer, J. et al. *A Loss Curvature Perspective on Training Instability in Deep Learning.* Preprint, 2021. — arXiv:2110.04369
-- **[Related]** Dehghani, M. et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — arXiv:2302.05442
+- **[Foundational]** Chowdhery, A. et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[Foundational]** Cohen, J. M., Kaur, S., Li, Y., Kolter, J. Z., Talwalkar, A. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability.* ICLR, 2021. — [arXiv:2103.00065](https://arxiv.org/abs/2103.00065)
+- **[SOTA]** Wortsman, M. et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[SOTA]** Molybog, I. et al. *A Theory on Adam Instability in Large-Scale Machine Learning.* Preprint, 2023. — [arXiv:2304.09871](https://arxiv.org/abs/2304.09871)
+- **[SOTA]** Zhai, S. et al. *Stabilizing Transformer Training by Preventing Attention Entropy Collapse.* ICML, 2023. — [arXiv:2303.06296](https://arxiv.org/abs/2303.06296)
+- **[SOTA]** Takase, S., Kiyono, S., Kobayashi, S., Suzuki, J. *Spike No More: Stabilizing the Pre-training of Large Language Models.* Preprint, 2023. — [arXiv:2312.16903](https://arxiv.org/abs/2312.16903)
+- **[Systems]** Hochschild, P. H. et al. *Cores that don't count.* HotOS, 2021 — [DOI](https://doi.org/10.1145/3458336.3465297)
+- **[Systems]** Dixit, H. D., Pendharkar, S., Beadon, M. et al. *Silent Data Corruptions at Scale.* Preprint, 2021. — [arXiv:2102.11245](https://arxiv.org/abs/2102.11245)
+- **[Systems]** Jiang, Z. et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024. — [arXiv:2402.15627](https://arxiv.org/abs/2402.15627)
+- **[Empirical]** Grattafiori, A. et al. (Llama 3 team). *The Llama 3 Herd of Models.* Preprint, 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Empirical]** Zhang, S. et al. *OPT: Open Pre-trained Transformer Language Models.* Preprint, 2022. — [arXiv:2205.01068](https://arxiv.org/abs/2205.01068) (see the accompanying training logbook) — [DOI](https://doi.org/10.4230/oasics.slate.2022.19)
+- **[Empirical]** OLMo Team. *2 OLMo 2 Furious.* Preprint, 2025. — [arXiv:2501.00656](https://arxiv.org/abs/2501.00656)
+- **[Method]** Huang, T. et al. *SPAM: Spike-Aware Adam with Momentum Reset for Stable LLM Training.* ICLR, 2025. — [arXiv:2501.06842](https://arxiv.org/abs/2501.06842)
+- **[Related]** Gilmer, J. et al. *A Loss Curvature Perspective on Training Instability in Deep Learning.* Preprint, 2021. — [arXiv:2110.04369](https://arxiv.org/abs/2110.04369)
+- **[Related]** Dehghani, M. et al. *Scaling Vision Transformers to 22 Billion Parameters.* ICML, 2023. — [arXiv:2302.05442](https://arxiv.org/abs/2302.05442)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

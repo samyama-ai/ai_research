@@ -4,10 +4,11 @@ title: "Numerical Stability of Long-Horizon Parallel Scans"
 topic: 16-state-space-models
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Numerical Stability of Long-Horizon Parallel Scans
@@ -98,6 +99,8 @@ The specific obstruction is **confounded measurement with an expensive ground tr
 - **Non-diagonal transitions.** Gated DeltaNet (Yang, Kautz, Hatamizadeh, ICLR 2025) and its successors use rank-1-perturbed identity transitions; these fall squarely into the Mathias regime and are the most likely place for a genuine instability result.
 - **Numerical-analysis crossover.** Reproducible/compensated summation (Kahan, Neumaier) and error-free transformations are well developed in the HPC literature but have not been ported into scan kernels, where the two-word accumulator would cost register pressure. No published attempt at LM scale.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Liu et al. (2024) on *VMamba: Visual State Space Model* ([DOI](https://doi.org/10.52202/079017-3273)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At what horizon does the standard bf16-storage/fp32-accumulate chunked scan lose gradient fidelity, and does the chunk size control it?
@@ -118,18 +121,20 @@ The specific obstruction is **confounded measurement with an expensive ground tr
 ## 9. Key References
 
 - **[Foundational]** Guy E. Blelloch. *Prefix Sums and Their Applications.* Technical Report CMU-CS-90-190, Carnegie Mellon University, 1990.
-- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993.
-- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd edition. SIAM, 2002.
-- **[Theory SOTA]** Roy Mathias. *The Instability of Parallel Prefix Matrix Multiplication.* SIAM Journal on Scientific Computing, 16(4), 1995.
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — arXiv:2111.00396
-- **[Foundational]** Jimmy T.H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR 2023. — arXiv:2208.04933
-- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — arXiv:2312.00752
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — arXiv:2303.06349
-- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — arXiv:2312.06635
-- **[SOTA]** Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, Oleksandra Prudnikova, Michael Kopp, Günter Klambauer, Johannes Brandstetter, Sepp Hochreiter. *xLSTM: Extended Long Short-Term Memory.* NeurIPS 2024. — arXiv:2405.04517
-- **[SOTA]** Bo Peng et al. *RWKV: Reinventing RNNs for the Transformer Era.* Findings of EMNLP 2023. — arXiv:2305.13048
-- **[Related]** Yi Heng Lim, Qi Zhu, Joshua Selfridge, Muhammad Firmansyah Kasim. *Parallelizing Non-Linear Sequential Models over the Sequence Length.* ICLR 2024. — arXiv:2309.12252
+- **[Foundational]** Nicholas J. Higham. *The Accuracy of Floating Point Summation.* SIAM Journal on Scientific Computing, 14(4), 1993 — [DOI](https://doi.org/10.1137/0914050)
+- **[Foundational]** Nicholas J. Higham. *Accuracy and Stability of Numerical Algorithms*, 2nd edition. SIAM, 2002 — [DOI](https://doi.org/10.1137/1.9780898718027)
+- **[Theory SOTA]** Roy Mathias. *The Instability of Parallel Prefix Matrix Multiplication.* SIAM Journal on Scientific Computing, 16(4), 1995 — [DOI](https://doi.org/10.1137/0916056)
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Jimmy T.H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR 2023. — [arXiv:2208.04933](https://arxiv.org/abs/2208.04933)
+- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, Oleksandra Prudnikova, Michael Kopp, Günter Klambauer, Johannes Brandstetter, Sepp Hochreiter. *xLSTM: Extended Long Short-Term Memory.* NeurIPS 2024. — [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Bo Peng et al. *RWKV: Reinventing RNNs for the Transformer Era.* Findings of EMNLP 2023. — [arXiv:2305.13048](https://arxiv.org/abs/2305.13048)
+- **[Related]** Yi Heng Lim, Qi Zhu, Joshua Selfridge, Muhammad Firmansyah Kasim. *Parallelizing Non-Linear Sequential Models over the Sequence Length.* ICLR 2024. — [arXiv:2309.12252](https://arxiv.org/abs/2309.12252)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yue Liu, Yunjie Tian, et al.. *VMamba: Visual State Space Model.* 2024. — [DOI](https://doi.org/10.52202/079017-3273)
 
 ## 10. Worked Example
 

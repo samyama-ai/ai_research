@@ -4,10 +4,11 @@ title: "Distillation Compute Allocation"
 topic: 10-scaling-laws
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distillation Compute Allocation
@@ -91,6 +92,8 @@ Third, **compute cost at the deciding scale**. The disagreement between distilla
 - Small-model-assisted large-model training — a weak model providing soft targets or curriculum for a stronger one (Rawat et al., *A Little Help Goes a Long Way*, Google Research, 2024) — which inverts the usual direction and is unexplained by capacity-gap arguments.
 - Reasoning-trace distillation (distilling chain-of-thought from a reasoning teacher) as a distinct allocation problem where teacher inference cost per token is much larger than $2N_T$ *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At $M=1$ (teacher paid in full), does any allocation of $C$ through a teacher beat supervised training at the same $C$?
@@ -107,17 +110,18 @@ Third, **compute cost at the deciding scale**. The disagreement between distilla
 
 ## 9. Key References
 
-- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* ICML, 2025. — arXiv:2502.08606
-- **[SOTA]** Saurabh Muralidharan et al. *Compact Language Models via Pruning and Knowledge Distillation.* NeurIPS, 2024. — arXiv:2407.14679
-- **[Evidence]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Evidence]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
+- **[Foundational]** Geoffrey Hinton, Oriol Vinyals, Jeff Dean. *Distilling the Knowledge in a Neural Network.* NeurIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Dan Busbridge, Amitis Shidani, Floris Weers, Jason Ramapuram, Etai Littwin, Russ Webb. *Distillation Scaling Laws.* ICML, 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[SOTA]** Saurabh Muralidharan et al. *Compact Language Models via Pruning and Knowledge Distillation.* NeurIPS, 2024. — [arXiv:2407.14679](https://arxiv.org/abs/2407.14679)
+- **[Evidence]** Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander A. Alemi, Andrew Gordon Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Evidence]** Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
 - **[Theory]** Aditya Krishna Menon, Ankit Singh Rawat, Sashank Reddi, Seungyeon Kim, Sanjiv Kumar. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Method]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models (GKD).* ICLR, 2024. — arXiv:2306.13649
-- **[Method]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — arXiv:2306.08543
-- **[Related]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — arXiv:2401.00448
-- **[Survey]** Xiaohan Xu et al. *A Survey on Knowledge Distillation of Large Language Models.* 2024. — arXiv:2402.13116
+- **[Method]** Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem. *On-Policy Distillation of Language Models (GKD).* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[Method]** Yuxian Gu, Li Dong, Furu Wei, Minlie Huang. *MiniLLM: Knowledge Distillation of Large Language Models.* ICLR, 2024. — [arXiv:2306.08543](https://arxiv.org/abs/2306.08543)
+- **[Related]** Nikhil Sardana, Jacob Portes, Sasha Doubov, Jonathan Frankle. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws.* ICML, 2024. — [arXiv:2401.00448](https://arxiv.org/abs/2401.00448)
+- **[Survey]** Xiaohan Xu et al. *A Survey on Knowledge Distillation of Large Language Models.* 2024. — [arXiv:2402.13116](https://arxiv.org/abs/2402.13116)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

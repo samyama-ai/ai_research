@@ -4,10 +4,11 @@ title: "Certified Machine Unlearning for Large Language Models"
 topic: 28-knowledge-editing
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Certified Machine Unlearning for Large Language Models
@@ -91,6 +92,8 @@ Three named obstructions.
 - **Sharded/modular pretraining** so that deletion is structurally cheap (mixture-of-experts routing by data provenance). *(frontier — verify)*
 - **Position papers arguing the deployed goal is mis-specified** (Cooper et al., 2024): what regulators want is suppression of outputs, which is a different and easier problem than weight-level deletion.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Nguyên et al. (2025) on *A Survey of Machine Unlearning* ([DOI](https://doi.org/10.1145/3749987)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any LLM unlearning method leave the weights in a state that is relearning-equivalent to a genuine retrain?
@@ -105,24 +108,26 @@ The experiment is cheap ($<\$25$k total) and has not been run with the retrain c
 
 ## 9. Key References
 
-- **[Foundational]** Y. Cao, J. Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015.
-- **[Foundational]** L. Bourtoule, V. Chandrasekaran, C. Choquette-Choo, H. Jia, A. Travers, B. Zhang, D. Lie, N. Papernot. *Machine Unlearning.* IEEE S&P, 2021. — arXiv:1912.03817
-- **[Foundational/Theory SOTA]** C. Guo, T. Goldstein, A. Hannun, L. van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — arXiv:1911.03030
-- **[Theory SOTA]** A. Sekhari, J. Acharya, G. Kamath, A. T. Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — arXiv:2103.03279
-- **[Theory]** S. Neel, A. Roth, S. Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021. — arXiv:2007.02923
-- **[Theory]** V. Gupta, C. Jung, S. Neel, A. Roth, S. Sharifi-Malvajerdi, C. Waites. *Adaptive Machine Unlearning.* NeurIPS, 2021. — arXiv:2106.04378
-- **[Theory SOTA]** E. Chien, H. Wang, Z. Chen, P. Li. *Langevin Unlearning: A New Perspective of Noisy Gradient Descent for Machine Unlearning.* NeurIPS, 2024. — arXiv:2401.10371
-- **[Definitions]** A. Thudi, H. Jia, I. Shumailov, N. Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — arXiv:2110.11891
-- **[Benchmark]** P. Maini, Z. Feng, A. Schwarzschild, Z. C. Lipton, J. Z. Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — arXiv:2401.06121
-- **[Benchmark]** W. Shi et al. *MUSE: Machine Unlearning Six-Way Evaluation for Language Models.* 2024. — arXiv:2407.06460
-- **[SOTA method]** N. Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — arXiv:2403.03218
-- **[SOTA method]** R. Zhang, L. Lin, Y. Bai, S. Mei. *Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning.* COLM, 2024. — arXiv:2404.05868
-- **[Negative result]** J. Łucki, B. Wei, Y. Huang, P. Henderson, F. Tramèr, J. Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — arXiv:2409.18025
-- **[Negative result]** A. Deeb, F. Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024. — arXiv:2410.08827
-- **[Negative result]** S. Hu et al. *Jogging the Memory of Unlearned LLMs Through Targeted Relearning Attacks.* 2024. — arXiv:2406.13356
-- **[Context]** N. Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Survey]** S. Liu et al. *Rethinking Machine Unlearning for Large Language Models.* Nature Machine Intelligence, 2025. — arXiv:2402.08787
-- **[Position]** A. F. Cooper et al. *Machine Unlearning Doesn't Do What You Think.* 2024. — arXiv:2412.06966
+- **[Foundational]** Y. Cao, J. Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015 — [DOI](https://doi.org/10.1109/sp.2015.35)
+- **[Foundational]** L. Bourtoule, V. Chandrasekaran, C. Choquette-Choo, H. Jia, A. Travers, B. Zhang, D. Lie, N. Papernot. *Machine Unlearning.* IEEE S&P, 2021. — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Foundational/Theory SOTA]** C. Guo, T. Goldstein, A. Hannun, L. van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[Theory SOTA]** A. Sekhari, J. Acharya, G. Kamath, A. T. Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[Theory]** S. Neel, A. Roth, S. Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021. — [arXiv:2007.02923](https://arxiv.org/abs/2007.02923)
+- **[Theory]** V. Gupta, C. Jung, S. Neel, A. Roth, S. Sharifi-Malvajerdi, C. Waites. *Adaptive Machine Unlearning.* NeurIPS, 2021. — [arXiv:2106.04378](https://arxiv.org/abs/2106.04378)
+- **[Theory SOTA]** E. Chien, H. Wang, Z. Chen, P. Li. *Langevin Unlearning: A New Perspective of Noisy Gradient Descent for Machine Unlearning.* NeurIPS, 2024. — [arXiv:2401.10371](https://arxiv.org/abs/2401.10371) — [DOI](https://doi.org/10.52202/079017-2530)
+- **[Definitions]** A. Thudi, H. Jia, I. Shumailov, N. Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[Benchmark]** P. Maini, Z. Feng, A. Schwarzschild, Z. C. Lipton, J. Z. Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Benchmark]** W. Shi et al. *MUSE: Machine Unlearning Six-Way Evaluation for Language Models.* 2024. — [arXiv:2407.06460](https://arxiv.org/abs/2407.06460)
+- **[SOTA method]** N. Li et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[SOTA method]** R. Zhang, L. Lin, Y. Bai, S. Mei. *Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning.* COLM, 2024. — [arXiv:2404.05868](https://arxiv.org/abs/2404.05868)
+- **[Negative result]** J. Łucki, B. Wei, Y. Huang, P. Henderson, F. Tramèr, J. Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — [arXiv:2409.18025](https://arxiv.org/abs/2409.18025) — [DOI](https://doi.org/10.3929/ethz-b-000706957)
+- **[Negative result]** A. Deeb, F. Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024. — [arXiv:2410.08827](https://arxiv.org/abs/2410.08827)
+- **[Negative result]** S. Hu et al. *Jogging the Memory of Unlearned LLMs Through Targeted Relearning Attacks.* 2024. — [arXiv:2406.13356](https://arxiv.org/abs/2406.13356)
+- **[Context]** N. Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Survey]** S. Liu et al. *Rethinking Machine Unlearning for Large Language Models.* Nature Machine Intelligence, 2025. — [arXiv:2402.08787](https://arxiv.org/abs/2402.08787)
+- **[Position]** A. F. Cooper et al. *Machine Unlearning Doesn't Do What You Think.* 2024. — [arXiv:2412.06966](https://arxiv.org/abs/2412.06966) — [DOI](https://doi.org/10.52202/085713-2990)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Thành Tâm Nguyên, Thanh Trung Huynh, et al.. *A Survey of Machine Unlearning.* 2025. — [DOI](https://doi.org/10.1145/3749987)
 
 ## 10. Worked Example
 

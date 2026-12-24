@@ -4,10 +4,11 @@ title: "Machine Unlearning Certification Without Retraining"
 topic: 23-privacy-memorization
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Machine Unlearning Certification Without Retraining
@@ -103,6 +104,8 @@ Three named obstructions.
 - **Auditing via training transcripts.** Proof-of-learning and cryptographic deletion attestation. Small community; the theoretical obstruction to weight-only audit is now accepted.
 - **Unlearning-as-alignment critique.** Argument that current LLM unlearning suppresses outputs rather than removing representations; probing and activation-steering evidence. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2024) on *Machine Unlearning: Solutions and Challenges* ([DOI](https://doi.org/10.1109/tetci.2024.3379240)); and Nguyên et al. (2025) on *A Survey of Machine Unlearning* ([DOI](https://doi.org/10.1145/3749987)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a certified-unlearning update applied to a restricted parameter subset remove data influence as measured by something that is not an MIA?
@@ -118,21 +121,23 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Cao, Y., Yang, J. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015.
-- **[Foundational]** Ginart, A., Guan, M., Valiant, G., Zou, J. *Making AI Forget You: Data Deletion in Machine Learning.* NeurIPS, 2019.
-- **[SOTA — theory]** Guo, C., Goldstein, T., Hannun, A., van der Maaten, L. *Certified Data Removal from Machine Learning Models.* ICML, 2020.
-- **[SOTA — theory]** Sekhari, A., Acharya, J., Kamath, G., Suresh, A. T. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021.
-- **[SOTA — theory]** Neel, S., Roth, A., Sharifi-Malvajerdi, S. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021.
-- **[SOTA — systems]** Bourtoule, L., Chandrasekaran, V., Choquette-Choo, C. A., Jia, H., Travers, A., Zhang, B., Lie, D., Papernot, N. *Machine Unlearning.* IEEE S&P, 2021.
-- **[Adaptivity]** Gupta, V., Jung, C., Neel, S., Roth, A., Sharifi-Malvajerdi, S., Waites, C. *Adaptive Machine Unlearning.* NeurIPS, 2021.
-- **[Impossibility / audit]** Thudi, A., Jia, H., Shumailov, I., Papernot, N. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022.
-- **[Definition critique]** Chourasia, R., Shah, N. *Forget Unlearning: Towards True Data-Deletion in Machine Learning.* ICML, 2023.
-- **[Non-convex certification]** Chien, E., Wang, H., Chen, Z., Li, P. *Langevin Unlearning: A New Perspective of Noisy Gradient Descent for Machine Unlearning.* ICLR, 2024.
-- **[Evaluation]** Hayes, J., Shumailov, I., Triantafillou, E., Khalifa, A., Papernot, N. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024.
-- **[Evaluation]** Pawelczyk, M., Di, J. Z., Lu, Y., Kamath, G., Sekhari, A., Neel, S. *Machine Unlearning Fails to Remove Data Poisoning Attacks.* ICLR, 2025.
-- **[Benchmark]** Maini, P., Feng, Z., Schwarzschild, A., Lipton, Z. C., Kolter, J. Z. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024.
-- **[Benchmark]** Triantafillou, E. et al. *Are We Making Progress in Unlearning? Findings from the First NeurIPS Unlearning Competition.* 2024.
-- **[Survey]** Xu, H., Zhu, T., Zhang, L., Zhou, W., Yu, P. S. *Machine Unlearning: A Survey.* ACM Computing Surveys, 2023.
+- **[Foundational]** Cao, Y., Yang, J. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015 — [DOI](https://doi.org/10.1109/sp.2015.35)
+- **[Foundational]** Ginart, A., Guan, M., Valiant, G., Zou, J. *Making AI Forget You: Data Deletion in Machine Learning.* NeurIPS, 2019 — [arXiv:1907.05012](https://arxiv.org/abs/1907.05012)
+- **[SOTA — theory]** Guo, C., Goldstein, T., Hannun, A., van der Maaten, L. *Certified Data Removal from Machine Learning Models.* ICML, 2020 — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[SOTA — theory]** Sekhari, A., Acharya, J., Kamath, G., Suresh, A. T. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021 — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[SOTA — theory]** Neel, S., Roth, A., Sharifi-Malvajerdi, S. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021 — [arXiv:2007.02923](https://arxiv.org/abs/2007.02923)
+- **[SOTA — systems]** Bourtoule, L., Chandrasekaran, V., Choquette-Choo, C. A., Jia, H., Travers, A., Zhang, B., Lie, D., Papernot, N. *Machine Unlearning.* IEEE S&P, 2021 — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Adaptivity]** Gupta, V., Jung, C., Neel, S., Roth, A., Sharifi-Malvajerdi, S., Waites, C. *Adaptive Machine Unlearning.* NeurIPS, 2021 — [arXiv:2106.04378](https://arxiv.org/abs/2106.04378)
+- **[Impossibility / audit]** Thudi, A., Jia, H., Shumailov, I., Papernot, N. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022 — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[Definition critique]** Chourasia, R., Shah, N. *Forget Unlearning: Towards True Data-Deletion in Machine Learning.* ICML, 2023 — [arXiv:2210.08911](https://arxiv.org/abs/2210.08911)
+- **[Non-convex certification]** Chien, E., Wang, H., Chen, Z., Li, P. *Langevin Unlearning: A New Perspective of Noisy Gradient Descent for Machine Unlearning.* ICLR, 2024 — [DOI](https://doi.org/10.52202/079017-2530)
+- **[Evaluation]** Hayes, J., Shumailov, I., Triantafillou, E., Khalifa, A., Papernot, N. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024 — [DOI](https://doi.org/10.1109/satml64287.2025.00034)
+- **[Evaluation]** Pawelczyk, M., Di, J. Z., Lu, Y., Kamath, G., Sekhari, A., Neel, S. *Machine Unlearning Fails to Remove Data Poisoning Attacks.* ICLR, 2025 — [arXiv:2406.17216](https://arxiv.org/abs/2406.17216)
+- **[Benchmark]** Maini, P., Feng, Z., Schwarzschild, A., Lipton, Z. C., Kolter, J. Z. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024 — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Benchmark]** Triantafillou, E. et al. *Are We Making Progress in Unlearning? Findings from the First NeurIPS Unlearning Competition.* 2024 — [arXiv:2406.09073](https://arxiv.org/abs/2406.09073)
+- **[Survey]** Xu, H., Zhu, T., Zhang, L., Zhou, W., Yu, P. S. *Machine Unlearning: A Survey.* ACM Computing Surveys, 2023 — [DOI](https://doi.org/10.1145/3603620)
+- **[SOTA]** Jie Xu, Zihan Wu, et al.. *Machine Unlearning: Solutions and Challenges.* 2024. — [DOI](https://doi.org/10.1109/tetci.2024.3379240)
+- **[SOTA]** Thành Tâm Nguyên, Thanh Trung Huynh, et al.. *A Survey of Machine Unlearning.* 2025. — [DOI](https://doi.org/10.1145/3749987)
 
 ## 10. Worked Example
 

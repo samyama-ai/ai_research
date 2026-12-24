@@ -4,10 +4,11 @@ title: "Exploration Beyond the Base Model Support"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exploration Beyond the Base Model Support
@@ -105,16 +106,16 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Chen, M., Tworek, J., Jun, H., et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — arXiv:2107.03374 (defines pass@$k$)
-- **[Foundational]** Agarwal, A., Kakade, S. M., Lee, J. D., Mahajan, G. *On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift.* JMLR 22(98), 2021.
-- **[Foundational]** Korbak, T., Perez, E., Buckley, C. L. *RL with KL Penalties is Better Viewed as Bayesian Inference.* Findings of EMNLP, 2022. — arXiv:2205.11275
-- **[SOTA]** Yue, Y., Chen, Z., Lu, R., et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv, 2025. — arXiv:2504.13837
-- **[SOTA]** Liu, M., Diao, S., Lu, X., et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* NVIDIA, arXiv, 2025. — arXiv:2505.24864
+- **[Foundational]** Chen, M., Tworek, J., Jun, H., et al. *Evaluating Large Language Models Trained on Code.* arXiv, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) (defines pass@$k$) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[Foundational]** Agarwal, A., Kakade, S. M., Lee, J. D., Mahajan, G. *On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift.* JMLR 22(98), 2021 — [arXiv:1908.00261](https://arxiv.org/abs/1908.00261)
+- **[Foundational]** Korbak, T., Perez, E., Buckley, C. L. *RL with KL Penalties is Better Viewed as Bayesian Inference.* Findings of EMNLP, 2022. — [arXiv:2205.11275](https://arxiv.org/abs/2205.11275) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.77)
+- **[SOTA]** Yue, Y., Chen, Z., Lu, R., et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* arXiv, 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[SOTA]** Liu, M., Diao, S., Lu, X., et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* NVIDIA, arXiv, 2025. — [arXiv:2505.24864](https://arxiv.org/abs/2505.24864) — [DOI](https://doi.org/10.52202/085713-0608)
 - **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025.
-- **[SOTA]** Shao, R., Li, S. S., Xin, R., et al. *Spurious Rewards: Rethinking Training Signals in RLVR.* arXiv, 2025. — arXiv:2506.10947
-- **[SOTA]** Cui, G., Zhang, Y., Chen, J., et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* arXiv, 2025. — arXiv:2505.22617
-- **[Survey]** Wu, F., Wang, S., Bai, Y., et al. *The Invisible Leash: Why RLVR May Not Escape Its Origin.* arXiv, 2025. — arXiv:2507.14843
-- **[Foundational]** Rafailov, R., Sharma, A., Mitchell, E., et al. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — arXiv:2305.18290
+- **[SOTA]** Shao, R., Li, S. S., Xin, R., et al. *Spurious Rewards: Rethinking Training Signals in RLVR.* arXiv, 2025. — [arXiv:2506.10947](https://arxiv.org/abs/2506.10947)
+- **[SOTA]** Cui, G., Zhang, Y., Chen, J., et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* arXiv, 2025. — [arXiv:2505.22617](https://arxiv.org/abs/2505.22617)
+- **[Survey]** Wu, F., Wang, S., Bai, Y., et al. *The Invisible Leash: Why RLVR May Not Escape Its Origin.* arXiv, 2025. — [arXiv:2507.14843](https://arxiv.org/abs/2507.14843)
+- **[Foundational]** Rafailov, R., Sharma, A., Mitchell, E., et al. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS, 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
 
 ## 10. Worked Example
 

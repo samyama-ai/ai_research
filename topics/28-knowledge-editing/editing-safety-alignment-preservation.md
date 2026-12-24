@@ -4,10 +4,11 @@ title: "Editing Safety Alignment Without Breaking It"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Safety Alignment Without Breaking It
@@ -97,6 +98,8 @@ The obstruction is **confounded measurement plus non-identifiability**, in that 
 - **Refusal-subspace-aware updating:** project $\Delta\theta$ off $\hat r_\ell$ before applying. Discussed in interpretability circles (EleutherAI, independent alignment researchers); no strong published evaluation. *(frontier — verify)*
 - **Editing-as-attack.** Editing as a stealthy backdoor vector into open-weight releases (Chen et al. 2024 line of work).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Arditi et al. (2024) on *Refusal in Language Models Is Mediated by a Single Direction* ([DOI](https://doi.org/10.52202/079017-4322)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the cheap refusal-direction statistic $\kappa_\ell$ predict adaptive-ASR rise from editing?
@@ -108,21 +111,23 @@ The obstruction is **confounded measurement plus non-identifiability**, in that 
 
 ## 9. Key References
 
-- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022 — arXiv:2202.05262
-- **[Foundational]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023 — arXiv:2210.07229
-- **[SOTA]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024 — arXiv:2310.03693
-- **[SOTA]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024 — arXiv:2406.11717
-- **[SOTA]** Wei, Wang, Wang, Chen, Kolter, Fredrikson, Chen. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML 2024 — arXiv:2402.05162
-- **[SOTA]** Qi, Panda, Lyu, Ma, Roy, Beirami, Mittal, Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025 — arXiv:2406.05946
-- Gu, Xu, Ma, Lu, Ling, Chang, Peng. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP 2024 — arXiv:2401.04700
-- Hazra, Layek, Banerjee, Poria. *Sowing the Wind, Reaping the Whirlwind: The Impact of Editing Language Models.* ACL Findings 2024 — arXiv:2401.10647
-- Gupta, Rao, Anumanchipalli. *Model Editing at Scale Leads to Gradual and Catastrophic Forgetting.* ACL Findings 2024 — arXiv:2401.07453
-- Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024 — arXiv:2307.12976
-- Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing.* NeurIPS 2023 — arXiv:2301.04213
-- Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024 — arXiv:2402.04249
-- Zou, Phan, Wang, Duenas, Lin, Andriushchenko, Wang, Kolter, Fredrikson, Hendrycks. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS 2024 — arXiv:2406.04313
-- **[Survey]** Wang et al. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024 — arXiv:2310.16218
-- **[Survey]** Yao, Wang, Tian, Cheng, Li, Deng, Chen, Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023 — arXiv:2305.13172
+- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS 2022 — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[Foundational]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR 2023 — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Qi, Zeng, Xie, Chen, Jia, Mittal, Henderson. *Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!* ICLR 2024 — [arXiv:2310.03693](https://arxiv.org/abs/2310.03693)
+- **[SOTA]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS 2024 — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[SOTA]** Wei, Wang, Wang, Chen, Kolter, Fredrikson, Chen. *Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications.* ICML 2024 — [arXiv:2402.05162](https://arxiv.org/abs/2402.05162)
+- **[SOTA]** Qi, Panda, Lyu, Ma, Roy, Beirami, Mittal, Henderson. *Safety Alignment Should Be Made More Than Just a Few Tokens Deep.* ICLR 2025 — [arXiv:2406.05946](https://arxiv.org/abs/2406.05946)
+- Gu, Xu, Ma, Lu, Ling, Chang, Peng. *Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue.* EMNLP 2024 — [arXiv:2401.04700](https://arxiv.org/abs/2401.04700) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.934)
+- Hazra, Layek, Banerjee, Poria. *Sowing the Wind, Reaping the Whirlwind: The Impact of Editing Language Models.* ACL Findings 2024 — [arXiv:2401.10647](https://arxiv.org/abs/2401.10647) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.960)
+- Gupta, Rao, Anumanchipalli. *Model Editing at Scale Leads to Gradual and Catastrophic Forgetting.* ACL Findings 2024 — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL 2024 — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing.* NeurIPS 2023 — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- Mazeika et al. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal.* ICML 2024 — [arXiv:2402.04249](https://arxiv.org/abs/2402.04249)
+- Zou, Phan, Wang, Duenas, Lin, Andriushchenko, Wang, Kolter, Fredrikson, Hendrycks. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS 2024 — [arXiv:2406.04313](https://arxiv.org/abs/2406.04313) — [DOI](https://doi.org/10.52202/079017-2651)
+- **[Survey]** Wang et al. *Knowledge Editing for Large Language Models: A Survey.* ACM Computing Surveys, 2024 — [arXiv:2310.16218](https://arxiv.org/abs/2310.16218) — [DOI](https://doi.org/10.1145/3698590)
+- **[Survey]** Yao, Wang, Tian, Cheng, Li, Deng, Chen, Zhang. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP 2023 — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Andy Arditi, Oscar Obeso, et al.. *Refusal in Language Models Is Mediated by a Single Direction.* 2024. — [DOI](https://doi.org/10.52202/079017-4322)
 
 ## 10. Worked Example
 

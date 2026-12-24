@@ -4,10 +4,11 @@ title: "Construct Validity of Reasoning Benchmarks"
 topic: 19-evaluation
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Construct Validity of Reasoning Benchmarks
@@ -111,24 +112,24 @@ Compounding this: the contamination nuisance $\eta_1$ is *item-specific*, so it 
 
 ## 9. Key References
 
-- **[Foundational]** Cronbach, L. J. & Meehl, P. E. *Construct Validity in Psychological Tests.* Psychological Bulletin, 1955.
-- **[Foundational]** Campbell, D. T. & Fiske, D. W. *Convergent and Discriminant Validation by the Multitrait-Multimethod Matrix.* Psychological Bulletin, 1959.
+- **[Foundational]** Cronbach, L. J. & Meehl, P. E. *Construct Validity in Psychological Tests.* Psychological Bulletin, 1955 — [DOI](https://doi.org/10.1037/h0040957)
+- **[Foundational]** Campbell, D. T. & Fiske, D. W. *Convergent and Discriminant Validation by the Multitrait-Multimethod Matrix.* Psychological Bulletin, 1959 — [DOI](https://doi.org/10.1037/h0046016)
 - **[Foundational]** Messick, S. *Validity of Psychological Assessment.* American Psychologist, 1995.
-- **[Foundational]** Raji, I. D., Denton, E., Bender, E. M., Hanna, A. & Paullada, A. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2111.15366
-- **[Foundational]** Jacobs, A. Z. & Wallach, H. *Measurement and Fairness.* ACM FAccT, 2021.
-- **[Foundational]** Bowman, S. R. & Dahl, G. E. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — arXiv:2104.02145
-- **[SOTA]** Sclar, M., Choi, Y., Tsvetkov, Y. & Suhr, A. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — arXiv:2310.11324
-- **[SOTA]** Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio, S. & Farajtabar, M. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR, 2025. — arXiv:2410.05229
-- **[SOTA]** Zhang, H. et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — arXiv:2405.00332
-- **[SOTA]** Oren, Y., Meister, N., Chatterji, N., Ladhak, F. & Hashimoto, T. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** Ruan, Y., Maddison, C. J. & Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** Gema, A. P. et al. *Are We Done with MMLU?* NAACL, 2025. — arXiv:2406.04127
-- **[SOTA]** Vendrow, J., Vendrow, E., Beery, S. & Madry, A. *Do Large Language Model Benchmarks Test Reliability?* 2025. — arXiv:2502.03461
-- **[SOTA]** Miller, E. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
-- **[SOTA]** McCoy, R. T., Yao, S., Friedman, D., Hardy, M. & Griffiths, T. L. *Embers of Autoregression Show How Large Language Models Are Shaped by the Problem They Are Trained to Solve.* PNAS, 2024.
-- **[Survey]** Chollet, F. *On the Measure of Intelligence.* 2019. — arXiv:1911.01547
-- **[Survey]** Biderman, S. et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — arXiv:2405.14782
-- **[Survey]** Liang, P. et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — arXiv:2211.09110
+- **[Foundational]** Raji, I. D., Denton, E., Bender, E. M., Hanna, A. & Paullada, A. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2111.15366](https://arxiv.org/abs/2111.15366)
+- **[Foundational]** Jacobs, A. Z. & Wallach, H. *Measurement and Fairness.* ACM FAccT, 2021 — [DOI](https://doi.org/10.1145/3442188.3445901)
+- **[Foundational]** Bowman, S. R. & Dahl, G. E. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — [arXiv:2104.02145](https://arxiv.org/abs/2104.02145) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.385)
+- **[SOTA]** Sclar, M., Choi, Y., Tsvetkov, Y. & Suhr, A. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[SOTA]** Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio, S. & Farajtabar, M. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models.* ICLR, 2025. — [arXiv:2410.05229](https://arxiv.org/abs/2410.05229)
+- **[SOTA]** Zhang, H. et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Oren, Y., Meister, N., Chatterji, N., Ladhak, F. & Hashimoto, T. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Ruan, Y., Maddison, C. J. & Hashimoto, T. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Gema, A. P. et al. *Are We Done with MMLU?* NAACL, 2025. — [arXiv:2406.04127](https://arxiv.org/abs/2406.04127)
+- **[SOTA]** Vendrow, J., Vendrow, E., Beery, S. & Madry, A. *Do Large Language Model Benchmarks Test Reliability?* 2025. — [arXiv:2502.03461](https://arxiv.org/abs/2502.03461)
+- **[SOTA]** Miller, E. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[SOTA]** McCoy, R. T., Yao, S., Friedman, D., Hardy, M. & Griffiths, T. L. *Embers of Autoregression Show How Large Language Models Are Shaped by the Problem They Are Trained to Solve.* PNAS, 2024 — [DOI](https://doi.org/10.1073/pnas.2322420121)
+- **[Survey]** Chollet, F. *On the Measure of Intelligence.* 2019. — [arXiv:1911.01547](https://arxiv.org/abs/1911.01547)
+- **[Survey]** Biderman, S. et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — [arXiv:2405.14782](https://arxiv.org/abs/2405.14782)
+- **[Survey]** Liang, P. et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — [arXiv:2211.09110](https://arxiv.org/abs/2211.09110)
 
 ## 10. Worked Example
 

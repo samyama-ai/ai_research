@@ -4,10 +4,11 @@ title: "Correct Probabilistic Interpretation of Guidance Weights Above One"
 topic: 34-diffusion-generative
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Correct Probabilistic Interpretation of Guidance Weights Above One
@@ -92,17 +93,17 @@ Evaluation: FID is a Fréchet distance between Gaussian fits in Inception space.
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Ho, Tim Salimans. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models and Downstream Applications. — arXiv:2207.12598
-- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021. — arXiv:2105.05233
-- **[SOTA / theory]** Arwen Bradley, Preetum Nakkiran. *Classifier-Free Guidance is a Predictor-Corrector.* 2024. — arXiv:2408.09000
-- **[SOTA / theory]** Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, Jianfeng Lu. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024. — arXiv:2409.13074
-- **[Theory]** Yuchen Wu, Minshuo Chen, Zihao Li, Mengdi Wang, Yuting Wei. *Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models.* ICML 2024. — arXiv:2403.01639
-- **[SOTA / empirical]** Tero Karras, Miika Aittala, Tuomas Kynkäänniemi, Jaakko Lehtinen, Timo Aila, Samuli Laine. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024. — arXiv:2406.02507
-- **[SOTA / empirical]** Tuomas Kynkäänniemi, Miika Aittala, Tero Karras, Samuli Laine, Timo Aila, Jaakko Lehtinen. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024. — arXiv:2404.07724
-- **[Method]** Marta Skreta, Tara Akhound-Sadegh, Arwen Bradley, Preetum Nakkiran, et al. *Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of Experts.* 2025. — arXiv:2503.02819
-- **[Method]** Yilun Du, Conor Durkan, Robin Strudel, Joshua B. Tenenbaum, Sander Dieleman, Rob Fergus, Jascha Sohl-Dickstein, Arnaud Doucet, Will Grathwohl. *Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC.* ICML 2023. — arXiv:2302.11552
-- **[Method]** Seyedmorteza Sadat, Otmar Hilliges, Romann M. Weber. *Eliminating Oversaturation and Artifacts of High Guidance Scales in Diffusion Models.* ICLR 2025. — arXiv:2410.02416
-- **[Measurement]** Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — arXiv:1904.06991
+- **[Foundational]** Jonathan Ho, Tim Salimans. *Classifier-Free Diffusion Guidance.* NeurIPS 2021 Workshop on Deep Generative Models and Downstream Applications. — [arXiv:2207.12598](https://arxiv.org/abs/2207.12598)
+- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS 2021. — [arXiv:2105.05233](https://arxiv.org/abs/2105.05233)
+- **[SOTA / theory]** Arwen Bradley, Preetum Nakkiran. *Classifier-Free Guidance is a Predictor-Corrector.* 2024. — [arXiv:2408.09000](https://arxiv.org/abs/2408.09000)
+- **[SOTA / theory]** Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, Jianfeng Lu. *What does guidance do? A fine-grained analysis in a simple setting.* NeurIPS 2024. — [arXiv:2409.13074](https://arxiv.org/abs/2409.13074) — [DOI](https://doi.org/10.52202/079017-2698)
+- **[Theory]** Yuchen Wu, Minshuo Chen, Zihao Li, Mengdi Wang, Yuting Wei. *Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models.* ICML 2024. — [arXiv:2403.01639](https://arxiv.org/abs/2403.01639)
+- **[SOTA / empirical]** Tero Karras, Miika Aittala, Tuomas Kynkäänniemi, Jaakko Lehtinen, Timo Aila, Samuli Laine. *Guiding a Diffusion Model with a Bad Version of Itself.* NeurIPS 2024. — [arXiv:2406.02507](https://arxiv.org/abs/2406.02507)
+- **[SOTA / empirical]** Tuomas Kynkäänniemi, Miika Aittala, Tero Karras, Samuli Laine, Timo Aila, Jaakko Lehtinen. *Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models.* NeurIPS 2024. — [arXiv:2404.07724](https://arxiv.org/abs/2404.07724)
+- **[Method]** Marta Skreta, Tara Akhound-Sadegh, Arwen Bradley, Preetum Nakkiran, et al. *Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of Experts.* 2025. — [arXiv:2503.02819](https://arxiv.org/abs/2503.02819)
+- **[Method]** Yilun Du, Conor Durkan, Robin Strudel, Joshua B. Tenenbaum, Sander Dieleman, Rob Fergus, Jascha Sohl-Dickstein, Arnaud Doucet, Will Grathwohl. *Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC.* ICML 2023. — [arXiv:2302.11552](https://arxiv.org/abs/2302.11552)
+- **[Method]** Seyedmorteza Sadat, Otmar Hilliges, Romann M. Weber. *Eliminating Oversaturation and Artifacts of High Guidance Scales in Diffusion Models.* ICLR 2025. — [arXiv:2410.02416](https://arxiv.org/abs/2410.02416)
+- **[Measurement]** Tuomas Kynkäänniemi, Tero Karras, Samuli Laine, Jaakko Lehtinen, Timo Aila. *Improved Precision and Recall Metric for Assessing Generative Models.* NeurIPS 2019. — [arXiv:1904.06991](https://arxiv.org/abs/1904.06991)
 
 ## 10. Worked Example
 

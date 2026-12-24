@@ -4,10 +4,11 @@ title: "The Robustness-Accuracy Tradeoff as a Law or Artifact"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Robustness-Accuracy Tradeoff as a Law or Artifact
@@ -98,6 +99,8 @@ Third: compute. The data-scaling arm that would settle the empirical variant cos
 - **Certified training** (randomized smoothing, IBP successors) where the tradeoff is measured against a *proved* bound rather than an attack, removing the slack term at the cost of much weaker accuracy.
 - **Transfer to LLMs** — whether jailbreak robustness trades against capability is the same question in a setting where $B_\varepsilon$ is not even metric. Measurement is worse defined than in vision.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)); and Vassilev (2025) on *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations* ([DOI](https://doi.org/10.6028/nist.ai.100-2e2025)).
+
 ## 8. Concrete Next Experiment
 
 **Question to decide:** is the residual CIFAR-10 clean-accuracy gap an estimation artifact?
@@ -110,22 +113,24 @@ Third: compute. The data-scaling arm that would settle the empirical variant cos
 
 ## 9. Key References
 
-- **[Foundational]** D. Tsipras, S. Santurkar, L. Engstrom, A. Turner, A. Madry. *Robustness May Be at Odds with Accuracy.* ICLR 2019. — arXiv:1805.12152
-- **[Foundational]** A. Madry, A. Makelov, L. Schmidt, D. Tsipras, A. Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR 2018. — arXiv:1706.06083
-- **[Foundational]** H. Zhang, Y. Yu, J. Jiao, E. Xing, L. El Ghaoui, M. Jordan. *Theoretically Principled Trade-off between Robustness and Accuracy.* ICML 2019. — arXiv:1901.08573
-- **[Key counter-result]** Y.-Y. Yang, C. Rashtchian, H. Zhang, R. Salakhutdinov, K. Chaudhuri. *A Closer Look at Accuracy vs. Robustness.* NeurIPS 2020. — arXiv:2003.02460
-- **[Key counter-result]** A. Raghunathan, S. M. Xie, F. Yang, J. Duchi, P. Liang. *Understanding and Mitigating the Tradeoff Between Robustness and Accuracy.* ICML 2020. — arXiv:2002.10716
-- **[Sample complexity]** L. Schmidt, S. Santurkar, D. Tsipras, K. Talwar, A. Madry. *Adversarially Robust Generalization Requires More Data.* NeurIPS 2018. — arXiv:1804.11285
-- **[SOTA]** Z. Wang, X. Pang, C. Du, M. Lin, W. Liu, S. Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML 2023. — arXiv:2302.04638
-- **[SOTA]** S. Gowal, S.-A. Rebuffi, O. Wiles, F. Stimberg, D. A. Calian, T. Mann. *Improving Robustness using Generated Data.* NeurIPS 2021. — arXiv:2110.09468
-- **[Measurement]** F. Croce, M. Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML 2020. — arXiv:2003.01690
-- **[Benchmark]** F. Croce, M. Andriushchenko, V. Sehwag, E. Debenedetti, N. Flammarion, M. Chiang, P. Mittal, M. Hein. *RobustBench: a standardized adversarial robustness benchmark.* NeurIPS Datasets & Benchmarks 2021. — arXiv:2010.09670
-- **[Optimization artifact]** L. Rice, E. Wong, J. Z. Kolter. *Overfitting in Adversarially Robust Deep Learning.* ICML 2020. — arXiv:2002.11569
-- **[Theory]** E. Dobriban, H. Hassani, D. Hong, A. Robey. *Provable Tradeoffs in Adversarially Robust Classification.* IEEE Transactions on Information Theory, 2023. — arXiv:2006.05161
-- **[Theory]** A. N. Bhagoji, D. Cullina, P. Mittal. *Lower Bounds on Adversarial Robustness from Optimal Transport.* NeurIPS 2019. — arXiv:1909.12272
-- **[Counterexample to the simple story]** C. Xie, M. Tan, B. Gong, J. Wang, A. Yuille, Q. V. Le. *Adversarial Examples Improve Image Recognition.* CVPR 2020. — arXiv:1911.09665
-- **[Scaling]** B. R. Bartoldson, J. Diffenderfer, K. Parasyris, B. Kailkhura. *Adversarial Robustness Limits via Scaling-Law and Human-Alignment Studies.* ICML 2024. — arXiv:2404.09349
-- **[Survey]** A. Chakraborty, M. Alam, V. Dey, A. Chattopadhyay, D. Mukhopadhyay. *A Survey on Adversarial Attacks and Defences.* CAAI Transactions on Intelligence Technology, 2021.
+- **[Foundational]** D. Tsipras, S. Santurkar, L. Engstrom, A. Turner, A. Madry. *Robustness May Be at Odds with Accuracy.* ICLR 2019. — [arXiv:1805.12152](https://arxiv.org/abs/1805.12152)
+- **[Foundational]** A. Madry, A. Makelov, L. Schmidt, D. Tsipras, A. Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR 2018. — [arXiv:1706.06083](https://arxiv.org/abs/1706.06083)
+- **[Foundational]** H. Zhang, Y. Yu, J. Jiao, E. Xing, L. El Ghaoui, M. Jordan. *Theoretically Principled Trade-off between Robustness and Accuracy.* ICML 2019. — [arXiv:1901.08573](https://arxiv.org/abs/1901.08573)
+- **[Key counter-result]** Y.-Y. Yang, C. Rashtchian, H. Zhang, R. Salakhutdinov, K. Chaudhuri. *A Closer Look at Accuracy vs. Robustness.* NeurIPS 2020. — [arXiv:2003.02460](https://arxiv.org/abs/2003.02460)
+- **[Key counter-result]** A. Raghunathan, S. M. Xie, F. Yang, J. Duchi, P. Liang. *Understanding and Mitigating the Tradeoff Between Robustness and Accuracy.* ICML 2020. — [arXiv:2002.10716](https://arxiv.org/abs/2002.10716)
+- **[Sample complexity]** L. Schmidt, S. Santurkar, D. Tsipras, K. Talwar, A. Madry. *Adversarially Robust Generalization Requires More Data.* NeurIPS 2018. — [arXiv:1804.11285](https://arxiv.org/abs/1804.11285)
+- **[SOTA]** Z. Wang, X. Pang, C. Du, M. Lin, W. Liu, S. Yan. *Better Diffusion Models Further Improve Adversarial Training.* ICML 2023. — [arXiv:2302.04638](https://arxiv.org/abs/2302.04638)
+- **[SOTA]** S. Gowal, S.-A. Rebuffi, O. Wiles, F. Stimberg, D. A. Calian, T. Mann. *Improving Robustness using Generated Data.* NeurIPS 2021. — [arXiv:2110.09468](https://arxiv.org/abs/2110.09468)
+- **[Measurement]** F. Croce, M. Hein. *Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks.* ICML 2020. — [arXiv:2003.01690](https://arxiv.org/abs/2003.01690)
+- **[Benchmark]** F. Croce, M. Andriushchenko, V. Sehwag, E. Debenedetti, N. Flammarion, M. Chiang, P. Mittal, M. Hein. *RobustBench: a standardized adversarial robustness benchmark.* NeurIPS Datasets & Benchmarks 2021. — [arXiv:2010.09670](https://arxiv.org/abs/2010.09670)
+- **[Optimization artifact]** L. Rice, E. Wong, J. Z. Kolter. *Overfitting in Adversarially Robust Deep Learning.* ICML 2020. — [arXiv:2002.11569](https://arxiv.org/abs/2002.11569)
+- **[Theory]** E. Dobriban, H. Hassani, D. Hong, A. Robey. *Provable Tradeoffs in Adversarially Robust Classification.* IEEE Transactions on Information Theory, 2023. — [arXiv:2006.05161](https://arxiv.org/abs/2006.05161) — [DOI](https://doi.org/10.1109/tit.2022.3205449)
+- **[Theory]** A. N. Bhagoji, D. Cullina, P. Mittal. *Lower Bounds on Adversarial Robustness from Optimal Transport.* NeurIPS 2019. — [arXiv:1909.12272](https://arxiv.org/abs/1909.12272)
+- **[Counterexample to the simple story]** C. Xie, M. Tan, B. Gong, J. Wang, A. Yuille, Q. V. Le. *Adversarial Examples Improve Image Recognition.* CVPR 2020. — [arXiv:1911.09665](https://arxiv.org/abs/1911.09665) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00090)
+- **[Scaling]** B. R. Bartoldson, J. Diffenderfer, K. Parasyris, B. Kailkhura. *Adversarial Robustness Limits via Scaling-Law and Human-Alignment Studies.* ICML 2024. — [arXiv:2404.09349](https://arxiv.org/abs/2404.09349)
+- **[Survey]** A. Chakraborty, M. Alam, V. Dey, A. Chattopadhyay, D. Mukhopadhyay. *A Survey on Adversarial Attacks and Defences.* CAAI Transactions on Intelligence Technology, 2021 — [DOI](https://doi.org/10.1049/cit2.12028)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
+- **[SOTA]** Apostol Vassilev. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations.* 2025. — [DOI](https://doi.org/10.6028/nist.ai.100-2e2025)
 
 ## 10. Worked Example
 

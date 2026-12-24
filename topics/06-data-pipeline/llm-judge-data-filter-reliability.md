@@ -4,10 +4,11 @@ title: "Reliability of LLM-as-Judge for Data Filtering"
 topic: 06-data-pipeline
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reliability of LLM-as-Judge for Data Filtering
@@ -95,6 +96,8 @@ Third: **evaluation that does not measure what it names.** An 85% agreement rate
 - **Datamodels and influence at scale** (MIT — Madry group) as a route to approximating $U(S)$ without a run per set; cost still prohibitive at $N \sim 10^{10}$ *(frontier — verify)*.
 - **Fairness of filters.** Follow-on work to Dodge et al. on which dialects and registers judges discard; see the sibling entry `06-data-pipeline/filtering-disparate-impact.md`.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does human-agreement rate predict downstream quality of the resulting keep-set?
@@ -109,18 +112,19 @@ Third: **evaluation that does not measure what it names.** An 85% agreement rate
 
 ## 9. Key References
 
-- **[Foundational]** Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
-- **[Foundational]** Peiyi Wang, Lei Li, Liang Chen, et al. *Large Language Models are not Fair Evaluators.* ACL, 2024. — arXiv:2305.17926
-- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.17557
-- **[SOTA]** Jeffrey Li, Alex Fang, Georgios Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.11794
-- **[SOTA]** Yann Dubois, Balázs Galambosi, Percy Liang, Tatsunori Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* COLM, 2024. — arXiv:2404.04475
-- **[SOTA]** Arjun Panickssery, Samuel R. Bowman, Shi Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — arXiv:2404.13076
-- **[Method]** Noveen Sachdeva, Benjamin Coleman, Wang-Cheng Kang, et al. *How to Train Data-Efficient LLMs.* 2024. — arXiv:2402.09668
-- **[Method]** Alexander Wettig, Aatmik Gupta, Saumya Malik, Danqi Chen. *QuRating: Selecting High-Quality Data for Training Language Models.* ICML, 2024. — arXiv:2402.09739
-- **[Method]** Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic. *Prediction-Powered Inference.* Science, 2023.
-- **[Empirical]** Max Marion, Ahmet Üstün, Luiza Pozzobon, et al. *When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale.* 2023. — arXiv:2309.04564
-- **[Empirical]** Jesse Dodge, Maarten Sap, Ana Marasović, et al. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021. — arXiv:2104.08758
-- **[Survey]** Jiawei Gu, Xuhui Jiang, Zhichao Shi, et al. *A Survey on LLM-as-a-Judge.* 2024. — arXiv:2411.15594
+- **[Foundational]** Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[Foundational]** Peiyi Wang, Lei Li, Liang Chen, et al. *Large Language Models are not Fair Evaluators.* ACL, 2024. — [arXiv:2305.17926](https://arxiv.org/abs/2305.17926)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, et al. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.17557](https://arxiv.org/abs/2406.17557) — [DOI](https://doi.org/10.52202/079017-0970)
+- **[SOTA]** Jeffrey Li, Alex Fang, Georgios Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[SOTA]** Yann Dubois, Balázs Galambosi, Percy Liang, Tatsunori Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* COLM, 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[SOTA]** Arjun Panickssery, Samuel R. Bowman, Shi Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — [arXiv:2404.13076](https://arxiv.org/abs/2404.13076)
+- **[Method]** Noveen Sachdeva, Benjamin Coleman, Wang-Cheng Kang, et al. *How to Train Data-Efficient LLMs.* 2024. — [arXiv:2402.09668](https://arxiv.org/abs/2402.09668)
+- **[Method]** Alexander Wettig, Aatmik Gupta, Saumya Malik, Danqi Chen. *QuRating: Selecting High-Quality Data for Training Language Models.* ICML, 2024. — [arXiv:2402.09739](https://arxiv.org/abs/2402.09739)
+- **[Method]** Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic. *Prediction-Powered Inference.* Science, 2023 — [DOI](https://doi.org/10.1126/science.adi6000)
+- **[Empirical]** Max Marion, Ahmet Üstün, Luiza Pozzobon, et al. *When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale.* 2023. — [arXiv:2309.04564](https://arxiv.org/abs/2309.04564)
+- **[Empirical]** Jesse Dodge, Maarten Sap, Ana Marasović, et al. *Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus.* EMNLP, 2021. — [arXiv:2104.08758](https://arxiv.org/abs/2104.08758) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.98)
+- **[Survey]** Jiawei Gu, Xuhui Jiang, Zhichao Shi, et al. *A Survey on LLM-as-a-Judge.* 2024. — [arXiv:2411.15594](https://arxiv.org/abs/2411.15594) — [DOI](https://doi.org/10.4230/lipics.esem.2026.12)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

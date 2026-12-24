@@ -4,10 +4,11 @@ title: "Overthinking: Accuracy Loss From Excess Reasoning Length"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Overthinking: Accuracy Loss From Excess Reasoning Length
@@ -96,6 +97,8 @@ There is no known way to hold competence fixed while moving length. Compounding 
 - **Model-side budget APIs**: frontier vendors now expose explicit thinking budgets, which makes budget sweeps cheap to run and is the most likely source of a decisive dataset *(frontier — verify)*.
 - **Confidence-gated early exit**: stop when internal answer confidence stabilises. Reports parity at lower cost; a causal claim about overthinking is not established by parity results.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)); and Hao et al. (2025) on *Training Large Language Models to Reason in a Continuous Latent Space* ([DOI](https://doi.org/10.52202/087201-0388)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does $A_{\text{do}}(\ell)$ turn over on a natural benchmark, or is the negative slope entirely selection?
@@ -108,18 +111,20 @@ There is no known way to hold competence fixed while moving length. Compounding 
 
 ## 9. Key References
 
-- **[Foundational]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[Foundational]** Chen et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* 2024. — arXiv:2412.21187
-- **[SOTA]** Muennighoff, Yang, Shi, Li, Fei-Fei, Hajishirzi, Zettlemoyer, Liang, Candès, Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- **[SOTA]** Gema et al. *Inverse Scaling in Test-Time Compute.* 2025. — arXiv:2507.14417
-- **[SOTA]** Aggarwal, Welleck. *L1: Controlling How Long a Reasoning Model Thinks with Reinforcement Learning.* 2025. — arXiv:2503.04697
-- **[Empirical]** Ballon, Algaba, Ginis. *The Relationship Between Reasoning and Performance in Large Language Models — o3 (mini) Thinks Harder, Not Longer.* 2025. — arXiv:2502.15631
-- **[Empirical]** Hassid et al. *Don't Overthink It: Preferring Shorter Thinking Chains for Improved LLM Reasoning.* 2025. — arXiv:2505.17813
-- **[Empirical]** Cuadron et al. *The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks.* 2025. — arXiv:2502.08235
-- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024.
-- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024.
-- **[Survey]** Sui et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* 2025. — arXiv:2503.16419
-- **[Survey]** Sprague, Yin, Rodriguez, Jiang, Wadhwa, Singhal, Zhao, Ye, Mahowald, Durrett. *To CoT or Not to CoT? Chain-of-Thought Helps Mainly on Math and Symbolic Reasoning.* ICLR 2025. — arXiv:2409.12183
+- **[Foundational]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[Foundational]** Chen et al. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs.* 2024. — [arXiv:2412.21187](https://arxiv.org/abs/2412.21187)
+- **[SOTA]** Muennighoff, Yang, Shi, Li, Fei-Fei, Hajishirzi, Zettlemoyer, Liang, Candès, Hashimoto. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- **[SOTA]** Gema et al. *Inverse Scaling in Test-Time Compute.* 2025. — [arXiv:2507.14417](https://arxiv.org/abs/2507.14417)
+- **[SOTA]** Aggarwal, Welleck. *L1: Controlling How Long a Reasoning Model Thinks with Reinforcement Learning.* 2025. — [arXiv:2503.04697](https://arxiv.org/abs/2503.04697)
+- **[Empirical]** Ballon, Algaba, Ginis. *The Relationship Between Reasoning and Performance in Large Language Models — o3 (mini) Thinks Harder, Not Longer.* 2025. — [arXiv:2502.15631](https://arxiv.org/abs/2502.15631) — [DOI](https://doi.org/10.1038/s41598-026-50923-2)
+- **[Empirical]** Hassid et al. *Don't Overthink It: Preferring Shorter Thinking Chains for Improved LLM Reasoning.* 2025. — [arXiv:2505.17813](https://arxiv.org/abs/2505.17813)
+- **[Empirical]** Cuadron et al. *The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks.* 2025. — [arXiv:2502.08235](https://arxiv.org/abs/2502.08235) — [DOI](https://doi.org/10.3929/ethz-c-000793179)
+- **[Theory]** Merrill, Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR 2024 — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory]** Li, Liu, Zhou, Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR 2024 — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Survey]** Sui et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* 2025. — [arXiv:2503.16419](https://arxiv.org/abs/2503.16419)
+- **[Survey]** Sprague, Yin, Rodriguez, Jiang, Wadhwa, Singhal, Zhao, Ye, Mahowald, Durrett. *To CoT or Not to CoT? Chain-of-Thought Helps Mainly on Math and Symbolic Reasoning.* ICLR 2025. — [arXiv:2409.12183](https://arxiv.org/abs/2409.12183)
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, et al.. *Training Large Language Models to Reason in a Continuous Latent Space.* 2025. — [DOI](https://doi.org/10.52202/087201-0388)
 
 ## 10. Worked Example
 

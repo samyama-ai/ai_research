@@ -4,10 +4,11 @@ title: "Formal Expressivity of Linear Attention Over Long Sequences"
 topic: 14-long-context
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Formal Expressivity of Linear Attention Over Long Sequences
@@ -99,6 +100,8 @@ Secondary: benchmark confounding. Needle-in-a-haystack and its relatives measure
 - **Test-time-training / fast-weight views.** Treating the recurrent state as an inner-loop learner (Stanford, Sakana-adjacent groups) — reframes capacity as an online-learning regret question *(frontier — verify)*.
 - **Circuit-complexity refinement.** Attempts to find a class finer than $\mathrm{TC}^0$ that separates the families *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Parallelizing Linear Transformers with the Delta Rule over Sequence Length* ([DOI](https://doi.org/10.52202/079017-3668)); and Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the linear-attention recall gap representational or optimizational at matched state?
@@ -110,20 +113,22 @@ Secondary: benchmark confounding. Needle-in-a-haystack and its relatives measure
 
 ## 9. Key References
 
-- **[Foundational]** Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, François Fleuret. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.* ICML, 2020. — arXiv:2006.16236
-- **[Foundational]** Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021. — arXiv:2102.11174
-- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023.
-- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Theory]** Satwik Bhattamishra, Michael Hahn, Phil Blunsom, Varun Kanade. *Separations in the Representational Capabilities of Transformers and Recurrent Architectures.* NeurIPS, 2024. — arXiv:2406.09347
-- **[Theory]** Kaiyue Wen, Xingyu Dang, Kaifeng Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — arXiv:2402.18510
-- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — arXiv:2312.06635
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — arXiv:2412.06464
-- **[SOTA]** Riccardo Grazzi, Julien Siems, Jörg Franke, Arber Zela, Frank Hutter, Massimiliano Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — arXiv:2411.12537
-- **[Empirical]** Simran Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Empirical]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
-- **[Benchmark]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
+- **[Foundational]** Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, François Fleuret. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.* ICML, 2020. — [arXiv:2006.16236](https://arxiv.org/abs/2006.16236)
+- **[Foundational]** Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber. *Linear Transformers Are Secretly Fast Weight Programmers.* ICML, 2021. — [arXiv:2102.11174](https://arxiv.org/abs/2102.11174)
+- **[Theory]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory]** William Merrill, Jackson Petty, Ashish Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Satwik Bhattamishra, Michael Hahn, Phil Blunsom, Varun Kanade. *Separations in the Representational Capabilities of Transformers and Recurrent Architectures.* NeurIPS, 2024. — [arXiv:2406.09347](https://arxiv.org/abs/2406.09347) — [DOI](https://doi.org/10.52202/079017-1135)
+- **[Theory]** Kaiyue Wen, Xingyu Dang, Kaifeng Lyu. *RNNs are not Transformers (Yet): The Key Bottleneck on In-context Retrieval.* 2024. — [arXiv:2402.18510](https://arxiv.org/abs/2402.18510)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[SOTA]** Riccardo Grazzi, Julien Siems, Jörg Franke, Arber Zela, Frank Hutter, Massimiliano Pontil. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues.* ICLR, 2025. — [arXiv:2411.12537](https://arxiv.org/abs/2411.12537)
+- **[Empirical]** Simran Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Empirical]** Roger Waleffe et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Benchmark]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Songlin Yang, Bailin Wang, et al.. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* 2024. — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
 
 ## 10. Worked Example
 

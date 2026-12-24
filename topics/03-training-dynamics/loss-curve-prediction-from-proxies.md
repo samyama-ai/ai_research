@@ -4,10 +4,11 @@ title: "Loss Curve Predictability from Small Proxies"
 topic: 03-training-dynamics
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loss Curve Predictability from Small Proxies
@@ -108,6 +109,8 @@ Two aggravating factors, both real but secondary:
 - **Proxy-driven data mixing** — DoReMi (Xie et al. 2023) and RegMix (Liu et al. 2024) use small proxies to choose mixtures for large runs; this is proxy *ranking*, a weaker predicate than curve prediction, and it works better.
 - *(frontier — verify)* Uncertainty-calibrated scaling laws with Bayesian posteriors over $(E,\alpha,\beta)$, and multi-seed proxy suites sized to resolve $E$. Reported informally by several industrial labs; no controlled public evaluation.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a proxy suite at $10^{-3}$ of target compute predict the target's *curve* to within seed noise?
@@ -121,21 +124,22 @@ Cost: roughly 1.1× a single 3B/300B run, i.e. a few thousand GPU-hours — with
 
 ## 9. Key References
 
-- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Foundational]** Rosenfeld, Rosenfeld, Belinkov, Shavit. *A Constructive Prediction of the Generalization Error Across Scales.* ICLR 2020. — arXiv:1909.12673
-- **[SOTA]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024. — arXiv:2410.11840
-- **[SOTA]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* 2024. — arXiv:2403.08540
-- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS 2024. — arXiv:2405.10938
-- **[SOTA]** Wortsman, Dehghani, Gilmer, et al. *Small-Scale Proxies for Large-Scale Transformer Training Instabilities.* ICLR 2024. — arXiv:2309.14322
-- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — arXiv:2404.10102
-- **[Replication]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS 2024. — arXiv:2406.19146
-- **[Method]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — arXiv:2203.03466
-- **[Method]** Hägele, Bakouch, Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — arXiv:2405.18392
-- **[Method]** Caballero, Gupta, Rish, Krueger. *Broken Neural Scaling Laws.* ICLR 2023. — arXiv:2210.14891
-- **[Method]** Brandfonbrener, Anand, Vyas, Malach, Kakade. *Loss-to-Loss Prediction: Scaling Laws for All Datasets.* 2024. — arXiv:2411.12925
-- **[Critique]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — arXiv:2304.15004
-- **[Survey]** Mohr, van Rijn. *Learning Curves for Decision Making in Supervised Machine Learning: A Survey.* Machine Learning, 2024.
+- **[Foundational]** Kaplan, McCandlish, Henighan, Brown, et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann, Borgeaud, Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Rosenfeld, Rosenfeld, Belinkov, Shavit. *A Constructive Prediction of the Generalization Error Across Scales.* ICLR 2020. — [arXiv:1909.12673](https://arxiv.org/abs/1909.12673)
+- **[SOTA]** Choshen, Zhang, Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* 2024. — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[SOTA]** Gadre, Smyrnis, Shankar, et al. *Language Models Scale Reliably With Over-Training and on Downstream Tasks.* 2024. — [arXiv:2403.08540](https://arxiv.org/abs/2403.08540)
+- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Wortsman, Dehghani, Gilmer, et al. *Small-Scale Proxies for Large-Scale Transformer Training Instabilities.* ICLR 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Replication]** Besiroglu, Erdil, Barnett, You. *Chinchilla Scaling: A Replication Attempt.* 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[Replication]** Porian, Wortsman, Jitsev, Schmidt, Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models.* NeurIPS 2024. — [arXiv:2406.19146](https://arxiv.org/abs/2406.19146) — [DOI](https://doi.org/10.52202/079017-3189)
+- **[Method]** Yang, Hu, Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[Method]** Hägele, Bakouch, Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[Method]** Caballero, Gupta, Rish, Krueger. *Broken Neural Scaling Laws.* ICLR 2023. — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- **[Method]** Brandfonbrener, Anand, Vyas, Malach, Kakade. *Loss-to-Loss Prediction: Scaling Laws for All Datasets.* 2024. — [arXiv:2411.12925](https://arxiv.org/abs/2411.12925)
+- **[Critique]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Survey]** Mohr, van Rijn. *Learning Curves for Decision Making in Supervised Machine Learning: A Survey.* Machine Learning, 2024 — [DOI](https://doi.org/10.1007/s10994-024-06619-7)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

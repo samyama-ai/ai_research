@@ -4,10 +4,11 @@ title: "Grouped-Query Attention Quality Degradation Law"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grouped-Query Attention Quality Degradation Law
@@ -101,6 +102,8 @@ Third: the evaluation does not measure what it names. Benchmarks aggregate over 
 - **Hybrid attention stacks.** Mixing full-attention layers with linear/sliding-window layers changes what the KV budget is spent on and makes a single scalar $G$ the wrong parameterisation. *(frontier — verify)*
 - **Architecture scaling laws generally.** Groups fitting laws with architecture as an input rather than a fixed choice; GQA is a clean test case because it has exactly one integer knob.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Three model sizes: 160M, 600M, 1.4B non-embedding parameters, $H$ = 12/16/24, each trained from scratch on 20 tokens/parameter of an open corpus (e.g. FineWeb-Edu), fixed data order, 4k context. Sweep $G \in \{1, 2, 4, 8, H\}$ subject to $G \mid H$. Three seeds for the 160M and 600M grids, one seed at 1.4B. Roughly 60 runs, $\sim$400 A100-days.
@@ -115,19 +118,21 @@ estimated on the 160M/600M grids and tested against the held-out 1.4B runs. Deci
 
 ## 9. Key References
 
-- **[Foundational]** Noam Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — arXiv:1911.02150
-- **[Foundational / SOTA]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — arXiv:2305.13245
-- **[SOTA]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — arXiv:2405.04434
-- **[SOTA]** Reid Pope, Sholto Douglas, Aakanksha Chowdhery, et al. *Efficiently Scaling Transformer Inference.* MLSys 2023. — arXiv:2211.05102
-- **[Theory]** Srinadh Bhojanapalli, Chulhee Yun, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — arXiv:2002.07028
-- **[Theory]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — arXiv:1905.10650
-- **[Scaling]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Scaling]** Yi Tay, Mostafa Dehghani, Samira Abnar, et al. *Scaling Laws vs Model Architectures: How does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — arXiv:2207.10551
-- **[Systems]** Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 2023. — arXiv:2204.02311
-- **[Systems]** Llama Team, AI @ Meta. *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
-- **[Frontier]** Fanxu Meng, Zengwei Yao, Muhan Zhang. *TransMLA: Multi-Head Latent Attention Is All You Need.* 2025. — arXiv:2502.07864
-- **[Frontier]** Vinay Joshi, Prashant Laddha, Shambhavi Sinha, Om Ji Omer, Sreenivas Subramoney. *QCQA: Quality and Capacity-aware grouped Query Attention.* 2024.
-- **[Frontier]** Zayd M. K. Zuhri, Erland Hilman Fuadi, Alham Fikri Aji, et al. *MLKV: Multi-Layer Key-Value Heads for Memory Efficient Transformer Decoding.* 2024.
+- **[Foundational]** Noam Shazeer. *Fast Transformer Decoding: One Write-Head is All You Need.* 2019. — [arXiv:1911.02150](https://arxiv.org/abs/1911.02150)
+- **[Foundational / SOTA]** Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai. *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints.* EMNLP 2023. — [arXiv:2305.13245](https://arxiv.org/abs/2305.13245) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.298)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model.* 2024. — [arXiv:2405.04434](https://arxiv.org/abs/2405.04434)
+- **[SOTA]** Reid Pope, Sholto Douglas, Aakanksha Chowdhery, et al. *Efficiently Scaling Transformer Inference.* MLSys 2023. — [arXiv:2211.05102](https://arxiv.org/abs/2211.05102)
+- **[Theory]** Srinadh Bhojanapalli, Chulhee Yun, Ankit Singh Rawat, Sashank Reddi, Sanjiv Kumar. *Low-Rank Bottleneck in Multi-head Attention Models.* ICML 2020. — [arXiv:2002.07028](https://arxiv.org/abs/2002.07028)
+- **[Theory]** Paul Michel, Omer Levy, Graham Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Scaling]** Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Scaling]** Yi Tay, Mostafa Dehghani, Samira Abnar, et al. *Scaling Laws vs Model Architectures: How does Inductive Bias Influence Scaling?* Findings of EMNLP 2023. — [arXiv:2207.10551](https://arxiv.org/abs/2207.10551)
+- **[Systems]** Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
+- **[Systems]** Llama Team, AI @ Meta. *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Frontier]** Fanxu Meng, Zengwei Yao, Muhan Zhang. *TransMLA: Multi-Head Latent Attention Is All You Need.* 2025. — [arXiv:2502.07864](https://arxiv.org/abs/2502.07864)
+- **[Frontier]** Vinay Joshi, Prashant Laddha, Shambhavi Sinha, Om Ji Omer, Sreenivas Subramoney. *QCQA: Quality and Capacity-aware grouped Query Attention.* 2024 — [arXiv:2406.10247](https://arxiv.org/abs/2406.10247)
+- **[Frontier]** Zayd M. K. Zuhri, Erland Hilman Fuadi, Alham Fikri Aji, et al. *MLKV: Multi-Layer Key-Value Heads for Memory Efficient Transformer Decoding.* 2024 — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.305)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

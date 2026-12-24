@@ -4,10 +4,11 @@ title: "MoE Versus Dense Compute-Optimal Frontier Crossing"
 topic: 15-mixture-of-experts
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MoE Versus Dense Compute-Optimal Frontier Crossing
@@ -94,6 +95,8 @@ Compounding it: **the measurement is confounded by protocol**. Fixed-$D$ versus 
 - **Upcycling laws** — dense→MoE conversion, which makes the two families non-independent and muddies "which family is better" as a question *(frontier — verify)*.
 - Frontier-lab internal ladders almost certainly exist at $\geq 10^{24}$ FLOPs; none are published with both arms.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Six compute budgets, log-spaced from $3\times10^{19}$ to $3\times10^{22}$ FLOPs (3 decades). At each budget, sweep $(N_{\text{active}}, D)$ over 5 points to find each family's own optimum — do not transfer the dense optimum.
@@ -111,16 +114,17 @@ Compounding it: **the measurement is confounded by protocol**. Fixed-$D$ versus 
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR 2021. — arXiv:2006.16668
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — arXiv:2101.03961
-- **[SOTA / crossing claim]** Clark et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[SOTA / rebuttal]** Krajewski, Ludziejewski et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — arXiv:2402.07871
-- **[SOTA]** Abnar et al. *Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models.* Apple, 2025.
-- **[Baseline law]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Architecture]** Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — arXiv:2401.06066
-- **[Open artifact]** Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Survey]** Cai et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025.
+- **[Foundational]** Shazeer et al. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Lepikhin et al. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding.* ICLR 2021. — [arXiv:2006.16668](https://arxiv.org/abs/2006.16668)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 23, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA / crossing claim]** Clark et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[SOTA / rebuttal]** Krajewski, Ludziejewski et al. *Scaling Laws for Fine-Grained Mixture of Experts.* 2024. — [arXiv:2402.07871](https://arxiv.org/abs/2402.07871)
+- **[SOTA]** Abnar et al. *Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models.* Apple, 2025 — [arXiv:2501.12370](https://arxiv.org/abs/2501.12370)
+- **[Baseline law]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Architecture]** Dai et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Open artifact]** Muennighoff et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Survey]** Cai et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025 — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

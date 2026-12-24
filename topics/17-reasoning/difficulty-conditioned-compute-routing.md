@@ -4,10 +4,11 @@ title: "Optimal Difficulty-Conditioned Compute Routing"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Difficulty-Conditioned Compute Routing
@@ -86,6 +87,8 @@ The obstruction is **confounded measurement plus absent ground truth in the same
 - Serving-side work treating routing as an admission-control problem under batch-level SLOs — this is where assumption 3 above is being taken seriously. *(frontier — verify)*
 - Surveys tracking the area: Sui et al., *Stop Overthinking* (arXiv:2503.16419); test-time-scaling survey (arXiv:2503.24235).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does label-free predicted difficulty beat the best uniform budget by more than 1.5× effective compute, once router cost is charged?
@@ -102,18 +105,20 @@ The obstruction is **confounded measurement plus absent ground truth in the same
 
 ## 9. Key References
 
-- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Wang, Wei, Schuurmans, et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — arXiv:2203.11171
-- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* ICLR 2025. — arXiv:2408.03314
-- **[SOTA]** Damani, Shenfeld, Peng, Bobu, Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR 2025. — arXiv:2410.04707
-- **[SOTA]** Aggarwal, Madaan, Yang, Mausam. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP 2023. — arXiv:2305.11860
-- Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — arXiv:2305.20050
-- Chen, Zeng, et al. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance.* 2023. — arXiv:2305.05176
-- Ong, Almahairi, Wu, et al. *RouteLLM: Learning to Route LLMs with Preference Data.* 2024. — arXiv:2406.18665
-- Muennighoff, Yang, Shi, et al. *s1: Simple Test-Time Scaling.* 2025. — arXiv:2501.19393
-- Polo, Weber, Choshen, et al. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML 2024. — arXiv:2402.14992
-- **[Survey]** Sui, Chuang, Wang, et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* 2025. — arXiv:2503.16419
+- **[Foundational]** Cobbe, Kosaraju, Bavarian, et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Wang, Wei, Schuurmans, et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Snell, Lee, Xu, Kumar. *Scaling LLM Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters.* ICLR 2025. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Damani, Shenfeld, Peng, Bobu, Andreas. *Learning How Hard to Think: Input-Adaptive Allocation of LM Computation.* ICLR 2025. — [arXiv:2410.04707](https://arxiv.org/abs/2410.04707)
+- **[SOTA]** Aggarwal, Madaan, Yang, Mausam. *Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs.* EMNLP 2023. — [arXiv:2305.11860](https://arxiv.org/abs/2305.11860) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.761)
+- Brown, Juravsky, Ehrlich, et al. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- Lightman, Kosaraju, Burda, et al. *Let's Verify Step by Step.* ICLR 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- Chen, Zeng, et al. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance.* 2023. — [arXiv:2305.05176](https://arxiv.org/abs/2305.05176)
+- Ong, Almahairi, Wu, et al. *RouteLLM: Learning to Route LLMs with Preference Data.* 2024. — [arXiv:2406.18665](https://arxiv.org/abs/2406.18665)
+- Muennighoff, Yang, Shi, et al. *s1: Simple Test-Time Scaling.* 2025. — [arXiv:2501.19393](https://arxiv.org/abs/2501.19393)
+- Polo, Weber, Choshen, et al. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML 2024. — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
+- **[Survey]** Sui, Chuang, Wang, et al. *Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models.* 2025. — [arXiv:2503.16419](https://arxiv.org/abs/2503.16419)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

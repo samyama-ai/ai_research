@@ -4,10 +4,11 @@ title: "Optimal Decay Spectrum Parameterization"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Decay Spectrum Parameterization
@@ -109,6 +110,8 @@ Secondary: the decisive experiment is expensive in the wrong place. Path-X-style
 - **Hybrid stacks** (Jamba, Zamba, Nemotron-H lines) place a small number of attention layers among many recurrent ones, which may make the recurrent layers' long-horizon spectrum irrelevant. Untested as a stated hypothesis. *(frontier — verify)*
 - **Groups:** Gu/Dao (CMU, Princeton, Cartesia); Yang & Kim (MIT); Orvieto & De (ELLIS Tübingen, Google DeepMind); Qin & Zhong (Shanghai AI Lab / TapTap); Hochreiter's group (JKU, xLSTM).
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Liu et al. (2024) on *VMamba: Visual State Space Model* ([DOI](https://doi.org/10.52202/079017-3273)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the *shape* of the initial spectral density $\rho(r)$ affect language-model loss once decay is input-dependent, or does training wash it out?
@@ -125,21 +128,23 @@ Secondary: the decisive experiment is expensive in the wrong place. Path-X-style
 
 ## 9. Key References
 
-- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — arXiv:2111.00396
-- **[Foundational]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS, 2022. — arXiv:2206.11893
-- **[Foundational]** Ankit Gupta, Albert Gu, Jonathan Berant. *Diagonal State Spaces are as Effective as Structured State Spaces.* NeurIPS, 2022. — arXiv:2203.14343
-- **[SOTA]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML, 2023. — arXiv:2303.06349
-- **[SOTA]** Jimmy T.H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR, 2023. — arXiv:2208.04933
-- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — arXiv:2312.06635
-- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — arXiv:2412.06464
-- **[Theory]** Shida Wang, Qianxiao Li. *StableSSM: Alleviating the Curse of Memory in State-Space Models through Stable Reparameterization.* ICML, 2024.
-- **[Theory]** Nicolas Zucchet, Antonio Orvieto. *Recurrent neural networks: vanishing and exploding gradients are not the end of the story.* NeurIPS, 2024.
-- **[Related]** Yutao Sun, Li Dong, Shaohan Huang, Shuming Ma, Yuqing Xia, Jilong Xue, Jianyong Wang, Furu Wei. *Retentive Network: A Successor to Transformer for Large Language Models.* 2023. — arXiv:2307.08621
-- **[Related]** Zhen Qin, Songlin Yang, Yiran Zhong. *Hierarchically Gated Recurrent Neural Network for Sequence Modeling.* NeurIPS, 2023.
-- **[Related]** Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, et al. *xLSTM: Extended Long Short-Term Memory.* NeurIPS, 2024. — arXiv:2405.04517
-- **[Survey/Benchmark]** Yi Tay, Mostafa Dehghani, Samira Abnar, Yikang Shen, Dara Bahri, Philip Pham, Jinfeng Rao, Liu Yang, Sebastian Ruder, Donald Metzler. *Long Range Arena: A Benchmark for Efficient Transformers.* ICLR, 2021. — arXiv:2011.04006
+- **[Foundational]** Albert Gu, Karan Goel, Christopher Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[Foundational]** Albert Gu, Ankit Gupta, Karan Goel, Christopher Ré. *On the Parameterization and Initialization of Diagonal State Space Models.* NeurIPS, 2022. — [arXiv:2206.11893](https://arxiv.org/abs/2206.11893) — [DOI](https://doi.org/10.52202/068431-2607)
+- **[Foundational]** Ankit Gupta, Albert Gu, Jonathan Berant. *Diagonal State Spaces are as Effective as Structured State Spaces.* NeurIPS, 2022. — [arXiv:2203.14343](https://arxiv.org/abs/2203.14343) — [DOI](https://doi.org/10.52202/068431-1670)
+- **[SOTA]** Antonio Orvieto, Samuel L. Smith, Albert Gu, Anushan Fernando, Caglar Gulcehre, Razvan Pascanu, Soham De. *Resurrecting Recurrent Neural Networks for Long Sequences.* ICML, 2023. — [arXiv:2303.06349](https://arxiv.org/abs/2303.06349)
+- **[SOTA]** Jimmy T.H. Smith, Andrew Warrington, Scott W. Linderman. *Simplified State Space Layers for Sequence Modeling.* ICLR, 2023. — [arXiv:2208.04933](https://arxiv.org/abs/2208.04933)
+- **[SOTA]** Albert Gu, Tri Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Tri Dao, Albert Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Songlin Yang, Jan Kautz, Ali Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[Theory]** Shida Wang, Qianxiao Li. *StableSSM: Alleviating the Curse of Memory in State-Space Models through Stable Reparameterization.* ICML, 2024 — [arXiv:2311.14495](https://arxiv.org/abs/2311.14495)
+- **[Theory]** Nicolas Zucchet, Antonio Orvieto. *Recurrent neural networks: vanishing and exploding gradients are not the end of the story.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4425)
+- **[Related]** Yutao Sun, Li Dong, Shaohan Huang, Shuming Ma, Yuqing Xia, Jilong Xue, Jianyong Wang, Furu Wei. *Retentive Network: A Successor to Transformer for Large Language Models.* 2023. — [arXiv:2307.08621](https://arxiv.org/abs/2307.08621)
+- **[Related]** Zhen Qin, Songlin Yang, Yiran Zhong. *Hierarchically Gated Recurrent Neural Network for Sequence Modeling.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1442)
+- **[Related]** Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, et al. *xLSTM: Extended Long Short-Term Memory.* NeurIPS, 2024. — [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) — [DOI](https://doi.org/10.52202/079017-3417)
+- **[Survey/Benchmark]** Yi Tay, Mostafa Dehghani, Samira Abnar, Yikang Shen, Dara Bahri, Philip Pham, Jinfeng Rao, Liu Yang, Sebastian Ruder, Donald Metzler. *Long Range Arena: A Benchmark for Efficient Transformers.* ICLR, 2021. — [arXiv:2011.04006](https://arxiv.org/abs/2011.04006)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Yue Liu, Yunjie Tian, et al.. *VMamba: Visual State Space Model.* 2024. — [DOI](https://doi.org/10.52202/079017-3273)
 
 ## 10. Worked Example
 

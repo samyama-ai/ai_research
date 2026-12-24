@@ -4,10 +4,11 @@ title: "Chunkwise Parallel Form Optimality"
 topic: 16-state-space-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chunkwise Parallel Form Optimality
@@ -97,6 +98,8 @@ The specific obstruction is **confounded measurement plus a non-convex, hardware
 - **Hierarchical tiling.** NXAI/JKU (Beck, Hochreiter et al.) on TFLA; multi-level chunking is the closest active line to the method variant of this problem.
 - **Hybrid stacks** (Nvidia, MiniMax, Moonshot) where a chunkwise linear layer is interleaved with full attention — changes the optimal $C$ because the KV-cache and the state now compete for SRAM. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a three-level chunkwise decomposition beat tuned two-level at long context?
@@ -108,17 +111,19 @@ The specific obstruction is **confounded measurement plus a non-convex, hardware
 
 ## 9. Key References
 
-- **[Foundational]** Katharopoulos, Vyas, Pappas, Fleuret. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.* ICML 2020. — arXiv:2006.16236
-- **[Foundational]** Hua, Dai, Liu, Le. *Transformer Quality in Linear Time.* ICML 2022. — arXiv:2202.10447
-- **[Foundational]** Sun, Dong, Huang, Ma, Xia, Xue, Wang, Wei. *Retentive Network: A Successor to Transformer for Large Language Models.* 2023. — arXiv:2307.08621
-- **[SOTA]** Yang, Wang, Shen, Panda, Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — arXiv:2312.06635
-- **[SOTA]** Dao, Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — arXiv:2405.21060
-- **[SOTA]** Yang, Wang, Zhang, Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — arXiv:2406.06484
-- **[SOTA]** Yang, Kautz, Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025. — arXiv:2412.06464
-- **[Related]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* 2023. — arXiv:2312.00752
-- **[Related]** Beck, Pöppel, Lippe, Hochreiter. *Tiled Flash Linear Attention: More Efficient Linear RNN and xLSTM Kernels.* 2025.
-- **[Related]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — arXiv:2404.08819
-- **[Survey]** Tiezzi, Casoni, Betti, Guidi, Gori, Melacci. *Back to Recurrent Processing at the Crossroad of Transformers and State-Space Models.* Nature Machine Intelligence, 2025.
+- **[Foundational]** Katharopoulos, Vyas, Pappas, Fleuret. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.* ICML 2020. — [arXiv:2006.16236](https://arxiv.org/abs/2006.16236)
+- **[Foundational]** Hua, Dai, Liu, Le. *Transformer Quality in Linear Time.* ICML 2022. — [arXiv:2202.10447](https://arxiv.org/abs/2202.10447)
+- **[Foundational]** Sun, Dong, Huang, Ma, Xia, Xue, Wang, Wei. *Retentive Network: A Successor to Transformer for Large Language Models.* 2023. — [arXiv:2307.08621](https://arxiv.org/abs/2307.08621)
+- **[SOTA]** Yang, Wang, Shen, Panda, Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Dao, Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Yang, Wang, Zhang, Kim. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* NeurIPS 2024. — [arXiv:2406.06484](https://arxiv.org/abs/2406.06484) — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Yang, Kautz, Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[Related]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* 2023. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Related]** Beck, Pöppel, Lippe, Hochreiter. *Tiled Flash Linear Attention: More Efficient Linear RNN and xLSTM Kernels.* 2025 — [DOI](https://doi.org/10.52202/085713-2522)
+- **[Related]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Survey]** Tiezzi, Casoni, Betti, Guidi, Gori, Melacci. *Back to Recurrent Processing at the Crossroad of Transformers and State-Space Models.* Nature Machine Intelligence, 2025 — [DOI](https://doi.org/10.1038/s42256-025-01034-6)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

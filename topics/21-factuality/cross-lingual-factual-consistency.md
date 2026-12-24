@@ -4,10 +4,11 @@ title: "Cross-Lingual Consistency of Factual Assertions"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cross-Lingual Consistency of Factual Assertions
@@ -118,16 +119,16 @@ after grounding correction, plotted against parameter count. If $\Delta$ falls b
 
 ## 9. Key References
 
-- **[Foundational]** Zhengbao Jiang, Antonios Anastasopoulos, Jun Araki, Haibo Ding, Graham Neubig. *X-FACTR: Multilingual Factual Knowledge Retrieval from Pretrained Language Models.* EMNLP 2020.
-- **[Foundational]** Nora Kassner, Philipp Dufter, Hinrich Schütze. *Multilingual LAMA: Investigating Knowledge in Multilingual Pretrained Language Models.* EACL 2021.
-- **[Foundational]** Yanai Elazar, Nora Kassner, Shauli Ravfogel, Abhilasha Ravichander, Eduard Hovy, Hinrich Schütze, Yoav Goldberg. *Measuring and Improving Consistency in Pretrained Language Models.* TACL 2021.
-- **[SOTA]** Jirui Qi, Raquel Fernández, Arianna Bisazza. *Cross-Lingual Consistency of Factual Knowledge in Multilingual Language Models.* EMNLP 2023. — introduces RankC.
-- **[SOTA]** Constanza Fierro, Anders Søgaard. *Factual Consistency of Multilingual Pretrained Language Models.* Findings of ACL 2022.
-- **[Mechanism]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024.
-- **[Editing]** Jiaan Wang et al. *Cross-Lingual Knowledge Editing in Large Language Models.* ACL 2024. — Bi-ZsRE.
-- **[Related]** Da Yin, Hritik Bansal, Masoud Monajatipoor, Liunian Harold Li, Kai-Wei Chang. *GeoMLAMA: Geo-Diverse Commonsense Probing on Multilingual Pre-Trained Language Models.* EMNLP 2022.
-- **[Related]** David Dale, Elena Voita, Janice Lam, Prangthip Hansanti, Christophe Ropers, Elahe Kalbassi, Cynthia Gao, Loïc Barrault, Marta R. Costa-jussà. *HalOmi: A Manually Annotated Benchmark for Multilingual Hallucination and Omission Detection in Machine Translation.* EMNLP 2023.
-- **[Survey]** Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Ye Jin Bang, Andrea Madotto, Pascale Fung. *Survey of Hallucination in Natural Language Generation.* ACM Computing Surveys, 2023.
+- **[Foundational]** Zhengbao Jiang, Antonios Anastasopoulos, Jun Araki, Haibo Ding, Graham Neubig. *X-FACTR: Multilingual Factual Knowledge Retrieval from Pretrained Language Models.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.479)
+- **[Foundational]** Nora Kassner, Philipp Dufter, Hinrich Schütze. *Multilingual LAMA: Investigating Knowledge in Multilingual Pretrained Language Models.* EACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.284)
+- **[Foundational]** Yanai Elazar, Nora Kassner, Shauli Ravfogel, Abhilasha Ravichander, Eduard Hovy, Hinrich Schütze, Yoav Goldberg. *Measuring and Improving Consistency in Pretrained Language Models.* TACL 2021 — [DOI](https://doi.org/10.1162/tacl_a_00410)
+- **[SOTA]** Jirui Qi, Raquel Fernández, Arianna Bisazza. *Cross-Lingual Consistency of Factual Knowledge in Multilingual Language Models.* EMNLP 2023. — introduces RankC — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.658)
+- **[SOTA]** Constanza Fierro, Anders Søgaard. *Factual Consistency of Multilingual Pretrained Language Models.* Findings of ACL 2022 — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.240)
+- **[Mechanism]** Chris Wendler, Veniamin Veselovsky, Giovanni Monea, Robert West. *Do Llamas Work in English? On the Latent Language of Multilingual Transformers.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-long.820)
+- **[Editing]** Jiaan Wang et al. *Cross-Lingual Knowledge Editing in Large Language Models.* ACL 2024. — Bi-ZsRE — [arXiv:2309.08952](https://arxiv.org/abs/2309.08952)
+- **[Related]** Da Yin, Hritik Bansal, Masoud Monajatipoor, Liunian Harold Li, Kai-Wei Chang. *GeoMLAMA: Geo-Diverse Commonsense Probing on Multilingual Pre-Trained Language Models.* EMNLP 2022 — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.132)
+- **[Related]** David Dale, Elena Voita, Janice Lam, Prangthip Hansanti, Christophe Ropers, Elahe Kalbassi, Cynthia Gao, Loïc Barrault, Marta R. Costa-jussà. *HalOmi: A Manually Annotated Benchmark for Multilingual Hallucination and Omission Detection in Machine Translation.* EMNLP 2023 — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.42)
+- **[Survey]** Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Ye Jin Bang, Andrea Madotto, Pascale Fung. *Survey of Hallucination in Natural Language Generation.* ACM Computing Surveys, 2023 — [DOI](https://doi.org/10.1145/3571730)
 
 ## 10. Worked Example
 

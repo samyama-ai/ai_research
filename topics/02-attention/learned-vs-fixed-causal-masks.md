@@ -4,10 +4,11 @@ title: "Learned versus Fixed Attention Masks for Causality"
 topic: 02-attention
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learned versus Fixed Attention Masks for Causality
@@ -89,6 +90,8 @@ The second obstruction is the evaluation not measuring what it names: long-conte
 - **Mechanistic edge attribution** (Anthropic, Redwood-lineage groups): edge-level causal tracing / path patching as a substitute for reading masks directly. This is the most credible route around the §6 obstruction, since it measures effect rather than connectivity. *(frontier — verify.)*
 - **Synthetic causal-structure benchmarks** extending Nichani et al. (2024) to deeper models and larger graphs.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Liu et al. (2024) on *Lost in the Middle: How Language Models Use Long Contexts* ([DOI](https://doi.org/10.1162/tacl_a_00638)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Two 1.3B-parameter decoder-only models, 100B tokens, 32K context, 4 seeds each.
@@ -103,19 +106,21 @@ The second obstruction is the evaluation not measuring what it names: long-conte
 
 ## 9. Key References
 
-- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — arXiv:1706.03762
-- **[Foundational]** Child, Gray, Radford, Sutskever. *Generating Long Sequences with Sparse Transformers.* Preprint, 2019. — arXiv:1904.10509
-- **[SOTA, learned span]** Sukhbaatar, Grave, Bojanowski, Joulin. *Adaptive Attention Span in Transformers.* ACL, 2019. — arXiv:1905.07799
-- **[SOTA, learned sparsity]** Correia, Niculae, Martins. *Adaptively Sparse Transformers.* EMNLP, 2019. — arXiv:1909.00015
-- **[Fixed-mask baseline]** Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS, 2020. — arXiv:2007.14062
-- **[Fixed-mask baseline]** Beltagy, Peters, Cohan. *Longformer: The Long-Document Transformer.* Preprint, 2020. — arXiv:2004.05150
-- **[Redundancy]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[Identifiability caution]** Jain, Wallace. *Attention is not Explanation.* NAACL, 2019. — arXiv:1902.10186
-- **[Identifiability caution]** Wiegreffe, Pinter. *Attention is not not Explanation.* EMNLP, 2019. — arXiv:1908.04626
-- **[Fixed-mask correction]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — arXiv:2309.17453
-- **[Theory]** Nichani, Damian, Lee. *How Transformers Learn Causal Structure with Gradient Descent.* ICML, 2024. — arXiv:2402.14735
-- **[Frontier]** Yuan et al. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* Preprint, 2025. — arXiv:2502.11089
-- **[Frontier]** Lu et al. *MoBA: Mixture of Block Attention for Long-Context LLMs.* Preprint, 2025. — arXiv:2502.13189
+- **[Foundational]** Vaswani et al. *Attention Is All You Need.* NeurIPS, 2017. — [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- **[Foundational]** Child, Gray, Radford, Sutskever. *Generating Long Sequences with Sparse Transformers.* Preprint, 2019. — [arXiv:1904.10509](https://arxiv.org/abs/1904.10509)
+- **[SOTA, learned span]** Sukhbaatar, Grave, Bojanowski, Joulin. *Adaptive Attention Span in Transformers.* ACL, 2019. — [arXiv:1905.07799](https://arxiv.org/abs/1905.07799)
+- **[SOTA, learned sparsity]** Correia, Niculae, Martins. *Adaptively Sparse Transformers.* EMNLP, 2019. — [arXiv:1909.00015](https://arxiv.org/abs/1909.00015)
+- **[Fixed-mask baseline]** Zaheer et al. *Big Bird: Transformers for Longer Sequences.* NeurIPS, 2020. — [arXiv:2007.14062](https://arxiv.org/abs/2007.14062)
+- **[Fixed-mask baseline]** Beltagy, Peters, Cohan. *Longformer: The Long-Document Transformer.* Preprint, 2020. — [arXiv:2004.05150](https://arxiv.org/abs/2004.05150)
+- **[Redundancy]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Identifiability caution]** Jain, Wallace. *Attention is not Explanation.* NAACL, 2019. — [arXiv:1902.10186](https://arxiv.org/abs/1902.10186)
+- **[Identifiability caution]** Wiegreffe, Pinter. *Attention is not not Explanation.* EMNLP, 2019. — [arXiv:1908.04626](https://arxiv.org/abs/1908.04626) — [DOI](https://doi.org/10.18653/v1/d19-1002)
+- **[Fixed-mask correction]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR, 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Theory]** Nichani, Damian, Lee. *How Transformers Learn Causal Structure with Gradient Descent.* ICML, 2024. — [arXiv:2402.14735](https://arxiv.org/abs/2402.14735)
+- **[Frontier]** Yuan et al. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* Preprint, 2025. — [arXiv:2502.11089](https://arxiv.org/abs/2502.11089)
+- **[Frontier]** Lu et al. *MoBA: Mixture of Block Attention for Long-Context LLMs.* Preprint, 2025. — [arXiv:2502.13189](https://arxiv.org/abs/2502.13189) — [DOI](https://doi.org/10.52202/085713-0602)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Nelson F. Liu, Kevin Lin, et al.. *Lost in the Middle: How Language Models Use Long Contexts.* 2024. — [DOI](https://doi.org/10.1162/tacl_a_00638)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Character-Level Knowledge Inside Subword Models"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Character-Level Knowledge Inside Subword Models
@@ -90,6 +91,8 @@ The specific obstruction is **confounded measurement compounded by absent ground
 - **Character-aware auxiliary objectives** — spelling-prediction losses over $E$ during pretraining, of the kind proposed for CharacterBERT and CharFormer-style models, revived for decoder LLMs *(frontier — verify)*.
 - **Multilingual angle.** Scripts with high fertility (Telugu, Thai, Amharic) invert the problem: character access is cheap, sequence budget is not.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes McCoy et al. (2024) on *Embers of autoregression show how large language models are shaped by the problem they are trained to solve* ([DOI](https://doi.org/10.1073/pnas.2322420121)).
+
 ## 8. Concrete Next Experiment
 
 **The fertility-controlled probe-then-patch study.**
@@ -101,18 +104,19 @@ The specific obstruction is **confounded measurement compounded by absent ground
 
 ## 9. Key References
 
-- **[Foundational]** Kaushal, A. & Mahowald, K. *What do tokens know about their characters and how do they know it?* NAACL 2022. — arXiv:2206.02608
-- **[Foundational]** Itzhak, I. & Levy, O. *Models in a Spelling Bee: Language Models Implicitly Learn the Character Composition of Tokens.* NAACL 2022. — arXiv:2108.11193
-- **[Foundational]** Sennrich, R., Haddow, B. & Birch, A. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[SOTA / benchmark]** Edman, L., Schmid, H. & Fraser, A. *CUTE: Measuring LLMs' Understanding of Their Tokens.* EMNLP 2024.
-- **[SOTA / benchmark]** Chai, Y. et al. *Tokenization Falling Short: On Subword Robustness in Large Language Models.* Findings of EMNLP 2024.
-- **[SOTA / architecture]** Xue, L. et al. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL 2022. — arXiv:2105.13626
-- **[SOTA / architecture]** Clark, J. H., Garrette, D., Turc, I. & Wieting, J. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 2022. — arXiv:2103.06874
-- **[SOTA / architecture]** Yu, L. et al. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — arXiv:2305.07185
-- **[SOTA / architecture]** Pagnoni, A. et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[Mechanism]** Feucht, S., Atkinson, D., Wallace, B. & Bau, D. *Token Erasure as a Footprint of Implicit Vocabulary Items in LLMs.* EMNLP 2024. — arXiv:2406.20086
-- **[Failure modes]** Land, S. & Bartolo, M. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — arXiv:2405.05417
-- **[Related]** Singh, A. K. & Strouse, D. *Tokenization Counts: The Impact of Tokenization on Arithmetic in Frontier LLMs.* 2024. — arXiv:2402.14903
+- **[Foundational]** Kaushal, A. & Mahowald, K. *What do tokens know about their characters and how do they know it?* NAACL 2022. — [arXiv:2206.02608](https://arxiv.org/abs/2206.02608) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.179)
+- **[Foundational]** Itzhak, I. & Levy, O. *Models in a Spelling Bee: Language Models Implicitly Learn the Character Composition of Tokens.* NAACL 2022. — [arXiv:2108.11193](https://arxiv.org/abs/2108.11193) — [DOI](https://doi.org/10.18653/v1/2022.naacl-main.373)
+- **[Foundational]** Sennrich, R., Haddow, B. & Birch, A. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[SOTA / benchmark]** Edman, L., Schmid, H. & Fraser, A. *CUTE: Measuring LLMs' Understanding of Their Tokens.* EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.177)
+- **[SOTA / benchmark]** Chai, Y. et al. *Tokenization Falling Short: On Subword Robustness in Large Language Models.* Findings of EMNLP 2024 — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.86)
+- **[SOTA / architecture]** Xue, L. et al. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL 2022. — [arXiv:2105.13626](https://arxiv.org/abs/2105.13626) — [DOI](https://doi.org/10.1162/tacl_a_00461)
+- **[SOTA / architecture]** Clark, J. H., Garrette, D., Turc, I. & Wieting, J. *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 2022. — [arXiv:2103.06874](https://arxiv.org/abs/2103.06874) — [DOI](https://doi.org/10.1162/tacl_a_00448)
+- **[SOTA / architecture]** Yu, L. et al. *MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers.* NeurIPS 2023. — [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) — [DOI](https://doi.org/10.52202/075280-3447)
+- **[SOTA / architecture]** Pagnoni, A. et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Mechanism]** Feucht, S., Atkinson, D., Wallace, B. & Bau, D. *Token Erasure as a Footprint of Implicit Vocabulary Items in LLMs.* EMNLP 2024. — [arXiv:2406.20086](https://arxiv.org/abs/2406.20086) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.543)
+- **[Failure modes]** Land, S. & Bartolo, M. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Related]** Singh, A. K. & Strouse, D. *Tokenization Counts: The Impact of Tokenization on Arithmetic in Frontier LLMs.* 2024. — [arXiv:2402.14903](https://arxiv.org/abs/2402.14903)
+- **[SOTA]** Richard Thomas McCoy, Shunyu Yao, et al.. *Embers of autoregression show how large language models are shaped by the problem they are trained to solve.* 2024. — [DOI](https://doi.org/10.1073/pnas.2322420121)
 
 ## 10. Worked Example
 

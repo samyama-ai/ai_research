@@ -4,10 +4,11 @@ title: "Calibration of Long-Horizon Agentic Task Success Predictions"
 topic: 33-uncertainty-calibration
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration of Long-Horizon Agentic Task Success Predictions
@@ -95,6 +96,8 @@ The specific obstruction is **cost-limited sample size against an outcome that i
 - **Multicalibration for LLM evaluation.** Early work applying Hébert-Johnson-style subgroup calibration to model evaluation; not yet on agentic rollouts *(frontier — verify)*.
 - **Cost-controlled agent benchmarking.** Kapoor et al. and successors push Pareto reporting (accuracy vs. dollars), which is the substrate any calibration study needs.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any learned success forecaster beat the task-duration base rate out-of-family?
@@ -113,22 +116,23 @@ The specific obstruction is **cost-limited sample size against an outcome that i
 
 ## 9. Key References
 
-- **[Foundational]** A. P. Dawid. *The Well-Calibrated Bayesian.* Journal of the American Statistical Association, 1982.
-- **[Foundational]** D. Foster, R. Vohra. *Asymptotic Calibration.* Biometrika, 1998.
-- **[Foundational]** T. Gneiting, A. Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA, 2007.
-- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Theory]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
+- **[Foundational]** A. P. Dawid. *The Well-Calibrated Bayesian.* Journal of the American Statistical Association, 1982 — [DOI](https://doi.org/10.1080/01621459.1982.10477856)
+- **[Foundational]** D. Foster, R. Vohra. *Asymptotic Calibration.* Biometrika, 1998 — [DOI](https://doi.org/10.1093/biomet/85.2.379)
+- **[Foundational]** T. Gneiting, A. Raftery. *Strictly Proper Scoring Rules, Prediction, and Estimation.* JASA, 2007 — [DOI](https://doi.org/10.1198/016214506000001437)
+- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Theory]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
 - **[Theory]** Ú. Hébert-Johnson, M. Kim, O. Reingold, G. Rothblum. *Multicalibration: Calibration for the (Computationally-Identifiable) Masses.* ICML, 2018.
-- **[Theory]** J. Błasiok, P. Gopalan, L. Hu, P. Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — arXiv:2211.16886
-- **[SOTA]** S. Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[SOTA]** K. Tian, E. Mitchell, A. Zhou, A. Sharma, R. Rafailov, H. Yao, C. Finn, C. Manning. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023. — arXiv:2305.14975
-- **[SOTA]** S. Lin, J. Hilton, O. Evans. *Teaching Models to Express Their Uncertainty in Words.* TMLR, 2022. — arXiv:2205.14334
-- **[SOTA]** M. Xiong, Z. Hu, X. Lu, Y. Li, J. Fu, J. He, B. Hooi. *Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs.* ICLR, 2024. — arXiv:2306.13063
-- **[Measurement]** T. Kwa, B. West, J. Becker, et al. (METR). *Measuring AI Ability to Complete Long Tasks.* 2025. — arXiv:2503.14499
-- **[Measurement]** C. Jimenez, J. Yang, A. Wettig, S. Yao, K. Pei, O. Press, K. Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Measurement]** S. Yao, N. Shinn, P. Razavi, K. Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[Survey/critique]** S. Kapoor, B. Stroebl, Z. Siegel, N. Nadgir, A. Narayanan. *AI Agents That Matter.* 2024. — arXiv:2407.01502
-- **[Survey]** A. Angelopoulos, S. Bates. *Conformal Prediction: A Gentle Introduction.* Foundations and Trends in Machine Learning, 2023.
+- **[Theory]** J. Błasiok, P. Gopalan, L. Hu, P. Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA]** S. Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[SOTA]** K. Tian, E. Mitchell, A. Zhou, A. Sharma, R. Rafailov, H. Yao, C. Finn, C. Manning. *Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback.* EMNLP, 2023. — [arXiv:2305.14975](https://arxiv.org/abs/2305.14975)
+- **[SOTA]** S. Lin, J. Hilton, O. Evans. *Teaching Models to Express Their Uncertainty in Words.* TMLR, 2022. — [arXiv:2205.14334](https://arxiv.org/abs/2205.14334)
+- **[SOTA]** M. Xiong, Z. Hu, X. Lu, Y. Li, J. Fu, J. He, B. Hooi. *Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs.* ICLR, 2024. — [arXiv:2306.13063](https://arxiv.org/abs/2306.13063)
+- **[Measurement]** T. Kwa, B. West, J. Becker, et al. (METR). *Measuring AI Ability to Complete Long Tasks.* 2025. — [arXiv:2503.14499](https://arxiv.org/abs/2503.14499) — [DOI](https://doi.org/10.52202/085713-3086)
+- **[Measurement]** C. Jimenez, J. Yang, A. Wettig, S. Yao, K. Pei, O. Press, K. Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Measurement]** S. Yao, N. Shinn, P. Razavi, K. Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Survey/critique]** S. Kapoor, B. Stroebl, Z. Siegel, N. Nadgir, A. Narayanan. *AI Agents That Matter.* 2024. — [arXiv:2407.01502](https://arxiv.org/abs/2407.01502)
+- **[Survey]** A. Angelopoulos, S. Bates. *Conformal Prediction: A Gentle Introduction.* Foundations and Trends in Machine Learning, 2023 — [DOI](https://doi.org/10.1561/2200000101)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
 
 ## 10. Worked Example
 

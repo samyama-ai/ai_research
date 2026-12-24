@@ -4,10 +4,11 @@ title: "Optimal Negative Sampling Distribution for Retrieval Embeddings"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Negative Sampling Distribution for Retrieval Embeddings
@@ -92,6 +93,8 @@ Second obstruction: **compute**. A single MS MARCO retriever run at BERT-base is
 - **Synthetic queries and LLM-labeled negatives** — E5-Mistral, Gecko, and successors use an LLM to both generate queries and adjudicate mined negatives, giving a $\phi$ estimate independent of the human pool *(frontier — verify: no published agreement study against human adjudication at $n\ge10^3$)*.
 - **Theory of negatives under label noise** — scattered follow-ups to Chuang et al. and Robinson et al. (ICLR 2021); no result yet targets ranking metrics.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gui et al. (2024) on *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends* ([DOI](https://doi.org/10.1109/tpami.2024.3415112)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the observed sampler optimum driven by hardness or by false-negative rate?
@@ -107,22 +110,24 @@ Second obstruction: **compute**. A single MS MARCO retriever run at BERT-base is
 ## 9. Key References
 
 - **[Foundational]** Gutmann, Hyvärinen. *Noise-contrastive estimation: A new estimation principle for unnormalized statistical models.* AISTATS, 2010.
-- **[Foundational]** van den Oord, Li, Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — arXiv:1807.03748
-- **[Theory]** Blanc, Rendle. *Adaptive Sampled Softmax with Kernel Based Sampling.* ICML, 2018. — arXiv:1712.00527
-- **[Theory]** Ma, Collins. *Noise Contrastive Estimation and Negative Sampling for Conditional Models: Consistency and Statistical Efficiency.* EMNLP, 2018. — arXiv:1809.01812
-- **[Theory]** Arora, Khandeparkar, Khodak, Plevrakis, Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — arXiv:1902.09229
-- **[Theory]** Ash, Goel, Krishnamurthy, Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS, 2022. — arXiv:2106.09943
-- **[Theory]** Awasthi, Dikkala, Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML, 2022.
-- **[Theory]** Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — arXiv:2005.10242
-- **[Method]** Chuang, Robinson, Lin, Torralba, Jegelka. *Debiased Contrastive Learning.* NeurIPS, 2020. — arXiv:2007.00224
-- **[Method]** Robinson, Chuang, Sra, Jegelka. *Contrastive Learning with Hard Negative Samples.* ICLR, 2021. — arXiv:2010.04592
-- **[SOTA]** Karpukhin, Oğuz, Min, Lewis, Wu, Edunov, Chen, Yih. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP, 2020. — arXiv:2004.04906
-- **[SOTA]** Xiong, Xiong, Li, Tang, Liu, Bennett, Ahmed, Overwijk. *Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval.* ICLR, 2021. — arXiv:2007.00808
-- **[SOTA]** Qu, Ding, Liu, Liu, Lv, Zhao, Zhang, She, Wang, Yu, Wu, Wang. *RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering.* NAACL, 2021. — arXiv:2010.08191
-- **[SOTA]** Hofstätter, Lin, Yang, Lin, Hanbury. *Efficiently Teaching an Effective Dense Retriever with Balanced Topic Aware Sampling.* SIGIR, 2021. — arXiv:2104.06967
-- **[SOTA]** Zhan, Mao, Liu, Guo, Zhang, Ma. *Optimizing Dense Retrieval Model Training with Hard Negatives.* SIGIR, 2021. — arXiv:2104.08051
-- **[SOTA]** Moreira, Osmulski, Xu, Ak, Schifferer, Oldridge. *NV-Retriever: Improving Text Embedding Models with Effective Hard-Negative Mining.* 2024. — arXiv:2407.15831
-- **[Benchmark]** Thakur, Reimers, Rücklé, Srivastava, Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets and Benchmarks, 2021. — arXiv:2104.08663
+- **[Foundational]** van den Oord, Li, Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — [arXiv:1807.03748](https://arxiv.org/abs/1807.03748)
+- **[Theory]** Blanc, Rendle. *Adaptive Sampled Softmax with Kernel Based Sampling.* ICML, 2018. — [arXiv:1712.00527](https://arxiv.org/abs/1712.00527)
+- **[Theory]** Ma, Collins. *Noise Contrastive Estimation and Negative Sampling for Conditional Models: Consistency and Statistical Efficiency.* EMNLP, 2018. — [arXiv:1809.01812](https://arxiv.org/abs/1809.01812) — [DOI](https://doi.org/10.18653/v1/d18-1405)
+- **[Theory]** Arora, Khandeparkar, Khodak, Plevrakis, Saunshi. *A Theoretical Analysis of Contrastive Unsupervised Representation Learning.* ICML, 2019. — [arXiv:1902.09229](https://arxiv.org/abs/1902.09229)
+- **[Theory]** Ash, Goel, Krishnamurthy, Misra. *Investigating the Role of Negatives in Contrastive Representation Learning.* AISTATS, 2022. — [arXiv:2106.09943](https://arxiv.org/abs/2106.09943)
+- **[Theory]** Awasthi, Dikkala, Kamath. *Do More Negative Samples Necessarily Hurt in Contrastive Learning?* ICML, 2022 — [arXiv:2205.01789](https://arxiv.org/abs/2205.01789)
+- **[Theory]** Wang, Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Method]** Chuang, Robinson, Lin, Torralba, Jegelka. *Debiased Contrastive Learning.* NeurIPS, 2020. — [arXiv:2007.00224](https://arxiv.org/abs/2007.00224)
+- **[Method]** Robinson, Chuang, Sra, Jegelka. *Contrastive Learning with Hard Negative Samples.* ICLR, 2021. — [arXiv:2010.04592](https://arxiv.org/abs/2010.04592)
+- **[SOTA]** Karpukhin, Oğuz, Min, Lewis, Wu, Edunov, Chen, Yih. *Dense Passage Retrieval for Open-Domain Question Answering.* EMNLP, 2020. — [arXiv:2004.04906](https://arxiv.org/abs/2004.04906) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.550)
+- **[SOTA]** Xiong, Xiong, Li, Tang, Liu, Bennett, Ahmed, Overwijk. *Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval.* ICLR, 2021. — [arXiv:2007.00808](https://arxiv.org/abs/2007.00808)
+- **[SOTA]** Qu, Ding, Liu, Liu, Lv, Zhao, Zhang, She, Wang, Yu, Wu, Wang. *RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering.* NAACL, 2021. — [arXiv:2010.08191](https://arxiv.org/abs/2010.08191)
+- **[SOTA]** Hofstätter, Lin, Yang, Lin, Hanbury. *Efficiently Teaching an Effective Dense Retriever with Balanced Topic Aware Sampling.* SIGIR, 2021. — [arXiv:2104.06967](https://arxiv.org/abs/2104.06967) — [DOI](https://doi.org/10.1145/3404835.3462891)
+- **[SOTA]** Zhan, Mao, Liu, Guo, Zhang, Ma. *Optimizing Dense Retrieval Model Training with Hard Negatives.* SIGIR, 2021. — [arXiv:2104.08051](https://arxiv.org/abs/2104.08051) — [DOI](https://doi.org/10.1145/3404835.3462880)
+- **[SOTA]** Moreira, Osmulski, Xu, Ak, Schifferer, Oldridge. *NV-Retriever: Improving Text Embedding Models with Effective Hard-Negative Mining.* 2024. — [arXiv:2407.15831](https://arxiv.org/abs/2407.15831)
+- **[Benchmark]** Thakur, Reimers, Rücklé, Srivastava, Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets and Benchmarks, 2021. — [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)
+- **[SOTA]** Jie Gui, Tuo Chen, et al.. *A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3415112)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Stability of Influence Functions at Foundation-Model Scale"
 topic: 06-data-pipeline
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Stability of Influence Functions at Foundation-Model Scale
@@ -78,6 +79,8 @@ The obstruction is **absent ground truth compounded by a signal-to-noise inversi
 - **CMU (Choe et al.)** — LoGra/Kronfluence-style systems work on the memory cost of per-example gradients.
 - Emerging: group influence and duplicate-aware attribution; influence for RLHF/preference data; attribution as evidence in copyright disputes, where stability becomes a legal-admissibility question rather than an engineering one *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hammoudeh et al. (2024) on *Training data influence analysis and estimation: a survey* ([DOI](https://doi.org/10.1007/s10994-023-06495-7)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the top-$k$ influential-document set from EK-FAC/LoGra reproducible across nuisance choices at 1B scale?
@@ -90,17 +93,19 @@ The obstruction is **absent ground truth compounded by a signal-to-noise inversi
 
 ## 9. Key References
 
-- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — arXiv:1703.04730
-- **[Foundational]** Samyadeep Basu, Philip Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021. — arXiv:2006.14651
-- **[Theory]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS, 2022. — arXiv:2209.05364
-- **[SOTA]** Roger Grosse, Juhan Bae, Cem Anil, et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — arXiv:2308.03296
-- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Mądry. *TRAK: Attributing Model Behavior at Scale.* ICML, 2023. — arXiv:2303.14186
-- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Mądry. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — arXiv:2202.00622
-- **[Systems]** Andrea Schioppa, Polina Zablotskaia, David Vilar, Artem Sokolov. *Scaling Up Influence Functions.* AAAI, 2022. — arXiv:2112.03052
-- **[Systems]** Yeonsung Kwon, Eric Wu, Kevin Wu, James Zou. *DataInf: Efficiently Estimating Data Influence in LoRA-tuned LLMs and Diffusion Models.* ICLR, 2024. — arXiv:2310.00902
-- **[Application]** Mengzhou Xia, Sadhika Malladi, Suchin Gururangan, Sanjeev Arora, Danqi Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML, 2024. — arXiv:2402.04333
-- **[SOTA]** Juhan Bae, Wu Lin, Jonathan Lorraine, Roger Grosse. *Training Data Attribution via Approximate Unrolled Differentiation.* NeurIPS, 2024. — arXiv:2405.12186
-- **[Systems]** Sang Keun Choe, Hwijeen Ahn, Juhan Bae, et al. *What is Your Data Worth to GPT? LLM-Scale Data Valuation with Influence Functions.* 2024. — arXiv:2405.13954
+- **[Foundational]** Pang Wei Koh, Percy Liang. *Understanding Black-box Predictions via Influence Functions.* ICML, 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[Foundational]** Samyadeep Basu, Philip Pope, Soheil Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021. — [arXiv:2006.14651](https://arxiv.org/abs/2006.14651)
+- **[Theory]** Juhan Bae, Nathan Ng, Alston Lo, Marzyeh Ghassemi, Roger Grosse. *If Influence Functions are the Answer, Then What is the Question?* NeurIPS, 2022. — [arXiv:2209.05364](https://arxiv.org/abs/2209.05364) — [DOI](https://doi.org/10.52202/068431-1305)
+- **[SOTA]** Roger Grosse, Juhan Bae, Cem Anil, et al. *Studying Large Language Model Generalization with Influence Functions.* Anthropic, 2023. — [arXiv:2308.03296](https://arxiv.org/abs/2308.03296)
+- **[SOTA]** Sung Min Park, Kristian Georgiev, Andrew Ilyas, Guillaume Leclerc, Aleksander Mądry. *TRAK: Attributing Model Behavior at Scale.* ICML, 2023. — [arXiv:2303.14186](https://arxiv.org/abs/2303.14186)
+- **[Foundational]** Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, Aleksander Mądry. *Datamodels: Predicting Predictions from Training Data.* ICML, 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[Systems]** Andrea Schioppa, Polina Zablotskaia, David Vilar, Artem Sokolov. *Scaling Up Influence Functions.* AAAI, 2022. — [arXiv:2112.03052](https://arxiv.org/abs/2112.03052) — [DOI](https://doi.org/10.1609/aaai.v36i8.20791)
+- **[Systems]** Yeonsung Kwon, Eric Wu, Kevin Wu, James Zou. *DataInf: Efficiently Estimating Data Influence in LoRA-tuned LLMs and Diffusion Models.* ICLR, 2024. — [arXiv:2310.00902](https://arxiv.org/abs/2310.00902)
+- **[Application]** Mengzhou Xia, Sadhika Malladi, Suchin Gururangan, Sanjeev Arora, Danqi Chen. *LESS: Selecting Influential Data for Targeted Instruction Tuning.* ICML, 2024. — [arXiv:2402.04333](https://arxiv.org/abs/2402.04333)
+- **[SOTA]** Juhan Bae, Wu Lin, Jonathan Lorraine, Roger Grosse. *Training Data Attribution via Approximate Unrolled Differentiation.* NeurIPS, 2024. — [arXiv:2405.12186](https://arxiv.org/abs/2405.12186)
+- **[Systems]** Sang Keun Choe, Hwijeen Ahn, Juhan Bae, et al. *What is Your Data Worth to GPT? LLM-Scale Data Valuation with Influence Functions.* 2024. — [arXiv:2405.13954](https://arxiv.org/abs/2405.13954) — [DOI](https://doi.org/10.52202/085713-4883)
+- **[SOTA]** Zayd Hammoudeh, Daniel Lowd. *Training data influence analysis and estimation: a survey.* 2024. — [DOI](https://doi.org/10.1007/s10994-023-06495-7)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

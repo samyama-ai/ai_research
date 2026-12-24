@@ -4,10 +4,11 @@ title: "Discovering Temporal Abstractions Without Hand-Specified Options"
 topic: 35-world-models
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Discovering Temporal Abstractions Without Hand-Specified Options
@@ -110,18 +111,18 @@ Three obstructions, in order of severity.
 
 ## 9. Key References
 
-- **[Foundational]** R. Sutton, D. Precup, S. Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999.
+- **[Foundational]** R. Sutton, D. Precup, S. Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999 — [DOI](https://doi.org/10.1016/s0004-3702(99)00052-1)
 - **[Foundational]** G. Konidaris, A. Barto. *Skill discovery in continuous reinforcement learning domains using skill chaining.* NeurIPS, 2009.
-- **[SOTA-theory]** Y. Jinnai, D. Abel, D. E. Hershkowitz, M. Littman, G. Konidaris. *Finding Options that Minimize Planning Time.* ICML, 2019.
-- **[SOTA-method]** P.-L. Bacon, J. Harb, D. Precup. *The Option-Critic Architecture.* AAAI, 2017. — arXiv:1609.05140
-- **[SOTA-method]** J. Harb, P.-L. Bacon, M. Klissarov, D. Precup. *When Waiting Is Not an Option: Learning Options with a Deliberation Cost.* AAAI, 2018.
-- **[SOTA-method]** M. C. Machado, M. G. Bellemare, M. Bowling. *A Laplacian Framework for Option Discovery in Reinforcement Learning.* ICML, 2017.
-- **[SOTA-method]** R. Sutton, M. C. Machado, G. Z. Holland, D. Szepesvári, F. Timbers, B. Tanner, A. White. *Reward-Respecting Subtasks for Model-Based Reinforcement Learning.* Artificial Intelligence, 2023.
-- **[Baseline]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025.
-- **[Related]** D. Hafner, K.-H. Lee, I. Fischer, P. Abbeel. *Deep Hierarchical Planning from Pixels.* NeurIPS, 2022.
-- **[Related]** B. Eysenbach, A. Gupta, J. Ibarz, S. Levine. *Diversity is All You Need: Learning Skills without a Reward Function.* ICLR, 2019.
-- **[Related]** A. Touati, Y. Ollivier. *Does Zero-Shot Reinforcement Learning Exist?* ICLR, 2023.
-- **[Survey/Analysis]** A. Solway, C. Diuk, N. Córdova, D. Yee, A. Barto, Y. Niv, M. Botvinick. *Optimal Behavioral Hierarchy.* PLoS Computational Biology, 2014.
+- **[SOTA-theory]** Y. Jinnai, D. Abel, D. E. Hershkowitz, M. Littman, G. Konidaris. *Finding Options that Minimize Planning Time.* ICML, 2019 — [arXiv:1810.07311](https://arxiv.org/abs/1810.07311)
+- **[SOTA-method]** P.-L. Bacon, J. Harb, D. Precup. *The Option-Critic Architecture.* AAAI, 2017. — [arXiv:1609.05140](https://arxiv.org/abs/1609.05140) — [DOI](https://doi.org/10.1609/aaai.v31i1.10916)
+- **[SOTA-method]** J. Harb, P.-L. Bacon, M. Klissarov, D. Precup. *When Waiting Is Not an Option: Learning Options with a Deliberation Cost.* AAAI, 2018 — [DOI](https://doi.org/10.1609/aaai.v32i1.11831)
+- **[SOTA-method]** M. C. Machado, M. G. Bellemare, M. Bowling. *A Laplacian Framework for Option Discovery in Reinforcement Learning.* ICML, 2017 — [arXiv:1703.00956](https://arxiv.org/abs/1703.00956)
+- **[SOTA-method]** R. Sutton, M. C. Machado, G. Z. Holland, D. Szepesvári, F. Timbers, B. Tanner, A. White. *Reward-Respecting Subtasks for Model-Based Reinforcement Learning.* Artificial Intelligence, 2023 — [DOI](https://doi.org/10.1016/j.artint.2023.104001)
+- **[Baseline]** D. Hafner, J. Pasukonis, J. Ba, T. Lillicrap. *Mastering diverse control tasks through world models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[Related]** D. Hafner, K.-H. Lee, I. Fischer, P. Abbeel. *Deep Hierarchical Planning from Pixels.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-1892)
+- **[Related]** B. Eysenbach, A. Gupta, J. Ibarz, S. Levine. *Diversity is All You Need: Learning Skills without a Reward Function.* ICLR, 2019 — [arXiv:1802.06070](https://arxiv.org/abs/1802.06070)
+- **[Related]** A. Touati, Y. Ollivier. *Does Zero-Shot Reinforcement Learning Exist?* ICLR, 2023 — [arXiv:2209.14935](https://arxiv.org/abs/2209.14935)
+- **[Survey/Analysis]** A. Solway, C. Diuk, N. Córdova, D. Yee, A. Barto, Y. Niv, M. Botvinick. *Optimal Behavioral Hierarchy.* PLoS Computational Biology, 2014 — [DOI](https://doi.org/10.1371/journal.pcbi.1003779)
 
 ## 10. Worked Example
 

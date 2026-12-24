@@ -4,10 +4,11 @@ title: "Curriculum Selection by Problem Difficulty"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Curriculum Selection by Problem Difficulty
@@ -96,6 +97,8 @@ Third: **the evaluation does not measure the named thing**. Curriculum papers re
 - **Amortised difficulty prediction** — a value head or small probe predicting $p_\theta(x)$ so the pool can be re-ranked without rollouts. This directly attacks the probe-cost obstruction and is the highest-value open line. *(frontier — verify)*
 - **Pass@$k$-aware objectives** — selecting prompts by expected change in the pass@$k$ envelope rather than pass@1, following Yue et al.'s critique. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Qwen2.5-Math-7B base, 8k-prompt verified math pool, GRPO, $G=16$, batch 256 prompts, budget fixed at $6\times10^6$ *total* rollouts per arm (probe rollouts counted), 3 seeds. ~8×H100 for ~5 days per arm.
@@ -110,19 +113,20 @@ Third: **the evaluation does not measure the named thing**. Curriculum papers re
 
 ## 9. Key References
 
-- **[Foundational]** Yoshua Bengio, Jérôme Louradour, Ronan Collobert, Jason Weston. *Curriculum Learning.* ICML, 2009.
-- **[Foundational]** Alex Graves, Marc G. Bellemare, Jacob Menick, Rémi Munos, Koray Kavukcuoglu. *Automated Curriculum Learning for Neural Networks.* ICML, 2017. — arXiv:1704.03003
-- **[Survey]** Sanmit Narvekar, Bei Peng, Matteo Leonetti, Jivko Sinapov, Matthew E. Taylor, Peter Stone. *Curriculum Learning for Reinforcement Learning Domains: A Framework and Survey.* JMLR, 2020.
-- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[Foundational]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
-- **[SOTA]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — arXiv:2504.13837
-- **[SOTA]** Mingjie Liu et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* NVIDIA, 2025. — arXiv:2505.24864
-- **[SOTA]** Yuxuan Tong et al. *DART-Math: Difficulty-Aware Rejection Tuning for Mathematical Problem-Solving.* NeurIPS, 2024. — arXiv:2407.13690
-- **[Theory]** Georgios Tzannetos, Bárbara Gomes Ribeiro, Parameswaran Kamalaruban, Adish Singla. *Proximal Curriculum for Reinforcement Learning Agents.* TMLR, 2023.
-- **[Theory]** Minqi Jiang, Edward Grefenstette, Tim Rocktäschel. *Prioritized Level Replay.* ICML, 2021.
-- **[Method]** Andrew Zhao et al. *Absolute Zero: Reinforced Self-play Reasoning with Zero Data.* 2025. — arXiv:2505.03335
-- **[Method]** Felipe Maia Polo et al. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML, 2024.
+- **[Foundational]** Yoshua Bengio, Jérôme Louradour, Ronan Collobert, Jason Weston. *Curriculum Learning.* ICML, 2009 — [DOI](https://doi.org/10.1145/1553374.1553380)
+- **[Foundational]** Alex Graves, Marc G. Bellemare, Jacob Menick, Rémi Munos, Koray Kavukcuoglu. *Automated Curriculum Learning for Neural Networks.* ICML, 2017. — [arXiv:1704.03003](https://arxiv.org/abs/1704.03003)
+- **[Survey]** Sanmit Narvekar, Bei Peng, Matteo Leonetti, Jivko Sinapov, Matthew E. Taylor, Peter Stone. *Curriculum Learning for Reinforcement Learning Domains: A Framework and Survey.* JMLR, 2020 — [arXiv:2003.04960](https://arxiv.org/abs/2003.04960)
+- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[Foundational]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[SOTA]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA]** Yang Yue et al. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[SOTA]** Mingjie Liu et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* NVIDIA, 2025. — [arXiv:2505.24864](https://arxiv.org/abs/2505.24864) — [DOI](https://doi.org/10.52202/085713-0608)
+- **[SOTA]** Yuxuan Tong et al. *DART-Math: Difficulty-Aware Rejection Tuning for Mathematical Problem-Solving.* NeurIPS, 2024. — [arXiv:2407.13690](https://arxiv.org/abs/2407.13690)
+- **[Theory]** Georgios Tzannetos, Bárbara Gomes Ribeiro, Parameswaran Kamalaruban, Adish Singla. *Proximal Curriculum for Reinforcement Learning Agents.* TMLR, 2023 — [arXiv:2304.12877](https://arxiv.org/abs/2304.12877)
+- **[Theory]** Minqi Jiang, Edward Grefenstette, Tim Rocktäschel. *Prioritized Level Replay.* ICML, 2021 — [arXiv:2010.03934](https://arxiv.org/abs/2010.03934)
+- **[Method]** Andrew Zhao et al. *Absolute Zero: Reinforced Self-play Reasoning with Zero Data.* 2025. — [arXiv:2505.03335](https://arxiv.org/abs/2505.03335) — [DOI](https://doi.org/10.52202/085713-3534)
+- **[Method]** Felipe Maia Polo et al. *tinyBenchmarks: Evaluating LLMs with Fewer Examples.* ICML, 2024 — [arXiv:2402.14992](https://arxiv.org/abs/2402.14992)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

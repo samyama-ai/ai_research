@@ -4,10 +4,11 @@ title: "Latent-Space Recurrent Reasoning Versus Token-Space Reasoning"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Latent-Space Recurrent Reasoning Versus Token-Space Reasoning
@@ -97,6 +98,8 @@ Third: **the benchmark measures the wrong thing.** GSM8K accuracy scores the ans
 - **Adaptive-depth halting**, descendant of ACT (Graves 2016) and Universal Transformers (Dehghani et al., ICLR 2019).
 - Frontier labs' long-CoT RL (o-series/R1 lineage) has, so far, invested in the token arm; whether any production system uses latent recurrence is not publicly established *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models* ([DOI](https://doi.org/10.1007/s11432-025-4665-8)).
+
 ## 8. Concrete Next Experiment
 
 **The paired-pretrain, FLOP-matched bake-off.**
@@ -108,18 +111,19 @@ Third: **the benchmark measures the wrong thing.** GSM8K accuracy scores the ans
 
 ## 9. Key References
 
-- **[Foundational]** Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, Łukasz Kaiser. *Universal Transformers.* ICLR, 2019. — arXiv:1807.03819
-- **[Foundational]** Alex Graves. *Adaptive Computation Time for Recurrent Neural Networks.* 2016. — arXiv:1603.08983
-- **[Theory SOTA]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Theory SOTA]** Zhiyuan Li, Hong Liu, Denny Zhou, Tengyu Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Theory]** Angeliki Giannou, Shashank Rajput, Jy-yong Sohn, Kangwook Lee, Jason D. Lee, Dimitris Papailiopoulos. *Looped Transformers as Programmable Computers.* ICML, 2023. — arXiv:2301.13196
-- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — arXiv:2502.05171
-- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* COLM, 2025. — arXiv:2412.06769
-- **[SOTA]** Nikunj Saunshi, Nishanth Dikkala, Zhiyuan Li, Sanjiv Kumar, Sashank J. Reddi. *Reasoning with Latent Thoughts: On the Power of Looped Transformers.* ICLR, 2025. — arXiv:2502.17416
-- **[Control]** Sachin Goyal, Ziwei Ji, Ankit Singh Rawat, Aditya Krishna Menon, Sanjiv Kumar, Vaishnavh Nagarajan. *Think before you speak: Training Language Models With Pause Tokens.* ICLR, 2024. — arXiv:2310.02226
-- **[Negative result]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[Method]** Yuntian Deng, Yejin Choi, Stuart Shieber. *From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step.* 2024. — arXiv:2405.14838
-- **[Faithfulness]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think.* NeurIPS, 2023. — arXiv:2305.04388
+- **[Foundational]** Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, Łukasz Kaiser. *Universal Transformers.* ICLR, 2019. — [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)
+- **[Foundational]** Alex Graves. *Adaptive Computation Time for Recurrent Neural Networks.* 2016. — [arXiv:1603.08983](https://arxiv.org/abs/1603.08983)
+- **[Theory SOTA]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Theory SOTA]** Zhiyuan Li, Hong Liu, Denny Zhou, Tengyu Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Theory]** Angeliki Giannou, Shashank Rajput, Jy-yong Sohn, Kangwook Lee, Jason D. Lee, Dimitris Papailiopoulos. *Looped Transformers as Programmable Computers.* ICML, 2023. — [arXiv:2301.13196](https://arxiv.org/abs/2301.13196)
+- **[SOTA]** Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein. *Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.* 2025. — [arXiv:2502.05171](https://arxiv.org/abs/2502.05171) — [DOI](https://doi.org/10.52202/085713-1380)
+- **[SOTA]** Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian. *Training Large Language Models to Reason in a Continuous Latent Space.* COLM, 2025. — [arXiv:2412.06769](https://arxiv.org/abs/2412.06769)
+- **[SOTA]** Nikunj Saunshi, Nishanth Dikkala, Zhiyuan Li, Sanjiv Kumar, Sashank J. Reddi. *Reasoning with Latent Thoughts: On the Power of Looped Transformers.* ICLR, 2025. — [arXiv:2502.17416](https://arxiv.org/abs/2502.17416)
+- **[Control]** Sachin Goyal, Ziwei Ji, Ankit Singh Rawat, Aditya Krishna Menon, Sanjiv Kumar, Vaishnavh Nagarajan. *Think before you speak: Training Language Models With Pause Tokens.* ICLR, 2024. — [arXiv:2310.02226](https://arxiv.org/abs/2310.02226)
+- **[Negative result]** Jacob Pfau, William Merrill, Samuel R. Bowman. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Method]** Yuntian Deng, Yejin Choi, Stuart Shieber. *From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step.* 2024. — [arXiv:2405.14838](https://arxiv.org/abs/2405.14838)
+- **[Faithfulness]** Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. *Language Models Don't Always Say What They Think.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[SOTA]** Qiguang Chen, Libo Qin, et al.. *Towards reasoning era: a survey of long chain-of-thought for reasoning large language models.* 2026. — [DOI](https://doi.org/10.1007/s11432-025-4665-8)
 
 ## 10. Worked Example
 

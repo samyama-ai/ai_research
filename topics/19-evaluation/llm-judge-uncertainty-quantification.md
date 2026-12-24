@@ -4,10 +4,11 @@ title: "Uncertainty Quantification for LLM-Judge Aggregate Scores"
 topic: 19-evaluation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Uncertainty Quantification for LLM-Judge Aggregate Scores
@@ -116,22 +117,22 @@ Second: the sample size that matters is $|T|$ and the number of judges, both typ
 
 ## 9. Key References
 
-- **[Foundational]** Chaganty, Mussmann & Liang. *The Price of Debiasing Automatic Metrics in Natural Language Evaluation.* ACL, 2018. — arXiv:1807.02202
-- **[Foundational]** Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez & Stoica. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
-- **[SOTA]** Angelopoulos, Bates, Fannjiang, Jordan & Zrnic. *Prediction-Powered Inference.* Science 382(6671), 2023. — arXiv:2301.09633
-- **[SOTA]** Zrnic & Candès. *Cross-prediction-powered inference.* PNAS 121(15), 2024. — arXiv:2309.16598
-- **[SOTA]** Fisch, Maynez, Hofer, Dhingra, Globerson & Cohen. *Stratified Prediction-Powered Inference for Hybrid Language Model Evaluation.* NeurIPS, 2024. — arXiv:2406.04291
-- **[SOTA]** Boyeau, Angelopoulos, Yosef, Malik, Jordan & Yosef. *AutoEval Done Right: Using Synthetic Data for Model Evaluation.* 2024. — arXiv:2403.07008
-- **[Theory]** Dorner, Nastl & Hardt. *Limits to scalable evaluation at the frontier: LLM as judge won't beat twice the data.* ICLR, 2025. — arXiv:2410.13341
+- **[Foundational]** Chaganty, Mussmann & Liang. *The Price of Debiasing Automatic Metrics in Natural Language Evaluation.* ACL, 2018. — [arXiv:1807.02202](https://arxiv.org/abs/1807.02202)
+- **[Foundational]** Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez & Stoica. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[SOTA]** Angelopoulos, Bates, Fannjiang, Jordan & Zrnic. *Prediction-Powered Inference.* Science 382(6671), 2023. — [arXiv:2301.09633](https://arxiv.org/abs/2301.09633) — [DOI](https://doi.org/10.1126/science.adi6000)
+- **[SOTA]** Zrnic & Candès. *Cross-prediction-powered inference.* PNAS 121(15), 2024. — [arXiv:2309.16598](https://arxiv.org/abs/2309.16598) — [DOI](https://doi.org/10.1073/pnas.2322083121)
+- **[SOTA]** Fisch, Maynez, Hofer, Dhingra, Globerson & Cohen. *Stratified Prediction-Powered Inference for Hybrid Language Model Evaluation.* NeurIPS, 2024. — [arXiv:2406.04291](https://arxiv.org/abs/2406.04291)
+- **[SOTA]** Boyeau, Angelopoulos, Yosef, Malik, Jordan & Yosef. *AutoEval Done Right: Using Synthetic Data for Model Evaluation.* 2024. — [arXiv:2403.07008](https://arxiv.org/abs/2403.07008)
+- **[Theory]** Dorner, Nastl & Hardt. *Limits to scalable evaluation at the frontier: LLM as judge won't beat twice the data.* ICLR, 2025. — [arXiv:2410.13341](https://arxiv.org/abs/2410.13341)
 - **[Theory]** Dorner & Hardt. *Don't Label Twice: Quantity Beats Quality When Comparing Binary Classifiers on a Budget.* ICML, 2024.
-- **[Method]** Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — arXiv:2411.00640
-- **[Method]** Bowyer, Aitchison & Kaddour. *Position: Don't use the CLT in LLM evals with fewer than a few hundred datapoints.* ICML, 2025. — arXiv:2503.01747
-- **[Bias]** Wang, Li, Chen, Zhu, Lin, Cao, Liu, Liu & Sui. *Large Language Models are not Fair Evaluators.* ACL, 2024. — arXiv:2305.17926
-- **[Bias]** Panickssery, Bowman & Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — arXiv:2404.13076
-- **[Bias]** Dubois, Galambosi, Liang & Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — arXiv:2404.04475
-- **[Method]** Gao, Xu, Wang, et al. *Bayesian Calibration of Win Rate Estimation with LLM Evaluators.* EMNLP, 2024.
-- **[Survey]** Gu, Jiang, Han, et al. *A Survey on LLM-as-a-Judge.* 2024. — arXiv:2411.15594
-- **[Survey]** Li, Wang, Zhu, et al. *From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge.* 2024. — arXiv:2411.16594
+- **[Method]** Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations.* 2024. — [arXiv:2411.00640](https://arxiv.org/abs/2411.00640)
+- **[Method]** Bowyer, Aitchison & Kaddour. *Position: Don't use the CLT in LLM evals with fewer than a few hundred datapoints.* ICML, 2025. — [arXiv:2503.01747](https://arxiv.org/abs/2503.01747)
+- **[Bias]** Wang, Li, Chen, Zhu, Lin, Cao, Liu, Liu & Sui. *Large Language Models are not Fair Evaluators.* ACL, 2024. — [arXiv:2305.17926](https://arxiv.org/abs/2305.17926)
+- **[Bias]** Panickssery, Bowman & Feng. *LLM Evaluators Recognize and Favor Their Own Generations.* NeurIPS, 2024. — [arXiv:2404.13076](https://arxiv.org/abs/2404.13076)
+- **[Bias]** Dubois, Galambosi, Liang & Hashimoto. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators.* 2024. — [arXiv:2404.04475](https://arxiv.org/abs/2404.04475)
+- **[Method]** Gao, Xu, Wang, et al. *Bayesian Calibration of Win Rate Estimation with LLM Evaluators.* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.273)
+- **[Survey]** Gu, Jiang, Han, et al. *A Survey on LLM-as-a-Judge.* 2024. — [arXiv:2411.15594](https://arxiv.org/abs/2411.15594) — [DOI](https://doi.org/10.4230/lipics.esem.2026.12)
+- **[Survey]** Li, Wang, Zhu, et al. *From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge.* 2024. — [arXiv:2411.16594](https://arxiv.org/abs/2411.16594)
 
 ## 10. Worked Example
 

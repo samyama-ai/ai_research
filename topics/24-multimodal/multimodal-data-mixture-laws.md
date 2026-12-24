@@ -4,10 +4,11 @@ title: "Data Mixture Laws for Interleaved Multimodal Corpora"
 topic: 24-multimodal
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Mixture Laws for Interleaved Multimodal Corpora
@@ -112,6 +113,8 @@ Compute is a secondary obstruction, not the primary one: 30–60 proxy runs at 1
 - Early-fusion tokenized models (Chameleon-lineage) make image-token likelihood available, reviving the Aghajanyan mixed-modal law programme with modern data. *(frontier — verify)*
 - Data-filtering scaling laws (Goyal et al., CVPR 2024) supply the closest existing formalism for a quality–quantity tradeoff in multimodal data, and are being adapted to mixture selection. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a mixture law fit at small scale predict the loss ordering of multimodal mixtures at 10–30× larger scale, and is that law stable under a change of image-token budget?
@@ -129,17 +132,18 @@ $$\mathrm{MAE}_{\text{held-out}} \;<\; 0.25 \times \big(\max_w L(w) - \min_w L(w
 
 ## 9. Key References
 
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[Foundational]** Aghajanyan, Yu, Conneau, Hsu, Hambardzumyan, Zhang, Roller, Goyal, Levy, Zettlemoyer. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — arXiv:2301.03728
-- **[Foundational]** Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — arXiv:2204.14198
-- **[SOTA]** Ye, Liu, Zhang, Yu, Wang, Zhou, Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICML, 2024. — arXiv:2403.16952
-- **[SOTA]** Liu, Zeng, He, Pang, Lin. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025. — arXiv:2407.01492
-- **[SOTA]** Xie, Pham, Dong, Du, Liu, Lu, Liang, Le, Ma, Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[SOTA]** McKinzie et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV, 2024. — arXiv:2403.09611
-- **[Contrarian]** Chen, Sala et al. *Aioli: A Unified Optimization Framework for Language Model Data Mixing.* ICLR, 2025.
-- **[Dataset]** Laurençon et al. *OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.16527
-- **[Dataset]** Zhu et al. *Multimodal C4: An Open, Billion-scale Corpus of Images Interleaved with Text.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2304.06939
-- **[Related]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR, 2024. — arXiv:2404.07177
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Foundational]** Aghajanyan, Yu, Conneau, Hsu, Hambardzumyan, Zhang, Roller, Goyal, Levy, Zettlemoyer. *Scaling Laws for Generative Mixed-Modal Language Models.* ICML, 2023. — [arXiv:2301.03728](https://arxiv.org/abs/2301.03728)
+- **[Foundational]** Alayrac et al. *Flamingo: a Visual Language Model for Few-Shot Learning.* NeurIPS, 2022. — [arXiv:2204.14198](https://arxiv.org/abs/2204.14198)
+- **[SOTA]** Ye, Liu, Zhang, Yu, Wang, Zhou, Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICML, 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[SOTA]** Liu, Zeng, He, Pang, Lin. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[SOTA]** Xie, Pham, Dong, Du, Liu, Lu, Liang, Le, Ma, Yu. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** McKinzie et al. *MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training.* ECCV, 2024. — [arXiv:2403.09611](https://arxiv.org/abs/2403.09611)
+- **[Contrarian]** Chen, Sala et al. *Aioli: A Unified Optimization Framework for Language Model Data Mixing.* ICLR, 2025 — [arXiv:2411.05735](https://arxiv.org/abs/2411.05735)
+- **[Dataset]** Laurençon et al. *OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.16527](https://arxiv.org/abs/2306.16527) — [DOI](https://doi.org/10.52202/075280-3138)
+- **[Dataset]** Zhu et al. *Multimodal C4: An Open, Billion-scale Corpus of Images Interleaved with Text.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2304.06939](https://arxiv.org/abs/2304.06939) — [DOI](https://doi.org/10.52202/075280-0393)
+- **[Related]** Goyal, Maini, Lipton, Raghunathan, Kolter. *Scaling Laws for Data Filtering — Data Curation cannot be Compute Agnostic.* CVPR, 2024. — [arXiv:2404.07177](https://arxiv.org/abs/2404.07177) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

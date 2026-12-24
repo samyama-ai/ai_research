@@ -4,10 +4,11 @@ title: "Data Deletion Compliance Without Full Retraining"
 topic: 06-data-pipeline
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Deletion Compliance Without Full Retraining
@@ -101,6 +102,8 @@ The secondary obstruction is arithmetic. A frontier pretraining run costs $10^7$
 - **DP-pretraining as prophylaxis** — if pretraining is $(\epsilon,\delta)$-DP with small $\epsilon$, deletion is free by the group-privacy argument. Blocked on the utility cost of DP at pretraining scale.
 - **Cryptographic/auditable deletion proofs** — proof-of-unlearning via training-transcript commitments. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nguyên et al. (2025) on *A Survey of Machine Unlearning* ([DOI](https://doi.org/10.1145/3749987)); and Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does exact sharded unlearning survive at LLM pretraining scale, and at what utility price?
@@ -113,19 +116,21 @@ The secondary obstruction is arithmetic. A frontier pretraining run costs $10^7$
 
 ## 9. Key References
 
-- **[Foundational]** Y. Cao, J. Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015.
-- **[Foundational]** A. Ginart, M. Guan, G. Valiant, J. Zou. *Making AI Forget You: Data Deletion in Machine Learning.* NeurIPS, 2019. — arXiv:1907.05012
-- **[SOTA — systems]** L. Bourtoule, V. Chandrasekaran, C. Choquette-Choo, H. Jia, A. Travers, B. Zhang, D. Lie, N. Papernot. *Machine Unlearning.* IEEE S&P, 2021. — arXiv:1912.03817
-- **[SOTA — theory]** C. Guo, T. Goldstein, A. Hannun, L. van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — arXiv:1911.03030
-- **[Theory]** S. Neel, A. Roth, S. Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021.
-- **[Theory]** A. Sekhari, J. Acharya, G. Kamath, A. T. Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021.
-- **[Theory]** V. Gupta, C. Jung, S. Neel, A. Roth, S. Sharifi-Malvajerdi, C. Waites. *Adaptive Machine Unlearning.* NeurIPS, 2021.
-- **[Definitional]** A. Thudi, H. Jia, I. Shumailov, N. Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022.
-- **[Evaluation]** J. Hayes, I. Shumailov, E. Triantafillou, A. Khalifa, N. Papernot. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024. — arXiv:2403.01218
-- **[Benchmark]** P. Maini, Z. Feng, A. Schwarzschild, Z. Lipton, J. Z. Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — arXiv:2401.06121
-- **[LLM method]** R. Eldan, M. Russinovich. *Who's Harry Potter? Approximate Unlearning in LLMs.* 2023. — arXiv:2310.02238
-- **[Fragility]** S. Basu, P. Pope, S. Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021.
-- **[Survey]** E. Triantafillou et al. *Are We Making Progress in Unlearning? Findings from the First NeurIPS Unlearning Competition.* 2024.
+- **[Foundational]** Y. Cao, J. Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015 — [DOI](https://doi.org/10.1109/sp.2015.35)
+- **[Foundational]** A. Ginart, M. Guan, G. Valiant, J. Zou. *Making AI Forget You: Data Deletion in Machine Learning.* NeurIPS, 2019. — [arXiv:1907.05012](https://arxiv.org/abs/1907.05012)
+- **[SOTA — systems]** L. Bourtoule, V. Chandrasekaran, C. Choquette-Choo, H. Jia, A. Travers, B. Zhang, D. Lie, N. Papernot. *Machine Unlearning.* IEEE S&P, 2021. — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[SOTA — theory]** C. Guo, T. Goldstein, A. Hannun, L. van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[Theory]** S. Neel, A. Roth, S. Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021 — [arXiv:2007.02923](https://arxiv.org/abs/2007.02923)
+- **[Theory]** A. Sekhari, J. Acharya, G. Kamath, A. T. Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021 — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[Theory]** V. Gupta, C. Jung, S. Neel, A. Roth, S. Sharifi-Malvajerdi, C. Waites. *Adaptive Machine Unlearning.* NeurIPS, 2021 — [arXiv:2106.04378](https://arxiv.org/abs/2106.04378)
+- **[Definitional]** A. Thudi, H. Jia, I. Shumailov, N. Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022 — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[Evaluation]** J. Hayes, I. Shumailov, E. Triantafillou, A. Khalifa, N. Papernot. *Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy.* 2024. — [arXiv:2403.01218](https://arxiv.org/abs/2403.01218) — [DOI](https://doi.org/10.1109/satml64287.2025.00034)
+- **[Benchmark]** P. Maini, Z. Feng, A. Schwarzschild, Z. Lipton, J. Z. Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[LLM method]** R. Eldan, M. Russinovich. *Who's Harry Potter? Approximate Unlearning in LLMs.* 2023. — [arXiv:2310.02238](https://arxiv.org/abs/2310.02238)
+- **[Fragility]** S. Basu, P. Pope, S. Feizi. *Influence Functions in Deep Learning Are Fragile.* ICLR, 2021 — [arXiv:2006.14651](https://arxiv.org/abs/2006.14651)
+- **[Survey]** E. Triantafillou et al. *Are We Making Progress in Unlearning? Findings from the First NeurIPS Unlearning Competition.* 2024 — [arXiv:2406.09073](https://arxiv.org/abs/2406.09073)
+- **[SOTA]** Thành Tâm Nguyên, Thanh Trung Huynh, et al.. *A Survey of Machine Unlearning.* 2025. — [DOI](https://doi.org/10.1145/3749987)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

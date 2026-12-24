@@ -4,10 +4,11 @@ title: "Optimal Rollout Horizon in Dyna-Style Model-Based RL"
 topic: 35-world-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Rollout Horizon in Dyna-Style Model-Based RL
@@ -88,6 +89,8 @@ A naive $k$ sweep therefore measures the sum of a data-quantity effect, a covera
 - **Latent-space horizon scaling** — whether DreamerV3's $H=15$ insensitivity survives at 10$^9$-parameter world models and video-pretrained dynamics; TD-MPC2 (Hansen et al., ICLR 2024) uses short planning horizons ($H=3$) with a learned terminal value, suggesting horizon and value-function quality trade off directly. *(frontier — verify)*
 - **Model-error-aware scheduling** driven by predicted-vs-realized return gap rather than by dynamics error.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Luo et al. (2024) on *A survey on model-based reinforcement learning* ([DOI](https://doi.org/10.1007/s11432-022-3696-5)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the optimal $k$ have an interior optimum once data volume is controlled?
@@ -100,16 +103,17 @@ A naive $k$ sweep therefore measures the sum of a data-quantity effect, a covera
 
 ## 9. Key References
 
-- **[Foundational]** Richard S. Sutton. *Dyna, an Integrated Architecture for Learning, Planning, and Reacting.* SIGART Bulletin, 1991.
-- **[SOTA]** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine. *When to Trust Your Model: Model-Based Policy Optimization.* NeurIPS, 2019. — arXiv:1906.08253
-- **[Foundational]** Vladimir Feinberg, Alvin Wan, Ion Stoica, Michael I. Jordan, Joseph E. Gonzalez, Sergey Levine. *Model-Based Value Expansion for Efficient Model-Free Reinforcement Learning.* 2018. — arXiv:1803.00101
-- **[SOTA]** Jacob Buckman, Danijar Hafner, George Tucker, Eugene Brevdo, Honglak Lee. *Sample-Efficient Reinforcement Learning with Stochastic Ensemble Value Expansion.* NeurIPS, 2018. — arXiv:1807.01675
-- **[Theory]** Kavosh Asadi, Dipendra Misra, Michael L. Littman. *Lipschitz Continuity in Model-Based Reinforcement Learning.* ICML, 2018. — arXiv:1804.07193
-- **[Method]** Hang Lai, Jian Shen, Weinan Zhang, Yong Yu. *Bidirectional Model-Based Policy Optimization.* ICML, 2020. — arXiv:2007.01995
-- **[Empirical]** Baohe Zhang, Raghu Rajan, Luis Pineda, Nathan Lambert, André Biedenkapp, Kurtland Chua, Frank Hutter, Roberto Calandra. *On the Importance of Hyperparameter Optimization for Model-Based Reinforcement Learning.* AISTATS, 2021.
-- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering Diverse Domains through World Models.* 2023. — arXiv:2301.04104
-- **[SOTA]** Nicklas Hansen, Hao Su, Xiaolong Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — arXiv:2310.16828
+- **[Foundational]** Richard S. Sutton. *Dyna, an Integrated Architecture for Learning, Planning, and Reacting.* SIGART Bulletin, 1991 — [DOI](https://doi.org/10.1145/122344.122377)
+- **[SOTA]** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine. *When to Trust Your Model: Model-Based Policy Optimization.* NeurIPS, 2019. — [arXiv:1906.08253](https://arxiv.org/abs/1906.08253)
+- **[Foundational]** Vladimir Feinberg, Alvin Wan, Ion Stoica, Michael I. Jordan, Joseph E. Gonzalez, Sergey Levine. *Model-Based Value Expansion for Efficient Model-Free Reinforcement Learning.* 2018. — [arXiv:1803.00101](https://arxiv.org/abs/1803.00101)
+- **[SOTA]** Jacob Buckman, Danijar Hafner, George Tucker, Eugene Brevdo, Honglak Lee. *Sample-Efficient Reinforcement Learning with Stochastic Ensemble Value Expansion.* NeurIPS, 2018. — [arXiv:1807.01675](https://arxiv.org/abs/1807.01675)
+- **[Theory]** Kavosh Asadi, Dipendra Misra, Michael L. Littman. *Lipschitz Continuity in Model-Based Reinforcement Learning.* ICML, 2018. — [arXiv:1804.07193](https://arxiv.org/abs/1804.07193)
+- **[Method]** Hang Lai, Jian Shen, Weinan Zhang, Yong Yu. *Bidirectional Model-Based Policy Optimization.* ICML, 2020. — [arXiv:2007.01995](https://arxiv.org/abs/2007.01995)
+- **[Empirical]** Baohe Zhang, Raghu Rajan, Luis Pineda, Nathan Lambert, André Biedenkapp, Kurtland Chua, Frank Hutter, Roberto Calandra. *On the Importance of Hyperparameter Optimization for Model-Based Reinforcement Learning.* AISTATS, 2021 — [arXiv:2102.13651](https://arxiv.org/abs/2102.13651)
+- **[SOTA]** Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap. *Mastering Diverse Domains through World Models.* 2023. — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- **[SOTA]** Nicklas Hansen, Hao Su, Xiaolong Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR, 2024. — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
 - **[Method]** Bernd Frauenknecht, Artur Eisele, Devdutt Subhasish, Friedrich Solowjow, Sebastian Trimpe. *Trust the Model Where It Trusts Itself: Model-Based Actor-Critic with Uncertainty-Aware Rollout Adaption.* ICLR, 2024.
+- **[SOTA]** Fan-Ming Luo, Tian Xu, et al.. *A survey on model-based reinforcement learning.* 2024. — [DOI](https://doi.org/10.1007/s11432-022-3696-5)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Index Freshness under Continual Corpus Updates"
 topic: 05-retrieval-and-agents
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Index Freshness under Continual Corpus Updates
@@ -99,6 +100,8 @@ Second obstruction: the reported metric does not measure the named thing. "Recal
 - **Incremental re-embedding** — projecting old vectors into a new model's space to avoid full re-encode. *(frontier — verify; published results are small-scale and quality loss is not well characterized.)*
 - **Agentic/memory freshness** — long-lived agents whose retrieved memory must reflect their own recent writes; visibility lag becomes a correctness bug, not a quality knob.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Douze et al. (2025) on *The Faiss Library* ([DOI](https://doi.org/10.1109/tbdata.2025.3618474)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does maintenance drift $\Delta_t$ plateau or compound?
@@ -112,18 +115,19 @@ Second obstruction: the reported metric does not measure the named thing. "Recal
 
 ## 9. Key References
 
-- **[Foundational]** Yu A. Malkov, D. A. Yashunin. *Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs.* IEEE TPAMI, 2020. — arXiv:1603.09320
+- **[Foundational]** Yu A. Malkov, D. A. Yashunin. *Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs.* IEEE TPAMI, 2020. — [arXiv:1603.09320](https://arxiv.org/abs/1603.09320)
 - **[Foundational]** Suhas Jayaram Subramanya, Fnu Devvrit, Rohan Kadekodi, Ravishankar Krishnaswamy, Harsha Vardhan Simhadri. *DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node.* NeurIPS, 2019.
-- **[SOTA]** Aditi Singh, Suhas Jayaram Subramanya, Ravishankar Krishnaswamy, Harsha Vardhan Simhadri. *FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search.* 2021. — arXiv:2105.09613
-- **[SOTA]** Yuming Xu, Hengyu Liang, Jin Li, Shuotao Xu, Qi Chen, Qianxi Zhang, Cheng Li, Ziyue Yang, Fan Yang, Yuqing Yang, Peng Cheng, Mao Yang. *SPFresh: Incremental In-Place Update for Billion-Scale Vector Search.* SOSP, 2023.
-- **[SOTA]** Qi Chen et al. *SPANN: Highly-efficient Billion-scale Approximate Nearest Neighbor Search.* NeurIPS, 2021.
-- **[SOTA]** Sanket Vaibhav Mehta, Jai Gupta, Yi Tay, Mostafa Dehghani, Vinh Q. Tran, Jinfeng Rao, Marc Najork, Emma Strubell, Donald Metzler. *DSI++: Updating Transformer Memory with New Documents.* EMNLP, 2023. — arXiv:2212.09744
-- **[SOTA]** Varsha Kishore, Chao Wan, Justin Lovelace, Yoav Artzi, Kilian Q. Weinberger. *IncDSI: Incrementally Updatable Document Retrieval.* ICML, 2023.
-- **[Benchmark]** Harsha Vardhan Simhadri et al. *Results of the Big ANN: NeurIPS'23 Competition.* 2024. — arXiv:2409.17424
-- **[Benchmark]** Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. *FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation.* 2023. — arXiv:2310.03214
-- **[Benchmark]** Adam Liska et al. *StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models.* ICML, 2022. — arXiv:2205.11388
-- **[Benchmark]** Jungo Kasai, Keisuke Sakaguchi, Yoichi Takahashi, Ronan Le Bras, Akari Asai, Xinyan Yu, Dragomir Radev, Noah A. Smith, Yejin Choi, Kentaro Inui. *RealTime QA: What's the Answer Right Now?* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2207.13332
-- **[Survey/Benchmark]** Yuanjie Lyu et al. *CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models.* 2024. — arXiv:2401.17043
+- **[SOTA]** Aditi Singh, Suhas Jayaram Subramanya, Ravishankar Krishnaswamy, Harsha Vardhan Simhadri. *FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search.* 2021. — [arXiv:2105.09613](https://arxiv.org/abs/2105.09613)
+- **[SOTA]** Yuming Xu, Hengyu Liang, Jin Li, Shuotao Xu, Qi Chen, Qianxi Zhang, Cheng Li, Ziyue Yang, Fan Yang, Yuqing Yang, Peng Cheng, Mao Yang. *SPFresh: Incremental In-Place Update for Billion-Scale Vector Search.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613166)
+- **[SOTA]** Qi Chen et al. *SPANN: Highly-efficient Billion-scale Approximate Nearest Neighbor Search.* NeurIPS, 2021 — [arXiv:2111.08566](https://arxiv.org/abs/2111.08566)
+- **[SOTA]** Sanket Vaibhav Mehta, Jai Gupta, Yi Tay, Mostafa Dehghani, Vinh Q. Tran, Jinfeng Rao, Marc Najork, Emma Strubell, Donald Metzler. *DSI++: Updating Transformer Memory with New Documents.* EMNLP, 2023. — [arXiv:2212.09744](https://arxiv.org/abs/2212.09744)
+- **[SOTA]** Varsha Kishore, Chao Wan, Justin Lovelace, Yoav Artzi, Kilian Q. Weinberger. *IncDSI: Incrementally Updatable Document Retrieval.* ICML, 2023 — [arXiv:2307.10323](https://arxiv.org/abs/2307.10323)
+- **[Benchmark]** Harsha Vardhan Simhadri et al. *Results of the Big ANN: NeurIPS'23 Competition.* 2024. — [arXiv:2409.17424](https://arxiv.org/abs/2409.17424) — [DOI](https://doi.org/10.52202/085713-2303)
+- **[Benchmark]** Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. *FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation.* 2023. — [arXiv:2310.03214](https://arxiv.org/abs/2310.03214)
+- **[Benchmark]** Adam Liska et al. *StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models.* ICML, 2022. — [arXiv:2205.11388](https://arxiv.org/abs/2205.11388)
+- **[Benchmark]** Jungo Kasai, Keisuke Sakaguchi, Yoichi Takahashi, Ronan Le Bras, Akari Asai, Xinyan Yu, Dragomir Radev, Noah A. Smith, Yejin Choi, Kentaro Inui. *RealTime QA: What's the Answer Right Now?* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2207.13332](https://arxiv.org/abs/2207.13332) — [DOI](https://doi.org/10.52202/075280-2130)
+- **[Survey/Benchmark]** Yuanjie Lyu et al. *CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models.* 2024. — [arXiv:2401.17043](https://arxiv.org/abs/2401.17043) — [DOI](https://doi.org/10.1145/3701228)
+- **[SOTA]** Matthijs Douze, Alexandr Guzhva, et al.. *The Faiss Library.* 2025. — [DOI](https://doi.org/10.1109/tbdata.2025.3618474)
 
 ## 10. Worked Example
 

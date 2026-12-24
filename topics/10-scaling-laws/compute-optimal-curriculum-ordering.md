@@ -4,10 +4,11 @@ title: "Compute-Optimal Curriculum Ordering"
 topic: 10-scaling-laws
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compute-Optimal Curriculum Ordering
@@ -83,6 +84,8 @@ The specific obstruction is **non-identifiability plus a noise floor near the ef
 - **Mixture-schedule laws.** Extensions of Data Mixing Laws / RegMix to time-varying $w_t$ — fitting $L$ as a functional of the whole trajectory rather than the marginal *(frontier — verify)*.
 - **Loss-of-plasticity work** (Dohare et al., *Nature* 2024, on continual backprop) supplies the mechanism by which early data could permanently constrain a network; connecting it to pretraining order is not yet done.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Penedo et al. (2024) on *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale* ([DOI](https://doi.org/10.52202/079017-0970)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Four compute budgets $C \in \{3\times10^{19}, 3\times10^{20}, 3\times10^{21}, 3\times10^{22}\}$ FLOPs, each at Chinchilla-optimal $(N^*, D^*)$: roughly 110M/2.2B, 340M/6.8B, 1.1B/22B, 3.5B/70B tokens.
@@ -99,22 +102,24 @@ Cost estimate: total $\approx 4\times(3\times10^{19}+\dots) \times 4 \text{ arms
 
 ## 9. Key References
 
-- **[Foundational]** Yoshua Bengio, Jérôme Louradour, Ronan Collobert, Jason Weston. *Curriculum Learning.* ICML, 2009.
-- **[Foundational]** Jeffrey L. Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993.
-- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020 — arXiv:2001.08361.
-- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022 — arXiv:2203.15556.
-- **[SOTA / negative result]** Xiaoxia Wu, Ethan Dyer, Behnam Neyshabur. *When Do Curricula Work?* ICLR, 2021 — arXiv:2012.03107.
-- **[SOTA]** Sang Michael Xie et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023 — arXiv:2305.10429.
-- **[SOTA]** Qian Liu et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025 — arXiv:2407.01492.
-- **[SOTA]** Jiasheng Ye et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024 — arXiv:2403.16952.
-- **[SOTA]** Cody Blakeney et al. *Does Your Data Spark Joy? Performance Gains from Domain Upsampling at the End of Training.* COLM, 2024 — arXiv:2406.03476.
-- **[SOTA]** Zhenghao Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024 — arXiv:2404.07965.
-- **[SOTA]** Sachin Goyal et al. *Scaling Laws for Data Filtering — Data Curation Cannot be Compute Agnostic.* CVPR, 2024 — arXiv:2404.07177.
-- **[Related]** Niklas Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023 — arXiv:2305.16264.
-- **[Related]** Mayee F. Chen et al. *Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models.* NeurIPS, 2023 — arXiv:2307.14430.
-- **[Related]** Shengding Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024 — arXiv:2404.06395.
-- **[Survey]** Alon Albalak et al. *A Survey on Data Selection for Language Models.* TMLR, 2024 — arXiv:2402.16827.
-- **[Survey]** Petru Soviany, Radu Tudor Ionescu, Paolo Rota, Nicu Sebe. *Curriculum Learning: A Survey.* IJCV, 2022.
+- **[Foundational]** Yoshua Bengio, Jérôme Louradour, Ronan Collobert, Jason Weston. *Curriculum Learning.* ICML, 2009 — [DOI](https://doi.org/10.1145/1553374.1553380)
+- **[Foundational]** Jeffrey L. Elman. *Learning and development in neural networks: the importance of starting small.* Cognition, 1993 — [DOI](https://doi.org/10.1016/0010-0277(93)90058-4)
+- **[Foundational]** Jared Kaplan et al. *Scaling Laws for Neural Language Models.* 2020 — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361).
+- **[Foundational]** Jordan Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022 — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA / negative result]** Xiaoxia Wu, Ethan Dyer, Behnam Neyshabur. *When Do Curricula Work?* ICLR, 2021 — [arXiv:2012.03107](https://arxiv.org/abs/2012.03107).
+- **[SOTA]** Sang Michael Xie et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023 — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Qian Liu et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025 — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492).
+- **[SOTA]** Jiasheng Ye et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024 — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952).
+- **[SOTA]** Cody Blakeney et al. *Does Your Data Spark Joy? Performance Gains from Domain Upsampling at the End of Training.* COLM, 2024 — [arXiv:2406.03476](https://arxiv.org/abs/2406.03476).
+- **[SOTA]** Zhenghao Lin et al. *Rho-1: Not All Tokens Are What You Need.* NeurIPS, 2024 — [arXiv:2404.07965](https://arxiv.org/abs/2404.07965).
+- **[SOTA]** Sachin Goyal et al. *Scaling Laws for Data Filtering — Data Curation Cannot be Compute Agnostic.* CVPR, 2024 — [arXiv:2404.07177](https://arxiv.org/abs/2404.07177) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[Related]** Niklas Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023 — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Related]** Mayee F. Chen et al. *Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models.* NeurIPS, 2023 — [arXiv:2307.14430](https://arxiv.org/abs/2307.14430) — [DOI](https://doi.org/10.52202/075280-1562)
+- **[Related]** Shengding Hu et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* 2024 — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395).
+- **[Survey]** Alon Albalak et al. *A Survey on Data Selection for Language Models.* TMLR, 2024 — [arXiv:2402.16827](https://arxiv.org/abs/2402.16827).
+- **[Survey]** Petru Soviany, Radu Tudor Ionescu, Paolo Rota, Nicu Sebe. *Curriculum Learning: A Survey.* IJCV, 2022 — [DOI](https://doi.org/10.1007/s11263-022-01611-x)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guilherme Penedo, Hynek Kydlíček, et al.. *The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale.* 2024. — [DOI](https://doi.org/10.52202/079017-0970)
 
 ## 10. Worked Example
 

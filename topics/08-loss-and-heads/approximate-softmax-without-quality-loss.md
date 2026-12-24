@@ -4,10 +4,11 @@ title: "Approximate Softmax Without Quality Loss"
 topic: 08-loss-and-heads
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Approximate Softmax Without Quality Loss
@@ -103,18 +104,18 @@ Second, the payoff ceiling. With $\rho \approx 0.23$ for a 2B model and $\rho < 
 ## 9. Key References
 
 - **[Foundational]** Morin, F., Bengio, Y. *Hierarchical Probabilistic Neural Network Language Model.* AISTATS, 2005.
-- **[Foundational]** Gutmann, M., Hyvärinen, A. *Noise-Contrastive Estimation of Unnormalized Statistical Models, with Applications to Natural Image Statistics.* JMLR 13, 2012.
-- **[Foundational]** Bengio, Y., Sénécal, J.-S. *Adaptive Importance Sampling to Accelerate Training of a Neural Probabilistic Language Model.* IEEE TNN, 2008.
-- **[SOTA]** Grave, E., Joulin, A., Cissé, M., Grangier, D., Jégou, H. *Efficient Softmax Approximation for GPUs.* ICML, 2017. — arXiv:1609.04309
-- **[SOTA]** Wijmans, E., Huval, B., Hertzberg, A., Koltun, V., Krähenbühl, P. *Cut Your Losses in Large-Vocabulary Language Models.* 2024. — arXiv:2411.09009
-- **[Ablation]** Chen, W., Grangier, D., Auli, M. *Strategies for Training Large Vocabulary Neural Language Models.* ACL, 2016. — arXiv:1512.04906
-- **[Theory]** Blanc, G., Rendle, S. *Adaptive Sampled Softmax with Kernel Based Sampling.* ICML, 2018.
-- **[Theory]** Ma, Z., Collins, M. *Noise Contrastive Estimation and Negative Sampling for Conditional Models: Consistency and Statistical Efficiency.* EMNLP, 2018.
-- **[Theory]** Yang, Z., Dai, Z., Salakhutdinov, R., Cohen, W. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — arXiv:1711.03953
-- **[Theory]** Rubinstein, A. *Hardness of Approximate Nearest Neighbor Search.* STOC, 2018.
-- **[Related]** Demeter, D., Kimmel, G., Downey, D. *Stolen Probability: A Structural Weakness of Neural Language Models.* ACL, 2020.
+- **[Foundational]** Gutmann, M., Hyvärinen, A. *Noise-Contrastive Estimation of Unnormalized Statistical Models, with Applications to Natural Image Statistics.* JMLR 13, 2012 — [DOI](https://doi.org/10.5555/2503308.2188396)
+- **[Foundational]** Bengio, Y., Sénécal, J.-S. *Adaptive Importance Sampling to Accelerate Training of a Neural Probabilistic Language Model.* IEEE TNN, 2008 — [DOI](https://doi.org/10.1109/tnn.2007.912312)
+- **[SOTA]** Grave, E., Joulin, A., Cissé, M., Grangier, D., Jégou, H. *Efficient Softmax Approximation for GPUs.* ICML, 2017. — [arXiv:1609.04309](https://arxiv.org/abs/1609.04309)
+- **[SOTA]** Wijmans, E., Huval, B., Hertzberg, A., Koltun, V., Krähenbühl, P. *Cut Your Losses in Large-Vocabulary Language Models.* 2024. — [arXiv:2411.09009](https://arxiv.org/abs/2411.09009)
+- **[Ablation]** Chen, W., Grangier, D., Auli, M. *Strategies for Training Large Vocabulary Neural Language Models.* ACL, 2016. — [arXiv:1512.04906](https://arxiv.org/abs/1512.04906) — [DOI](https://doi.org/10.18653/v1/p16-1186)
+- **[Theory]** Blanc, G., Rendle, S. *Adaptive Sampled Softmax with Kernel Based Sampling.* ICML, 2018 — [arXiv:1712.00527](https://arxiv.org/abs/1712.00527)
+- **[Theory]** Ma, Z., Collins, M. *Noise Contrastive Estimation and Negative Sampling for Conditional Models: Consistency and Statistical Efficiency.* EMNLP, 2018 — [DOI](https://doi.org/10.18653/v1/d18-1405)
+- **[Theory]** Yang, Z., Dai, Z., Salakhutdinov, R., Cohen, W. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — [arXiv:1711.03953](https://arxiv.org/abs/1711.03953)
+- **[Theory]** Rubinstein, A. *Hardness of Approximate Nearest Neighbor Search.* STOC, 2018 — [DOI](https://doi.org/10.1145/3188745.3188916)
+- **[Related]** Demeter, D., Kimmel, G., Downey, D. *Stolen Probability: A Structural Weakness of Neural Language Models.* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.198)
 - **[Related]** Shim, K., Lee, M., Choi, I., Boo, Y., Sung, W. *SVD-Softmax: Fast Softmax Approximation on Large Vocabulary Neural Networks.* NeurIPS, 2017.
-- **[Related]** Devlin, J., Zbib, R., Huang, Z., Lamar, T., Schwartz, R., Makhoul, J. *Fast and Robust Neural Network Joint Models for Statistical Machine Translation.* ACL, 2014.
+- **[Related]** Devlin, J., Zbib, R., Huang, Z., Lamar, T., Schwartz, R., Makhoul, J. *Fast and Robust Neural Network Joint Models for Statistical Machine Translation.* ACL, 2014 — [DOI](https://doi.org/10.3115/v1/p14-1129)
 
 ## 10. Worked Example
 

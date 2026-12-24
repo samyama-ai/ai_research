@@ -4,10 +4,11 @@ title: "Detecting Confidently Wrong Hallucinations from Internal States"
 topic: 33-uncertainty-calibration
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Confidently Wrong Hallucinations from Internal States
@@ -99,6 +100,8 @@ Compute is *not* the obstruction. The deciding experiment costs on the order of 
 - **Streaming / prefix detection.** Detecting the hallucination before the span is emitted, from prompt-side states (Gottesman & Geva, EMNLP 2024; Snyder et al., KDD 2024).
 - *(frontier — verify)* Probes on reasoning traces of long-chain-of-thought models, where the confidently-wrong case is a confidently-wrong *intermediate step*; early reports suggest step-level probes transfer worse than answer-level ones. Treat as unsettled.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does an internal-state probe add detection power over output-level confidence, on errors that confidence cannot flag, out of distribution?
@@ -115,18 +118,20 @@ Compute is *not* the obstruction. The deciding experiment costs on the order of 
 
 ## 9. Key References
 
-- **[Foundational]** Amos Azaria, Tom Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP, 2023. — arXiv:2304.13734
-- **[Foundational]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — arXiv:2212.03827
-- **[Foundational]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[SOTA]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024.
-- **[SOTA]** Hadas Orgad, Michael Toker, Zorik Gekhman, Roi Reichart, Idan Szpektor, Hadas Kotek, Yonatan Belinkov. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR, 2025. — arXiv:2410.02707
-- **[SOTA]** Jannik Kossen, Jiatong Han, Muhammed Razzak, Lisa Schut, Shreshth Malik, Yarin Gal. *Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs.* 2024. — arXiv:2406.15927
-- **[SOTA]** Chao Chen et al. *INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection.* ICLR, 2024. — arXiv:2402.03744
-- **[Method]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM True/False Datasets.* COLM, 2024. — arXiv:2310.06824
-- **[Method]** Javier Ferrando, Oscar Obeso, Senthooran Rajamanoharan, Neel Nanda. *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR, 2025. — arXiv:2411.14257
-- **[Negative]** B. A. Levinstein, Daniel A. Herrmann. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024. — arXiv:2307.00175
-- **[Evaluation]** Sewon Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Baseline]** Potsawee Manakul, Adian Liusie, Mark Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection.* EMNLP, 2023. — arXiv:2303.08896
+- **[Foundational]** Amos Azaria, Tom Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP, 2023. — [arXiv:2304.13734](https://arxiv.org/abs/2304.13734) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.68)
+- **[Foundational]** Collin Burns, Haotian Ye, Dan Klein, Jacob Steinhardt. *Discovering Latent Knowledge in Language Models Without Supervision.* ICLR, 2023. — [arXiv:2212.03827](https://arxiv.org/abs/2212.03827)
+- **[Foundational]** Saurav Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[SOTA]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[SOTA]** Hadas Orgad, Michael Toker, Zorik Gekhman, Roi Reichart, Idan Szpektor, Hadas Kotek, Yonatan Belinkov. *LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations.* ICLR, 2025. — [arXiv:2410.02707](https://arxiv.org/abs/2410.02707)
+- **[SOTA]** Jannik Kossen, Jiatong Han, Muhammed Razzak, Lisa Schut, Shreshth Malik, Yarin Gal. *Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs.* 2024. — [arXiv:2406.15927](https://arxiv.org/abs/2406.15927)
+- **[SOTA]** Chao Chen et al. *INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection.* ICLR, 2024. — [arXiv:2402.03744](https://arxiv.org/abs/2402.03744)
+- **[Method]** Samuel Marks, Max Tegmark. *The Geometry of Truth: Emergent Linear Structure in LLM True/False Datasets.* COLM, 2024. — [arXiv:2310.06824](https://arxiv.org/abs/2310.06824)
+- **[Method]** Javier Ferrando, Oscar Obeso, Senthooran Rajamanoharan, Neel Nanda. *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR, 2025. — [arXiv:2411.14257](https://arxiv.org/abs/2411.14257)
+- **[Negative]** B. A. Levinstein, Daniel A. Herrmann. *Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks.* Philosophical Studies, 2024. — [arXiv:2307.00175](https://arxiv.org/abs/2307.00175) — [DOI](https://doi.org/10.1007/s11098-023-02094-3)
+- **[Evaluation]** Sewon Min et al. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Baseline]** Potsawee Manakul, Adian Liusie, Mark Gales. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection.* EMNLP, 2023. — [arXiv:2303.08896](https://arxiv.org/abs/2303.08896)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

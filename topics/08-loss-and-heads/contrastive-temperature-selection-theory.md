@@ -4,10 +4,11 @@ title: "Contrastive Loss Temperature Selection Theory"
 topic: 08-loss-and-heads
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contrastive Loss Temperature Selection Theory
@@ -83,6 +84,8 @@ Third: the evaluation does not measure what it names. Linear-probe top-1 has $\p
 - **Temperature in multimodal and sigmoid losses** — SigLIP's pairwise sigmoid removes the softmax normalizer, changing $\tau$'s role from a hardness-weighting knob to a margin scale; whether the two regimes share a $\tau^\star$ theory is unresolved.
 - **Long-tail schedules** — extending Kukleva-style schedules to text and multimodal corpora *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *Vision-Language Models for Vision Tasks: A Survey* ([DOI](https://doi.org/10.1109/tpami.2024.3369699)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a fitted scaling law $\tau^\star(N)$ extrapolate, or is $\tau$ purely dataset-idiosyncratic?
@@ -97,17 +100,18 @@ Third: the evaluation does not measure what it names. Linear-probe top-1 has $\p
 
 ## 9. Key References
 
-- **[Foundational]** Aaron van den Oord, Yazhe Li, Oriol Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — arXiv:1807.03748
-- **[Foundational]** Ting Chen, Simon Kornblith, Mohammad Norouzi, Geoffrey Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — arXiv:2002.05709
-- **[Theory]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020. — arXiv:2005.10242
-- **[Theory]** Feng Wang, Huaping Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR 2021. — arXiv:2012.09740
-- **[Theory]** Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML 2021. — arXiv:2102.08850
-- **[SOTA]** Zi-Hao Qiu, Quanqi Hu, Zhuoning Yuan, Denny Zhou, Lijun Zhang, Tianbao Yang. *Not All Semantics are Created Equal: Contrastive Self-supervised Learning with Automatic Temperature Individualization.* ICML 2023. — arXiv:2305.11965
-- **[SOTA]** Anna Kukleva, Moritz Böhle, Bernt Schiele, Hilde Kuehne, Christian Rupprecht. *Temperature Schedules for Self-supervised Contrastive Methods on Long-tail Data.* ICLR 2023. — arXiv:2303.13664
-- **[Applied]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — arXiv:2103.00020
-- **[Applied]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV 2023. — arXiv:2303.15343
-- **[Related]** Prannay Khosla et al. *Supervised Contrastive Learning.* NeurIPS 2020. — arXiv:2004.11362
-- **[Related]** Ben Poole, Sherjil Ozair, Aaron van den Oord, Alexander A. Alemi, George Tucker. *On Variational Bounds of Mutual Information.* ICML 2019. — arXiv:1905.06922
+- **[Foundational]** Aaron van den Oord, Yazhe Li, Oriol Vinyals. *Representation Learning with Contrastive Predictive Coding.* 2018. — [arXiv:1807.03748](https://arxiv.org/abs/1807.03748)
+- **[Foundational]** Ting Chen, Simon Kornblith, Mohammad Norouzi, Geoffrey Hinton. *A Simple Framework for Contrastive Learning of Visual Representations.* ICML 2020. — [arXiv:2002.05709](https://arxiv.org/abs/2002.05709)
+- **[Theory]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Theory]** Feng Wang, Huaping Liu. *Understanding the Behaviour of Contrastive Loss.* CVPR 2021. — [arXiv:2012.09740](https://arxiv.org/abs/2012.09740)
+- **[Theory]** Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel. *Contrastive Learning Inverts the Data Generating Process.* ICML 2021. — [arXiv:2102.08850](https://arxiv.org/abs/2102.08850)
+- **[SOTA]** Zi-Hao Qiu, Quanqi Hu, Zhuoning Yuan, Denny Zhou, Lijun Zhang, Tianbao Yang. *Not All Semantics are Created Equal: Contrastive Self-supervised Learning with Automatic Temperature Individualization.* ICML 2023. — [arXiv:2305.11965](https://arxiv.org/abs/2305.11965)
+- **[SOTA]** Anna Kukleva, Moritz Böhle, Bernt Schiele, Hilde Kuehne, Christian Rupprecht. *Temperature Schedules for Self-supervised Contrastive Methods on Long-tail Data.* ICLR 2023. — [arXiv:2303.13664](https://arxiv.org/abs/2303.13664)
+- **[Applied]** Alec Radford et al. *Learning Transferable Visual Models From Natural Language Supervision.* ICML 2021. — [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+- **[Applied]** Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer. *Sigmoid Loss for Language Image Pre-Training.* ICCV 2023. — [arXiv:2303.15343](https://arxiv.org/abs/2303.15343) — [DOI](https://doi.org/10.1109/iccv51070.2023.01100)
+- **[Related]** Prannay Khosla et al. *Supervised Contrastive Learning.* NeurIPS 2020. — [arXiv:2004.11362](https://arxiv.org/abs/2004.11362)
+- **[Related]** Ben Poole, Sherjil Ozair, Aaron van den Oord, Alexander A. Alemi, George Tucker. *On Variational Bounds of Mutual Information.* ICML 2019. — [arXiv:1905.06922](https://arxiv.org/abs/1905.06922)
+- **[SOTA]** Jingyi Zhang, Jiaxing Huang, et al.. *Vision-Language Models for Vision Tasks: A Survey.* 2024. — [DOI](https://doi.org/10.1109/tpami.2024.3369699)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Learned Context Compression Fidelity Bounds"
 topic: 14-long-context
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learned Context Compression Fidelity Bounds
@@ -86,6 +87,8 @@ Second obstruction: **absent ground truth for the optimum.** Standard rate–dis
 - **Benchmark reform**: HELMET, RULER, and successors pushing toward compression-aware evaluation with matched-compute controls.
 - **Query-agnostic reusable caches** for agent and RAG workloads, where the same document cache serves thousands of queries; this is where the query-agnostic bound actually bites. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2024) on *LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.91)); and Pan et al. (2024) on *LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression* ([DOI](https://doi.org/10.18653/v1/2024.findings-acl.57)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At what compression ratio does a *query-agnostic* soft compressor lose exact-match retrieval, relative to a matched-compute retrieval control?
@@ -104,17 +107,19 @@ If $\rho(1/16) > 0.8$ on extractive queries *and* the compressor beats control a
 
 ## 9. Key References
 
-- **[Theory / SOTA]** Alliot Nagle, Adarsh Barik, Ekaterina Tsymbalov, et al. *Fundamental Limits of Prompt Compression: A Rate–Distortion Framework for Black-Box Language Models.* NeurIPS 2024. — arXiv:2407.15504
-- **[Foundational]** Jesse Mu, Xiang Lisa Li, Noah Goodman. *Learning to Compress Prompts with Gist Tokens.* NeurIPS 2023. — arXiv:2304.08467
-- **[Foundational]** Alexis Chevalier, Alexander Wettig, Anirudh Ajith, Danqi Chen. *Adapting Language Models to Compress Contexts.* EMNLP 2023. — arXiv:2305.14788
-- **[SOTA]** Tao Ge, Jing Hu, Lei Wang, Xun Wang, Si-Qing Chen, Furu Wei. *In-context Autoencoder for Context Compression in a Large Language Model.* ICLR 2024. — arXiv:2307.06945
-- **[SOTA]** Huiqiang Jiang, Qianhui Wu, Chin-Yew Lin, Yuqing Yang, Lili Qiu. *LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models.* EMNLP 2023. — arXiv:2310.05736
-- **[SOTA]** Zhenyu Zhang, Ying Sheng, Tianyi Zhou, et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023.
-- **[Evaluation]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — arXiv:2404.06654
-- **[Evaluation]** Howard Yen, Tianyu Gao, Minmin Hou, et al. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR 2025. — arXiv:2410.02694
-- **[Survey/Context]** Grégoire Delétang, Anian Ruoss, Paul-Ambroise Duquenne, et al. *Language Modeling Is Compression.* ICLR 2024. — arXiv:2309.10668
+- **[Theory / SOTA]** Alliot Nagle, Adarsh Barik, Ekaterina Tsymbalov, et al. *Fundamental Limits of Prompt Compression: A Rate–Distortion Framework for Black-Box Language Models.* NeurIPS 2024. — [arXiv:2407.15504](https://arxiv.org/abs/2407.15504) — [DOI](https://doi.org/10.52202/079017-3009)
+- **[Foundational]** Jesse Mu, Xiang Lisa Li, Noah Goodman. *Learning to Compress Prompts with Gist Tokens.* NeurIPS 2023. — [arXiv:2304.08467](https://arxiv.org/abs/2304.08467) — [DOI](https://doi.org/10.52202/075280-0848)
+- **[Foundational]** Alexis Chevalier, Alexander Wettig, Anirudh Ajith, Danqi Chen. *Adapting Language Models to Compress Contexts.* EMNLP 2023. — [arXiv:2305.14788](https://arxiv.org/abs/2305.14788) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.232)
+- **[SOTA]** Tao Ge, Jing Hu, Lei Wang, Xun Wang, Si-Qing Chen, Furu Wei. *In-context Autoencoder for Context Compression in a Large Language Model.* ICLR 2024. — [arXiv:2307.06945](https://arxiv.org/abs/2307.06945)
+- **[SOTA]** Huiqiang Jiang, Qianhui Wu, Chin-Yew Lin, Yuqing Yang, Lili Qiu. *LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models.* EMNLP 2023. — [arXiv:2310.05736](https://arxiv.org/abs/2310.05736) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.825)
+- **[SOTA]** Zhenyu Zhang, Ying Sheng, Tianyi Zhou, et al. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Theory]** Samy Jelassi, David Brandfonbrener, Sham Kakade, Eran Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS 2023 — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Evaluation]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Evaluation]** Howard Yen, Tianyu Gao, Minmin Hou, et al. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
+- **[Survey/Context]** Grégoire Delétang, Anian Ruoss, Paul-Ambroise Duquenne, et al. *Language Modeling Is Compression.* ICLR 2024. — [arXiv:2309.10668](https://arxiv.org/abs/2309.10668)
+- **[SOTA]** Huiqiang Jiang, Qianhui Wu, et al.. *LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.91)
+- **[SOTA]** Zhuoshi Pan, Qianhui Wu, et al.. *LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.57)
 
 ## 10. Worked Example
 

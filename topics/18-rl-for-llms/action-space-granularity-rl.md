@@ -4,10 +4,11 @@ title: "Tokenizer and Action-Space Granularity for RL"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Tokenizer and Action-Space Granularity for RL
@@ -97,6 +98,8 @@ Secondarily: **absent ground truth for "step"**. Option-level methods segment on
 - Step-level credit assignment without step labels: implicit PRMs (Tsinghua/PRIME line), VinePPO (Mila).
 - Tokenizer transplantation / vocabulary swapping post-hoc, to get granularity ablations without full retraining *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Lambert et al. (2025) on *Tulu 3: Pushing Frontiers in Open Language Model Post-Training* ([DOI](https://doi.org/10.52202/087201-0007)).
+
 ## 8. Concrete Next Experiment
 
 **Cheapest decisive version — option-level chunking at fixed tokenizer.** This removes the pretraining confound entirely.
@@ -110,22 +113,24 @@ The full version — two pretraining runs at 1B with fertility differing 1.6× (
 
 ## 9. Key References
 
-- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Sutton, Precup, Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999.
-- **[Foundational]** Schulman, Wolski, Dhariwal, Radford, Klimov. *Proximal Policy Optimization Algorithms.* 2017. — arXiv:1707.06347
-- **[SOTA]** Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[SOTA]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[SOTA]** Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783
-- **[SOTA]** Kazemnejad et al. *VinePPO: Unlocking RL Potential For LLM Reasoning Through Refined Credit Assignment.* 2024. — arXiv:2410.01679
-- **[SOTA]** Liu et al. *SuperBPE: Space Travel for Language Models.* 2025. — arXiv:2503.13423
-- **[SOTA]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[Evidence]** Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[Evidence]** Rafailov et al. *From $r$ to $Q^*$: Your Language Model is Secretly a Q-Function.* COLM, 2024. — arXiv:2404.12358
-- **[Evidence]** Bostrom, Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020.
-- **[Evidence]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Evidence]** Land, Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — arXiv:2405.05417
-- **[Evidence]** Singh, Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — arXiv:2402.14903
-- **[Survey]** Mielke et al. *Between words and characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021. — arXiv:2112.10508
+- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Sutton, Precup, Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999 — [DOI](https://doi.org/10.1016/s0004-3702(99)00052-1)
+- **[Foundational]** Schulman, Wolski, Dhariwal, Radford, Klimov. *Proximal Policy Optimization Algorithms.* 2017. — [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) — [DOI](https://doi.org/10.4230/oasics.dx.2024.16)
+- **[SOTA]** Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[SOTA]** Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783)
+- **[SOTA]** Kazemnejad et al. *VinePPO: Unlocking RL Potential For LLM Reasoning Through Refined Credit Assignment.* 2024. — [arXiv:2410.01679](https://arxiv.org/abs/2410.01679)
+- **[SOTA]** Liu et al. *SuperBPE: Space Travel for Language Models.* 2025. — [arXiv:2503.13423](https://arxiv.org/abs/2503.13423)
+- **[SOTA]** Pagnoni et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Evidence]** Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Evidence]** Rafailov et al. *From $r$ to $Q^*$: Your Language Model is Secretly a Q-Function.* COLM, 2024. — [arXiv:2404.12358](https://arxiv.org/abs/2404.12358)
+- **[Evidence]** Bostrom, Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[Evidence]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Evidence]** Land, Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Evidence]** Singh, Strouse. *Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs.* 2024. — [arXiv:2402.14903](https://arxiv.org/abs/2402.14903)
+- **[Survey]** Mielke et al. *Between words and characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP.* 2021. — [arXiv:2112.10508](https://arxiv.org/abs/2112.10508)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Nathan O. Lambert, Jacob Morrison, et al.. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2025. — [DOI](https://doi.org/10.52202/087201-0007)
 
 ## 10. Worked Example
 

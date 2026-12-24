@@ -4,10 +4,11 @@ title: "Diversity Collapse Under Reasoning RL"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Diversity Collapse Under Reasoning RL
@@ -93,6 +94,8 @@ Underneath that, the object being measured is not defined. Two traces that diffe
 - **Diagnosis-side work:** whether RLVR "elicits" versus "creates" ability; work on spurious rewards and Dr. GRPO-style bias corrections (Sea AI Lab, Allen AI / UW) that changes measured gains enough to matter for this question.
 - **Diversity metrics for generation** (NoveltyBench, Ippolito/CMU) being ported to reasoning traces *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One base model, Qwen3-8B-Base (or Llama-3.1-8B). RLVR on a fixed math+code pool with an audited verifier. Four arms, identical data, steps, and eval harness:
@@ -113,20 +116,22 @@ Cost estimate: ~$4 \times 61{,}440$ long generations plus 4 RL runs; order $10^4
 
 ## 9. Key References
 
-- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* Preprint, 2021. — arXiv:2107.03374 (unbiased pass@k estimator)
-- **[Foundational]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* Preprint, 2024. — arXiv:2402.03300 (GRPO)
-- **[Foundational]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — arXiv:2501.12948
-- **[SOTA / contested]** Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* Preprint, 2025. — arXiv:2504.13837
-- **[SOTA]** Ganqu Cui et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* Preprint, 2025. — arXiv:2505.22617
-- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* Preprint, 2025. — arXiv:2503.14476
-- **[SOTA]** Mingjie Liu et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* Preprint, 2025. — arXiv:2505.24864
-- **[Method]** Shenao Wang et al. *Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning.* Preprint, 2025. — arXiv:2506.01939
-- **[Diversity]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, Jelena Luketina, Eric Hambro, Edward Grefenstette, Roberta Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024.
-- **[Diversity]** Yiming Zhang et al. *NoveltyBench: Evaluating Language Models for Humanlike Diversity.* COLM, 2025.
-- **[Method]** Yinlam Chow et al. *Inference-Aware Fine-Tuning for Best-of-N Sampling in Large Language Models.* ICLR, 2025.
-- **[Critique]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* Preprint, 2025. — arXiv:2503.20783
-- **[Critique]** Andreas Hochlehnert et al. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* Preprint, 2025. — arXiv:2504.07086
-- **[Foundational]** Xuezhi Wang et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
+- **[Foundational]** Mark Chen et al. *Evaluating Large Language Models Trained on Code.* Preprint, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) (unbiased pass@k estimator) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
+- **[Foundational]** Zhihong Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* Preprint, 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) (GRPO)
+- **[Foundational]** DeepSeek-AI. *DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.* Nature, 2025. — [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) — [DOI](https://doi.org/10.4230/oasics.icpec.2025.4)
+- **[SOTA / contested]** Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* Preprint, 2025. — [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) — [DOI](https://doi.org/10.52202/085713-1933)
+- **[SOTA]** Ganqu Cui et al. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models.* Preprint, 2025. — [arXiv:2505.22617](https://arxiv.org/abs/2505.22617)
+- **[SOTA]** Qiying Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* Preprint, 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA]** Mingjie Liu et al. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models.* Preprint, 2025. — [arXiv:2505.24864](https://arxiv.org/abs/2505.24864) — [DOI](https://doi.org/10.52202/085713-0608)
+- **[Method]** Shenao Wang et al. *Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning.* Preprint, 2025. — [arXiv:2506.01939](https://arxiv.org/abs/2506.01939) — [DOI](https://doi.org/10.52202/085713-3850)
+- **[Diversity]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, Jelena Luketina, Eric Hambro, Edward Grefenstette, Roberta Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024 — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Diversity]** Yiming Zhang et al. *NoveltyBench: Evaluating Language Models for Humanlike Diversity.* COLM, 2025 — [arXiv:2504.05228](https://arxiv.org/abs/2504.05228)
+- **[Method]** Yinlam Chow et al. *Inference-Aware Fine-Tuning for Best-of-N Sampling in Large Language Models.* ICLR, 2025 — [arXiv:2412.15287](https://arxiv.org/abs/2412.15287)
+- **[Critique]** Zichen Liu et al. *Understanding R1-Zero-Like Training: A Critical Perspective.* Preprint, 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783)
+- **[Critique]** Andreas Hochlehnert et al. *A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility.* Preprint, 2025. — [arXiv:2504.07086](https://arxiv.org/abs/2504.07086)
+- **[Foundational]** Xuezhi Wang et al. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 ## 10. Worked Example
 

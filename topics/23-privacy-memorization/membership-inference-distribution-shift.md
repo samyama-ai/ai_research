@@ -4,10 +4,11 @@ title: "Membership Inference Under Distribution Shift"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Membership Inference Under Distribution Shift
@@ -102,6 +103,8 @@ Two secondary obstructions compound it:
 - **Shift-aware calibration.** Quantile-regression attacks (Bertran et al., NeurIPS 2023) and importance-weighting the reference model to $q_{\text{non}}$ *(frontier — verify)*; the open question is whether reweighting can be validated without the very labels it is trying to earn.
 - **Copyright litigation pressure** is generating claimed detectors faster than ablations *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does any attack have shift-free membership advantage at pretraining scale?
@@ -116,19 +119,20 @@ Two secondary obstructions compound it:
 
 ## 9. Key References
 
-- **[Foundational]** R. Shokri, M. Stronati, C. Song, V. Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — arXiv:1610.05820
-- **[Foundational]** S. Yeom, I. Giacomelli, M. Fredrikson, S. Jha. *Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting.* IEEE CSF, 2018. — arXiv:1709.01604
-- **[SOTA]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[SOTA]** S. Zarifzadeh, P. Liu, R. Shokri. *Low-Cost High-Power Membership Inference Attacks.* ICML, 2024. — arXiv:2312.03262
-- **[Key negative]** M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Key negative]** D. Das, J. Zhang, F. Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — arXiv:2406.16201
-- **[Key negative]** J. Zhang, D. Das, G. Kamath, F. Tramèr. *Membership Inference Attacks Cannot Prove that a Model Was Trained On Your Data.* IEEE SaTML, 2025. — arXiv:2409.19798
-- **[Survey / SoK]** M. Meeus, I. Shilov, S. Jain, M. Faysse, M. Rei, Y.-A. de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML, 2025. — arXiv:2406.17975
-- **[Benchmark]** W. Shi, A. Ajith, M. Xia, Y. Huang, D. Liu, T. Blevins, D. Chen, L. Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — arXiv:2310.16789
-- **[Alternative framing]** P. Maini, H. Jia, N. Papernot, A. Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024. — arXiv:2406.06443
-- **[Auditing]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[Memorization scaling]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Calibration]** L. Watson, C. Guo, G. Cormode, A. Sablayrolles. *On the Importance of Difficulty Calibration in Membership Inference Attacks.* ICLR, 2022. — arXiv:2111.08440
+- **[Foundational]** R. Shokri, M. Stronati, C. Song, V. Shmatikov. *Membership Inference Attacks Against Machine Learning Models.* IEEE S&P, 2017. — [arXiv:1610.05820](https://arxiv.org/abs/1610.05820)
+- **[Foundational]** S. Yeom, I. Giacomelli, M. Fredrikson, S. Jha. *Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting.* IEEE CSF, 2018. — [arXiv:1709.01604](https://arxiv.org/abs/1709.01604) — [DOI](https://doi.org/10.1109/csf.2018.00027)
+- **[SOTA]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[SOTA]** S. Zarifzadeh, P. Liu, R. Shokri. *Low-Cost High-Power Membership Inference Attacks.* ICML, 2024. — [arXiv:2312.03262](https://arxiv.org/abs/2312.03262)
+- **[Key negative]** M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Key negative]** D. Das, J. Zhang, F. Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — [arXiv:2406.16201](https://arxiv.org/abs/2406.16201) — [DOI](https://doi.org/10.1109/spw67851.2025.00016)
+- **[Key negative]** J. Zhang, D. Das, G. Kamath, F. Tramèr. *Membership Inference Attacks Cannot Prove that a Model Was Trained On Your Data.* IEEE SaTML, 2025. — [arXiv:2409.19798](https://arxiv.org/abs/2409.19798)
+- **[Survey / SoK]** M. Meeus, I. Shilov, S. Jain, M. Faysse, M. Rei, Y.-A. de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML, 2025. — [arXiv:2406.17975](https://arxiv.org/abs/2406.17975) — [DOI](https://doi.org/10.1109/satml64287.2025.00028)
+- **[Benchmark]** W. Shi, A. Ajith, M. Xia, Y. Huang, D. Liu, T. Blevins, D. Chen, L. Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[Alternative framing]** P. Maini, H. Jia, N. Papernot, A. Dziedzic. *LLM Dataset Inference: Did you train on my dataset?* NeurIPS, 2024. — [arXiv:2406.06443](https://arxiv.org/abs/2406.06443) — [DOI](https://doi.org/10.52202/079017-3941)
+- **[Auditing]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[Memorization scaling]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Calibration]** L. Watson, C. Guo, G. Cormode, A. Sablayrolles. *On the Importance of Difficulty Calibration in Membership Inference Attacks.* ICLR, 2022. — [arXiv:2111.08440](https://arxiv.org/abs/2111.08440)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
 
 ## 10. Worked Example
 

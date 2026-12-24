@@ -4,10 +4,11 @@ title: "Provable Separation Between Attention and Recurrent State for Long-Range
 topic: 14-long-context
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Separation Between Attention and Recurrent State for Long-Range Recall
@@ -84,6 +85,8 @@ A second obstruction is **non-identifiability of the mechanism on real data**. T
 - **Theory of memory–recall tradeoffs**: Stanford Hazy Research (Arora, Ré) on the recall–throughput frontier; Sanford/Telgarsky-line work on communication-complexity separations; Merrill & Sabharwal on formal-language characterizations.
 - **Test-time recall augmentation**: repeated passes, retrieval into the state, and chunked re-encoding — all of which change the communication model and therefore sidestep rather than close the one-way bound. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Parallelizing Linear Transformers with the Delta Rule over Sequence Length* ([DOI](https://doi.org/10.52202/079017-3668)); and Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)).
+
 ## 8. Concrete Next Experiment
 
 **Question decided:** does the copying/recall deficit scale as predicted by state bits, once parameters and data are held fixed?
@@ -96,18 +99,20 @@ A second obstruction is **non-identifiability of the mechanism on real data**. T
 
 ## 9. Key References
 
-- **[Foundational]** Kremer, Nisan, Ron. *On randomized one-round communication complexity.* Computational Complexity, 1999. — the INDEX lower bound the separations reduce to.
-- **[Foundational]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023.
-- **[SOTA]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[SOTA]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[SOTA]** Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zou, Rudra, Ré. *Simple Linear Attention Language Models Balance the Recall–Throughput Tradeoff.* ICML, 2024.
-- **[Theory]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023.
-- **[Theory]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024.
-- **[Theory]** Sarrof, Veitsman, Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS, 2024.
-- **[Empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA technical report, 2024.
-- **[Architecture]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Architecture]** Yang, Kautz, Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025.
-- **[Method]** Arora et al. *Just Read Twice: Closing the Recall Gap for Recurrent Language Models.* 2024.
+- **[Foundational]** Kremer, Nisan, Ron. *On randomized one-round communication complexity.* Computational Complexity, 1999. — the INDEX lower bound the separations reduce to — [DOI](https://doi.org/10.1007/s000370050018)
+- **[Foundational]** Sanford, Hsu, Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-1596)
+- **[SOTA]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[SOTA]** Arora, Eyuboglu, Timalsina, Johnson, Poli, Zou, Rudra, Ré. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[SOTA]** Arora, Eyuboglu, Zhang, Timalsina, Alberti, Zou, Rudra, Ré. *Simple Linear Attention Language Models Balance the Recall–Throughput Tradeoff.* ICML, 2024 — [arXiv:2402.18668](https://arxiv.org/abs/2402.18668)
+- **[Theory]** Merrill, Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023 — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[Theory]** Merrill, Petty, Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024 — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory]** Sarrof, Veitsman, Hahn. *The Expressive Capacity of State Space Models: A Formal Language Perspective.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1304)
+- **[Empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA technical report, 2024 — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Architecture]** Gu, Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Architecture]** Yang, Kautz, Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025 — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[Method]** Arora et al. *Just Read Twice: Closing the Recall Gap for Recurrent Language Models.* 2024 — [arXiv:2407.05483](https://arxiv.org/abs/2407.05483)
+- **[SOTA]** Songlin Yang, Bailin Wang, et al.. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* 2024. — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
 
 ## 10. Worked Example
 

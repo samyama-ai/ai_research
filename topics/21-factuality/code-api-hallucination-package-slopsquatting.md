@@ -4,10 +4,11 @@ title: "Hallucination in Code Generation: Nonexistent APIs"
 topic: 21-factuality
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hallucination in Code Generation: Nonexistent APIs
@@ -115,15 +116,15 @@ Secondary, near-free: log every distinct hallucinated name with its persistence 
 
 ## 9. Key References
 
-- **[SOTA]** Spracklen, J., Wijewickrama, R., Sakib, A. H. M. N., Maiti, A., Viswanath, B., Jadliwala, M. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security Symposium, 2025. — arXiv:2406.10279
-- **[Foundational]** Chen, M. et al. *Evaluating Large Language Models Trained on Code.* arXiv preprint, 2021. — arXiv:2107.03374
+- **[SOTA]** Spracklen, J., Wijewickrama, R., Sakib, A. H. M. N., Maiti, A., Viswanath, B., Jadliwala, M. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security Symposium, 2025. — [arXiv:2406.10279](https://arxiv.org/abs/2406.10279)
+- **[Foundational]** Chen, M. et al. *Evaluating Large Language Models Trained on Code.* arXiv preprint, 2021. — [arXiv:2107.03374](https://arxiv.org/abs/2107.03374) — [DOI](https://doi.org/10.4230/lipics.esem.2026.34)
 - **[Foundational]** Lanyado, B. *Can you trust ChatGPT's package recommendations?* Vulcan Cyber research blog, 2023. — first public demonstration of the registration attack.
-- **[SOTA]** Tian, Y. et al. *CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification.* AAAI, 2025. — arXiv:2405.00253
-- **[SOTA]** Liu, F. et al. *Exploring and Evaluating Hallucinations in LLM-Powered Code Generation.* arXiv preprint, 2024. — arXiv:2404.00971
-- **[SOTA]** Wang, C. et al. *LLMs Meet Library Evolution: Evaluating Deprecated API Usage in LLM-based Code Completion.* ICSE, 2025.
-- **[Related]** Farquhar, S., Kossen, J., Kuhn, L., Gal, Y. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024.
-- **[Survey]** Huang, L. et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — arXiv:2311.05232
-- **[Survey]** Ohm, M., Plate, H., Sykosch, A., Meier, M. *Backstabber's Knife Collection: A Review of Open Source Software Supply Chain Attacks.* DIMVA, 2020. — arXiv:2005.09535
+- **[SOTA]** Tian, Y. et al. *CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification.* AAAI, 2025. — [arXiv:2405.00253](https://arxiv.org/abs/2405.00253) — [DOI](https://doi.org/10.1609/aaai.v39i24.34717)
+- **[SOTA]** Liu, F. et al. *Exploring and Evaluating Hallucinations in LLM-Powered Code Generation.* arXiv preprint, 2024. — [arXiv:2404.00971](https://arxiv.org/abs/2404.00971) — [DOI](https://doi.org/10.4230/lipics.esem.2026.41)
+- **[SOTA]** Wang, C. et al. *LLMs Meet Library Evolution: Evaluating Deprecated API Usage in LLM-based Code Completion.* ICSE, 2025 — [DOI](https://doi.org/10.1109/icse55347.2025.00245)
+- **[Related]** Farquhar, S., Kossen, J., Kuhn, L., Gal, Y. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Survey]** Huang, L. et al. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* ACM TOIS, 2025. — [arXiv:2311.05232](https://arxiv.org/abs/2311.05232) — [DOI](https://doi.org/10.1145/3703155)
+- **[Survey]** Ohm, M., Plate, H., Sykosch, A., Meier, M. *Backstabber's Knife Collection: A Review of Open Source Software Supply Chain Attacks.* DIMVA, 2020. — [arXiv:2005.09535](https://arxiv.org/abs/2005.09535) — [DOI](https://doi.org/10.1007/978-3-030-52683-2_2)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Privacy Amplification by Shuffling Under Realistic Sampling"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Privacy Amplification by Shuffling Under Realistic Sampling
@@ -112,17 +113,17 @@ Cost estimate: ~60 fine-tuning runs, roughly 3–5 GPU-months on A100-class hard
 
 ## 9. Key References
 
-- **[Foundational]** Erlingsson, Feldman, Mironov, Raghunathan, Talwar, Thakurta. *Amplification by Shuffling: From Local to Central Differential Privacy via Anonymity.* SODA, 2019. — arXiv:1811.12469
-- **[Foundational]** Cheu, Smith, Ullman, Zeber, Zhilyaev. *Distributed Differential Privacy via Shuffling.* EUROCRYPT, 2019. — arXiv:1808.01394
-- **[Foundational]** Balle, Bell, Gascón, Nissim. *The Privacy Blanket of the Shuffle Model.* CRYPTO, 2019. — arXiv:1903.02837
-- **[SOTA]** Feldman, McMillan, Talwar. *Hiding Among the Clones: A Simple and Nearly Optimal Analysis of Privacy Amplification by Shuffling.* FOCS, 2021. — arXiv:2012.12803
+- **[Foundational]** Erlingsson, Feldman, Mironov, Raghunathan, Talwar, Thakurta. *Amplification by Shuffling: From Local to Central Differential Privacy via Anonymity.* SODA, 2019. — [arXiv:1811.12469](https://arxiv.org/abs/1811.12469)
+- **[Foundational]** Cheu, Smith, Ullman, Zeber, Zhilyaev. *Distributed Differential Privacy via Shuffling.* EUROCRYPT, 2019. — [arXiv:1808.01394](https://arxiv.org/abs/1808.01394) — [DOI](https://doi.org/10.1007/978-3-030-17653-2_13)
+- **[Foundational]** Balle, Bell, Gascón, Nissim. *The Privacy Blanket of the Shuffle Model.* CRYPTO, 2019. — [arXiv:1903.02837](https://arxiv.org/abs/1903.02837) — [DOI](https://doi.org/10.1007/978-3-030-26951-7_22)
+- **[SOTA]** Feldman, McMillan, Talwar. *Hiding Among the Clones: A Simple and Nearly Optimal Analysis of Privacy Amplification by Shuffling.* FOCS, 2021. — [arXiv:2012.12803](https://arxiv.org/abs/2012.12803) — [DOI](https://doi.org/10.1109/focs52979.2021.00096)
 - **[SOTA]** Feldman, McMillan, Talwar. *Stronger Privacy Amplification by Shuffling for Rényi and Approximate Differential Privacy.* SODA, 2023.
-- **[SOTA]** Chua, Ghazi, Kamath, Kumar, Manurangsi, Sinha, Zhang. *How Private are DP-SGD Implementations?* ICML, 2024. — arXiv:2403.17673
-- **[SOTA]** Chua, Ghazi, Kamath, Kumar, Manurangsi, Sinha, Zhang. *Scalable DP-SGD: Shuffling vs. Poisson Subsampling.* NeurIPS, 2024.
-- **[SOTA]** Annamalai, Balle, De Cristofaro, Hayes. *To Shuffle or not to Shuffle: Auditing DP-SGD with Shuffling.* 2024.
-- **[Method]** Kairouz, McMahan, Song, Thakkar, Thakurta, Xu. *Practical and Private (Deep) Learning without Sampling or Shuffling.* ICML, 2021. — arXiv:2103.00039
-- **[Method]** Balle, Barthe, Gaboardi. *Privacy Amplification by Subsampling: Tight Analyses via Couplings and Divergences.* NeurIPS, 2018. — arXiv:1807.01647
-- **[Survey]** Kairouz, McMahan, et al. *Advances and Open Problems in Federated Learning.* FnTML, 2021. — arXiv:1912.04977
+- **[SOTA]** Chua, Ghazi, Kamath, Kumar, Manurangsi, Sinha, Zhang. *How Private are DP-SGD Implementations?* ICML, 2024. — [arXiv:2403.17673](https://arxiv.org/abs/2403.17673)
+- **[SOTA]** Chua, Ghazi, Kamath, Kumar, Manurangsi, Sinha, Zhang. *Scalable DP-SGD: Shuffling vs. Poisson Subsampling.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2238)
+- **[SOTA]** Annamalai, Balle, De Cristofaro, Hayes. *To Shuffle or not to Shuffle: Auditing DP-SGD with Shuffling.* 2024 — [DOI](https://doi.org/10.14722/ndss.2026.240597)
+- **[Method]** Kairouz, McMahan, Song, Thakkar, Thakurta, Xu. *Practical and Private (Deep) Learning without Sampling or Shuffling.* ICML, 2021. — [arXiv:2103.00039](https://arxiv.org/abs/2103.00039)
+- **[Method]** Balle, Barthe, Gaboardi. *Privacy Amplification by Subsampling: Tight Analyses via Couplings and Divergences.* NeurIPS, 2018. — [arXiv:1807.01647](https://arxiv.org/abs/1807.01647)
+- **[Survey]** Kairouz, McMahan, et al. *Advances and Open Problems in Federated Learning.* FnTML, 2021. — [arXiv:1912.04977](https://arxiv.org/abs/1912.04977) — [DOI](https://doi.org/10.1561/2200000083)
 
 ## 10. Worked Example
 

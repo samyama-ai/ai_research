@@ -4,10 +4,11 @@ title: "Detecting Benchmark-Specific Overfitting from Public Leaderboards"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Detecting Benchmark-Specific Overfitting from Public Leaderboards
@@ -109,25 +110,25 @@ Secondary number: contaminated-vs-clean AUROC at each dose, which measures how m
 
 ## 9. Key References
 
-- **[Foundational]** Avrim Blum, Moritz Hardt. *The Ladder: A Reliable Leaderboard for Machine Learning Competitions.* ICML, 2015. — arXiv:1502.04585
-- **[Foundational]** Cynthia Dwork, Vitaly Feldman, Moritz Hardt, Toniann Pitassi, Omer Reingold, Aaron Roth. *The reusable holdout: Preserving validity in adaptive data analysis.* Science 349(6248), 2015.
-- **[Foundational]** Moritz Hardt, Jonathan Ullman. *Preventing False Discovery in Interactive Data Analysis is Hard.* FOCS, 2014. — arXiv:1408.1655
-- **[Foundational]** Thomas Steinke, Jonathan Ullman. *Interactive Fingerprinting Codes and the Hardness of Preventing False Discovery.* COLT, 2015.
-- **[Foundational]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — arXiv:1902.10811
-- **[Foundational]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do CIFAR-10 Classifiers Generalize to CIFAR-10?* 2018. — arXiv:1806.00451
+- **[Foundational]** Avrim Blum, Moritz Hardt. *The Ladder: A Reliable Leaderboard for Machine Learning Competitions.* ICML, 2015. — [arXiv:1502.04585](https://arxiv.org/abs/1502.04585)
+- **[Foundational]** Cynthia Dwork, Vitaly Feldman, Moritz Hardt, Toniann Pitassi, Omer Reingold, Aaron Roth. *The reusable holdout: Preserving validity in adaptive data analysis.* Science 349(6248), 2015 — [DOI](https://doi.org/10.1126/science.aaa9375)
+- **[Foundational]** Moritz Hardt, Jonathan Ullman. *Preventing False Discovery in Interactive Data Analysis is Hard.* FOCS, 2014. — [arXiv:1408.1655](https://arxiv.org/abs/1408.1655)
+- **[Foundational]** Thomas Steinke, Jonathan Ullman. *Interactive Fingerprinting Codes and the Hardness of Preventing False Discovery.* COLT, 2015 — [DOI](https://doi.org/10.1109/ita.2016.7888199)
+- **[Foundational]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do ImageNet Classifiers Generalize to ImageNet?* ICML, 2019. — [arXiv:1902.10811](https://arxiv.org/abs/1902.10811)
+- **[Foundational]** Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. *Do CIFAR-10 Classifiers Generalize to CIFAR-10?* 2018. — [arXiv:1806.00451](https://arxiv.org/abs/1806.00451)
 - **[Foundational]** Rebecca Roelofs, Vaishaal Shankar, Benjamin Recht, Sara Fridovich-Keil, Moritz Hardt, John Miller, Ludwig Schmidt. *A Meta-Analysis of Overfitting in Machine Learning.* NeurIPS, 2019.
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** Jasper Dekoninck, Mark Niklas Müller, Maximilian Baader, Marc Fischer, Martin Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS, 2024. — arXiv:2405.16281
-- **[SOTA]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — arXiv:2310.16789
-- **[SOTA]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[SOTA]** Hongyi Zhang et al. (Scale AI). *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — arXiv:2405.00332
-- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark.* ICLR, 2025. — arXiv:2406.19314
-- **[SOTA]** Shivalika Singh et al. *The Leaderboard Illusion.* 2025. — arXiv:2504.20879
-- **[Supporting]** Horia Mania, John Miller, Ludwig Schmidt, Moritz Hardt, Benjamin Recht. *Model Similarity Mitigates Test Set Overuse.* NeurIPS, 2019.
-- **[Supporting]** Chhavi Yadav, Léon Bottou. *Cold Case: The Lost MNIST Digits.* NeurIPS, 2019. — arXiv:1905.10498
-- **[Supporting]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — arXiv:2402.01781
-- **[Survey]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023.
-- **[Survey]** Samuel R. Bowman, George E. Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — arXiv:2104.02145
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Jasper Dekoninck, Mark Niklas Müller, Maximilian Baader, Marc Fischer, Martin Vechev. *ConStat: Performance-Based Contamination Detection in Large Language Models.* NeurIPS, 2024. — [arXiv:2405.16281](https://arxiv.org/abs/2405.16281)
+- **[SOTA]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[SOTA]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[SOTA]** Hongyi Zhang et al. (Scale AI). *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark.* ICLR, 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[SOTA]** Shivalika Singh et al. *The Leaderboard Illusion.* 2025. — [arXiv:2504.20879](https://arxiv.org/abs/2504.20879) — [DOI](https://doi.org/10.52202/085713-2620)
+- **[Supporting]** Horia Mania, John Miller, Ludwig Schmidt, Moritz Hardt, Benjamin Recht. *Model Similarity Mitigates Test Set Overuse.* NeurIPS, 2019 — [arXiv:1905.12580](https://arxiv.org/abs/1905.12580)
+- **[Supporting]** Chhavi Yadav, Léon Bottou. *Cold Case: The Lost MNIST Digits.* NeurIPS, 2019. — [arXiv:1905.10498](https://arxiv.org/abs/1905.10498)
+- **[Supporting]** Norah Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — [arXiv:2402.01781](https://arxiv.org/abs/2402.01781)
+- **[Survey]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[Survey]** Samuel R. Bowman, George E. Dahl. *What Will it Take to Fix Benchmarking in Natural Language Understanding?* NAACL, 2021. — [arXiv:2104.02145](https://arxiv.org/abs/2104.02145) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.385)
 
 ## 10. Worked Example
 

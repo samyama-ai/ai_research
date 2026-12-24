@@ -4,10 +4,11 @@ title: "Calibration Metrics Robust to Binning Choice"
 topic: 19-evaluation
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Metrics Robust to Binning Choice
@@ -82,6 +83,8 @@ The specific obstruction is **absent ground truth combined with a bias–varianc
 - LLM confidence calibration, where predictions are atomic verbalised probabilities and the binning problem is replaced by an elicitation problem *(frontier — verify)*.
 - Proposals to report a *calibration curve with uniform bands* instead of a scalar, so binning becomes a display choice rather than a measurement choice *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes He et al. (2026) on *A Survey on Uncertainty Quantification Methods for Deep Learning* ([DOI](https://doi.org/10.1145/3786319)); and Maier‐Hein et al. (2024) on *Metrics reloaded: recommendations for image analysis validation* ([DOI](https://doi.org/10.1038/s41592-023-02151-z)).
+
 ## 8. Concrete Next Experiment
 
 **Rank-stability audit.**
@@ -93,17 +96,19 @@ The specific obstruction is **absent ground truth combined with a bias–varianc
 
 ## 9. Key References
 
-- **[Foundational]** M. P. Naeini, G. Cooper, M. Hauskrecht. *Obtaining Well Calibrated Probabilities Using Bayesian Binning.* AAAI, 2015.
-- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[Diagnosis]** J. Nixon, M. Dusenberry, L. Zhang, G. Jerfel, D. Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019. — arXiv:1904.01685
-- **[Estimation]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — arXiv:1909.10155
-- **[Estimation]** R. Roelofs, N. Cain, J. Shlens, M. C. Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS, 2022.
-- **[SOTA / theory]** J. Błasiok, P. Gopalan, L. Hu, P. Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — arXiv:2211.16886
-- **[SOTA / metric]** J. Błasiok, P. Nakkiran. *Smooth ECE: Principled Reliability Diagrams via Kernel Smoothing.* NeurIPS, 2023.
-- **[SOTA / testing]** D. Lee, X. Huang, H. Hassani, E. Dobriban. *T-Cal: An Optimal Test for the Calibration of Predictive Models.* JMLR, 2023.
-- **[Multiclass]** D. Widmann, F. Lindsten, D. Zachariah. *Calibration Tests in Multi-class Classification: A Unifying Framework.* NeurIPS, 2019.
-- **[Alternative]** J. Vaicenavicius, D. Widmann, C. Andersson, F. Lindsten, J. Roll, T. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019.
-- **[Survey / decomposition]** S. Gruber, F. Büttner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022.
+- **[Foundational]** M. P. Naeini, G. Cooper, M. Hauskrecht. *Obtaining Well Calibrated Probabilities Using Bayesian Binning.* AAAI, 2015 — [DOI](https://doi.org/10.1609/aaai.v29i1.9602)
+- **[Foundational]** C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[Diagnosis]** J. Nixon, M. Dusenberry, L. Zhang, G. Jerfel, D. Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019. — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[Estimation]** A. Kumar, P. Liang, T. Ma. *Verified Uncertainty Calibration.* NeurIPS, 2019. — [arXiv:1909.10155](https://arxiv.org/abs/1909.10155)
+- **[Estimation]** R. Roelofs, N. Cain, J. Shlens, M. C. Mozer. *Mitigating Bias in Calibration Error Estimation.* AISTATS, 2022 — [arXiv:2012.08668](https://arxiv.org/abs/2012.08668)
+- **[SOTA / theory]** J. Błasiok, P. Gopalan, L. Hu, P. Nakkiran. *A Unifying Theory of Distance from Calibration.* STOC, 2023. — [arXiv:2211.16886](https://arxiv.org/abs/2211.16886) — [DOI](https://doi.org/10.1145/3564246.3585182)
+- **[SOTA / metric]** J. Błasiok, P. Nakkiran. *Smooth ECE: Principled Reliability Diagrams via Kernel Smoothing.* NeurIPS, 2023 — [DOI](https://doi.org/10.3929/ethz-b-000714260)
+- **[SOTA / testing]** D. Lee, X. Huang, H. Hassani, E. Dobriban. *T-Cal: An Optimal Test for the Calibration of Predictive Models.* JMLR, 2023 — [arXiv:2203.01850](https://arxiv.org/abs/2203.01850)
+- **[Multiclass]** D. Widmann, F. Lindsten, D. Zachariah. *Calibration Tests in Multi-class Classification: A Unifying Framework.* NeurIPS, 2019 — [arXiv:1910.11385](https://arxiv.org/abs/1910.11385)
+- **[Alternative]** J. Vaicenavicius, D. Widmann, C. Andersson, F. Lindsten, J. Roll, T. Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019 — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Survey / decomposition]** S. Gruber, F. Büttner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0627)
+- **[SOTA]** Wenchong He, Zhe Jiang, et al.. *A Survey on Uncertainty Quantification Methods for Deep Learning.* 2026. — [DOI](https://doi.org/10.1145/3786319)
+- **[SOTA]** Lena Maier‐Hein, Annika Reinke, et al.. *Metrics reloaded: recommendations for image analysis validation.* 2024. — [DOI](https://doi.org/10.1038/s41592-023-02151-z)
 
 ## 10. Worked Example
 

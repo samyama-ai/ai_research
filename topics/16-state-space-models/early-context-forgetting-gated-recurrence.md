@@ -4,10 +4,11 @@ title: "Catastrophic Forgetting of Early Context in Gated Recurrences"
 topic: 16-state-space-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Catastrophic Forgetting of Early Context in Gated Recurrences
@@ -89,6 +90,8 @@ $$\tau_n(\epsilon) = \min\{ \delta : \mathbb{E}_{t}\,[\Gamma^{(n)}_{t-\delta \to
 - **Hybrid ratio optimization** (NVIDIA, Microsoft, AI21). The practical consensus is 1:6–1:8 attention:recurrent. The question of *why that ratio* is not answered by any published scaling law.
 - **Gate-parameterization studies** — chrono-style and log-uniform $\lambda$ spectra for SSMs. *(frontier — verify)* small-scale reports of horizon extension; nothing at ≥1B.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beck et al. (2024) on *xLSTM: Extended Long Short-Term Memory* ([DOI](https://doi.org/10.52202/079017-3417)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **The discriminator: does $\tau$ scale with state size, or is it flat?**
@@ -103,21 +106,23 @@ $$\tau_n(\epsilon) = \min\{ \delta : \mathbb{E}_{t}\,[\Gamma^{(n)}_{t-\delta \to
 
 ## 9. Key References
 
-- **[Foundational]** Bengio, Simard & Frasconi. *Learning long-term dependencies with gradient descent is difficult.* IEEE Trans. Neural Networks, 1994.
-- **[Foundational]** Gers, Schmidhuber & Cummins. *Learning to Forget: Continual Prediction with LSTM.* Neural Computation, 2000.
-- **[Foundational]** Tallec & Ollivier. *Can recurrent neural networks warp time?* ICLR, 2018. — arXiv:1804.11188
-- **[Foundational]** Gu, Goel & Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — arXiv:2111.00396
-- **[SOTA]** Gu & Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[SOTA]** Dao & Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[Theory]** Jelassi, Brandfonbrener, Kakade & Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Theory]** Merrill, Petty & Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[SOTA]** Yang, Wang, Shen, Panda & Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — arXiv:2312.06635
-- **[SOTA]** Yang, Kautz & Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — arXiv:2412.06464
-- **[Empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — arXiv:2406.07887
-- **[Empirical]** Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Benchmark]** Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[Systems]** Ren et al. *Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling.* Microsoft, 2024. — arXiv:2406.07522
-- **[Survey]** Tiezzi et al. *Back to Recurrent Processing at the Crossroad of Transformers and State-Space Models.* Nature Machine Intelligence, 2025.
+- **[Foundational]** Bengio, Simard & Frasconi. *Learning long-term dependencies with gradient descent is difficult.* IEEE Trans. Neural Networks, 1994 — [DOI](https://doi.org/10.1109/72.279181)
+- **[Foundational]** Gers, Schmidhuber & Cummins. *Learning to Forget: Continual Prediction with LSTM.* Neural Computation, 2000 — [DOI](https://doi.org/10.1162/089976600300015015)
+- **[Foundational]** Tallec & Ollivier. *Can recurrent neural networks warp time?* ICLR, 2018. — [arXiv:1804.11188](https://arxiv.org/abs/1804.11188)
+- **[Foundational]** Gu, Goel & Ré. *Efficiently Modeling Long Sequences with Structured State Spaces.* ICLR, 2022. — [arXiv:2111.00396](https://arxiv.org/abs/2111.00396)
+- **[SOTA]** Gu & Dao. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[SOTA]** Dao & Gu. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[Theory]** Jelassi, Brandfonbrener, Kakade & Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Merrill, Petty & Sabharwal. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[SOTA]** Yang, Wang, Shen, Panda & Kim. *Gated Linear Attention Transformers with Hardware-Efficient Training.* ICML, 2024. — [arXiv:2312.06635](https://arxiv.org/abs/2312.06635)
+- **[SOTA]** Yang, Kautz & Hatamizadeh. *Gated Delta Networks: Improving Mamba2 with Delta Rule.* ICLR, 2025. — [arXiv:2412.06464](https://arxiv.org/abs/2412.06464)
+- **[Empirical]** Waleffe et al. *An Empirical Study of Mamba-based Language Models.* NVIDIA, 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[Empirical]** Arora et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Benchmark]** Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[Systems]** Ren et al. *Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling.* Microsoft, 2024. — [arXiv:2406.07522](https://arxiv.org/abs/2406.07522)
+- **[Survey]** Tiezzi et al. *Back to Recurrent Processing at the Crossroad of Transformers and State-Space Models.* Nature Machine Intelligence, 2025 — [DOI](https://doi.org/10.1038/s42256-025-01034-6)
+- **[SOTA]** Maximilian Beck, Korbinian Pöppel, et al.. *xLSTM: Extended Long Short-Term Memory.* 2024. — [DOI](https://doi.org/10.52202/079017-3417)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

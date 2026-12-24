@@ -4,10 +4,11 @@ title: "Dialect Continuum Modeling Without Discrete Labels"
 topic: 27-multilingual
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dialect Continuum Modeling Without Discrete Labels
@@ -94,6 +95,8 @@ Compute is not the obstruction. A decisive experiment fits on a handful of GPUs.
 - **Indonesian and Nusantara varieties** (NusaX, Winata et al., EACL 2023) — parallel data across ten local languages, one of the few genuinely parallel resources spanning a related-variety cluster.
 - *(frontier — verify)* Continuous speaker-variety conditioning in speech foundation models, using speaker embeddings as a proxy $z$; several groups appear to be pursuing this, but published controlled comparisons against label conditioning are scarce.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Joshi et al. (2025) on *Natural Language Processing for Dialects of a Language: A Survey* ([DOI](https://doi.org/10.1145/3712060)); and Hofmann et al. (2024) on *AI generates covertly racist decisions about people based on their dialect* ([DOI](https://doi.org/10.1038/s41586-024-07856-5)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a continuous variety representation beat a discrete label at fixed budget, measured without labels?
@@ -116,16 +119,18 @@ $\delta > 0$ with a bootstrap 95% CI excluding zero, over cells the model never 
 
 - **[Foundational]** Séguy, J. *La relation entre la distance spatiale et la distance lexicale.* Revue de Linguistique Romane, 1971.
 - **[Foundational]** Heeringa, W. *Measuring Dialect Pronunciation Differences using Levenshtein Distance.* PhD thesis, University of Groningen, 2004.
-- **[Survey]** Wieling, M. & Nerbonne, J. *Advances in Dialectometry.* Annual Review of Linguistics, 2015.
-- **[Foundational]** Blodgett, S.L., Green, L. & O'Connor, B. *Demographic Dialectal Variation in Social Media: A Case Study of African-American English.* EMNLP, 2016. — arXiv:1608.08868
-- **[SOTA]** Ziems, C., Chen, J., Harris, C., Anderson, J. & Yang, D. *VALUE: Understanding Dialect Disparity in NLU.* ACL, 2022. — arXiv:2204.03031
-- **[SOTA]** Ziems, C., Held, W., Yang, J., Dhamala, J., Gupta, R. & Yang, D. *Multi-VALUE: A Framework for Cross-Dialectal English NLP.* ACL, 2023. — arXiv:2212.08011
-- **[SOTA]** Faisal, F., Ahia, O., Srivastava, A., Ahuja, K., Chiang, D., Tsvetkov, Y. & Anastasopoulos, A. *DialectBench: An NLP Benchmark for Dialects, Varieties, and Closely-Related Languages.* ACL, 2024. — arXiv:2403.11009
-- **[SOTA]** Demszky, D., Sharma, D., Clark, J.H., Prabhakaran, V. & Eisenstein, J. *Learning to Recognize Dialect Features.* NAACL, 2021. — arXiv:2010.12707
-- **[SOTA]** Kantharuban, A., Vulić, I. & Korhonen, A. *Quantifying the Dialect Gap and its Correlates Across Languages.* Findings of EMNLP, 2023.
-- **[Foundational]** Hofmann, V., Kalluri, P.R., Jurafsky, D. & King, S. *Dialect prejudice predicts AI decisions about people's character, employability, and criminality.* Nature, 2024.
-- **[Theory]** Khemakhem, I., Kingma, D.P., Monti, R.P. & Hyvärinen, A. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — arXiv:1907.04809
-- **[Resource]** Winata, G.I. et al. *NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages.* EACL, 2023. — arXiv:2205.15960
+- **[Survey]** Wieling, M. & Nerbonne, J. *Advances in Dialectometry.* Annual Review of Linguistics, 2015 — [DOI](https://doi.org/10.1146/annurev-linguist-030514-124930)
+- **[Foundational]** Blodgett, S.L., Green, L. & O'Connor, B. *Demographic Dialectal Variation in Social Media: A Case Study of African-American English.* EMNLP, 2016. — [arXiv:1608.08868](https://arxiv.org/abs/1608.08868) — [DOI](https://doi.org/10.18653/v1/d16-1120)
+- **[SOTA]** Ziems, C., Chen, J., Harris, C., Anderson, J. & Yang, D. *VALUE: Understanding Dialect Disparity in NLU.* ACL, 2022. — [arXiv:2204.03031](https://arxiv.org/abs/2204.03031) — [DOI](https://doi.org/10.18653/v1/2022.acl-long.258)
+- **[SOTA]** Ziems, C., Held, W., Yang, J., Dhamala, J., Gupta, R. & Yang, D. *Multi-VALUE: A Framework for Cross-Dialectal English NLP.* ACL, 2023. — [arXiv:2212.08011](https://arxiv.org/abs/2212.08011) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.44)
+- **[SOTA]** Faisal, F., Ahia, O., Srivastava, A., Ahuja, K., Chiang, D., Tsvetkov, Y. & Anastasopoulos, A. *DialectBench: An NLP Benchmark for Dialects, Varieties, and Closely-Related Languages.* ACL, 2024. — [arXiv:2403.11009](https://arxiv.org/abs/2403.11009)
+- **[SOTA]** Demszky, D., Sharma, D., Clark, J.H., Prabhakaran, V. & Eisenstein, J. *Learning to Recognize Dialect Features.* NAACL, 2021. — [arXiv:2010.12707](https://arxiv.org/abs/2010.12707) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.184)
+- **[SOTA]** Kantharuban, A., Vulić, I. & Korhonen, A. *Quantifying the Dialect Gap and its Correlates Across Languages.* Findings of EMNLP, 2023 — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.481)
+- **[Foundational]** Hofmann, V., Kalluri, P.R., Jurafsky, D. & King, S. *Dialect prejudice predicts AI decisions about people's character, employability, and criminality.* Nature, 2024 — [arXiv:2403.00742](https://arxiv.org/abs/2403.00742)
+- **[Theory]** Khemakhem, I., Kingma, D.P., Monti, R.P. & Hyvärinen, A. *Variational Autoencoders and Nonlinear ICA: A Unifying Framework.* AISTATS, 2020. — [arXiv:1907.04809](https://arxiv.org/abs/1907.04809)
+- **[Resource]** Winata, G.I. et al. *NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages.* EACL, 2023. — [arXiv:2205.15960](https://arxiv.org/abs/2205.15960)
+- **[SOTA]** Aditya Joshi, Raj Dabre, et al.. *Natural Language Processing for Dialects of a Language: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3712060)
+- **[SOTA]** Valentin Hofmann, Pratyusha Ria Kalluri, et al.. *AI generates covertly racist decisions about people based on their dialect.* 2024. — [DOI](https://doi.org/10.1038/s41586-024-07856-5)
 
 ## 10. Worked Example
 

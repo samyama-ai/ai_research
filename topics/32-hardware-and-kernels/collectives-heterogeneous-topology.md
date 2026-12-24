@@ -4,10 +4,11 @@ title: "Optimal Collective Algorithms for Heterogeneous Interconnect Topologies"
 topic: 32-hardware-and-kernels
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Collective Algorithms for Heterogeneous Interconnect Topologies
@@ -91,6 +92,8 @@ $$T \;\ge\; 2\frac{p-1}{p}\cdot\frac{S}{\beta} \quad\text{(bandwidth term, Patar
 - **Vendor** — NVIDIA NCCL algorithm additions (PAT trees, NVLS/SHARP in-network reduction), AMD RCCL topology detection. In-switch reduction changes the cost model qualitatively: it removes the $2\times$ factor of reduce-scatter + all-gather across the switch, and no synthesis tool yet models it as a first-class primitive *(frontier — verify)*.
 - **Interconnect for MoE** — all-to-all with expert-parallel skew is the emerging hard case; loads are data-dependent, so the schedule must be chosen online.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Won et al. (2024) on *TACOS: Topology-Aware Collective Algorithm Synthesizer for Distributed Machine Learning* ([DOI](https://doi.org/10.1109/micro61859.2024.00068)); and Liu et al. (2024) on *Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem* ([DOI](https://doi.org/10.1145/3651890.3672249)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how far from the machine lower bound is the best available schedule, at realistic scale?
@@ -103,19 +106,21 @@ $$T \;\ge\; 2\frac{p-1}{p}\cdot\frac{S}{\beta} \quad\text{(bandwidth term, Patar
 ## 9. Key References
 
 - **[Foundational]** M. Garey, D. Johnson. *Computers and Intractability: A Guide to the Theory of NP-Completeness.* W. H. Freeman, 1979. (Minimum broadcast time, problem ND49.)
-- **[Foundational]** R. Thakur, R. Rabenseifner, W. Gropp. *Optimization of Collective Communication Operations in MPICH.* International Journal of High Performance Computing Applications, 2005.
-- **[Foundational]** P. Patarasuk, X. Yuan. *Bandwidth Optimal All-reduce Algorithms for Clusters of Workstations.* Journal of Parallel and Distributed Computing, 2009.
-- **[Foundational]** P. Sanders, J. Speck, J. L. Träff. *Two-tree Algorithms for Full Bandwidth Broadcast, Reduction and Scan.* Parallel Computing, 2009.
-- **[Foundational]** E. Chan, M. Heimlich, A. Purkayastha, R. van de Geijn. *Collective Communication: Theory, Practice, and Experience.* Concurrency and Computation: Practice and Experience, 2007.
-- **[Foundational]** D. Culler et al. *LogP: Towards a Realistic Model of Parallel Computation.* PPoPP, 1993.
+- **[Foundational]** R. Thakur, R. Rabenseifner, W. Gropp. *Optimization of Collective Communication Operations in MPICH.* International Journal of High Performance Computing Applications, 2005 — [DOI](https://doi.org/10.1177/1094342005051521)
+- **[Foundational]** P. Patarasuk, X. Yuan. *Bandwidth Optimal All-reduce Algorithms for Clusters of Workstations.* Journal of Parallel and Distributed Computing, 2009 — [DOI](https://doi.org/10.1016/j.jpdc.2008.09.002)
+- **[Foundational]** P. Sanders, J. Speck, J. L. Träff. *Two-tree Algorithms for Full Bandwidth Broadcast, Reduction and Scan.* Parallel Computing, 2009 — [DOI](https://doi.org/10.1016/j.parco.2009.09.001)
+- **[Foundational]** E. Chan, M. Heimlich, A. Purkayastha, R. van de Geijn. *Collective Communication: Theory, Practice, and Experience.* Concurrency and Computation: Practice and Experience, 2007 — [DOI](https://doi.org/10.1002/cpe.1206)
+- **[Foundational]** D. Culler et al. *LogP: Towards a Realistic Model of Parallel Computation.* PPoPP, 1993 — [DOI](https://doi.org/10.1145/155332.155333)
 - **[SOTA]** Z. Cai, Z. Liu, S. Maleki, M. Musuvathi, T. Mytkowicz, J. Nelson, O. Saarikivi. *Synthesizing Optimal Collective Algorithms (SCCL).* PPoPP, 2021.
-- **[SOTA]** A. Shah, V. Chidambaram, M. Cowan, S. Maleki, M. Musuvathi, T. Mytkowicz, J. Nelson, O. Saarikivi, R. Singh. *TACCL: Guiding Collective Algorithm Synthesis using Communication Sketches.* NSDI, 2023.
-- **[SOTA]** M. Cowan, S. Maleki, M. Musuvathi, O. Saarikivi, Y. Xiong. *MSCCLang: Microsoft Collective Communication Language.* ASPLOS, 2023.
-- **[SOTA]** G. Wang, S. Venkataraman, A. Phanishayee, N. Devanur, J. Thelin, I. Stoica. *Blink: Fast and Generic Collectives for Distributed ML.* MLSys, 2020.
-- **[SOTA]** M. Cho, U. Finkler, M. Serrano, D. Kung, H. Hunter. *BlueConnect: Decomposing All-Reduce for Deep Learning on Heterogeneous Network Hierarchy.* MLSys, 2019.
-- **[SOTA]** W. Wang, M. Khazraee, Z. Zhong, M. Ghobadi, Z. Jia, D. Mudigere, Y. Zhang, A. Kewitsch. *TopoOpt: Co-optimizing Network Topology and Parallelization Strategy for Distributed Training Jobs.* NSDI, 2023.
+- **[SOTA]** A. Shah, V. Chidambaram, M. Cowan, S. Maleki, M. Musuvathi, T. Mytkowicz, J. Nelson, O. Saarikivi, R. Singh. *TACCL: Guiding Collective Algorithm Synthesis using Communication Sketches.* NSDI, 2023 — [arXiv:2111.04867](https://arxiv.org/abs/2111.04867)
+- **[SOTA]** M. Cowan, S. Maleki, M. Musuvathi, O. Saarikivi, Y. Xiong. *MSCCLang: Microsoft Collective Communication Language.* ASPLOS, 2023 — [DOI](https://doi.org/10.1145/3575693.3575724)
+- **[SOTA]** G. Wang, S. Venkataraman, A. Phanishayee, N. Devanur, J. Thelin, I. Stoica. *Blink: Fast and Generic Collectives for Distributed ML.* MLSys, 2020 — [arXiv:1910.04940](https://arxiv.org/abs/1910.04940)
+- **[SOTA]** M. Cho, U. Finkler, M. Serrano, D. Kung, H. Hunter. *BlueConnect: Decomposing All-Reduce for Deep Learning on Heterogeneous Network Hierarchy.* MLSys, 2019 — [DOI](https://doi.org/10.1147/jrd.2019.2947013)
+- **[SOTA]** W. Wang, M. Khazraee, Z. Zhong, M. Ghobadi, Z. Jia, D. Mudigere, Y. Zhang, A. Kewitsch. *TopoOpt: Co-optimizing Network Topology and Parallelization Strategy for Distributed Training Jobs.* NSDI, 2023 — [arXiv:2202.00433](https://arxiv.org/abs/2202.00433)
 - **[SOTA]** S. Rashidi, W. Won, S. Srinivasan, S. Sridharan, T. Krishna. *Themis: A Network Bandwidth-Aware Collective Scheduling Policy for Distributed Training of DL Models.* ISCA, 2022.
 - **[Survey]** W. Won, T. Heo, S. Rashidi, S. Sridharan, S. Srinivasan, T. Krishna. *ASTRA-sim2.0: Modeling Hierarchical Networks and Disaggregated Systems for Large-model Training at Scale.* ISPASS, 2023.
+- **[SOTA]** William Won, Midhilesh Elavazhagan, et al.. *TACOS: Topology-Aware Collective Algorithm Synthesizer for Distributed Machine Learning.* 2024. — [DOI](https://doi.org/10.1109/micro61859.2024.00068)
+- **[SOTA]** Xuting Liu, Behnaz Arzani, et al.. *Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem.* 2024. — [DOI](https://doi.org/10.1145/3651890.3672249)
 
 ## 10. Worked Example
 

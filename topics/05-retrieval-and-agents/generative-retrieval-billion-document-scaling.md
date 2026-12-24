@@ -4,10 +4,11 @@ title: "Generative Retrieval Scaling to Billion-Document Corpora"
 topic: 05-retrieval-and-agents
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generative Retrieval Scaling to Billion-Document Corpora
@@ -93,6 +94,8 @@ Two obstructions, both specific.
 - **GR inside agent loops**, where the model emits docids as tool calls and quality is judged by downstream task success rather than by qrels — attractive because it sidesteps the pooling problem, dangerous because it introduces a new confound (the agent's reasoning).
 - **Theory of GR–dense equivalence**, following Wu et al. (SIGIR 2024) and Nguyen & Yates, aimed at converting the equivalence into a capacity bound.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2025) on *From Matching to Generation: A Survey on Generative Information Retrieval* ([DOI](https://doi.org/10.1145/3722552)); and Zhu et al. (2025) on *Large Language Models for Information Retrieval: A Survey* ([DOI](https://doi.org/10.1145/3748304)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** MS MARCO v2 passage, $1.38\times10^8$ passages, subsampled to a nested ladder $N \in \{10^6,\ 8.8\times10^6,\ 3.5\times10^7,\ 1.38\times10^8\}$ (each corpus a superset of the previous, all containing the judged documents for TREC DL 2021–2023 passage-v2 queries).
@@ -107,18 +110,20 @@ If $\Delta \le -3$ recall points per decade, GR is disqualified at $10^9$ by ext
 
 ## 9. Key References
 
-- **[Foundational]** Tay, Tran, Dehghani, Ni, Bahri, Mehta, Qin, Hui, Zhao, Gupta, Garg, Schuster, Dehghani, Metzler. *Transformer Memory as a Differentiable Search Index.* NeurIPS, 2022. — arXiv:2202.06991
-- **[Foundational]** Metzler, Tay, Bahri, Najork. *Rethinking Search: Making Domain Experts out of Dilettantes.* SIGIR Forum, 2021. — arXiv:2105.02274
-- **[SOTA / scaling]** Pradeep, Hui, Gupta, Lelkes, Zhuang, Lin, Metzler, Tran. *How Does Generative Retrieval Scale to Millions of Passages?* Findings of EMNLP, 2023. — arXiv:2305.11841
-- **[SOTA]** Zeng, Luo, Zamani. *Scalable and Effective Generative Information Retrieval.* WWW, 2024. — arXiv:2311.09134
-- **[SOTA]** Rajput, Mehta, Singh, Keshavan, Vu, Heldt, Hong, Tay, Tran, Samost, Kula, Chi, Sathiamoorthy. *Recommender Systems with Generative Retrieval.* NeurIPS, 2023. — arXiv:2305.05065
-- **[Method]** Bevilacqua, Ottaviano, Lewis, Yih, Riedel, Petroni. *Autoregressive Search Engines: Generating Substrings as Document Identifiers.* NeurIPS, 2022. — arXiv:2204.10628
-- **[Method]** Wang, Hou, Lu, Wu, Zhang, Wang, Zhu, Duan, Deng, Zhang et al. *A Neural Corpus Indexer for Document Retrieval.* NeurIPS, 2022. — arXiv:2206.02743
-- **[Updates]** Mehta, Gupta, Tay, Dehghani, Tran, Rao, Najork, Strubell, Metzler. *DSI++: Updating Transformer Memory with New Documents.* EMNLP, 2023. — arXiv:2212.09744
-- **[Updates]** Kishore, Wan, Lovelace, Artzi, Weinberger. *IncDSI: Incrementally Updatable Document Retrieval.* ICML, 2023.
-- **[Theory]** Wu, Luo, Ren, de Rijke et al. *Generative Retrieval as Multi-Vector Dense Retrieval.* SIGIR, 2024. — arXiv:2404.00684
-- **[Capacity]** Allen-Zhu, Li. *Physics of Language Models 3.3: Knowledge Capacity Scaling Laws.* 2024. — arXiv:2404.05405
-- **[Baseline]** Santhanam, Khattab, Saad-Falcon, Potts, Zaharia. *ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction.* NAACL, 2022. — arXiv:2112.01488
+- **[Foundational]** Tay, Tran, Dehghani, Ni, Bahri, Mehta, Qin, Hui, Zhao, Gupta, Garg, Schuster, Dehghani, Metzler. *Transformer Memory as a Differentiable Search Index.* NeurIPS, 2022. — [arXiv:2202.06991](https://arxiv.org/abs/2202.06991) — [DOI](https://doi.org/10.52202/068431-1587)
+- **[Foundational]** Metzler, Tay, Bahri, Najork. *Rethinking Search: Making Domain Experts out of Dilettantes.* SIGIR Forum, 2021. — [arXiv:2105.02274](https://arxiv.org/abs/2105.02274) — [DOI](https://doi.org/10.1145/3476415.3476428)
+- **[SOTA / scaling]** Pradeep, Hui, Gupta, Lelkes, Zhuang, Lin, Metzler, Tran. *How Does Generative Retrieval Scale to Millions of Passages?* Findings of EMNLP, 2023. — [arXiv:2305.11841](https://arxiv.org/abs/2305.11841) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.83)
+- **[SOTA]** Zeng, Luo, Zamani. *Scalable and Effective Generative Information Retrieval.* WWW, 2024. — [arXiv:2311.09134](https://arxiv.org/abs/2311.09134) — [DOI](https://doi.org/10.1145/3589334.3645477)
+- **[SOTA]** Rajput, Mehta, Singh, Keshavan, Vu, Heldt, Hong, Tay, Tran, Samost, Kula, Chi, Sathiamoorthy. *Recommender Systems with Generative Retrieval.* NeurIPS, 2023. — [arXiv:2305.05065](https://arxiv.org/abs/2305.05065) — [DOI](https://doi.org/10.52202/075280-0452)
+- **[Method]** Bevilacqua, Ottaviano, Lewis, Yih, Riedel, Petroni. *Autoregressive Search Engines: Generating Substrings as Document Identifiers.* NeurIPS, 2022. — [arXiv:2204.10628](https://arxiv.org/abs/2204.10628) — [DOI](https://doi.org/10.52202/068431-2296)
+- **[Method]** Wang, Hou, Lu, Wu, Zhang, Wang, Zhu, Duan, Deng, Zhang et al. *A Neural Corpus Indexer for Document Retrieval.* NeurIPS, 2022. — [arXiv:2206.02743](https://arxiv.org/abs/2206.02743) — [DOI](https://doi.org/10.52202/068431-1856)
+- **[Updates]** Mehta, Gupta, Tay, Dehghani, Tran, Rao, Najork, Strubell, Metzler. *DSI++: Updating Transformer Memory with New Documents.* EMNLP, 2023. — [arXiv:2212.09744](https://arxiv.org/abs/2212.09744)
+- **[Updates]** Kishore, Wan, Lovelace, Artzi, Weinberger. *IncDSI: Incrementally Updatable Document Retrieval.* ICML, 2023 — [arXiv:2307.10323](https://arxiv.org/abs/2307.10323)
+- **[Theory]** Wu, Luo, Ren, de Rijke et al. *Generative Retrieval as Multi-Vector Dense Retrieval.* SIGIR, 2024. — [arXiv:2404.00684](https://arxiv.org/abs/2404.00684) — [DOI](https://doi.org/10.1145/3626772.3657697)
+- **[Capacity]** Allen-Zhu, Li. *Physics of Language Models 3.3: Knowledge Capacity Scaling Laws.* 2024. — [arXiv:2404.05405](https://arxiv.org/abs/2404.05405) — [DOI](https://doi.org/10.2139/ssrn.5250617)
+- **[Baseline]** Santhanam, Khattab, Saad-Falcon, Potts, Zaharia. *ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction.* NAACL, 2022. — [arXiv:2112.01488](https://arxiv.org/abs/2112.01488)
+- **[SOTA]** Xiaoxi Li, Jiajie Jin, et al.. *From Matching to Generation: A Survey on Generative Information Retrieval.* 2025. — [DOI](https://doi.org/10.1145/3722552)
+- **[SOTA]** Yutao Zhu, Huaying Yuan, et al.. *Large Language Models for Information Retrieval: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3748304)
 
 ## 10. Worked Example
 

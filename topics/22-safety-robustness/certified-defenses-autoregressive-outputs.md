@@ -4,10 +4,11 @@ title: "Certified Defenses for Autoregressive Language Model Outputs"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Certified Defenses for Autoregressive Language Model Outputs
@@ -89,6 +90,8 @@ Three named obstructions.
 - **Certified guardrail pipelines** (Anthropic, Google DeepMind, academic groups at Penn, Princeton, Stanford): treat the classifier stack, not the LM, as the object to certify *(frontier — verify)*.
 - **Impossibility work.** Attempts to prove that certified paraphrase-robustness is incompatible with non-trivial utility, by analogy to the vision no-free-lunch results *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das et al. (2025) on *Security and Privacy Challenges of Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3712001)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the judge gap dominate the perturbation gap? If yes, tightening perturbation certificates is wasted effort.
@@ -100,15 +103,16 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Jeremy Cohen, Elan Rosenfeld, J. Zico Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — arXiv:1902.02918
-- **[Foundational]** Robin Jia, Aditi Raghunathan, Kerem Göksel, Percy Liang. *Certified Robustness to Adversarial Word Substitutions.* EMNLP, 2019. — arXiv:1909.00986
-- **[Foundational]** Po-Sen Huang, Robert Stanforth, Johannes Welbl, Chris Dyer, Dani Yogatama, Sven Gowal, Krishnamurthy Dvijotham, Pushmeet Kohli. *Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation.* EMNLP, 2019.
-- **[SOTA]** Aounon Kumar, Chirag Agarwal, Suraj Srinivas, Aaron Jiaxun Li, Soheil Feizi, Himabindu Lakkaraju. *Certifying LLM Safety against Adversarial Prompting.* COLM, 2024.
-- **[SOTA]** Chong Xiang, Tong Wu, Zexuan Zhong, David Wagner, Danqi Chen, Prateek Mittal. *Certifiably Robust RAG against Retrieval Corruption.* 2024.
-- **[SOTA]** Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi Jaakkola, Regina Barzilay. *Conformal Language Modeling.* ICLR, 2024.
-- **[SOTA]** Xinyu Zhang, Hanbin Hong, Yuan Hong, Peng Huang, Binghui Wang, Zhongjie Ba, Kui Ren. *Text-CRS: A Generalized Certified Robustness Framework against Textual Adversarial Attacks.* IEEE Symposium on Security and Privacy, 2024.
-- **[Related]** Alexander Robey, Eric Wong, Hamed Hassani, George J. Pappas. *SmoothLLM: Defending Large Language Models Against Jailbreaking Attacks.* 2023.
-- **[Survey]** Anastasios N. Angelopoulos, Stephen Bates. *Conformal Prediction: A Gentle Introduction.* Foundations and Trends in Machine Learning, 2023.
+- **[Foundational]** Jeremy Cohen, Elan Rosenfeld, J. Zico Kolter. *Certified Adversarial Robustness via Randomized Smoothing.* ICML, 2019. — [arXiv:1902.02918](https://arxiv.org/abs/1902.02918)
+- **[Foundational]** Robin Jia, Aditi Raghunathan, Kerem Göksel, Percy Liang. *Certified Robustness to Adversarial Word Substitutions.* EMNLP, 2019. — [arXiv:1909.00986](https://arxiv.org/abs/1909.00986)
+- **[Foundational]** Po-Sen Huang, Robert Stanforth, Johannes Welbl, Chris Dyer, Dani Yogatama, Sven Gowal, Krishnamurthy Dvijotham, Pushmeet Kohli. *Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation.* EMNLP, 2019 — [DOI](https://doi.org/10.18653/v1/d19-1419)
+- **[SOTA]** Aounon Kumar, Chirag Agarwal, Suraj Srinivas, Aaron Jiaxun Li, Soheil Feizi, Himabindu Lakkaraju. *Certifying LLM Safety against Adversarial Prompting.* COLM, 2024 — [arXiv:2309.02705](https://arxiv.org/abs/2309.02705)
+- **[SOTA]** Chong Xiang, Tong Wu, Zexuan Zhong, David Wagner, Danqi Chen, Prateek Mittal. *Certifiably Robust RAG against Retrieval Corruption.* 2024 — [DOI](https://doi.org/10.1109/satml68715.2026.00029)
+- **[SOTA]** Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi Jaakkola, Regina Barzilay. *Conformal Language Modeling.* ICLR, 2024 — [arXiv:2306.10193](https://arxiv.org/abs/2306.10193)
+- **[SOTA]** Xinyu Zhang, Hanbin Hong, Yuan Hong, Peng Huang, Binghui Wang, Zhongjie Ba, Kui Ren. *Text-CRS: A Generalized Certified Robustness Framework against Textual Adversarial Attacks.* IEEE Symposium on Security and Privacy, 2024 — [DOI](https://doi.org/10.1109/sp54263.2024.00053)
+- **[Related]** Alexander Robey, Eric Wong, Hamed Hassani, George J. Pappas. *SmoothLLM: Defending Large Language Models Against Jailbreaking Attacks.* 2023 — [arXiv:2310.03684](https://arxiv.org/abs/2310.03684)
+- **[Survey]** Anastasios N. Angelopoulos, Stephen Bates. *Conformal Prediction: A Gentle Introduction.* Foundations and Trends in Machine Learning, 2023 — [DOI](https://doi.org/10.1561/2200000101)
+- **[SOTA]** Badhan Chandra Das, M. Hadi Amini, Yanzhao Wu. *Security and Privacy Challenges of Large Language Models: A Survey.* 2025. — [DOI](https://doi.org/10.1145/3712001)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Congestion-Aware Collective Scheduling on Shared Fabrics"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Congestion-Aware Collective Scheduling on Shared Fabrics
@@ -106,6 +107,8 @@ Compute cost is real but secondary: a valid experiment needs a ≥1k-GPU fabric 
 - **Rail-only topologies.** Wang et al. argue that any-to-any capacity above the rail is largely unused by LLM training and can be removed — which changes the congestion structure rather than eliminating it.
 - **Simulator-based study.** ASTRA-sim (Rashidi et al., ISPASS 2020; ASTRA-sim2.0, ISPASS 2023) is the main open vehicle for multi-job congestion studies; validation against real fabrics at scale is thin.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Duan et al. (2026) on *Efficient training of large language models on distributed infrastructures: a survey* ([DOI](https://doi.org/10.1007/s44336-026-00038-z)); and Liu et al. (2024) on *Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem* ([DOI](https://doi.org/10.1145/3651890.3672249)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does congestion-aware *timing and routing* beat congestion-aware *placement alone*?
@@ -125,18 +128,20 @@ Compute cost is real but secondary: a valid experiment needs a ≥1k-GPU fabric 
 ## 9. Key References
 
 - **[Foundational]** Chowdhury, M., Stoica, I. *Coflow: A Networking Abstraction for Cluster Applications.* HotNets, 2012.
-- **[Foundational]** Chowdhury, M., Zhong, Y., Stoica, I. *Efficient Coflow Scheduling with Varys.* SIGCOMM, 2014.
-- **[Theory]** Qiu, Z., Stein, C., Zhong, Y. *Minimizing the Total Weighted Completion Time of Coflows in Datacenter Networks.* SPAA, 2015.
-- **[SOTA]** Rajasekaran, S., Ghobadi, M., Akella, A. *CASSINI: Network-Aware Job Scheduling in Machine Learning Clusters.* NSDI, 2024.
-- **[SOTA]** Cao, J., et al. *Crux: GPU-Efficient Communication Scheduling for Deep Learning Training.* SIGCOMM, 2024.
-- **[SOTA]** Gangidi, A., et al. *RDMA over Ethernet for Distributed Training at Meta Scale.* SIGCOMM, 2024.
-- **[SOTA]** Qian, K., et al. *Alibaba HPN: A Data Center Network for Large Language Model Training.* SIGCOMM, 2024.
-- **[Method]** Shah, A., Chidambaram, V., Cowan, M., Maleki, S., Musuvathi, M., Mytkowicz, T., Nelson, J., Saarikivi, O., Singh, R. *TACCL: Guiding Collective Algorithm Synthesis using Communication Sketches.* NSDI, 2023.
-- **[Method]** Cai, Z., Liu, Z., Maleki, S., Musuvathi, M., Mytkowicz, T., Nelson, J., Saarikivi, O. *Synthesizing Optimal Collective Algorithms.* PPoPP, 2021.
-- **[Method]** Wang, G., Venkataraman, S., Phanishayee, A., Devanur, N., Thelin, J., Stoica, I. *Blink: Fast and Generic Collectives for Distributed ML.* MLSys, 2020.
-- **[Systems]** Wang, W., Khazraee, M., Zhong, Z., Ghobadi, M., Jia, Z., Mudigere, D., Zhang, Y., Kewitsch, A. *TopoOpt: Co-optimizing Network Topology and Parallelization Strategy for Distributed Training Jobs.* NSDI, 2023.
-- **[Systems]** Jiang, Z., et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024.
-- **[Tooling]** Rashidi, S., Sridharan, S., Srinivasan, S., Krishna, T. *ASTRA-SIM: Enabling SW/HW Co-Design Exploration for Distributed DL Training Platforms.* ISPASS, 2020.
+- **[Foundational]** Chowdhury, M., Zhong, Y., Stoica, I. *Efficient Coflow Scheduling with Varys.* SIGCOMM, 2014 — [DOI](https://doi.org/10.1145/2619239.2626315)
+- **[Theory]** Qiu, Z., Stein, C., Zhong, Y. *Minimizing the Total Weighted Completion Time of Coflows in Datacenter Networks.* SPAA, 2015 — [DOI](https://doi.org/10.1145/2755573.2755592)
+- **[SOTA]** Rajasekaran, S., Ghobadi, M., Akella, A. *CASSINI: Network-Aware Job Scheduling in Machine Learning Clusters.* NSDI, 2024 — [arXiv:2308.00852](https://arxiv.org/abs/2308.00852)
+- **[SOTA]** Cao, J., et al. *Crux: GPU-Efficient Communication Scheduling for Deep Learning Training.* SIGCOMM, 2024 — [DOI](https://doi.org/10.1145/3651890.3672239)
+- **[SOTA]** Gangidi, A., et al. *RDMA over Ethernet for Distributed Training at Meta Scale.* SIGCOMM, 2024 — [DOI](https://doi.org/10.1145/3651890.3672233)
+- **[SOTA]** Qian, K., et al. *Alibaba HPN: A Data Center Network for Large Language Model Training.* SIGCOMM, 2024 — [DOI](https://doi.org/10.1145/3651890.3672265)
+- **[Method]** Shah, A., Chidambaram, V., Cowan, M., Maleki, S., Musuvathi, M., Mytkowicz, T., Nelson, J., Saarikivi, O., Singh, R. *TACCL: Guiding Collective Algorithm Synthesis using Communication Sketches.* NSDI, 2023 — [arXiv:2111.04867](https://arxiv.org/abs/2111.04867)
+- **[Method]** Cai, Z., Liu, Z., Maleki, S., Musuvathi, M., Mytkowicz, T., Nelson, J., Saarikivi, O. *Synthesizing Optimal Collective Algorithms.* PPoPP, 2021 — [DOI](https://doi.org/10.1145/3437801.3441620)
+- **[Method]** Wang, G., Venkataraman, S., Phanishayee, A., Devanur, N., Thelin, J., Stoica, I. *Blink: Fast and Generic Collectives for Distributed ML.* MLSys, 2020 — [arXiv:1910.04940](https://arxiv.org/abs/1910.04940)
+- **[Systems]** Wang, W., Khazraee, M., Zhong, Z., Ghobadi, M., Jia, Z., Mudigere, D., Zhang, Y., Kewitsch, A. *TopoOpt: Co-optimizing Network Topology and Parallelization Strategy for Distributed Training Jobs.* NSDI, 2023 — [arXiv:2202.00433](https://arxiv.org/abs/2202.00433)
+- **[Systems]** Jiang, Z., et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024 — [arXiv:2402.15627](https://arxiv.org/abs/2402.15627)
+- **[Tooling]** Rashidi, S., Sridharan, S., Srinivasan, S., Krishna, T. *ASTRA-SIM: Enabling SW/HW Co-Design Exploration for Distributed DL Training Platforms.* ISPASS, 2020 — [DOI](https://doi.org/10.1109/ispass48437.2020.00018)
+- **[SOTA]** Jiangfei Duan, Shuo Zhang, et al.. *Efficient training of large language models on distributed infrastructures: a survey.* 2026. — [DOI](https://doi.org/10.1007/s44336-026-00038-z)
+- **[SOTA]** Xuting Liu, Behnaz Arzani, et al.. *Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem.* 2024. — [DOI](https://doi.org/10.1145/3651890.3672249)
 
 ## 10. Worked Example
 

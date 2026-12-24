@@ -4,10 +4,11 @@ title: "Copyright and Memorization Transfer Through Synthetic Corpora"
 topic: 30-synthetic-data
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Copyright and Memorization Transfer Through Synthetic Corpora
@@ -96,6 +97,8 @@ Compounding both: extraction is one-sided. $\mathrm{Ext} = 0$ under greedy decod
 - **Model collapse literature** (Shumailov et al., Nature 2024; Gerstgrasser et al. 2024) studies the *distributional* effect of recursive synthetic training. It is the same pipeline with a different observable, and its finding that accumulated data avoids collapse suggests the teacher's tails — where memorization lives — are exactly what is not preserved. Whether that reduces $\tau$ is untested.
 - **Litigation-driven measurement.** Post-2024 US cases have made per-work extraction rates evidentiary, pushing method work on book-level probabilistic extraction (Cooper et al.) *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yao et al. (2024) on *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly* ([DOI](https://doi.org/10.1016/j.hcc.2024.100211)); and Cao et al. (2025) on *A Survey of AI-Generated Content (AIGC)* ([DOI](https://doi.org/10.1145/3704262)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Teacher: OLMo 2 7B (public Dolma corpus). Select 100 books present in Dolma, stratified by duplication count (deciles). Continue-pretrain the teacher for 20B tokens with those 100 books upsampled 8× to guarantee a measurable teacher signal. Generate $M = 20$B tokens of synthetic pretraining text with diverse prompts, $t = 1.0$. Train a 1.4B student on those 20B tokens (~1 day on 64 H100s).
@@ -113,20 +116,22 @@ Total cost estimate: ~3 pretraining runs plus 40B tokens of generation, order $1
 
 ## 9. Key References
 
-- **[Foundational]** N. Carlini, F. Tramèr, E. Wallace, M. Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — arXiv:2012.07805
-- **[Foundational]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Theory SOTA]** N. Vyas, S. Kakade, B. Barak. *On Provable Copyright Protection for Generative Models.* ICML, 2023. — arXiv:2302.10870
-- **[SOTA]** M. Jagielski, M. Nasr, K. Lee, C. A. Choquette-Choo, N. Carlini, F. Tramèr. *Students Parrot Their Teachers: Membership Inference on Model Distillation.* NeurIPS, 2023. — arXiv:2303.03446
-- **[SOTA]** T. Stadler, B. Oprisanu, C. Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security, 2022. — arXiv:2011.07018
-- **[SOTA]** A. F. Cooper, A. Z. Jacobs, et al. *Extracting memorized pieces of (copyrighted) books from open-weight language models.* 2025.
-- **[Method]** K. Lee, D. Ippolito, A. Nystrom, C. Zhang, D. Eck, C. Callison-Burch, N. Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — arXiv:2107.06499
-- **[Method]** N. Kandpal, E. Wallace, C. Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — arXiv:2202.06539
-- **[Method]** D. Ippolito, F. Tramèr, M. Nasr, C. Zhang, M. Jagielski, K. Lee, C. A. Choquette-Choo, N. Carlini. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — arXiv:2210.17546
-- **[Method]** X. Yue, H. A. Inan, X. Li, G. Kumar, J. McAnallen, H. Shajari, H. Sun, D. Levitan, R. Sim. *Synthetic Text Generation with Differential Privacy: A Simple and Practical Recipe.* ACL, 2023. — arXiv:2210.14348
-- **[Method]** C. Xie, Z. Lin, A. Backurs, S. Gopi, et al. *Differentially Private Synthetic Data via Foundation Model APIs 2: Text.* ICML, 2024. — arXiv:2403.01749
-- **[Audit]** M. S. M. S. Annamalai, G. Ganev, E. De Cristofaro. *"What do you want from theory alone?" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation.* USENIX Security, 2024.
-- **[Related]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024.
-- **[Related]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — arXiv:2212.03860
+- **[Foundational]** N. Carlini, F. Tramèr, E. Wallace, M. Jagielski, et al. *Extracting Training Data from Large Language Models.* USENIX Security, 2021. — [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
+- **[Foundational]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Theory SOTA]** N. Vyas, S. Kakade, B. Barak. *On Provable Copyright Protection for Generative Models.* ICML, 2023. — [arXiv:2302.10870](https://arxiv.org/abs/2302.10870)
+- **[SOTA]** M. Jagielski, M. Nasr, K. Lee, C. A. Choquette-Choo, N. Carlini, F. Tramèr. *Students Parrot Their Teachers: Membership Inference on Model Distillation.* NeurIPS, 2023. — [arXiv:2303.03446](https://arxiv.org/abs/2303.03446) — [DOI](https://doi.org/10.52202/075280-1921)
+- **[SOTA]** T. Stadler, B. Oprisanu, C. Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security, 2022. — [arXiv:2011.07018](https://arxiv.org/abs/2011.07018)
+- **[SOTA]** A. F. Cooper, A. Z. Jacobs, et al. *Extracting memorized pieces of (copyrighted) books from open-weight language models.* 2025 — [DOI](https://doi.org/10.2139/ssrn.5262084)
+- **[Method]** K. Lee, D. Ippolito, A. Nystrom, C. Zhang, D. Eck, C. Callison-Burch, N. Carlini. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Method]** N. Kandpal, E. Wallace, C. Raffel. *Deduplicating Training Data Mitigates Privacy Risks in Language Models.* ICML, 2022. — [arXiv:2202.06539](https://arxiv.org/abs/2202.06539)
+- **[Method]** D. Ippolito, F. Tramèr, M. Nasr, C. Zhang, M. Jagielski, K. Lee, C. A. Choquette-Choo, N. Carlini. *Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy.* INLG, 2023. — [arXiv:2210.17546](https://arxiv.org/abs/2210.17546)
+- **[Method]** X. Yue, H. A. Inan, X. Li, G. Kumar, J. McAnallen, H. Shajari, H. Sun, D. Levitan, R. Sim. *Synthetic Text Generation with Differential Privacy: A Simple and Practical Recipe.* ACL, 2023. — [arXiv:2210.14348](https://arxiv.org/abs/2210.14348)
+- **[Method]** C. Xie, Z. Lin, A. Backurs, S. Gopi, et al. *Differentially Private Synthetic Data via Foundation Model APIs 2: Text.* ICML, 2024. — [arXiv:2403.01749](https://arxiv.org/abs/2403.01749)
+- **[Audit]** M. S. M. S. Annamalai, G. Ganev, E. De Cristofaro. *"What do you want from theory alone?" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation.* USENIX Security, 2024 — [arXiv:2405.10994](https://arxiv.org/abs/2405.10994)
+- **[Related]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Related]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — [arXiv:2212.03860](https://arxiv.org/abs/2212.03860) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00586)
+- **[SOTA]** Yifan Yao, Jinhao Duan, et al.. *A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly.* 2024. — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
+- **[SOTA]** Yihan Cao, Siyu Li, et al.. *A Survey of AI-Generated Content (AIGC).* 2025. — [DOI](https://doi.org/10.1145/3704262)
 
 ## 10. Worked Example
 

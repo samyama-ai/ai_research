@@ -4,10 +4,11 @@ title: "Irreducible Loss Term Identifiability"
 topic: 10-scaling-laws
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Irreducible Loss Term Identifiability
@@ -102,6 +103,8 @@ Two obstructions, both specific.
 - **Mechanistic floors.** Michaud, Tegmark et al. — quantization/discrete-skill models that predict a power law from a discrete task distribution and imply the floor is a truncation artifact *(frontier — verify)*.
 - **Synthetic sources with known entropy.** Scattered use of HMM and formal-language sources to validate scaling-law fitting where $H$ is analytic. Not yet done at the scale needed to test $E$ recovery *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Recover $E$ where its true value is known, then measure how much range that took.**
@@ -112,21 +115,22 @@ Two obstructions, both specific.
 
 ## 9. Key References
 
-- **[Foundational]** J. Hestness, S. Narang, N. Ardalani, et al. *Deep Learning Scaling is Predictable, Empirically.* arXiv, 2017. — arXiv:1712.00409
-- **[Foundational]** J. S. Rosenfeld, A. Rosenfeld, Y. Belinkov, N. Shavit. *A Constructive Prediction of the Generalization Error Across Scales.* ICLR, 2020. — arXiv:1909.12673
-- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* arXiv, 2020. — arXiv:2001.08361
-- **[Foundational]** T. Henighan, J. Kaplan, M. Katz, et al. *Scaling Laws for Autoregressive Generative Modeling.* arXiv, 2020. — arXiv:2010.14701
-- **[SOTA]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** T. Besiroglu, E. Erdil, M. Barnett, J. You. *Chinchilla Scaling: A Replication Attempt.* arXiv, 2024. — arXiv:2404.10102
-- **[SOTA]** T. Porian, M. Wortsman, J. Jitsev, L. Schmidt, Y. Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Neural Networks.* NeurIPS, 2024. — arXiv:2406.19146
-- **[SOTA]** L. Choshen, Y. Zhang, J. Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* arXiv, 2024. — arXiv:2410.11840
-- **[Theory]** Y. Bahri, E. Dyer, J. Kaplan, J. Lee, U. Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024. — arXiv:2102.06701
-- **[Theory]** M. Hutter. *Learning Curve Theory.* arXiv, 2021. — arXiv:2102.04074
-- **[Form]** E. Caballero, K. Gupta, I. Rish, D. Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — arXiv:2210.14891
-- **[Form]** I. Alabdulmohsin, B. Neyshabur, X. Zhai. *Revisiting Neural Scaling Laws in Language and Vision.* NeurIPS, 2022. — arXiv:2209.06640
-- **[Data regime]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Entropy anchor]** C. E. Shannon. *Prediction and Entropy of Printed English.* Bell System Technical Journal, 1951.
-- **[Entropy anchor]** P. F. Brown, S. A. Della Pietra, R. L. Mercer, V. J. Della Pietra, J. C. Lai. *An Estimate of an Upper Bound for the Entropy of English.* Computational Linguistics, 1992.
+- **[Foundational]** J. Hestness, S. Narang, N. Ardalani, et al. *Deep Learning Scaling is Predictable, Empirically.* arXiv, 2017. — [arXiv:1712.00409](https://arxiv.org/abs/1712.00409)
+- **[Foundational]** J. S. Rosenfeld, A. Rosenfeld, Y. Belinkov, N. Shavit. *A Constructive Prediction of the Generalization Error Across Scales.* ICLR, 2020. — [arXiv:1909.12673](https://arxiv.org/abs/1909.12673)
+- **[Foundational]** J. Kaplan, S. McCandlish, T. Henighan, et al. *Scaling Laws for Neural Language Models.* arXiv, 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** T. Henighan, J. Kaplan, M. Katz, et al. *Scaling Laws for Autoregressive Generative Modeling.* arXiv, 2020. — [arXiv:2010.14701](https://arxiv.org/abs/2010.14701)
+- **[SOTA]** J. Hoffmann, S. Borgeaud, A. Mensch, et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** T. Besiroglu, E. Erdil, M. Barnett, J. You. *Chinchilla Scaling: A Replication Attempt.* arXiv, 2024. — [arXiv:2404.10102](https://arxiv.org/abs/2404.10102)
+- **[SOTA]** T. Porian, M. Wortsman, J. Jitsev, L. Schmidt, Y. Carmon. *Resolving Discrepancies in Compute-Optimal Scaling of Neural Networks.* NeurIPS, 2024. — [arXiv:2406.19146](https://arxiv.org/abs/2406.19146) — [DOI](https://doi.org/10.52202/079017-3189)
+- **[SOTA]** L. Choshen, Y. Zhang, J. Andreas. *A Hitchhiker's Guide to Scaling Law Estimation.* arXiv, 2024. — [arXiv:2410.11840](https://arxiv.org/abs/2410.11840)
+- **[Theory]** Y. Bahri, E. Dyer, J. Kaplan, J. Lee, U. Sharma. *Explaining Neural Scaling Laws.* PNAS, 2024. — [arXiv:2102.06701](https://arxiv.org/abs/2102.06701) — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Theory]** M. Hutter. *Learning Curve Theory.* arXiv, 2021. — [arXiv:2102.04074](https://arxiv.org/abs/2102.04074)
+- **[Form]** E. Caballero, K. Gupta, I. Rish, D. Krueger. *Broken Neural Scaling Laws.* ICLR, 2023. — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- **[Form]** I. Alabdulmohsin, B. Neyshabur, X. Zhai. *Revisiting Neural Scaling Laws in Language and Vision.* NeurIPS, 2022. — [arXiv:2209.06640](https://arxiv.org/abs/2209.06640) — [DOI](https://doi.org/10.52202/068431-1620)
+- **[Data regime]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Entropy anchor]** C. E. Shannon. *Prediction and Entropy of Printed English.* Bell System Technical Journal, 1951 — [DOI](https://doi.org/10.1002/j.1538-7305.1951.tb01366.x)
+- **[Entropy anchor]** P. F. Brown, S. A. Della Pietra, R. L. Mercer, V. J. Della Pietra, J. C. Lai. *An Estimate of an Upper Bound for the Entropy of English.* Computational Linguistics, 1992 — [DOI](https://doi.org/10.5555/146680.146685)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

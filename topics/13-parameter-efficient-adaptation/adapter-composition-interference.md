@@ -4,10 +4,11 @@ title: "Adapter Composition Without Interference"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adapter Composition Without Interference
@@ -115,18 +116,18 @@ Several results exist **only as benchmark numbers** — merged-model scores on G
 
 ## 9. Key References
 
-- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL, 2021. — arXiv:2005.00247
-- **[Foundational]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — arXiv:2212.04089
-- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS, 2023. — arXiv:2306.01708
-- **[SOTA]** Yu, Yu, Yu, Huang, Li. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch (DARE).* ICML, 2024. — arXiv:2311.03099
-- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS, 2023. — arXiv:2305.12827
-- **[SOTA]** Huang, Liu, Lin, Pang, Du, Lin. *LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition.* COLM, 2024. — arXiv:2307.13269
-- **[SOTA]** Ostapenko, Su, Ponti, Charlin, Le Roux, Caccia, Sordoni. *Towards Modular LLMs by Building and Reusing a Library of LoRAs.* ICML, 2024. — arXiv:2405.11157
-- **[Method]** Matena, Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS, 2022. — arXiv:2111.09832
-- **[Method]** Jin, Ren, Preotiuc-Pietro, Cheng. *Dataless Knowledge Fusion by Merging Weights of Language Models (RegMean).* ICLR, 2023. — arXiv:2212.09849
-- **[Method]** Wang, Chen, Chen, Ma, Xu, Zhao, Qi, Zhang. *Orthogonal Subspace Learning for Language Model Continual Learning (O-LoRA).* Findings of EMNLP, 2023. — arXiv:2310.14152
-- **[Survey]** Yadav, Raffel, Muqeeth, Caccia, Liu, Chen, Bansal, Fajcik et al. *A Survey on Model MoErging: Recycling and Routing Among Specialized Experts for Collaborative Learning.* TMLR, 2024/2025. — arXiv:2408.07057
+- **[Foundational]** Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Pfeiffer, Kamath, Rücklé, Cho, Gurevych. *AdapterFusion: Non-Destructive Task Composition for Transfer Learning.* EACL, 2021. — [arXiv:2005.00247](https://arxiv.org/abs/2005.00247) — [DOI](https://doi.org/10.18653/v1/2021.eacl-main.39)
+- **[Foundational]** Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, Farhadi. *Editing Models with Task Arithmetic.* ICLR, 2023. — [arXiv:2212.04089](https://arxiv.org/abs/2212.04089)
+- **[SOTA]** Yadav, Tam, Choshen, Raffel, Bansal. *TIES-Merging: Resolving Interference When Merging Models.* NeurIPS, 2023. — [arXiv:2306.01708](https://arxiv.org/abs/2306.01708) — [DOI](https://doi.org/10.52202/075280-0310)
+- **[SOTA]** Yu, Yu, Yu, Huang, Li. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch (DARE).* ICML, 2024. — [arXiv:2311.03099](https://arxiv.org/abs/2311.03099)
+- **[SOTA]** Ortiz-Jimenez, Favero, Frossard. *Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models.* NeurIPS, 2023. — [arXiv:2305.12827](https://arxiv.org/abs/2305.12827) — [DOI](https://doi.org/10.52202/075280-2913)
+- **[SOTA]** Huang, Liu, Lin, Pang, Du, Lin. *LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition.* COLM, 2024. — [arXiv:2307.13269](https://arxiv.org/abs/2307.13269)
+- **[SOTA]** Ostapenko, Su, Ponti, Charlin, Le Roux, Caccia, Sordoni. *Towards Modular LLMs by Building and Reusing a Library of LoRAs.* ICML, 2024. — [arXiv:2405.11157](https://arxiv.org/abs/2405.11157)
+- **[Method]** Matena, Raffel. *Merging Models with Fisher-Weighted Averaging.* NeurIPS, 2022. — [arXiv:2111.09832](https://arxiv.org/abs/2111.09832) — [DOI](https://doi.org/10.52202/068431-1287)
+- **[Method]** Jin, Ren, Preotiuc-Pietro, Cheng. *Dataless Knowledge Fusion by Merging Weights of Language Models (RegMean).* ICLR, 2023. — [arXiv:2212.09849](https://arxiv.org/abs/2212.09849)
+- **[Method]** Wang, Chen, Chen, Ma, Xu, Zhao, Qi, Zhang. *Orthogonal Subspace Learning for Language Model Continual Learning (O-LoRA).* Findings of EMNLP, 2023. — [arXiv:2310.14152](https://arxiv.org/abs/2310.14152) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.715)
+- **[Survey]** Yadav, Raffel, Muqeeth, Caccia, Liu, Chen, Bansal, Fajcik et al. *A Survey on Model MoErging: Recycling and Routing Among Specialized Experts for Collaborative Learning.* TMLR, 2024/2025. — [arXiv:2408.07057](https://arxiv.org/abs/2408.07057)
 
 ## 10. Worked Example
 

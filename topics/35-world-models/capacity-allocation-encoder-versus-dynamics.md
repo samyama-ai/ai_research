@@ -4,10 +4,11 @@ title: "Optimal Model Capacity Allocation Between Encoder and Dynamics"
 topic: 35-world-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Model Capacity Allocation Between Encoder and Dynamics
@@ -88,6 +89,8 @@ Assumptions, and where they fail:
 - **Decoder-free representation learning.** JEPA-family encoders (Meta FAIR) used as frozen front-ends with small trained dynamics heads — effectively $\rho \to 1$ in pretraining, $\rho \to 0$ in adaptation *(frontier — verify)*.
 - **Tokenizer-capacity studies in video generation.** Growing evidence that tokenizer quality bounds downstream dynamics quality; the transfer of this to control is unpublished *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hafner et al. (2025) on *Mastering diverse control tasks through world models* ([DOI](https://doi.org/10.1038/s41586-025-08744-2)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** DreamerV3 on Atari-100k (26 games) plus 10 DMC tasks, three iso-FLOP budgets: 25M, 100M, 400M total parameters. At each budget, five splits $\rho \in \{0.15, 0.3, 0.5, 0.7, 0.85\}$ with latent width $\dim(z)$ held fixed at 1024 (vary depth/width only elsewhere), 5 seeds. 3 × 5 × 36 × 5 = 2,700 runs; at roughly 8 GPU-hours per Atari-100k run this is ~20k A100-hours — comparable to one mid-size pretraining run.
@@ -100,21 +103,22 @@ Secondary readout: does $\arg\max_\rho$ move toward the encoder when Atari obser
 
 ## 9. Key References
 
-- **[Foundational]** Ha, Schmidhuber. *World Models.* NeurIPS 2018. — arXiv:1803.10122
+- **[Foundational]** Ha, Schmidhuber. *World Models.* NeurIPS 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
 - **[Foundational]** Ferns, Panangaden, Precup. *Metrics for Finite Markov Decision Processes.* UAI 2004.
-- **[Foundational]** Grimm, Barreto, Singh, Silver. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS 2020. — arXiv:2011.03506
-- **[Foundational]** Schrittwieser et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature, 2020. — arXiv:1911.08265
-- **[SOTA]** Hafner, Pasukonis, Ba, Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025. — arXiv:2301.04104
-- **[SOTA]** Hansen, Su, Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR 2024. — arXiv:2310.16828
-- **[SOTA]** Bruce et al. *Genie: Generative Interactive Environments.* ICML 2024. — arXiv:2402.15391
-- **[SOTA]** Alonso et al. *Diffusion for World Modeling: Visual Details Matter in Atari.* NeurIPS 2024. — arXiv:2405.12399
-- **[Method]** Micheli, Alonso, Fleuret. *Transformers are Sample-Efficient World Models.* ICLR 2023. — arXiv:2209.00588
-- **[Method]** Zhang, McAllister, Calandra, Gal, Levine. *Learning Invariant Representations for Reinforcement Learning without Reconstruction.* ICLR 2021. — arXiv:2006.10742
-- **[Method]** Wang, Zhu, Torralba, Isola. *Denoised MDPs: Learning World Models Better Than the World Itself.* ICML 2022.
-- **[Scaling]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — arXiv:2203.15556
-- **[Scaling]** Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Evaluation]** Agarwal, Schwarzer, Castro, Courville, Bellemare. *Deep Reinforcement Learning at the Edge of the Statistical Precipice.* NeurIPS 2021. — arXiv:2108.13264
+- **[Foundational]** Grimm, Barreto, Singh, Silver. *The Value Equivalence Principle for Model-Based Reinforcement Learning.* NeurIPS 2020. — [arXiv:2011.03506](https://arxiv.org/abs/2011.03506)
+- **[Foundational]** Schrittwieser et al. *Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model.* Nature, 2020. — [arXiv:1911.08265](https://arxiv.org/abs/1911.08265) — [DOI](https://doi.org/10.1038/s41586-020-03051-4)
+- **[SOTA]** Hafner, Pasukonis, Ba, Lillicrap. *Mastering Diverse Control Tasks through World Models.* Nature, 2025. — [arXiv:2301.04104](https://arxiv.org/abs/2301.04104)
+- **[SOTA]** Hansen, Su, Wang. *TD-MPC2: Scalable, Robust World Models for Continuous Control.* ICLR 2024. — [arXiv:2310.16828](https://arxiv.org/abs/2310.16828)
+- **[SOTA]** Bruce et al. *Genie: Generative Interactive Environments.* ICML 2024. — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
+- **[SOTA]** Alonso et al. *Diffusion for World Modeling: Visual Details Matter in Atari.* NeurIPS 2024. — [arXiv:2405.12399](https://arxiv.org/abs/2405.12399)
+- **[Method]** Micheli, Alonso, Fleuret. *Transformers are Sample-Efficient World Models.* ICLR 2023. — [arXiv:2209.00588](https://arxiv.org/abs/2209.00588)
+- **[Method]** Zhang, McAllister, Calandra, Gal, Levine. *Learning Invariant Representations for Reinforcement Learning without Reconstruction.* ICLR 2021. — [arXiv:2006.10742](https://arxiv.org/abs/2006.10742)
+- **[Method]** Wang, Zhu, Torralba, Isola. *Denoised MDPs: Learning World Models Better Than the World Itself.* ICML 2022 — [arXiv:2206.15477](https://arxiv.org/abs/2206.15477)
+- **[Scaling]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[Scaling]** Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Evaluation]** Agarwal, Schwarzer, Castro, Courville, Bellemare. *Deep Reinforcement Learning at the Edge of the Statistical Precipice.* NeurIPS 2021. — [arXiv:2108.13264](https://arxiv.org/abs/2108.13264)
 - **[Related]** Bardes et al. *Revisiting Feature Prediction for Learning Visual Representations from Video (V-JEPA).* 2024.
+- **[SOTA]** Danijar Hafner, Jurgis Pašukonis, et al.. *Mastering diverse control tasks through world models.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
 
 ## 10. Worked Example
 

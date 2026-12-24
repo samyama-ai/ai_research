@@ -4,10 +4,11 @@ title: "Sample Complexity of Learning from Model-Generated Labels"
 topic: 30-synthetic-data
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample Complexity of Learning from Model-Generated Labels
@@ -107,20 +108,20 @@ Total ≈ 45 fine-tuning runs at ~1 GPU-day each — under $10^4$ USD.
 
 ## 9. Key References
 
-- **[Foundational]** D. Angluin, P. Laird. *Learning from Noisy Examples.* Machine Learning, 1988.
+- **[Foundational]** D. Angluin, P. Laird. *Learning from Noisy Examples.* Machine Learning, 1988 — [DOI](https://doi.org/10.1007/bf00116829)
 - **[Foundational]** N. Natarajan, I. Dhillon, P. Ravikumar, A. Tewari. *Learning with Noisy Labels.* NeurIPS, 2013.
-- **[Foundational]** G. Hinton, O. Vinyals, J. Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Theory]** H. Mobahi, M. Farajtabar, P. Bartlett. *Self-Distillation Amplifies Regularization in Hilbert Space.* NeurIPS, 2020.
-- **[SOTA, theory]** H. Lang, D. Sontag, A. Vijayaraghavan. *Theoretical Analysis of Weak-to-Strong Generalization.* NeurIPS, 2024.
-- **[SOTA, theory]** M. Charikar, C. Pabbaraju, K. Shiragur. *Quantifying the Gain in Weak-to-Strong Generalization.* NeurIPS, 2024.
-- **[SOTA, empirical]** C. Burns et al. *Weak-to-Strong Generalization: Eliciting Strong Capabilities with Weak Supervision.* ICML, 2024. — arXiv:2312.09390
-- **[Negative result]** S. Gudibande, E. Wallace, C. Snell, X. Geng, H. Liu, P. Abbeel, S. Levine, D. Song. *The False Promise of Imitating Proprietary LLMs.* ICLR, 2024.
-- **[Empirical]** S. Stanton, P. Izmailov, P. Kirichenko, A. Alemi, A. G. Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021.
-- **[Collapse]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024. (earlier: *The Curse of Recursion*, arXiv:2305.17493)
-- **[Collapse]** M. Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024.
-- **[Scaling]** E. Dohmatob, Y. Feng, P. Yang, F. Charton, J. Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024.
-- **[Pipeline]** Y. Wang et al. *Self-Instruct: Aligning Language Models with Self-Generated Instructions.* ACL, 2023. — arXiv:2212.10560
-- **[Weak supervision]** A. Ratner, S. Bach, H. Ehrenberg, J. Fries, S. Wu, C. Ré. *Snorkel: Rapid Training Data Creation with Weak Supervision.* VLDB, 2017.
+- **[Foundational]** G. Hinton, O. Vinyals, J. Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Theory]** H. Mobahi, M. Farajtabar, P. Bartlett. *Self-Distillation Amplifies Regularization in Hilbert Space.* NeurIPS, 2020 — [arXiv:2002.05715](https://arxiv.org/abs/2002.05715)
+- **[SOTA, theory]** H. Lang, D. Sontag, A. Vijayaraghavan. *Theoretical Analysis of Weak-to-Strong Generalization.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-1486)
+- **[SOTA, theory]** M. Charikar, C. Pabbaraju, K. Shiragur. *Quantifying the Gain in Weak-to-Strong Generalization.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-4017)
+- **[SOTA, empirical]** C. Burns et al. *Weak-to-Strong Generalization: Eliciting Strong Capabilities with Weak Supervision.* ICML, 2024. — [arXiv:2312.09390](https://arxiv.org/abs/2312.09390)
+- **[Negative result]** S. Gudibande, E. Wallace, C. Snell, X. Geng, H. Liu, P. Abbeel, S. Levine, D. Song. *The False Promise of Imitating Proprietary LLMs.* ICLR, 2024 — [arXiv:2305.15717](https://arxiv.org/abs/2305.15717)
+- **[Empirical]** S. Stanton, P. Izmailov, P. Kirichenko, A. Alemi, A. G. Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021 — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Collapse]** I. Shumailov, Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, Y. Gal. *AI models collapse when trained on recursively generated data.* Nature, 2024. (earlier: *The Curse of Recursion*, [arXiv:2305.17493](https://arxiv.org/abs/2305.17493))
+- **[Collapse]** M. Gerstgrasser et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024 — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[Scaling]** E. Dohmatob, Y. Feng, P. Yang, F. Charton, J. Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024 — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[Pipeline]** Y. Wang et al. *Self-Instruct: Aligning Language Models with Self-Generated Instructions.* ACL, 2023. — [arXiv:2212.10560](https://arxiv.org/abs/2212.10560)
+- **[Weak supervision]** A. Ratner, S. Bach, H. Ehrenberg, J. Fries, S. Wu, C. Ré. *Snorkel: Rapid Training Data Creation with Weak Supervision.* VLDB, 2017 — [DOI](https://doi.org/10.1007/s00778-019-00552-1)
 
 ## 10. Worked Example
 

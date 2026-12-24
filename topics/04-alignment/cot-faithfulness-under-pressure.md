@@ -4,10 +4,11 @@ title: "Chain-of-Thought Faithfulness Under Optimization Pressure"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chain-of-Thought Faithfulness Under Optimization Pressure
@@ -87,6 +88,8 @@ Ground truth is absent in the strong sense: for a natural task there is no refer
 - **Academic (MATS-affiliated, Arcuschin et al. line)** — unprompted unfaithfulness taxonomies, restoration errors.
 - *(frontier — verify)* Latent-reasoning architectures (recurrent-depth, continuous thought) are advancing capability while removing the token channel entirely; if they win on capability, the faithfulness question is moot because the object disappears.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)); and U et al. (2024) on *Foundational Challenges in Assuring Alignment and Safety of Large Language Models* ([DOI](https://doi.org/10.3929/ethz-b-000706962)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does monitorability degrade smoothly in $\lambda$, or collapse past a threshold?
@@ -98,15 +101,17 @@ Ground truth is absent in the strong sense: for a natural task there is no refer
 
 ## 9. Key References
 
-- **[Foundational]** Jacovi, A., Goldberg, Y. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020.
-- **[Foundational]** Turpin, M., Michael, J., Perez, E., Bowman, S. R. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — arXiv:2305.04388
-- **[Foundational]** Lanham, T. et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — arXiv:2307.13702
-- **[SOTA]** Baker, B., Huizinga, J., Gao, L., Dou, Z., Guan, M. Y., Madry, A., Zaremba, W., Pachocki, J., Farhi, D. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — arXiv:2503.11926
-- **[SOTA]** Chen, Y. et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — arXiv:2505.05410
-- **[SOTA]** Pfau, J., Merrill, W., Bowman, S. R. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — arXiv:2404.15758
-- **[Survey]** Korbak, T. et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* Position paper, 2025. — arXiv:2507.11473
-- **[Related]** Radhakrishnan, A. et al. *Question Decomposition Improves the Faithfulness of Model-Generated Reasoning.* Anthropic, 2023. — arXiv:2307.11768
-- **[Related]** Arcuschin, I. et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025. — arXiv:2503.08679
+- **[Foundational]** Jacovi, A., Goldberg, Y. *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* ACL, 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.386)
+- **[Foundational]** Turpin, M., Michael, J., Perez, E., Bowman, S. R. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* NeurIPS, 2023. — [arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — [DOI](https://doi.org/10.52202/075280-3275)
+- **[Foundational]** Lanham, T. et al. *Measuring Faithfulness in Chain-of-Thought Reasoning.* Anthropic technical report, 2023. — [arXiv:2307.13702](https://arxiv.org/abs/2307.13702)
+- **[SOTA]** Baker, B., Huizinga, J., Gao, L., Dou, Z., Guan, M. Y., Madry, A., Zaremba, W., Pachocki, J., Farhi, D. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* OpenAI, 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
+- **[SOTA]** Chen, Y. et al. *Reasoning Models Don't Always Say What They Think.* Anthropic, 2025. — [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+- **[SOTA]** Pfau, J., Merrill, W., Bowman, S. R. *Let's Think Dot by Dot: Hidden Computation in Transformer Language Models.* COLM, 2024. — [arXiv:2404.15758](https://arxiv.org/abs/2404.15758)
+- **[Survey]** Korbak, T. et al. *Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.* Position paper, 2025. — [arXiv:2507.11473](https://arxiv.org/abs/2507.11473)
+- **[Related]** Radhakrishnan, A. et al. *Question Decomposition Improves the Faithfulness of Model-Generated Reasoning.* Anthropic, 2023. — [arXiv:2307.11768](https://arxiv.org/abs/2307.11768)
+- **[Related]** Arcuschin, I. et al. *Chain-of-Thought Reasoning In The Wild Is Not Always Faithful.* 2025. — [arXiv:2503.08679](https://arxiv.org/abs/2503.08679)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
+- **[SOTA]** Anwar U, Abulhair Saparov, et al.. *Foundational Challenges in Assuring Alignment and Safety of Large Language Models.* 2024. — [DOI](https://doi.org/10.3929/ethz-b-000706962)
 
 ## 10. Worked Example
 

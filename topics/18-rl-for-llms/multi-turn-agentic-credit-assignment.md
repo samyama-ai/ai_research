@@ -4,10 +4,11 @@ title: "Multi-Turn Agentic Credit Assignment"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multi-Turn Agentic Credit Assignment
@@ -93,6 +94,8 @@ Secondary: the terminal reward often does not measure the named quantity. A test
 - **Agentic RL environments at scale**: Search-R1 (UIUC), RAGEN, SWE-Gym-style trainable software environments, and internal frontier-lab agentic RL stacks whose credit-assignment details are undisclosed *(frontier — verify)*.
 - **Rubric and LLM-judge step rewards** for non-verifiable domains — widely deployed, but judge bias as a function of trajectory length is largely unmeasured *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Lambert et al. (2025) on *Tulu 3: Pushing Frontiers in Open Language Model Post-Training* ([DOI](https://doi.org/10.52202/087201-0007)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does per-turn credit assignment beat uniform broadcast at long horizon, at matched rollout compute?
@@ -111,22 +114,24 @@ Secondary: the terminal reward often does not measure the named quantity. A test
 
 ## 9. Key References
 
-- **[Foundational]** Sutton, Precup & Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999.
-- **[Foundational]** Arjona-Medina, Gillhofer, Widrich, Unterthiner, Brandstetter & Hochreiter. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS, 2019. — arXiv:1806.07857
-- **[Foundational]** Harutyunyan, Dabney, Mesnard, Azar, Piot, Heess, van Hasselt, Wayne, Singh, Precup & Munos. *Hindsight Credit Assignment.* NeurIPS, 2019. — arXiv:1912.02503
-- **[Foundational]** Mesnard, Weber, Viola, Thakoor, Saade, Harutyunyan, Dabney, Stepleton, Heess, Guez, Moulines, Hutter, Buesing & Munos. *Counterfactual Credit Assignment in Model-Free Reinforcement Learning.* ICML, 2021. — arXiv:2011.09464
-- **[SOTA]** Shao, Wang, Zhu, Xu, Song, Bi, Zhang, Zhang, Li, Wu & Guo. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300 (GRPO)
-- **[SOTA]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever & Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Wang, Li, Shao, Xu, Dai, Li, Chen, Wu & Sui. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — arXiv:2312.08935
-- **[SOTA]** Kazemnejad, Aghajohari, Portelance, Sordoni, Reddy, Courville & Le Roux. *VinePPO: Unlocking RL Potential For LLM Reasoning Through Refined Credit Assignment.* 2024. — arXiv:2410.01679
-- **[SOTA]** Setlur, Nagpal, Fisch, Geng, Eisenstein, Agarwal, Agarwal, Berant & Kumar. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR, 2025. — arXiv:2410.08146
-- **[SOTA]** Zhou, Zanette, Pan, Levine & Kumar. *ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL.* ICML, 2024. — arXiv:2402.19446
-- **[SOTA]** Ahmadian, Cremer, Gallé, Fadaee, Kreutzer, Pietquin, Üstün & Hooker. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — arXiv:2402.14740
-- **[Benchmark]** Yao, Shinn, Razavi & Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — arXiv:2406.12045
-- **[Benchmark]** Jimenez, Yang, Wettig, Yao, Pei, Press & Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — arXiv:2310.06770
-- **[Benchmark]** Abdulhai, White, Snell, Sun, Hong, Zhai, Xu & Levine. *LMRL-Gym: Benchmarks for Multi-Turn Reinforcement Learning with Language Models.* 2023. — arXiv:2311.18232
-- **[Survey]** Pignatelli, Ferret, Geist, Mesnard, van Hasselt, Pietquin & Toni. *A Survey of Temporal Credit Assignment in Deep Reinforcement Learning.* TMLR, 2024. — arXiv:2312.01072
-- **[Context]** Uesato, Kushman, Kumar, Song, Siegel, Wang, Creswell, Irving & Higgins. *Solving math word problems with process- and outcome-based feedback.* 2022. — arXiv:2211.14275
+- **[Foundational]** Sutton, Precup & Singh. *Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning.* Artificial Intelligence 112(1–2), 1999 — [DOI](https://doi.org/10.1016/s0004-3702(99)00052-1)
+- **[Foundational]** Arjona-Medina, Gillhofer, Widrich, Unterthiner, Brandstetter & Hochreiter. *RUDDER: Return Decomposition for Delayed Rewards.* NeurIPS, 2019. — [arXiv:1806.07857](https://arxiv.org/abs/1806.07857)
+- **[Foundational]** Harutyunyan, Dabney, Mesnard, Azar, Piot, Heess, van Hasselt, Wayne, Singh, Precup & Munos. *Hindsight Credit Assignment.* NeurIPS, 2019. — [arXiv:1912.02503](https://arxiv.org/abs/1912.02503)
+- **[Foundational]** Mesnard, Weber, Viola, Thakoor, Saade, Harutyunyan, Dabney, Stepleton, Heess, Guez, Moulines, Hutter, Buesing & Munos. *Counterfactual Credit Assignment in Model-Free Reinforcement Learning.* ICML, 2021. — [arXiv:2011.09464](https://arxiv.org/abs/2011.09464)
+- **[SOTA]** Shao, Wang, Zhu, Xu, Song, Bi, Zhang, Zhang, Li, Wu & Guo. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) (GRPO)
+- **[SOTA]** Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever & Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Wang, Li, Shao, Xu, Dai, Li, Chen, Wu & Sui. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[SOTA]** Kazemnejad, Aghajohari, Portelance, Sordoni, Reddy, Courville & Le Roux. *VinePPO: Unlocking RL Potential For LLM Reasoning Through Refined Credit Assignment.* 2024. — [arXiv:2410.01679](https://arxiv.org/abs/2410.01679)
+- **[SOTA]** Setlur, Nagpal, Fisch, Geng, Eisenstein, Agarwal, Agarwal, Berant & Kumar. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR, 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[SOTA]** Zhou, Zanette, Pan, Levine & Kumar. *ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL.* ICML, 2024. — [arXiv:2402.19446](https://arxiv.org/abs/2402.19446)
+- **[SOTA]** Ahmadian, Cremer, Gallé, Fadaee, Kreutzer, Pietquin, Üstün & Hooker. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL, 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740)
+- **[Benchmark]** Yao, Shinn, Razavi & Narasimhan. *$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* 2024. — [arXiv:2406.12045](https://arxiv.org/abs/2406.12045)
+- **[Benchmark]** Jimenez, Yang, Wettig, Yao, Pei, Press & Narasimhan. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* ICLR, 2024. — [arXiv:2310.06770](https://arxiv.org/abs/2310.06770)
+- **[Benchmark]** Abdulhai, White, Snell, Sun, Hong, Zhai, Xu & Levine. *LMRL-Gym: Benchmarks for Multi-Turn Reinforcement Learning with Language Models.* 2023. — [arXiv:2311.18232](https://arxiv.org/abs/2311.18232)
+- **[Survey]** Pignatelli, Ferret, Geist, Mesnard, van Hasselt, Pietquin & Toni. *A Survey of Temporal Credit Assignment in Deep Reinforcement Learning.* TMLR, 2024. — [arXiv:2312.01072](https://arxiv.org/abs/2312.01072)
+- **[Context]** Uesato, Kushman, Kumar, Song, Siegel, Wang, Creswell, Irving & Higgins. *Solving math word problems with process- and outcome-based feedback.* 2022. — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Nathan O. Lambert, Jacob Morrison, et al.. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training.* 2025. — [DOI](https://doi.org/10.52202/087201-0007)
 
 ## 10. Worked Example
 

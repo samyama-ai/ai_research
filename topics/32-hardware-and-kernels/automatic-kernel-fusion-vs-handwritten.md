@@ -4,10 +4,11 @@ title: "Automatic Kernel Fusion Decisions Beating Hand-Written Kernels"
 topic: 32-hardware-and-kernels
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automatic Kernel Fusion Decisions Beating Hand-Written Kernels
@@ -103,6 +104,8 @@ with the claim "solved" iff $g \le 1$ at 95% bootstrap confidence over the workl
 - **Hand-written frontier keeps moving.** ThunderKittens (Stanford Hazy Research) and CUTLASS 3.x/CuTe make expert kernels cheaper to write, raising the bar the compiler must clear.
 - **Tile-level abstractions on the hardware side** (TMA, tile-based tensor memory on Blackwell) shift where the fusion boundary sits.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Warner et al. (2025) on *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.127)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does automatic fusion beat hand-written kernels on workloads the compiler authors did not pick?
@@ -122,17 +125,19 @@ with the claim "solved" iff $g \le 1$ at 95% bootstrap confidence over the workl
 ## 9. Key References
 
 - **[Foundational]** Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Durand, Saman Amarasinghe. *Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines.* PLDI, 2013.
-- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — arXiv:1802.04799
-- **[SOTA]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — arXiv:2006.06762
-- **[SOTA]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — arXiv:2205.14135
-- **[SOTA]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024.
-- **[SOTA]** Jason Ansel et al. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* ASPLOS, 2024.
-- **[SOTA]** Zhihao Jia, Oded Padon, James Thomas, Todd Warszawski, Matei Zaharia, Alex Aiken. *TASO: Optimizing Deep Learning Computation with Automatic Generation of Graph Substitutions.* SOSP, 2019.
-- **[SOTA]** Mengdi Wu, Xinhao Cheng, Shengyu Liu, Chunan Shi, Jianan Ji, Zhihao Jia et al. *Mirage: A Multi-Level Superoptimizer for Tensor Programs.* Carnegie Mellon University, 2024–2025.
-- **[Benchmark]** Anne Ouyang, Simon Guo, Simran Arora, Alex L. Zhang, William Hu, Christopher Ré, Azalia Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* Stanford University, 2025.
+- **[Foundational]** Tianqi Chen et al. *TVM: An Automated End-to-End Optimizing Compiler for Deep Learning.* OSDI, 2018. — [arXiv:1802.04799](https://arxiv.org/abs/1802.04799)
+- **[SOTA]** Lianmin Zheng et al. *Ansor: Generating High-Performance Tensor Programs for Deep Learning.* OSDI, 2020. — [arXiv:2006.06762](https://arxiv.org/abs/2006.06762)
+- **[SOTA]** Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness.* NeurIPS, 2022. — [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) — [DOI](https://doi.org/10.52202/068431-1189)
+- **[SOTA]** Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao. *FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-Precision.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2193)
+- **[SOTA]** Jason Ansel et al. *PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation.* ASPLOS, 2024 — [DOI](https://doi.org/10.1145/3620665.3640366)
+- **[SOTA]** Zhihao Jia, Oded Padon, James Thomas, Todd Warszawski, Matei Zaharia, Alex Aiken. *TASO: Optimizing Deep Learning Computation with Automatic Generation of Graph Substitutions.* SOSP, 2019 — [DOI](https://doi.org/10.1145/3341301.3359630)
+- **[SOTA]** Mengdi Wu, Xinhao Cheng, Shengyu Liu, Chunan Shi, Jianan Ji, Zhihao Jia et al. *Mirage: A Multi-Level Superoptimizer for Tensor Programs.* Carnegie Mellon University, 2024–2025 — [arXiv:2405.05751](https://arxiv.org/abs/2405.05751)
+- **[Benchmark]** Anne Ouyang, Simon Guo, Simran Arora, Alex L. Zhang, William Hu, Christopher Ré, Azalia Mirhoseini. *KernelBench: Can LLMs Write Efficient GPU Kernels?* Stanford University, 2025 — [arXiv:2502.10517](https://arxiv.org/abs/2502.10517)
 - **[Dataset]** Lianmin Zheng, Ruochen Liu, Junru Shao, Tianqi Chen, Joseph E. Gonzalez, Ion Stoica, Ameer Haj-Ali. *TenSet: A Large-scale Program Performance Dataset for Learned Tensor Compilers.* NeurIPS Datasets and Benchmarks, 2021.
-- **[Survey]** Mingzhen Li et al. *The Deep Learning Compiler: A Comprehensive Survey.* IEEE TPDS, 2021.
-- **[Related]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL @ PLDI, 2019.
+- **[Survey]** Mingzhen Li et al. *The Deep Learning Compiler: A Comprehensive Survey.* IEEE TPDS, 2021 — [DOI](https://doi.org/10.1109/tpds.2020.3030548)
+- **[Related]** Philippe Tillet, H. T. Kung, David Cox. *Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations.* MAPL @ PLDI, 2019 — [DOI](https://doi.org/10.1145/3315508.3329973)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Benjamin C. Warner, Antoine Chaffin, et al.. *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.127)
 
 ## 10. Worked Example
 

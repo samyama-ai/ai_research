@@ -4,10 +4,11 @@ title: "Vocabulary Curse for Low-Resource Languages"
 topic: 01-tokenization
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Vocabulary Curse for Low-Resource Languages
@@ -89,6 +90,8 @@ and adding tokens for a language with small $p_\ell$ manufactures under-trained 
 - **Massively multilingual coverage**: Glot500 (Imani et al., ACL 2023) at 500+ languages; MaLA / Masakhane / AI4Bharat lines pushing coverage and evaluation.
 - **Vocabulary-aware scaling laws** extending Tao et al. to multilingual mixtures *(frontier — verify; no published multilingual law as of this writing)*.
 
+- **Additive token-cost decomposition (CODS 2026):** Mandarapu and Kunkunuru ([arXiv:2609.00378](https://arxiv.org/abs/2609.00378)) decompose cross-script BPE fertility penalties into removable pre-tokenization regex slack (grapheme-splitting combining marks), byte-encoding tax, and an irreducible information-theoretic floor.
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed total FLOPs, does over-allocating vocabulary to a low-resource language beyond its corpus share reduce its byte-normalized loss, and where does the benefit turn negative?
@@ -103,23 +106,24 @@ and adding tokens for a language with small $p_\ell$ manufactures under-trained 
 
 ## 9. Key References
 
-- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — arXiv:1508.07909
-- **[Foundational]** Kudo, Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP (demo), 2018. — arXiv:1808.06226
-- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020. — arXiv:1911.02116
-- **[SOTA]** Liang, Bhosale, Kong, Lewis, Fan, et al. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP, 2023. — arXiv:2301.10472
-- **[SOTA]** Tao, Liu, Wang, et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — arXiv:2407.13623
-- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — arXiv:2412.09871
-- **[Evidence]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — arXiv:2305.15425
-- **[Evidence]** Ahia, Kumar, Gonen, Kasai, Mortensen, Smith, Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — arXiv:2305.13707
-- **[Evidence]** Rust, Pfeiffer, Vulić, Ruder, Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — arXiv:2012.15613
-- **[Evidence]** Land, Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — arXiv:2405.05417
-- **[Method]** Chung, Garrette, Tan, Riesa. *Improving Multilingual Models with Language-Clustered Vocabularies.* EMNLP, 2020. — arXiv:2010.12777
-- **[Method]** Zheng, Dong, Huang, Wang, Chi, Wei, Wang, Ma, Zhou. *Allocating Large Vocabulary Capacity for Cross-lingual Language Model Pre-training.* EMNLP, 2021. — arXiv:2109.07306
-- **[Negative result]** Goldman, Caciularu, Eyal, Cao, Szpektor, Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL, 2024. — arXiv:2403.06265
-- **[Negative result]** Ali, Fromm, Kerkhof, et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024. — arXiv:2310.08754
-- **[Survey/Analysis]** Limisiewicz, Balhar, Mareček. *Tokenization Impacts Multilingual Language Modeling: Assessing Vocabulary Allocation and Overlap Across Languages.* Findings of ACL, 2023. — arXiv:2305.17179
-- **[Analysis]** Chang, Arnett, Tu, Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* ACL, 2024. — arXiv:2311.09205
-- **[Data quality]** Kreutzer, Caswell, Wang, et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL, 2022. — arXiv:2103.12028
+- **[Foundational]** Sennrich, Haddow, Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL, 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Kudo, Richardson. *SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing.* EMNLP (demo), 2018. — [arXiv:1808.06226](https://arxiv.org/abs/1808.06226) — [DOI](https://doi.org/10.18653/v1/d18-2012)
+- **[Foundational]** Conneau, Khandelwal, Goyal, Chaudhary, Wenzek, Guzmán, Grave, Ott, Zettlemoyer, Stoyanov. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[SOTA]** Liang, Bhosale, Kong, Lewis, Fan, et al. *XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models.* EMNLP, 2023. — [arXiv:2301.10472](https://arxiv.org/abs/2301.10472) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.813)
+- **[SOTA]** Tao, Liu, Wang, et al. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS, 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[SOTA]** Pagnoni, Pasunuru, Rodriguez, et al. *Byte Latent Transformer: Patches Scale Better Than Tokens.* 2024. — [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.453)
+- **[Evidence]** Petrov, La Malfa, Torr, Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS, 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Evidence]** Ahia, Kumar, Gonen, Kasai, Mortensen, Smith, Tsvetkov. *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP, 2023. — [arXiv:2305.13707](https://arxiv.org/abs/2305.13707) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.614)
+- **[Evidence]** Rust, Pfeiffer, Vulić, Ruder, Gurevych. *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL, 2021. — [arXiv:2012.15613](https://arxiv.org/abs/2012.15613) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.243)
+- **[Evidence]** Land, Bartolo. *Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models.* EMNLP, 2024. — [arXiv:2405.05417](https://arxiv.org/abs/2405.05417) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.649)
+- **[Method]** Chung, Garrette, Tan, Riesa. *Improving Multilingual Models with Language-Clustered Vocabularies.* EMNLP, 2020. — [arXiv:2010.12777](https://arxiv.org/abs/2010.12777) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.367)
+- **[Method]** Zheng, Dong, Huang, Wang, Chi, Wei, Wang, Ma, Zhou. *Allocating Large Vocabulary Capacity for Cross-lingual Language Model Pre-training.* EMNLP, 2021. — [arXiv:2109.07306](https://arxiv.org/abs/2109.07306) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.257)
+- **[Negative result]** Goldman, Caciularu, Eyal, Cao, Szpektor, Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL, 2024. — [arXiv:2403.06265](https://arxiv.org/abs/2403.06265) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- **[Negative result]** Ali, Fromm, Kerkhof, et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL, 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[Survey/Analysis]** Limisiewicz, Balhar, Mareček. *Tokenization Impacts Multilingual Language Modeling: Assessing Vocabulary Allocation and Overlap Across Languages.* Findings of ACL, 2023. — [arXiv:2305.17179](https://arxiv.org/abs/2305.17179) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.350)
+- **[Analysis]** Chang, Arnett, Tu, Bergen. *When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages.* ACL, 2024. — [arXiv:2311.09205](https://arxiv.org/abs/2311.09205) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.236)
+- **[Data quality]** Kreutzer, Caswell, Wang, et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL, 2022. — [arXiv:2103.12028](https://arxiv.org/abs/2103.12028) — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[Recent]** Mandarapu, M., Kunkunuru, S. *Removable and Irreducible: A Token-Cost Ledger for the Multilingual Tokenization Tax.* CODS Main Track, 2026. — [arXiv:2609.00378](https://arxiv.org/abs/2609.00378)
 
 ## 10. Worked Example
 

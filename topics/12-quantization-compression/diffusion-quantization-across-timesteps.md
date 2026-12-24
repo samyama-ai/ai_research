@@ -4,10 +4,11 @@ title: "Diffusion Model Quantization Across Denoising Steps"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Diffusion Model Quantization Across Denoising Steps
@@ -113,20 +114,20 @@ A null result is informative: it would say per-step *bit-width* is a red herring
 
 ## 9. Key References
 
-- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Song, Meng, Ermon. *Denoising Diffusion Implicit Models.* ICLR, 2021. — arXiv:2010.02502
-- **[Foundational]** Rombach, Blattmann, Lorenz, Esser, Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR, 2022. — arXiv:2112.10752
-- **[Foundational]** Nagel, Amjad, van Baalen, Louizos, Blankevoort. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML, 2020. — arXiv:2004.10568
-- **[Foundational]** Li, Gong, Tan, Yang, Hu, Zhang, Yu, Wang, Gu. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction.* ICLR, 2021. — arXiv:2102.05426
-- **[SOTA]** Shang, Yuan, Xie, Wu, Yan. *Post-training Quantization on Diffusion Models.* CVPR, 2023. — arXiv:2211.15736
-- **[SOTA]** Li, Liu, Du, Zhang, Zhang, Keutzer, Dong, Gholami. *Q-Diffusion: Quantizing Diffusion Models.* ICCV, 2023. — arXiv:2302.04304
-- **[SOTA]** He, Liu, Qian, Wang, Hu, Cai, Wang, Ma. *PTQD: Accurate Post-Training Quantization for Diffusion Models.* NeurIPS, 2023. — arXiv:2305.10657
-- **[SOTA]** So, Lee, Park, Kim, Chang, Kim. *Temporal Dynamic Quantization for Diffusion Models.* NeurIPS, 2023. — arXiv:2306.02316
-- **[SOTA]** Huang, Gong, Liu, Chen, Fu, Zhang, Yu, Doermann, Liu. *TFMQ-DM: Temporal Feature Maintenance Quantization for Diffusion Models.* CVPR, 2024. — arXiv:2311.16503
-- **[SOTA]** Zhao, Xu, Zhu, Ning, Wang, Dai, Yang, Wang. *MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed-Precision Quantization.* ECCV, 2024. — arXiv:2405.17873
-- **[SOTA]** Li, Lin, Liu, Zhang, Cai, Chen, Han. *SVDQuant: Absorbing Outliers by Low-Rank Component for 4-Bit Diffusion Models.* ICLR, 2025. — arXiv:2411.05007
-- **[Theory]** Chen, Chewi, Li, Li, Salim, Zhang. *Sampling is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023. — arXiv:2209.11215
-- **[Survey]** Gholami, Kim, Dong, Yao, Mahoney, Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* Book chapter / arXiv, 2021. — arXiv:2103.13630
+- **[Foundational]** Ho, Jain, Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Song, Meng, Ermon. *Denoising Diffusion Implicit Models.* ICLR, 2021. — [arXiv:2010.02502](https://arxiv.org/abs/2010.02502)
+- **[Foundational]** Rombach, Blattmann, Lorenz, Esser, Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR, 2022. — [arXiv:2112.10752](https://arxiv.org/abs/2112.10752)
+- **[Foundational]** Nagel, Amjad, van Baalen, Louizos, Blankevoort. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML, 2020. — [arXiv:2004.10568](https://arxiv.org/abs/2004.10568)
+- **[Foundational]** Li, Gong, Tan, Yang, Hu, Zhang, Yu, Wang, Gu. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction.* ICLR, 2021. — [arXiv:2102.05426](https://arxiv.org/abs/2102.05426)
+- **[SOTA]** Shang, Yuan, Xie, Wu, Yan. *Post-training Quantization on Diffusion Models.* CVPR, 2023. — [arXiv:2211.15736](https://arxiv.org/abs/2211.15736) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00196)
+- **[SOTA]** Li, Liu, Du, Zhang, Zhang, Keutzer, Dong, Gholami. *Q-Diffusion: Quantizing Diffusion Models.* ICCV, 2023. — [arXiv:2302.04304](https://arxiv.org/abs/2302.04304) — [DOI](https://doi.org/10.1109/iccv51070.2023.01608)
+- **[SOTA]** He, Liu, Qian, Wang, Hu, Cai, Wang, Ma. *PTQD: Accurate Post-Training Quantization for Diffusion Models.* NeurIPS, 2023. — [arXiv:2305.10657](https://arxiv.org/abs/2305.10657)
+- **[SOTA]** So, Lee, Park, Kim, Chang, Kim. *Temporal Dynamic Quantization for Diffusion Models.* NeurIPS, 2023. — [arXiv:2306.02316](https://arxiv.org/abs/2306.02316) — [DOI](https://doi.org/10.52202/075280-2113)
+- **[SOTA]** Huang, Gong, Liu, Chen, Fu, Zhang, Yu, Doermann, Liu. *TFMQ-DM: Temporal Feature Maintenance Quantization for Diffusion Models.* CVPR, 2024. — [arXiv:2311.16503](https://arxiv.org/abs/2311.16503) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00703)
+- **[SOTA]** Zhao, Xu, Zhu, Ning, Wang, Dai, Yang, Wang. *MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed-Precision Quantization.* ECCV, 2024. — [arXiv:2405.17873](https://arxiv.org/abs/2405.17873) — [DOI](https://doi.org/10.1007/978-3-031-72630-9_17)
+- **[SOTA]** Li, Lin, Liu, Zhang, Cai, Chen, Han. *SVDQuant: Absorbing Outliers by Low-Rank Component for 4-Bit Diffusion Models.* ICLR, 2025. — [arXiv:2411.05007](https://arxiv.org/abs/2411.05007)
+- **[Theory]** Chen, Chewi, Li, Li, Salim, Zhang. *Sampling is as Easy as Learning the Score: Theory for Diffusion Models with Minimal Data Assumptions.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[Survey]** Gholami, Kim, Dong, Yao, Mahoney, Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* Book chapter / arXiv, 2021. — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
 
 ## 10. Worked Example
 

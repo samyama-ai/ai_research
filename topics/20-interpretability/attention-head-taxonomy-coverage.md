@@ -4,10 +4,11 @@ title: "Attention Head Function Taxonomy Coverage"
 topic: 20-interpretability
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Attention Head Function Taxonomy Coverage
@@ -98,6 +99,8 @@ A label counts only if $\rho_k(h) > \rho_{\min}$ (e.g. $0.5$).
 - Long-context head function: retrieval heads, and their relation to induction and to KV-cache compression — heads identified as retrieval heads are the ones that cannot be evicted *(frontier — verify)*.
 - Cross-model universality studies asking whether the same head classes appear in independently trained models of matched architecture *(frontier — verify)*; this is the strongest available proxy for whether the taxonomy carves nature at a joint.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Zhao et al. (2024) on *Explainability for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3639372)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** One open-weights model per size decade — Pythia-410M, Llama-3-8B, Llama-3-70B ($\approx 400$, $\approx 1{,}024$, $\approx 5{,}120$ heads).
@@ -111,18 +114,20 @@ A label counts only if $\rho_k(h) > \rho_{\min}$ (e.g. $0.5$).
 ## 9. Key References
 
 - **[Foundational]** Elhage, Nanda, Olsson, et al. *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread, Anthropic, 2021.
-- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — arXiv:2209.11895
-- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — arXiv:1905.09418
-- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[Foundational]** Clark, Khandelwal, Levy, Manning. *What Does BERT Look At? An Analysis of BERT's Attention.* BlackboxNLP @ ACL, 2019. — arXiv:1906.04341
-- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — arXiv:2211.00593
-- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — arXiv:2304.14997
-- **[SOTA]** Gould, Ong, Ogden, Conmy. *Successor Heads: Recurring, Interpretable Attention Heads in the Wild.* ICLR, 2024. — arXiv:2312.09230
-- **[SOTA]** McDougall, Conmy, Rushing, McGrath, Nanda. *Copy Suppression: Comprehensively Understanding an Attention Head.* 2023. — arXiv:2310.04625
-- **[SOTA]** Wu, Wang, Xiao, Chen, Yu, Han, Xiao. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — arXiv:2404.15574
-- **[SOTA]** Lieberum, Rahtz, Kramár, Shah, Mikulik, et al. *Does Circuit Analysis Interpretability Scale? Evidence from Multiple Choice Capabilities in Chinchilla.* 2023. — arXiv:2307.09458
-- **[Context]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022.
-- **[Survey]** Ferrando, Sarti, Bisazza, Costa-jussà. *A Primer on the Inner Workings of Transformer-based Language Models.* 2024. — arXiv:2405.00208
+- **[Foundational]** Olsson, Elhage, Nanda, et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, Anthropic, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[Foundational]** Voita, Talbot, Moiseev, Sennrich, Titov. *Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned.* ACL, 2019. — [arXiv:1905.09418](https://arxiv.org/abs/1905.09418) — [DOI](https://doi.org/10.18653/v1/p19-1580)
+- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[Foundational]** Clark, Khandelwal, Levy, Manning. *What Does BERT Look At? An Analysis of BERT's Attention.* BlackboxNLP @ ACL, 2019. — [arXiv:1906.04341](https://arxiv.org/abs/1906.04341) — [DOI](https://doi.org/10.18653/v1/w19-4828)
+- **[SOTA]** Wang, Variengien, Conmy, Shlegeris, Steinhardt. *Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small.* ICLR, 2023. — [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
+- **[SOTA]** Conmy, Mavor-Parker, Lynch, Heimersheim, Garriga-Alonso. *Towards Automated Circuit Discovery for Mechanistic Interpretability.* NeurIPS, 2023. — [arXiv:2304.14997](https://arxiv.org/abs/2304.14997) — [DOI](https://doi.org/10.52202/075280-0719)
+- **[SOTA]** Gould, Ong, Ogden, Conmy. *Successor Heads: Recurring, Interpretable Attention Heads in the Wild.* ICLR, 2024. — [arXiv:2312.09230](https://arxiv.org/abs/2312.09230)
+- **[SOTA]** McDougall, Conmy, Rushing, McGrath, Nanda. *Copy Suppression: Comprehensively Understanding an Attention Head.* 2023. — [arXiv:2310.04625](https://arxiv.org/abs/2310.04625)
+- **[SOTA]** Wu, Wang, Xiao, Chen, Yu, Han, Xiao. *Retrieval Head Mechanistically Explains Long-Context Factuality.* 2024. — [arXiv:2404.15574](https://arxiv.org/abs/2404.15574)
+- **[SOTA]** Lieberum, Rahtz, Kramár, Shah, Mikulik, et al. *Does Circuit Analysis Interpretability Scale? Evidence from Multiple Choice Capabilities in Chinchilla.* 2023. — [arXiv:2307.09458](https://arxiv.org/abs/2307.09458)
+- **[Context]** Elhage, Hume, Olsson, et al. *Toy Models of Superposition.* Transformer Circuits Thread, Anthropic, 2022 — [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
+- **[Survey]** Ferrando, Sarti, Bisazza, Costa-jussà. *A Primer on the Inner Workings of Transformer-based Language Models.* 2024. — [arXiv:2405.00208](https://arxiv.org/abs/2405.00208)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Haiyan Zhao, Hanjie Chen, et al.. *Explainability for Large Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3639372)
 
 ## 10. Worked Example
 

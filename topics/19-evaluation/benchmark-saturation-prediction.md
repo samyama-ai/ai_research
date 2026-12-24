@@ -4,10 +4,11 @@ title: "Benchmark Saturation Prediction"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benchmark Saturation Prediction
@@ -99,6 +100,8 @@ The specific obstruction is **non-identifiability at the ceiling combined with a
 - **Benchmark psychometrics** — item-response-theory treatments of benchmarks (Martínez-Plumed & Hernández-Orallo, IEEE Trans. Games, 2020) give the difficulty parameters a ceiling-aware forecaster would need. *(frontier — verify)* Several groups are reportedly fitting IRT to LLM leaderboards to derive per-item difficulty and thereby predict remaining headroom.
 - **Judge and protocol reliability** — work on LLM-as-judge variance, which sets a noise floor on $S(t)$ for generative benchmarks.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chang et al. (2024) on *A Survey on Evaluation of Large Language Models* ([DOI](https://doi.org/10.1145/3641289)).
+
 ## 8. Concrete Next Experiment
 
 **A preregistered saturation-forecasting bake-off.**
@@ -111,18 +114,19 @@ The specific obstruction is **non-identifiability at the ceiling combined with a
 
 ## 9. Key References
 
-- **[Foundational]** Wang, Pruksachatkun, Nangia, Singh, Michael, Hill, Levy, Bowman. *SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems.* NeurIPS, 2019. — arXiv:1905.00537
-- **[Foundational]** Hendrycks, Burns, Basart, Zou, Mazeika, Song, Steinhardt. *Measuring Massive Multitask Language Understanding.* ICLR, 2021. — arXiv:2009.03300
-- **[Foundational]** Kiela et al. *Dynabench: Rethinking Benchmarking in NLP.* NAACL, 2021. — arXiv:2104.14337
-- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — arXiv:2405.10938
-- **[SOTA]** Owen. *How predictable is language model benchmark performance?* Epoch AI, 2024. — arXiv:2401.04757
-- **[Analysis]** Ott, Barbosa-Silva, Blagec, Brauner, Samwald. *Mapping global dynamics of benchmark creation and saturation in artificial intelligence.* Nature Communications, 2022.
-- **[Analysis]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Analysis]** Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — arXiv:2405.00332
-- **[Analysis]** Dominguez-Olmedo, Dorner, Hardt. *Training on the Test Task Confounds Evaluation and Emergence.* 2024. — arXiv:2407.07890
-- **[Analysis]** Gema et al. *Are We Done with MMLU?* NAACL, 2025. — arXiv:2406.04127
-- **[Survey]** Raji, Bender, Paullada, Denton, Hanna. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2111.15366
+- **[Foundational]** Wang, Pruksachatkun, Nangia, Singh, Michael, Hill, Levy, Bowman. *SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems.* NeurIPS, 2019. — [arXiv:1905.00537](https://arxiv.org/abs/1905.00537)
+- **[Foundational]** Hendrycks, Burns, Basart, Zou, Mazeika, Song, Steinhardt. *Measuring Massive Multitask Language Understanding.* ICLR, 2021. — [arXiv:2009.03300](https://arxiv.org/abs/2009.03300)
+- **[Foundational]** Kiela et al. *Dynabench: Rethinking Benchmarking in NLP.* NAACL, 2021. — [arXiv:2104.14337](https://arxiv.org/abs/2104.14337) — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.324)
+- **[SOTA]** Ruan, Maddison, Hashimoto. *Observational Scaling Laws and the Predictability of Language Model Performance.* NeurIPS, 2024. — [arXiv:2405.10938](https://arxiv.org/abs/2405.10938)
+- **[SOTA]** Owen. *How predictable is language model benchmark performance?* Epoch AI, 2024. — [arXiv:2401.04757](https://arxiv.org/abs/2401.04757)
+- **[Analysis]** Ott, Barbosa-Silva, Blagec, Brauner, Samwald. *Mapping global dynamics of benchmark creation and saturation in artificial intelligence.* Nature Communications, 2022 — [DOI](https://doi.org/10.1038/s41467-022-34591-0)
+- **[Analysis]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Analysis]** Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[Analysis]** Dominguez-Olmedo, Dorner, Hardt. *Training on the Test Task Confounds Evaluation and Emergence.* 2024. — [arXiv:2407.07890](https://arxiv.org/abs/2407.07890)
+- **[Analysis]** Gema et al. *Are We Done with MMLU?* NAACL, 2025. — [arXiv:2406.04127](https://arxiv.org/abs/2406.04127)
+- **[Survey]** Raji, Bender, Paullada, Denton, Hanna. *AI and the Everything in the Whole Wide World Benchmark.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2111.15366](https://arxiv.org/abs/2111.15366)
 - **[Method]** Martínez-Plumed, Hernández-Orallo. *Dual Indicators to Analyze AI Benchmarks: Difficulty, Discrimination, Ability, and Generality.* IEEE Transactions on Games, 2020.
+- **[SOTA]** Yupeng Chang, Xu Wang, et al.. *A Survey on Evaluation of Large Language Models.* 2024. — [DOI](https://doi.org/10.1145/3641289)
 
 ## 10. Worked Example
 

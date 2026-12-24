@@ -4,10 +4,11 @@ title: "Performance-Optimizing Code Generation with Preserved Semantics"
 topic: 26-code-generation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Performance-Optimizing Code Generation with Preserved Semantics
@@ -110,6 +111,8 @@ The escape from both is a certificate rather than a test, and certificates are t
 - **Evolutionary LLM search with external evaluators** (AlphaEvolve, DeepMind 2025) — the architecture that sidesteps the problem by making the evaluator authoritative.
 - **Causal profiling** (Coz, SOSP 2015) as a target-selection signal, to stop agents optimizing code that does not affect end-to-end latency.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bean et al. (2025) on *Measuring what Matters: Construct Validity in Large Language Model Benchmarks* ([DOI](https://doi.org/10.52202/085713-0590)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** What is the escape rate $\varepsilon$ of LLM performance edits that pass their benchmark test suite?
@@ -124,20 +127,21 @@ The escape from both is a certificate rather than a test, and certificates are t
 
 ## 9. Key References
 
-- **[Foundational]** Henry Massalin. *Superoptimizer: A Look at the Smallest Program.* ASPLOS, 1987.
-- **[Foundational]** Eric Schkufza, Rahul Sharma, Alex Aiken. *Stochastic Superoptimization.* ASPLOS, 2013.
-- **[Foundational]** Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, Peter F. Sweeney. *Producing Wrong Data Without Doing Anything Obviously Wrong!* ASPLOS, 2009.
-- **[Foundational]** Andy Georges, Dries Buytaert, Lieven Eeckhout. *Statistically Rigorous Java Performance Evaluation.* OOPSLA, 2007.
-- **[Foundational]** Amir Pnueli, Michael Siegel, Eli Singerman. *Translation Validation.* TACAS, 1998.
-- **[SOTA]** Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr. *Alive2: Bounded Translation Validation for LLVM.* PLDI, 2021.
-- **[SOTA]** Alexander Shypula et al. *Learning Performance-Improving Code Edits.* ICLR, 2024. — arXiv:2302.07867
-- **[SOTA]** Daniel J. Mankowitz et al. *Faster Sorting Algorithms Discovered Using Deep Reinforcement Learning.* Nature 618, 2023.
-- **[SOTA]** Siddhant Waghjale, Vishruth Veerendranath, Zora Zhiruo Wang, Daniel Fried. *ECCO: Can We Improve Model-Generated Code Efficiency Without Sacrificing Functional Correctness?* EMNLP, 2024.
-- **[Benchmark]** Dong Huang et al. *EffiBench: Benchmarking the Efficiency of Automatically Generated Code.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Benchmark]** Mingzhe Du et al. *Mercury: A Code Efficiency Benchmark for Code Large Language Models.* NeurIPS Datasets & Benchmarks, 2024.
-- **[Tooling]** Charlie Curtsinger, Emery D. Berger. *Coz: Finding Code That Counts with Causal Profiling.* SOSP, 2015.
-- **[Tooling]** Raimondas Sasnauskas et al. *Souper: A Synthesizing Superoptimizer.* 2017. — arXiv:1711.04422
-- **[Context]** Xuezhi Yang, Yang Chen, Eric Eide, John Regehr. *Finding and Understanding Bugs in C Compilers.* PLDI, 2011.
+- **[Foundational]** Henry Massalin. *Superoptimizer: A Look at the Smallest Program.* ASPLOS, 1987 — [DOI](https://doi.org/10.1145/36205.36194)
+- **[Foundational]** Eric Schkufza, Rahul Sharma, Alex Aiken. *Stochastic Superoptimization.* ASPLOS, 2013 — [DOI](https://doi.org/10.1145/2451116.2451150)
+- **[Foundational]** Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, Peter F. Sweeney. *Producing Wrong Data Without Doing Anything Obviously Wrong!* ASPLOS, 2009 — [DOI](https://doi.org/10.1145/1508244.1508275)
+- **[Foundational]** Andy Georges, Dries Buytaert, Lieven Eeckhout. *Statistically Rigorous Java Performance Evaluation.* OOPSLA, 2007 — [DOI](https://doi.org/10.1145/1297027.1297033)
+- **[Foundational]** Amir Pnueli, Michael Siegel, Eli Singerman. *Translation Validation.* TACAS, 1998 — [DOI](https://doi.org/10.1007/bfb0054170)
+- **[SOTA]** Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr. *Alive2: Bounded Translation Validation for LLVM.* PLDI, 2021 — [DOI](https://doi.org/10.1145/3453483.3454030)
+- **[SOTA]** Alexander Shypula et al. *Learning Performance-Improving Code Edits.* ICLR, 2024. — [arXiv:2302.07867](https://arxiv.org/abs/2302.07867)
+- **[SOTA]** Daniel J. Mankowitz et al. *Faster Sorting Algorithms Discovered Using Deep Reinforcement Learning.* Nature 618, 2023 — [DOI](https://doi.org/10.1038/s41586-023-06004-9)
+- **[SOTA]** Siddhant Waghjale, Vishruth Veerendranath, Zora Zhiruo Wang, Daniel Fried. *ECCO: Can We Improve Model-Generated Code Efficiency Without Sacrificing Functional Correctness?* EMNLP, 2024 — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.859)
+- **[Benchmark]** Dong Huang et al. *EffiBench: Benchmarking the Efficiency of Automatically Generated Code.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-0367)
+- **[Benchmark]** Mingzhe Du et al. *Mercury: A Code Efficiency Benchmark for Code Large Language Models.* NeurIPS Datasets & Benchmarks, 2024 — [DOI](https://doi.org/10.52202/079017-0529)
+- **[Tooling]** Charlie Curtsinger, Emery D. Berger. *Coz: Finding Code That Counts with Causal Profiling.* SOSP, 2015 — [arXiv:1608.03676](https://arxiv.org/abs/1608.03676)
+- **[Tooling]** Raimondas Sasnauskas et al. *Souper: A Synthesizing Superoptimizer.* 2017. — [arXiv:1711.04422](https://arxiv.org/abs/1711.04422)
+- **[Context]** Xuezhi Yang, Yang Chen, Eric Eide, John Regehr. *Finding and Understanding Bugs in C Compilers.* PLDI, 2011 — [DOI](https://doi.org/10.1145/1993498.1993532)
+- **[SOTA]** Andrew M. Bean, Ryan Othniel Kearns, et al.. *Measuring what Matters: Construct Validity in Large Language Model Benchmarks.* 2025. — [DOI](https://doi.org/10.52202/085713-0590)
 
 ## 10. Worked Example
 

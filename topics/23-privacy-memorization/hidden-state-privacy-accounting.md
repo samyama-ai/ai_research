@@ -4,10 +4,11 @@ title: "Hidden State Privacy Accounting for Convex and Nonconvex Training"
 topic: 23-privacy-memorization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hidden State Privacy Accounting for Convex and Nonconvex Training
@@ -93,6 +94,8 @@ Second obstruction: even where theory applies, the constants are inert. Saturati
 - **Hidden-state auditing.** Cebere, Bellet, Papernot (Inria / Toronto); Annamalai, Balle, Hayes, De Cristofaro (UCL / Google DeepMind / UC Riverside). Direction: stronger canaries under final-model-only access, and auditing the shuffling gap.
 - **Implementation-faithful accounting.** Making the reported $\varepsilon$ match the sampler actually used. This is the direction with the clearest near-term payoff, because it currently produces *violations*, not amplification.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chien et al. (2024) on *Langevin Unlearning: A New Perspective of Noisy Gradient Descent for Machine Unlearning* ([DOI](https://doi.org/10.52202/079017-2530)); and Chua et al. (2024) on *Scalable DP-SGD: Shuffling vs. Poisson Subsampling* ([DOI](https://doi.org/10.52202/079017-2238)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does hidden-state amplification survive at a scale and architecture people actually use, or does it vanish with nonconvexity?
@@ -108,16 +111,18 @@ Second obstruction: even where theory applies, the constants are inert. Saturati
 
 ## 9. Key References
 
-- **[Foundational]** V. Feldman, I. Mironov, K. Talwar, A. Thakurta. *Privacy Amplification by Iteration.* FOCS, 2018. — arXiv:1808.06651
-- **[Foundational]** R. Chourasia, J. Ye, R. Shokri. *Differential Privacy Dynamics of Langevin Diffusion and Noisy Gradient Descent.* NeurIPS, 2021.
-- **[SOTA]** J. Altschuler, K. Talwar. *Privacy of Noisy Stochastic Gradient Descent: More Iterations without More Privacy Loss.* NeurIPS, 2022. — arXiv:2205.13710
-- **[SOTA]** J. Bok, W. Su, J. Altschuler. *Shifted Interpolation for Differential Privacy.* ICML, 2024. — arXiv:2403.00278
-- **[Negative result]** M. S. M. S. Annamalai. *It's Our Loss: No Privacy Amplification for Hidden State DP-SGD with Non-Convex Loss.* Preprint, 2024.
-- **[SOTA — auditing]** T. Cebere, A. Bellet, N. Papernot. *Tighter Privacy Auditing of DP-SGD in the Hidden State Threat Model.* Preprint, 2024.
-- **[SOTA — auditing]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023.
-- **[Established]** M. Nasr, J. Hayes, T. Steinke, B. Balle, F. Tramèr, M. Jagielski, N. Carlini, A. Terzis. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security, 2023.
-- **[Related]** J. Ye, R. Shokri. *Differentially Private Learning Needs Hidden State (Or Much Faster Convergence).* NeurIPS, 2022.
-- **[Related]** M. S. M. S. Annamalai, B. Balle, E. De Cristofaro, J. Hayes. *To Shuffle or Not to Shuffle: Auditing DP-SGD with Shuffling.* Preprint, 2024.
+- **[Foundational]** V. Feldman, I. Mironov, K. Talwar, A. Thakurta. *Privacy Amplification by Iteration.* FOCS, 2018. — [arXiv:1808.06651](https://arxiv.org/abs/1808.06651) — [DOI](https://doi.org/10.1109/focs.2018.00056)
+- **[Foundational]** R. Chourasia, J. Ye, R. Shokri. *Differential Privacy Dynamics of Langevin Diffusion and Noisy Gradient Descent.* NeurIPS, 2021 — [arXiv:2102.05855](https://arxiv.org/abs/2102.05855)
+- **[SOTA]** J. Altschuler, K. Talwar. *Privacy of Noisy Stochastic Gradient Descent: More Iterations without More Privacy Loss.* NeurIPS, 2022. — [arXiv:2205.13710](https://arxiv.org/abs/2205.13710) — [DOI](https://doi.org/10.52202/068431-0274)
+- **[SOTA]** J. Bok, W. Su, J. Altschuler. *Shifted Interpolation for Differential Privacy.* ICML, 2024. — [arXiv:2403.00278](https://arxiv.org/abs/2403.00278)
+- **[Negative result]** M. S. M. S. Annamalai. *It's Our Loss: No Privacy Amplification for Hidden State DP-SGD with Non-Convex Loss.* Preprint, 2024 — [DOI](https://doi.org/10.1145/3689932.3694767)
+- **[SOTA — auditing]** T. Cebere, A. Bellet, N. Papernot. *Tighter Privacy Auditing of DP-SGD in the Hidden State Threat Model.* Preprint, 2024 — [arXiv:2405.14457](https://arxiv.org/abs/2405.14457)
+- **[SOTA — auditing]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023 — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[Established]** M. Nasr, J. Hayes, T. Steinke, B. Balle, F. Tramèr, M. Jagielski, N. Carlini, A. Terzis. *Tight Auditing of Differentially Private Machine Learning.* USENIX Security, 2023 — [arXiv:2302.07956](https://arxiv.org/abs/2302.07956)
+- **[Related]** J. Ye, R. Shokri. *Differentially Private Learning Needs Hidden State (Or Much Faster Convergence).* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0051)
+- **[Related]** M. S. M. S. Annamalai, B. Balle, E. De Cristofaro, J. Hayes. *To Shuffle or Not to Shuffle: Auditing DP-SGD with Shuffling.* Preprint, 2024 — [DOI](https://doi.org/10.14722/ndss.2026.240597)
+- **[SOTA]** Eli Chien, Haoyu Wang, et al.. *Langevin Unlearning: A New Perspective of Noisy Gradient Descent for Machine Unlearning.* 2024. — [DOI](https://doi.org/10.52202/079017-2530)
+- **[SOTA]** Lynn Chua, Badih Ghazi, et al.. *Scalable DP-SGD: Shuffling vs. Poisson Subsampling.* 2024. — [DOI](https://doi.org/10.52202/079017-2238)
 
 ## 10. Worked Example
 

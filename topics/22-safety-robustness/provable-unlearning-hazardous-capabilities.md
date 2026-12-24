@@ -4,10 +4,11 @@ title: "Provable Unlearning of Hazardous Capabilities"
 topic: 22-safety-robustness
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Unlearning of Hazardous Capabilities
@@ -89,6 +90,8 @@ Three named obstructions.
 - **Agenda papers.** Barez et al., *Open Problems in Machine Unlearning for AI Safety* (2025) — explicitly separates suppression from removal.
 - **Provable-but-restricted.** Certified unlearning for last-layer/LoRA-adapter subspaces where convexity is recoverable. Honest scope, but the hazard lives in the base weights.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Rethinking machine unlearning for large language models* ([DOI](https://doi.org/10.1038/s42256-025-00985-0)); and Nguyên et al. (2025) on *A Survey of Machine Unlearning* ([DOI](https://doi.org/10.1145/3749987)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any published unlearning or tamper-resistance method raise the *cost* of recovering a hazardous capability, as opposed to lowering its default expression?
@@ -102,21 +105,23 @@ Cost estimate: ~$3\times10^3$ GPU-hours for the 8B arms excluding the filtered-p
 
 ## 9. Key References
 
-- **[Foundational]** Cao, Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015.
-- **[Foundational]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P, 2021. — arXiv:1912.03817
-- **[Theory]** Guo, Goldstein, Hannun, van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — arXiv:1911.03030
-- **[Theory]** Neel, Roth, Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021. — arXiv:2007.02923
-- **[Theory]** Sekhari, Acharya, Kamath, Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — arXiv:2103.03279
-- **[Theory]** Thudi, Jia, Shumailov, Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — arXiv:2110.11891
-- **[SOTA]** Li, Pan, Gopal, Yue, Berrios, Gatti, et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — arXiv:2403.03218
-- **[SOTA]** Tamirisa, Bharathi, Phan, et al. *Tamper-Resistant Safeguards for Open-Weight LLMs.* ICLR, 2025. — arXiv:2408.00761
-- **[SOTA]** Zou, Phan, Wang, Duenas, Lin, Andriushchenko, Wang, Kolter, Fredrikson, Hendrycks. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS, 2024. — arXiv:2406.04313
-- **[Negative result]** Łucki, Wei, Huang, Henderson, Tramèr, Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — arXiv:2409.18025
-- **[Negative result]** Deeb, Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024. — arXiv:2410.08827
-- **[Evaluation]** Lynch, Guo, Ewart, Casper, Hadfield-Menell. *Eight Methods to Evaluate Robust Unlearning in LLMs.* 2024. — arXiv:2402.16835
-- **[Evaluation]** Shi, Xu, Wang, et al. *MUSE: Machine Unlearning Six-Way Evaluation for Language Models.* 2024. — arXiv:2407.06460
-- **[Evaluation]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — arXiv:2401.06121
-- **[Survey]** Barez, Fu, Prabhu, Casper, et al. *Open Problems in Machine Unlearning for AI Safety.* 2025. — arXiv:2501.04952
+- **[Foundational]** Cao, Yang. *Towards Making Systems Forget with Machine Unlearning.* IEEE S&P, 2015 — [DOI](https://doi.org/10.1109/sp.2015.35)
+- **[Foundational]** Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot. *Machine Unlearning.* IEEE S&P, 2021. — [arXiv:1912.03817](https://arxiv.org/abs/1912.03817)
+- **[Theory]** Guo, Goldstein, Hannun, van der Maaten. *Certified Data Removal from Machine Learning Models.* ICML, 2020. — [arXiv:1911.03030](https://arxiv.org/abs/1911.03030)
+- **[Theory]** Neel, Roth, Sharifi-Malvajerdi. *Descent-to-Delete: Gradient-Based Methods for Machine Unlearning.* ALT, 2021. — [arXiv:2007.02923](https://arxiv.org/abs/2007.02923)
+- **[Theory]** Sekhari, Acharya, Kamath, Suresh. *Remember What You Want to Forget: Algorithms for Machine Unlearning.* NeurIPS, 2021. — [arXiv:2103.03279](https://arxiv.org/abs/2103.03279)
+- **[Theory]** Thudi, Jia, Shumailov, Papernot. *On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning.* USENIX Security, 2022. — [arXiv:2110.11891](https://arxiv.org/abs/2110.11891)
+- **[SOTA]** Li, Pan, Gopal, Yue, Berrios, Gatti, et al. *The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning.* ICML, 2024. — [arXiv:2403.03218](https://arxiv.org/abs/2403.03218)
+- **[SOTA]** Tamirisa, Bharathi, Phan, et al. *Tamper-Resistant Safeguards for Open-Weight LLMs.* ICLR, 2025. — [arXiv:2408.00761](https://arxiv.org/abs/2408.00761)
+- **[SOTA]** Zou, Phan, Wang, Duenas, Lin, Andriushchenko, Wang, Kolter, Fredrikson, Hendrycks. *Improving Alignment and Robustness with Circuit Breakers.* NeurIPS, 2024. — [arXiv:2406.04313](https://arxiv.org/abs/2406.04313) — [DOI](https://doi.org/10.52202/079017-2651)
+- **[Negative result]** Łucki, Wei, Huang, Henderson, Tramèr, Rando. *An Adversarial Perspective on Machine Unlearning for AI Safety.* 2024. — [arXiv:2409.18025](https://arxiv.org/abs/2409.18025) — [DOI](https://doi.org/10.3929/ethz-b-000706957)
+- **[Negative result]** Deeb, Roger. *Do Unlearning Methods Remove Information from Language Model Weights?* 2024. — [arXiv:2410.08827](https://arxiv.org/abs/2410.08827)
+- **[Evaluation]** Lynch, Guo, Ewart, Casper, Hadfield-Menell. *Eight Methods to Evaluate Robust Unlearning in LLMs.* 2024. — [arXiv:2402.16835](https://arxiv.org/abs/2402.16835)
+- **[Evaluation]** Shi, Xu, Wang, et al. *MUSE: Machine Unlearning Six-Way Evaluation for Language Models.* 2024. — [arXiv:2407.06460](https://arxiv.org/abs/2407.06460)
+- **[Evaluation]** Maini, Feng, Schwarzschild, Lipton, Kolter. *TOFU: A Task of Fictitious Unlearning for LLMs.* COLM, 2024. — [arXiv:2401.06121](https://arxiv.org/abs/2401.06121)
+- **[Survey]** Barez, Fu, Prabhu, Casper, et al. *Open Problems in Machine Unlearning for AI Safety.* 2025. — [arXiv:2501.04952](https://arxiv.org/abs/2501.04952)
+- **[SOTA]** Sijia Liu, Yuanshun Yao, et al.. *Rethinking machine unlearning for large language models.* 2025. — [DOI](https://doi.org/10.1038/s42256-025-00985-0)
+- **[SOTA]** Thành Tâm Nguyên, Thanh Trung Huynh, et al.. *A Survey of Machine Unlearning.* 2025. — [DOI](https://doi.org/10.1145/3749987)
 
 ## 10. Worked Example
 

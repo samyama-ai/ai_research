@@ -4,10 +4,11 @@ title: "Quantization Floor for Embedding Retrieval Quality"
 topic: 07-embeddings
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantization Floor for Embedding Retrieval Quality
@@ -101,6 +102,8 @@ to be smaller than $|\delta(q,x_{(k)})| + |\delta(q,x_{(k+1)})|$. So the floor i
 - **Outlier-aware scalar quantization** borrowed from weight-quantization work (LLM.int8, GPTQ lineage) applied to embeddings. *(frontier — verify.)*
 - **Judgment-free evaluation.** Growing use of recall$_{k@k}$ against exact search as the primary quantizer metric, which is the right move for this problem.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2024) on *Dense Text Retrieval Based on Pretrained Language Models: A Survey* ([DOI](https://doi.org/10.1145/3637870)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the quantization floor rise with corpus size, and where is it?
@@ -115,20 +118,21 @@ to be smaller than $|\delta(q,x_{(k)})| + |\delta(q,x_{(k+1)})|$. So the floor i
 
 ## 9. Key References
 
-- **[Foundational]** Hervé Jégou, Matthijs Douze, Cordelia Schmid. *Product Quantization for Nearest Neighbor Search.* IEEE TPAMI, 2011.
-- **[Foundational]** Tiezheng Ge, Kaiming He, Qifa Ke, Jian Sun. *Optimized Product Quantization.* CVPR, 2013.
-- **[Foundational]** William B. Johnson, Joram Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984.
-- **[Theory]** Kasper Green Larsen, Jelani Nelson. *Optimality of the Johnson-Lindenstrauss Lemma.* FOCS, 2017.
-- **[Theory]** Noga Alon. *Problems and results in extremal combinatorics I.* Discrete Mathematics, 2003.
-- **[SOTA]** Ruiqi Guo, Philip Sun, Erik Lindgren, Quan Geng, David Simcha, Felix Chern, Sanjiv Kumar. *Accelerating Large-Scale Inference with Anisotropic Vector Quantization.* ICML, 2020.
-- **[SOTA]** Jingtao Zhan, Jiaxin Mao, Yiqun Liu, Jiafeng Guo, Min Zhang, Shaoping Ma. *Jointly Optimizing Query Encoder and Product Quantization to Improve Retrieval Performance.* CIKM, 2021.
-- **[SOTA]** Jingtao Zhan et al. *Learning Discrete Representations via Constrained Clustering for Effective and Efficient Dense Retrieval.* WSDM, 2022.
-- **[SOTA]** Ikuya Yamada, Akari Asai, Hannaneh Hajishirzi. *Efficient Passage Retrieval with Hashing for Open-domain Question Answering.* ACL, 2021.
-- **[SOTA]** Aditya Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022.
-- **[Systems]** Matthijs Douze et al. *The Faiss library.* 2024. — arXiv:2401.08281
-- **[Benchmark]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023.
+- **[Foundational]** Hervé Jégou, Matthijs Douze, Cordelia Schmid. *Product Quantization for Nearest Neighbor Search.* IEEE TPAMI, 2011 — [DOI](https://doi.org/10.1109/tpami.2010.57)
+- **[Foundational]** Tiezheng Ge, Kaiming He, Qifa Ke, Jian Sun. *Optimized Product Quantization.* CVPR, 2013 — [DOI](https://doi.org/10.1109/tpami.2013.240)
+- **[Foundational]** William B. Johnson, Joram Lindenstrauss. *Extensions of Lipschitz mappings into a Hilbert space.* Contemporary Mathematics, 1984 — [DOI](https://doi.org/10.1090/conm/026/737400)
+- **[Theory]** Kasper Green Larsen, Jelani Nelson. *Optimality of the Johnson-Lindenstrauss Lemma.* FOCS, 2017 — [DOI](https://doi.org/10.1109/focs.2017.64)
+- **[Theory]** Noga Alon. *Problems and results in extremal combinatorics I.* Discrete Mathematics, 2003 — [DOI](https://doi.org/10.1016/s0012-365x(03)00227-9)
+- **[SOTA]** Ruiqi Guo, Philip Sun, Erik Lindgren, Quan Geng, David Simcha, Felix Chern, Sanjiv Kumar. *Accelerating Large-Scale Inference with Anisotropic Vector Quantization.* ICML, 2020 — [DOI](https://doi.org/10.4230/lipics.esa.2022.54)
+- **[SOTA]** Jingtao Zhan, Jiaxin Mao, Yiqun Liu, Jiafeng Guo, Min Zhang, Shaoping Ma. *Jointly Optimizing Query Encoder and Product Quantization to Improve Retrieval Performance.* CIKM, 2021 — [DOI](https://doi.org/10.1145/3459637.3482358)
+- **[SOTA]** Jingtao Zhan et al. *Learning Discrete Representations via Constrained Clustering for Effective and Efficient Dense Retrieval.* WSDM, 2022 — [DOI](https://doi.org/10.1145/3488560.3498443)
+- **[SOTA]** Ikuya Yamada, Akari Asai, Hannaneh Hajishirzi. *Efficient Passage Retrieval with Hashing for Open-domain Question Answering.* ACL, 2021 — [arXiv:2106.00882](https://arxiv.org/abs/2106.00882)
+- **[SOTA]** Aditya Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2192)
+- **[Systems]** Matthijs Douze et al. *The Faiss library.* 2024. — [arXiv:2401.08281](https://arxiv.org/abs/2401.08281)
+- **[Benchmark]** Niklas Muennighoff, Nouamane Tazi, Loïc Magne, Nils Reimers. *MTEB: Massive Text Embedding Benchmark.* EACL, 2023 — [DOI](https://doi.org/10.18653/v1/2023.eacl-main.148)
 - **[Benchmark]** Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, Iryna Gurevych. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021.
-- **[Foundational]** Moses Charikar. *Similarity Estimation Techniques from Rounding Algorithms.* STOC, 2002.
+- **[Foundational]** Moses Charikar. *Similarity Estimation Techniques from Rounding Algorithms.* STOC, 2002 — [DOI](https://doi.org/10.1145/509907.509965)
+- **[SOTA]** Wayne Xin Zhao, Jing Liu, et al.. *Dense Text Retrieval Based on Pretrained Language Models: A Survey.* 2024. — [DOI](https://doi.org/10.1145/3637870)
 
 ## 10. Worked Example
 

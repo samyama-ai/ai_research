@@ -4,10 +4,11 @@ title: "Mixture-of-Experts Specific Compression Theory"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mixture-of-Experts Specific Compression Theory
@@ -100,6 +101,8 @@ Second obstruction: perplexity does not separate the two mechanisms. If you quan
 - **Offloading-driven compression**, where the objective is not bits but expert-cache hit rate under a memory budget (Eliseev & Mazur, arXiv:2312.17238). This reframes the problem as prefetch prediction and is arguably the more practically binding version.
 - **Open MoE checkpoints with released training data** — OLMoE (Muennighoff et al., arXiv:2409.02060) makes routing statistics reproducible, which is the prerequisite for any honest $p_e$ measurement.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does routing frequency predict optimal bit allocation, and in which direction?
@@ -118,20 +121,22 @@ Second obstruction: perplexity does not separate the two mechanisms. If you quan
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — arXiv:2101.03961
-- **[SOTA]** Frantar, Alistarh. *QMoE: Practical Sub-1-Bit Compression of Trillion-Parameter Models.* MLSys 2024. — arXiv:2310.16795
-- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[SOTA]** Lin, Tang, Tang, Yang, Chen, Wang, Xiao, Dang, Gan, Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys 2024. — arXiv:2306.00978
-- Kim, Fahim, Hassan Awadalla. *Mixture of Quantized Experts (MoQE): Complementary Effect of Low-bit Quantization and Robustness.* 2023. — arXiv:2310.02410
-- Li, Zhang, Yadav, Sung, Cheng, Bansal, Chen. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR 2024. — arXiv:2310.01334
-- Lu, Liu, Zhang, Wang, Cheng, Qiao, Yu, Luo. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL 2024. — arXiv:2402.14800
-- Dettmers, Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML 2023. — arXiv:2212.09720
-- Frantar, Riquelme, Houlsby, Alistarh, Evci. *Scaling Laws for Sparsely-Connected Foundation Models.* ICLR 2024. — arXiv:2309.08520
-- Dai, Deng, Zhao, Xu, Gao, Chen, Li, Zeng, Yu, Wu, Xie, Li, Huang, Luo, Ruan, Sui, Liang. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — arXiv:2401.06066
-- Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Survey]** Cai, Jiang, Wang, Tang, Kim, Huang. *A Survey on Mixture of Experts.* 2024. — arXiv:2407.06204
-- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL 2024. — arXiv:2308.07633
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[SOTA]** Frantar, Alistarh. *QMoE: Practical Sub-1-Bit Compression of Trillion-Parameter Models.* MLSys 2024. — [arXiv:2310.16795](https://arxiv.org/abs/2310.16795)
+- **[SOTA]** Frantar, Ashkboos, Hoefler, Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Lin, Tang, Tang, Yang, Chen, Wang, Xiao, Dang, Gan, Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- Kim, Fahim, Hassan Awadalla. *Mixture of Quantized Experts (MoQE): Complementary Effect of Low-bit Quantization and Robustness.* 2023. — [arXiv:2310.02410](https://arxiv.org/abs/2310.02410)
+- Li, Zhang, Yadav, Sung, Cheng, Bansal, Chen. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR 2024. — [arXiv:2310.01334](https://arxiv.org/abs/2310.01334)
+- Lu, Liu, Zhang, Wang, Cheng, Qiao, Yu, Luo. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL 2024. — [arXiv:2402.14800](https://arxiv.org/abs/2402.14800)
+- Dettmers, Zettlemoyer. *The case for 4-bit precision: k-bit Inference Scaling Laws.* ICML 2023. — [arXiv:2212.09720](https://arxiv.org/abs/2212.09720)
+- Frantar, Riquelme, Houlsby, Alistarh, Evci. *Scaling Laws for Sparsely-Connected Foundation Models.* ICLR 2024. — [arXiv:2309.08520](https://arxiv.org/abs/2309.08520)
+- Dai, Deng, Zhao, Xu, Gao, Chen, Li, Zeng, Yu, Wu, Xie, Li, Huang, Luo, Ruan, Sui, Liang. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Survey]** Cai, Jiang, Wang, Tang, Kim, Huang. *A Survey on Mixture of Experts.* 2024. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[Survey]** Zhu, Li, Liu, Ma, Wang. *A Survey on Model Compression for Large Language Models.* TACL 2024. — [arXiv:2308.07633](https://arxiv.org/abs/2308.07633) — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

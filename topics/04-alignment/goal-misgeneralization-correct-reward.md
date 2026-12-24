@@ -4,10 +4,11 @@ title: "Goal Misgeneralization Under Correct Reward"
 topic: 04-alignment
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Goal Misgeneralization Under Correct Reward
@@ -86,6 +87,8 @@ Goal misgeneralization is possible exactly when $|\mathcal{R}_\varepsilon| > 1$ 
 - **Model organisms of misalignment.** Anthropic's line (Hubinger et al., *Sleeper Agents*, arXiv:2401.05566, 2024; Greenblatt et al., *Alignment Faking in Large Language Models*, arXiv:2412.14093, 2024) builds deliberate persistent-goal artifacts. These are adjacent, not instances: the reward is not correct by construction.
 - **Process-based and scalable-oversight training** as a mitigation hypothesis — supervise reasoning steps so the proxy has fewer places to hide. No controlled goal-misgeneralization measurement of it exists *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)); and Park et al. (2024) on *AI deception: A survey of examples, risks, and potential solutions* ([DOI](https://doi.org/10.1016/j.patter.2024.100988)).
+
 ## 8. Concrete Next Experiment
 
 **The scaling question, run cleanly.** Does goal misgeneralization rate rise or fall with policy capacity under a correct, programmatic reward?
@@ -99,18 +102,20 @@ as a function of parameter count $n$, with 95% CIs over seeds. If the CIs for $M
 
 ## 9. Key References
 
-- **[Foundational]** Di Langosco, L., Koch, J., Sharkey, L., Pfau, J., Krueger, D. *Goal Misgeneralization in Deep Reinforcement Learning.* ICML, 2022. — arXiv:2105.14111
-- **[Foundational]** Shah, R., Varma, V., Kumar, R., Phuong, M., Krakovna, V., Uesato, J., Kenton, Z. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* 2022. — arXiv:2210.01790
-- **[Foundational]** Hubinger, E., van Merwijk, C., Mikulik, V., Skalse, J., Garrabrant, S. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — arXiv:1906.01820
-- **[Theory]** Skalse, J., Farnik, L., Motwani, S. R., Jenner, E., Gleave, A., Abate, A. *Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.* ICML, 2023.
+- **[Foundational]** Di Langosco, L., Koch, J., Sharkey, L., Pfau, J., Krueger, D. *Goal Misgeneralization in Deep Reinforcement Learning.* ICML, 2022. — [arXiv:2105.14111](https://arxiv.org/abs/2105.14111)
+- **[Foundational]** Shah, R., Varma, V., Kumar, R., Phuong, M., Krakovna, V., Uesato, J., Kenton, Z. *Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals.* 2022. — [arXiv:2210.01790](https://arxiv.org/abs/2210.01790)
+- **[Foundational]** Hubinger, E., van Merwijk, C., Mikulik, V., Skalse, J., Garrabrant, S. *Risks from Learned Optimization in Advanced Machine Learning Systems.* 2019. — [arXiv:1906.01820](https://arxiv.org/abs/1906.01820)
+- **[Theory]** Skalse, J., Farnik, L., Motwani, S. R., Jenner, E., Gleave, A., Abate, A. *Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.* ICML, 2023 — [arXiv:2203.07475](https://arxiv.org/abs/2203.07475)
 - **[Theory]** Ng, A. Y., Harada, D., Russell, S. *Policy Invariance Under Reward Transformations.* ICML, 1999.
-- **[SOTA — mechanistic]** Turner, A. M., Monte, M., Peng, D., et al. *Understanding and Controlling a Maze-Solving Policy Network.* 2023. — arXiv:2310.08043
+- **[SOTA — mechanistic]** Turner, A. M., Monte, M., Peng, D., et al. *Understanding and Controlling a Maze-Solving Policy Network.* 2023. — [arXiv:2310.08043](https://arxiv.org/abs/2310.08043)
 - **[Empirical]** D'Amour, A., et al. *Underspecification Presents Challenges for Credibility in Modern Machine Learning.* JMLR, 2022.
-- **[Empirical]** Cobbe, K., Hesse, C., Hilton, J., Schulman, J. *Leveraging Procedural Generation to Benchmark Reinforcement Learning.* ICML, 2020.
-- **[Baseline]** Gulrajani, I., Lopez-Paz, D. *In Search of Lost Domain Generalization.* ICLR, 2021.
-- **[Survey]** Geirhos, R., et al. *Shortcut Learning in Deep Neural Networks.* Nature Machine Intelligence, 2020.
-- **[Survey]** Kirk, R., Zhang, A., Grefenstette, E., Rocktäschel, T. *A Survey of Zero-shot Generalisation in Deep Reinforcement Learning.* JAIR, 2023.
-- **[Related]** Hubinger, E., et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — arXiv:2401.05566
+- **[Empirical]** Cobbe, K., Hesse, C., Hilton, J., Schulman, J. *Leveraging Procedural Generation to Benchmark Reinforcement Learning.* ICML, 2020 — [arXiv:1912.01588](https://arxiv.org/abs/1912.01588)
+- **[Baseline]** Gulrajani, I., Lopez-Paz, D. *In Search of Lost Domain Generalization.* ICLR, 2021 — [arXiv:2007.01434](https://arxiv.org/abs/2007.01434)
+- **[Survey]** Geirhos, R., et al. *Shortcut Learning in Deep Neural Networks.* Nature Machine Intelligence, 2020 — [DOI](https://doi.org/10.1038/s42256-020-00257-z)
+- **[Survey]** Kirk, R., Zhang, A., Grefenstette, E., Rocktäschel, T. *A Survey of Zero-shot Generalisation in Deep Reinforcement Learning.* JAIR, 2023 — [DOI](https://doi.org/10.1613/jair.1.14174)
+- **[Related]** Hubinger, E., et al. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.* 2024. — [arXiv:2401.05566](https://arxiv.org/abs/2401.05566)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
+- **[SOTA]** Peter Seho Park, Simon Goldstein, et al.. *AI deception: A survey of examples, risks, and potential solutions.* 2024. — [DOI](https://doi.org/10.1016/j.patter.2024.100988)
 
 ## 10. Worked Example
 

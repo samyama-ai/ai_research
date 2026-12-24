@@ -4,10 +4,11 @@ title: "Generalization Bounds That Use Adapter Count"
 topic: 13-parameter-efficient-adaptation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalization Bounds That Use Adapter Count
@@ -92,6 +93,8 @@ Second obstruction: **the evaluation does not measure what it names**. Rank swee
 - **Norm-based rather than count-based analyses of LoRA**, e.g. treating $\|BA\|_F$ or the spectral perturbation $\|\Delta W\|_2/\|W_0\|_2$ as the capacity term. Preliminary; no non-vacuous numbers published. *(frontier — verify)*
 - **Contamination-clean downstream benchmarks** as a prerequisite for measuring gaps at all.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Zhang et al. (2026) on *Instruction Tuning for Large Language Models: A Survey* ([DOI](https://doi.org/10.1145/3777411)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Llama-2 7B (or an equivalently sized open base with a documented pretraining corpus). Fine-tune on a single held-in-house dataset of $m = 20{,}000$ examples with a disjoint $n = 20{,}000$ held-out split from the same collection, contamination-audited by 13-gram overlap against the base corpus.
@@ -104,20 +107,22 @@ Second obstruction: **the evaluation does not measure what it names**. Rank swee
 
 ## 9. Key References
 
-- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — arXiv:2106.09685
-- **[Foundational]** Neil Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — arXiv:1902.00751
-- **[Foundational]** Gintare Karolina Dziugaite, Daniel M. Roy. *Computing Nonvacuous Generalization Bounds for Deep (Stochastic) Neural Networks with Many More Parameters than Training Data.* UAI, 2017. — arXiv:1703.11008
-- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — arXiv:2012.13255
-- **[SOTA]** Sanae Lotfi, Marc Finzi, Yilun Kuang, Tim G. J. Rudner, Micah Goldblum, Andrew Gordon Wilson. *Non-Vacuous Generalization Bounds for Large Language Models.* ICML, 2024. — arXiv:2312.17173
-- **[SOTA]** Sanae Lotfi et al. *PAC-Bayes Compression Bounds So Tight That They Can Explain Generalization.* NeurIPS, 2022. — arXiv:2211.13609
-- **[SOTA]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — arXiv:2310.17513
-- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — arXiv:2405.09673
-- **[Related]** Zihao Fu, Haoran Yang, Anthony Man-Cho So, Wai Lam, Lidong Bing, Nigel Collier. *On the Effectiveness of Parameter-Efficient Fine-Tuning.* AAAI, 2023.
-- **[Related]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR, 2018. — arXiv:1804.08838
-- **[Related]** Wenfeng Zhang et al. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR, 2023. — arXiv:2303.10512
-- **[Survey]** Yaowei Zheng / Zeyu Han et al. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — arXiv:2403.14608
-- **[Survey]** Yiming Jiang, Behnam Neyshabur, Hossein Mobahi, Dilip Krishnan, Samy Bengio. *Fantastic Generalization Measures and Where to Find Them.* ICLR, 2020. — arXiv:1912.02178
-- **[Survey]** Ning Ding et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023.
+- **[Foundational]** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022. — [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- **[Foundational]** Neil Houlsby et al. *Parameter-Efficient Transfer Learning for NLP.* ICML, 2019. — [arXiv:1902.00751](https://arxiv.org/abs/1902.00751)
+- **[Foundational]** Gintare Karolina Dziugaite, Daniel M. Roy. *Computing Nonvacuous Generalization Bounds for Deep (Stochastic) Neural Networks with Many More Parameters than Training Data.* UAI, 2017. — [arXiv:1703.11008](https://arxiv.org/abs/1703.11008)
+- **[Foundational]** Armen Aghajanyan, Luke Zettlemoyer, Sonal Gupta. *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning.* ACL, 2021. — [arXiv:2012.13255](https://arxiv.org/abs/2012.13255) — [DOI](https://doi.org/10.18653/v1/2021.acl-long.568)
+- **[SOTA]** Sanae Lotfi, Marc Finzi, Yilun Kuang, Tim G. J. Rudner, Micah Goldblum, Andrew Gordon Wilson. *Non-Vacuous Generalization Bounds for Large Language Models.* ICML, 2024. — [arXiv:2312.17173](https://arxiv.org/abs/2312.17173)
+- **[SOTA]** Sanae Lotfi et al. *PAC-Bayes Compression Bounds So Tight That They Can Explain Generalization.* NeurIPS, 2022. — [arXiv:2211.13609](https://arxiv.org/abs/2211.13609) — [DOI](https://doi.org/10.52202/068431-2281)
+- **[SOTA]** Yuchen Zeng, Kangwook Lee. *The Expressive Power of Low-Rank Adaptation.* ICLR, 2024. — [arXiv:2310.17513](https://arxiv.org/abs/2310.17513)
+- **[SOTA]** Dan Biderman et al. *LoRA Learns Less and Forgets Less.* TMLR, 2024. — [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
+- **[Related]** Zihao Fu, Haoran Yang, Anthony Man-Cho So, Wai Lam, Lidong Bing, Nigel Collier. *On the Effectiveness of Parameter-Efficient Fine-Tuning.* AAAI, 2023 — [DOI](https://doi.org/10.1609/aaai.v37i11.26505)
+- **[Related]** Chunyuan Li, Heerad Farkhoor, Rosanne Liu, Jason Yosinski. *Measuring the Intrinsic Dimension of Objective Landscapes.* ICLR, 2018. — [arXiv:1804.08838](https://arxiv.org/abs/1804.08838)
+- **[Related]** Wenfeng Zhang et al. *AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.* ICLR, 2023. — [arXiv:2303.10512](https://arxiv.org/abs/2303.10512)
+- **[Survey]** Yaowei Zheng / Zeyu Han et al. *Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey.* TMLR, 2024. — [arXiv:2403.14608](https://arxiv.org/abs/2403.14608)
+- **[Survey]** Yiming Jiang, Behnam Neyshabur, Hossein Mobahi, Dilip Krishnan, Samy Bengio. *Fantastic Generalization Measures and Where to Find Them.* ICLR, 2020. — [arXiv:1912.02178](https://arxiv.org/abs/1912.02178)
+- **[Survey]** Ning Ding et al. *Parameter-efficient fine-tuning of large-scale pre-trained language models.* Nature Machine Intelligence, 2023 — [DOI](https://doi.org/10.1038/s42256-023-00626-4)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Shengyu Zhang, Linfeng Dong, et al.. *Instruction Tuning for Large Language Models: A Survey.* 2026. — [DOI](https://doi.org/10.1145/3777411)
 
 ## 10. Worked Example
 

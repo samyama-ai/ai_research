@@ -4,10 +4,11 @@ title: "Scaling Law for Best-of-N Reward Hacking Onset"
 topic: 17-reasoning
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Law for Best-of-N Reward Hacking Onset
@@ -113,6 +114,8 @@ Second obstruction: **non-identifiability of the fit**. Near the peak $G$ is fla
 - **RL-trained verifiers and self-verification** in reasoning models, where the verifier is a mode of the same policy — this makes the error correlation between $\pi$ and $\hat r$ maximal and should shrink $n^\star$ sharply. Largely unmeasured. *(frontier — verify)*
 - **Theory of BoN alignment**: exact KL, win-rate bounds, and BoN-as-regularized-policy equivalences.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning* ([DOI](https://doi.org/10.1038/s41586-025-09422-z)); and Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $\log n^\star$ scale linearly in $\log N_{\hat r}$, and does a fit on small proxies predict the peak for a large one?
@@ -127,18 +130,20 @@ Cost estimate: $10^7$ generations at ~500 output tokens ≈ 5B tokens, plus $4\t
 
 ## 9. Key References
 
-- **[Foundational]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Foundational]** Karl Cobbe et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[Foundational]** Nisan Stiennon et al. *Learning to Summarize with Human Feedback.* NeurIPS, 2020. — arXiv:2009.01325
-- **[SOTA]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — arXiv:2407.21787
-- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — arXiv:2408.03314
-- **[SOTA]** Hunter Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[Theory]** Ahmad Beirami, Alekh Agarwal, Jonathan Berant, Alexander D'Amour, Jacob Eisenstein, Chirag Nagpal, Ananda Theertha Suresh. *Theoretical Guarantees on the Best-of-n Alignment Policy.* 2024. — arXiv:2401.01879
-- **[Theory]** Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — arXiv:2209.13085
-- **[Mitigation]** Thomas Coste, Usman Anwar, Robert Kirk, David Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024. — arXiv:2310.02743
-- **[Mitigation]** Jacob Eisenstein et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — arXiv:2312.09244
-- **[Related]** Rafael Rafailov, Yaswanth Chittepu, Ryan Park, Harshit Sikchi et al. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS, 2024. — arXiv:2406.02900
-- **[Critique]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
+- **[Foundational]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Foundational]** Karl Cobbe et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[Foundational]** Nisan Stiennon et al. *Learning to Summarize with Human Feedback.* NeurIPS, 2020. — [arXiv:2009.01325](https://arxiv.org/abs/2009.01325)
+- **[SOTA]** Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc V. Le, Christopher Ré, Azalia Mirhoseini. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling.* 2024. — [arXiv:2407.21787](https://arxiv.org/abs/2407.21787)
+- **[SOTA]** Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.* 2024. — [arXiv:2408.03314](https://arxiv.org/abs/2408.03314)
+- **[SOTA]** Hunter Lightman et al. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[Theory]** Ahmad Beirami, Alekh Agarwal, Jonathan Berant, Alexander D'Amour, Jacob Eisenstein, Chirag Nagpal, Ananda Theertha Suresh. *Theoretical Guarantees on the Best-of-n Alignment Policy.* 2024. — [arXiv:2401.01879](https://arxiv.org/abs/2401.01879)
+- **[Theory]** Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[Mitigation]** Thomas Coste, Usman Anwar, Robert Kirk, David Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024. — [arXiv:2310.02743](https://arxiv.org/abs/2310.02743)
+- **[Mitigation]** Jacob Eisenstein et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[Related]** Rafael Rafailov, Yaswanth Chittepu, Ryan Park, Harshit Sikchi et al. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS, 2024. — [arXiv:2406.02900](https://arxiv.org/abs/2406.02900) — [DOI](https://doi.org/10.52202/079017-4009)
+- **[Critique]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling Flaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[SOTA]** Daya Guo, Dejian Yang, et al.. *DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09422-z)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Bradley-Terry Assumption Failure in Preference Heads"
 topic: 08-loss-and-heads
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bradley-Terry Assumption Failure in Preference Heads
@@ -91,6 +92,8 @@ A secondary obstruction: the optimisation gap (Chen et al. 2024) is larger than 
 - **Distributional and annotator-aware modelling.** Explicit annotator random effects and personalised reward models; distributional reward models that predict a vote distribution instead of a point score *(frontier — verify)*.
 - **Arena methodology.** Repeated-comparison sub-studies and transitivity audits of leaderboard data *(frontier — verify — no published $\kappa$ for Chatbot Arena as of this writing)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the cyclic mass $\kappa$ in real LLM preference data large enough to change policies?
@@ -106,21 +109,22 @@ A secondary obstruction: the optimisation gap (Chen et al. 2024) is larger than 
 
 ## 9. Key References
 
-- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952.
-- **[Foundational]** R. D. Luce. *Individual Choice Behavior: A Theoretical Analysis.* Wiley, 1959.
-- **[Foundational]** K. O. May. *Intransitivity, Utility, and the Aggregation of Preference Patterns.* Econometrica, 1954.
-- **[Theory]** N. Shah, S. Balakrishnan, A. Guntuboyina, M. Wainwright. *Stochastically Transitive Models for Pairwise Comparisons: Statistical and Computational Issues.* ICML 2016; IEEE Trans. Information Theory, 2017.
-- **[Theory]** N. Shah, S. Balakrishnan, J. Bradley, A. Parekh, K. Ramchandran, M. Wainwright. *Estimation from Pairwise Comparisons: Sharp Minimax Bounds with Topology Dependence.* JMLR, 2016.
-- **[Foundational/RLHF]** P. Christiano, J. Leike, T. Brown, M. Martic, S. Legg, D. Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS 2017. — arXiv:1706.03741
-- **[Foundational/RLHF]** L. Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS 2022. — arXiv:2203.02155
-- **[SOTA]** R. Munos et al. *Nash Learning from Human Feedback.* ICML 2024. — arXiv:2312.00886
-- **[SOTA]** G. Swamy, C. Dann, R. Kidambi, Z. S. Wu, A. Agarwal. *A Minimaximalist Approach to Reinforcement Learning from Human Feedback.* ICML 2024. — arXiv:2401.04056
-- **[SOTA]** M. G. Azar, M. Rowland, B. Piot, D. Guo, D. Calandriello, M. Valko, R. Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS 2024. — arXiv:2310.12036
-- **[SOTA]** Y. Zhang et al. *General Preference Modeling with Preference Representations for Aligning Language Models.* 2024. — arXiv:2410.02197
-- **[Empirical]** A. Chen et al. *Preference Learning Algorithms Do Not Learn Preference Rankings.* NeurIPS 2024.
-- **[Empirical]** D. Balduzzi, K. Tuyls, J. Perolat, T. Graepel. *Re-evaluating Evaluation.* NeurIPS 2018. — arXiv:1806.02643
-- **[Benchmark]** N. Lambert et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — arXiv:2403.13787
-- **[Benchmark]** W.-L. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML 2024. — arXiv:2403.04132
+- **[Foundational]** R. A. Bradley, M. E. Terry. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952 — [DOI](https://doi.org/10.2307/2334029)
+- **[Foundational]** R. D. Luce. *Individual Choice Behavior: A Theoretical Analysis.* Wiley, 1959 — [DOI](https://doi.org/10.2307/2343282)
+- **[Foundational]** K. O. May. *Intransitivity, Utility, and the Aggregation of Preference Patterns.* Econometrica, 1954 — [DOI](https://doi.org/10.2307/1909827)
+- **[Theory]** N. Shah, S. Balakrishnan, A. Guntuboyina, M. Wainwright. *Stochastically Transitive Models for Pairwise Comparisons: Statistical and Computational Issues.* ICML 2016; IEEE Trans. Information Theory, 2017 — [DOI](https://doi.org/10.1109/tit.2016.2634418)
+- **[Theory]** N. Shah, S. Balakrishnan, J. Bradley, A. Parekh, K. Ramchandran, M. Wainwright. *Estimation from Pairwise Comparisons: Sharp Minimax Bounds with Topology Dependence.* JMLR, 2016 — [arXiv:1505.01462](https://arxiv.org/abs/1505.01462)
+- **[Foundational/RLHF]** P. Christiano, J. Leike, T. Brown, M. Martic, S. Legg, D. Amodei. *Deep Reinforcement Learning from Human Preferences.* NeurIPS 2017. — [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
+- **[Foundational/RLHF]** L. Ouyang et al. *Training Language Models to Follow Instructions with Human Feedback.* NeurIPS 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[SOTA]** R. Munos et al. *Nash Learning from Human Feedback.* ICML 2024. — [arXiv:2312.00886](https://arxiv.org/abs/2312.00886)
+- **[SOTA]** G. Swamy, C. Dann, R. Kidambi, Z. S. Wu, A. Agarwal. *A Minimaximalist Approach to Reinforcement Learning from Human Feedback.* ICML 2024. — [arXiv:2401.04056](https://arxiv.org/abs/2401.04056)
+- **[SOTA]** M. G. Azar, M. Rowland, B. Piot, D. Guo, D. Calandriello, M. Valko, R. Munos. *A General Theoretical Paradigm to Understand Learning from Human Preferences.* AISTATS 2024. — [arXiv:2310.12036](https://arxiv.org/abs/2310.12036)
+- **[SOTA]** Y. Zhang et al. *General Preference Modeling with Preference Representations for Aligning Language Models.* 2024. — [arXiv:2410.02197](https://arxiv.org/abs/2410.02197)
+- **[Empirical]** A. Chen et al. *Preference Learning Algorithms Do Not Learn Preference Rankings.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-3234)
+- **[Empirical]** D. Balduzzi, K. Tuyls, J. Perolat, T. Graepel. *Re-evaluating Evaluation.* NeurIPS 2018. — [arXiv:1806.02643](https://arxiv.org/abs/1806.02643)
+- **[Benchmark]** N. Lambert et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
+- **[Benchmark]** W.-L. Chiang et al. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* ICML 2024. — [arXiv:2403.04132](https://arxiv.org/abs/2403.04132) — [DOI](https://doi.org/10.4230/lipics.cp.2024.25)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

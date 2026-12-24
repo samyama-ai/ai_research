@@ -4,10 +4,11 @@ title: "Capacity Gap in Knowledge Distillation"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Capacity Gap in Knowledge Distillation
@@ -95,19 +96,19 @@ Cost estimate: ~90 ResNet-50-equivalent runs at 3000 epochs — roughly $10^5$ T
 
 ## 9. Key References
 
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — arXiv:1503.02531
-- **[Foundational]** Romero, Ballas, Kahou, Chassang, Gatta, Bengio. *FitNets: Hints for Thin Deep Nets.* ICLR, 2015. — arXiv:1412.6550
-- **[Foundational]** Cho, Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — arXiv:1910.01348
-- **[Foundational]** Mirzadeh, Farajtabar, Li, Levine, Matsukawa, Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — arXiv:1902.03393
-- **[SOTA]** Beyer, Zhai, Royer, Markeeva, Anil, Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — arXiv:2106.05237
-- **[SOTA]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[SOTA]** Busbridge, Shidani, Weers, Ramapuram, Littwin, Webb. *Distillation Scaling Laws.* 2025. — arXiv:2502.08606
-- **[Theory]** Phuong, Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019.
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2015. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Romero, Ballas, Kahou, Chassang, Gatta, Bengio. *FitNets: Hints for Thin Deep Nets.* ICLR, 2015. — [arXiv:1412.6550](https://arxiv.org/abs/1412.6550)
+- **[Foundational]** Cho, Hariharan. *On the Efficacy of Knowledge Distillation.* ICCV, 2019. — [arXiv:1910.01348](https://arxiv.org/abs/1910.01348) — [DOI](https://doi.org/10.1109/iccv.2019.00489)
+- **[Foundational]** Mirzadeh, Farajtabar, Li, Levine, Matsukawa, Ghasemzadeh. *Improved Knowledge Distillation via Teacher Assistant.* AAAI, 2020. — [arXiv:1902.03393](https://arxiv.org/abs/1902.03393) — [DOI](https://doi.org/10.1609/aaai.v34i04.5963)
+- **[SOTA]** Beyer, Zhai, Royer, Markeeva, Anil, Kolesnikov. *Knowledge Distillation: A Good Teacher Is Patient and Consistent.* CVPR, 2022. — [arXiv:2106.05237](https://arxiv.org/abs/2106.05237) — [DOI](https://doi.org/10.1109/cvpr52688.2022.01065)
+- **[SOTA]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[SOTA]** Busbridge, Shidani, Weers, Ramapuram, Littwin, Webb. *Distillation Scaling Laws.* 2025. — [arXiv:2502.08606](https://arxiv.org/abs/2502.08606)
+- **[Theory]** Phuong, Lampert. *Towards Understanding Knowledge Distillation.* ICML, 2019 — [arXiv:2105.13093](https://arxiv.org/abs/2105.13093)
 - **[Theory]** Menon, Rawat, Reddi, Kim, Kumar. *A Statistical Perspective on Distillation.* ICML, 2021.
-- **[Theory]** Harutyunyan, Rawat, Menon, Kim, Kumar. *Supervision Complexity and Its Role in Knowledge Distillation.* ICLR, 2023. — arXiv:2301.12245
-- **[Method]** Tian, Krishnan, Isola. *Contrastive Representation Distillation.* ICLR, 2020. — arXiv:1910.10699
-- **[Method]** Agarwal, Vieillard, Zhou, Stanczyk, Ramos, Geist, Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — arXiv:2306.13649
-- **[Survey]** Gou, Yu, Maybank, Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — arXiv:2006.05525
+- **[Theory]** Harutyunyan, Rawat, Menon, Kim, Kumar. *Supervision Complexity and Its Role in Knowledge Distillation.* ICLR, 2023. — [arXiv:2301.12245](https://arxiv.org/abs/2301.12245)
+- **[Method]** Tian, Krishnan, Isola. *Contrastive Representation Distillation.* ICLR, 2020. — [arXiv:1910.10699](https://arxiv.org/abs/1910.10699)
+- **[Method]** Agarwal, Vieillard, Zhou, Stanczyk, Ramos, Geist, Bachem. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes (GKD).* ICLR, 2024. — [arXiv:2306.13649](https://arxiv.org/abs/2306.13649)
+- **[Survey]** Gou, Yu, Maybank, Tao. *Knowledge Distillation: A Survey.* International Journal of Computer Vision, 2021. — [arXiv:2006.05525](https://arxiv.org/abs/2006.05525) — [DOI](https://doi.org/10.1007/s11263-021-01453-z)
 
 ## 10. Worked Example
 

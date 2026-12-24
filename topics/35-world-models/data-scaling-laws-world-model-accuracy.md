@@ -4,10 +4,11 @@ title: "Data Scaling Laws for World Model Prediction Accuracy"
 topic: 35-world-models
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Scaling Laws for World Model Prediction Accuracy
@@ -104,6 +105,8 @@ Four named obstructions:
 - **Physics-grounded evaluation** — VideoPhy, Physics-IQ, and simulator-backed probes; the enabling work for the measurement variant.
 - **Theory** — data-manifold-dimension explanations of exponents (Bahri, Sharma & Kaplan lineage), not yet extended to autoregressive rollout error.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Environment.** Procedurally generated, unlimited data, ground-truth state available: Craftax or a Mujoco/Isaac procedural manipulation suite with a state extractor $\psi$ (object poses, contact flags).
@@ -125,24 +128,25 @@ A secondary number worth extracting from the same runs: the diversity exchange r
 
 ## 9. Key References
 
-- **[Foundational]** Ha, D., Schmidhuber, J. *World Models.* NeurIPS, 2018. — arXiv:1803.10122
-- **[Foundational]** Kaplan, J. et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Henighan, T. et al. *Scaling Laws for Autoregressive Generative Modeling.* 2020. — arXiv:2010.14701
-- **[Foundational]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
+- **[Foundational]** Ha, D., Schmidhuber, J. *World Models.* NeurIPS, 2018. — [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) — [DOI](https://doi.org/10.5281/zenodo.1207631)
+- **[Foundational]** Kaplan, J. et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Henighan, T. et al. *Scaling Laws for Autoregressive Generative Modeling.* 2020. — [arXiv:2010.14701](https://arxiv.org/abs/2010.14701)
+- **[Foundational]** Hoffmann, J. et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
 - **[Theory]** Sharma, U., Kaplan, J. *Scaling Laws from the Data Manifold Dimension.* JMLR, 2022.
-- **[Theory]** Bahri, Y., Dyer, E., Kaplan, J., Lee, J., Sharma, U. *Explaining Neural Scaling Laws.* PNAS, 2024.
-- **[Theory]** Caballero, E., Gupta, K., Rish, I., Krueger, D. *Broken Neural Scaling Laws.* ICLR, 2023. — arXiv:2210.14891
-- **[Theory]** Ross, S., Bagnell, D. *Efficient Reductions for Imitation Learning.* AISTATS, 2010.
-- **[SOTA]** Hafner, D., Pasukonis, J., Ba, J., Lillicrap, T. *Mastering Diverse Control Tasks through World Models.* Nature, 2025.
-- **[SOTA]** Bruce, J. et al. *Genie: Generative Interactive Environments.* ICML, 2024. — arXiv:2402.15391
+- **[Theory]** Bahri, Y., Dyer, E., Kaplan, J., Lee, J., Sharma, U. *Explaining Neural Scaling Laws.* PNAS, 2024 — [DOI](https://doi.org/10.1073/pnas.2311878121)
+- **[Theory]** Caballero, E., Gupta, K., Rish, I., Krueger, D. *Broken Neural Scaling Laws.* ICLR, 2023. — [arXiv:2210.14891](https://arxiv.org/abs/2210.14891)
+- **[Theory]** Ross, S., Bagnell, D. *Efficient Reductions for Imitation Learning.* AISTATS, 2010 — [DOI](https://doi.org/10.1184/r1/6554699)
+- **[SOTA]** Hafner, D., Pasukonis, J., Ba, J., Lillicrap, T. *Mastering Diverse Control Tasks through World Models.* Nature, 2025 — [DOI](https://doi.org/10.1038/s41586-025-08744-2)
+- **[SOTA]** Bruce, J. et al. *Genie: Generative Interactive Environments.* ICML, 2024. — [arXiv:2402.15391](https://arxiv.org/abs/2402.15391)
 - **[SOTA]** Alonso, E. et al. *Diffusion for World Modeling: Visual Details Matter in Atari (DIAMOND).* NeurIPS, 2024.
 - **[SOTA]** Micheli, V., Alonso, E., Fleuret, F. *Transformers are Sample-Efficient World Models (IRIS).* ICLR, 2023.
-- **[SOTA]** Hu, A. et al. *GAIA-1: A Generative World Model for Autonomous Driving.* 2023. — arXiv:2309.17080
-- **[Empirical]** Lin, F. et al. *Data Scaling Laws in Imitation Learning for Robotic Manipulation.* 2024. — arXiv:2410.18647
-- **[Empirical]** Tuyls, J., Madeka, D., Foster, D., Narasimhan, K. *Scaling Laws for Imitation Learning in Single-Agent Games.* TMLR, 2023. — arXiv:2307.09423
-- **[Empirical]** Sorscher, B., Geirhos, R., Shekhar, S., Ganguli, S., Morcos, A. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022. — arXiv:2206.14486
-- **[Evaluation]** Bansal, H. et al. *VideoPhy: Evaluating Physical Commonsense for Video Generation.* 2024.
-- **[Survey]** NVIDIA. *Cosmos World Foundation Model Platform for Physical AI.* 2025. — arXiv:2501.03575
+- **[SOTA]** Hu, A. et al. *GAIA-1: A Generative World Model for Autonomous Driving.* 2023. — [arXiv:2309.17080](https://arxiv.org/abs/2309.17080)
+- **[Empirical]** Lin, F. et al. *Data Scaling Laws in Imitation Learning for Robotic Manipulation.* 2024. — [arXiv:2410.18647](https://arxiv.org/abs/2410.18647)
+- **[Empirical]** Tuyls, J., Madeka, D., Foster, D., Narasimhan, K. *Scaling Laws for Imitation Learning in Single-Agent Games.* TMLR, 2023. — [arXiv:2307.09423](https://arxiv.org/abs/2307.09423)
+- **[Empirical]** Sorscher, B., Geirhos, R., Shekhar, S., Ganguli, S., Morcos, A. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS, 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Evaluation]** Bansal, H. et al. *VideoPhy: Evaluating Physical Commonsense for Video Generation.* 2024 — [arXiv:2406.03520](https://arxiv.org/abs/2406.03520)
+- **[Survey]** NVIDIA. *Cosmos World Foundation Model Platform for Physical AI.* 2025. — [arXiv:2501.03575](https://arxiv.org/abs/2501.03575)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

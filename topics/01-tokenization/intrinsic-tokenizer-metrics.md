@@ -4,10 +4,11 @@ title: "Intrinsic Tokenizer Metrics That Predict Training Outcomes"
 topic: 01-tokenization
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Intrinsic Tokenizer Metrics That Predict Training Outcomes
@@ -104,18 +105,18 @@ the only loss normalization that is comparable across tokenizers. Per-token loss
 
 ## 9. Key References
 
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — arXiv:1804.10959
-- **[Foundational]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP 2020. — arXiv:2004.03720
-- **[SOTA]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023.
-- **[SOTA]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — arXiv:2402.18376
-- **[SOTA]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — arXiv:2310.08754
-- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — arXiv:2407.13623
-- **[Critique]** Marco Cognetta, Vilém Zouhar, Sangwhan Moon, Naoaki Okazaki. *Two Counterexamples to Tokenization and the Noiseless Channel.* LREC-COLING 2024.
-- **[Empirical]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL 2024. — arXiv:2403.06265
-- **[Empirical]** Aleksandar Petrov, Emanuele La Malfa, Philip H.S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — arXiv:2305.15425
-- **[Empirical]** Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the most out of your tokenizer for pre-training and domain adaptation.* ICML 2024. — arXiv:2402.01035
-- **[Survey]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024. — arXiv:2403.01289
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[Foundational]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[Foundational]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding is Suboptimal for Language Model Pretraining.* Findings of EMNLP 2020. — [arXiv:2004.03720](https://arxiv.org/abs/2004.03720) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[SOTA]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *Tokenization and the Noiseless Channel.* ACL 2023 — [DOI](https://doi.org/10.3929/ethz-b-000643307)
+- **[SOTA]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[SOTA]** Mehdi Ali et al. *Tokenizer Choice For LLM Training: Negligible or Crucial?* Findings of NAACL 2024. — [arXiv:2310.08754](https://arxiv.org/abs/2310.08754)
+- **[SOTA]** Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies.* NeurIPS 2024. — [arXiv:2407.13623](https://arxiv.org/abs/2407.13623)
+- **[Critique]** Marco Cognetta, Vilém Zouhar, Sangwhan Moon, Naoaki Okazaki. *Two Counterexamples to Tokenization and the Noiseless Channel.* LREC-COLING 2024 — [DOI](https://doi.org/10.63317/44odcnu7ofdt)
+- **[Empirical]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance.* Findings of ACL 2024. — [arXiv:2403.06265](https://arxiv.org/abs/2403.06265) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- **[Empirical]** Aleksandar Petrov, Emanuele La Malfa, Philip H.S. Torr, Adel Bibi. *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. — [arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — [DOI](https://doi.org/10.52202/075280-1608)
+- **[Empirical]** Gautier Dagan, Gabriel Synnaeve, Baptiste Rozière. *Getting the most out of your tokenizer for pre-training and domain adaptation.* ICML 2024. — [arXiv:2402.01035](https://arxiv.org/abs/2402.01035)
+- **[Survey]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024. — [arXiv:2403.01289](https://arxiv.org/abs/2403.01289) — [DOI](https://doi.org/10.18653/v1/2024.acl-short.73)
 
 ## 10. Worked Example
 

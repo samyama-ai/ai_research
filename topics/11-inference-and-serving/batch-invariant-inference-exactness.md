@@ -4,10 +4,11 @@ title: "Exactness of Batched Nondeterministic Inference"
 topic: 11-inference-and-serving
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exactness of Batched Nondeterministic Inference
@@ -94,6 +95,8 @@ Ambiguity: for MoE with capacity limits, the model's mathematical output *is* a 
 - RL-for-LLM groups: exploiting bitwise sampler/trainer equality to eliminate importance-correction terms, i.e. truly on-policy updates *(frontier — verify)*.
 - Evaluation/reproducibility groups: seed- and load-controlled re-runs of standard benchmarks to separate nondeterminism from sensitivity.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does batch invariance hold under adversarial load, and what does it cost?
@@ -111,14 +114,15 @@ Cost: roughly 40 GPU-hours per arm. Nothing about this is out of reach; it has n
 
 ## 9. Key References
 
-- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, 2025. — accompanying code: `thinking-machines-lab/batch-invariant-ops`
-- **[Foundational]** James Demmel and Hong Diep Nguyen. *Parallel Reproducible Summation.* IEEE Transactions on Computers, 2015.
+- **[SOTA]** Horace He and Thinking Machines Lab. *Defeating Nondeterminism in LLM Inference.* Thinking Machines Lab: Connectionism, 2025. — accompanying code: `thinking-machines-lab/batch-invariant-ops` — [DOI](https://doi.org/10.64434/tml.20250910)
+- **[Foundational]** James Demmel and Hong Diep Nguyen. *Parallel Reproducible Summation.* IEEE Transactions on Computers, 2015 — [DOI](https://doi.org/10.1109/tc.2014.2345391)
 - **[Foundational]** Oreste Villa, Daniel Chavarría-Miranda, Vidhya Gurumoorthi, Andrés Márquez, Sriram Krishnamoorthy. *Effects of Floating-Point Non-Associativity on Numerical Computations on Massively Multithreaded Systems.* Cray User Group (CUG), 2009.
 - **[Empirical]** Berk Atil et al. *LLM Stability: A Detailed Analysis with Some Surprises.* 2024 (preprint).
-- **[Systems]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023.
-- **[Systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — the split-$K$/split-KV decomposition that makes attention batch-dependent.
-- **[Systems]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024.
+- **[Systems]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, et al. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Systems]** Tri Dao. *FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.* ICLR, 2024. — the split-$K$/split-KV decomposition that makes attention batch-dependent — [arXiv:2307.08691](https://arxiv.org/abs/2307.08691)
+- **[Systems]** Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, et al. *SGLang: Efficient Execution of Structured Language Model Programs.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-2000)
 - **[Context]** Sherman Chann. *Non-determinism in GPT-4 is caused by Sparse MoE.* Blog post, 2023. — hypothesis, not a controlled study.
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

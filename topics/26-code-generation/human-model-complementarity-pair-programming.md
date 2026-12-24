@@ -4,10 +4,11 @@ title: "Human-Model Complementarity in Pair Programming Throughput"
 topic: 26-code-generation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Human-Model Complementarity in Pair Programming Throughput
@@ -110,6 +111,8 @@ The specific obstruction is **confounded measurement compounded by an absent $T_
 - **Economics of AI groups (MIT, Harvard, Stanford Digital Economy Lab)** are extending the "jagged frontier" framing (Dell'Acqua et al., HBS WP, 2023) toward task-level ability-crossing, which is exactly the routable-headroom question. *(frontier — verify)*
 - **Agentic-loop vendors** are shifting the interaction unit from completion to delegated task, which changes $C_{HM}$ from authoring-plus-verification to specification-plus-review. No randomized measurement of this regime exists yet. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nam et al. (2024) on *Using an LLM to Help With Code Understanding* ([DOI](https://doi.org/10.1145/3597503.3639187)); and Tankelevitch et al. (2024) on *The Metacognitive Demands and Opportunities of Generative AI* ([DOI](https://doi.org/10.1145/3613904.3642902)).
+
 ## 8. Concrete Next Experiment
 
 **The three-arm blind-review issue trial.**
@@ -126,17 +129,19 @@ The specific obstruction is **confounded measurement compounded by an absent $T_
 
 ## 9. Key References
 
-- **[Foundational]** Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer. *The Impact of AI on Developer Productivity: Evidence from GitHub Copilot.* 2023. — arXiv:2302.06590
-- **[SOTA]** Joel Becker, Nate Rush, Beth Barnes, David Rein (METR). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.* METR technical report, 2025.
-- **[SOTA]** Zheyuan (Kevin) Cui, Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, Tobias Salz. *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers.* Working paper, 2024.
-- **[Foundational]** Michelle Vaccaro, Abdullah Almaatouq, Thomas Malone. *When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-Analysis.* Nature Human Behaviour, 2024.
-- **[Foundational]** Gagan Bansal, Tongshuang Wu, Joyce Zhou, Raymond Fok, Besmira Nushi, Ece Kamar, Marco Tulio Ribeiro, Daniel S. Weld. *Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance.* CHI 2021.
-- **[Method]** Hussein Mozannar, Gagan Bansal, Adam Fourney, Eric Horvitz. *Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming.* CHI 2024.
-- **[Theory]** Hussein Mozannar, David Sontag. *Consistent Estimators for Learning to Defer to an Expert.* ICML 2020.
-- **[Quality]** Neil Perry, Megha Srivastava, Deepak Kumar, Dan Boneh. *Do Users Write More Insecure Code with AI Assistants?* ACM CCS 2023.
-- **[Qualitative]** Shraddha Barke, Michael B. James, Nadia Polikarpova. *Grounded Copilot: How Programmers Interact with Code-Generating Models.* OOPSLA 2023.
-- **[Survey]** Mark Steyvers, Aakriti Kumar. *Three Challenges for AI-Assisted Decision-Making.* Perspectives on Psychological Science, 2024.
+- **[Foundational]** Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer. *The Impact of AI on Developer Productivity: Evidence from GitHub Copilot.* 2023. — [arXiv:2302.06590](https://arxiv.org/abs/2302.06590)
+- **[SOTA]** Joel Becker, Nate Rush, Beth Barnes, David Rein (METR). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.* METR technical report, 2025 — [arXiv:2507.09089](https://arxiv.org/abs/2507.09089)
+- **[SOTA]** Zheyuan (Kevin) Cui, Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, Tobias Salz. *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers.* Working paper, 2024 — [DOI](https://doi.org/10.2139/ssrn.4945566)
+- **[Foundational]** Michelle Vaccaro, Abdullah Almaatouq, Thomas Malone. *When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-Analysis.* Nature Human Behaviour, 2024 — [DOI](https://doi.org/10.1038/s41562-024-02024-1)
+- **[Foundational]** Gagan Bansal, Tongshuang Wu, Joyce Zhou, Raymond Fok, Besmira Nushi, Ece Kamar, Marco Tulio Ribeiro, Daniel S. Weld. *Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance.* CHI 2021 — [DOI](https://doi.org/10.1145/3411764.3445717)
+- **[Method]** Hussein Mozannar, Gagan Bansal, Adam Fourney, Eric Horvitz. *Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming.* CHI 2024 — [DOI](https://doi.org/10.1145/3613904.3641936)
+- **[Theory]** Hussein Mozannar, David Sontag. *Consistent Estimators for Learning to Defer to an Expert.* ICML 2020 — [arXiv:2006.01862](https://arxiv.org/abs/2006.01862)
+- **[Quality]** Neil Perry, Megha Srivastava, Deepak Kumar, Dan Boneh. *Do Users Write More Insecure Code with AI Assistants?* ACM CCS 2023 — [DOI](https://doi.org/10.1145/3576915.3623157)
+- **[Qualitative]** Shraddha Barke, Michael B. James, Nadia Polikarpova. *Grounded Copilot: How Programmers Interact with Code-Generating Models.* OOPSLA 2023 — [DOI](https://doi.org/10.1145/3586030)
+- **[Survey]** Mark Steyvers, Aakriti Kumar. *Three Challenges for AI-Assisted Decision-Making.* Perspectives on Psychological Science, 2024 — [DOI](https://doi.org/10.1177/17456916231181102)
 - **[Context]** Fabrizio Dell'Acqua et al. *Navigating the Jagged Technological Frontier.* Harvard Business School Working Paper 24-013, 2023.
+- **[SOTA]** Daye Nam, Andrew Macvean, et al.. *Using an LLM to Help With Code Understanding.* 2024. — [DOI](https://doi.org/10.1145/3597503.3639187)
+- **[SOTA]** Lev Tankelevitch, Viktor Nikolaus Kewenig, et al.. *The Metacognitive Demands and Opportunities of Generative AI.* 2024. — [DOI](https://doi.org/10.1145/3613904.3642902)
 
 ## 10. Worked Example
 

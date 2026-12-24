@@ -4,10 +4,11 @@ title: "Fairness Across Requests in Preemptive LLM Schedulers"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fairness Across Requests in Preemptive LLM Schedulers
@@ -108,6 +109,8 @@ Secondary: preemption cost scales with attained service, so the cheapest request
 - **Disaggregated serving** (DistServe, Zhong et al., OSDI 2024, and successors) — splits prefill and decode onto separate pools, which makes $w_p$ and $w_o$ prices of *different* resources. No fairness formulation exists for the two-pool case. Genuinely open.
 - **Agentic/long-horizon serving** — fairness across agents that issue bursts of dependent requests; the backlogged-client assumption underlying WFQ-style bounds does not hold for dependency-blocked agents.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Patel et al. (2024) on *Splitwise: Efficient Generative LLM Inference Using Phase Splitting* ([DOI](https://doi.org/10.1109/isca59077.2024.00019)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does token-based fairness (VTC) deliver GPU-second fairness, and what does it cost in throughput?
@@ -119,20 +122,21 @@ Secondary: preemption cost scales with attained service, so the cheapest request
 
 ## 9. Key References
 
-- **[SOTA]** Ying Sheng, Shiyi Cao, Dacheng Li, Banghua Zhu, Zhuohan Li, Danyang Zhuo, Joseph E. Gonzalez, Ion Stoica. *Fairness in Serving Large Language Models.* OSDI 2024. — arXiv:2401.00588
-- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — arXiv:2309.06180
+- **[SOTA]** Ying Sheng, Shiyi Cao, Dacheng Li, Banghua Zhu, Zhuohan Li, Danyang Zhuo, Joseph E. Gonzalez, Ion Stoica. *Fairness in Serving Large Language Models.* OSDI 2024. — [arXiv:2401.00588](https://arxiv.org/abs/2401.00588)
+- **[Foundational]** Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
 - **[Foundational]** Gyeong-In Yu, Joo Seong Jeong, Geon-Woo Kim, Soojeong Kim, Byung-Gon Chun. *Orca: A Distributed Serving System for Transformer-Based Generative Models.* OSDI 2022.
-- **[SOTA]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI 2024. — arXiv:2403.02310
-- **[SOTA]** Yinmin Zhong, Shengyu Liu, Junda Chen, Jianbo Hu, Yibo Zhu, Xuanzhe Liu, Xin Jin, Hao Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI 2024. — arXiv:2401.09670
-- **[SOTA]** Biao Sun, Ziming Huang, Hanyu Zhao, Wencong Xiao, Xinyi Zhang, Yong Li, Wei Lin. *Llumnix: Dynamic Scheduling for Large Language Model Serving.* OSDI 2024. — arXiv:2406.03243
-- **[Claimed]** Bingyang Wu, Yinmin Zhong, Zili Zhang, Gang Huang, Xuanzhe Liu, Xin Jin. *Fast Distributed Inference Serving for Large Language Models.* arXiv, 2023. — arXiv:2305.05920
-- **[Claimed]** Jiachen Liu, Zhiyu Wu, Jae-Won Chung, Fan Lai, Myungjin Lee, Mosharaf Chowdhury. *Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services.* arXiv, 2024. — arXiv:2404.16283
-- **[Foundational]** Abhay K. Parekh, Robert G. Gallager. *A Generalized Processor Sharing Approach to Flow Control in Integrated Services Networks: The Single-Node Case.* IEEE/ACM Transactions on Networking, 1993.
-- **[Foundational]** Alan Demers, Srinivasan Keshav, Scott Shenker. *Analysis and Simulation of a Fair Queueing Algorithm.* SIGCOMM 1989.
+- **[SOTA]** Amey Agrawal, Nitin Kedia, Ashish Panwar, Jayashree Mohan, Nipun Kwatra, Bhargav Gulavani, Alexey Tumanov, Ramachandran Ramjee. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve.* OSDI 2024. — [arXiv:2403.02310](https://arxiv.org/abs/2403.02310)
+- **[SOTA]** Yinmin Zhong, Shengyu Liu, Junda Chen, Jianbo Hu, Yibo Zhu, Xuanzhe Liu, Xin Jin, Hao Zhang. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving.* OSDI 2024. — [arXiv:2401.09670](https://arxiv.org/abs/2401.09670)
+- **[SOTA]** Biao Sun, Ziming Huang, Hanyu Zhao, Wencong Xiao, Xinyi Zhang, Yong Li, Wei Lin. *Llumnix: Dynamic Scheduling for Large Language Model Serving.* OSDI 2024. — [arXiv:2406.03243](https://arxiv.org/abs/2406.03243)
+- **[Claimed]** Bingyang Wu, Yinmin Zhong, Zili Zhang, Gang Huang, Xuanzhe Liu, Xin Jin. *Fast Distributed Inference Serving for Large Language Models.* arXiv, 2023. — [arXiv:2305.05920](https://arxiv.org/abs/2305.05920)
+- **[Claimed]** Jiachen Liu, Zhiyu Wu, Jae-Won Chung, Fan Lai, Myungjin Lee, Mosharaf Chowdhury. *Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services.* arXiv, 2024. — [arXiv:2404.16283](https://arxiv.org/abs/2404.16283)
+- **[Foundational]** Abhay K. Parekh, Robert G. Gallager. *A Generalized Processor Sharing Approach to Flow Control in Integrated Services Networks: The Single-Node Case.* IEEE/ACM Transactions on Networking, 1993 — [DOI](https://doi.org/10.1109/90.234856)
+- **[Foundational]** Alan Demers, Srinivasan Keshav, Scott Shenker. *Analysis and Simulation of a Fair Queueing Algorithm.* SIGCOMM 1989 — [DOI](https://doi.org/10.1145/75247.75248)
 - **[Foundational]** Rajeev Motwani, Steven Phillips, Eric Torng. *Non-clairvoyant Scheduling.* Theoretical Computer Science, 1994.
-- **[Foundational]** Bala Kalyanasundaram, Kirk Pruhs. *Speed Is as Powerful as Clairvoyance.* Journal of the ACM, 2000.
+- **[Foundational]** Bala Kalyanasundaram, Kirk Pruhs. *Speed Is as Powerful as Clairvoyance.* Journal of the ACM, 2000 — [DOI](https://doi.org/10.1145/347476.347479)
 - **[Foundational]** Nikhil Bansal, Ho-Leung Chan. *Weighted Flow Time Does Not Admit O(1)-Competitive Algorithms.* SODA 2009.
-- **[Foundational]** Ali Ghodsi, Matei Zaharia, Benjamin Hindman, Andy Konwinski, Scott Shenker, Ion Stoica. *Dominant Resource Fairness: Fair Allocation of Multiple Resource Types.* NSDI 2011.
+- **[Foundational]** Ali Ghodsi, Matei Zaharia, Benjamin Hindman, Andy Konwinski, Scott Shenker, Ion Stoica. *Dominant Resource Fairness: Fair Allocation of Multiple Resource Types.* NSDI 2011 — [DOI](https://doi.org/10.5555/1972457.1972490)
+- **[SOTA]** Pratyush Patel, Esha Choukse, et al.. *Splitwise: Efficient Generative LLM Inference Using Phase Splitting.* 2024. — [DOI](https://doi.org/10.1109/isca59077.2024.00019)
 
 ## 10. Worked Example
 

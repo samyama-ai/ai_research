@@ -4,10 +4,11 @@ title: "Estimating Marginal Value of an Additional Data Source"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Estimating Marginal Value of an Additional Data Source
@@ -101,6 +102,8 @@ The obstruction is **effect size below measurement noise, compounded by a $2^K$ 
 - Cheap Shapley: In-Run Data Shapley (Wang et al. 2024) computes Shapley values within a single training run using gradient checkpoints. *(frontier — verify)* Extension from example-level to source-level aggregation at pretraining scale is claimed in follow-ups but not independently reproduced.
 - Data markets and pricing under overlap *(frontier — verify)*: extensions of Agarwal, Dahleh & Sarkar (EC 2019) to correlated sellers.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does proxy-scale per-source marginal value predict target-scale marginal value in rank order?
@@ -113,23 +116,24 @@ The obstruction is **effect size below measurement noise, compounded by a $2^K$ 
 
 ## 9. Key References
 
-- **[Foundational]** L. S. Shapley. *A Value for n-Person Games.* Contributions to the Theory of Games II, Princeton University Press, 1953.
-- **[Foundational]** A. Ghorbani, J. Zou. *Data Shapley: Equitable Valuation of Data for Machine Learning.* ICML 2019. — arXiv:1904.02868
-- **[Foundational]** P. W. Koh, P. Liang. *Understanding Black-box Predictions via Influence Functions.* ICML 2017. — arXiv:1703.04730
-- **[SOTA]** Q. Liu, X. Zheng, N. Muennighoff, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR 2025. — arXiv:2407.01492
-- **[SOTA]** J. Ye, P. Liu, Q. Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — arXiv:2403.16952
-- **[SOTA]** S. M. Xie, H. Pham, X. Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — arXiv:2305.10429
-- **[SOTA]** L. Engstrom, A. Feldmann, A. Mądry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024. — arXiv:2401.12926
-- **[SOTA]** S. M. Park, K. Georgiev, A. Ilyas, G. Leclerc, A. Mądry. *TRAK: Attributing Model Behavior at Scale.* ICML 2023. — arXiv:2303.14186
-- **[SOTA]** A. Ilyas, S. M. Park, L. Engstrom, G. Leclerc, A. Mądry. *Datamodels: Predicting Predictions from Training Data.* ICML 2022. — arXiv:2202.00622
-- **[Empirical]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — arXiv:2305.16264
-- **[Empirical]** S. Goyal, P. Maini, Z. C. Lipton, A. Raghunathan, J. Z. Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR 2024. — arXiv:2404.07177
-- **[Empirical]** K. Lee, D. Ippolito, A. Nystrom, et al. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — arXiv:2107.06499
-- **[Empirical]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. S. Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — arXiv:2206.14486
-- **[Benchmark]** S. Y. Gadre, G. Ilharco, A. Fang, et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS 2023. — arXiv:2304.14108
-- **[Benchmark]** J. Li, A. Fang, G. Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* NeurIPS 2024. — arXiv:2406.11794
-- **[Related]** A. Agarwal, M. Dahleh, T. Sarkar. *A Marketplace for Data: An Algorithmic Solution.* ACM EC 2019. — arXiv:1805.08125
-- **[Survey]** Y. Kwon, J. Zou. *Beta Shapley: A Unified and Noise-Reduced Data Valuation Framework for Machine Learning.* AISTATS 2022. — arXiv:2110.14049
+- **[Foundational]** L. S. Shapley. *A Value for n-Person Games.* Contributions to the Theory of Games II, Princeton University Press, 1953 — [DOI](https://doi.org/10.7249/p0295)
+- **[Foundational]** A. Ghorbani, J. Zou. *Data Shapley: Equitable Valuation of Data for Machine Learning.* ICML 2019. — [arXiv:1904.02868](https://arxiv.org/abs/1904.02868)
+- **[Foundational]** P. W. Koh, P. Liang. *Understanding Black-box Predictions via Influence Functions.* ICML 2017. — [arXiv:1703.04730](https://arxiv.org/abs/1703.04730)
+- **[SOTA]** Q. Liu, X. Zheng, N. Muennighoff, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR 2025. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[SOTA]** J. Ye, P. Liu, Q. Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* 2024. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[SOTA]** S. M. Xie, H. Pham, X. Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** L. Engstrom, A. Feldmann, A. Mądry. *DsDm: Model-Aware Dataset Selection with Datamodels.* ICML 2024. — [arXiv:2401.12926](https://arxiv.org/abs/2401.12926)
+- **[SOTA]** S. M. Park, K. Georgiev, A. Ilyas, G. Leclerc, A. Mądry. *TRAK: Attributing Model Behavior at Scale.* ICML 2023. — [arXiv:2303.14186](https://arxiv.org/abs/2303.14186)
+- **[SOTA]** A. Ilyas, S. M. Park, L. Engstrom, G. Leclerc, A. Mądry. *Datamodels: Predicting Predictions from Training Data.* ICML 2022. — [arXiv:2202.00622](https://arxiv.org/abs/2202.00622)
+- **[Empirical]** N. Muennighoff, A. M. Rush, B. Barak, et al. *Scaling Data-Constrained Language Models.* NeurIPS 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Empirical]** S. Goyal, P. Maini, Z. C. Lipton, A. Raghunathan, J. Z. Kolter. *Scaling Laws for Data Filtering — Data Curation Cannot Be Compute Agnostic.* CVPR 2024. — [arXiv:2404.07177](https://arxiv.org/abs/2404.07177) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02142)
+- **[Empirical]** K. Lee, D. Ippolito, A. Nystrom, et al. *Deduplicating Training Data Makes Language Models Better.* ACL 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
+- **[Empirical]** B. Sorscher, R. Geirhos, S. Shekhar, S. Ganguli, A. S. Morcos. *Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning.* NeurIPS 2022. — [arXiv:2206.14486](https://arxiv.org/abs/2206.14486) — [DOI](https://doi.org/10.52202/068431-1419)
+- **[Benchmark]** S. Y. Gadre, G. Ilharco, A. Fang, et al. *DataComp: In Search of the Next Generation of Multimodal Datasets.* NeurIPS 2023. — [arXiv:2304.14108](https://arxiv.org/abs/2304.14108) — [DOI](https://doi.org/10.52202/075280-1179)
+- **[Benchmark]** J. Li, A. Fang, G. Smyrnis, et al. *DataComp-LM: In Search of the Next Generation of Training Sets for Language Models.* NeurIPS 2024. — [arXiv:2406.11794](https://arxiv.org/abs/2406.11794) — [DOI](https://doi.org/10.52202/079017-0455)
+- **[Related]** A. Agarwal, M. Dahleh, T. Sarkar. *A Marketplace for Data: An Algorithmic Solution.* ACM EC 2019. — [arXiv:1805.08125](https://arxiv.org/abs/1805.08125)
+- **[Survey]** Y. Kwon, J. Zou. *Beta Shapley: A Unified and Noise-Reduced Data Valuation Framework for Machine Learning.* AISTATS 2022. — [arXiv:2110.14049](https://arxiv.org/abs/2110.14049)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Optimal Attention-to-Recurrence Ratio in Hybrid Architectures"
 topic: 09-model-design
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Attention-to-Recurrence Ratio in Hybrid Architectures
@@ -94,6 +95,8 @@ Second, the signal is small where measurement is cheap and large where it is exp
 - **Distillation as a cheap probe.** MOHAWK (Bick et al., 2024) and *The Mamba in the Llama* (Wang et al., NeurIPS 2024) convert a trained transformer into a hybrid by replacing a chosen subset of attention layers, which makes ratio sweeps cost distillation FLOPs rather than pretraining FLOPs. Whether the distilled $\rho^\star$ matches the pretrained $\rho^\star$ is untested and is itself a good experiment.
 - **Learned or adaptive schedules.** Search over $\pi$ rather than $\rho$, and per-head parallel hybrids (Hymba, NVIDIA 2024). Early, no scaling evidence.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *Parallelizing Linear Transformers with the Delta Rule over Sequence Length* ([DOI](https://doi.org/10.52202/079017-3668)); and Behrouz et al. (2025) on *Titans: Learning to Memorize at Test Time* ([DOI](https://doi.org/10.52202/085713-3786)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** Six arms at $N \approx 1.3$B non-embedding params, $D = 200$B tokens, $T = 8192$, identical data order, identical Mamba-2 recurrent primitive ($d_s = 128$), 2 seeds each. $\rho \in \{0, 1/16, 1/8, 1/4, 1/2, 1\}$, attention layers placed at evenly spaced indices. Total ≈ $1.9\times10^{22}$ FLOPs, about 3k H100-days.
@@ -110,18 +113,20 @@ in nats, plotted against $\rho$, with seed-variance error bars. **Decision rule:
 
 ## 9. Key References
 
-- **[Foundational]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — arXiv:2312.00752
-- **[Foundational]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — arXiv:2405.21060
-- **[SOTA]** Lieber, O., Lenz, B., Bata, H., et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — arXiv:2403.19887
-- **[SOTA]** De, S., Smith, S. L., Fernando, A., et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — arXiv:2402.19427
-- **[SOTA]** Waleffe, R., Byeon, W., Riach, D., et al. *An Empirical Study of Mamba-based Language Models.* 2024. — arXiv:2406.07887
-- **[SOTA]** Ren, L., Liu, Y., Lu, Y., et al. *Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling.* ICLR, 2025. — arXiv:2406.07522
-- **[Theory]** Jelassi, S., Brandfonbrener, D., Kakade, S., Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — arXiv:2402.01032
-- **[Theory]** Merrill, W., Petty, J., Sabharwal, A. *The Illusion of State in State-Space Models.* ICML, 2024. — arXiv:2404.08819
-- **[Theory/Empirical]** Arora, S., Eyuboglu, S., Timalsina, A., et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — arXiv:2312.04927
-- **[Empirical]** Park, J., Park, J., Xiong, Z., et al. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — arXiv:2402.04248
-- **[Method]** Wang, J., Paliotta, D., May, A., Rush, A. M., Dao, T. *The Mamba in the Llama: Distilling and Accelerating Hybrid Models.* NeurIPS, 2024. — arXiv:2408.15237
-- **[Survey]** Tiezzi, M., Casoni, M., Betti, A., et al. *Back to Recurrent Processing at the Crossroad of Transformers and State-Space Models.* Nature Machine Intelligence, 2025.
+- **[Foundational]** Gu, A., Dao, T. *Mamba: Linear-Time Sequence Modeling with Selective State Spaces.* COLM, 2024. — [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
+- **[Foundational]** Dao, T., Gu, A. *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* ICML, 2024. — [arXiv:2405.21060](https://arxiv.org/abs/2405.21060)
+- **[SOTA]** Lieber, O., Lenz, B., Bata, H., et al. *Jamba: A Hybrid Transformer-Mamba Language Model.* 2024. — [arXiv:2403.19887](https://arxiv.org/abs/2403.19887)
+- **[SOTA]** De, S., Smith, S. L., Fernando, A., et al. *Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models.* 2024. — [arXiv:2402.19427](https://arxiv.org/abs/2402.19427)
+- **[SOTA]** Waleffe, R., Byeon, W., Riach, D., et al. *An Empirical Study of Mamba-based Language Models.* 2024. — [arXiv:2406.07887](https://arxiv.org/abs/2406.07887)
+- **[SOTA]** Ren, L., Liu, Y., Lu, Y., et al. *Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling.* ICLR, 2025. — [arXiv:2406.07522](https://arxiv.org/abs/2406.07522)
+- **[Theory]** Jelassi, S., Brandfonbrener, D., Kakade, S., Malach, E. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML, 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Theory]** Merrill, W., Petty, J., Sabharwal, A. *The Illusion of State in State-Space Models.* ICML, 2024. — [arXiv:2404.08819](https://arxiv.org/abs/2404.08819)
+- **[Theory/Empirical]** Arora, S., Eyuboglu, S., Timalsina, A., et al. *Zoology: Measuring and Improving Recall in Efficient Language Models.* ICLR, 2024. — [arXiv:2312.04927](https://arxiv.org/abs/2312.04927)
+- **[Empirical]** Park, J., Park, J., Xiong, Z., et al. *Can Mamba Learn How to Learn? A Comparative Study on In-Context Learning Tasks.* ICML, 2024. — [arXiv:2402.04248](https://arxiv.org/abs/2402.04248)
+- **[Method]** Wang, J., Paliotta, D., May, A., Rush, A. M., Dao, T. *The Mamba in the Llama: Distilling and Accelerating Hybrid Models.* NeurIPS, 2024. — [arXiv:2408.15237](https://arxiv.org/abs/2408.15237) — [DOI](https://doi.org/10.52202/079017-1996)
+- **[Survey]** Tiezzi, M., Casoni, M., Betti, A., et al. *Back to Recurrent Processing at the Crossroad of Transformers and State-Space Models.* Nature Machine Intelligence, 2025 — [DOI](https://doi.org/10.1038/s42256-025-01034-6)
+- **[SOTA]** Songlin Yang, Bailin Wang, et al.. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length.* 2024. — [DOI](https://doi.org/10.52202/079017-3668)
+- **[SOTA]** Ali Behrouz, Peilin Zhong, Vahab Mirrokni. *Titans: Learning to Memorize at Test Time.* 2025. — [DOI](https://doi.org/10.52202/085713-3786)
 
 ## 10. Worked Example
 

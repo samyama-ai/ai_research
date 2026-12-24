@@ -4,10 +4,11 @@ title: "Benchmark Contamination Inflates Measured Factual Accuracy"
 topic: 21-factuality
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benchmark Contamination Inflates Measured Factual Accuracy
@@ -119,20 +120,20 @@ Secondary readout: detector recall of $Z$ at each $d$, split verbatim versus rep
 
 ## 9. Key References
 
-- **[Foundational]** Tom Brown et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020. — arXiv:2005.14165 (Section 4: the original $n$-gram contamination analysis)
-- **[Foundational]** Inbal Magar, Roy Schwartz. *Data Contamination: From Memorization to Exploitation.* ACL, 2022. — arXiv:2203.08242
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — arXiv:2405.00332
-- **[SOTA]** Michael Duan et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[SOTA]** Shuo Yang et al. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR, 2025. — arXiv:2406.19314
-- **[Established]** Nicholas Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[Established]** Aryo Pradipta Gema et al. *Are We Done with MMLU?* NAACL, 2025. — arXiv:2406.04127
-- **[Established]** Chunyuan Deng et al. *Investigating Data Contamination in Modern Benchmarks for Large Language Models.* NAACL, 2024. — arXiv:2311.09783
-- **[Theory]** Adam Tauman Kalai, Santosh Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Survey]** Oscar Sainz et al. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for Each Benchmark.* Findings of EMNLP, 2023. — arXiv:2310.18018
-- **[Survey]** Simone Balloccu et al. *Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs.* EACL, 2024. — arXiv:2402.03927
-- **[Survey]** Cheng Xu et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
+- **[Foundational]** Tom Brown et al. *Language Models are Few-Shot Learners.* NeurIPS, 2020. — [arXiv:2005.14165](https://arxiv.org/abs/2005.14165) (Section 4: the original $n$-gram contamination analysis)
+- **[Foundational]** Inbal Magar, Roy Schwartz. *Data Contamination: From Memorization to Exploitation.* ACL, 2022. — [arXiv:2203.08242](https://arxiv.org/abs/2203.08242) — [DOI](https://doi.org/10.18653/v1/2022.acl-short.18)
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Hugh Zhang et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[SOTA]** Michael Duan et al. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[SOTA]** Shuo Yang et al. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[SOTA]** Colin White et al. *LiveBench: A Challenging, Contamination-Free LLM Benchmark.* ICLR, 2025. — [arXiv:2406.19314](https://arxiv.org/abs/2406.19314)
+- **[Established]** Nicholas Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[Established]** Aryo Pradipta Gema et al. *Are We Done with MMLU?* NAACL, 2025. — [arXiv:2406.04127](https://arxiv.org/abs/2406.04127)
+- **[Established]** Chunyuan Deng et al. *Investigating Data Contamination in Modern Benchmarks for Large Language Models.* NAACL, 2024. — [arXiv:2311.09783](https://arxiv.org/abs/2311.09783)
+- **[Theory]** Adam Tauman Kalai, Santosh Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Survey]** Oscar Sainz et al. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for Each Benchmark.* Findings of EMNLP, 2023. — [arXiv:2310.18018](https://arxiv.org/abs/2310.18018) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[Survey]** Simone Balloccu et al. *Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs.* EACL, 2024. — [arXiv:2402.03927](https://arxiv.org/abs/2402.03927)
+- **[Survey]** Cheng Xu et al. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Optimality Gap of BPE Merges"
 topic: 01-tokenization
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimality Gap of BPE Merges
@@ -90,6 +91,8 @@ Three named obstructions.
 - Tokenizer-aware scaling laws: fitting $\mathrm{BPB}(C, \rho)$ so a compression change can be priced in compute-equivalent terms *(frontier — verify)*.
 - Byte-level and tokenizer-free models (byte-latent / dynamic-patching architectures) which, if they close the gap with tokenized models, dissolve the problem rather than solve it *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Kumar (2024) on *Large language models (LLMs): survey, technical frameworks, and future challenges* ([DOI](https://doi.org/10.1007/s10462-024-10888-y)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does closing the greedy merge gap change bits-per-byte at fixed compute?
@@ -102,16 +105,18 @@ Three named obstructions.
 ## 9. Key References
 
 - **[Foundational]** Philip Gage. *A New Algorithm for Data Compression.* The C Users Journal, 1994.
-- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — arXiv:1508.07909
-- **[SOTA — theory]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL 2023. — arXiv:2306.16837
-- **[SOTA — theory]** László Kozma, Johannes Voderholzer. *Theoretical Analysis of Byte-Pair Encoding.* arXiv preprint, 2024.
-- **[SOTA — theory]** Philip Whittington, Gregor Bachmann, Tiago Pimentel. *Tokenisation Is NP-Complete.* arXiv preprint, 2024.
-- **[SOTA — empirical]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — arXiv:2402.18376
-- **[Empirical]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding Is Suboptimal for Language Model Pretraining.* Findings of EMNLP 2020. — arXiv:2004.03720
-- **[Empirical]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and Its Correlation with Model Performance.* Findings of ACL 2024. — arXiv:2403.06265
-- **[Empirical]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed Is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024.
-- **[Survey/context]** Matthias Gallé. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019.
-- **[Context]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — arXiv:1804.10959
+- **[Foundational]** Rico Sennrich, Barry Haddow, Alexandra Birch. *Neural Machine Translation of Rare Words with Subword Units.* ACL 2016. — [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [DOI](https://doi.org/10.18653/v1/p16-1162)
+- **[SOTA — theory]** Vilém Zouhar, Clara Meister, Juan Luis Gastaldi, Li Du, Mrinmaya Sachan, Ryan Cotterell. *A Formal Perspective on Byte-Pair Encoding.* Findings of ACL 2023. — [arXiv:2306.16837](https://arxiv.org/abs/2306.16837) — [DOI](https://doi.org/10.3929/ethz-b-000643303)
+- **[SOTA — theory]** László Kozma, Johannes Voderholzer. *Theoretical Analysis of Byte-Pair Encoding.* arXiv preprint, 2024 — [DOI](https://doi.org/10.4230/lipics.esa.2026.80)
+- **[SOTA — theory]** Philip Whittington, Gregor Bachmann, Tiago Pimentel. *Tokenisation Is NP-Complete.* arXiv preprint, 2024 — [arXiv:2412.15210](https://arxiv.org/abs/2412.15210)
+- **[SOTA — empirical]** Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner. *Tokenization Is More Than Compression.* EMNLP 2024. — [arXiv:2402.18376](https://arxiv.org/abs/2402.18376) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.40)
+- **[Empirical]** Kaj Bostrom, Greg Durrett. *Byte Pair Encoding Is Suboptimal for Language Model Pretraining.* Findings of EMNLP 2020. — [arXiv:2004.03720](https://arxiv.org/abs/2004.03720) — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.414)
+- **[Empirical]** Omer Goldman, Avi Caciularu, Matan Eyal, Kris Cao, Idan Szpektor, Reut Tsarfaty. *Unpacking Tokenization: Evaluating Text Compression and Its Correlation with Model Performance.* Findings of ACL 2024. — [arXiv:2403.06265](https://arxiv.org/abs/2403.06265) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.134)
+- **[Empirical]** Omri Uzan, Craig W. Schmidt, Chris Tanner, Yuval Pinter. *Greed Is All You Need: An Evaluation of Tokenizer Inference Methods.* ACL 2024 — [DOI](https://doi.org/10.18653/v1/2024.acl-short.73)
+- **[Survey/context]** Matthias Gallé. *Investigating the Effectiveness of BPE: The Power of Shorter Sequences.* EMNLP-IJCNLP 2019 — [DOI](https://doi.org/10.18653/v1/d19-1141)
+- **[Context]** Taku Kudo. *Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates.* ACL 2018. — [arXiv:1804.10959](https://arxiv.org/abs/1804.10959) — [DOI](https://doi.org/10.18653/v1/p18-1007)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Pranjal Kumar. *Large language models (LLMs): survey, technical frameworks, and future challenges.* 2024. — [DOI](https://doi.org/10.1007/s10462-024-10888-y)
 
 ## 10. Worked Example
 

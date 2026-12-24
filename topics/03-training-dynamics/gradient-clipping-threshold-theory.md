@@ -4,10 +4,11 @@ title: "Gradient Clipping Threshold Theory"
 topic: 03-training-dynamics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gradient Clipping Threshold Theory
@@ -106,17 +107,17 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Razvan Pascanu, Tomas Mikolov, Yoshua Bengio. *On the difficulty of training recurrent neural networks.* ICML, 2013. — arXiv:1211.5063
-- **[Foundational/Theory]** Jingzhao Zhang, Tianxing He, Suvrit Sra, Ali Jadbabaie. *Why Gradient Clipping Accelerates Training: A Theoretical Justification for Adaptivity.* ICLR, 2020. — arXiv:1905.11881
-- **[SOTA-theory]** Anastasia Koloskova, Hadrien Hendrikx, Sebastian U. Stich. *Revisiting Gradient Clipping: Stochastic bias and tight convergence guarantees.* ICML, 2023. — arXiv:2305.01588
-- **[Theory]** Eduard Gorbunov, Marina Danilova, Alexander Gasnikov. *Stochastic Optimization with Heavy-Tailed Noise via Accelerated Gradient Clipping.* NeurIPS, 2020. — arXiv:2005.10785
-- **[Empirical]** Jingzhao Zhang, Sai Praneeth Karimireddy, Andreas Veit, Seungyeon Kim, Sashank Reddi, Sanjiv Kumar, Suvrit Sra. *Why are Adaptive Methods Good for Attention Models?* NeurIPS, 2020. — arXiv:1912.03194
-- **[SOTA-method]** Andrew Brock, Soham De, Samuel L. Smith, Karen Simonyan. *High-Performance Large-Scale Image Recognition Without Normalization.* ICML, 2021. — arXiv:2102.06171
-- **[Method]** Prem Seetharaman, Gordon Wichern, Bryan Pardo, Jonathan Le Roux. *AutoClip: Adaptive Gradient Clipping for Source Separation Networks.* IEEE MLSP, 2020.
-- **[DP]** Martín Abadi, Andy Chu, Ian Goodfellow, H. Brendan McMahan, Ilya Mironov, Kunal Talwar, Li Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- **[DP-SOTA]** Zhiqi Bu, Yu-Xiang Wang, Sheng Zha, George Karypis. *Automatic Clipping: Differentially Private Deep Learning Made Easier and Stronger.* NeurIPS, 2023. — arXiv:2206.07136
-- **[Empirical]** Mitchell Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — arXiv:2309.14322
-- **[Systems]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — arXiv:2204.02311
+- **[Foundational]** Razvan Pascanu, Tomas Mikolov, Yoshua Bengio. *On the difficulty of training recurrent neural networks.* ICML, 2013. — [arXiv:1211.5063](https://arxiv.org/abs/1211.5063)
+- **[Foundational/Theory]** Jingzhao Zhang, Tianxing He, Suvrit Sra, Ali Jadbabaie. *Why Gradient Clipping Accelerates Training: A Theoretical Justification for Adaptivity.* ICLR, 2020. — [arXiv:1905.11881](https://arxiv.org/abs/1905.11881)
+- **[SOTA-theory]** Anastasia Koloskova, Hadrien Hendrikx, Sebastian U. Stich. *Revisiting Gradient Clipping: Stochastic bias and tight convergence guarantees.* ICML, 2023. — [arXiv:2305.01588](https://arxiv.org/abs/2305.01588)
+- **[Theory]** Eduard Gorbunov, Marina Danilova, Alexander Gasnikov. *Stochastic Optimization with Heavy-Tailed Noise via Accelerated Gradient Clipping.* NeurIPS, 2020. — [arXiv:2005.10785](https://arxiv.org/abs/2005.10785)
+- **[Empirical]** Jingzhao Zhang, Sai Praneeth Karimireddy, Andreas Veit, Seungyeon Kim, Sashank Reddi, Sanjiv Kumar, Suvrit Sra. *Why are Adaptive Methods Good for Attention Models?* NeurIPS, 2020. — [arXiv:1912.03194](https://arxiv.org/abs/1912.03194)
+- **[SOTA-method]** Andrew Brock, Soham De, Samuel L. Smith, Karen Simonyan. *High-Performance Large-Scale Image Recognition Without Normalization.* ICML, 2021. — [arXiv:2102.06171](https://arxiv.org/abs/2102.06171)
+- **[Method]** Prem Seetharaman, Gordon Wichern, Bryan Pardo, Jonathan Le Roux. *AutoClip: Adaptive Gradient Clipping for Source Separation Networks.* IEEE MLSP, 2020 — [DOI](https://doi.org/10.1109/mlsp49062.2020.9231926)
+- **[DP]** Martín Abadi, Andy Chu, Ian Goodfellow, H. Brendan McMahan, Ilya Mironov, Kunal Talwar, Li Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[DP-SOTA]** Zhiqi Bu, Yu-Xiang Wang, Sheng Zha, George Karypis. *Automatic Clipping: Differentially Private Deep Learning Made Easier and Stronger.* NeurIPS, 2023. — [arXiv:2206.07136](https://arxiv.org/abs/2206.07136) — [DOI](https://doi.org/10.52202/075280-1808)
+- **[Empirical]** Mitchell Wortsman et al. *Small-scale proxies for large-scale Transformer training instabilities.* ICLR, 2024. — [arXiv:2309.14322](https://arxiv.org/abs/2309.14322)
+- **[Systems]** Aakanksha Chowdhery et al. *PaLM: Scaling Language Modeling with Pathways.* JMLR, 2023. — [arXiv:2204.02311](https://arxiv.org/abs/2204.02311)
 
 ## 10. Worked Example
 

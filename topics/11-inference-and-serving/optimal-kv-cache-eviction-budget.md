@@ -4,10 +4,11 @@ title: "Optimal KV Cache Eviction Under Fixed Memory Budget"
 topic: 11-inference-and-serving
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal KV Cache Eviction Under Fixed Memory Budget
@@ -100,6 +101,8 @@ The second obstruction: aggregate benchmark scores do not measure what they name
 - **Merging rather than dropping.** Value-averaging evicted tokens into retained slots; reported gains are small and rarely ablated against simply enlarging $B$ by the same bytes.
 - **Benchmark reform.** SCBench and needle-variant suites stratified by dependence on evicted spans.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2024) on *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention* ([DOI](https://doi.org/10.52202/079017-1663)); and Yuan et al. (2025) on *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.1126)).
+
 ## 8. Concrete Next Experiment
 
 **The matched-byte frontier, run once, properly.**
@@ -112,19 +115,21 @@ The second obstruction: aggregate benchmark scores do not measure what they name
 
 ## 9. Key References
 
-- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — arXiv:2309.17453
-- **[Foundational]** Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — arXiv:2306.14048
-- **[Foundational]** Liu, Desai, Liao, Wang, Xie, Xu, Kyrillidis, Shrivastava. *Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time.* NeurIPS 2023. — arXiv:2305.17118
-- **[SOTA]** Li, Huang, Yang, Hu, Zhang, Wang, Chen, Chen, et al. *SnapKV: LLM Knows What You Are Looking for Before Generation.* NeurIPS 2024. — arXiv:2404.14469
-- **[SOTA]** Tang, Zhao, Zhu, Cai, Han, Dai, Chen. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML 2024. — arXiv:2406.10774
-- **[SOTA]** Xiao, Tang, Zhu, Han, Chen, Han. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR 2025. — arXiv:2410.10819
-- **[Theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — arXiv:2402.01032
-- **[Control arm]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML 2024. — arXiv:2402.02750
-- **[Evaluation]** Yuan, Liu, Zhong, Chuang, Li, Wang, Yin, Hu. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP 2024. — arXiv:2407.01527
-- **[Evaluation]** Li, Zhang, Jiang, Qianhui Wu, Xufang Luo, et al. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods.* ICLR 2025. — arXiv:2412.10319
-- **[Related]** Oren, Hassid, Adi, Schwartz. *Transformers are Multi-State RNNs.* EMNLP 2024 (TOVA policy). — arXiv:2401.06104
-- **[Related]** Ge, Zhang, Liu, Zhang, Han, Gao. *Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs.* ICLR 2024. — arXiv:2310.01801
+- **[Foundational]** Xiao, Tian, Chen, Han, Lewis. *Efficient Streaming Language Models with Attention Sinks.* ICLR 2024. — [arXiv:2309.17453](https://arxiv.org/abs/2309.17453)
+- **[Foundational]** Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. — [arXiv:2306.14048](https://arxiv.org/abs/2306.14048) — [DOI](https://doi.org/10.52202/075280-1506)
+- **[Foundational]** Liu, Desai, Liao, Wang, Xie, Xu, Kyrillidis, Shrivastava. *Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time.* NeurIPS 2023. — [arXiv:2305.17118](https://arxiv.org/abs/2305.17118) — [DOI](https://doi.org/10.52202/075280-2279)
+- **[SOTA]** Li, Huang, Yang, Hu, Zhang, Wang, Chen, Chen, et al. *SnapKV: LLM Knows What You Are Looking for Before Generation.* NeurIPS 2024. — [arXiv:2404.14469](https://arxiv.org/abs/2404.14469) — [DOI](https://doi.org/10.52202/079017-0722)
+- **[SOTA]** Tang, Zhao, Zhu, Cai, Han, Dai, Chen. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML 2024. — [arXiv:2406.10774](https://arxiv.org/abs/2406.10774)
+- **[SOTA]** Xiao, Tang, Zhu, Han, Chen, Han. *DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads.* ICLR 2025. — [arXiv:2410.10819](https://arxiv.org/abs/2410.10819)
+- **[Theory]** Jelassi, Brandfonbrener, Kakade, Malach. *Repeat After Me: Transformers are Better than State Space Models at Copying.* ICML 2024. — [arXiv:2402.01032](https://arxiv.org/abs/2402.01032)
+- **[Control arm]** Liu, Yuan, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML 2024. — [arXiv:2402.02750](https://arxiv.org/abs/2402.02750)
+- **[Evaluation]** Yuan, Liu, Zhong, Chuang, Li, Wang, Yin, Hu. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches.* Findings of EMNLP 2024. — [arXiv:2407.01527](https://arxiv.org/abs/2407.01527)
+- **[Evaluation]** Li, Zhang, Jiang, Qianhui Wu, Xufang Luo, et al. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods.* ICLR 2025. — [arXiv:2412.10319](https://arxiv.org/abs/2412.10319)
+- **[Related]** Oren, Hassid, Adi, Schwartz. *Transformers are Multi-State RNNs.* EMNLP 2024 (TOVA policy). — [arXiv:2401.06104](https://arxiv.org/abs/2401.06104) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.1043)
+- **[Related]** Ge, Zhang, Liu, Zhang, Han, Gao. *Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs.* ICLR 2024. — [arXiv:2310.01801](https://arxiv.org/abs/2310.01801)
 - **[Survey]** Shi, Zhang, Yang, et al. *Keep the Cost Down: A Review on Methods to Optimize LLM's KV-Cache Consumption.* COLM 2024.
+- **[SOTA]** Huiqiang Jiang, Yucheng Li, et al.. *MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention.* 2024. — [DOI](https://doi.org/10.52202/079017-1663)
+- **[SOTA]** Jingyang Yuan, Huazuo Gao, et al.. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1126)
 
 ## 10. Worked Example
 

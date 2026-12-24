@@ -4,10 +4,11 @@ title: "Decoding Strategies That Trade Diversity Against Factuality"
 topic: 21-factuality
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decoding Strategies That Trade Diversity Against Factuality
@@ -96,6 +97,8 @@ Secondary obstructions: (i) **non-identifiability** — a decoder change alters 
 - **Diversity collapse from alignment and from synthetic training data** (Guo et al., NAACL Findings 2024; Kirk et al. 2024) — relevant because it changes $p_\theta$ before any decoder is applied.
 - **Constrained/grounded decoding**, where truncation is by an external validity check rather than by probability mass.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does any published factuality decoder dominate a tuned temperature at matched semantic diversity?
@@ -107,19 +110,21 @@ Secondary obstructions: (i) **non-identifiability** — a decoder change alters 
 
 ## 9. Key References
 
-- **[Foundational]** Ari Holtzman, Jan Buys, Li Du, Maxwell Forbes, Yejin Choi. *The Curious Case of Neural Text Degeneration.* ICLR, 2020. — arXiv:1904.09751
-- **[Foundational]** Hugh Zhang, Daniel Duckworth, Daphne Ippolito, Arvind Neelakantan. *Trading Off Diversity and Quality in Natural Language Generation.* HumEval Workshop, 2021. — arXiv:2004.10450
-- **[SOTA]** Nayeon Lee, Wei Ping, Peng Xu, Mostofa Patwary, Pascale Fung, Mohammad Shoeybi, Bryan Catanzaro. *Factuality Enhanced Language Models for Open-Ended Text Generation.* NeurIPS, 2022. — arXiv:2206.04624
-- **[SOTA]** Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon Kim, James Glass, Pengcheng He. *DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models.* ICLR, 2024. — arXiv:2309.03883
-- **[SOTA]** Xiang Lisa Li, Ari Holtzman, Daniel Fried, Percy Liang, Jason Eisner, Tatsunori Hashimoto, Luke Zettlemoyer, Mike Lewis. *Contrastive Decoding: Open-ended Text Generation as Optimization.* ACL, 2023. — arXiv:2210.15097
-- **[Method]** Clara Meister, Tiago Pimentel, Gian Wiher, Ryan Cotterell. *Locally Typical Sampling.* TACL, 2023. — arXiv:2202.00666
-- **[Method]** John Hewitt, Christopher D. Manning, Percy Liang. *Truncation Sampling as Language Model Desmoothing.* Findings of EMNLP, 2022. — arXiv:2210.15191
-- **[Measurement]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — arXiv:2305.14251
-- **[Measurement]** Krishna Pillutla, Swabha Swayamdipta, Rowan Zellers, John Thickstun, Sean Welleck, Yejin Choi, Zaid Harchaoui. *MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers.* NeurIPS, 2021. — arXiv:2102.01454
-- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — arXiv:2311.14648
-- **[Related]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024.
-- **[Related]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, Jelena Luketina, Eric Hambro, Edward Grefenstette, Roberta Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — arXiv:2310.06452
-- **[Related]** Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — arXiv:2203.11171
+- **[Foundational]** Ari Holtzman, Jan Buys, Li Du, Maxwell Forbes, Yejin Choi. *The Curious Case of Neural Text Degeneration.* ICLR, 2020. — [arXiv:1904.09751](https://arxiv.org/abs/1904.09751)
+- **[Foundational]** Hugh Zhang, Daniel Duckworth, Daphne Ippolito, Arvind Neelakantan. *Trading Off Diversity and Quality in Natural Language Generation.* HumEval Workshop, 2021. — [arXiv:2004.10450](https://arxiv.org/abs/2004.10450)
+- **[SOTA]** Nayeon Lee, Wei Ping, Peng Xu, Mostofa Patwary, Pascale Fung, Mohammad Shoeybi, Bryan Catanzaro. *Factuality Enhanced Language Models for Open-Ended Text Generation.* NeurIPS, 2022. — [arXiv:2206.04624](https://arxiv.org/abs/2206.04624) — [DOI](https://doi.org/10.52202/068431-2506)
+- **[SOTA]** Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon Kim, James Glass, Pengcheng He. *DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models.* ICLR, 2024. — [arXiv:2309.03883](https://arxiv.org/abs/2309.03883)
+- **[SOTA]** Xiang Lisa Li, Ari Holtzman, Daniel Fried, Percy Liang, Jason Eisner, Tatsunori Hashimoto, Luke Zettlemoyer, Mike Lewis. *Contrastive Decoding: Open-ended Text Generation as Optimization.* ACL, 2023. — [arXiv:2210.15097](https://arxiv.org/abs/2210.15097)
+- **[Method]** Clara Meister, Tiago Pimentel, Gian Wiher, Ryan Cotterell. *Locally Typical Sampling.* TACL, 2023. — [arXiv:2202.00666](https://arxiv.org/abs/2202.00666) — [DOI](https://doi.org/10.3929/ethz-b-000597055)
+- **[Method]** John Hewitt, Christopher D. Manning, Percy Liang. *Truncation Sampling as Language Model Desmoothing.* Findings of EMNLP, 2022. — [arXiv:2210.15191](https://arxiv.org/abs/2210.15191) — [DOI](https://doi.org/10.18653/v1/2022.findings-emnlp.249)
+- **[Measurement]** Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.* EMNLP, 2023. — [arXiv:2305.14251](https://arxiv.org/abs/2305.14251)
+- **[Measurement]** Krishna Pillutla, Swabha Swayamdipta, Rowan Zellers, John Thickstun, Sean Welleck, Yejin Choi, Zaid Harchaoui. *MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers.* NeurIPS, 2021. — [arXiv:2102.01454](https://arxiv.org/abs/2102.01454)
+- **[Theory]** Adam Tauman Kalai, Santosh S. Vempala. *Calibrated Language Models Must Hallucinate.* STOC, 2024. — [arXiv:2311.14648](https://arxiv.org/abs/2311.14648) — [DOI](https://doi.org/10.1145/3618260.3649777)
+- **[Related]** Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, Yarin Gal. *Detecting hallucinations in large language models using semantic entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[Related]** Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, Jelena Luketina, Eric Hambro, Edward Grefenstette, Roberta Raileanu. *Understanding the Effects of RLHF on LLM Generalisation and Diversity.* ICLR, 2024. — [arXiv:2310.06452](https://arxiv.org/abs/2310.06452)
+- **[Related]** Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* ICLR, 2023. — [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

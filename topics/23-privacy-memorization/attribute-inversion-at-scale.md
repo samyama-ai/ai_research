@@ -4,10 +4,11 @@ title: "Model Inversion for Attribute Reconstruction at Scale"
 topic: 23-privacy-memorization
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model Inversion for Attribute Reconstruction at Scale
@@ -117,19 +118,19 @@ The obstruction is **confounded measurement compounded by absent ground truth**,
 
 ## 9. Key References
 
-- **[Foundational]** Irit Dinur, Kobbi Nissim. *Revealing Information while Preserving Privacy.* PODS, 2003.
+- **[Foundational]** Irit Dinur, Kobbi Nissim. *Revealing Information while Preserving Privacy.* PODS, 2003 — [DOI](https://doi.org/10.1145/773153.773173)
 - **[Foundational]** Matthew Fredrikson, Eric Lantz, Somesh Jha, Simon Lin, David Page, Thomas Ristenpart. *Privacy in Pharmacogenetics: An End-to-End Case Study of Personalized Warfarin Dosing.* USENIX Security, 2014.
-- **[Foundational]** Matt Fredrikson, Somesh Jha, Thomas Ristenpart. *Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures.* ACM CCS, 2015.
-- **[SOTA]** Borja Balle, Giovanni Cherubin, Jamie Hayes. *Reconstructing Training Data with Informed Adversaries.* IEEE S&P, 2022.
-- **[SOTA]** Nicholas Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — arXiv:2311.17035
-- **[SOTA]** Nils Lukas, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, Santiago Zanella-Béguelin. *Analyzing Leakage of Personally Identifiable Information in Language Models.* IEEE S&P, 2023.
-- **[Critique]** Bargav Jayaraman, David Evans. *Are Attribute Inference Attacks Just Imputation?* ACM CCS, 2022.
-- **[Critique]** Ngoc-Bao Nguyen, Keshigeyan Chandrasegaran, Milad Abdollahzadeh, Ngai-Man Cheung. *Re-thinking Model Inversion Attacks Against Deep Neural Networks.* CVPR, 2023.
-- **[Critique]** Michael Aerni, Jie Zhang, Florian Tramèr. *Evaluations of Machine Learning Privacy Defenses are Misleading.* ACM CCS, 2024.
-- **[Theory]** Chuan Guo, Brian Karrer, Kamalika Chaudhuri, Laurens van der Maaten. *Bounding Training Data Reconstruction in Private (Deep) Learning.* ICML, 2022.
-- **[Related]** Robin Staab, Mark Vero, Mislav Balunović, Martin Vechev. *Beyond Memorization: Violating Privacy via Inference with Large Language Models.* ICLR, 2024. — arXiv:2310.07298
-- **[Survey]** Sayanton V. Dibbo. *SoK: Model Inversion Attack Landscape: Taxonomy, Challenges, and Future Roadmap.* IEEE CSF, 2023.
+- **[Foundational]** Matt Fredrikson, Somesh Jha, Thomas Ristenpart. *Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures.* ACM CCS, 2015 — [DOI](https://doi.org/10.1145/2810103.2813677)
+- **[SOTA]** Borja Balle, Giovanni Cherubin, Jamie Hayes. *Reconstructing Training Data with Informed Adversaries.* IEEE S&P, 2022 — [DOI](https://doi.org/10.1109/sp46214.2022.9833677)
+- **[SOTA]** Nicholas Carlini et al. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Milad Nasr et al. *Scalable Extraction of Training Data from (Production) Language Models.* 2023. — [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
+- **[SOTA]** Nils Lukas, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, Santiago Zanella-Béguelin. *Analyzing Leakage of Personally Identifiable Information in Language Models.* IEEE S&P, 2023 — [DOI](https://doi.org/10.1109/sp46215.2023.10179300)
+- **[Critique]** Bargav Jayaraman, David Evans. *Are Attribute Inference Attacks Just Imputation?* ACM CCS, 2022 — [DOI](https://doi.org/10.1145/3548606.3560663)
+- **[Critique]** Ngoc-Bao Nguyen, Keshigeyan Chandrasegaran, Milad Abdollahzadeh, Ngai-Man Cheung. *Re-thinking Model Inversion Attacks Against Deep Neural Networks.* CVPR, 2023 — [DOI](https://doi.org/10.1109/cvpr52729.2023.01572)
+- **[Critique]** Michael Aerni, Jie Zhang, Florian Tramèr. *Evaluations of Machine Learning Privacy Defenses are Misleading.* ACM CCS, 2024 — [DOI](https://doi.org/10.1145/3658644.3690194)
+- **[Theory]** Chuan Guo, Brian Karrer, Kamalika Chaudhuri, Laurens van der Maaten. *Bounding Training Data Reconstruction in Private (Deep) Learning.* ICML, 2022 — [arXiv:2201.12383](https://arxiv.org/abs/2201.12383)
+- **[Related]** Robin Staab, Mark Vero, Mislav Balunović, Martin Vechev. *Beyond Memorization: Violating Privacy via Inference with Large Language Models.* ICLR, 2024. — [arXiv:2310.07298](https://arxiv.org/abs/2310.07298) — [DOI](https://doi.org/10.3929/ethz-b-000720050)
+- **[Survey]** Sayanton V. Dibbo. *SoK: Model Inversion Attack Landscape: Taxonomy, Challenges, and Future Roadmap.* IEEE CSF, 2023 — [DOI](https://doi.org/10.1109/csf57540.2023.00027)
 
 ## 10. Worked Example
 

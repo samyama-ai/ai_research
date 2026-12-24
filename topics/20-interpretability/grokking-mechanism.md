@@ -4,10 +4,11 @@ title: "Grokking Phase Transitions Mechanism"
 topic: 20-interpretability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grokking Phase Transitions Mechanism
@@ -86,6 +87,8 @@ Third, mild: compute is *not* the binding constraint. A $p=113$ grokking run is 
 - **Learning-theory groups** (Pehlevan/Bordelon at Harvard; Hu at Michigan; Sutherland's group) push the lazy-to-rich and sample-complexity-separation program toward deeper models.
 - **Optimizer-artifact line** (Prieto et al.; earlier Thilak et al. at Apple) argues part of the phenomenon is numerical rather than statistical. *(frontier — verify)* Reports that grokking-like delays appear during LLM pretraining on memorized-then-generalized factual associations remain circuit-unablated.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wang et al. (2025) on *Reinforcement Learning for Reasoning in Large Language Models with One Training Example* ([DOI](https://doi.org/10.52202/085713-4093)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the delay caused by weight norm, or by lazy-regime richness — the two confounded in every published intervention?
@@ -102,19 +105,20 @@ Third, mild: compute is *not* the binding constraint. A $p=113$ grokking run is 
 
 ## 9. Key References
 
-- **[Foundational]** Power, Burda, Edwards, Babuschkin, Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* ICLR 2022 MATH-AI Workshop. — arXiv:2201.02177
-- **[SOTA — mechanism]** Nanda, Chan, Lieberum, Smith, Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR 2023. — arXiv:2301.05217
-- **[SOTA — theory]** Mohamadi, Li, Wu, Sutherland. *Why Do You Grok? A Theoretical Analysis of Grokking Modular Addition.* ICML 2024.
-- Liu, Kitouni, Nolte, Michaud, Tegmark, Williams. *Towards Understanding Grokking: An Effective Theory of Representation Learning.* NeurIPS 2022. — arXiv:2205.10343
-- Liu, Michaud, Tegmark. *Omnigrok: Grokking Beyond Algorithmic Data.* ICLR 2023. — arXiv:2210.01117
-- Varma, Shah, Kenton, Kramár, Kumar. *Explaining Grokking through Circuit Efficiency.* 2023. — arXiv:2309.02390
-- Kumar, Bordelon, Gershman, Pehlevan. *Grokking as the Transition from Lazy to Rich Training Dynamics.* ICLR 2024. — arXiv:2310.06110
-- Lyu, Jin, Li, Du, Lee, Hu. *Dichotomy of Early and Late Phase Implicit Biases Can Provably Induce Grokking.* ICLR 2024.
-- Zhong, Liu, Tegmark, Andreas. *The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks.* NeurIPS 2023. — arXiv:2306.17844
-- Barak, Edelman, Goel, Kakade, Malach, Zhang. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS 2022. — arXiv:2207.08799
-- Thilak, Littwin, Zhai, Saremi, Susskind. *The Slingshot Mechanism: An Empirical Study of Adaptive Optimizers and the Grokking Phenomenon.* 2022. — arXiv:2206.04817
-- Prieto, Barsbey, Mediano, Birdal. *Grokking at the Edge of Numerical Stability.* 2025. — arXiv:2501.04697
-- **[Survey-adjacent]** Gromov. *Grokking Modular Arithmetic.* 2023. — arXiv:2301.02679
+- **[Foundational]** Power, Burda, Edwards, Babuschkin, Misra. *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets.* ICLR 2022 MATH-AI Workshop. — [arXiv:2201.02177](https://arxiv.org/abs/2201.02177)
+- **[SOTA — mechanism]** Nanda, Chan, Lieberum, Smith, Steinhardt. *Progress Measures for Grokking via Mechanistic Interpretability.* ICLR 2023. — [arXiv:2301.05217](https://arxiv.org/abs/2301.05217)
+- **[SOTA — theory]** Mohamadi, Li, Wu, Sutherland. *Why Do You Grok? A Theoretical Analysis of Grokking Modular Addition.* ICML 2024 — [arXiv:2407.12332](https://arxiv.org/abs/2407.12332)
+- Liu, Kitouni, Nolte, Michaud, Tegmark, Williams. *Towards Understanding Grokking: An Effective Theory of Representation Learning.* NeurIPS 2022. — [arXiv:2205.10343](https://arxiv.org/abs/2205.10343) — [DOI](https://doi.org/10.52202/068431-2511)
+- Liu, Michaud, Tegmark. *Omnigrok: Grokking Beyond Algorithmic Data.* ICLR 2023. — [arXiv:2210.01117](https://arxiv.org/abs/2210.01117)
+- Varma, Shah, Kenton, Kramár, Kumar. *Explaining Grokking through Circuit Efficiency.* 2023. — [arXiv:2309.02390](https://arxiv.org/abs/2309.02390)
+- Kumar, Bordelon, Gershman, Pehlevan. *Grokking as the Transition from Lazy to Rich Training Dynamics.* ICLR 2024. — [arXiv:2310.06110](https://arxiv.org/abs/2310.06110)
+- Lyu, Jin, Li, Du, Lee, Hu. *Dichotomy of Early and Late Phase Implicit Biases Can Provably Induce Grokking.* ICLR 2024 — [arXiv:2311.18817](https://arxiv.org/abs/2311.18817)
+- Zhong, Liu, Tegmark, Andreas. *The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks.* NeurIPS 2023. — [arXiv:2306.17844](https://arxiv.org/abs/2306.17844) — [DOI](https://doi.org/10.52202/075280-1186)
+- Barak, Edelman, Goel, Kakade, Malach, Zhang. *Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit.* NeurIPS 2022. — [arXiv:2207.08799](https://arxiv.org/abs/2207.08799) — [DOI](https://doi.org/10.52202/068431-1581)
+- Thilak, Littwin, Zhai, Saremi, Susskind. *The Slingshot Mechanism: An Empirical Study of Adaptive Optimizers and the Grokking Phenomenon.* 2022. — [arXiv:2206.04817](https://arxiv.org/abs/2206.04817)
+- Prieto, Barsbey, Mediano, Birdal. *Grokking at the Edge of Numerical Stability.* 2025. — [arXiv:2501.04697](https://arxiv.org/abs/2501.04697)
+- **[Survey-adjacent]** Gromov. *Grokking Modular Arithmetic.* 2023. — [arXiv:2301.02679](https://arxiv.org/abs/2301.02679)
+- **[SOTA]** Yiping Wang, Qing Kun Yang, et al.. *Reinforcement Learning for Reasoning in Large Language Models with One Training Example.* 2025. — [DOI](https://doi.org/10.52202/085713-4093)
 
 ## 10. Worked Example
 

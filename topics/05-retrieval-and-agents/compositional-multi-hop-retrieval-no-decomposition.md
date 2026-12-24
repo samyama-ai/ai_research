@@ -4,10 +4,11 @@ title: "Compositional Multi-Hop Retrieval without Query Decomposition"
 topic: 05-retrieval-and-agents
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compositional Multi-Hop Retrieval without Query Decomposition
@@ -91,6 +92,8 @@ Secondary: the theory cuts against the cheap solution. If the sign-rank bound is
 - **Reasoning-augmented embedders.** Training encoders on reasoning-intensive relevance (BRIGHT-style, Stanford/Princeton groups). These blur the problem statement: if the encoder internally does the decomposition, "no decomposition" is a claim about interface, not computation. Whether that distinction matters is itself contested.
 - **Agentic deep-research systems** amortize many hops with many LLM calls — they are the opposite corner of the cost/recall trade and serve as the upper-bound arm.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jin et al. (2025) on *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning* ([DOI](https://doi.org/10.52202/087201-0039)); and Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the single-pass recall deficit grow with hop count, or is it a constant offset?
@@ -107,17 +110,19 @@ Secondary: the theory cuts against the cheap solution. If the sign-rank bound is
 
 ## 9. Key References
 
-- **[Foundational]** Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio, William W. Cohen, Ruslan Salakhutdinov, Christopher D. Manning. *HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering.* EMNLP, 2018. — arXiv:1809.09600
-- **[Foundational]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL, 2022. — arXiv:2108.00573
-- **[Foundational]** Wenhan Xiong et al. *Answering Complex Open-Domain Questions with Multi-Hop Dense Retrieval.* ICLR, 2021. — arXiv:2009.12756
-- **[Foundational]** Ofir Press, Muru Zhang, Sewon Min, Ludwig Schmidt, Noah A. Smith, Mike Lewis. *Measuring and Narrowing the Compositionality Gap in Language Models.* Findings of EMNLP, 2023 (arXiv 2022). — arXiv:2210.03350
-- **[SOTA]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions.* ACL, 2023. — arXiv:2212.10509
-- **[SOTA]** Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* NeurIPS, 2024. — arXiv:2405.14831
-- **[SOTA]** Keshav Santhanam, Omar Khattab, Jon Saad-Falcon, Christopher Potts, Matei Zaharia. *ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction.* NAACL, 2022. — arXiv:2112.01488
-- **[Theory]** Orion Weller, Michael Boratko, Iftekhar Naim, Jinhyuk Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — arXiv:2508.21038
-- **[Benchmark]** Hongjin Su et al. *BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval.* ICLR, 2025. — arXiv:2407.12883
-- **[Related]** Omar Khattab, Christopher Potts, Matei Zaharia. *Baleen: Robust Multi-Hop Reasoning at Scale via Condensed Retrieval.* NeurIPS, 2021. — arXiv:2101.00436
-- **[Survey]** Yunfan Gao et al. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — arXiv:2312.10997
+- **[Foundational]** Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio, William W. Cohen, Ruslan Salakhutdinov, Christopher D. Manning. *HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering.* EMNLP, 2018. — [arXiv:1809.09600](https://arxiv.org/abs/1809.09600)
+- **[Foundational]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL, 2022. — [arXiv:2108.00573](https://arxiv.org/abs/2108.00573) — [DOI](https://doi.org/10.1162/tacl_a_00475)
+- **[Foundational]** Wenhan Xiong et al. *Answering Complex Open-Domain Questions with Multi-Hop Dense Retrieval.* ICLR, 2021. — [arXiv:2009.12756](https://arxiv.org/abs/2009.12756)
+- **[Foundational]** Ofir Press, Muru Zhang, Sewon Min, Ludwig Schmidt, Noah A. Smith, Mike Lewis. *Measuring and Narrowing the Compositionality Gap in Language Models.* Findings of EMNLP, 2023 (arXiv 2022). — [arXiv:2210.03350](https://arxiv.org/abs/2210.03350) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.378)
+- **[SOTA]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions.* ACL, 2023. — [arXiv:2212.10509](https://arxiv.org/abs/2212.10509) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.557)
+- **[SOTA]** Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su. *HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models.* NeurIPS, 2024. — [arXiv:2405.14831](https://arxiv.org/abs/2405.14831) — [DOI](https://doi.org/10.52202/079017-1902)
+- **[SOTA]** Keshav Santhanam, Omar Khattab, Jon Saad-Falcon, Christopher Potts, Matei Zaharia. *ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction.* NAACL, 2022. — [arXiv:2112.01488](https://arxiv.org/abs/2112.01488)
+- **[Theory]** Orion Weller, Michael Boratko, Iftekhar Naim, Jinhyuk Lee. *On the Theoretical Limitations of Embedding-Based Retrieval.* 2025. — [arXiv:2508.21038](https://arxiv.org/abs/2508.21038)
+- **[Benchmark]** Hongjin Su et al. *BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval.* ICLR, 2025. — [arXiv:2407.12883](https://arxiv.org/abs/2407.12883)
+- **[Related]** Omar Khattab, Christopher Potts, Matei Zaharia. *Baleen: Robust Multi-Hop Reasoning at Scale via Condensed Retrieval.* NeurIPS, 2021. — [arXiv:2101.00436](https://arxiv.org/abs/2101.00436)
+- **[Survey]** Yunfan Gao et al. *Retrieval-Augmented Generation for Large Language Models: A Survey.* 2023. — [arXiv:2312.10997](https://arxiv.org/abs/2312.10997)
+- **[SOTA]** Bowen Jin, Hansi Zeng, et al.. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning.* 2025. — [DOI](https://doi.org/10.52202/087201-0039)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
 
 ## 10. Worked Example
 

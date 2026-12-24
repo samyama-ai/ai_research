@@ -4,10 +4,11 @@ title: "Calibration Set Size and Composition Theory"
 topic: 12-quantization-compression
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calibration Set Size and Composition Theory
@@ -92,6 +93,8 @@ Compute is a secondary obstruction: a properly powered study is $K$ seeds $\time
 - Task- and domain-matched calibration for deployment-specific quantization (code models, multilingual). *(frontier — verify)* Vendor reports claim gains; independent replications at controlled seed counts are not published.
 - Data-free and synthetic calibration, descending from Nagel et al. (ICCV 2019). Revived for LLMs using model-generated text. *(frontier — verify)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Is the calibration *source* effect larger than the calibration *seed* effect?
@@ -110,17 +113,19 @@ If $F < 2$ at 3-bit, calibration composition is folklore and the field should st
 
 ## 9. Key References
 
-- **[Foundational]** Elias Frantar, Sidak Pal Singh, Dan Alistarh. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning.* NeurIPS 2022. — arXiv:2208.11580
-- **[Foundational]** Markus Nagel, Rana Ali Amjad, Mart van Baalen, Christos Louizos, Tijmen Blankevoort. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML 2020. — arXiv:2004.10568
-- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[SOTA]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML 2023. — arXiv:2301.00774
-- **[SOTA]** Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang, Guangxuan Xiao, Xingyu Dang, Chuang Gan, Song Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys 2024. — arXiv:2306.00978
-- **[SOTA]** Mingjie Sun, Zhuang Liu, Anna Bansal, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR 2024. — arXiv:2306.11695
-- **[SOTA]** Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, Christopher De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — arXiv:2402.04396
-- **[Directly on-problem]** Miles Williams, Nikolaos Aletras. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL 2024. — arXiv:2311.09755
-- **[Evaluation critique]** Ajay Jaiswal, Zhe Gan, Xianzhi Du, Bowen Zhang, Zhangyang Wang, Yinfei Yang. *Compressing LLMs: The Truth is Rarely Pure and Never Simple.* ICLR 2024. — arXiv:2310.01382
-- **[Outliers]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS 2022. — arXiv:2208.07339
-- **[Survey]** Xunyu Zhu, Jian Li, Yong Liu, Can Ma, Weiping Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024. — arXiv:2308.07633
+- **[Foundational]** Elias Frantar, Sidak Pal Singh, Dan Alistarh. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning.* NeurIPS 2022. — [arXiv:2208.11580](https://arxiv.org/abs/2208.11580) — [DOI](https://doi.org/10.52202/068431-0323)
+- **[Foundational]** Markus Nagel, Rana Ali Amjad, Mart van Baalen, Christos Louizos, Tijmen Blankevoort. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML 2020. — [arXiv:2004.10568](https://arxiv.org/abs/2004.10568)
+- **[SOTA]** Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** Elias Frantar, Dan Alistarh. *SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot.* ICML 2023. — [arXiv:2301.00774](https://arxiv.org/abs/2301.00774)
+- **[SOTA]** Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang, Guangxuan Xiao, Xingyu Dang, Chuang Gan, Song Han. *AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.* MLSys 2024. — [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
+- **[SOTA]** Mingjie Sun, Zhuang Liu, Anna Bansal, J. Zico Kolter. *A Simple and Effective Pruning Approach for Large Language Models.* ICLR 2024. — [arXiv:2306.11695](https://arxiv.org/abs/2306.11695)
+- **[SOTA]** Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, Christopher De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[Directly on-problem]** Miles Williams, Nikolaos Aletras. *On the Impact of Calibration Data in Post-training Quantization and Pruning.* ACL 2024. — [arXiv:2311.09755](https://arxiv.org/abs/2311.09755) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.544)
+- **[Evaluation critique]** Ajay Jaiswal, Zhe Gan, Xianzhi Du, Bowen Zhang, Zhangyang Wang, Yinfei Yang. *Compressing LLMs: The Truth is Rarely Pure and Never Simple.* ICLR 2024. — [arXiv:2310.01382](https://arxiv.org/abs/2310.01382)
+- **[Outliers]** Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale.* NeurIPS 2022. — [arXiv:2208.07339](https://arxiv.org/abs/2208.07339) — [DOI](https://doi.org/10.52202/068431-2198)
+- **[Survey]** Xunyu Zhu, Jian Li, Yong Liu, Can Ma, Weiping Wang. *A Survey on Model Compression for Large Language Models.* TACL, 2024. — [arXiv:2308.07633](https://arxiv.org/abs/2308.07633) — [DOI](https://doi.org/10.1162/tacl_a_00704)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

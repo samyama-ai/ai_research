@@ -4,10 +4,11 @@ title: "Data Loader Determinism Under Resharded Resumption"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Data Loader Determinism Under Resharded Resumption
@@ -94,6 +95,8 @@ Third, **the state is genuinely distributed and asynchronous**. Prefetched batch
 - **Disaggregated input services** (tf.data service, Audibert et al., SoCC 2023; Ray Data / Exoshuffle, Liu et al., SIGCOMM 2023) move the stream off the trainer, which decouples loader sharding from $D$ entirely. This is the most promising structural fix and is largely unevaluated for determinism *(frontier — verify)*.
 - **Fast-recovery checkpointing** (CheckFreq, FAST 2021; Check-N-Run, NSDI 2022; Gemini, SOSP 2023) reduces restart *cost* but says nothing about stream fidelity.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Sheng et al. (2025) on *HybridFlow: A Flexible and Efficient RLHF Framework* ([DOI](https://doi.org/10.1145/3689031.3696075)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 1.4B-parameter decoder, 100B tokens, 256 A100/H100s, $D=64$, $B=1024$ sequences of 4096 tokens. Cost roughly 5k–8k GPU-hours per arm.
@@ -109,22 +112,24 @@ Third, **the state is genuinely distributed and asynchronous**. Prefetched batch
 
 ## 9. Key References
 
-- **[Foundational]** M. Shoeybi, M. Patwary, R. Puri, P. LeGresley, J. Casper, B. Catanzaro. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* arXiv, 2019. — arXiv:1909.08053
-- **[Foundational]** D. G. Murray, J. Simsa, A. Klimovic, I. Indyk. *tf.data: A Machine Learning Data Processing Framework.* VLDB, 2021. — arXiv:2101.12127
-- **[SOTA]** Y. Zhao et al. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel.* VLDB, 2023. — arXiv:2304.11277
-- **[SOTA]** W. Liang et al. *TorchTitan: One-stop PyTorch Native Solution for Production Ready LLM Pre-training.* ICLR, 2025. — arXiv:2410.06511
-- **[SOTA]** Z. Jiang et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024. — arXiv:2402.15627
-- **[Empirical]** S. Zhang et al. *OPT: Open Pre-trained Transformer Language Models.* arXiv, 2022. — arXiv:2205.01068 (restart logbook)
-- **[Empirical]** S. Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — arXiv:2304.01373
-- **[Empirical]** N. Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — arXiv:2305.16264
-- **[Empirical]** K. Lee et al. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — arXiv:2107.06499
+- **[Foundational]** M. Shoeybi, M. Patwary, R. Puri, P. LeGresley, J. Casper, B. Catanzaro. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* arXiv, 2019. — [arXiv:1909.08053](https://arxiv.org/abs/1909.08053)
+- **[Foundational]** D. G. Murray, J. Simsa, A. Klimovic, I. Indyk. *tf.data: A Machine Learning Data Processing Framework.* VLDB, 2021. — [arXiv:2101.12127](https://arxiv.org/abs/2101.12127)
+- **[SOTA]** Y. Zhao et al. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel.* VLDB, 2023. — [arXiv:2304.11277](https://arxiv.org/abs/2304.11277) — [DOI](https://doi.org/10.14778/3611540.3611569)
+- **[SOTA]** W. Liang et al. *TorchTitan: One-stop PyTorch Native Solution for Production Ready LLM Pre-training.* ICLR, 2025. — [arXiv:2410.06511](https://arxiv.org/abs/2410.06511)
+- **[SOTA]** Z. Jiang et al. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs.* NSDI, 2024. — [arXiv:2402.15627](https://arxiv.org/abs/2402.15627)
+- **[Empirical]** S. Zhang et al. *OPT: Open Pre-trained Transformer Language Models.* arXiv, 2022. — [arXiv:2205.01068](https://arxiv.org/abs/2205.01068) (restart logbook) — [DOI](https://doi.org/10.4230/oasics.slate.2022.19)
+- **[Empirical]** S. Biderman et al. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling.* ICML, 2023. — [arXiv:2304.01373](https://arxiv.org/abs/2304.01373)
+- **[Empirical]** N. Muennighoff et al. *Scaling Data-Constrained Language Models.* NeurIPS, 2023. — [arXiv:2305.16264](https://arxiv.org/abs/2305.16264) — [DOI](https://doi.org/10.52202/075280-2191)
+- **[Empirical]** K. Lee et al. *Deduplicating Training Data Makes Language Models Better.* ACL, 2022. — [arXiv:2107.06499](https://arxiv.org/abs/2107.06499)
 - **[Systems]** J. Mohan, A. Phanishayee, V. Chidambaram. *CheckFreq: Frequent, Fine-Grained DNN Checkpointing.* FAST, 2021.
 - **[Systems]** A. Eisenman et al. *Check-N-Run: A Checkpointing System for Training Deep Learning Recommendation Models.* NSDI, 2022.
-- **[Systems]** Z. Wang et al. *GEMINI: Fast Failure Recovery in Distributed Training with In-Memory Checkpoints.* SOSP, 2023.
-- **[Systems]** A. Audibert, Y. Chen, D. Graur, A. Klimovic, J. Simsa, C. A. Thekkath. *tf.data service: A Case for Disaggregating ML Input Data Processing.* SoCC, 2023.
-- **[Systems]** F. Luan et al. *Exoshuffle: An Extensible Shuffle Architecture.* SIGCOMM, 2023.
+- **[Systems]** Z. Wang et al. *GEMINI: Fast Failure Recovery in Distributed Training with In-Memory Checkpoints.* SOSP, 2023 — [DOI](https://doi.org/10.1145/3600006.3613145)
+- **[Systems]** A. Audibert, Y. Chen, D. Graur, A. Klimovic, J. Simsa, C. A. Thekkath. *tf.data service: A Case for Disaggregating ML Input Data Processing.* SoCC, 2023 — [arXiv:2210.14826](https://arxiv.org/abs/2210.14826)
+- **[Systems]** F. Luan et al. *Exoshuffle: An Extensible Shuffle Architecture.* SIGCOMM, 2023 — [DOI](https://doi.org/10.1145/3603269.3604848)
 - **[Systems]** A. Kumar et al. *Resiliency at Scale: Managing Google's TPUv4 Machine Learning Supercomputer.* NSDI, 2024.
-- **[Survey]** J. Mohan, A. Phanishayee, A. Raniwala, V. Chidambaram. *Analyzing and Mitigating Data Stalls in DNN Training.* VLDB, 2021. — arXiv:2007.06775
+- **[Survey]** J. Mohan, A. Phanishayee, A. Raniwala, V. Chidambaram. *Analyzing and Mitigating Data Stalls in DNN Training.* VLDB, 2021. — [arXiv:2007.06775](https://arxiv.org/abs/2007.06775) — [DOI](https://doi.org/10.14778/3446095.3446100)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Guangming Sheng, Chi Zhang, et al.. *HybridFlow: A Flexible and Efficient RLHF Framework.* 2025. — [DOI](https://doi.org/10.1145/3689031.3696075)
 
 ## 10. Worked Example
 

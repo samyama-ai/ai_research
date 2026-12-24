@@ -4,10 +4,11 @@ title: "Model Collapse Threshold Under Synthetic Data Fractions"
 topic: 06-data-pipeline
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Model Collapse Threshold Under Synthetic Data Fractions
@@ -91,6 +92,8 @@ Three named obstructions.
 - **Verification-as-a-fix** — verifier-filtered synthetic pipelines, now the mainstream industrial answer; open question is whether verifier bias substitutes one collapse for another (mode-narrowing toward verifier-preferred outputs) *(frontier — verify)*.
 - **Provenance infrastructure** — watermarking at scale (SynthID-Text and successors) and crawl-level provenance tagging; this is the only credible route to unblocking the measurement variant.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2025) on *Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)* ([DOI](https://doi.org/10.52202/085713-2732)); and Bengio (2025) on *The First International AI Safety Report* ([DOI](https://doi.org/10.70777/si.v2i2.14755)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 160M-parameter decoder LM, Chinchilla-optimal 3.2B tokens per generation, 10 generations, 8 mixture arms $\alpha \in \{0, 0.02, 0.05, 0.1, 0.25, 0.5, 0.75, 1.0\}$, 3 seeds — about $2.5\times10^{20}$ FLOPs total, a few thousand H100-hours. Protocol fixed to **accumulate**, sampling at $\tau=1.0$ with no top-$p$ truncation, no filtering (a truncated-decoding arm at $\tau=1.0, p=0.95$ is the pre-registered secondary).
@@ -101,17 +104,19 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024.
-- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR, 2024. — arXiv:2307.01850
-- **[SOTA / theory]** Dohmatob, Feng, Subramonian, Kempe. *Strong Model Collapse.* ICLR, 2025. — arXiv:2410.04840
-- **[SOTA / theory]** Dohmatob, Feng, Kempe. *Model Collapse Demystified: The Case of Regression.* NeurIPS, 2024. — arXiv:2402.07712
-- **[SOTA / theory]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — arXiv:2402.07043
-- **[SOTA / protocol]** Gerstgrasser, Schaeffer, Dey, Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024. — arXiv:2404.01413
-- **[SOTA / stability]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR, 2024. — arXiv:2310.00429
-- **[SOTA / curation]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS, 2024.
-- **[SOTA / mitigation]** Feng, Dohmatob, Yang, Charton, Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024. — arXiv:2406.07515
-- **[Related]** Seddik, Chen, Hayou, Youssef, Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM, 2024.
-- **[Related]** Kazdan, Schaeffer, Dey, Gerstgrasser, et al. *Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World.* 2024/2025.
+- **[Foundational]** Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. *AI models collapse when trained on recursively generated data.* Nature 631, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07566-y)
+- **[Foundational]** Alemohammad, Casco-Rodriguez, Luzi, Humayun, Babaei, LeJeune, Siahkoohi, Baraniuk. *Self-Consuming Generative Models Go MAD.* ICLR, 2024. — [arXiv:2307.01850](https://arxiv.org/abs/2307.01850)
+- **[SOTA / theory]** Dohmatob, Feng, Subramonian, Kempe. *Strong Model Collapse.* ICLR, 2025. — [arXiv:2410.04840](https://arxiv.org/abs/2410.04840)
+- **[SOTA / theory]** Dohmatob, Feng, Kempe. *Model Collapse Demystified: The Case of Regression.* NeurIPS, 2024. — [arXiv:2402.07712](https://arxiv.org/abs/2402.07712) — [DOI](https://doi.org/10.52202/079017-1490)
+- **[SOTA / theory]** Dohmatob, Feng, Yang, Charton, Kempe. *A Tale of Tails: Model Collapse as a Change of Scaling Laws.* ICML, 2024. — [arXiv:2402.07043](https://arxiv.org/abs/2402.07043)
+- **[SOTA / protocol]** Gerstgrasser, Schaeffer, Dey, Rafailov, et al. *Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data.* COLM, 2024. — [arXiv:2404.01413](https://arxiv.org/abs/2404.01413)
+- **[SOTA / stability]** Bertrand, Bose, Duplessis, Jiralerspong, Gidel. *On the Stability of Iterative Retraining of Generative Models on their own Data.* ICLR, 2024. — [arXiv:2310.00429](https://arxiv.org/abs/2310.00429)
+- **[SOTA / curation]** Ferbach, Bertrand, Bose, Gidel. *Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences.* NeurIPS, 2024 — [DOI](https://doi.org/10.52202/079017-3256)
+- **[SOTA / mitigation]** Feng, Dohmatob, Yang, Charton, Kempe. *Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification.* 2024. — [arXiv:2406.07515](https://arxiv.org/abs/2406.07515)
+- **[Related]** Seddik, Chen, Hayou, Youssef, Debbah. *How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse.* COLM, 2024 — [arXiv:2404.05090](https://arxiv.org/abs/2404.05090)
+- **[Related]** Kazdan, Schaeffer, Dey, Gerstgrasser, et al. *Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World.* 2024/2025 — [arXiv:2410.16713](https://arxiv.org/abs/2410.16713)
+- **[SOTA]** Liwei Jiang, Yuanjun Chai, et al.. *Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond).* 2025. — [DOI](https://doi.org/10.52202/085713-2732)
+- **[SOTA]** Yoshua Bengio. *The First International AI Safety Report.* 2025. — [DOI](https://doi.org/10.70777/si.v2i2.14755)
 
 ## 10. Worked Example
 

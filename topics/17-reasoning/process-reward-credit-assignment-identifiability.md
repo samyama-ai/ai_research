@@ -4,10 +4,11 @@ title: "Process Reward Model Credit Assignment Identifiability"
 topic: 17-reasoning
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Process Reward Model Credit Assignment Identifiability
@@ -113,17 +114,17 @@ Compounding: at $K=8$ rollouts the MC label has SE up to $0.18$, comparable to t
 ## 9. Key References
 
 - **[Foundational]** Andrew Y. Ng, Daishi Harada, Stuart Russell. *Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping.* ICML, 1999.
-- **[Foundational]** Jonathan Uesato, Nate Kushman, Ramana Kumar, Francis Song, Noah Siegel, Lisa Wang, Antonia Creswell, Geoffrey Irving, Irina Higgins. *Solving Math Word Problems with Process- and Outcome-Based Feedback.* 2022. — arXiv:2211.14275
-- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — arXiv:2305.20050
-- **[SOTA]** Peiyi Wang, Lei Li, Zhihong Shao, R.X. Xu, Damai Dai, Yifei Li, Deli Chen, Y. Wu, Zhifang Sui. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — arXiv:2312.08935
-- **[SOTA]** Amrith Setlur, Chirag Nagpal, Adam Fisch, Xinyang Geng, Jacob Eisenstein, Rishabh Agarwal, Alekh Agarwal, Jonathan Berant, Aviral Kumar. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR, 2025. — arXiv:2410.08146
-- **[Theory]** Joar Skalse, Matthew Farrugia-Roberts, Stuart Russell, Alessandro Abate, Adam Gleave. *Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.* ICML, 2023. — arXiv:2203.07475
-- **[Theory]** Haoyang Cao, Samuel N. Cohen, Lukasz Szpruch. *Identifiability in Inverse Reinforcement Learning.* NeurIPS, 2021.
-- **[Benchmark]** Chujie Zheng, Zhenru Zhang, Beichen Zhang, Runji Lin, Keming Lu, Bowen Yu, Dayiheng Liu, Jingren Zhou, Junyang Lin. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* 2024. — arXiv:2412.06559
-- **[Negative result]** Zhenru Zhang, Chujie Zheng, Yangzhen Wu, Beichen Zhang, Runji Lin, Bowen Yu, Dayiheng Liu, Jingren Zhou, Junyang Lin. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — arXiv:2501.07301
-- **[Related]** Rafael Rafailov, Joey Hejna, Ryan Park, Chelsea Finn. *From $r$ to $Q^*$: Your Language Model is Secretly a Q-Function.* COLM, 2024. — arXiv:2404.12358
-- **[Related]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — arXiv:2411.17501
-- **[Survey]** Bowen Baker, Joost Huizinga, Leo Gao, Zehao Dou, Melody Guan, Aleksander Mądry, Wojciech Zaremba, Jakub Pachocki, David Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* 2025. — arXiv:2503.11926
+- **[Foundational]** Jonathan Uesato, Nate Kushman, Ramana Kumar, Francis Song, Noah Siegel, Lisa Wang, Antonia Creswell, Geoffrey Irving, Irina Higgins. *Solving Math Word Problems with Process- and Outcome-Based Feedback.* 2022. — [arXiv:2211.14275](https://arxiv.org/abs/2211.14275)
+- **[SOTA]** Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe. *Let's Verify Step by Step.* ICLR, 2024. — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+- **[SOTA]** Peiyi Wang, Lei Li, Zhihong Shao, R.X. Xu, Damai Dai, Yifei Li, Deli Chen, Y. Wu, Zhifang Sui. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations.* ACL, 2024. — [arXiv:2312.08935](https://arxiv.org/abs/2312.08935)
+- **[SOTA]** Amrith Setlur, Chirag Nagpal, Adam Fisch, Xinyang Geng, Jacob Eisenstein, Rishabh Agarwal, Alekh Agarwal, Jonathan Berant, Aviral Kumar. *Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning.* ICLR, 2025. — [arXiv:2410.08146](https://arxiv.org/abs/2410.08146)
+- **[Theory]** Joar Skalse, Matthew Farrugia-Roberts, Stuart Russell, Alessandro Abate, Adam Gleave. *Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.* ICML, 2023. — [arXiv:2203.07475](https://arxiv.org/abs/2203.07475)
+- **[Theory]** Haoyang Cao, Samuel N. Cohen, Lukasz Szpruch. *Identifiability in Inverse Reinforcement Learning.* NeurIPS, 2021 — [arXiv:2106.03498](https://arxiv.org/abs/2106.03498)
+- **[Benchmark]** Chujie Zheng, Zhenru Zhang, Beichen Zhang, Runji Lin, Keming Lu, Bowen Yu, Dayiheng Liu, Jingren Zhou, Junyang Lin. *ProcessBench: Identifying Process Errors in Mathematical Reasoning.* 2024. — [arXiv:2412.06559](https://arxiv.org/abs/2412.06559)
+- **[Negative result]** Zhenru Zhang, Chujie Zheng, Yangzhen Wu, Beichen Zhang, Runji Lin, Bowen Yu, Dayiheng Liu, Jingren Zhou, Junyang Lin. *The Lessons of Developing Process Reward Models in Mathematical Reasoning.* 2025. — [arXiv:2501.07301](https://arxiv.org/abs/2501.07301) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.547)
+- **[Related]** Rafael Rafailov, Joey Hejna, Ryan Park, Chelsea Finn. *From $r$ to $Q^*$: Your Language Model is Secretly a Q-Function.* COLM, 2024. — [arXiv:2404.12358](https://arxiv.org/abs/2404.12358)
+- **[Related]** Benedikt Stroebl, Sayash Kapoor, Arvind Narayanan. *Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers.* 2024. — [arXiv:2411.17501](https://arxiv.org/abs/2411.17501)
+- **[Survey]** Bowen Baker, Joost Huizinga, Leo Gao, Zehao Dou, Melody Guan, Aleksander Mądry, Wojciech Zaremba, Jakub Pachocki, David Farhi. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* 2025. — [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)
 
 ## 10. Worked Example
 

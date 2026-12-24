@@ -4,10 +4,11 @@ title: "Optimal Ratio of Instruction to Pretraining Data in Mid-Training"
 topic: 06-data-pipeline
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Ratio of Instruction to Pretraining Data in Mid-Training
@@ -92,6 +93,8 @@ Two aggravating factors. (a) The effect size sits near eval noise: seed-to-seed 
 - **Reasoning-trace mid-training.** Since 2025 the instruction pool of interest is increasingly long chain-of-thought / RL-distilled traces rather than short SFT records, which changes $\rho$ and likely $\alpha^\star$. *(frontier — verify)*
 - **Base-model/post-training interaction**, following catastrophic-overtraining work (CMU/Stanford) — the closest thing to a mechanism for why $\alpha^\star$ should be interior rather than at $\alpha=1$.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Allal et al. (2025) on *SmolLM2: When Smol Goes Big — Data-Centric Training of a Fully Open Small Language Model* ([DOI](https://doi.org/10.52202/087201-0130)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** $N = 1.4$B dense transformer, $T = 300$B tokens (a standard open recipe), $T_m = 30$B (10%), cosine-to-zero decay over the phase. Six arms $\alpha \in \{0, 0.02, 0.05, 0.10, 0.20, 0.40\}$, 2 seeds each. All arms share the identical $\theta_{T-T_m}$ checkpoint — fork once, so pretraining cost is paid once. Marginal cost: $12 \times 30$B $= 360$B tokens $\approx 3.0\times10^{21}$ FLOPs, roughly 8–10 H100-days at realistic MFU.
@@ -104,18 +107,20 @@ Two aggravating factors. (a) The effect size sits near eval noise: seed-to-seed 
 
 ## 9. Key References
 
-- **[Foundational]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[Foundational]** Shengding Hu, Yuge Tu, Xu Han, et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM, 2024. — arXiv:2404.06395
-- **[Foundational]** Alexander Hägele, Elie Bakouch, Atli Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — arXiv:2405.18392
-- **[SOTA]** Aaron Grattafiori et al. (Llama Team, AI @ Meta). *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783 (annealing ablation, §3.4.3)
-- **[SOTA]** Cody Blakeney, Mansheej Paul, Brett W. Larsen, Sean Owen, Jonathan Frankle. *Does Your Data Spark Joy? Performance Gains from Domain Upsampling at the End of Training.* COLM, 2024. — arXiv:2406.03476
-- **[SOTA]** OLMo Team (Allen Institute for AI). *2 OLMo 2 Furious.* 2025. — arXiv:2501.00656 (Dolmino mid-training mix)
-- **[SOTA]** Daixuan Cheng, Yuxian Gu, Shaohan Huang, et al. *Instruction Pre-Training: Language Models are Supervised Multitask Learners.* EMNLP, 2024. — arXiv:2406.14491
-- **[SOTA]** Zhengbao Jiang, Zhiqing Sun, Weijia Shi, et al. *Instruction-tuned Language Models are Better Knowledge Learners.* ACL, 2024. — arXiv:2402.12847
-- **[SOTA]** Jacob Mitchell Springer, Sachin Goyal, Kaiyue Wen, et al. *Overtrained Language Models Are Harder to Fine-Tune.* 2025. — arXiv:2503.19206
-- **[Method]** Qian Liu, Xiaosen Zheng, Niklas Muennighoff, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025. — arXiv:2407.01492
-- **[Method]** Jiasheng Ye, Peiju Liu, Tianxiang Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICLR, 2025. — arXiv:2403.16952
-- **[Survey/Recipe]** Nathan Lambert, Jacob Morrison, Valentina Pyatkin, et al. *TÜLU 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — arXiv:2411.15124
+- **[Foundational]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[Foundational]** Shengding Hu, Yuge Tu, Xu Han, et al. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies.* COLM, 2024. — [arXiv:2404.06395](https://arxiv.org/abs/2404.06395)
+- **[Foundational]** Alexander Hägele, Elie Bakouch, Atli Kosson, et al. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations.* NeurIPS, 2024. — [arXiv:2405.18392](https://arxiv.org/abs/2405.18392) — [DOI](https://doi.org/10.52202/079017-2427)
+- **[SOTA]** Aaron Grattafiori et al. (Llama Team, AI @ Meta). *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) (annealing ablation, §3.4.3) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[SOTA]** Cody Blakeney, Mansheej Paul, Brett W. Larsen, Sean Owen, Jonathan Frankle. *Does Your Data Spark Joy? Performance Gains from Domain Upsampling at the End of Training.* COLM, 2024. — [arXiv:2406.03476](https://arxiv.org/abs/2406.03476)
+- **[SOTA]** OLMo Team (Allen Institute for AI). *2 OLMo 2 Furious.* 2025. — [arXiv:2501.00656](https://arxiv.org/abs/2501.00656) (Dolmino mid-training mix)
+- **[SOTA]** Daixuan Cheng, Yuxian Gu, Shaohan Huang, et al. *Instruction Pre-Training: Language Models are Supervised Multitask Learners.* EMNLP, 2024. — [arXiv:2406.14491](https://arxiv.org/abs/2406.14491) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.148)
+- **[SOTA]** Zhengbao Jiang, Zhiqing Sun, Weijia Shi, et al. *Instruction-tuned Language Models are Better Knowledge Learners.* ACL, 2024. — [arXiv:2402.12847](https://arxiv.org/abs/2402.12847)
+- **[SOTA]** Jacob Mitchell Springer, Sachin Goyal, Kaiyue Wen, et al. *Overtrained Language Models Are Harder to Fine-Tune.* 2025. — [arXiv:2503.19206](https://arxiv.org/abs/2503.19206)
+- **[Method]** Qian Liu, Xiaosen Zheng, Niklas Muennighoff, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[Method]** Jiasheng Ye, Peiju Liu, Tianxiang Sun, et al. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICLR, 2025. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[Survey/Recipe]** Nathan Lambert, Jacob Morrison, Valentina Pyatkin, et al. *TÜLU 3: Pushing Frontiers in Open Language Model Post-Training.* 2024. — [arXiv:2411.15124](https://arxiv.org/abs/2411.15124)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Loubna Ben Allal, Anton Lozhkov, et al.. *SmolLM2: When Smol Goes Big — Data-Centric Training of a Fully Open Small Language Model.* 2025. — [DOI](https://doi.org/10.52202/087201-0130)
 
 ## 10. Worked Example
 

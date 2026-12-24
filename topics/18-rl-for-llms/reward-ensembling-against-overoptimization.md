@@ -4,10 +4,11 @@ title: "Reward Model Ensembling Against Overoptimization"
 topic: 18-rl-for-llms
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reward Model Ensembling Against Overoptimization
@@ -111,15 +112,15 @@ Compounding this: **absent ground truth** (Section 5) means the standard evaluat
 
 ## 9. Key References
 
-- **[Foundational]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — arXiv:1612.01474
-- **[SOTA]** Thomas Coste, Usman Anwar, Robert Kirk, David Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024. — arXiv:2310.02743
-- **[SOTA]** Jacob Eisenstein, Chirag Nagpal, Alekh Agarwal, Ahmad Beirami, et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — arXiv:2312.09244
-- **[SOTA]** Alexandre Ramé, Nino Vieillard, Léonard Hussenot, Robert Dadashi, Geoffrey Cideron, Olivier Bachem, Johan Ferret. *WARM: On the Benefits of Weight Averaged Reward Models.* ICML, 2024. — arXiv:2401.12187
-- **[SOTA]** Ted Moskovitz, Aaditya Singh, DJ Strouse, Tuomas Sandholm, Ruslan Salakhutdinov, Anca Dragan, Stephen McAleer. *Confronting Reward Model Overoptimization with Constrained RLHF.* ICLR, 2024. — arXiv:2310.04373
-- **[Related]** Rafael Rafailov, Yaswanth Chittepu, Ryan Park, et al. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS, 2024. — arXiv:2406.02900
-- **[Related]** Cassidy Laidlaw, Shivam Singhal, Anca Dragan. *Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking.* ICLR, 2025. — arXiv:2403.03185
-- **[Survey/Benchmark]** Nathan Lambert, Valentina Pyatkin, Jacob Morrison, et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — arXiv:2403.13787
+- **[Foundational]** Leo Gao, John Schulman, Jacob Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Foundational]** Balaji Lakshminarayanan, Alexander Pritzel, Charles Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NeurIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[SOTA]** Thomas Coste, Usman Anwar, Robert Kirk, David Krueger. *Reward Model Ensembles Help Mitigate Overoptimization.* ICLR, 2024. — [arXiv:2310.02743](https://arxiv.org/abs/2310.02743)
+- **[SOTA]** Jacob Eisenstein, Chirag Nagpal, Alekh Agarwal, Ahmad Beirami, et al. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking.* COLM, 2024. — [arXiv:2312.09244](https://arxiv.org/abs/2312.09244)
+- **[SOTA]** Alexandre Ramé, Nino Vieillard, Léonard Hussenot, Robert Dadashi, Geoffrey Cideron, Olivier Bachem, Johan Ferret. *WARM: On the Benefits of Weight Averaged Reward Models.* ICML, 2024. — [arXiv:2401.12187](https://arxiv.org/abs/2401.12187)
+- **[SOTA]** Ted Moskovitz, Aaditya Singh, DJ Strouse, Tuomas Sandholm, Ruslan Salakhutdinov, Anca Dragan, Stephen McAleer. *Confronting Reward Model Overoptimization with Constrained RLHF.* ICLR, 2024. — [arXiv:2310.04373](https://arxiv.org/abs/2310.04373)
+- **[Related]** Rafael Rafailov, Yaswanth Chittepu, Ryan Park, et al. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS, 2024. — [arXiv:2406.02900](https://arxiv.org/abs/2406.02900) — [DOI](https://doi.org/10.52202/079017-4009)
+- **[Related]** Cassidy Laidlaw, Shivam Singhal, Anca Dragan. *Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking.* ICLR, 2025. — [arXiv:2403.03185](https://arxiv.org/abs/2403.03185)
+- **[Survey/Benchmark]** Nathan Lambert, Valentina Pyatkin, Jacob Morrison, et al. *RewardBench: Evaluating Reward Models for Language Modeling.* 2024. — [arXiv:2403.13787](https://arxiv.org/abs/2403.13787)
 
 ## 10. Worked Example
 

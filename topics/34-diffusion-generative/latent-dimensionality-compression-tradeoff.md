@@ -4,10 +4,11 @@ title: "Optimal Latent Dimensionality and Compression Rate Tradeoff"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Latent Dimensionality and Compression Rate Tradeoff
@@ -105,18 +106,18 @@ Estimated cost: roughly 900 tokenizer GPU-hours plus ~15k A100-hours of diffusio
 
 ## 9. Key References
 
-- **[Foundational]** Rombach, Blattmann, Lorenz, Esser, Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR 2022. — arXiv:2112.10752
-- **[Foundational]** Esser, Rombach, Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR 2021. — arXiv:2012.09841
-- **[SOTA]** Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML 2024. — arXiv:2403.03206
-- **[SOTA]** Yao, Yang, Wang. *Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models.* CVPR 2025. — arXiv:2501.01423
-- **[SOTA]** Chen, Cai, Han et al. *Deep Compression Autoencoder for Efficient High-Resolution Diffusion Models.* ICLR 2025. — arXiv:2410.10733
-- **[SOTA]** Hansen-Estruch et al. *Learnings from Scaling Visual Tokenizers for Reconstruction and Generation.* 2025. — arXiv:2501.09755
-- **[SOTA]** Yu, Weber, Deng, Shen, Cremers, Chen. *An Image is Worth 32 Tokens for Reconstruction and Generation.* NeurIPS 2024.
-- **[Theory]** Oko, Akiyama, Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML 2023.
-- **[Theory]** De Bortoli. *Convergence of denoising diffusion models under the manifold hypothesis.* TMLR 2022.
-- **[Theory]** Blau, Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML 2019.
-- **[Empirical]** Pope, Zhu, Abdelkader, Goldblum, Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR 2021.
-- **[Survey]** Yang et al. *Diffusion Models: A Comprehensive Survey of Methods and Applications.* ACM Computing Surveys, 2023.
+- **[Foundational]** Rombach, Blattmann, Lorenz, Esser, Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR 2022. — [arXiv:2112.10752](https://arxiv.org/abs/2112.10752)
+- **[Foundational]** Esser, Rombach, Ommer. *Taming Transformers for High-Resolution Image Synthesis.* CVPR 2021. — [arXiv:2012.09841](https://arxiv.org/abs/2012.09841) — [DOI](https://doi.org/10.1109/cvpr46437.2021.01268)
+- **[SOTA]** Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
+- **[SOTA]** Yao, Yang, Wang. *Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models.* CVPR 2025. — [arXiv:2501.01423](https://arxiv.org/abs/2501.01423) — [DOI](https://doi.org/10.1109/cvpr52734.2025.01464)
+- **[SOTA]** Chen, Cai, Han et al. *Deep Compression Autoencoder for Efficient High-Resolution Diffusion Models.* ICLR 2025. — [arXiv:2410.10733](https://arxiv.org/abs/2410.10733)
+- **[SOTA]** Hansen-Estruch et al. *Learnings from Scaling Visual Tokenizers for Reconstruction and Generation.* 2025. — [arXiv:2501.09755](https://arxiv.org/abs/2501.09755)
+- **[SOTA]** Yu, Weber, Deng, Shen, Cremers, Chen. *An Image is Worth 32 Tokens for Reconstruction and Generation.* NeurIPS 2024 — [DOI](https://doi.org/10.52202/079017-4096)
+- **[Theory]** Oko, Akiyama, Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML 2023 — [arXiv:2303.01861](https://arxiv.org/abs/2303.01861)
+- **[Theory]** De Bortoli. *Convergence of denoising diffusion models under the manifold hypothesis.* TMLR 2022 — [arXiv:2208.05314](https://arxiv.org/abs/2208.05314)
+- **[Theory]** Blau, Michaeli. *Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff.* ICML 2019 — [arXiv:1901.07821](https://arxiv.org/abs/1901.07821)
+- **[Empirical]** Pope, Zhu, Abdelkader, Goldblum, Goldstein. *The Intrinsic Dimension of Images and Its Impact on Learning.* ICLR 2021 — [arXiv:2104.08894](https://arxiv.org/abs/2104.08894)
+- **[Survey]** Yang et al. *Diffusion Models: A Comprehensive Survey of Methods and Applications.* ACM Computing Surveys, 2023 — [DOI](https://doi.org/10.1145/3626235)
 
 ## 10. Worked Example
 

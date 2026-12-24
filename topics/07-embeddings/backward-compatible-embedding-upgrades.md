@@ -4,10 +4,11 @@ title: "Backward-Compatible Embedding Model Upgrades"
 topic: 07-embeddings
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Backward-Compatible Embedding Model Upgrades
@@ -115,14 +116,14 @@ which requires score *comparability* across spaces, not just per-space ordering.
 
 ## 9. Key References
 
-- **[Foundational]** Yantao Shen, Yuanjun Xiong, Wei Xia, Stefano Soatto. *Towards Backward-Compatible Representation Learning.* CVPR, 2020. — arXiv:2003.11942
-- **[SOTA]** Vivek Ramanujan, Pavan Kumar Anasosalu Vasu, Ali Farhadi, Oncel Tuzel, Hadi Pouransari. *Forward Compatible Training for Large-Scale Embedding Retrieval Systems.* CVPR, 2022.
-- **[SOTA]** Qiang Meng et al. *Learning Compatible Embeddings.* ICCV, 2021.
-- **[SOTA]** Binjie Zhang et al. *Towards Universal Backward-Compatible Representation Learning* / *Hot-Refresh Model Upgrades with Regression-Free Compatible Training in Image Retrieval.* ICLR, 2022.
-- **[Foundational]** Sijie Yan et al. *Positive-Congruent Training: Towards Regression-Free Model Updates.* CVPR, 2021.
-- **[Adjacent]** Aditya Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — arXiv:2205.13147
-- **[Adjacent]** Luca Moschella et al. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR, 2023.
-- **[Frontier]** Rishi Jha, Collin Zhang, Vitaly Shmatikov. *Harnessing the Universal Geometry of Embeddings.* 2025.
+- **[Foundational]** Yantao Shen, Yuanjun Xiong, Wei Xia, Stefano Soatto. *Towards Backward-Compatible Representation Learning.* CVPR, 2020. — [arXiv:2003.11942](https://arxiv.org/abs/2003.11942) — [DOI](https://doi.org/10.1109/cvpr42600.2020.00640)
+- **[SOTA]** Vivek Ramanujan, Pavan Kumar Anasosalu Vasu, Ali Farhadi, Oncel Tuzel, Hadi Pouransari. *Forward Compatible Training for Large-Scale Embedding Retrieval Systems.* CVPR, 2022 — [DOI](https://doi.org/10.1109/cvpr52688.2022.01878)
+- **[SOTA]** Qiang Meng et al. *Learning Compatible Embeddings.* ICCV, 2021 — [DOI](https://doi.org/10.1109/iccv48922.2021.00979)
+- **[SOTA]** Binjie Zhang et al. *Towards Universal Backward-Compatible Representation Learning* / *Hot-Refresh Model Upgrades with Regression-Free Compatible Training in Image Retrieval.* ICLR, 2022 — [DOI](https://doi.org/10.24963/ijcai.2022/225)
+- **[Foundational]** Sijie Yan et al. *Positive-Congruent Training: Towards Regression-Free Model Updates.* CVPR, 2021 — [DOI](https://doi.org/10.1109/cvpr46437.2021.01407)
+- **[Adjacent]** Aditya Kusupati et al. *Matryoshka Representation Learning.* NeurIPS, 2022. — [arXiv:2205.13147](https://arxiv.org/abs/2205.13147) — [DOI](https://doi.org/10.52202/068431-2192)
+- **[Adjacent]** Luca Moschella et al. *Relative Representations Enable Zero-Shot Latent Space Communication.* ICLR, 2023 — [arXiv:2209.15430](https://arxiv.org/abs/2209.15430)
+- **[Frontier]** Rishi Jha, Collin Zhang, Vitaly Shmatikov. *Harnessing the Universal Geometry of Embeddings.* 2025 — [DOI](https://doi.org/10.52202/085713-1530)
 - **[Benchmark]** Nandan Thakur et al. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* NeurIPS Datasets & Benchmarks, 2021.
 
 ## 10. Worked Example

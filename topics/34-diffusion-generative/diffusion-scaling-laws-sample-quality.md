@@ -4,10 +4,11 @@ title: "Scaling Laws for Diffusion Model Sample Quality"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Laws for Diffusion Model Sample Quality
@@ -106,21 +107,21 @@ Second obstruction: **non-identifiability of the loss axis.** $\lambda(t)$ is a 
 
 ## 9. Key References
 
-- **[Foundational]** Ho, Jain & Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — arXiv:2001.08361
-- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — arXiv:2203.15556
-- **[SOTA]** Peebles & Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — arXiv:2212.09748
-- **[SOTA]** Karras, Aittala, Lehtinen, Hellsten, Aila & Laine. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR, 2024. — arXiv:2312.02696
-- **[SOTA]** Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML, 2024. — arXiv:2403.03206
-- **[SOTA]** Mei et al. *Bigger is not Always Better: Scaling Properties of Latent Diffusion Models.* TMLR, 2024. — arXiv:2404.01367
-- **[Theory]** Chen, Chewi, Li, Li, Salim & Zhang. *Sampling is as easy as learning the score: theory for diffusion models with minimal data assumptions.* ICLR, 2023. — arXiv:2209.11215
-- **[Theory]** Oko, Akiyama & Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — arXiv:2303.01861
-- **[Measurement]** Chong & Forsyth. *Effectively Unbiased FID and Inception Score and where to find them.* CVPR, 2020.
-- **[Measurement]** Kynkäänniemi, Karras, Aittala, Aila & Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — arXiv:2203.06026
-- **[Measurement]** Stein et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS, 2023.
-- **[Measurement]** Jayasumana et al. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR, 2024.
-- **[Context]** Dhariwal & Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS, 2021. — arXiv:2105.05233
-- **[Context]** Karras, Aittala, Aila & Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — arXiv:2206.00364
+- **[Foundational]** Ho, Jain & Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Kaplan et al. *Scaling Laws for Neural Language Models.* 2020. — [arXiv:2001.08361](https://arxiv.org/abs/2001.08361)
+- **[Foundational]** Hoffmann et al. *Training Compute-Optimal Large Language Models.* NeurIPS, 2022. — [arXiv:2203.15556](https://arxiv.org/abs/2203.15556) — [DOI](https://doi.org/10.52202/068431-2176)
+- **[SOTA]** Peebles & Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — [arXiv:2212.09748](https://arxiv.org/abs/2212.09748) — [DOI](https://doi.org/10.1109/iccv51070.2023.00387)
+- **[SOTA]** Karras, Aittala, Lehtinen, Hellsten, Aila & Laine. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR, 2024. — [arXiv:2312.02696](https://arxiv.org/abs/2312.02696) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02282)
+- **[SOTA]** Esser et al. *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis.* ICML, 2024. — [arXiv:2403.03206](https://arxiv.org/abs/2403.03206)
+- **[SOTA]** Mei et al. *Bigger is not Always Better: Scaling Properties of Latent Diffusion Models.* TMLR, 2024. — [arXiv:2404.01367](https://arxiv.org/abs/2404.01367)
+- **[Theory]** Chen, Chewi, Li, Li, Salim & Zhang. *Sampling is as easy as learning the score: theory for diffusion models with minimal data assumptions.* ICLR, 2023. — [arXiv:2209.11215](https://arxiv.org/abs/2209.11215)
+- **[Theory]** Oko, Akiyama & Suzuki. *Diffusion Models are Minimax Optimal Distribution Estimators.* ICML, 2023. — [arXiv:2303.01861](https://arxiv.org/abs/2303.01861)
+- **[Measurement]** Chong & Forsyth. *Effectively Unbiased FID and Inception Score and where to find them.* CVPR, 2020 — [DOI](https://doi.org/10.1109/cvpr42600.2020.00611)
+- **[Measurement]** Kynkäänniemi, Karras, Aittala, Aila & Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[Measurement]** Stein et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0165)
+- **[Measurement]** Jayasumana et al. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation.* CVPR, 2024 — [DOI](https://doi.org/10.1109/cvpr52733.2024.00889)
+- **[Context]** Dhariwal & Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS, 2021. — [arXiv:2105.05233](https://arxiv.org/abs/2105.05233)
+- **[Context]** Karras, Aittala, Aila & Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Provable Convergence of Clipped Policy-Gradient Objectives for LLMs"
 topic: 18-rl-for-llms
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Provable Convergence of Clipped Policy-Gradient Objectives for LLMs
@@ -95,6 +96,8 @@ Second: cost. One clean $(\epsilon,\tau,G)$ cell at 7B with 3 seeds is $\sim$2k�
 - **Estimator debiasing**: Dr. GRPO and successors; unbiased truncated importance weighting borrowed from off-policy evaluation (Ionides-style truncation, doubly-robust corrections).
 - **Theory groups** (Hsieh at NYCU; Agarwal/Kakade lineage; mirror-descent RL, e.g. Tomar et al. MDPO, ICLR 2022) continue on clipping-as-mirror-descent, still under tabular/linear assumptions.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Chen et al. (2025) on *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?* ([DOI](https://doi.org/10.52202/085713-1933)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does clipping bias the fixed point, or only the transient?
@@ -109,18 +112,20 @@ Second: cost. One clean $(\epsilon,\tau,G)$ cell at 7B with 3 seeds is $\sim$2k�
 
 ## 9. Key References
 
-- **[Foundational]** J. Schulman, S. Levine, P. Moritz, M. Jordan, P. Abbeel. *Trust Region Policy Optimization.* ICML, 2015. — arXiv:1502.05477
-- **[Foundational]** J. Schulman, F. Wolski, P. Dhariwal, A. Radford, O. Klimov. *Proximal Policy Optimization Algorithms.* 2017. — arXiv:1707.06347
-- **[Foundational]** A. Agarwal, S. M. Kakade, J. D. Lee, G. Mahajan. *On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift.* JMLR 22, 2021.
-- **[Foundational]** J. Mei, C. Xiao, C. Szepesvári, D. Schuurmans. *On the Global Convergence Rates of Softmax Policy Gradient Methods.* ICML, 2020.
-- **[SOTA-theory]** N.-C. Huang, P.-C. Hsieh, K.-H. Ho, I.-C. Wu. *PPO-Clip Attains Global Optimality: Towards Deeper Understandings of Clipping.* AAAI, 2024.
-- **[SOTA-empirical]** Z. Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300 (introduces GRPO)
-- **[SOTA-empirical]** Q. Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — arXiv:2503.14476
-- **[SOTA-empirical]** Z. Liu, C. Chen, W. Li, P. Qi, T. Pang, C. Du, W. S. Lee, M. Lin. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — arXiv:2503.20783 (Dr. GRPO)
-- **[Diagnostic]** A. Ilyas, L. Engstrom, S. Santurkar, D. Tsipras, F. Janoos, L. Rudolph, A. Mądry. *A Closer Look at Deep Policy Gradients.* ICLR, 2020.
+- **[Foundational]** J. Schulman, S. Levine, P. Moritz, M. Jordan, P. Abbeel. *Trust Region Policy Optimization.* ICML, 2015. — [arXiv:1502.05477](https://arxiv.org/abs/1502.05477)
+- **[Foundational]** J. Schulman, F. Wolski, P. Dhariwal, A. Radford, O. Klimov. *Proximal Policy Optimization Algorithms.* 2017. — [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) — [DOI](https://doi.org/10.4230/oasics.dx.2024.16)
+- **[Foundational]** A. Agarwal, S. M. Kakade, J. D. Lee, G. Mahajan. *On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift.* JMLR 22, 2021 — [arXiv:1908.00261](https://arxiv.org/abs/1908.00261)
+- **[Foundational]** J. Mei, C. Xiao, C. Szepesvári, D. Schuurmans. *On the Global Convergence Rates of Softmax Policy Gradient Methods.* ICML, 2020 — [arXiv:2005.06392](https://arxiv.org/abs/2005.06392)
+- **[SOTA-theory]** N.-C. Huang, P.-C. Hsieh, K.-H. Ho, I.-C. Wu. *PPO-Clip Attains Global Optimality: Towards Deeper Understandings of Clipping.* AAAI, 2024 — [DOI](https://doi.org/10.1609/aaai.v38i11.29154)
+- **[SOTA-empirical]** Z. Shao et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) (introduces GRPO)
+- **[SOTA-empirical]** Q. Yu et al. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale.* 2025. — [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) — [DOI](https://doi.org/10.52202/085713-3775)
+- **[SOTA-empirical]** Z. Liu, C. Chen, W. Li, P. Qi, T. Pang, C. Du, W. S. Lee, M. Lin. *Understanding R1-Zero-Like Training: A Critical Perspective.* 2025. — [arXiv:2503.20783](https://arxiv.org/abs/2503.20783) (Dr. GRPO)
+- **[Diagnostic]** A. Ilyas, L. Engstrom, S. Santurkar, D. Tsipras, F. Janoos, L. Rudolph, A. Mądry. *A Closer Look at Deep Policy Gradients.* ICLR, 2020 — [arXiv:1811.02553](https://arxiv.org/abs/1811.02553)
 - **[Diagnostic]** L. Engstrom, A. Ilyas, S. Santurkar, D. Tsipras, F. Janoos, L. Rudolph, A. Mądry. *Implementation Matters in Deep RL: A Case Study on PPO and TRPO.* ICLR, 2020.
-- **[Related]** Y. Wang, H. He, X. Tan. *Truly Proximal Policy Optimization.* UAI, 2019.
-- **[Related]** M. Tomar, L. Shani, Y. Efroni, M. Ghavamzadeh. *Mirror Descent Policy Optimization.* ICLR, 2022.
+- **[Related]** Y. Wang, H. He, X. Tan. *Truly Proximal Policy Optimization.* UAI, 2019 — [arXiv:1903.07940](https://arxiv.org/abs/1903.07940)
+- **[Related]** M. Tomar, L. Shani, Y. Efroni, M. Ghavamzadeh. *Mirror Descent Policy Optimization.* ICLR, 2022 — [arXiv:2005.09814](https://arxiv.org/abs/2005.09814)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Zhiqi Chen, Rui Lu, et al.. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?.* 2025. — [DOI](https://doi.org/10.52202/085713-1933)
 
 ## 10. Worked Example
 

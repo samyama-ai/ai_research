@@ -4,10 +4,11 @@ title: "Memory Fragmentation Bounds for Long Distributed Runs"
 topic: 31-distributed-training
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Memory Fragmentation Bounds for Long Distributed Runs
@@ -91,6 +92,8 @@ Third: **the adversarial theory is useless and the average-case theory does not 
 - **Fault-tolerance framing.** MegaScale (ByteDance, NSDI 2024) and Llama 3 treat OOM as one entry in a fast-restart taxonomy: rather than bound fragmentation, detect and restart in seconds. This is currently winning on engineering grounds and is why the bound remains unproven — the failure is survivable, so nobody pays to eliminate it.
 - **Deterministic memory planning for compiled graphs.** `torch.compile` + CUDA graphs fix the allocation sequence, which in principle makes offline planning exact; the open part is the dynamic-shape escape hatch.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Naveed et al. (2025) on *A Comprehensive Overview of Large Language Models* ([DOI](https://doi.org/10.1145/3744746)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does $\rho(T)$ drift with $T$ under the default caching allocator, and does VMM stitching remove the drift?
@@ -108,20 +111,22 @@ Third: **the adversarial theory is useless and the average-case theory does not 
 
 ## 9. Key References
 
-- **[Foundational]** J. M. Robson. *An Estimate of the Store Size Necessary for Dynamic Storage Allocation.* Journal of the ACM 18(3), 1971.
-- **[Foundational]** J. M. Robson. *Bounds for Some Functions Concerning Dynamic Storage Allocation.* Journal of the ACM 21(3), 1974.
-- **[Survey]** P. R. Wilson, M. S. Johnstone, M. Neely, D. Boles. *Dynamic Storage Allocation: A Survey and Critical Review.* International Workshop on Memory Management (IWMM), 1995.
+- **[Foundational]** J. M. Robson. *An Estimate of the Store Size Necessary for Dynamic Storage Allocation.* Journal of the ACM 18(3), 1971 — [DOI](https://doi.org/10.1145/321650.321658)
+- **[Foundational]** J. M. Robson. *Bounds for Some Functions Concerning Dynamic Storage Allocation.* Journal of the ACM 21(3), 1974 — [DOI](https://doi.org/10.1145/321832.321846)
+- **[Survey]** P. R. Wilson, M. S. Johnstone, M. Neely, D. Boles. *Dynamic Storage Allocation: A Survey and Critical Review.* International Workshop on Memory Management (IWMM), 1995 — [DOI](https://doi.org/10.1007/3-540-60368-9_19)
 - **[Foundational]** M. S. Johnstone, P. R. Wilson. *The Memory Fragmentation Problem: Solved?* ISMM, 1998.
-- **[SOTA]** C. Guo et al. *GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching.* ASPLOS, 2024. — arXiv:2401.08156
-- **[SOTA]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — arXiv:2309.06180
-- **[Foundational]** S. Rajbhandari, J. Rasley, O. Ruwase, Y. He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — arXiv:1910.02054
-- **[SOTA]** Y. Zhao et al. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel.* VLDB, 2023. — arXiv:2304.11277
-- **[SOTA]** V. Korthikanti, J. Casper, S. Lym, L. McAfee, M. Andersch, M. Shoeybi, B. Catanzaro. *Reducing Activation Recomputation in Large Transformer Models.* MLSys, 2023. — arXiv:2205.05198
-- **[SOTA]** P. Jain, A. Jain, A. Nrusimha, A. Gholami, P. Abbeel, J. Gonzalez, K. Keutzer, I. Stoica. *Checkmate: Breaking the Memory Wall with Optimal Tensor Rematerialization.* MLSys, 2020. — arXiv:1910.02653
-- **[Empirical]** Z. Jiang et al. *MegaScale: Scaling Large Model Training to More Than 10,000 GPUs.* NSDI, 2024. — arXiv:2402.15627
-- **[Empirical]** Q. Hu et al. *Characterization of Large Language Model Development in the Datacenter.* NSDI, 2024.
-- **[Empirical]** Llama Team, Meta AI. *The Llama 3 Herd of Models.* 2024. — arXiv:2407.21783
-- **[Foundational]** T. Chen, B. Xu, C. Zhang, C. Guestrin. *Training Deep Nets with Sublinear Memory Cost.* 2016. — arXiv:1604.06174
+- **[SOTA]** C. Guo et al. *GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching.* ASPLOS, 2024. — [arXiv:2401.08156](https://arxiv.org/abs/2401.08156) — [DOI](https://doi.org/10.1145/3620665.3640423)
+- **[SOTA]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. Gonzalez, H. Zhang, I. Stoica. *Efficient Memory Management for Large Language Model Serving with PagedAttention.* SOSP, 2023. — [arXiv:2309.06180](https://arxiv.org/abs/2309.06180) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **[Foundational]** S. Rajbhandari, J. Rasley, O. Ruwase, Y. He. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models.* SC, 2020. — [arXiv:1910.02054](https://arxiv.org/abs/1910.02054) — [DOI](https://doi.org/10.1109/sc41405.2020.00024)
+- **[SOTA]** Y. Zhao et al. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel.* VLDB, 2023. — [arXiv:2304.11277](https://arxiv.org/abs/2304.11277) — [DOI](https://doi.org/10.14778/3611540.3611569)
+- **[SOTA]** V. Korthikanti, J. Casper, S. Lym, L. McAfee, M. Andersch, M. Shoeybi, B. Catanzaro. *Reducing Activation Recomputation in Large Transformer Models.* MLSys, 2023. — [arXiv:2205.05198](https://arxiv.org/abs/2205.05198)
+- **[SOTA]** P. Jain, A. Jain, A. Nrusimha, A. Gholami, P. Abbeel, J. Gonzalez, K. Keutzer, I. Stoica. *Checkmate: Breaking the Memory Wall with Optimal Tensor Rematerialization.* MLSys, 2020. — [arXiv:1910.02653](https://arxiv.org/abs/1910.02653)
+- **[Empirical]** Z. Jiang et al. *MegaScale: Scaling Large Model Training to More Than 10,000 GPUs.* NSDI, 2024. — [arXiv:2402.15627](https://arxiv.org/abs/2402.15627)
+- **[Empirical]** Q. Hu et al. *Characterization of Large Language Model Development in the Datacenter.* NSDI, 2024 — [arXiv:2403.07648](https://arxiv.org/abs/2403.07648)
+- **[Empirical]** Llama Team, Meta AI. *The Llama 3 Herd of Models.* 2024. — [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) — [DOI](https://doi.org/10.4230/lipics.giscience.2025.3)
+- **[Foundational]** T. Chen, B. Xu, C. Zhang, C. Guestrin. *Training Deep Nets with Sublinear Memory Cost.* 2016. — [arXiv:1604.06174](https://arxiv.org/abs/1604.06174)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Humza Naveed, Asad Ullah Khan, et al.. *A Comprehensive Overview of Large Language Models.* 2025. — [DOI](https://doi.org/10.1145/3744746)
 
 ## 10. Worked Example
 

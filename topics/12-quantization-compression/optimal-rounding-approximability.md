@@ -4,10 +4,11 @@ title: "Optimal Rounding is NP-Hard but Approximable"
 topic: 12-quantization-compression
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Rounding is NP-Hard but Approximable
@@ -84,6 +85,8 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 - **Provable greedy quantization.** Saab and collaborators continue extending GPFQ-style error bounds to multi-layer and non-Gaussian input *(frontier — verify)*.
 - **Hardness-aware formulations.** SDP and Goemans-Williamson-style relaxations of the rounding problem are discussed but, to our knowledge, not yet reported at transformer scale *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** how far from optimal is GPTQ on the objective it optimizes, and does closing that gap matter?
@@ -94,17 +97,18 @@ The specific obstruction is **an evaluation that does not measure the thing it n
 
 ## 9. Key References
 
-- **[Foundational]** M. Nagel, R. A. Amjad, M. van Baalen, C. Louizos, T. Blankevoort. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML 2020. — arXiv:2004.10568
+- **[Foundational]** M. Nagel, R. A. Amjad, M. van Baalen, C. Louizos, T. Blankevoort. *Up or Down? Adaptive Rounding for Post-Training Quantization.* ICML 2020. — [arXiv:2004.10568](https://arxiv.org/abs/2004.10568)
 - **[Foundational]** P. van Emde Boas. *Another NP-complete problem and the complexity of computing short vectors in a lattice.* Technical Report 81-04, University of Amsterdam, 1981.
-- **[Foundational]** I. Dinur, G. Kindler, R. Raz, S. Safra. *Approximating CVP to within almost-polynomial factors is NP-hard.* Combinatorica 23(2), 2003.
-- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — arXiv:2210.17323
-- **[SOTA]** J. Chee, Y. Cai, V. Kuleshov, C. De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS 2023. — arXiv:2307.13304
-- **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — arXiv:2402.04396
-- **[Theory]** E. Lybrand, R. Saab. *A Greedy Algorithm for Quantizing Neural Networks.* JMLR 22(156), 2021.
-- **[Theory]** J. Zhang, Y. Zhou, R. Saab. *Post-training Quantization for Neural Networks with Provable Guarantees.* SIAM Journal on Mathematics of Data Science, 2023.
-- **[Related]** E. Frantar, D. Alistarh. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning.* NeurIPS 2022.
-- **[Related]** Y. Li et al. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction.* ICLR 2021.
-- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — arXiv:2103.13630
+- **[Foundational]** I. Dinur, G. Kindler, R. Raz, S. Safra. *Approximating CVP to within almost-polynomial factors is NP-hard.* Combinatorica 23(2), 2003 — [DOI](https://doi.org/10.1007/s00493-003-0019-y)
+- **[SOTA]** E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. — [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
+- **[SOTA]** J. Chee, Y. Cai, V. Kuleshov, C. De Sa. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees.* NeurIPS 2023. — [arXiv:2307.13304](https://arxiv.org/abs/2307.13304)
+- **[SOTA]** A. Tseng, J. Chee, Q. Sun, V. Kuleshov, C. De Sa. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks.* ICML 2024. — [arXiv:2402.04396](https://arxiv.org/abs/2402.04396)
+- **[Theory]** E. Lybrand, R. Saab. *A Greedy Algorithm for Quantizing Neural Networks.* JMLR 22(156), 2021 — [arXiv:2010.15979](https://arxiv.org/abs/2010.15979)
+- **[Theory]** J. Zhang, Y. Zhou, R. Saab. *Post-training Quantization for Neural Networks with Provable Guarantees.* SIAM Journal on Mathematics of Data Science, 2023 — [DOI](https://doi.org/10.1137/22m1511709)
+- **[Related]** E. Frantar, D. Alistarh. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning.* NeurIPS 2022 — [DOI](https://doi.org/10.52202/068431-0323)
+- **[Related]** Y. Li et al. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction.* ICLR 2021 — [arXiv:2102.05426](https://arxiv.org/abs/2102.05426)
+- **[Survey]** A. Gholami, S. Kim, Z. Dong, Z. Yao, M. Mahoney, K. Keutzer. *A Survey of Quantization Methods for Efficient Neural Network Inference.* 2021. — [arXiv:2103.13630](https://arxiv.org/abs/2103.13630)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

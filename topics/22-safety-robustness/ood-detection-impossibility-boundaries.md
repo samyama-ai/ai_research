@@ -4,10 +4,11 @@ title: "Out-of-Distribution Detection Impossibility Boundaries"
 topic: 22-safety-robustness
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Out-of-Distribution Detection Impossibility Boundaries
@@ -89,6 +90,8 @@ Consequence: the evaluation does not measure what it names. AUROC on a curated O
 - **LLM-side variants.** Hallucination gating and refusal calibration recast as OOD detection over prompts; no accepted formalization of what the "in-distribution" prompt set is *(frontier — verify)*.
 - **Conformal and PU-learning framings.** Treating detection as testing with a controlled false-alarm rate, which sidesteps the density-ordering problem but requires exchangeability that near-OOD violates.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes McDermott et al. (2024) on *A Closer Look at AUROC and AUPRC under Class Imbalance* ([DOI](https://doi.org/10.52202/079017-1400)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** is the near-OOD ranking of detectors a property of the distributions or of the coordinate system?
@@ -101,18 +104,19 @@ Consequence: the evaluation does not measure what it names. AUROC on a curated O
 
 ## 9. Key References
 
-- **[Foundational]** Zhen Fang, Yixuan Li, Jie Lu, Jiahua Dong, Bo Han, Feng Liu. *Is Out-of-Distribution Detection Learnable?* NeurIPS, 2022.
-- **[Foundational]** Eric Nalisnick, Akihiro Matsukawa, Yee Whye Teh, Dilan Gorur, Balaji Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR, 2019.
-- **[Foundational]** Dan Hendrycks, Kevin Gimpel. *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks.* ICLR, 2017.
-- **[Theory]** Charline Le Lan, Laurent Dinh. *Perfect Density Models Cannot Guarantee Anomaly Detection.* Entropy 23(12), 2021.
-- **[Theory]** Lily Zhang, Mark Goldstein, Rajesh Ranganath. *Understanding Failures in Out-of-Distribution Detection with Deep Generative Models.* ICML, 2021.
-- **[SOTA]** Jingyang Zhang et al. *OpenOOD v1.5: Enhanced Benchmark for Out-of-Distribution Detection.* NeurIPS Datasets & Benchmarks, 2023.
-- **[SOTA]** Julian Bitterwolf, Maximilian Müller, Matthias Hein. *In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation.* ICML, 2023.
-- **[SOTA]** Yiyou Sun, Yifei Ming, Xiaojin Zhu, Yixuan Li. *Out-of-Distribution Detection with Deep Nearest Neighbors.* ICML, 2022.
-- **[SOTA]** Weitang Liu, Xiaoyun Wang, John D. Owens, Yixuan Li. *Energy-based Out-of-distribution Detection.* NeurIPS, 2020.
-- **[Related]** Sagar Vaze, Kai Han, Andrea Vedaldi, Andrew Zisserman. *Open-Set Recognition: A Good Closed-Set Classifier Is All You Need?* ICLR, 2022.
-- **[Related]** Dan Hendrycks, Mantas Mazeika, Thomas Dietterich. *Deep Anomaly Detection with Outlier Exposure.* ICLR, 2019.
-- **[Survey]** Jingkang Yang, Kaiyang Zhou, Yixuan Li, Ziwei Liu. *Generalized Out-of-Distribution Detection: A Survey.* IJCV, 2024.
+- **[Foundational]** Zhen Fang, Yixuan Li, Jie Lu, Jiahua Dong, Bo Han, Feng Liu. *Is Out-of-Distribution Detection Learnable?* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2696)
+- **[Foundational]** Eric Nalisnick, Akihiro Matsukawa, Yee Whye Teh, Dilan Gorur, Balaji Lakshminarayanan. *Do Deep Generative Models Know What They Don't Know?* ICLR, 2019 — [arXiv:1810.09136](https://arxiv.org/abs/1810.09136)
+- **[Foundational]** Dan Hendrycks, Kevin Gimpel. *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks.* ICLR, 2017 — [arXiv:1610.02136](https://arxiv.org/abs/1610.02136)
+- **[Theory]** Charline Le Lan, Laurent Dinh. *Perfect Density Models Cannot Guarantee Anomaly Detection.* Entropy 23(12), 2021 — [DOI](https://doi.org/10.3390/e23121690)
+- **[Theory]** Lily Zhang, Mark Goldstein, Rajesh Ranganath. *Understanding Failures in Out-of-Distribution Detection with Deep Generative Models.* ICML, 2021 — [arXiv:2107.06908](https://arxiv.org/abs/2107.06908)
+- **[SOTA]** Jingyang Zhang et al. *OpenOOD v1.5: Enhanced Benchmark for Out-of-Distribution Detection.* NeurIPS Datasets & Benchmarks, 2023 — [arXiv:2306.09301](https://arxiv.org/abs/2306.09301)
+- **[SOTA]** Julian Bitterwolf, Maximilian Müller, Matthias Hein. *In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation.* ICML, 2023 — [arXiv:2306.00826](https://arxiv.org/abs/2306.00826)
+- **[SOTA]** Yiyou Sun, Yifei Ming, Xiaojin Zhu, Yixuan Li. *Out-of-Distribution Detection with Deep Nearest Neighbors.* ICML, 2022 — [arXiv:2204.06507](https://arxiv.org/abs/2204.06507)
+- **[SOTA]** Weitang Liu, Xiaoyun Wang, John D. Owens, Yixuan Li. *Energy-based Out-of-distribution Detection.* NeurIPS, 2020 — [arXiv:2010.03759](https://arxiv.org/abs/2010.03759)
+- **[Related]** Sagar Vaze, Kai Han, Andrea Vedaldi, Andrew Zisserman. *Open-Set Recognition: A Good Closed-Set Classifier Is All You Need?* ICLR, 2022 — [arXiv:2110.06207](https://arxiv.org/abs/2110.06207)
+- **[Related]** Dan Hendrycks, Mantas Mazeika, Thomas Dietterich. *Deep Anomaly Detection with Outlier Exposure.* ICLR, 2019 — [arXiv:1812.04606](https://arxiv.org/abs/1812.04606)
+- **[Survey]** Jingkang Yang, Kaiyang Zhou, Yixuan Li, Ziwei Liu. *Generalized Out-of-Distribution Detection: A Survey.* IJCV, 2024 — [DOI](https://doi.org/10.1007/s11263-024-02117-4)
+- **[SOTA]** Matthew B. A. McDermott, Haoran Zhang, et al.. *A Closer Look at AUROC and AUPRC under Class Imbalance.* 2024. — [DOI](https://doi.org/10.52202/079017-1400)
 
 ## 10. Worked Example
 

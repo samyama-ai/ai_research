@@ -4,10 +4,11 @@ title: "Editing Long-Context and Retrieval-Augmented Systems"
 topic: 28-knowledge-editing
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Editing Long-Context and Retrieval-Augmented Systems
@@ -93,6 +94,8 @@ Second obstruction: the corpus is not a free variable. Editing $C$ changes $\mat
 - **Benchmark repair.** Re-released, de-artifacted multi-hop editing sets and unlearning-adjacent evaluations *(frontier — verify)*.
 - **Agentic/tool-using stacks.** Edits applied to a live search index rather than a static corpus; almost no published measurement.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions* ([DOI](https://doi.org/10.1145/3703155)); and Zhang et al. (2025) on *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models* ([DOI](https://doi.org/10.1162/coli.a.16)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does a weight edit survive realistic retrieval, and does a corpus edit reach the model?
@@ -111,21 +114,23 @@ Second obstruction: the corpus is not a free variable. Editing $C$ changes $\mat
 
 ## 9. Key References
 
-- **[Foundational]** Lewis, Perez, Piktus, et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS, 2020. — arXiv:2005.11401
-- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — arXiv:2202.05262
-- **[SOTA]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — arXiv:2210.07229
-- **[SOTA]** Mitchell, Lin, Bosselut, Manning, Finn. *Memory-Based Model Editing at Scale.* ICML, 2022. — arXiv:2206.06520
-- **[SOTA]** Zhong, Wu, Manning, Potts, Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023. — arXiv:2305.14795
-- **[Evaluation]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — arXiv:2307.12976
-- **[Evaluation]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Conflict]** Longpre, Perisetla, Chen, Ramesh, DuBois, Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP, 2021. — arXiv:2109.05052
-- **[Conflict]** Xie, Zhang, Chen, Lou, Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — arXiv:2305.13300
-- **[Negative result]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — arXiv:2301.04213
-- **[Negative result]** Gupta, Rao, Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* ACL Findings, 2024. — arXiv:2401.07453
-- **[Comparison]** Ovadia, Brief, Mishaeli, Elisha. *Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs.* EMNLP, 2024. — arXiv:2312.05934
-- **[Lifelong]** Hartvigsen, Sankaranarayanan, Palangi, Kim, Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS, 2023. — arXiv:2211.11031
-- **[Survey]** Yao, Wang, Tian, Cheng, Xi, et al. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — arXiv:2305.13172
-- **[Survey]** Xu, Qi, Guo, Wang, Wang, Zhang, Xu. *Knowledge Conflicts for LLMs: A Survey.* EMNLP, 2024. — arXiv:2403.08319
+- **[Foundational]** Lewis, Perez, Piktus, et al. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* NeurIPS, 2020. — [arXiv:2005.11401](https://arxiv.org/abs/2005.11401)
+- **[Foundational]** Meng, Bau, Andonian, Belinkov. *Locating and Editing Factual Associations in GPT.* NeurIPS, 2022. — [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
+- **[SOTA]** Meng, Sharma, Andonian, Belinkov, Bau. *Mass-Editing Memory in a Transformer.* ICLR, 2023. — [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- **[SOTA]** Mitchell, Lin, Bosselut, Manning, Finn. *Memory-Based Model Editing at Scale.* ICML, 2022. — [arXiv:2206.06520](https://arxiv.org/abs/2206.06520)
+- **[SOTA]** Zhong, Wu, Manning, Potts, Chen. *MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions.* EMNLP, 2023. — [arXiv:2305.14795](https://arxiv.org/abs/2305.14795) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.971)
+- **[Evaluation]** Cohen, Biran, Yoran, Globerson, Geva. *Evaluating the Ripple Effects of Knowledge Editing in Language Models.* TACL, 2024. — [arXiv:2307.12976](https://arxiv.org/abs/2307.12976) — [DOI](https://doi.org/10.1162/tacl_a_00644)
+- **[Evaluation]** Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Conflict]** Longpre, Perisetla, Chen, Ramesh, DuBois, Singh. *Entity-Based Knowledge Conflicts in Question Answering.* EMNLP, 2021. — [arXiv:2109.05052](https://arxiv.org/abs/2109.05052) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.565)
+- **[Conflict]** Xie, Zhang, Chen, Lou, Su. *Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts.* ICLR, 2024. — [arXiv:2305.13300](https://arxiv.org/abs/2305.13300)
+- **[Negative result]** Hase, Bansal, Kim, Ghandeharioun. *Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models.* NeurIPS, 2023. — [arXiv:2301.04213](https://arxiv.org/abs/2301.04213) — [DOI](https://doi.org/10.52202/075280-0774)
+- **[Negative result]** Gupta, Rao, Anumanchipalli. *Model Editing at Scale leads to Gradual and Catastrophic Forgetting.* ACL Findings, 2024. — [arXiv:2401.07453](https://arxiv.org/abs/2401.07453) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.902)
+- **[Comparison]** Ovadia, Brief, Mishaeli, Elisha. *Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs.* EMNLP, 2024. — [arXiv:2312.05934](https://arxiv.org/abs/2312.05934) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.15)
+- **[Lifelong]** Hartvigsen, Sankaranarayanan, Palangi, Kim, Ghassemi. *Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors.* NeurIPS, 2023. — [arXiv:2211.11031](https://arxiv.org/abs/2211.11031) — [DOI](https://doi.org/10.52202/075280-2079)
+- **[Survey]** Yao, Wang, Tian, Cheng, Xi, et al. *Editing Large Language Models: Problems, Methods, and Opportunities.* EMNLP, 2023. — [arXiv:2305.13172](https://arxiv.org/abs/2305.13172) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.632)
+- **[Survey]** Xu, Qi, Guo, Wang, Wang, Zhang, Xu. *Knowledge Conflicts for LLMs: A Survey.* EMNLP, 2024. — [arXiv:2403.08319](https://arxiv.org/abs/2403.08319) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.486)
+- **[SOTA]** Lei Huang, Weijiang Yu, et al.. *A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.* 2025. — [DOI](https://doi.org/10.1145/3703155)
+- **[SOTA]** Yue Zhang, Yafu Li, et al.. *🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models.* 2025. — [DOI](https://doi.org/10.1162/coli.a.16)
 
 ## 10. Worked Example
 

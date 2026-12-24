@@ -4,10 +4,11 @@ title: "Emergent Expert Redundancy Measurement"
 topic: 15-mixture-of-experts
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Emergent Expert Redundancy Measurement
@@ -93,6 +94,8 @@ Three specific obstructions, not one.
 - **Causal-scrubbing / activation-patching adaptations from interpretability** applied to experts, to get intervention-based rather than similarity-based redundancy. *(frontier — verify)*
 - **Upcycling** (dense checkpoint → MoE by expert duplication) offers a rare source of *ground-truth* redundancy: experts start identical and diverge measurably. Underexploited as a metric-validation testbed.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Goal:** decide whether any cheap redundancy score predicts compression cost, using upcycling to supply ground truth.
@@ -110,21 +113,22 @@ Three specific obstructions, not one.
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — arXiv:1701.06538
-- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — arXiv:2101.03961
-- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — arXiv:1905.10650
-- **[SOTA]** Li, Zhang, Yu, Fu, Zhao. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR, 2024. — arXiv:2310.01334
-- **[SOTA]** Lu, Liu, Zhang, Wang, et al. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL, 2024. — arXiv:2402.14800
-- **[SOTA]** Dai, Deng, Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — arXiv:2401.06066
-- **[Empirical]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — arXiv:2409.02060
-- **[Empirical]** Jiang, Sablayrolles, Roux, et al. *Mixtral of Experts.* 2024. — arXiv:2401.04088
-- **[Empirical]** Zoph, Bello, Kumar, et al. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — arXiv:2202.08906
-- **[Method]** Chen, Zhang, Gu, et al. *Task-Specific Expert Pruning for Sparse Mixture-of-Experts.* 2022. — arXiv:2206.00277
-- **[Measurement]** Kornblith, Norouzi, Lee, Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — arXiv:1905.00414
-- **[Measurement]** Davari, Horoi, Natik, Lajoie, Wolf, Belilovsky. *Reliability of CKA as a Similarity Measure in Deep Learning.* ICLR, 2023. — arXiv:2210.16156
-- **[Symmetry]** Entezari, Sedghi, Saukh, Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR, 2022. — arXiv:2110.06296
-- **[Symmetry]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — arXiv:2209.04836
-- **[Survey]** Cai, Jiang, Wang, et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — arXiv:2407.06204
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR, 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR, 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Foundational]** Michel, Levy, Neubig. *Are Sixteen Heads Really Better than One?* NeurIPS, 2019. — [arXiv:1905.10650](https://arxiv.org/abs/1905.10650)
+- **[SOTA]** Li, Zhang, Yu, Fu, Zhao. *Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy.* ICLR, 2024. — [arXiv:2310.01334](https://arxiv.org/abs/2310.01334)
+- **[SOTA]** Lu, Liu, Zhang, Wang, et al. *Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models.* ACL, 2024. — [arXiv:2402.14800](https://arxiv.org/abs/2402.14800)
+- **[SOTA]** Dai, Deng, Zhao, et al. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* ACL, 2024. — [arXiv:2401.06066](https://arxiv.org/abs/2401.06066)
+- **[Empirical]** Muennighoff, Soldaini, Groeneveld, et al. *OLMoE: Open Mixture-of-Experts Language Models.* 2024. — [arXiv:2409.02060](https://arxiv.org/abs/2409.02060)
+- **[Empirical]** Jiang, Sablayrolles, Roux, et al. *Mixtral of Experts.* 2024. — [arXiv:2401.04088](https://arxiv.org/abs/2401.04088)
+- **[Empirical]** Zoph, Bello, Kumar, et al. *ST-MoE: Designing Stable and Transferable Sparse Expert Models.* 2022. — [arXiv:2202.08906](https://arxiv.org/abs/2202.08906)
+- **[Method]** Chen, Zhang, Gu, et al. *Task-Specific Expert Pruning for Sparse Mixture-of-Experts.* 2022. — [arXiv:2206.00277](https://arxiv.org/abs/2206.00277)
+- **[Measurement]** Kornblith, Norouzi, Lee, Hinton. *Similarity of Neural Network Representations Revisited.* ICML, 2019. — [arXiv:1905.00414](https://arxiv.org/abs/1905.00414)
+- **[Measurement]** Davari, Horoi, Natik, Lajoie, Wolf, Belilovsky. *Reliability of CKA as a Similarity Measure in Deep Learning.* ICLR, 2023. — [arXiv:2210.16156](https://arxiv.org/abs/2210.16156)
+- **[Symmetry]** Entezari, Sedghi, Saukh, Neyshabur. *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks.* ICLR, 2022. — [arXiv:2110.06296](https://arxiv.org/abs/2110.06296)
+- **[Symmetry]** Ainsworth, Hayase, Srinivasa. *Git Re-Basin: Merging Models modulo Permutation Symmetries.* ICLR, 2023. — [arXiv:2209.04836](https://arxiv.org/abs/2209.04836)
+- **[Survey]** Cai, Jiang, Wang, et al. *A Survey on Mixture of Experts in Large Language Models.* IEEE TKDE, 2025. — [arXiv:2407.06204](https://arxiv.org/abs/2407.06204) — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Sample Efficiency Gap Between DPO and PPO"
 topic: 18-rl-for-llms
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample Efficiency Gap Between DPO and PPO
@@ -112,19 +113,19 @@ Second obstruction: **absent ground truth for $r^\star$**. With human labels, th
 
 ## 9. Key References
 
-- **[Foundational]** L. Ouyang, J. Wu, X. Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS 2022. — arXiv:2203.02155
-- **[Foundational]** R. Rafailov, A. Sharma, E. Mitchell, S. Ermon, C. Manning, C. Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS 2023. — arXiv:2305.18290
-- **[SOTA]** S. Xu, W. Fu, J. Gao, et al. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML 2024. — arXiv:2404.10719
-- **[SOTA]** H. Ivison, Y. Wang, J. Liu, et al. *Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback.* NeurIPS 2024. — arXiv:2406.09279
-- **[SOTA]** F. Tajwar, A. Singh, A. Sharma, et al. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML 2024. — arXiv:2404.14367
-- **[Theory]** Y. Song, G. Swamy, A. Singh, J. A. Bagnell, W. Sun. *The Importance of Online Data: Understanding Preference Fine-tuning via Coverage.* NeurIPS 2024. — arXiv:2406.01462
-- **[Theory]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML 2023. — arXiv:2301.11270
-- **[Analysis]** Y. Tang, D. Z. Guo, Z. Zheng, et al. *Understanding the performance gap between online and offline alignment algorithms.* 2024. — arXiv:2405.08448
-- **[Analysis]** R. Rafailov, Y. Chittepu, R. Park, et al. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS 2024. — arXiv:2406.02900
-- **[Analysis]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — arXiv:2210.10760
-- **[Method]** A. Ahmadian, C. Cremer, M. Gallé, et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL 2024. — arXiv:2402.14740
-- **[Method]** Z. Shao, P. Wang, Q. Zhu, et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — arXiv:2402.03300
-- **[Survey]** S. Casper, X. Davies, C. Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR 2023. — arXiv:2307.15217
+- **[Foundational]** L. Ouyang, J. Wu, X. Jiang, et al. *Training language models to follow instructions with human feedback.* NeurIPS 2022. — [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+- **[Foundational]** R. Rafailov, A. Sharma, E. Mitchell, S. Ermon, C. Manning, C. Finn. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* NeurIPS 2023. — [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
+- **[SOTA]** S. Xu, W. Fu, J. Gao, et al. *Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study.* ICML 2024. — [arXiv:2404.10719](https://arxiv.org/abs/2404.10719)
+- **[SOTA]** H. Ivison, Y. Wang, J. Liu, et al. *Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback.* NeurIPS 2024. — [arXiv:2406.09279](https://arxiv.org/abs/2406.09279) — [DOI](https://doi.org/10.52202/079017-1154)
+- **[SOTA]** F. Tajwar, A. Singh, A. Sharma, et al. *Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data.* ICML 2024. — [arXiv:2404.14367](https://arxiv.org/abs/2404.14367)
+- **[Theory]** Y. Song, G. Swamy, A. Singh, J. A. Bagnell, W. Sun. *The Importance of Online Data: Understanding Preference Fine-tuning via Coverage.* NeurIPS 2024. — [arXiv:2406.01462](https://arxiv.org/abs/2406.01462) — [DOI](https://doi.org/10.52202/079017-0392)
+- **[Theory]** B. Zhu, M. I. Jordan, J. Jiao. *Principled Reinforcement Learning with Human Feedback from Pairwise or K-wise Comparisons.* ICML 2023. — [arXiv:2301.11270](https://arxiv.org/abs/2301.11270)
+- **[Analysis]** Y. Tang, D. Z. Guo, Z. Zheng, et al. *Understanding the performance gap between online and offline alignment algorithms.* 2024. — [arXiv:2405.08448](https://arxiv.org/abs/2405.08448)
+- **[Analysis]** R. Rafailov, Y. Chittepu, R. Park, et al. *Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms.* NeurIPS 2024. — [arXiv:2406.02900](https://arxiv.org/abs/2406.02900) — [DOI](https://doi.org/10.52202/079017-4009)
+- **[Analysis]** L. Gao, J. Schulman, J. Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[Method]** A. Ahmadian, C. Cremer, M. Gallé, et al. *Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs.* ACL 2024. — [arXiv:2402.14740](https://arxiv.org/abs/2402.14740)
+- **[Method]** Z. Shao, P. Wang, Q. Zhu, et al. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.* 2024. — [arXiv:2402.03300](https://arxiv.org/abs/2402.03300)
+- **[Survey]** S. Casper, X. Davies, C. Shi, et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Feature Learning versus Kernel Regime Boundary"
 topic: 03-training-dynamics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Feature Learning versus Kernel Regime Boundary
@@ -92,6 +93,8 @@ $$\Delta_h = \frac{\|H_T - H_0\|_F}{\|H_0\|_F}, \quad H_t = [h(x_i;\theta_t)]_{i
 - **Leap/staircase complexity.** Abbe and collaborators (EPFL) sharpening which target functions gradient descent can learn that kernels cannot, and at what $n$.
 - **Richness as a tuning knob for downstream transfer.** Evidence that intermediate richness, not maximal richness, optimizes fine-tuning transfer *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bahri et al. (2024) on *Explaining neural scaling laws* ([DOI](https://doi.org/10.1073/pnas.2311878121)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** does the regime gap $G$ survive at LM pretraining scale, and does any cheap statistic predict it?
@@ -103,23 +106,24 @@ $$\Delta_h = \frac{\|H_T - H_0\|_F}{\|H_0\|_F}, \quad H_t = [h(x_i;\theta_t)]_{i
 
 ## 9. Key References
 
-- **[Foundational]** Arthur Jacot, Franck Gabriel, Clément Hongler. *Neural Tangent Kernel: Convergence and Generalization in Neural Networks.* NeurIPS, 2018. — arXiv:1806.07572
-- **[Foundational]** Lénaïc Chizat, Edouard Oyallon, Francis Bach. *On Lazy Training in Differentiable Programming.* NeurIPS, 2019. — arXiv:1812.07956
-- **[Foundational]** Song Mei, Andrea Montanari, Phan-Minh Nguyen. *A Mean Field View of the Landscape of Two-Layer Neural Networks.* PNAS 115(33), 2018. — arXiv:1804.06561
-- **[SOTA-theory]** Greg Yang, Edward J. Hu. *Feature Learning in Infinite-Width Neural Networks (Tensor Programs IV).* ICML, 2021. — arXiv:2011.14522
-- **[SOTA-method]** Greg Yang, Edward J. Hu, Igor Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — arXiv:2203.03466
-- **[SOTA-theory]** Blake Woodworth, Suriya Gunasekar, Jason D. Lee, Edward Moroshko, Pedro Savarese, Itay Golan, Daniel Soudry, Nathan Srebro. *Kernel and Rich Regimes in Overparametrized Models.* COLT, 2020. — arXiv:2002.09277
-- **[Empirical]** Sanjeev Arora, Simon S. Du, Wei Hu, Zhiyuan Li, Ruslan Salakhutdinov, Ruosong Wang. *On Exact Computation with an Infinitely Wide Neural Net.* NeurIPS, 2019. — arXiv:1904.11955
-- **[Empirical]** Jaehoon Lee, Samuel S. Schoenholz, Jeffrey Pennington, Ben Adlam, Lechao Xiao, Roman Novak, Jascha Sohl-Dickstein. *Finite Versus Infinite Neural Networks: an Empirical Study.* NeurIPS, 2020. — arXiv:2007.15801
-- **[Empirical]** Stanislav Fort, Gintare Karolina Dziugaite, Mansheej Paul, Sepideh Kharaghani, Daniel M. Roy, Surya Ganguli. *Deep Learning versus Kernel Learning: an Empirical Study of Loss Landscape Geometry and the Time Evolution of the NTK.* NeurIPS, 2020. — arXiv:2010.15110
-- **[Separation]** Behrooz Ghorbani, Song Mei, Theodor Misiakiewicz, Andrea Montanari. *When Do Neural Networks Outperform Kernel Methods?* NeurIPS, 2020. — arXiv:2006.13409
-- **[Separation]** Alex Damian, Jason D. Lee, Mahdi Soltanolkotabi. *Neural Networks Can Learn Representations with Gradient Descent.* COLT, 2022. — arXiv:2206.15144
-- **[Separation]** Jimmy Ba, Murat A. Erdogdu, Taiji Suzuki, Zhichao Wang, Denny Wu, Greg Yang. *High-dimensional Asymptotics of Feature Learning: How One Gradient Step Improves the Representation.* NeurIPS, 2022. — arXiv:2205.01445
-- **[Mechanism]** Alexander Atanasov, Blake Bordelon, Cengiz Pehlevan. *Neural Networks as Kernel Learners: The Silent Alignment Effect.* ICLR, 2022. — arXiv:2111.00034
-- **[Mechanism]** Tanishq Kumar, Blake Bordelon, Samuel J. Gershman, Cengiz Pehlevan. *Grokking as the Transition from Lazy to Rich Training Dynamics.* ICLR, 2024. — arXiv:2310.06110
-- **[Frontier]** Katie Everett, Lechao Xiao, Mitchell Wortsman, et al. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — arXiv:2407.05872
-- **[Critique]** Nikhil Vyas, Yamini Bansal, Preetum Nakkiran. *Limitations of the NTK for Understanding Generalization in Deep Learning.* 2022. — arXiv:2206.10012
-- **[Survey]** Blake Bordelon, Cengiz Pehlevan. *Self-Consistent Dynamical Field Theory of Kernel Evolution in Wide Neural Networks.* NeurIPS, 2022. — arXiv:2205.09653
+- **[Foundational]** Arthur Jacot, Franck Gabriel, Clément Hongler. *Neural Tangent Kernel: Convergence and Generalization in Neural Networks.* NeurIPS, 2018. — [arXiv:1806.07572](https://arxiv.org/abs/1806.07572)
+- **[Foundational]** Lénaïc Chizat, Edouard Oyallon, Francis Bach. *On Lazy Training in Differentiable Programming.* NeurIPS, 2019. — [arXiv:1812.07956](https://arxiv.org/abs/1812.07956)
+- **[Foundational]** Song Mei, Andrea Montanari, Phan-Minh Nguyen. *A Mean Field View of the Landscape of Two-Layer Neural Networks.* PNAS 115(33), 2018. — [arXiv:1804.06561](https://arxiv.org/abs/1804.06561)
+- **[SOTA-theory]** Greg Yang, Edward J. Hu. *Feature Learning in Infinite-Width Neural Networks (Tensor Programs IV).* ICML, 2021. — [arXiv:2011.14522](https://arxiv.org/abs/2011.14522)
+- **[SOTA-method]** Greg Yang, Edward J. Hu, Igor Babuschkin, et al. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer.* NeurIPS, 2021. — [arXiv:2203.03466](https://arxiv.org/abs/2203.03466)
+- **[SOTA-theory]** Blake Woodworth, Suriya Gunasekar, Jason D. Lee, Edward Moroshko, Pedro Savarese, Itay Golan, Daniel Soudry, Nathan Srebro. *Kernel and Rich Regimes in Overparametrized Models.* COLT, 2020. — [arXiv:2002.09277](https://arxiv.org/abs/2002.09277)
+- **[Empirical]** Sanjeev Arora, Simon S. Du, Wei Hu, Zhiyuan Li, Ruslan Salakhutdinov, Ruosong Wang. *On Exact Computation with an Infinitely Wide Neural Net.* NeurIPS, 2019. — [arXiv:1904.11955](https://arxiv.org/abs/1904.11955)
+- **[Empirical]** Jaehoon Lee, Samuel S. Schoenholz, Jeffrey Pennington, Ben Adlam, Lechao Xiao, Roman Novak, Jascha Sohl-Dickstein. *Finite Versus Infinite Neural Networks: an Empirical Study.* NeurIPS, 2020. — [arXiv:2007.15801](https://arxiv.org/abs/2007.15801)
+- **[Empirical]** Stanislav Fort, Gintare Karolina Dziugaite, Mansheej Paul, Sepideh Kharaghani, Daniel M. Roy, Surya Ganguli. *Deep Learning versus Kernel Learning: an Empirical Study of Loss Landscape Geometry and the Time Evolution of the NTK.* NeurIPS, 2020. — [arXiv:2010.15110](https://arxiv.org/abs/2010.15110)
+- **[Separation]** Behrooz Ghorbani, Song Mei, Theodor Misiakiewicz, Andrea Montanari. *When Do Neural Networks Outperform Kernel Methods?* NeurIPS, 2020. — [arXiv:2006.13409](https://arxiv.org/abs/2006.13409) — [DOI](https://doi.org/10.1088/1742-5468/ac3a81)
+- **[Separation]** Alex Damian, Jason D. Lee, Mahdi Soltanolkotabi. *Neural Networks Can Learn Representations with Gradient Descent.* COLT, 2022. — [arXiv:2206.15144](https://arxiv.org/abs/2206.15144)
+- **[Separation]** Jimmy Ba, Murat A. Erdogdu, Taiji Suzuki, Zhichao Wang, Denny Wu, Greg Yang. *High-dimensional Asymptotics of Feature Learning: How One Gradient Step Improves the Representation.* NeurIPS, 2022. — [arXiv:2205.01445](https://arxiv.org/abs/2205.01445)
+- **[Mechanism]** Alexander Atanasov, Blake Bordelon, Cengiz Pehlevan. *Neural Networks as Kernel Learners: The Silent Alignment Effect.* ICLR, 2022. — [arXiv:2111.00034](https://arxiv.org/abs/2111.00034)
+- **[Mechanism]** Tanishq Kumar, Blake Bordelon, Samuel J. Gershman, Cengiz Pehlevan. *Grokking as the Transition from Lazy to Rich Training Dynamics.* ICLR, 2024. — [arXiv:2310.06110](https://arxiv.org/abs/2310.06110)
+- **[Frontier]** Katie Everett, Lechao Xiao, Mitchell Wortsman, et al. *Scaling Exponents Across Parameterizations and Optimizers.* ICML, 2024. — [arXiv:2407.05872](https://arxiv.org/abs/2407.05872)
+- **[Critique]** Nikhil Vyas, Yamini Bansal, Preetum Nakkiran. *Limitations of the NTK for Understanding Generalization in Deep Learning.* 2022. — [arXiv:2206.10012](https://arxiv.org/abs/2206.10012)
+- **[Survey]** Blake Bordelon, Cengiz Pehlevan. *Self-Consistent Dynamical Field Theory of Kernel Evolution in Wide Neural Networks.* NeurIPS, 2022. — [arXiv:2205.09653](https://arxiv.org/abs/2205.09653) — [DOI](https://doi.org/10.52202/068431-2336)
+- **[SOTA]** Yasaman Bahri, Ethan Dyer, et al.. *Explaining neural scaling laws.* 2024. — [DOI](https://doi.org/10.1073/pnas.2311878121)
 
 ## 10. Worked Example
 

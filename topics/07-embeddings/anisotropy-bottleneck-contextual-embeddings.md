@@ -4,10 +4,11 @@ title: "Isotropy and the Anisotropy Bottleneck in Contextual Embeddings"
 topic: 07-embeddings
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Isotropy and the Anisotropy Bottleneck in Contextual Embeddings
@@ -104,18 +105,18 @@ The core obstruction is **confounded measurement compounded by non-identifiabili
 
 ## 9. Key References
 
-- **[Foundational]** Jiaqi Mu, Pramod Viswanath. *All-but-the-Top: Simple and Effective Postprocessing for Word Representations.* ICLR, 2018. — arXiv:1702.01417
-- **[Foundational]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR, 2019. — arXiv:1907.12009
-- **[Foundational]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings.* EMNLP, 2019. — arXiv:1909.00512
-- **[SOTA / contrary]** William Timkey, Marten van Schijndel. *All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality.* EMNLP, 2021. — arXiv:2109.04404
-- **[SOTA / measurement]** William Rudman, Nate Gillman, Taylor Rayne, Carsten Eickhoff. *IsoScore: Measuring the Uniformity of Embedding Space Utilization.* Findings of ACL, 2022. — arXiv:2108.07344
+- **[Foundational]** Jiaqi Mu, Pramod Viswanath. *All-but-the-Top: Simple and Effective Postprocessing for Word Representations.* ICLR, 2018. — [arXiv:1702.01417](https://arxiv.org/abs/1702.01417)
+- **[Foundational]** Jun Gao, Di He, Xu Tan, Tao Qin, Liwei Wang, Tie-Yan Liu. *Representation Degeneration Problem in Training Natural Language Generation Models.* ICLR, 2019. — [arXiv:1907.12009](https://arxiv.org/abs/1907.12009)
+- **[Foundational]** Kawin Ethayarajh. *How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings.* EMNLP, 2019. — [arXiv:1909.00512](https://arxiv.org/abs/1909.00512) — [DOI](https://doi.org/10.18653/v1/d19-1006)
+- **[SOTA / contrary]** William Timkey, Marten van Schijndel. *All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality.* EMNLP, 2021. — [arXiv:2109.04404](https://arxiv.org/abs/2109.04404) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.372)
+- **[SOTA / measurement]** William Rudman, Nate Gillman, Taylor Rayne, Carsten Eickhoff. *IsoScore: Measuring the Uniformity of Embedding Space Utilization.* Findings of ACL, 2022. — [arXiv:2108.07344](https://arxiv.org/abs/2108.07344) — [DOI](https://doi.org/10.18653/v1/2022.findings-acl.262)
 - **[SOTA / structure]** Xingyu Cai, Jiaji Huang, Yuchen Bian, Kenneth Church. *Isotropy in the Contextual Embedding Space: Clusters and Manifolds.* ICLR, 2021.
-- **[SOTA / method]** Tianyu Gao, Xingcheng Yao, Danqi Chen. *SimCSE: Simple Contrastive Learning of Sentence Embeddings.* EMNLP, 2021. — arXiv:2104.08821
-- **[Method]** Bohan Li, Hao Zhou, Junxian He, Mingxuan Wang, Yiming Yang, Lei Li. *On the Sentence Embeddings from Pre-trained Language Models.* EMNLP, 2020. — arXiv:2011.05864
-- **[Theory-adjacent]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — arXiv:2005.10242
-- **[Recent]** Nathan Godey, Éric de la Clergerie, Benoît Sagot. *Anisotropy is Inherent to Self-Attention in Transformers.* EACL, 2024. — arXiv:2401.12143
-- **[Analysis]** Sara Rajaee, Mohammad Taher Pilehvar. *How Does Fine-tuning Affect the Geometry of Embedding Space: A Case Study on Isotropy.* Findings of EMNLP, 2021.
-- **[Related bottleneck]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — arXiv:1711.03953
+- **[SOTA / method]** Tianyu Gao, Xingcheng Yao, Danqi Chen. *SimCSE: Simple Contrastive Learning of Sentence Embeddings.* EMNLP, 2021. — [arXiv:2104.08821](https://arxiv.org/abs/2104.08821) — [DOI](https://doi.org/10.18653/v1/2021.emnlp-main.552)
+- **[Method]** Bohan Li, Hao Zhou, Junxian He, Mingxuan Wang, Yiming Yang, Lei Li. *On the Sentence Embeddings from Pre-trained Language Models.* EMNLP, 2020. — [arXiv:2011.05864](https://arxiv.org/abs/2011.05864) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.733)
+- **[Theory-adjacent]** Tongzhou Wang, Phillip Isola. *Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere.* ICML, 2020. — [arXiv:2005.10242](https://arxiv.org/abs/2005.10242)
+- **[Recent]** Nathan Godey, Éric de la Clergerie, Benoît Sagot. *Anisotropy is Inherent to Self-Attention in Transformers.* EACL, 2024. — [arXiv:2401.12143](https://arxiv.org/abs/2401.12143) — [DOI](https://doi.org/10.18653/v1/2024.eacl-long.3)
+- **[Analysis]** Sara Rajaee, Mohammad Taher Pilehvar. *How Does Fine-tuning Affect the Geometry of Embedding Space: A Case Study on Isotropy.* Findings of EMNLP, 2021 — [DOI](https://doi.org/10.18653/v1/2021.findings-emnlp.261)
+- **[Related bottleneck]** Zhilin Yang, Zihang Dai, Ruslan Salakhutdinov, William W. Cohen. *Breaking the Softmax Bottleneck: A High-Rank RNN Language Model.* ICLR, 2018. — [arXiv:1711.03953](https://arxiv.org/abs/1711.03953)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Depth Requirements for Multi-Hop Retrieval Over Context"
 topic: 14-long-context
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Depth Requirements for Multi-Hop Retrieval Over Context
@@ -102,21 +103,21 @@ Third: **CoT voids the measurement.** Any model allowed to emit tokens can trade
 
 ## 9. Key References
 
-- **[SOTA, theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Transformers, Parallel Computation, and Logarithmic Depth.* ICML, 2024. — arXiv:2402.09268
-- **[Foundational]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — arXiv:2306.02896
-- **[Foundational]** Binghui Peng, Srini Narayanan, Christos Papadimitriou. *On Limitations of the Transformer Architecture.* COLM, 2024. — arXiv:2402.08164
-- **[Foundational]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023. — arXiv:2207.00729
-- **[SOTA, theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — arXiv:2310.07923
-- **[Foundational]** Zhiyuan Li, Hong Liu, Denny Zhou, Tengyu Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — arXiv:2402.12875
-- **[Foundational]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — arXiv:2209.11895
-- **[SOTA, empirical]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA, empirical]** Yuri Kuratov et al. *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.10149
-- **[SOTA, empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — arXiv:2402.14848
-- **[Survey/empirical]** Nelson F. Liu et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — arXiv:2307.03172
-- **[Empirical]** Boshi Wang, Xiang Yue, Yu Su, Huan Sun. *Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization.* NeurIPS, 2024. — arXiv:2405.15071
-- **[Empirical]** Jackson Petty et al. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL, 2024. — arXiv:2310.19956
-- **[Benchmark]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL, 2022. — arXiv:2108.00573
-- **[Benchmark]** Howard Yen et al. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — arXiv:2410.02694
+- **[SOTA, theory]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Transformers, Parallel Computation, and Logarithmic Depth.* ICML, 2024. — [arXiv:2402.09268](https://arxiv.org/abs/2402.09268)
+- **[Foundational]** Clayton Sanford, Daniel Hsu, Matus Telgarsky. *Representational Strengths and Limitations of Transformers.* NeurIPS, 2023. — [arXiv:2306.02896](https://arxiv.org/abs/2306.02896) — [DOI](https://doi.org/10.52202/075280-1596)
+- **[Foundational]** Binghui Peng, Srini Narayanan, Christos Papadimitriou. *On Limitations of the Transformer Architecture.* COLM, 2024. — [arXiv:2402.08164](https://arxiv.org/abs/2402.08164)
+- **[Foundational]** William Merrill, Ashish Sabharwal. *The Parallelism Tradeoff: Limitations of Log-Precision Transformers.* TACL, 2023. — [arXiv:2207.00729](https://arxiv.org/abs/2207.00729) — [DOI](https://doi.org/10.1162/tacl_a_00562)
+- **[SOTA, theory]** William Merrill, Ashish Sabharwal. *The Expressive Power of Transformers with Chain of Thought.* ICLR, 2024. — [arXiv:2310.07923](https://arxiv.org/abs/2310.07923)
+- **[Foundational]** Zhiyuan Li, Hong Liu, Denny Zhou, Tengyu Ma. *Chain of Thought Empowers Transformers to Solve Inherently Serial Problems.* ICLR, 2024. — [arXiv:2402.12875](https://arxiv.org/abs/2402.12875)
+- **[Foundational]** Catherine Olsson et al. *In-context Learning and Induction Heads.* Transformer Circuits Thread, 2022. — [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
+- **[SOTA, empirical]** Cheng-Ping Hsieh et al. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA, empirical]** Yuri Kuratov et al. *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.10149](https://arxiv.org/abs/2406.10149) — [DOI](https://doi.org/10.52202/079017-3381)
+- **[SOTA, empirical]** Mosh Levy, Alon Jacoby, Yoav Goldberg. *Same Task, More Tokens: The Impact of Input Length on the Reasoning Performance of Large Language Models.* ACL, 2024. — [arXiv:2402.14848](https://arxiv.org/abs/2402.14848) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.818)
+- **[Survey/empirical]** Nelson F. Liu et al. *Lost in the Middle: How Language Models Use Long Contexts.* TACL, 2024. — [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) — [DOI](https://doi.org/10.1162/tacl_a_00638)
+- **[Empirical]** Boshi Wang, Xiang Yue, Yu Su, Huan Sun. *Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization.* NeurIPS, 2024. — [arXiv:2405.15071](https://arxiv.org/abs/2405.15071)
+- **[Empirical]** Jackson Petty et al. *The Impact of Depth on Compositional Generalization in Transformer Language Models.* NAACL, 2024. — [arXiv:2310.19956](https://arxiv.org/abs/2310.19956)
+- **[Benchmark]** Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal. *MuSiQue: Multihop Questions via Single-hop Question Composition.* TACL, 2022. — [arXiv:2108.00573](https://arxiv.org/abs/2108.00573) — [DOI](https://doi.org/10.1162/tacl_a_00475)
+- **[Benchmark]** Howard Yen et al. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly.* ICLR, 2025. — [arXiv:2410.02694](https://arxiv.org/abs/2410.02694)
 
 ## 10. Worked Example
 

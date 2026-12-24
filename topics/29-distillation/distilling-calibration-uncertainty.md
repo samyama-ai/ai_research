@@ -4,10 +4,11 @@ title: "Distilling Calibration and Uncertainty"
 topic: 29-distillation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distilling Calibration and Uncertainty
@@ -95,22 +96,22 @@ The obstruction is **absent ground truth compounded by confounded measurement**.
 
 ## 9. Key References
 
-- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2014. — arXiv:1503.02531
-- **[Foundational]** Lakshminarayanan, Pritzel, Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NIPS, 2017. — arXiv:1612.01474
-- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — arXiv:1706.04599
-- **[SOTA]** Malinin, Mlodozeniec, Gales. *Ensemble Distribution Distillation.* ICLR, 2020. — arXiv:1905.00076
-- **[SOTA]** Ryabinin, Malinin, Gales. *Scaling Ensemble Distribution Distillation to Many Classes with Proxy Targets.* NeurIPS, 2021. — arXiv:2105.06987
-- **[SOTA]** Malinin, Gales. *Predictive Uncertainty Estimation via Prior Networks.* NeurIPS, 2018. — arXiv:1802.10501
-- **[Empirical]** Ovadia, Fertig, Ren, Nado, Sculley, Nowozin, Dillon, Lakshminarayanan, Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — arXiv:1906.02530
-- **[Empirical]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — arXiv:2106.05945
-- **[Empirical]** Nagarajan, Menon, Bhojanapalli, Rawat, Kumar. *On Student-Teacher Deviations in Distillation: Does It Pay to Disobey?* NeurIPS, 2023.
-- **[Measurement]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019. — arXiv:1902.06977
-- **[Measurement]** Nixon, Dusenberry, Zhang, Jerfel, Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019.
-- **[Measurement]** Gruber, Buettner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022.
-- **[LLM]** Kuhn, Gal, Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — arXiv:2302.09664
-- **[LLM]** Farquhar, Kossen, Kuhn, Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024.
-- **[LLM]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — arXiv:2207.05221
-- **[Related]** Müller, Kornblith, Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — arXiv:1906.02629
+- **[Foundational]** Hinton, Vinyals, Dean. *Distilling the Knowledge in a Neural Network.* NIPS Deep Learning Workshop, 2014. — [arXiv:1503.02531](https://arxiv.org/abs/1503.02531)
+- **[Foundational]** Lakshminarayanan, Pritzel, Blundell. *Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles.* NIPS, 2017. — [arXiv:1612.01474](https://arxiv.org/abs/1612.01474)
+- **[Foundational]** Guo, Pleiss, Sun, Weinberger. *On Calibration of Modern Neural Networks.* ICML, 2017. — [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+- **[SOTA]** Malinin, Mlodozeniec, Gales. *Ensemble Distribution Distillation.* ICLR, 2020. — [arXiv:1905.00076](https://arxiv.org/abs/1905.00076) — [DOI](https://doi.org/10.17863/cam.49348)
+- **[SOTA]** Ryabinin, Malinin, Gales. *Scaling Ensemble Distribution Distillation to Many Classes with Proxy Targets.* NeurIPS, 2021. — [arXiv:2105.06987](https://arxiv.org/abs/2105.06987)
+- **[SOTA]** Malinin, Gales. *Predictive Uncertainty Estimation via Prior Networks.* NeurIPS, 2018. — [arXiv:1802.10501](https://arxiv.org/abs/1802.10501)
+- **[Empirical]** Ovadia, Fertig, Ren, Nado, Sculley, Nowozin, Dillon, Lakshminarayanan, Snoek. *Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift.* NeurIPS, 2019. — [arXiv:1906.02530](https://arxiv.org/abs/1906.02530)
+- **[Empirical]** Stanton, Izmailov, Kirichenko, Alemi, Wilson. *Does Knowledge Distillation Really Work?* NeurIPS, 2021. — [arXiv:2106.05945](https://arxiv.org/abs/2106.05945)
+- **[Empirical]** Nagarajan, Menon, Bhojanapalli, Rawat, Kumar. *On Student-Teacher Deviations in Distillation: Does It Pay to Disobey?* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0261)
+- **[Measurement]** Vaicenavicius, Widmann, Andersson, Lindsten, Roll, Schön. *Evaluating Model Calibration in Classification.* AISTATS, 2019. — [arXiv:1902.06977](https://arxiv.org/abs/1902.06977)
+- **[Measurement]** Nixon, Dusenberry, Zhang, Jerfel, Tran. *Measuring Calibration in Deep Learning.* CVPR Workshops, 2019 — [arXiv:1904.01685](https://arxiv.org/abs/1904.01685)
+- **[Measurement]** Gruber, Buettner. *Better Uncertainty Calibration via Proper Scores for Classification and Beyond.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-0627)
+- **[LLM]** Kuhn, Gal, Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — [arXiv:2302.09664](https://arxiv.org/abs/2302.09664)
+- **[LLM]** Farquhar, Kossen, Kuhn, Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[LLM]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Related]** Müller, Kornblith, Hinton. *When Does Label Smoothing Help?* NeurIPS, 2019. — [arXiv:1906.02629](https://arxiv.org/abs/1906.02629)
 
 ## 10. Worked Example
 

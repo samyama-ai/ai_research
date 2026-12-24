@@ -4,10 +4,11 @@ title: "Cost-Optimal Annotation Budget Allocation Across Languages"
 topic: 27-multilingual
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cost-Optimal Annotation Budget Allocation Across Languages
@@ -93,6 +94,8 @@ Secondary obstruction: **evaluation that does not measure what it names**. "Perf
 - **LLM-assisted pre-annotation with human adjudication**, lowering $c_\ell$ unevenly across languages (more for high-resource ones), which *worsens* the allocation asymmetry rather than fixing it *(frontier — verify)*.
 - **Native-authored multilingual benchmarks** (e.g. Global-MMLU-style native subsets, Include-style exams) partially unblock Section 5's measurement problem *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qin et al. (2025) on *A survey of multilingual large language models* ([DOI](https://doi.org/10.1016/j.patter.2024.101118)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does a curve-fitting allocation policy beat uniform-per-dollar, net of pilot cost, at realistic $L$?
@@ -105,19 +108,20 @@ Secondary obstruction: **evaluation that does not measure what it names**. "Perf
 ## 9. Key References
 
 - **[Foundational]** Dan Garrette, Jason Baldridge. *Learning a Part-of-Speech Tagger from Two Hours of Annotation.* NAACL 2013.
-- **[Foundational]** G. L. Nemhauser, L. A. Wolsey, M. L. Fisher. *An analysis of approximations for maximizing submodular set functions—I.* Mathematical Programming, 1978.
+- **[Foundational]** G. L. Nemhauser, L. A. Wolsey, M. L. Fisher. *An analysis of approximations for maximizing submodular set functions—I.* Mathematical Programming, 1978 — [DOI](https://doi.org/10.1007/bf01588971)
 - **[Foundational]** Burr Settles. *Active Learning Literature Survey.* University of Wisconsin–Madison Technical Report 1648, 2009.
-- **[SOTA]** Hyung Won Chung, Xavier Garcia, Adam Roberts, Yi Tay, Orhan Firat, Sharan Narang, Noah Constant. *UniMax: Fairer and More Effective Language Sampling for Large-Scale Multilingual Pretraining.* ICLR 2023.
-- **[SOTA]** Patrick Fernandes, Behrooz Ghorbani, Xavier Garcia, Markus Freitag, Orhan Firat. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023.
-- **[SOTA]** Yu-Hsiang Lin, Chian-Yu Chen, Jean Lee, Zirui Li, Yuyan Zhang, Mengzhou Xia, Shruti Rijhwani, Junxian He, Zhisong Zhang, Xuezhe Ma, Antonios Anastasopoulos, Patrick Littell, Graham Neubig. *Choosing Transfer Languages for Cross-Lingual Learning.* ACL 2019.
-- **[SOTA]** Aditi Chaudhary, Antonios Anastasopoulos, Zaid Sheikh, Graham Neubig. *Reducing Confusion in Active Learning for Part-Of-Speech Tagging.* TACL 2021.
-- **[Empirical]** David Ifeoluwa Adelani et al. *MasakhaNER: Named Entity Recognition for African Languages.* TACL 2021. — and *MasakhaNER 2.0: Africa-centric Transfer Learning for Named Entity Recognition.* EMNLP 2022.
-- **[Empirical]** Anne Lauscher, Vinit Ravishankar, Ivan Vulić, Goran Glavaš. *From Zero to Hero: On the Limitations of Zero-Shot Language Transfer with Multilingual Transformers.* EMNLP 2020.
-- **[Empirical]** Alexis Conneau et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — arXiv:1911.02116
-- **[Empirical]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022.
-- **[Position]** Damián Blasi, Antonios Anastasopoulos, Graham Neubig. *Systematic Inequalities in Language Technology Performance across the World's Languages.* ACL 2021.
-- **[Survey]** Michael A. Hedderich, Lukas Lange, Heike Adel, Jannik Strötgen, Dietrich Klakow. *A Survey on Recent Approaches for Natural Language Processing in Low-Resource Scenarios.* NAACL 2021.
-- **[Survey]** Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, Monojit Choudhury. *The State and Fate of Linguistic Diversity and Inclusion in the NLP World.* ACL 2020.
+- **[SOTA]** Hyung Won Chung, Xavier Garcia, Adam Roberts, Yi Tay, Orhan Firat, Sharan Narang, Noah Constant. *UniMax: Fairer and More Effective Language Sampling for Large-Scale Multilingual Pretraining.* ICLR 2023 — [arXiv:2304.09151](https://arxiv.org/abs/2304.09151)
+- **[SOTA]** Patrick Fernandes, Behrooz Ghorbani, Xavier Garcia, Markus Freitag, Orhan Firat. *Scaling Laws for Multilingual Neural Machine Translation.* ICML 2023 — [arXiv:2302.09650](https://arxiv.org/abs/2302.09650)
+- **[SOTA]** Yu-Hsiang Lin, Chian-Yu Chen, Jean Lee, Zirui Li, Yuyan Zhang, Mengzhou Xia, Shruti Rijhwani, Junxian He, Zhisong Zhang, Xuezhe Ma, Antonios Anastasopoulos, Patrick Littell, Graham Neubig. *Choosing Transfer Languages for Cross-Lingual Learning.* ACL 2019 — [DOI](https://doi.org/10.18653/v1/p19-1301)
+- **[SOTA]** Aditi Chaudhary, Antonios Anastasopoulos, Zaid Sheikh, Graham Neubig. *Reducing Confusion in Active Learning for Part-Of-Speech Tagging.* TACL 2021 — [DOI](https://doi.org/10.1162/tacl_a_00350)
+- **[Empirical]** David Ifeoluwa Adelani et al. *MasakhaNER: Named Entity Recognition for African Languages.* TACL 2021. — and *MasakhaNER 2.0: Africa-centric Transfer Learning for Named Entity Recognition.* EMNLP 2022 — [DOI](https://doi.org/10.1162/tacl_a_00416)
+- **[Empirical]** Anne Lauscher, Vinit Ravishankar, Ivan Vulić, Goran Glavaš. *From Zero to Hero: On the Limitations of Zero-Shot Language Transfer with Multilingual Transformers.* EMNLP 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.363)
+- **[Empirical]** Alexis Conneau et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL 2020. — [arXiv:1911.02116](https://arxiv.org/abs/1911.02116) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.747)
+- **[Empirical]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022 — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[Position]** Damián Blasi, Antonios Anastasopoulos, Graham Neubig. *Systematic Inequalities in Language Technology Performance across the World's Languages.* ACL 2021 — [DOI](https://doi.org/10.18653/v1/2022.acl-long.376)
+- **[Survey]** Michael A. Hedderich, Lukas Lange, Heike Adel, Jannik Strötgen, Dietrich Klakow. *A Survey on Recent Approaches for Natural Language Processing in Low-Resource Scenarios.* NAACL 2021 — [DOI](https://doi.org/10.18653/v1/2021.naacl-main.201)
+- **[Survey]** Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, Monojit Choudhury. *The State and Fate of Linguistic Diversity and Inclusion in the NLP World.* ACL 2020 — [DOI](https://doi.org/10.18653/v1/2020.acl-main.560)
+- **[SOTA]** Libo Qin, Qiguang Chen, et al.. *A survey of multilingual large language models.* 2025. — [DOI](https://doi.org/10.1016/j.patter.2024.101118)
 
 ## 10. Worked Example
 

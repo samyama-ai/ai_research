@@ -4,10 +4,11 @@ title: "Continuous Relaxations That Match Discrete Routing Quality"
 topic: 15-mixture-of-experts
 status: solved-but-impractical
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuous Relaxations That Match Discrete Routing Quality
@@ -108,6 +109,8 @@ Third: the Hash/THOR results mean the ceiling is low. If a fixed random router i
 - **Soft MoE in decoders.** Attempts to restore causality via causal-masked slot construction; no compute-matched LM result published that we can verify. *(frontier — verify.)*
 - **Representation collapse** (X-MoE, Chi et al. 2022) as a competing explanation for router failure — dimension collapse of routed representations rather than gradient bias.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *A Survey on Mixture of Experts in Large Language Models* ([DOI](https://doi.org/10.1109/tkde.2025.3554028)); and Dai et al. (2024) on *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models* ([DOI](https://doi.org/10.18653/v1/2024.acl-long.70)).
+
 ## 8. Concrete Next Experiment
 
 **Question:** at fixed training and inference FLOPs, does a causal continuous relaxation beat top-2 discrete routing on LM validation loss?
@@ -123,21 +126,23 @@ Third: the Hash/THOR results mean the ceiling is low. If a fixed random router i
 
 ## 9. Key References
 
-- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — arXiv:1701.06538
-- **[Foundational]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR 2017. — arXiv:1611.01144
-- **[Foundational]** Maddison, Mnih, Teh. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables.* ICLR 2017. — arXiv:1611.00712
-- **[SOTA]** Puigcerver, Riquelme, Mustafa, Houlsby. *From Sparse to Soft Mixtures of Experts.* ICLR 2024. — arXiv:2308.00951
-- **[SOTA]** Muqeeth, Liu, Raffel. *Soft Merging of Experts with Adaptive Routing.* TMLR 2024. — arXiv:2306.03745
-- **[SOTA]** Zhong, Meng, Chen, Danqi Chen et al. *Lory: Fully Differentiable Mixture-of-Experts for Autoregressive Language Model Pre-training.* COLM 2024. — arXiv:2405.03133
-- **[SOTA]** Hazimeh, Zhao, Chowdhery, Sathiamoorthy, Chen, Mazumder, Hong, Chi. *DSelect-k: Differentiable Selection in the Mixture of Experts with Applications to Multi-Task Learning.* NeurIPS 2021. — arXiv:2106.03760
-- **[Baseline]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — arXiv:2101.03961
-- **[Baseline]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — arXiv:2202.09368
-- **[Ceiling]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS 2021. — arXiv:2106.04426
-- **[Ceiling]** Zuo, Liu, Jiao, Kim, Hassan, Zhang, Zhao, Gao. *Taming Sparsely Activated Transformer with Stochastic Experts.* ICLR 2022. — arXiv:2110.04260
-- **[Control arm]** Wang, Chen, Xie, Zhao, Dai et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — arXiv:2408.15664
-- **[Estimator]** Liu, Gao, Chen. *Sparse Backpropagation for MoE Training.* 2023. — arXiv:2310.00811
-- **[Survey]** Clark, de las Casas, Guy, Mensch et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — arXiv:2202.01169
-- **[Diagnosis]** Chi, Dong, Huang, Dai, Ma, Patra, Singhal, Bajaj, Song, Wei. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS 2022. — arXiv:2204.09179
+- **[Foundational]** Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer.* ICLR 2017. — [arXiv:1701.06538](https://arxiv.org/abs/1701.06538)
+- **[Foundational]** Jang, Gu, Poole. *Categorical Reparameterization with Gumbel-Softmax.* ICLR 2017. — [arXiv:1611.01144](https://arxiv.org/abs/1611.01144)
+- **[Foundational]** Maddison, Mnih, Teh. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables.* ICLR 2017. — [arXiv:1611.00712](https://arxiv.org/abs/1611.00712)
+- **[SOTA]** Puigcerver, Riquelme, Mustafa, Houlsby. *From Sparse to Soft Mixtures of Experts.* ICLR 2024. — [arXiv:2308.00951](https://arxiv.org/abs/2308.00951)
+- **[SOTA]** Muqeeth, Liu, Raffel. *Soft Merging of Experts with Adaptive Routing.* TMLR 2024. — [arXiv:2306.03745](https://arxiv.org/abs/2306.03745)
+- **[SOTA]** Zhong, Meng, Chen, Danqi Chen et al. *Lory: Fully Differentiable Mixture-of-Experts for Autoregressive Language Model Pre-training.* COLM 2024. — [arXiv:2405.03133](https://arxiv.org/abs/2405.03133)
+- **[SOTA]** Hazimeh, Zhao, Chowdhery, Sathiamoorthy, Chen, Mazumder, Hong, Chi. *DSelect-k: Differentiable Selection in the Mixture of Experts with Applications to Multi-Task Learning.* NeurIPS 2021. — [arXiv:2106.03760](https://arxiv.org/abs/2106.03760)
+- **[Baseline]** Fedus, Zoph, Shazeer. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity.* JMLR 2022. — [arXiv:2101.03961](https://arxiv.org/abs/2101.03961)
+- **[Baseline]** Zhou, Lei, Liu, Du, Huang, Zhao, Dai, Chen, Le, Laudon. *Mixture-of-Experts with Expert Choice Routing.* NeurIPS 2022. — [arXiv:2202.09368](https://arxiv.org/abs/2202.09368) — [DOI](https://doi.org/10.52202/068431-0515)
+- **[Ceiling]** Roller, Sukhbaatar, Szlam, Weston. *Hash Layers For Large Sparse Models.* NeurIPS 2021. — [arXiv:2106.04426](https://arxiv.org/abs/2106.04426)
+- **[Ceiling]** Zuo, Liu, Jiao, Kim, Hassan, Zhang, Zhao, Gao. *Taming Sparsely Activated Transformer with Stochastic Experts.* ICLR 2022. — [arXiv:2110.04260](https://arxiv.org/abs/2110.04260)
+- **[Control arm]** Wang, Chen, Xie, Zhao, Dai et al. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts.* 2024. — [arXiv:2408.15664](https://arxiv.org/abs/2408.15664)
+- **[Estimator]** Liu, Gao, Chen. *Sparse Backpropagation for MoE Training.* 2023. — [arXiv:2310.00811](https://arxiv.org/abs/2310.00811)
+- **[Survey]** Clark, de las Casas, Guy, Mensch et al. *Unified Scaling Laws for Routed Language Models.* ICML 2022. — [arXiv:2202.01169](https://arxiv.org/abs/2202.01169)
+- **[Diagnosis]** Chi, Dong, Huang, Dai, Ma, Patra, Singhal, Bajaj, Song, Wei. *On the Representation Collapse of Sparse Mixture of Experts.* NeurIPS 2022. — [arXiv:2204.09179](https://arxiv.org/abs/2204.09179)
+- **[SOTA]** Weilin Cai, Juyong Jiang, et al.. *A Survey on Mixture of Experts in Large Language Models.* 2025. — [DOI](https://doi.org/10.1109/tkde.2025.3554028)
+- **[SOTA]** Damai Dai, Chengqi Deng, et al.. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models.* 2024. — [DOI](https://doi.org/10.18653/v1/2024.acl-long.70)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Privacy-Utility Pareto Frontier for Synthetic Images"
 topic: 30-synthetic-data
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Privacy-Utility Pareto Frontier for Synthetic Images
@@ -98,6 +99,8 @@ Compounding: public pretraining makes the $x$-axis non-identifiable. Two pipelin
 - **Subject-level and concept-level guarantees** for medical imaging — per-patient DP rather than per-image *(frontier — verify)*.
 - **Replacing FID** with precision/recall-style decompositions (Alaa et al., ICML 2022: $\alpha$-precision, $\beta$-recall, authenticity) in privacy settings, where *authenticity* doubles as a copying detector.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Vassilev et al. (2024) on *Adversarial machine learning : a taxonomy and terminology of attacks and mitigations* ([DOI](https://doi.org/10.6028/nist.ai.100-2e2023)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does DP synthetic image data ever beat one-stage DP training at equal $\varepsilon$, once the free-prior floor is charged?
@@ -114,23 +117,24 @@ Compounding: public pretraining makes the $x$-axis non-identifiable. Two pipelin
 
 ## 9. Key References
 
-- **[Foundational]** M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, L. Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — arXiv:1607.00133
-- **[Foundational]** C. Dwork, A. Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014.
-- **[SOTA]** T. Dockhorn, T. Cao, A. Vahdat, K. Kreis. *Differentially Private Diffusion Models.* TMLR, 2023. — arXiv:2210.09929
-- **[SOTA]** S. Ghalebikesabi, L. Berrada, S. Hayes, S. De, S. Ghodsi, J. Hayes, et al. *Differentially Private Diffusion Models Generate Useful Synthetic Images.* 2023. — arXiv:2302.13861
-- **[SOTA]** Z. Lin, S. Gopi, J. Kulkarni, H. Nori, S. Yekhanin. *Differentially Private Synthetic Data via Foundation Model APIs 1: Images.* ICLR, 2024. — arXiv:2305.15560
-- **[SOTA]** S. De, L. Berrada, J. Hayes, S. L. Smith, B. Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* 2022. — arXiv:2204.13650
-- **[Attack]** N. Carlini, J. Hayes, M. Nasr, M. Jagielski, V. Sehwag, F. Tramèr, B. Balle, D. Ippolito, E. Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security, 2023. — arXiv:2301.13188
-- **[Attack]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — arXiv:2212.03860
-- **[Attack]** T. Stadler, B. Oprisanu, C. Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security, 2022. — arXiv:2011.07018
-- **[Auditing]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — arXiv:2305.08846
-- **[Auditing]** M. S. M. S. Annamalai, G. Ganev, E. De Cristofaro. *"What do you want from theory alone?" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation.* USENIX Security, 2024.
-- **[Attack]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — arXiv:2112.03570
-- **[Metrics]** T. Kynkäänniemi, T. Karras, M. Aittala, T. Aila, J. Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — arXiv:2203.06026
-- **[Metrics]** G. Stein, J. C. Cresswell, R. Hosseinzadeh, Y. Sui, B. L. Ross, et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS, 2023.
-- **[Metrics]** A. Alaa, B. van Breugel, E. Saveliev, M. van der Schaar. *How Faithful is your Synthetic Data? Sample-level Metrics for Evaluating and Auditing Generative Models.* ICML, 2022.
-- **[Position]** F. Tramèr, G. Kamath, N. Carlini. *Position: Considerations for Differentially Private Learning with Large-Scale Public Pretraining.* ICML, 2024. — arXiv:2212.06470
-- **[Survey]** Y. Hu, F. Wu, Q. Li, Y. Long, G. Garrido, C. Ge, B. Ding, D. Forsyth, B. Li, D. Song. *SoK: Privacy-Preserving Data Synthesis.* IEEE S&P, 2024.
+- **[Foundational]** M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, L. Zhang. *Deep Learning with Differential Privacy.* ACM CCS, 2016. — [arXiv:1607.00133](https://arxiv.org/abs/1607.00133) — [DOI](https://doi.org/10.1145/2976749.2978318)
+- **[Foundational]** C. Dwork, A. Roth. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014 — [DOI](https://doi.org/10.1561/0400000042)
+- **[SOTA]** T. Dockhorn, T. Cao, A. Vahdat, K. Kreis. *Differentially Private Diffusion Models.* TMLR, 2023. — [arXiv:2210.09929](https://arxiv.org/abs/2210.09929)
+- **[SOTA]** S. Ghalebikesabi, L. Berrada, S. Hayes, S. De, S. Ghodsi, J. Hayes, et al. *Differentially Private Diffusion Models Generate Useful Synthetic Images.* 2023. — [arXiv:2302.13861](https://arxiv.org/abs/2302.13861)
+- **[SOTA]** Z. Lin, S. Gopi, J. Kulkarni, H. Nori, S. Yekhanin. *Differentially Private Synthetic Data via Foundation Model APIs 1: Images.* ICLR, 2024. — [arXiv:2305.15560](https://arxiv.org/abs/2305.15560)
+- **[SOTA]** S. De, L. Berrada, J. Hayes, S. L. Smith, B. Balle. *Unlocking High-Accuracy Differentially Private Image Classification through Scale.* 2022. — [arXiv:2204.13650](https://arxiv.org/abs/2204.13650)
+- **[Attack]** N. Carlini, J. Hayes, M. Nasr, M. Jagielski, V. Sehwag, F. Tramèr, B. Balle, D. Ippolito, E. Wallace. *Extracting Training Data from Diffusion Models.* USENIX Security, 2023. — [arXiv:2301.13188](https://arxiv.org/abs/2301.13188)
+- **[Attack]** G. Somepalli, V. Singla, M. Goldblum, J. Geiping, T. Goldstein. *Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models.* CVPR, 2023. — [arXiv:2212.03860](https://arxiv.org/abs/2212.03860) — [DOI](https://doi.org/10.1109/cvpr52729.2023.00586)
+- **[Attack]** T. Stadler, B. Oprisanu, C. Troncoso. *Synthetic Data — Anonymisation Groundhog Day.* USENIX Security, 2022. — [arXiv:2011.07018](https://arxiv.org/abs/2011.07018)
+- **[Auditing]** T. Steinke, M. Nasr, M. Jagielski. *Privacy Auditing with One (1) Training Run.* NeurIPS, 2023. — [arXiv:2305.08846](https://arxiv.org/abs/2305.08846)
+- **[Auditing]** M. S. M. S. Annamalai, G. Ganev, E. De Cristofaro. *"What do you want from theory alone?" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation.* USENIX Security, 2024 — [arXiv:2405.10994](https://arxiv.org/abs/2405.10994)
+- **[Attack]** N. Carlini, S. Chien, M. Nasr, S. Song, A. Terzis, F. Tramèr. *Membership Inference Attacks From First Principles.* IEEE S&P, 2022. — [arXiv:2112.03570](https://arxiv.org/abs/2112.03570) — [DOI](https://doi.org/10.1109/sp46214.2022.9833649)
+- **[Metrics]** T. Kynkäänniemi, T. Karras, M. Aittala, T. Aila, J. Lehtinen. *The Role of ImageNet Classes in Fréchet Inception Distance.* ICLR, 2023. — [arXiv:2203.06026](https://arxiv.org/abs/2203.06026)
+- **[Metrics]** G. Stein, J. C. Cresswell, R. Hosseinzadeh, Y. Sui, B. L. Ross, et al. *Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models.* NeurIPS, 2023 — [DOI](https://doi.org/10.52202/075280-0165)
+- **[Metrics]** A. Alaa, B. van Breugel, E. Saveliev, M. van der Schaar. *How Faithful is your Synthetic Data? Sample-level Metrics for Evaluating and Auditing Generative Models.* ICML, 2022 — [arXiv:2102.08921](https://arxiv.org/abs/2102.08921)
+- **[Position]** F. Tramèr, G. Kamath, N. Carlini. *Position: Considerations for Differentially Private Learning with Large-Scale Public Pretraining.* ICML, 2024. — [arXiv:2212.06470](https://arxiv.org/abs/2212.06470)
+- **[Survey]** Y. Hu, F. Wu, Q. Li, Y. Long, G. Garrido, C. Ge, B. Ding, D. Forsyth, B. Li, D. Song. *SoK: Privacy-Preserving Data Synthesis.* IEEE S&P, 2024 — [DOI](https://doi.org/10.1109/sp54263.2024.00002)
+- **[SOTA]** Apostol Vassilev, Alina Oprea, et al.. *Adversarial machine learning : a taxonomy and terminology of attacks and mitigations.* 2024. — [DOI](https://doi.org/10.6028/nist.ai.100-2e2023)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Long-Context Data Mixture for Continued Pretraining"
 topic: 14-long-context
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Long-Context Data Mixture for Continued Pretraining
@@ -94,6 +95,8 @@ Three named obstructions.
 - **Positional / attention interventions as substitutes for data.** STRING (An et al., ICLR 2025) shows part of the "effective length shortfall" is a position-distribution artifact fixable without retraining, which would shrink how much of the problem is a data problem at all. *(frontier — verify magnitude at 128K.)*
 - **Industrial multi-stage schedules.** Llama-3-style staged length curricula (8K→128K in six steps) are widely copied; whether staging or the mixture carries the gain is unablated in public.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)); and Warner et al. (2025) on *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference* ([DOI](https://doi.org/10.18653/v1/2025.acl-long.127)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** At fixed CPT budget, does the *length* axis of the mixture matter beyond the *source* axis?
@@ -112,19 +115,21 @@ Three named obstructions.
 
 ## 9. Key References
 
-- **[Foundational]** Yao Fu, Rameswar Panda, Xinyao Niu, Xiang Yue, Hannaneh Hajishirzi, Yoon Kim, Hao Peng. *Data Engineering for Scaling Language Models to 128K Context.* ICML, 2024. — arXiv:2402.10171
-- **[Foundational]** Wenhan Xiong, Jingyu Liu, Igor Molybog, et al. *Effective Long-Context Scaling of Foundation Models.* NAACL, 2024. — arXiv:2309.16039
-- **[SOTA]** Tianyu Gao, Alexander Wettig, Howard Yen, Danqi Chen. *How to Train Long-Context Language Models (Effectively).* 2024. — arXiv:2410.02660
-- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — arXiv:2404.06654
-- **[SOTA]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — arXiv:2305.10429
-- **[SOTA]** Jiasheng Ye, Peiju Liu, Tianxiang Sun, Yunhua Zhou, Jun Zhan, Xipeng Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICLR, 2025. — arXiv:2403.16952
-- **[SOTA]** Qian Liu, Xiaosen Zheng, Niklas Muennighoff, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025. — arXiv:2407.01492
-- **[Method]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — arXiv:2309.00071
-- **[Method]** Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — arXiv:2306.15595
-- **[Evaluation]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — arXiv:2406.16264
-- **[Evaluation]** Xinrong Zhang, Yingfa Chen, Shengding Hu, et al. *∞Bench: Extending Long Context Evaluation Beyond 100K Tokens.* ACL, 2024. — arXiv:2402.13718
-- **[Evaluation]** Chenxin An, Jun Zhang, Ming Zhong, et al. *Why Does the Effective Context Length of LLMs Fall Short?* ICLR, 2025. — arXiv:2410.18745
-- **[Survey]** Saurav Pawar, S.M Towhidul Islam Tonmoy, S M Mehedi Zaman, Vinija Jain, Aman Chadha, Amitava Das. *The What, Why, and How of Context Length Extension Techniques in Large Language Models — A Detailed Survey.* 2024. — arXiv:2401.07872
+- **[Foundational]** Yao Fu, Rameswar Panda, Xinyao Niu, Xiang Yue, Hannaneh Hajishirzi, Yoon Kim, Hao Peng. *Data Engineering for Scaling Language Models to 128K Context.* ICML, 2024. — [arXiv:2402.10171](https://arxiv.org/abs/2402.10171)
+- **[Foundational]** Wenhan Xiong, Jingyu Liu, Igor Molybog, et al. *Effective Long-Context Scaling of Foundation Models.* NAACL, 2024. — [arXiv:2309.16039](https://arxiv.org/abs/2309.16039)
+- **[SOTA]** Tianyu Gao, Alexander Wettig, Howard Yen, Danqi Chen. *How to Train Long-Context Language Models (Effectively).* 2024. — [arXiv:2410.02660](https://arxiv.org/abs/2410.02660) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.366)
+- **[SOTA]** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Boris Ginsburg. *RULER: What's the Real Context Size of Your Long-Context Language Models?* COLM, 2024. — [arXiv:2404.06654](https://arxiv.org/abs/2404.06654)
+- **[SOTA]** Sang Michael Xie, Hieu Pham, Xuanyi Dong, et al. *DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining.* NeurIPS, 2023. — [arXiv:2305.10429](https://arxiv.org/abs/2305.10429) — [DOI](https://doi.org/10.52202/075280-3059)
+- **[SOTA]** Jiasheng Ye, Peiju Liu, Tianxiang Sun, Yunhua Zhou, Jun Zhan, Xipeng Qiu. *Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance.* ICLR, 2025. — [arXiv:2403.16952](https://arxiv.org/abs/2403.16952)
+- **[SOTA]** Qian Liu, Xiaosen Zheng, Niklas Muennighoff, et al. *RegMix: Data Mixture as Regression for Language Model Pre-training.* ICLR, 2025. — [arXiv:2407.01492](https://arxiv.org/abs/2407.01492)
+- **[Method]** Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole. *YaRN: Efficient Context Window Extension of Large Language Models.* ICLR, 2024. — [arXiv:2309.00071](https://arxiv.org/abs/2309.00071)
+- **[Method]** Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian. *Extending Context Window of Large Language Models via Positional Interpolation.* 2023. — [arXiv:2306.15595](https://arxiv.org/abs/2306.15595)
+- **[Evaluation]** Marzena Karpinska, Katherine Thai, Kyle Lo, Tanya Goyal, Mohit Iyyer. *One Thousand and One Pairs: A "novel" challenge for long-context language models.* EMNLP, 2024. — [arXiv:2406.16264](https://arxiv.org/abs/2406.16264) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.948)
+- **[Evaluation]** Xinrong Zhang, Yingfa Chen, Shengding Hu, et al. *∞Bench: Extending Long Context Evaluation Beyond 100K Tokens.* ACL, 2024. — [arXiv:2402.13718](https://arxiv.org/abs/2402.13718)
+- **[Evaluation]** Chenxin An, Jun Zhang, Ming Zhong, et al. *Why Does the Effective Context Length of LLMs Fall Short?* ICLR, 2025. — [arXiv:2410.18745](https://arxiv.org/abs/2410.18745)
+- **[Survey]** Saurav Pawar, S.M Towhidul Islam Tonmoy, S M Mehedi Zaman, Vinija Jain, Aman Chadha, Amitava Das. *The What, Why, and How of Context Length Extension Techniques in Large Language Models — A Detailed Survey.* 2024. — [arXiv:2401.07872](https://arxiv.org/abs/2401.07872)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **[SOTA]** Benjamin C. Warner, Antoine Chaffin, et al.. *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference.* 2025. — [DOI](https://doi.org/10.18653/v1/2025.acl-long.127)
 
 ## 10. Worked Example
 

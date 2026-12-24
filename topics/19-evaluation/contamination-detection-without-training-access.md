@@ -4,10 +4,11 @@ title: "Benchmark Contamination Detection Without Training Data Access"
 topic: 19-evaluation
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benchmark Contamination Detection Without Training Data Access
@@ -103,18 +104,18 @@ Two obstructions, both structural.
 
 ## 9. Key References
 
-- **[Foundational]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — arXiv:2202.07646
-- **[SOTA]** Y. Oren, N. Meister, N. Chatterji, F. Ladhak, T. B. Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — arXiv:2310.17623
-- **[SOTA]** W. Shi, A. Ajith, M. Xia, Y. Huang, D. Liu, T. Blevins, D. Chen, L. Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — arXiv:2310.16789
-- **[SOTA]** J. Zhang, J. Sun, E. Yeats, Y. Ouyang, M. Kuo, J. Zhang, H. Yang, H. Li. *Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models.* ICLR, 2025. — arXiv:2404.02936
-- **[Negative result]** M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — arXiv:2402.07841
-- **[Critique]** D. Das, J. Zhang, F. Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — arXiv:2406.16201
-- **[Methodology]** M. Meeus, I. Shilov, S. Jain, M. Faysse, M. Rei, Y.-A. de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML, 2025.
-- **[Utility-side]** H. Zhang, J. Da, D. Lee, V. Robinson, C. Wu, W. Song, T. Zhao, P. Raja, C. Zhuang, D. Slack, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2405.00332
-- **[Rephrased contamination]** S. Yang, W.-L. Chiang, L. Zheng, J. E. Gonzalez, I. Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[Aggregate test]** P. Maini, H. Jia, N. Papernot, A. Dziedzic. *LLM Dataset Inference: Did You Train on My Dataset?* NeurIPS, 2024. — arXiv:2406.06443
-- **[Rolling benchmarks]** N. Jain, K. Han, A. Gu, W.-D. Li, F. Yan, T. Zhang, S. Wang, A. Solar-Lezama, K. Sen, I. Stoica. *LiveCodeBench: Holistic and Contamination-Free Evaluation of Large Language Models for Code.* ICLR, 2025. — arXiv:2403.07974
-- **[Survey]** C. Xu, S. Guan, D. Greene, M.-T. Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
+- **[Foundational]** N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramèr, C. Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR, 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Y. Oren, N. Meister, N. Chatterji, F. Ladhak, T. B. Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR, 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** W. Shi, A. Ajith, M. Xia, Y. Huang, D. Liu, T. Blevins, D. Chen, L. Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR, 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[SOTA]** J. Zhang, J. Sun, E. Yeats, Y. Ouyang, M. Kuo, J. Zhang, H. Yang, H. Li. *Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models.* ICLR, 2025. — [arXiv:2404.02936](https://arxiv.org/abs/2404.02936) — [DOI](https://doi.org/10.13140/rg.2.2.16234.12485)
+- **[Negative result]** M. Duan, A. Suri, N. Mireshghallah, S. Min, W. Shi, L. Zettlemoyer, Y. Tsvetkov, Y. Choi, D. Evans, H. Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM, 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Critique]** D. Das, J. Zhang, F. Tramèr. *Blind Baselines Beat Membership Inference Attacks for Foundation Models.* 2024. — [arXiv:2406.16201](https://arxiv.org/abs/2406.16201) — [DOI](https://doi.org/10.1109/spw67851.2025.00016)
+- **[Methodology]** M. Meeus, I. Shilov, S. Jain, M. Faysse, M. Rei, Y.-A. de Montjoye. *SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It).* IEEE SaTML, 2025 — [DOI](https://doi.org/10.1109/satml64287.2025.00028)
+- **[Utility-side]** H. Zhang, J. Da, D. Lee, V. Robinson, C. Wu, W. Song, T. Zhao, P. Raja, C. Zhuang, D. Slack, et al. *A Careful Examination of Large Language Model Performance on Grade School Arithmetic.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2405.00332](https://arxiv.org/abs/2405.00332) — [DOI](https://doi.org/10.52202/079017-1485)
+- **[Rephrased contamination]** S. Yang, W.-L. Chiang, L. Zheng, J. E. Gonzalez, I. Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[Aggregate test]** P. Maini, H. Jia, N. Papernot, A. Dziedzic. *LLM Dataset Inference: Did You Train on My Dataset?* NeurIPS, 2024. — [arXiv:2406.06443](https://arxiv.org/abs/2406.06443) — [DOI](https://doi.org/10.52202/079017-3941)
+- **[Rolling benchmarks]** N. Jain, K. Han, A. Gu, W.-D. Li, F. Yan, T. Zhang, S. Wang, A. Solar-Lezama, K. Sen, I. Stoica. *LiveCodeBench: Holistic and Contamination-Free Evaluation of Large Language Models for Code.* ICLR, 2025. — [arXiv:2403.07974](https://arxiv.org/abs/2403.07974)
+- **[Survey]** C. Xu, S. Guan, D. Greene, M.-T. Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Preference Aggregation Across Disagreeing Annotators"
 topic: 04-alignment
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Preference Aggregation Across Disagreeing Annotators
@@ -107,6 +108,8 @@ Compounding it: the standard evaluation is win rate against a gold label produce
 - **Human-label-variation as a first-class object.** Plank (LMU Munich), Aroyo & Welty, the LeWiDi shared tasks — modeling label distributions rather than gold labels.
 - *(frontier — verify)* Reports of production RLHF pipelines retaining annotator IDs and fitting per-annotator random effects; per-cohort reward heads for jurisdictional variation. Not documented in public model cards.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does the choice of aggregation rule change deployed behavior more than the noise floor of the training run?
@@ -128,21 +131,22 @@ Compounding it: the standard evaluation is win rate against a gold label produce
 
 ## 9. Key References
 
-- **[Foundational]** Arrow, K. *Social Choice and Individual Values.* Wiley, 1951.
-- **[Foundational]** Bradley, R. & Terry, M. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952.
-- **[Foundational]** Dawid, A. P. & Skene, A. M. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* JRSS Series C, 1979.
-- **[Foundational]** Pavlick, E. & Kwiatkowski, T. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019.
-- **[SOTA]** Siththaranjan, A., Laidlaw, C. & Hadfield-Menell, D. *Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF.* ICLR, 2024. — arXiv:2312.08358
-- **[SOTA]** Ge, L., Halpern, D., Micha, E., Procaccia, A. D., Shapira, I., Vorobeychik, Y. & Wu, J. *Axioms for AI Alignment from Human Feedback.* NeurIPS, 2024. — arXiv:2405.14758
-- **[SOTA]** Chakraborty, S. et al. *MaxMin-RLHF: Alignment with Diverse Human Preferences.* ICML, 2024. — arXiv:2402.08925
-- **[SOTA]** Poddar, S., Wan, Y., Ivison, H., Gupta, A. & Jaques, N. *Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning.* NeurIPS, 2024. — arXiv:2408.10075
-- **[Data]** Kirk, H. R. et al. *The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of LLMs.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2404.16019
-- **[Data]** Nie, Y., Zhou, X. & Bansal, M. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020.
-- **[Method]** Davani, A. M., Díaz, M. & Prabhakaran, V. *Dealing with Disagreements: Looking Beyond the Majority Vote in Subjective Annotations.* TACL, 2022.
-- **[Method]** Bakker, M. et al. *Fine-Tuning Language Models to Find Agreement Among Humans with Diverse Preferences.* NeurIPS, 2022.
-- **[Survey]** Plank, B. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022. — arXiv:2211.02570
-- **[Survey]** Casper, S. et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — arXiv:2307.15217
-- **[Position]** Conitzer, V. et al. *Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback.* ICML, 2024. — arXiv:2404.10271
+- **[Foundational]** Arrow, K. *Social Choice and Individual Values.* Wiley, 1951 — [DOI](https://doi.org/10.2307/2549613)
+- **[Foundational]** Bradley, R. & Terry, M. *Rank Analysis of Incomplete Block Designs: I. The Method of Paired Comparisons.* Biometrika, 1952 — [DOI](https://doi.org/10.2307/2334029)
+- **[Foundational]** Dawid, A. P. & Skene, A. M. *Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm.* JRSS Series C, 1979 — [DOI](https://doi.org/10.2307/2346806)
+- **[Foundational]** Pavlick, E. & Kwiatkowski, T. *Inherent Disagreements in Human Textual Inferences.* TACL, 2019 — [DOI](https://doi.org/10.1162/tacl_a_00293)
+- **[SOTA]** Siththaranjan, A., Laidlaw, C. & Hadfield-Menell, D. *Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF.* ICLR, 2024. — [arXiv:2312.08358](https://arxiv.org/abs/2312.08358)
+- **[SOTA]** Ge, L., Halpern, D., Micha, E., Procaccia, A. D., Shapira, I., Vorobeychik, Y. & Wu, J. *Axioms for AI Alignment from Human Feedback.* NeurIPS, 2024. — [arXiv:2405.14758](https://arxiv.org/abs/2405.14758) — [DOI](https://doi.org/10.52202/079017-2557)
+- **[SOTA]** Chakraborty, S. et al. *MaxMin-RLHF: Alignment with Diverse Human Preferences.* ICML, 2024. — [arXiv:2402.08925](https://arxiv.org/abs/2402.08925)
+- **[SOTA]** Poddar, S., Wan, Y., Ivison, H., Gupta, A. & Jaques, N. *Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning.* NeurIPS, 2024. — [arXiv:2408.10075](https://arxiv.org/abs/2408.10075) — [DOI](https://doi.org/10.52202/079017-1664)
+- **[Data]** Kirk, H. R. et al. *The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of LLMs.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2404.16019](https://arxiv.org/abs/2404.16019) — [DOI](https://doi.org/10.52202/079017-3342)
+- **[Data]** Nie, Y., Zhou, X. & Bansal, M. *What Can We Learn from Collective Human Opinions on Natural Language Inference Data?* EMNLP, 2020 — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.734)
+- **[Method]** Davani, A. M., Díaz, M. & Prabhakaran, V. *Dealing with Disagreements: Looking Beyond the Majority Vote in Subjective Annotations.* TACL, 2022 — [DOI](https://doi.org/10.1162/tacl_a_00449)
+- **[Method]** Bakker, M. et al. *Fine-Tuning Language Models to Find Agreement Among Humans with Diverse Preferences.* NeurIPS, 2022 — [DOI](https://doi.org/10.52202/068431-2766)
+- **[Survey]** Plank, B. *The "Problem" of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation.* EMNLP, 2022. — [arXiv:2211.02570](https://arxiv.org/abs/2211.02570) — [DOI](https://doi.org/10.18653/v1/2022.emnlp-main.731)
+- **[Survey]** Casper, S. et al. *Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.* TMLR, 2023. — [arXiv:2307.15217](https://arxiv.org/abs/2307.15217)
+- **[Position]** Conitzer, V. et al. *Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback.* ICML, 2024. — [arXiv:2404.10271](https://arxiv.org/abs/2404.10271) — [DOI](https://doi.org/10.4230/lipics.forc.2026.7)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

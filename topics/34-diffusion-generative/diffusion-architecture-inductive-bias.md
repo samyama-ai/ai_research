@@ -4,10 +4,11 @@ title: "Architecture Inductive Bias Beyond UNet and Transformer Parity"
 topic: 34-diffusion-generative
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Architecture Inductive Bias Beyond UNet and Transformer Parity
@@ -92,6 +93,8 @@ Add: the standard latent space is not neutral (assumption 3 above), so a pixel-s
 - **Efficient long-sequence denoisers** — linear-attention and SSM backbones for $\ge 1024^2$; claimed FLOP advantages, mostly unbenchmarked as scaling curves. *(frontier — verify.)*
 - **Hierarchical transformers** — HDiT-style neighborhood attention pyramids, which are UNets with attention blocks; these blur the dichotomy and suggest the real axis is *multi-scale token allocation*, not conv-vs-attention. *(frontier — verify.)*
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yin et al. (2024) on *One-Step Diffusion with Distribution Matching Distillation* ([DOI](https://doi.org/10.1109/cvpr52733.2024.00632)); and Lu et al. (2025) on *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models* ([DOI](https://doi.org/10.1007/s11633-025-1562-4)).
+
 ## 8. Concrete Next Experiment
 
 **The compute-matched two-family scaling law, in pixel space, at two resolutions.**
@@ -105,18 +108,20 @@ Add: the standard latent space is not neutral (assumption 3 above), so a pixel-s
 
 ## 9. Key References
 
-- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — arXiv:2006.11239
-- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS, 2021. — arXiv:2105.05233
-- **[Foundational]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — arXiv:2206.00364
-- **[SOTA]** William Peebles, Saining Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — arXiv:2212.09748
-- **[SOTA]** Fan Bao, Shen Nie, Kaiwen Xue, Yue Cao, Chongxuan Li, Hang Su, Jun Zhu. *All are Worth Words: A ViT Backbone for Diffusion Models.* CVPR, 2023. — arXiv:2209.12152
-- **[SOTA]** Tero Karras, Miika Aittala, Jaakko Lehtinen, Janne Hellsten, Timo Aila, Samuli Laine. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR, 2024. — arXiv:2312.02696
-- **[SOTA]** Nanye Ma, Mark Goldstein, Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden, Saining Xie. *SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers.* ECCV, 2024. — arXiv:2401.08740
-- **[SOTA]** Sihyun Yu, Sangkyung Kwak, Huiwon Jang, Jongheon Jeong, Jonathan Huang, Jinwoo Shin, Saining Xie. *Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think.* ICLR, 2025. — arXiv:2410.06940
-- **[Method]** Emiel Hoogeboom, Jonathan Heek, Tim Salimans. *simple diffusion: End-to-end diffusion for high resolution images.* ICML, 2023. — arXiv:2301.11093
-- **[Method]** Katherine Crowson, Stefan Andreas Baumann, Alex Birch, Tanishq Mathew Abraham, Daniel Z. Kaplan, Enrico Shippole. *Scalable High-Resolution Pixel-Space Image Synthesis with Hourglass Diffusion Transformers.* ICML, 2024. — arXiv:2401.11605
-- **[Method]** Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR, 2022. — arXiv:2112.10752
-- **[Survey]** Ling Yang, Zhilong Zhang, Yang Song, Shenda Hong, Runsheng Xu, Yue Zhao, Wentao Zhang, Bin Cui, Ming-Hsuan Yang. *Diffusion Models: A Comprehensive Survey of Methods and Applications.* ACM Computing Surveys, 2023. — arXiv:2209.00796
+- **[Foundational]** Jonathan Ho, Ajay Jain, Pieter Abbeel. *Denoising Diffusion Probabilistic Models.* NeurIPS, 2020. — [arXiv:2006.11239](https://arxiv.org/abs/2006.11239)
+- **[Foundational]** Prafulla Dhariwal, Alex Nichol. *Diffusion Models Beat GANs on Image Synthesis.* NeurIPS, 2021. — [arXiv:2105.05233](https://arxiv.org/abs/2105.05233)
+- **[Foundational]** Tero Karras, Miika Aittala, Timo Aila, Samuli Laine. *Elucidating the Design Space of Diffusion-Based Generative Models.* NeurIPS, 2022. — [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [DOI](https://doi.org/10.52202/068431-1926)
+- **[SOTA]** William Peebles, Saining Xie. *Scalable Diffusion Models with Transformers.* ICCV, 2023. — [arXiv:2212.09748](https://arxiv.org/abs/2212.09748) — [DOI](https://doi.org/10.1109/iccv51070.2023.00387)
+- **[SOTA]** Fan Bao, Shen Nie, Kaiwen Xue, Yue Cao, Chongxuan Li, Hang Su, Jun Zhu. *All are Worth Words: A ViT Backbone for Diffusion Models.* CVPR, 2023. — [arXiv:2209.12152](https://arxiv.org/abs/2209.12152) — [DOI](https://doi.org/10.1109/cvpr52729.2023.02171)
+- **[SOTA]** Tero Karras, Miika Aittala, Jaakko Lehtinen, Janne Hellsten, Timo Aila, Samuli Laine. *Analyzing and Improving the Training Dynamics of Diffusion Models.* CVPR, 2024. — [arXiv:2312.02696](https://arxiv.org/abs/2312.02696) — [DOI](https://doi.org/10.1109/cvpr52733.2024.02282)
+- **[SOTA]** Nanye Ma, Mark Goldstein, Michael S. Albergo, Nicholas M. Boffi, Eric Vanden-Eijnden, Saining Xie. *SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers.* ECCV, 2024. — [arXiv:2401.08740](https://arxiv.org/abs/2401.08740) — [DOI](https://doi.org/10.1007/978-3-031-72980-5_2)
+- **[SOTA]** Sihyun Yu, Sangkyung Kwak, Huiwon Jang, Jongheon Jeong, Jonathan Huang, Jinwoo Shin, Saining Xie. *Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think.* ICLR, 2025. — [arXiv:2410.06940](https://arxiv.org/abs/2410.06940)
+- **[Method]** Emiel Hoogeboom, Jonathan Heek, Tim Salimans. *simple diffusion: End-to-end diffusion for high resolution images.* ICML, 2023. — [arXiv:2301.11093](https://arxiv.org/abs/2301.11093)
+- **[Method]** Katherine Crowson, Stefan Andreas Baumann, Alex Birch, Tanishq Mathew Abraham, Daniel Z. Kaplan, Enrico Shippole. *Scalable High-Resolution Pixel-Space Image Synthesis with Hourglass Diffusion Transformers.* ICML, 2024. — [arXiv:2401.11605](https://arxiv.org/abs/2401.11605)
+- **[Method]** Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models.* CVPR, 2022. — [arXiv:2112.10752](https://arxiv.org/abs/2112.10752)
+- **[Survey]** Ling Yang, Zhilong Zhang, Yang Song, Shenda Hong, Runsheng Xu, Yue Zhao, Wentao Zhang, Bin Cui, Ming-Hsuan Yang. *Diffusion Models: A Comprehensive Survey of Methods and Applications.* ACM Computing Surveys, 2023. — [arXiv:2209.00796](https://arxiv.org/abs/2209.00796) — [DOI](https://doi.org/10.1145/3626235)
+- **[SOTA]** Tianwei Yin, Michaël Gharbi, et al.. *One-Step Diffusion with Distribution Matching Distillation.* 2024. — [DOI](https://doi.org/10.1109/cvpr52733.2024.00632)
+- **[SOTA]** Cheng Lu, Yuhao Zhou, et al.. *DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models.* 2025. — [DOI](https://doi.org/10.1007/s11633-025-1562-4)
 
 ## 10. Worked Example
 

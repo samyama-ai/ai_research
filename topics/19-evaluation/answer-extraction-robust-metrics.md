@@ -4,10 +4,11 @@ title: "Evaluation Metrics Robust to Answer Extraction Failures"
 topic: 19-evaluation
 status: empirically-open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Evaluation Metrics Robust to Answer Extraction Failures
@@ -93,6 +94,8 @@ No published number exists for $\varepsilon_{\text{miss}}$ or $\varepsilon_{\tex
 - **Judge reliability.** MT-Bench/Chatbot Arena line of work (Zheng et al., NeurIPS 2023 D&B) quantifies judge–human agreement for preference, not for answer extraction; transferring those agreement numbers to extraction is unvalidated.
 - **Item response theory for benchmarks.** Latent-trait models that treat extraction as an item-level guessing/slip parameter are the most promising identification route *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2026) on *A Survey of Large Language Models* ([DOI](https://doi.org/10.1007/s11704-026-60308-3)).
+
 ## 8. Concrete Next Experiment
 
 **Scale.** 6 models spanning a leaderboard band of ~4 points (mix of open-weight 8B–70B and two API models), 3 benchmarks (MATH-500, GSM8K, MMLU-Pro), 500 items each, 4 samples per item at $T=0.7$ → 36,000 generations. Generations are produced **once** and frozen.
@@ -109,17 +112,18 @@ over adjacent model pairs. $R \ge 0.5$: extraction is a first-order nuisance and
 
 ## 9. Key References
 
-- **[Foundational]** Hendrycks, Burns, Kadavath, Arora, Basart, Tang, Song, Steinhardt. *Measuring Mathematical Problem Solving With the MATH Dataset.* NeurIPS Datasets & Benchmarks, 2021. — arXiv:2103.03874
-- **[Foundational]** Cobbe et al. *Training Verifiers to Solve Math Word Problems.* 2021. — arXiv:2110.14168
-- **[SOTA]** Sclar, Choi, Tsvetkov, Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — arXiv:2310.11324
-- **[SOTA]** Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — arXiv:2402.01781
-- **[SOTA]** Zheng, Zhou, Meng, Zhou, Huang. *Large Language Models Are Not Robust Multiple Choice Selectors.* ICLR, 2024. — arXiv:2309.03882
-- **[SOTA]** Wang et al. *MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark.* NeurIPS Datasets & Benchmarks, 2024. — arXiv:2406.01574
-- **[Analysis]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — arXiv:2304.15004
-- **[Analysis]** Robinson, Wingate. *Leveraging Large Language Models for Multiple Choice Question Answering.* ICLR, 2023. — arXiv:2210.12353
-- **[Survey]** Biderman et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — arXiv:2405.14782
-- **[Survey]** Liang et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — arXiv:2211.09110
-- **[Judges]** Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — arXiv:2306.05685
+- **[Foundational]** Hendrycks, Burns, Kadavath, Arora, Basart, Tang, Song, Steinhardt. *Measuring Mathematical Problem Solving With the MATH Dataset.* NeurIPS Datasets & Benchmarks, 2021. — [arXiv:2103.03874](https://arxiv.org/abs/2103.03874)
+- **[Foundational]** Cobbe et al. *Training Verifiers to Solve Math Word Problems.* 2021. — [arXiv:2110.14168](https://arxiv.org/abs/2110.14168)
+- **[SOTA]** Sclar, Choi, Tsvetkov, Suhr. *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design.* ICLR, 2024. — [arXiv:2310.11324](https://arxiv.org/abs/2310.11324) — [DOI](https://doi.org/10.4230/lipics.esem.2026.78)
+- **[SOTA]** Alzahrani et al. *When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards.* ACL, 2024. — [arXiv:2402.01781](https://arxiv.org/abs/2402.01781)
+- **[SOTA]** Zheng, Zhou, Meng, Zhou, Huang. *Large Language Models Are Not Robust Multiple Choice Selectors.* ICLR, 2024. — [arXiv:2309.03882](https://arxiv.org/abs/2309.03882)
+- **[SOTA]** Wang et al. *MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark.* NeurIPS Datasets & Benchmarks, 2024. — [arXiv:2406.01574](https://arxiv.org/abs/2406.01574) — [DOI](https://doi.org/10.52202/079017-3018)
+- **[Analysis]** Schaeffer, Miranda, Koyejo. *Are Emergent Abilities of Large Language Models a Mirage?* NeurIPS, 2023. — [arXiv:2304.15004](https://arxiv.org/abs/2304.15004) — [DOI](https://doi.org/10.52202/075280-2425)
+- **[Analysis]** Robinson, Wingate. *Leveraging Large Language Models for Multiple Choice Question Answering.* ICLR, 2023. — [arXiv:2210.12353](https://arxiv.org/abs/2210.12353)
+- **[Survey]** Biderman et al. *Lessons from the Trenches on Reproducible Evaluation of Language Models.* 2024. — [arXiv:2405.14782](https://arxiv.org/abs/2405.14782)
+- **[Survey]** Liang et al. *Holistic Evaluation of Language Models.* TMLR, 2023. — [arXiv:2211.09110](https://arxiv.org/abs/2211.09110)
+- **[Judges]** Zheng et al. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.* NeurIPS Datasets & Benchmarks, 2023. — [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — [DOI](https://doi.org/10.52202/075280-2020)
+- **[SOTA]** Wayne Xin Zhao, Kun Zhou, et al.. *A Survey of Large Language Models.* 2026. — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
 
 ## 10. Worked Example
 

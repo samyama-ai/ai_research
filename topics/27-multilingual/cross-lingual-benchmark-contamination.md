@@ -4,10 +4,11 @@ title: "Quantifying Cross-Lingual Contamination in Multilingual Corpora"
 topic: 27-multilingual
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantifying Cross-Lingual Contamination in Multilingual Corpora
@@ -116,20 +117,20 @@ The secondary obstruction is cost: the only design that breaks the confound is i
 
 ## 9. Key References
 
-- **[Foundational]** Alexis Conneau, Ruty Rinott, Guillaume Lample, Adina Williams, Samuel R. Bowman, Holger Schwenk, Veselin Stoyanov. *XNLI: Evaluating Cross-lingual Sentence Representations.* EMNLP 2018. — arXiv:1809.05053
-- **[Foundational]** Mikel Artetxe, Sebastian Ruder, Dani Yogatama. *On the Cross-lingual Transferability of Monolingual Representations.* ACL 2020. — arXiv:1910.11856
-- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — arXiv:2310.17623
-- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — arXiv:2202.07646
-- **[SOTA]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR 2024. — arXiv:2310.16789
-- **[Evidence]** Terra Blevins, Luke Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022. — arXiv:2204.08110
-- **[Evidence]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022. — arXiv:2103.12028
-- **[Evidence]** Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph E. Gonzalez, Ion Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — arXiv:2311.04850
-- **[Evidence]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — arXiv:2402.07841
-- **[Benchmark]** Freda Shi et al. *Language Models are Multilingual Chain-of-Thought Reasoners.* ICLR 2023. — arXiv:2210.03057
-- **[Benchmark]** Lucas Bandarkar et al. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL 2024. — arXiv:2308.16884
-- **[Survey]** Cheng Xu, Shuhao Guan, Derek Greene, M-Tahar Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — arXiv:2406.04244
-- **[Survey]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP 2023. — arXiv:2310.18018
-- **[Context]** Kabir Ahuja et al. *MEGA: Multilingual Evaluation of Generative AI.* EMNLP 2023. — arXiv:2303.12528
+- **[Foundational]** Alexis Conneau, Ruty Rinott, Guillaume Lample, Adina Williams, Samuel R. Bowman, Holger Schwenk, Veselin Stoyanov. *XNLI: Evaluating Cross-lingual Sentence Representations.* EMNLP 2018. — [arXiv:1809.05053](https://arxiv.org/abs/1809.05053)
+- **[Foundational]** Mikel Artetxe, Sebastian Ruder, Dani Yogatama. *On the Cross-lingual Transferability of Monolingual Representations.* ACL 2020. — [arXiv:1910.11856](https://arxiv.org/abs/1910.11856) — [DOI](https://doi.org/10.18653/v1/2020.acl-main.421)
+- **[SOTA]** Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. *Proving Test Set Contamination in Black Box Language Models.* ICLR 2024. — [arXiv:2310.17623](https://arxiv.org/abs/2310.17623)
+- **[SOTA]** Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramèr, Chiyuan Zhang. *Quantifying Memorization Across Neural Language Models.* ICLR 2023. — [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
+- **[SOTA]** Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, Luke Zettlemoyer. *Detecting Pretraining Data from Large Language Models.* ICLR 2024. — [arXiv:2310.16789](https://arxiv.org/abs/2310.16789)
+- **[Evidence]** Terra Blevins, Luke Zettlemoyer. *Language Contamination Helps Explain the Cross-lingual Capabilities of English Pretrained Models.* EMNLP 2022. — [arXiv:2204.08110](https://arxiv.org/abs/2204.08110)
+- **[Evidence]** Julia Kreutzer et al. *Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets.* TACL 2022. — [arXiv:2103.12028](https://arxiv.org/abs/2103.12028) — [DOI](https://doi.org/10.1162/tacl_a_00447)
+- **[Evidence]** Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph E. Gonzalez, Ion Stoica. *Rethinking Benchmark and Contamination for Language Models with Rephrased Samples.* 2023. — [arXiv:2311.04850](https://arxiv.org/abs/2311.04850)
+- **[Evidence]** Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, Hannaneh Hajishirzi. *Do Membership Inference Attacks Work on Large Language Models?* COLM 2024. — [arXiv:2402.07841](https://arxiv.org/abs/2402.07841)
+- **[Benchmark]** Freda Shi et al. *Language Models are Multilingual Chain-of-Thought Reasoners.* ICLR 2023. — [arXiv:2210.03057](https://arxiv.org/abs/2210.03057)
+- **[Benchmark]** Lucas Bandarkar et al. *The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants.* ACL 2024. — [arXiv:2308.16884](https://arxiv.org/abs/2308.16884) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.44)
+- **[Survey]** Cheng Xu, Shuhao Guan, Derek Greene, M-Tahar Kechadi. *Benchmark Data Contamination of Large Language Models: A Survey.* 2024. — [arXiv:2406.04244](https://arxiv.org/abs/2406.04244)
+- **[Survey]** Oscar Sainz, Jon Ander Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre. *NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark.* Findings of EMNLP 2023. — [arXiv:2310.18018](https://arxiv.org/abs/2310.18018) — [DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.722)
+- **[Context]** Kabir Ahuja et al. *MEGA: Multilingual Evaluation of Generative AI.* EMNLP 2023. — [arXiv:2303.12528](https://arxiv.org/abs/2303.12528)
 
 ## 10. Worked Example
 

@@ -4,10 +4,11 @@ title: "Reward Hacking in Diffusion Model Fine-Tuning"
 topic: 34-diffusion-generative
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reward Hacking in Diffusion Model Fine-Tuning
@@ -88,6 +89,8 @@ Third: automated judges (GPT-4V-class, HPSv2) share encoder lineage — usually 
 - Reward-model uncertainty: ensembles, conservative/pessimistic reward estimates, and reward-model calibration for image scorers.
 - Diagnostic work on the aesthetic predictor itself: it is a linear head on CLIP embeddings trained on ~176k ratings, so its off-distribution behaviour is analytically tractable in a way the newer transformer scorers are not.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2025) on *Flow-GRPO: Training Flow Matching Models via Online RL* ([DOI](https://doi.org/10.52202/085713-1362)); and Ji et al. (2025) on *AI Alignment: A Contemporary Survey* ([DOI](https://doi.org/10.1145/3770749)).
+
 ## 8. Concrete Next Experiment
 
 **Question.** Does gold preference peak at a KL that is predictable from proxy-reward curvature alone?
@@ -102,19 +105,21 @@ Third: automated judges (GPT-4V-class, HPSv2) share encoder lineage — usually 
 
 ## 9. Key References
 
-- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — arXiv:1606.06565
-- **[Foundational]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — arXiv:2209.13085
-- **[Foundational]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — arXiv:2210.10760
-- **[SOTA]** Black, Janner, Du, Kostrikov, Levine. *Training Diffusion Models with Reinforcement Learning.* ICLR, 2024. — arXiv:2305.13301
-- **[SOTA]** Fan, Watkins, Du, Liu, Ryu, Boutilier, Abbeel, Ghavamzadeh, Lee, Lee. *DPOK: Reinforcement Learning for Fine-tuning Text-to-Image Diffusion Models.* NeurIPS, 2023. — arXiv:2305.16381
-- **[SOTA]** Clark, Vicol, Swersky, Fleet. *Directly Fine-Tuning Diffusion Models on Differentiable Rewards.* ICLR, 2024. — arXiv:2309.17400
-- **[SOTA]** Prabhudesai, Goyal, Pathak, Fragkiadaki. *Aligning Text-to-Image Diffusion Models with Reward Backpropagation.* 2023. — arXiv:2310.03739
-- **[SOTA]** Wallace, Dang, Rafailov, Zhou, Lou, Purushwalkam, Ermon, Xiong, Joty, Naik. *Diffusion Model Alignment Using Direct Preference Optimization.* CVPR, 2024. — arXiv:2311.12908
-- **[SOTA]** Domingo-Enrich, Drozdova, Vanden-Eijnden, Chen, Ramesh. *Adjoint Matching: Fine-tuning Flow and Diffusion Generative Models with Memoryless Stochastic Optimal Control.* ICLR, 2025. — arXiv:2409.08861
-- **[SOTA]** Zhang, Zhang, Zhou, Wang, Liu, et al. *Confronting Reward Overoptimization for Diffusion Models: A Perspective of Inductive and Primacy Biases.* ICML, 2024. — arXiv:2402.08552
-- **[Reward models]** Xu, Liu, Wu, Tong, Li, Ding, Tang, Dong. *ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation.* NeurIPS, 2023. — arXiv:2304.05977
-- **[Reward models]** Kirstain, Polyak, Singer, Matiana, Penna, Levy. *Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation.* NeurIPS, 2023. — arXiv:2305.01569
-- **[Survey]** Uehara, Zhao, Biancalani, Levine. *Understanding Reinforcement Learning-Based Fine-Tuning of Diffusion Models: A Tutorial and Review.* 2024. — arXiv:2407.13734
+- **[Foundational]** Amodei, Olah, Steinhardt, Christiano, Schulman, Mané. *Concrete Problems in AI Safety.* 2016. — [arXiv:1606.06565](https://arxiv.org/abs/1606.06565) — [DOI](https://doi.org/10.4230/lipics.concur.2020.3)
+- **[Foundational]** Skalse, Howe, Krasheninnikov, Krueger. *Defining and Characterizing Reward Hacking.* NeurIPS, 2022. — [arXiv:2209.13085](https://arxiv.org/abs/2209.13085) — [DOI](https://doi.org/10.52202/068431-0687)
+- **[Foundational]** Gao, Schulman, Hilton. *Scaling Laws for Reward Model Overoptimization.* ICML, 2023. — [arXiv:2210.10760](https://arxiv.org/abs/2210.10760)
+- **[SOTA]** Black, Janner, Du, Kostrikov, Levine. *Training Diffusion Models with Reinforcement Learning.* ICLR, 2024. — [arXiv:2305.13301](https://arxiv.org/abs/2305.13301)
+- **[SOTA]** Fan, Watkins, Du, Liu, Ryu, Boutilier, Abbeel, Ghavamzadeh, Lee, Lee. *DPOK: Reinforcement Learning for Fine-tuning Text-to-Image Diffusion Models.* NeurIPS, 2023. — [arXiv:2305.16381](https://arxiv.org/abs/2305.16381)
+- **[SOTA]** Clark, Vicol, Swersky, Fleet. *Directly Fine-Tuning Diffusion Models on Differentiable Rewards.* ICLR, 2024. — [arXiv:2309.17400](https://arxiv.org/abs/2309.17400)
+- **[SOTA]** Prabhudesai, Goyal, Pathak, Fragkiadaki. *Aligning Text-to-Image Diffusion Models with Reward Backpropagation.* 2023. — [arXiv:2310.03739](https://arxiv.org/abs/2310.03739)
+- **[SOTA]** Wallace, Dang, Rafailov, Zhou, Lou, Purushwalkam, Ermon, Xiong, Joty, Naik. *Diffusion Model Alignment Using Direct Preference Optimization.* CVPR, 2024. — [arXiv:2311.12908](https://arxiv.org/abs/2311.12908) — [DOI](https://doi.org/10.1109/cvpr52733.2024.00786)
+- **[SOTA]** Domingo-Enrich, Drozdova, Vanden-Eijnden, Chen, Ramesh. *Adjoint Matching: Fine-tuning Flow and Diffusion Generative Models with Memoryless Stochastic Optimal Control.* ICLR, 2025. — [arXiv:2409.08861](https://arxiv.org/abs/2409.08861)
+- **[SOTA]** Zhang, Zhang, Zhou, Wang, Liu, et al. *Confronting Reward Overoptimization for Diffusion Models: A Perspective of Inductive and Primacy Biases.* ICML, 2024. — [arXiv:2402.08552](https://arxiv.org/abs/2402.08552)
+- **[Reward models]** Xu, Liu, Wu, Tong, Li, Ding, Tang, Dong. *ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation.* NeurIPS, 2023. — [arXiv:2304.05977](https://arxiv.org/abs/2304.05977) — [DOI](https://doi.org/10.52202/075280-0700)
+- **[Reward models]** Kirstain, Polyak, Singer, Matiana, Penna, Levy. *Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation.* NeurIPS, 2023. — [arXiv:2305.01569](https://arxiv.org/abs/2305.01569) — [DOI](https://doi.org/10.52202/075280-1594)
+- **[Survey]** Uehara, Zhao, Biancalani, Levine. *Understanding Reinforcement Learning-Based Fine-Tuning of Diffusion Models: A Tutorial and Review.* 2024. — [arXiv:2407.13734](https://arxiv.org/abs/2407.13734)
+- **[SOTA]** Jie Liu, Gongye Liu, et al.. *Flow-GRPO: Training Flow Matching Models via Online RL.* 2025. — [DOI](https://doi.org/10.52202/085713-1362)
+- **[SOTA]** Jiaming Ji, Tianyi Qiu, et al.. *AI Alignment: A Contemporary Survey.* 2025. — [DOI](https://doi.org/10.1145/3770749)
 
 ## 10. Worked Example
 

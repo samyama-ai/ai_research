@@ -4,10 +4,11 @@ title: "Distinguishing Ambiguity From Ignorance in Model Refusals"
 topic: 33-uncertainty-calibration
 status: methodologically-blocked
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Distinguishing Ambiguity From Ignorance in Model Refusals
@@ -98,6 +99,8 @@ Compounding: refusal strings are near-identical across causes ("I don't have eno
 - **Abstention surveys and taxonomies.** Wen et al., *The Art of Refusal: A Survey of Abstention in Large Language Models* (2024), gives the cleanest cause taxonomy in print; it is a survey, not a measurement.
 - **Interactive benchmarks.** CLAMBER-style and clarification-question suites are being extended toward agent tool-use, where a wrong clarify/abstain choice has measurable downstream cost *(frontier — verify)*.
 
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kalai et al. (2026) on *Evaluating large language models for accuracy incentivizes hallucinations* ([DOI](https://doi.org/10.1038/s41586-026-10549-w)).
+
 ## 8. Concrete Next Experiment
 
 **Cause-labelled refusal corpus with an intent-panel ground truth.**
@@ -108,18 +111,19 @@ Compounding: refusal strings are near-identical across causes ("I don't have eno
 
 ## 9. Key References
 
-- **[Foundational]** Min, Michael, Hajishirzi, Zettlemoyer. *AmbigQA: Answering Ambiguous Open-domain Questions.* EMNLP, 2020. — arXiv:2004.10645
-- **[Foundational]** Rajpurkar, Jia, Liang. *Know What You Don't Know: Unanswerable Questions for SQuAD.* ACL, 2018. — arXiv:1806.03822
-- **[Foundational]** Hüllermeier, Waegeman. *Aleatoric and Epistemic Uncertainty in Machine Learning: An Introduction to Concepts and Methods.* Machine Learning 110(3), 2021. — arXiv:1910.09457
-- **[SOTA]** Farquhar, Kossen, Kuhn, Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024.
-- **[SOTA]** Kuhn, Gal, Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — arXiv:2302.09664
-- **[SOTA]** Hou, Liu, Qian, Andreas, Chang, Zhang. *Decomposing Uncertainty for Large Language Models through Input Clarification Ensembling.* ICML, 2024. — arXiv:2311.08718
-- **[SOTA]** Cole, Zhang, Gillick, Eisenschlos, Dhingra, Eisenstein. *Selectively Answering Ambiguous Questions.* EMNLP, 2023. — arXiv:2305.14613
-- **[Related]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic technical report, 2022. — arXiv:2207.05221
-- **[Related]** Yin, Sun, Guo, Wu, Qiu, Huang. *Do Large Language Models Know What They Don't Know?* Findings of ACL, 2023. — arXiv:2305.18153
-- **[Related]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — arXiv:2406.11717
-- **[Survey]** Wen, Yao, Feng, Evans, Huang, Xiong, Tsvetkov. *The Art of Refusal: A Survey of Abstention in Large Language Models.* 2024. — arXiv:2407.18418
-- **[Survey]** Baan, Daheim, Ilia, Ulmer, Li, Fernández, Plank, Sennrich, Zerva, Aziz. *Uncertainty in Natural Language Generation: From Theory to Applications.* 2023. — arXiv:2307.15703
+- **[Foundational]** Min, Michael, Hajishirzi, Zettlemoyer. *AmbigQA: Answering Ambiguous Open-domain Questions.* EMNLP, 2020. — [arXiv:2004.10645](https://arxiv.org/abs/2004.10645) — [DOI](https://doi.org/10.18653/v1/2020.emnlp-main.466)
+- **[Foundational]** Rajpurkar, Jia, Liang. *Know What You Don't Know: Unanswerable Questions for SQuAD.* ACL, 2018. — [arXiv:1806.03822](https://arxiv.org/abs/1806.03822) — [DOI](https://doi.org/10.18653/v1/p18-2124)
+- **[Foundational]** Hüllermeier, Waegeman. *Aleatoric and Epistemic Uncertainty in Machine Learning: An Introduction to Concepts and Methods.* Machine Learning 110(3), 2021. — [arXiv:1910.09457](https://arxiv.org/abs/1910.09457) — [DOI](https://doi.org/10.1007/s10994-021-05946-3)
+- **[SOTA]** Farquhar, Kossen, Kuhn, Gal. *Detecting Hallucinations in Large Language Models Using Semantic Entropy.* Nature 630, 2024 — [DOI](https://doi.org/10.1038/s41586-024-07421-0)
+- **[SOTA]** Kuhn, Gal, Farquhar. *Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.* ICLR, 2023. — [arXiv:2302.09664](https://arxiv.org/abs/2302.09664)
+- **[SOTA]** Hou, Liu, Qian, Andreas, Chang, Zhang. *Decomposing Uncertainty for Large Language Models through Input Clarification Ensembling.* ICML, 2024. — [arXiv:2311.08718](https://arxiv.org/abs/2311.08718)
+- **[SOTA]** Cole, Zhang, Gillick, Eisenschlos, Dhingra, Eisenstein. *Selectively Answering Ambiguous Questions.* EMNLP, 2023. — [arXiv:2305.14613](https://arxiv.org/abs/2305.14613) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.35)
+- **[Related]** Kadavath et al. *Language Models (Mostly) Know What They Know.* Anthropic technical report, 2022. — [arXiv:2207.05221](https://arxiv.org/abs/2207.05221)
+- **[Related]** Yin, Sun, Guo, Wu, Qiu, Huang. *Do Large Language Models Know What They Don't Know?* Findings of ACL, 2023. — [arXiv:2305.18153](https://arxiv.org/abs/2305.18153) — [DOI](https://doi.org/10.18653/v1/2023.findings-acl.551)
+- **[Related]** Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda. *Refusal in Language Models Is Mediated by a Single Direction.* NeurIPS, 2024. — [arXiv:2406.11717](https://arxiv.org/abs/2406.11717)
+- **[Survey]** Wen, Yao, Feng, Evans, Huang, Xiong, Tsvetkov. *The Art of Refusal: A Survey of Abstention in Large Language Models.* 2024. — [arXiv:2407.18418](https://arxiv.org/abs/2407.18418) — [DOI](https://doi.org/10.1162/tacl_a_00754)
+- **[Survey]** Baan, Daheim, Ilia, Ulmer, Li, Fernández, Plank, Sennrich, Zerva, Aziz. *Uncertainty in Natural Language Generation: From Theory to Applications.* 2023. — [arXiv:2307.15703](https://arxiv.org/abs/2307.15703)
+- **[SOTA]** Adam Tauman Kalai, Ofir Nachum, et al.. *Evaluating large language models for accuracy incentivizes hallucinations.* 2026. — [DOI](https://doi.org/10.1038/s41586-026-10549-w)
 
 ## 10. Worked Example
 
